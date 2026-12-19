@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Compiled C scanners
+*.o
+kscan_gz
+fscan_fa
+find_bs21
+u1498_scan
+c611_census
+
+# Local external sequence / structure caches (PDB, Logan, ENA)
+cache/
+*.cif.gz
+*.fa.zst
+*.fastq.gz
+
+# OS
+.DS_Store

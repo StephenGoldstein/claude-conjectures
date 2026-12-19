@@ -1,0 +1,1340 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1004.037104pt" height="459.34016pt" viewBox="0 0 1004.037104 459.34016" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T22:48:29.653443</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 459.34016 
+L 1004.037104 459.34016 
+L 1004.037104 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 172.52 378.46976 
+L 555.381593 378.46976 
+L 555.381593 36.32576 
+L 172.52 36.32576 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 172.52 77.111137 
+L 555.381593 77.111137 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #f4f5f7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 172.52 122.428224 
+L 555.381593 122.428224 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #f4f5f7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 172.52 167.74531 
+L 555.381593 167.74531 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #f4f5f7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 172.52 213.062396 
+L 555.381593 213.062396 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #f4f5f7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 172.52 258.379482 
+L 555.381593 258.379482 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #f4f5f7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 172.52 303.696568 
+L 555.381593 303.696568 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #f4f5f7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 172.52 349.013654 
+L 555.381593 349.013654 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #f4f5f7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 331.59387 378.46976 
+L 331.59387 36.32576 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #aeb5bc"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_9">
+      <defs>
+       <path id="mc36f9ed77a" d="M 0 0 
+L 0 4.2 
+" style="stroke: #1a1a1a; stroke-width: 0.85"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc36f9ed77a" x="185.5721" y="378.46976" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="185.5721" y="393.57976" transform="rotate(-0 185.5721 393.57976)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mc36f9ed77a" x="229.079099" y="378.46976" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="229.079099" y="393.57976" transform="rotate(-0 229.079099 393.57976)">5</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mc36f9ed77a" x="272.586098" y="378.46976" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="272.586098" y="393.57976" transform="rotate(-0 272.586098 393.57976)">10</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mc36f9ed77a" x="316.093097" y="378.46976" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="316.093097" y="393.57976" transform="rotate(-0 316.093097 393.57976)">15</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mc36f9ed77a" x="359.600097" y="378.46976" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="359.600097" y="393.57976" transform="rotate(-0 359.600097 393.57976)">20</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 10.5px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="363.950796" y="409.917104" transform="rotate(-0 363.950796 409.917104)">Direct 3D nucleobase contacts ≤4.0 Å (% ± 95% Wilson CI)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_14">
+      <defs>
+       <path id="m55bbf7a6f6" d="M 0 0 
+L -4.2 0 
+" style="stroke: #1a1a1a; stroke-width: 0.85"/>
+      </defs>
+      <g>
+       <use xlink:href="#m55bbf7a6f6" x="172.52" y="77.111137" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <!-- Conserved ($\it{E.\,coli}$ = $\it{P.\,hahnii}$) -->
+      <g style="fill: #1a1a1a" transform="translate(37.235 80.816137)">
+       <text>
+        <tspan x="0" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">C</tspan>
+        <tspan x="5.899521" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">o</tspan>
+        <tspan x="11.219543" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">n</tspan>
+        <tspan x="16.615555" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">s</tspan>
+        <tspan x="21.242065" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">e</tspan>
+        <tspan x="26.457581" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">r</tspan>
+        <tspan x="29.944092" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">v</tspan>
+        <tspan x="34.618103" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">e</tspan>
+        <tspan x="39.833618" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">d</tspan>
+        <tspan x="45.343628" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+        <tspan x="47.585632" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">(</tspan>
+        <tspan x="76.900282" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+        <tspan x="79.142286" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">=</tspan>
+        <tspan x="84.842298" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+        <tspan x="124.316784" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">)</tspan>
+        <tspan x="50.768143" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">E</tspan>
+        <tspan x="57.104568" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">.</tspan>
+        <tspan x="62.645643" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">c</tspan>
+        <tspan x="67.395643" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">o</tspan>
+        <tspan x="72.67909" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">l</tspan>
+        <tspan x="74.789686" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">i</tspan>
+        <tspan x="87.084303" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">P</tspan>
+        <tspan x="93.420728" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">.</tspan>
+        <tspan x="98.961803" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">h</tspan>
+        <tspan x="104.24525" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">a</tspan>
+        <tspan x="109.528698" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">h</tspan>
+        <tspan x="114.812145" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">n</tspan>
+        <tspan x="120.095592" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">i</tspan>
+        <tspan x="122.206188" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">i</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m55bbf7a6f6" x="172.52" y="122.428224" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #1a1a1a" x="164.82" y="126.133224" transform="rotate(-0 164.82 126.133224)">All 16S sites (pos 30–1479)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m55bbf7a6f6" x="172.52" y="167.74531" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <!-- Cellular diffs ($\it{P.\,hahnii}$ vs $\it{E.\,coli}$) -->
+      <g style="fill: #1a1a1a" transform="translate(25.265 171.45031)">
+       <text>
+        <tspan x="0" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">C</tspan>
+        <tspan x="5.899521" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">e</tspan>
+        <tspan x="11.115036" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">l</tspan>
+        <tspan x="13.699051" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">l</tspan>
+        <tspan x="16.283066" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">u</tspan>
+        <tspan x="21.679077" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">l</tspan>
+        <tspan x="24.263092" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">a</tspan>
+        <tspan x="29.336105" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">r</tspan>
+        <tspan x="32.822617" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+        <tspan x="35.064621" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">d</tspan>
+        <tspan x="40.574631" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">i</tspan>
+        <tspan x="42.949631" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">f</tspan>
+        <tspan x="46.027634" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">f</tspan>
+        <tspan x="49.105637" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">s</tspan>
+        <tspan x="53.732147" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+        <tspan x="55.974152" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">(</tspan>
+        <tspan x="96.389143" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+        <tspan x="98.631147" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">v</tspan>
+        <tspan x="103.305158" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">s</tspan>
+        <tspan x="107.931669" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+        <tspan x="136.305812" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">)</tspan>
+        <tspan x="59.156662" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">P</tspan>
+        <tspan x="65.493088" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">.</tspan>
+        <tspan x="71.034162" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">h</tspan>
+        <tspan x="76.31761" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">a</tspan>
+        <tspan x="81.601057" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">h</tspan>
+        <tspan x="86.884504" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">n</tspan>
+        <tspan x="92.167951" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">i</tspan>
+        <tspan x="94.278547" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">i</tspan>
+        <tspan x="110.173673" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">E</tspan>
+        <tspan x="116.510099" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">.</tspan>
+        <tspan x="122.051174" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">c</tspan>
+        <tspan x="126.801174" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">o</tspan>
+        <tspan x="132.084621" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">l</tspan>
+        <tspan x="134.195217" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">i</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m55bbf7a6f6" x="172.52" y="213.062396" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <!-- All phage diffs (CBBGJA vs $\it{P.\,hahnii}$) -->
+      <g style="fill: #1a1a1a" transform="translate(8.64 216.767396)">
+       <text>
+        <tspan x="0" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">A</tspan>
+        <tspan x="6.089523" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">l</tspan>
+        <tspan x="8.673538" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">l</tspan>
+        <tspan x="11.257553" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+        <tspan x="13.499557" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">p</tspan>
+        <tspan x="19.009567" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">h</tspan>
+        <tspan x="24.405579" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">a</tspan>
+        <tspan x="29.478592" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">g</tspan>
+        <tspan x="34.494614" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">e</tspan>
+        <tspan x="39.710129" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+        <tspan x="41.952133" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">d</tspan>
+        <tspan x="47.462143" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">i</tspan>
+        <tspan x="49.837143" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">f</tspan>
+        <tspan x="52.915146" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">f</tspan>
+        <tspan x="55.993149" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">s</tspan>
+        <tspan x="60.619659" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+        <tspan x="62.861664" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">(</tspan>
+        <tspan x="66.044174" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">C</tspan>
+        <tspan x="71.943695" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">B</tspan>
+        <tspan x="78.147217" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">B</tspan>
+        <tspan x="84.350739" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">G</tspan>
+        <tspan x="90.953262" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">J</tspan>
+        <tspan x="95.798279" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">A</tspan>
+        <tspan x="101.887802" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+        <tspan x="104.129807" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">v</tspan>
+        <tspan x="108.803818" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">s</tspan>
+        <tspan x="113.430328" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+        <tspan x="152.904814" y="-0.78125" style="font-size: 9.5px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">)</tspan>
+        <tspan x="115.672333" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">P</tspan>
+        <tspan x="122.008759" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">.</tspan>
+        <tspan x="127.549833" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">h</tspan>
+        <tspan x="132.83328" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">a</tspan>
+        <tspan x="138.116728" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">h</tspan>
+        <tspan x="143.400175" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">n</tspan>
+        <tspan x="148.683622" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">i</tspan>
+        <tspan x="150.794218" y="-0.78125" style="font-style: italic; font-size: 9.5px; font-family: 'Arial'; fill: #1a1a1a">i</tspan>
+       </text>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m55bbf7a6f6" x="172.52" y="258.379482" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #1a1a1a" x="164.82" y="262.084482" transform="rotate(-0 164.82 262.084482)">Within-clade polymorphic</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m55bbf7a6f6" x="172.52" y="303.696568" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #1a1a1a" x="164.82" y="307.401568" transform="rotate(-0 164.82 307.401568)">Fixed ancestral clade</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m55bbf7a6f6" x="172.52" y="349.013654" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #1a1a1a" x="164.82" y="352.718654" transform="rotate(-0 164.82 352.718654)">CBBGJA-private (vs 4 crown clones)</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 172.52 378.46976 
+L 172.52 36.32576 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.85; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 172.52 378.46976 
+L 555.381593 378.46976 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.85; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="19.375363" y="19.56" transform="rotate(-0 19.375363 19.56)">a</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #6e757d" x="327.24317" y="53.378936" transform="rotate(-0 327.24317 53.378936)">conserved (16.8%)</text>
+   </g>
+   <g id="line2d_21">
+    <path d="M 313.856407 77.111137 
+L 351.236166 77.111137 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #3e4650; stroke-width: 1.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_22">
+    <path d="M 313.856407 83.002359 
+L 313.856407 71.219916 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #3e4650; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_23">
+    <path d="M 351.236166 83.002359 
+L 351.236166 71.219916 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #3e4650; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #464b52" x="375.262616" y="79.687137" transform="rotate(-0 375.262616 79.687137)">16.8% (195/1162)</text>
+   </g>
+   <g id="line2d_24">
+    <path d="M 300.599448 122.428224 
+L 332.794646 122.428224 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #757d86; stroke-width: 1.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_25">
+    <path d="M 300.599448 128.319445 
+L 300.599448 116.537002 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #757d86; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_26">
+    <path d="M 332.794646 128.319445 
+L 332.794646 116.537002 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #757d86; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #464b52" x="375.262616" y="125.004224" transform="rotate(-0 375.262616 125.004224)">15.0% (214/1429)</text>
+   </g>
+   <g id="line2d_27">
+    <path d="M 228.901492 167.74531 
+L 287.385885 167.74531 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #0a8a76; stroke-width: 1.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_28">
+    <path d="M 228.901492 173.636531 
+L 228.901492 161.854088 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #0a8a76; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 287.385885 173.636531 
+L 287.385885 161.854088 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #0a8a76; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #464b52" x="375.262616" y="170.32131" transform="rotate(-0 375.262616 170.32131)"> 7.7% (19/247)</text>
+   </g>
+   <g id="line2d_30">
+    <path d="M 215.209023 213.062396 
+L 266.389512 213.062396 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #e8a48a; stroke-width: 1.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_31">
+    <path d="M 215.209023 218.953617 
+L 215.209023 207.171175 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #e8a48a; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_32">
+    <path d="M 266.389512 218.953617 
+L 266.389512 207.171175 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #e8a48a; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #464b52" x="375.262616" y="215.638396" transform="rotate(-0 375.262616 215.638396)"> 5.7% (14/247)</text>
+   </g>
+   <g id="line2d_33">
+    <path d="M 204.50916 258.379482 
+L 283.747408 258.379482 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #c85228; stroke-width: 1.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_34">
+    <path d="M 204.50916 264.270703 
+L 204.50916 252.488261 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #c85228; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_35">
+    <path d="M 283.747408 264.270703 
+L 283.747408 252.488261 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #c85228; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="text_20">
+    <!--  5.1% (5/99)  ($\it{P}$ = 3.9×10$^{-4}$) -->
+    <g style="fill: #923614" transform="translate(375.262616 261.323482)">
+     <text>
+      <tspan x="0" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="2.168243" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">5</tspan>
+      <tspan x="7.680725" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">.</tspan>
+      <tspan x="10.528839" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">1</tspan>
+      <tspan x="16.041321" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">%</tspan>
+      <tspan x="24.989914" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="27.158157" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">(</tspan>
+      <tspan x="30.263519" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">5</tspan>
+      <tspan x="35.776001" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">/</tspan>
+      <tspan x="40.002228" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">9</tspan>
+      <tspan x="45.514709" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">9</tspan>
+      <tspan x="51.027191" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">)</tspan>
+      <tspan x="54.132553" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="56.300797" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="58.46904" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">(</tspan>
+      <tspan x="67.702393" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="69.870636" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">=</tspan>
+      <tspan x="75.383118" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="77.551361" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">3</tspan>
+      <tspan x="83.063843" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">.</tspan>
+      <tspan x="85.911957" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">9</tspan>
+      <tspan x="91.424438" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">×</tspan>
+      <tspan x="96.93692" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">1</tspan>
+      <tspan x="102.449402" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">0</tspan>
+      <tspan x="116.001038" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">)</tspan>
+      <tspan x="61.574402" y="-0.179688" style="font-style: italic; font-size: 9.2px; font-family: 'Arial'; fill: #923614">P</tspan>
+      <tspan x="108.045282" y="-3.515625" style="font-size: 6.44px; font-family: 'IBM Plex Sans'; fill: #923614">−</tspan>
+      <tspan x="111.904019" y="-3.515625" style="font-size: 6.44px; font-family: 'IBM Plex Sans'; fill: #923614">4</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="line2d_36">
+    <path d="M 188.095271 303.696568 
+L 261.438388 303.696568 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #c85228; stroke-width: 1.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_37">
+    <path d="M 188.095271 309.587789 
+L 188.095271 297.805347 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #c85228; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_38">
+    <path d="M 261.438388 309.587789 
+L 261.438388 297.805347 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #c85228; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="text_21">
+    <!--  1.6% (1/61)  ($\it{P}$ = 2.7×10$^{-4}$) -->
+    <g style="fill: #923614" transform="translate(375.262616 306.640568)">
+     <text>
+      <tspan x="0" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="2.168243" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">1</tspan>
+      <tspan x="7.680725" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">.</tspan>
+      <tspan x="10.528839" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">6</tspan>
+      <tspan x="16.041321" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">%</tspan>
+      <tspan x="24.989914" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="27.158157" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">(</tspan>
+      <tspan x="30.263519" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">1</tspan>
+      <tspan x="35.776001" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">/</tspan>
+      <tspan x="40.002228" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">6</tspan>
+      <tspan x="45.514709" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">1</tspan>
+      <tspan x="51.027191" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">)</tspan>
+      <tspan x="54.132553" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="56.300797" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="58.46904" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">(</tspan>
+      <tspan x="67.702393" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="69.870636" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">=</tspan>
+      <tspan x="75.383118" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="77.551361" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">2</tspan>
+      <tspan x="83.063843" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">.</tspan>
+      <tspan x="85.911957" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">7</tspan>
+      <tspan x="91.424438" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">×</tspan>
+      <tspan x="96.93692" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">1</tspan>
+      <tspan x="102.449402" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">0</tspan>
+      <tspan x="116.001038" y="-0.179688" style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">)</tspan>
+      <tspan x="61.574402" y="-0.179688" style="font-style: italic; font-size: 9.2px; font-family: 'Arial'; fill: #923614">P</tspan>
+      <tspan x="108.045282" y="-3.515625" style="font-size: 6.44px; font-family: 'IBM Plex Sans'; fill: #923614">−</tspan>
+      <tspan x="111.904019" y="-3.515625" style="font-size: 6.44px; font-family: 'IBM Plex Sans'; fill: #923614">4</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="line2d_39">
+    <path d="M 185.5721 349.013654 
+L 354.037886 349.013654 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #923614; stroke-width: 1.7; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_40">
+    <path d="M 185.5721 354.904875 
+L 185.5721 343.122433 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #923614; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_41">
+    <path d="M 354.037886 354.904875 
+L 354.037886 343.122433 
+" clip-path="url(#p5851915eb4)" style="fill: none; stroke: #923614; stroke-width: 1.1; stroke-linecap: square"/>
+   </g>
+   <g id="text_22">
+    <!--  0.0% (0/16)  ($\it{P}$ = 0.23) -->
+    <g style="fill: #923614" transform="translate(375.262616 351.589654)">
+     <text>
+      <tspan x="0" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="2.168243" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">0</tspan>
+      <tspan x="7.680725" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">.</tspan>
+      <tspan x="10.179718" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">0</tspan>
+      <tspan x="15.6922" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">%</tspan>
+      <tspan x="24.208969" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="26.377213" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">(</tspan>
+      <tspan x="29.455017" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">0</tspan>
+      <tspan x="34.967499" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">/</tspan>
+      <tspan x="38.486298" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">1</tspan>
+      <tspan x="43.998779" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">6</tspan>
+      <tspan x="49.511261" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">)</tspan>
+      <tspan x="52.589066" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="54.757309" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="56.925552" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">(</tspan>
+      <tspan x="66.131348" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="68.299591" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">=</tspan>
+      <tspan x="73.812073" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614"> </tspan>
+      <tspan x="75.980316" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">0</tspan>
+      <tspan x="81.492798" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">.</tspan>
+      <tspan x="83.991791" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">2</tspan>
+      <tspan x="89.504272" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">3</tspan>
+      <tspan x="95.016754" y="-0.015625" style="font-size: 9.2px; font-family: 'IBM Plex Sans'; fill: #923614">)</tspan>
+      <tspan x="60.003357" y="-0.015625" style="font-style: italic; font-size: 9.2px; font-family: 'Arial'; fill: #923614">P</tspan>
+     </text>
+    </g>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="172.52" y="26.32576" transform="rotate(-0 172.52 26.32576)">3D nucleobase-contact depletion (PDB 7K00)</text>
+   </g>
+   <g id="PathCollection_1">
+    <defs>
+     <path id="m101e64ad19" d="M 0 3.674235 
+C 0.974418 3.674235 1.909058 3.287094 2.598076 2.598076 
+C 3.287094 1.909058 3.674235 0.974418 3.674235 0 
+C 3.674235 -0.974418 3.287094 -1.909058 2.598076 -2.598076 
+C 1.909058 -3.287094 0.974418 -3.674235 0 -3.674235 
+C -0.974418 -3.674235 -1.909058 -3.287094 -2.598076 -2.598076 
+C -3.287094 -1.909058 -3.674235 -0.974418 -3.674235 0 
+C -3.674235 0.974418 -3.287094 1.909058 -2.598076 2.598076 
+C -1.909058 3.287094 -0.974418 3.674235 0 3.674235 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p5851915eb4)">
+     <use xlink:href="#m101e64ad19" x="331.59387" y="77.111137" style="fill: #3e4650; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_2">
+    <defs>
+     <path id="mb694e13663" d="M 0 3.674235 
+C 0.974418 3.674235 1.909058 3.287094 2.598076 2.598076 
+C 3.287094 1.909058 3.674235 0.974418 3.674235 0 
+C 3.674235 -0.974418 3.287094 -1.909058 2.598076 -2.598076 
+C 1.909058 -3.287094 0.974418 -3.674235 0 -3.674235 
+C -0.974418 -3.674235 -1.909058 -3.287094 -2.598076 -2.598076 
+C -3.287094 -1.909058 -3.674235 -0.974418 -3.674235 0 
+C -3.674235 0.974418 -3.287094 1.909058 -2.598076 2.598076 
+C -1.909058 3.287094 -0.974418 3.674235 0 3.674235 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p5851915eb4)">
+     <use xlink:href="#mb694e13663" x="315.879977" y="122.428224" style="fill: #757d86; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_3">
+    <defs>
+     <path id="maa648f5bdc" d="M 0 3.674235 
+C 0.974418 3.674235 1.909058 3.287094 2.598076 2.598076 
+C 3.287094 1.909058 3.674235 0.974418 3.674235 0 
+C 3.674235 -0.974418 3.287094 -1.909058 2.598076 -2.598076 
+C 1.909058 -3.287094 0.974418 -3.674235 0 -3.674235 
+C -0.974418 -3.674235 -1.909058 -3.287094 -2.598076 -2.598076 
+C -3.287094 -1.909058 -3.674235 -0.974418 -3.674235 0 
+C -3.674235 0.974418 -3.287094 1.909058 -2.598076 2.598076 
+C -1.909058 3.287094 -0.974418 3.674235 0 3.674235 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p5851915eb4)">
+     <use xlink:href="#maa648f5bdc" x="252.505945" y="167.74531" style="fill: #0a8a76; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_4">
+    <defs>
+     <path id="m023620cf5b" d="M 0 3.674235 
+C 0.974418 3.674235 1.909058 3.287094 2.598076 2.598076 
+C 3.287094 1.909058 3.674235 0.974418 3.674235 0 
+C 3.674235 -0.974418 3.287094 -1.909058 2.598076 -2.598076 
+C 1.909058 -3.287094 0.974418 -3.674235 0 -3.674235 
+C -0.974418 -3.674235 -1.909058 -3.287094 -2.598076 -2.598076 
+C -3.287094 -1.909058 -3.674235 -0.974418 -3.674235 0 
+C -3.674235 0.974418 -3.287094 1.909058 -2.598076 2.598076 
+C -1.909058 3.287094 -0.974418 3.674235 0 3.674235 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p5851915eb4)">
+     <use xlink:href="#m023620cf5b" x="234.891775" y="213.062396" style="fill: #e8a48a; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_5">
+    <defs>
+     <path id="m6c812dd240" d="M 0 3.674235 
+C 0.974418 3.674235 1.909058 3.287094 2.598076 2.598076 
+C 3.287094 1.909058 3.674235 0.974418 3.674235 0 
+C 3.674235 -0.974418 3.287094 -1.909058 2.598076 -2.598076 
+C 1.909058 -3.287094 0.974418 -3.674235 0 -3.674235 
+C -0.974418 -3.674235 -1.909058 -3.287094 -2.598076 -2.598076 
+C -3.287094 -1.909058 -3.674235 -0.974418 -3.674235 0 
+C -3.674235 0.974418 -3.287094 1.909058 -2.598076 2.598076 
+C -1.909058 3.287094 -0.974418 3.674235 0 3.674235 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p5851915eb4)">
+     <use xlink:href="#m6c812dd240" x="229.518564" y="258.379482" style="fill: #c85228; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_6">
+    <g clip-path="url(#p5851915eb4)">
+     <use xlink:href="#m6c812dd240" x="199.83669" y="303.696568" style="fill: #c85228; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+   <g id="PathCollection_7">
+    <defs>
+     <path id="m32ed03da6b" d="M 0 3.674235 
+C 0.974418 3.674235 1.909058 3.287094 2.598076 2.598076 
+C 3.287094 1.909058 3.674235 0.974418 3.674235 0 
+C 3.674235 -0.974418 3.287094 -1.909058 2.598076 -2.598076 
+C 1.909058 -3.287094 0.974418 -3.674235 0 -3.674235 
+C -0.974418 -3.674235 -1.909058 -3.287094 -2.598076 -2.598076 
+C -3.287094 -1.909058 -3.674235 -0.974418 -3.674235 0 
+C -3.674235 0.974418 -3.287094 1.909058 -2.598076 2.598076 
+C -1.909058 3.287094 -0.974418 3.674235 0 3.674235 
+z
+" style="stroke: #ffffff; stroke-width: 0.8"/>
+    </defs>
+    <g clip-path="url(#p5851915eb4)">
+     <use xlink:href="#m32ed03da6b" x="185.5721" y="349.013654" style="fill: #923614; stroke: #ffffff; stroke-width: 0.8"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 649.776779 378.46976 
+L 993.032 378.46976 
+L 993.032 36.32576 
+L 649.776779 36.32576 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="line2d_42">
+    <path d="M 798.745058 378.46976 
+L 798.745058 36.32576 
+" clip-path="url(#p11a8ab4dcb)" style="fill: none; stroke-dasharray: 3.33,1.44; stroke-dashoffset: 0; stroke: #aeb5bc; stroke-width: 0.9"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_43">
+      <g>
+       <use xlink:href="#mc36f9ed77a" x="676.698757" y="378.46976" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(661.032163 394.72576)">3-nt SD</text>
+      <text style="font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(657.314069 406.68576)">(−18..−4)</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_44">
+      <g>
+       <use xlink:href="#mc36f9ed77a" x="721.56872" y="378.46976" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(708.031783 394.72576)">4–5 nt</text>
+      <text style="font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(715.810095 406.68576)">SD</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_45">
+      <g>
+       <use xlink:href="#mc36f9ed77a" x="768.682182" y="378.46976" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(747.112495 394.72576)">Virion/late</text>
+      <text style="font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; fill: #1a1a1a" transform="translate(748.301307 406.68576)">4–5 nt SD</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_46">
+      <g>
+       <use xlink:href="#mc36f9ed77a" x="827.013135" y="378.46976" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="827.013135" y="393.34576" transform="rotate(-0 827.013135 393.34576)">AAGGA</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_47">
+      <g>
+       <use xlink:href="#mc36f9ed77a" x="871.883098" y="378.46976" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="871.883098" y="393.34576" transform="rotate(-0 871.883098 393.34576)">AGGAG</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_48">
+      <g>
+       <use xlink:href="#mc36f9ed77a" x="916.753062" y="378.46976" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="916.753062" y="393.34576" transform="rotate(-0 916.753062 393.34576)">AAAGG</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_49">
+      <g>
+       <use xlink:href="#mc36f9ed77a" x="961.623026" y="378.46976" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="961.623026" y="393.34576" transform="rotate(-0 961.623026 393.34576)">GGAGA</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_8">
+     <g id="line2d_50">
+      <g>
+       <use xlink:href="#m55bbf7a6f6" x="649.776779" y="378.46976" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #1a1a1a" x="642.076779" y="382.17476" transform="rotate(-0 642.076779 382.17476)">0</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_51">
+      <g>
+       <use xlink:href="#m55bbf7a6f6" x="649.776779" y="295.020004" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #1a1a1a" x="642.076779" y="298.725004" transform="rotate(-0 642.076779 298.725004)">20</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_52">
+      <g>
+       <use xlink:href="#m55bbf7a6f6" x="649.776779" y="211.570248" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #1a1a1a" x="642.076779" y="215.275248" transform="rotate(-0 642.076779 215.275248)">40</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_53">
+      <g>
+       <use xlink:href="#m55bbf7a6f6" x="649.776779" y="128.120492" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #1a1a1a" x="642.076779" y="131.825492" transform="rotate(-0 642.076779 131.825492)">60</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_54">
+      <g>
+       <use xlink:href="#m55bbf7a6f6" x="649.776779" y="44.670736" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.85"/>
+      </g>
+     </g>
+     <g id="text_35">
+      <text style="font-size: 9.5px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: end; fill: #1a1a1a" x="642.076779" y="48.375736" transform="rotate(-0 642.076779 48.375736)">80</text>
+     </g>
+    </g>
+    <g id="text_36">
+     <text style="font-size: 10.5px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="624.366779" y="207.39776" transform="rotate(-90 624.366779 207.39776)">CDSs containing motif (% ± 95% Wilson CI)</text>
+    </g>
+   </g>
+   <g id="patch_6">
+    <path d="M 649.776779 378.46976 
+L 649.776779 36.32576 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.85; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 649.776779 378.46976 
+L 993.032 378.46976 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.85; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="605.1536" y="19.56" transform="rotate(-0 605.1536 19.56)">b</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6e757d" x="721.56872" y="65.595419" transform="rotate(-0 721.56872 65.595419)">Summary SD classes</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #6e757d" x="894.31808" y="65.595419" transform="rotate(-0 894.31808 65.595419)">Top canonical 5-mers (−16..−5)</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 659.423821 378.46976 
+L 675.577008 378.46976 
+L 675.577008 148.244679 
+L 659.423821 148.244679 
+z
+" clip-path="url(#p11a8ab4dcb)" style="fill: #0a8a76"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 677.820506 378.46976 
+L 693.973693 378.46976 
+L 693.973693 102.562794 
+L 677.820506 102.562794 
+z
+" clip-path="url(#p11a8ab4dcb)" style="fill: #c85228"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 704.293784 378.46976 
+L 720.446971 378.46976 
+L 720.446971 263.448362 
+L 704.293784 263.448362 
+z
+" clip-path="url(#p11a8ab4dcb)" style="fill: #0a8a76"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 722.69047 378.46976 
+L 738.843656 378.46976 
+L 738.843656 205.180823 
+L 722.69047 205.180823 
+z
+" clip-path="url(#p11a8ab4dcb)" style="fill: #c85228"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 759.3941 378.46976 
+L 777.970265 378.46976 
+L 777.970265 295.020004 
+L 759.3941 295.020004 
+z
+" clip-path="url(#p11a8ab4dcb)" style="fill: #f9ece6; stroke: #c85228; stroke-width: 1.1; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 9px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #464b52" x="768.682182" y="155.415696" transform="rotate(-0 768.682182 155.415696)">20%</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 809.738199 378.46976 
+L 825.891386 378.46976 
+L 825.891386 342.92432 
+L 809.738199 342.92432 
+z
+" clip-path="url(#p11a8ab4dcb)" style="fill: #0a8a76"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 828.134884 378.46976 
+L 844.288071 378.46976 
+L 844.288071 298.117907 
+L 828.134884 298.117907 
+z
+" clip-path="url(#p11a8ab4dcb)" style="fill: #c85228"/>
+   </g>
+   <g id="text_41">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #923614" x="827.013135" y="270.275532" transform="rotate(-0 827.013135 270.275532)">2.3×</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 854.608162 378.46976 
+L 870.761349 378.46976 
+L 870.761349 348.210565 
+L 854.608162 348.210565 
+z
+" clip-path="url(#p11a8ab4dcb)" style="fill: #0a8a76"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 873.004847 378.46976 
+L 889.158034 378.46976 
+L 889.158034 320.384083 
+L 873.004847 320.384083 
+z
+" clip-path="url(#p11a8ab4dcb)" style="fill: #c85228"/>
+   </g>
+   <g id="text_42">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #923614" x="871.883098" y="294.21002" transform="rotate(-0 871.883098 294.21002)">1.9×</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 899.478126 378.46976 
+L 915.631313 378.46976 
+L 915.631313 351.127114 
+L 899.478126 351.127114 
+z
+" clip-path="url(#p11a8ab4dcb)" style="fill: #0a8a76"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 917.874811 378.46976 
+L 934.027998 378.46976 
+L 934.027998 328.12884 
+L 917.874811 328.12884 
+z
+" clip-path="url(#p11a8ab4dcb)" style="fill: #c85228"/>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #923614" x="916.753062" y="302.676913" transform="rotate(-0 916.753062 302.676913)">1.8×</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 944.34809 378.46976 
+L 960.501276 378.46976 
+L 960.501276 351.856251 
+L 944.34809 351.856251 
+z
+" clip-path="url(#p11a8ab4dcb)" style="fill: #0a8a76"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 962.744775 378.46976 
+L 978.897961 378.46976 
+L 978.897961 332.001218 
+L 962.744775 332.001218 
+z
+" clip-path="url(#p11a8ab4dcb)" style="fill: #c85228"/>
+   </g>
+   <g id="text_44">
+    <text style="font-weight: 700; font-size: 9.2px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: middle; fill: #923614" x="961.623026" y="306.945038" transform="rotate(-0 961.623026 306.945038)">1.7×</text>
+   </g>
+   <g id="text_45">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="649.776779" y="26.32576" transform="rotate(-0 649.776779 26.32576)">Canonical Shine–Dalgarno RBS usage</text>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 667.500414 156.774428 
+L 667.500414 139.787311 
+" clip-path="url(#p11a8ab4dcb)" style="fill: none; stroke: #065e50; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_55">
+    <defs>
+     <path id="m1375ed0569" d="M 2.8 0 
+L -2.8 -0 
+" style="stroke: #065e50"/>
+    </defs>
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m1375ed0569" x="667.500414" y="156.774428" style="fill: #1f77b4; stroke: #065e50"/>
+    </g>
+   </g>
+   <g id="line2d_56">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m1375ed0569" x="667.500414" y="139.787311" style="fill: #1f77b4; stroke: #065e50"/>
+    </g>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 685.897099 121.727604 
+L 685.897099 84.586753 
+" clip-path="url(#p11a8ab4dcb)" style="fill: none; stroke: #923614; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_57">
+    <defs>
+     <path id="m4d1be7ef7d" d="M 2.8 0 
+L -2.8 -0 
+" style="stroke: #923614"/>
+    </defs>
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m4d1be7ef7d" x="685.897099" y="121.727604" style="fill: #1f77b4; stroke: #923614"/>
+    </g>
+   </g>
+   <g id="line2d_58">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m4d1be7ef7d" x="685.897099" y="84.586753" style="fill: #1f77b4; stroke: #923614"/>
+    </g>
+   </g>
+   <g id="LineCollection_3">
+    <path d="M 712.370378 270.924779 
+L 712.370378 255.658297 
+" clip-path="url(#p11a8ab4dcb)" style="fill: none; stroke: #065e50; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_59">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m1375ed0569" x="712.370378" y="270.924779" style="fill: #1f77b4; stroke: #065e50"/>
+    </g>
+   </g>
+   <g id="line2d_60">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m1375ed0569" x="712.370378" y="255.658297" style="fill: #1f77b4; stroke: #065e50"/>
+    </g>
+   </g>
+   <g id="LineCollection_4">
+    <path d="M 730.767063 224.196528 
+L 730.767063 185.5408 
+" clip-path="url(#p11a8ab4dcb)" style="fill: none; stroke: #923614; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_61">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m4d1be7ef7d" x="730.767063" y="224.196528" style="fill: #1f77b4; stroke: #923614"/>
+    </g>
+   </g>
+   <g id="line2d_62">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m4d1be7ef7d" x="730.767063" y="185.5408" style="fill: #1f77b4; stroke: #923614"/>
+    </g>
+   </g>
+   <g id="LineCollection_5">
+    <path d="M 768.682182 354.819202 
+L 768.682182 165.740672 
+" clip-path="url(#p11a8ab4dcb)" style="fill: none; stroke: #923614; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_63">
+    <defs>
+     <path id="m1136463671" d="M 3 0 
+L -3 -0 
+" style="stroke: #923614"/>
+    </defs>
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m1136463671" x="768.682182" y="354.819202" style="fill: #1f77b4; stroke: #923614"/>
+    </g>
+   </g>
+   <g id="line2d_64">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m1136463671" x="768.682182" y="165.740672" style="fill: #1f77b4; stroke: #923614"/>
+    </g>
+   </g>
+   <g id="LineCollection_6">
+    <path d="M 817.814792 347.410929 
+L 817.814792 337.857753 
+" clip-path="url(#p11a8ab4dcb)" style="fill: none; stroke: #065e50; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_65">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m1375ed0569" x="817.814792" y="347.410929" style="fill: #1f77b4; stroke: #065e50"/>
+    </g>
+   </g>
+   <g id="line2d_66">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m1375ed0569" x="817.814792" y="337.857753" style="fill: #1f77b4; stroke: #065e50"/>
+    </g>
+   </g>
+   <g id="LineCollection_7">
+    <path d="M 836.211477 312.490448 
+L 836.211477 281.479006 
+" clip-path="url(#p11a8ab4dcb)" style="fill: none; stroke: #923614; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_67">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m4d1be7ef7d" x="836.211477" y="312.490448" style="fill: #1f77b4; stroke: #923614"/>
+    </g>
+   </g>
+   <g id="line2d_68">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m4d1be7ef7d" x="836.211477" y="281.479006" style="fill: #1f77b4; stroke: #923614"/>
+    </g>
+   </g>
+   <g id="LineCollection_8">
+    <path d="M 862.684756 352.351143 
+L 862.684756 343.472316 
+" clip-path="url(#p11a8ab4dcb)" style="fill: none; stroke: #065e50; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_69">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m1375ed0569" x="862.684756" y="352.351143" style="fill: #1f77b4; stroke: #065e50"/>
+    </g>
+   </g>
+   <g id="line2d_70">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m1375ed0569" x="862.684756" y="343.472316" style="fill: #1f77b4; stroke: #065e50"/>
+    </g>
+   </g>
+   <g id="LineCollection_9">
+    <path d="M 881.081441 332.694907 
+L 881.081441 305.413493 
+" clip-path="url(#p11a8ab4dcb)" style="fill: none; stroke: #923614; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_71">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m4d1be7ef7d" x="881.081441" y="332.694907" style="fill: #1f77b4; stroke: #923614"/>
+    </g>
+   </g>
+   <g id="line2d_72">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m4d1be7ef7d" x="881.081441" y="305.413493" style="fill: #1f77b4; stroke: #923614"/>
+    </g>
+   </g>
+   <g id="LineCollection_10">
+    <path d="M 907.554719 355.060602 
+L 907.554719 346.586182 
+" clip-path="url(#p11a8ab4dcb)" style="fill: none; stroke: #065e50; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_73">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m1375ed0569" x="907.554719" y="355.060602" style="fill: #1f77b4; stroke: #065e50"/>
+    </g>
+   </g>
+   <g id="line2d_74">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m1375ed0569" x="907.554719" y="346.586182" style="fill: #1f77b4; stroke: #065e50"/>
+    </g>
+   </g>
+   <g id="LineCollection_11">
+    <path d="M 925.951404 339.580691 
+L 925.951404 313.880386 
+" clip-path="url(#p11a8ab4dcb)" style="fill: none; stroke: #923614; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_75">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m4d1be7ef7d" x="925.951404" y="339.580691" style="fill: #1f77b4; stroke: #923614"/>
+    </g>
+   </g>
+   <g id="line2d_76">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m4d1be7ef7d" x="925.951404" y="313.880386" style="fill: #1f77b4; stroke: #923614"/>
+    </g>
+   </g>
+   <g id="LineCollection_12">
+    <path d="M 952.424683 355.735909 
+L 952.424683 347.366706 
+" clip-path="url(#p11a8ab4dcb)" style="fill: none; stroke: #065e50; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_77">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m1375ed0569" x="952.424683" y="355.735909" style="fill: #1f77b4; stroke: #065e50"/>
+    </g>
+   </g>
+   <g id="line2d_78">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m1375ed0569" x="952.424683" y="347.366706" style="fill: #1f77b4; stroke: #065e50"/>
+    </g>
+   </g>
+   <g id="LineCollection_13">
+    <path d="M 970.821368 342.988904 
+L 970.821368 318.148511 
+" clip-path="url(#p11a8ab4dcb)" style="fill: none; stroke: #923614; stroke-width: 1.1"/>
+   </g>
+   <g id="line2d_79">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m4d1be7ef7d" x="970.821368" y="342.988904" style="fill: #1f77b4; stroke: #923614"/>
+    </g>
+   </g>
+   <g id="line2d_80">
+    <g clip-path="url(#p11a8ab4dcb)">
+     <use xlink:href="#m4d1be7ef7d" x="970.821368" y="318.148511" style="fill: #1f77b4; stroke: #923614"/>
+    </g>
+   </g>
+   <g id="legend_1">
+    <g id="patch_21">
+     <path d="M 804.327104 85.66016 
+L 815.127104 85.66016 
+L 815.127104 79.36016 
+L 804.327104 79.36016 
+z
+" style="fill: #0a8a76"/>
+    </g>
+    <g id="text_46">
+     <!-- $\it{P.\,hahnii}$ ZE-4 ($\it{n}$ = 2,289) -->
+     <g style="fill: #1a1a1a" transform="translate(822.327104 85.66016)">
+      <text>
+       <tspan x="0" y="-0.15625" style="font-style: italic; font-size: 9px; font-family: 'Arial'; fill: #1a1a1a">P</tspan>
+       <tspan x="6.00293" y="-0.15625" style="font-style: italic; font-size: 9px; font-family: 'Arial'; fill: #1a1a1a">.</tspan>
+       <tspan x="11.252369" y="-0.15625" style="font-style: italic; font-size: 9px; font-family: 'Arial'; fill: #1a1a1a">h</tspan>
+       <tspan x="16.25774" y="-0.15625" style="font-style: italic; font-size: 9px; font-family: 'Arial'; fill: #1a1a1a">a</tspan>
+       <tspan x="21.263111" y="-0.15625" style="font-style: italic; font-size: 9px; font-family: 'Arial'; fill: #1a1a1a">h</tspan>
+       <tspan x="26.268482" y="-0.15625" style="font-style: italic; font-size: 9px; font-family: 'Arial'; fill: #1a1a1a">n</tspan>
+       <tspan x="31.273853" y="-0.15625" style="font-style: italic; font-size: 9px; font-family: 'Arial'; fill: #1a1a1a">i</tspan>
+       <tspan x="33.273365" y="-0.15625" style="font-style: italic; font-size: 9px; font-family: 'Arial'; fill: #1a1a1a">i</tspan>
+       <tspan x="61.994037" y="-0.15625" style="font-style: italic; font-size: 9px; font-family: 'Arial'; fill: #1a1a1a">n</tspan>
+       <tspan x="35.272877" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+       <tspan x="37.396885" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">Z</tspan>
+       <tspan x="42.616916" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">E</tspan>
+       <tspan x="47.863956" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">-</tspan>
+       <tspan x="51.454975" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">4</tspan>
+       <tspan x="56.855015" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+       <tspan x="58.979023" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">(</tspan>
+       <tspan x="66.999409" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+       <tspan x="69.123417" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">=</tspan>
+       <tspan x="74.523456" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+       <tspan x="76.647465" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">2</tspan>
+       <tspan x="82.047504" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">,</tspan>
+       <tspan x="84.495518" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">2</tspan>
+       <tspan x="89.895557" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">8</tspan>
+       <tspan x="95.295597" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">9</tspan>
+       <tspan x="100.695637" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">)</tspan>
+      </text>
+     </g>
+    </g>
+    <g id="patch_22">
+     <path d="M 804.327104 99.16016 
+L 815.127104 99.16016 
+L 815.127104 92.86016 
+L 804.327104 92.86016 
+z
+" style="fill: #c85228"/>
+    </g>
+    <g id="text_47">
+     <!-- Phage LR796341.1 (empty-site, $\it{n}$ = 431) -->
+     <g style="fill: #1a1a1a" transform="translate(822.327104 99.16016)">
+      <text>
+       <tspan x="0" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">P</tspan>
+       <tspan x="5.454041" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">h</tspan>
+       <tspan x="10.566071" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">a</tspan>
+       <tspan x="15.372101" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">g</tspan>
+       <tspan x="20.12413" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">e</tspan>
+       <tspan x="25.06517" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+       <tspan x="27.189178" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">L</tspan>
+       <tspan x="31.698212" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">R</tspan>
+       <tspan x="37.458252" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">7</tspan>
+       <tspan x="42.858292" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">9</tspan>
+       <tspan x="48.258331" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">6</tspan>
+       <tspan x="53.658371" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">3</tspan>
+       <tspan x="59.058411" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">4</tspan>
+       <tspan x="64.45845" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">1</tspan>
+       <tspan x="69.85849" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">.</tspan>
+       <tspan x="72.306503" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">1</tspan>
+       <tspan x="77.706543" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+       <tspan x="79.830551" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">(</tspan>
+       <tspan x="82.845566" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">e</tspan>
+       <tspan x="87.786606" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">m</tspan>
+       <tspan x="95.643661" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">p</tspan>
+       <tspan x="100.863693" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">t</tspan>
+       <tspan x="104.02272" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">y</tspan>
+       <tspan x="108.513748" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">-</tspan>
+       <tspan x="112.104767" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">s</tspan>
+       <tspan x="116.487793" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">i</tspan>
+       <tspan x="118.737808" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">t</tspan>
+       <tspan x="121.896835" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">e</tspan>
+       <tspan x="126.837875" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">,</tspan>
+       <tspan x="129.285889" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+       <tspan x="136.415268" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+       <tspan x="138.539276" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">=</tspan>
+       <tspan x="143.939316" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+       <tspan x="146.063324" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">4</tspan>
+       <tspan x="151.463364" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">3</tspan>
+       <tspan x="156.863403" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">1</tspan>
+       <tspan x="162.263443" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">)</tspan>
+       <tspan x="131.409897" y="-0.15625" style="font-style: italic; font-size: 9px; font-family: 'Arial'; fill: #1a1a1a">n</tspan>
+      </text>
+     </g>
+    </g>
+    <g id="patch_23">
+     <path d="M 804.327104 112.66016 
+L 815.127104 112.66016 
+L 815.127104 106.36016 
+L 804.327104 106.36016 
+z
+" style="fill: #f9ece6; stroke: #c85228; stroke-width: 1.1; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_48">
+     <!-- LR796341.1 virion/late 4–5 nt SD ($\it{n}$ = 10) -->
+     <g style="fill: #1a1a1a" transform="translate(822.327104 112.66016)">
+      <text>
+       <tspan x="0" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">L</tspan>
+       <tspan x="4.509033" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">R</tspan>
+       <tspan x="10.269073" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">7</tspan>
+       <tspan x="15.669113" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">9</tspan>
+       <tspan x="21.069153" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">6</tspan>
+       <tspan x="26.469193" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">3</tspan>
+       <tspan x="31.869232" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">4</tspan>
+       <tspan x="37.269272" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">1</tspan>
+       <tspan x="42.669312" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">.</tspan>
+       <tspan x="45.117325" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">1</tspan>
+       <tspan x="50.517365" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+       <tspan x="52.641373" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">v</tspan>
+       <tspan x="57.069397" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">i</tspan>
+       <tspan x="59.319412" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">r</tspan>
+       <tspan x="62.622437" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">i</tspan>
+       <tspan x="64.872452" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">o</tspan>
+       <tspan x="69.912491" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">n</tspan>
+       <tspan x="75.024521" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">/</tspan>
+       <tspan x="78.471542" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">l</tspan>
+       <tspan x="80.919556" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">a</tspan>
+       <tspan x="85.725586" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">t</tspan>
+       <tspan x="88.884613" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">e</tspan>
+       <tspan x="93.825653" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+       <tspan x="95.949661" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">4</tspan>
+       <tspan x="101.349701" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">–</tspan>
+       <tspan x="106.641739" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">5</tspan>
+       <tspan x="112.041779" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+       <tspan x="114.165787" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">n</tspan>
+       <tspan x="119.277817" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">t</tspan>
+       <tspan x="122.436844" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+       <tspan x="124.560852" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">S</tspan>
+       <tspan x="129.789886" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">D</tspan>
+       <tspan x="135.828934" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+       <tspan x="137.952942" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">(</tspan>
+       <tspan x="145.973328" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+       <tspan x="148.097336" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">=</tspan>
+       <tspan x="153.497375" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a"> </tspan>
+       <tspan x="155.621384" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">1</tspan>
+       <tspan x="161.021423" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">0</tspan>
+       <tspan x="166.421463" y="-0.15625" style="font-size: 9px; font-family: 'IBM Plex Sans'; fill: #1a1a1a">)</tspan>
+       <tspan x="140.967957" y="-0.15625" style="font-style: italic; font-size: 9px; font-family: 'Arial'; fill: #1a1a1a">n</tspan>
+      </text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="text_49">
+   <text style="font-size: 9px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; fill: #6e757d" transform="translate(172.52 435.94016)">a: 49/49 lethal sites functionally intact (incl. covaried U1409–A1491);</text>
+   <text style="font-size: 9px; font-family: 'IBM Plex Sans', 'Helvetica Neue', 'Arial', 'DejaVu Sans'; fill: #6e757d" transform="translate(172.52 447.46016)">1/61 fixed core site (G134A↔bS16) plus remodeled h45 (1525–1527) alter a base contact.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p5851915eb4">
+   <rect x="172.52" y="36.32576" width="382.861593" height="342.144"/>
+  </clipPath>
+  <clipPath id="p11a8ab4dcb">
+   <rect x="649.776779" y="36.32576" width="343.255221" height="342.144"/>
+  </clipPath>
+ </defs>
+</svg>
