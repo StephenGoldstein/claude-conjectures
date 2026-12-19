@@ -6,7 +6,7 @@ from _paths import get_cache_dir as _get_cache_dir, resolve_file as _resolve_fil
 base = _get_cache_dir()
 bb = {"P","OP1","OP2","O5'","C5'","C4'","O4'","C3'","O3'","C2'","O2'","C1'"}
 
-with gzip.open(f"{base}/7O5H.cif.gz", "rt") as f:
+with gzip.open(_resolve_file("7O5H.cif.gz"), "rt") as f:
     lines = f.read().splitlines()
 
 # Find entity IDs for 16S and KsgA/RsmA

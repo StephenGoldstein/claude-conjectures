@@ -123,10 +123,20 @@ for pos, exp, note in key_sites:
     print(f"  pos {pos:4d} ({note:26s}): E.coli={ce} Phage={cp}  [{flag}]")
 
 # Check RNase III processing stem around 16S in CBBGJA010000009.1!
-with open(f"{base}/mags/ncbi_dataset/data/GCA_964879565.1/GCA_964879565.1_PELAGICS-MAG-mu-bin027411-TSKOH-SM-02sep20_genomic.fna") as f:
+c9_path = _resolve_file("CBBGJA010000009.1.fna")
+if not _os.path.exists(c9_path):
+    legacy = f"{base}/mags/ncbi_dataset/data/GCA_964879565.1/GCA_964879565.1_PELAGICS-MAG-mu-bin027411-TSKOH-SM-02sep20_genomic.fna"
+    if _os.path.exists(legacy):
+        c9_path = legacy
+    else:
+        raise FileNotFoundError(
+            f"CBBGJA010000009.1.fna not found at {c9_path}. "
+            "Run `python3 conjecture-68-phage-16s/scripts/fetch_cache.py` first."
+        )
+with open(c9_path) as f:
     s, on = [], False
     for l in f:
-        if l.startswith(">"): on = l[1:].split()[0] == "CBBGJA010000009.1"
+        if l.startswith(">"): on = l[1:].split()[0].startswith("CBBGJA010000009.1")
         elif on: s.append(l.strip().upper())
     c9 = "".join(s)
 

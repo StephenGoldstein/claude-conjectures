@@ -10,17 +10,16 @@ Usage:
   python3 scripts/audit_3p_trailer_cliff.py [--cache-dir DIR]
 """
 import argparse
-import compression.zstd as zstd
 import os
 import re
 import subprocess
 import sys
-import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-CONJ_DIR = os.path.dirname(HERE)
-DATA_DIR = os.path.join(CONJ_DIR, "data")
-DEFAULT_CACHE = os.environ.get("C68_CACHE", os.path.join(CONJ_DIR, "cache"))
+sys.path.insert(0, HERE)
+from _paths import DATA_DIR, get_cache_dir, open_zstd_text
+
+DEFAULT_CACHE = get_cache_dir()
 
 # Verified P. hahnii ZE-4 (OZ248351.1) 16S 3' end + RNase III trailer:
 #   h45(1506..1530) + anti-SD(ATCACCTCCTTT, end at idx 42 -> off=0) + 3' trailer(+1..+45)
@@ -138,7 +137,7 @@ def scan_unitig_stream(acc: str, local_path: str | None, targets: list[tuple[int
         flush()
 
     if local_path and os.path.exists(local_path):
-        with zstd.open(local_path, "rt") as fh:
+        with open_zstd_text(local_path) as fh:
             process_lines(fh)
     else:
         url = f"https://logan-pub.s3.amazonaws.com/u/{acc}/{acc}.unitigs.fa.zst"

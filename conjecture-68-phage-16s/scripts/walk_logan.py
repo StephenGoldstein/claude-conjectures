@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Scan a Logan .contigs.fa.zst for seed contigs (by ID or k-mer/16S match) and BFS-walk graph links."""
-import compression.zstd as zstd
-import re, sys, collections
+import os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _paths import open_zstd_text
 
 def load_target_nodes(zst_path, target_ids):
     """Stream zst once and extract specified node IDs (integer suffixes after '_')."""
     found = {}
     need = set(target_ids)
-    with zstd.open(zst_path, "rt") as f:
+    with open_zstd_text(zst_path) as f:
         keep = False
         cur_id = None
         cur_hdr = None

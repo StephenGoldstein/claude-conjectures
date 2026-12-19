@@ -10,7 +10,7 @@ from align_clade import align_to_ecoli
 def rc(s): return s.translate(str.maketrans("ACGTN","TGCAN"))[::-1]
 ecoli = "".join(l.strip().upper() for l in open(_resolve_file("ecoli_16S_rrsA.fna")) if not l.startswith(">"))
 ph16 = "".join(l.strip().upper() for l in open(_resolve_file("phage_16S_CBBGJA.fna")) if not l.startswith(">"))
-oz16 = rc("".join(l.strip().upper() for l in open(f"{base}/OZ248351.fna") if not l.startswith(">")))[1500765:1502305]
+oz16 = rc("".join(l.strip().upper() for l in open(_resolve_file("OZ248351.fna")) if not l.startswith(">")))[1500765:1502305]
 clones = {}
 h, buf = None, []
 for l in open(_resolve_file("genbank_clones_16S.fna")):

@@ -12,7 +12,7 @@ base = _get_cache_dir()
 ecoli = read_multi(_resolve_file("ecoli_16S_rrsA.fna"))[0][1]
 ph = read_multi(_resolve_file("phage_16S_CBBGJA.fna"))[0][1]
 clones = read_multi(_resolve_file("genbank_clones_16S.fna"))
-oz16 = rc(read_multi(f"{base}/OZ248351.fna")[0][1])[1500765:1502305]
+oz16 = rc(read_multi(_resolve_file("OZ248351.fna"))[0][1])[1500765:1502305]
 
 maps = {"CBBGJA": align_to_ecoli(ecoli, ph), "Polynuc": align_to_ecoli(ecoli, oz16)}
 for n, s in clones:

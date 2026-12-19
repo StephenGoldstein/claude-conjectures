@@ -10,7 +10,7 @@ backbone_atoms = {"P","OP1","OP2","O5'","C5'","C4'","O4'","C3'","O3'","C2'","O2'
 atoms = collections.defaultdict(lambda: collections.defaultdict(list))
 chain_desc = {}
 ent_desc = {}
-with gzip.open(f"{base}/7K00.cif.gz", "rt") as f:
+with gzip.open(_resolve_file("7K00.cif.gz"), "rt") as f:
     lines = f.read().splitlines()
 
 # quick entity desc map

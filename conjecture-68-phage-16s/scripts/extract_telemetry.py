@@ -159,7 +159,8 @@ def print_phase_breakdown(turn_stats):
 def print_workspace_inventory():
     c_loc = py_loc = md_loc = 0
     c_n = py_n = md_n = data_n = data_bytes = fig_n = 0
-    for root, _, files in os.walk(PROJECT_DIR):
+    for root, dirs, files in os.walk(PROJECT_DIR):
+        dirs[:] = [d for d in dirs if d not in ("cache", "__pycache__") and not d.startswith(".")]
         rel_root = os.path.relpath(root, PROJECT_DIR)
         for fn in sorted(files):
             if fn.startswith("."):
@@ -189,6 +190,10 @@ def print_workspace_inventory():
 
 def main():
     tpath = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_TRANSCRIPT
+    if not tpath:
+        print("Usage: python3 scripts/extract_telemetry.py <transcript_full.jsonl>", file=sys.stderr)
+        print("  (or set C68_TRANSCRIPT=/path/to/transcript_full.jsonl)", file=sys.stderr)
+        sys.exit(2)
     rows = [json.loads(line) for line in open(tpath) if line.strip()]
     user_indices = [i for i, r in enumerate(rows) if r["type"] == "USER_INPUT"]
     print(f"Transcript: {tpath} ({len(rows)} rows, {len(user_indices)} user turns)\n")

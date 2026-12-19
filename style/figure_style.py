@@ -61,12 +61,13 @@ def apply_style(font_dirs=None):
                     font_manager.fontManager.addfont(os.path.join(d, fn))
                     loaded = True
 
-    plt.rcParams.update({
-        "font.family": ["IBM Plex Sans", "Helvetica Neue", "Arial", "DejaVu Sans"],
-        "mathtext.fontset": "custom",
-        "mathtext.rm": "IBM Plex Sans",
-        "mathtext.bf": "IBM Plex Sans:bold",
-        "mathtext.it": "Arial:italic",
+    installed = {f.name for f in font_manager.fontManager.ttflist}
+    has_ibm = "IBM Plex Sans" in installed
+    preferred = ["IBM Plex Sans", "Helvetica Neue", "Arial", "DejaVu Sans"]
+    available = [f for f in preferred if f in installed] or ["DejaVu Sans"]
+
+    rc = {
+        "font.family": available,
         "font.size": 9.5,
         "figure.facecolor": PALETTE["paper"],
         "axes.facecolor": PALETTE["paper"],
@@ -97,7 +98,18 @@ def apply_style(font_dirs=None):
         "pdf.fonttype": 42,
         "axes.spines.top": False,
         "axes.spines.right": False,
-    })
+    }
+    if has_ibm:
+        rc.update({
+            "mathtext.fontset": "custom",
+            "mathtext.rm": "IBM Plex Sans",
+            "mathtext.bf": "IBM Plex Sans:bold",
+            "mathtext.it": "Arial:italic" if "Arial" in installed else "IBM Plex Sans:italic",
+        })
+    else:
+        # Built-in DejaVu Sans mathtext guarantees complete Unicode/arrow glyph coverage on all platforms.
+        rc["mathtext.fontset"] = "dejavusans"
+    plt.rcParams.update(rc)
     return loaded
 
 

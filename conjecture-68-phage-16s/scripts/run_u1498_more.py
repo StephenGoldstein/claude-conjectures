@@ -3,13 +3,13 @@ import concurrent.futures, subprocess, time, re
 
 import os as _os, sys as _sys
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
-from _paths import get_cache_dir as _get_cache_dir
-S = _get_cache_dir()
+from _paths import resolve_binary as _resolve_binary
+U1498_BIN = _resolve_binary("u1498_scan")
 runs = ["SRR12063542", "SRR12063566", "SRR12063567", "SRR12063576", "SRR12063599", "SRR12063619"]
 
 def scan(acc):
     t0 = time.time()
-    cmd = f"curl -sL --retry 2 https://logan-pub.s3.amazonaws.com/u/{acc}/{acc}.unitigs.fa.zst | zstd -dc | '{S}/u1498_scan' '{acc}'"
+    cmd = f"curl -sL --retry 2 https://logan-pub.s3.amazonaws.com/u/{acc}/{acc}.unitigs.fa.zst | zstd -dc | '{U1498_BIN}' '{acc}'"
     try:
         p = subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=180)
         return acc, [l for l in p.stdout.splitlines() if l], time.time() - t0, None

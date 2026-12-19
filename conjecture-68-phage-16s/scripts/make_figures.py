@@ -1,8 +1,16 @@
 #!/usr/bin/env python3
+# /// script
+# requires-python = ">=3.10"
+# dependencies = [
+#     "matplotlib",
+#     "numpy",
+# ]
+# ///
 """Generate Nature-quality publication figures (strict >= 9 pt font) for Conjecture #68.
 
 Run via:
-  uv run --with matplotlib --with numpy python3 conjecture-68-phage-16s/scripts/make_figures.py
+  uv run conjecture-68-phage-16s/scripts/make_figures.py
+  # or: uv run --with matplotlib --with numpy python3 conjecture-68-phage-16s/scripts/make_figures.py
 
 Prerequisites for Figure 1c (3D cryo-EM inset):
   C68_CACHE=<cache_dir> uv run conjecture-68-phage-16s/scripts/render_7k00_h45_bs21.py
@@ -372,7 +380,7 @@ def make_fig2():
     # Verified primary sequences (row 5 Operon_Cons10 ends in ATCACCTCCTTT + CTAGAGAAT directly from PRJNA780327_true_operons.fna)
     seqs = [
         ("Pond DNA phage",      "SRR33770517_860146 (ka:f = 7.4)",
-         "GGGTAAAGTCGTAACAAGGTAGGGGTACCGGAAGGTGCCCCTGGATCACCTCCTTTCTAGAGAAT", "phage_dna", r"→ phage $\it{dnaK}$"),
+         "GGGTAAAGTCGTAACAAGGTAGGGGTACCGGAAGGTGCCCCTGGATCACCTCCTTTCTAGAGAAT", "phage_dna", r"$\rightarrow$ phage $\it{dnaK}$"),
         ("Pond RNA phage 1",    "SRR12063583_55071 (ka:f = 3.7)",
          "GGGTAAAGTCGTAACAAGGTAGGGGTACCGGAAGGTGCCCCTGGATCACCTCCTTTCTAGAAGAT", "phage_rna", "+24 nt uncut trailer"),
         ("Pond RNA phage 2",    "SRR12063611_535088 (ka:f = 4.4)",

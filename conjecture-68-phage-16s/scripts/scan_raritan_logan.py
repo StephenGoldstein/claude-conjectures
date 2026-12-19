@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Scan all 135 Raritan River rRNA operon amplicon runs (PRJNA780327) on Logan
 for phage h45 (TAGGGGTACCGGAAGGT) vs cellular operon h45 (TAGCCGTAGCGGAAGCT) + clade 16S."""
-import compression.zstd as zstd
-import concurrent.futures, urllib.request, io, time
+import concurrent.futures, os, sys, time, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from _paths import open_zstd_text
 
 def rc(s): return s.translate(str.maketrans("ACGTNacgtn", "TGCANtgcan"))[::-1]
 
@@ -30,7 +31,7 @@ def scan(acc):
     hits = []
     try:
         data = urllib.request.urlopen(url, timeout=20).read()
-        with zstd.open(io.BytesIO(data), "rt") as f:
+        with open_zstd_text(data) as f:
             hdr = ""; chunks = []
             def proc(h, s):
                 found = [f"{nm}({'-' if is_rc else '+'})" for nm, p, is_rc in ALLP if p in s]

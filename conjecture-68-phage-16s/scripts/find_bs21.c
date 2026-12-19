@@ -26,7 +26,6 @@ static int best_match(const char *aa, int n, int *best_pos, int *which) {
     // Slide REF1[10..55] (45 aa) and REF2[10..55] across aa
     int best = 0;
     const char *refs[2] = {REF1, REF2};
-    int rlens[2] = {74, 71};
     for (int r = 0; r < 2; r++) {
         // quick anchor: require at least 1 of these conserved 2-mers or singletons in window?
         // Actually fast exact-match score over the 45-aa core [12..57]

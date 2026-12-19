@@ -83,7 +83,7 @@ PHAGE_CBBGJA  : TATTTTAACCGCAAGGAGGAAGTTCACCACAGTGGTAGCGATGACTGGGGTAAAGTCGTAACAA
 - [`METHODS.md`](METHODS.md) — Publication-grade Online Methods: full accession tables, C/Python algorithms, exact probes/coordinates, independent QC corrections, statistical/mixture equations, code/data manifest, and full session + QC telemetry (`482` total inference calls across main session + 2 fresh-context QC agents, `797` tool calls, `3.83M` uncached input / `114.85M` cache-read tokens [`96.8%` hit]).
 - [`figures/`](figures/) — Publication-grade 300-DPI PNG and editable SVG versions of Figures 1–3 (`≥ 9 pt` minimum font verified programmatically) plus PyMOL 3D cryo-EM render & session (`7k00_h45_bs21.pse`).
 - [`data/`](data/) — Archived conjecture snapshot, 16S references, 14-locus 12-mer table (`ultra_loci.txt`), Raritan cellular operons, Texas/Elbe phage loci, German pond tie-breaker unitigs, and empirical 3′-trailer cliff (`trailer_maturation_cliff.tsv`).
-- [`scripts/`](scripts/) — `5` C scanners (`453` LOC) and `21` portable Python scripts (`_paths.py`, analysis, 3′-trailer control, PyMOL renderer, figure generator, telemetry).
+- [`scripts/`](scripts/) — `5` C scanners (`453` LOC) and `22` portable Python scripts (`_paths.py`, `fetch_cache.py`, analysis, 3′-trailer control, PyMOL renderer, figure generator, telemetry).
 - [`results/`](results/) — Completed `env_nt` `blastn` table (`blast_env_nt_JB0R5V6R016.tsv`, `112` hits).
 - [`check_ncbi_jobs.py`](check_ncbi_jobs.py) — Status auditor for the NCBI QBlast RIDs (surfaces server errors explicitly).
 

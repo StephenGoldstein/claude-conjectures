@@ -13,7 +13,7 @@ We archived the primary text, input accessions, analytical parameters, and stati
 1. **Genomic and transcriptional claim:** Uncultured freshwater T4-like huge phages encode and actively transcribe a full-length, structurally intact, divergent 16S rRNA gene in the absence of 23S and 5S rRNA genes.
 2. **Functional hybrid-ribosome claim:** Phage-encoded 16S rRNA undergoes 3′ maturation and assembles with 20 host small-subunit (SSU) ribosomal proteins into translation-competent hybrid 30S subunits during lytic infection, as inferred from reverse-transcriptase (RT) misincorporation signatures of RsmE-catalyzed *N*³-methylation at 16S position `U1498` (`m³U1498`) in freshwater metatranscriptomes.
 
-All local computations were executed on macOS (`macOS 27.2.1`, Apple Silicon `arm64`) using `Python 3.14.10` (standard library only, including PEP 784 `compression.zstd`, with zero external Python bioinformatics dependencies), `Apple clang 21.0.0` (`clang-2100.1.1.101`, compiled with `-O3` and `-lz`), `zstd 1.5.7`, and `curl 8.7.1` (`libcurl`, `zlib 1.2.12`).
+All local computations were executed on macOS (`macOS 27.2.1`, Apple Silicon `arm64`) using `Python 3.14.10` (standard library only, with automatic `compression.zstd` → `zstandard` → `zstd` CLI fallback for Python `3.10+` compatibility and zero external Python bioinformatics dependencies), `Apple clang 21.0.0` (`clang-2100.1.1.101`, compiled with `-O3` and `-lz`), `zstd 1.5.7`, and `curl 8.7.1` (`libcurl`, `zlib 1.2.12`).
 
 ---
 
@@ -275,18 +275,19 @@ Following initial drafting of `METHODS.md` (Turns 1–20), two fresh-context adv
 
 ## Code, data manifest, and reproducibility
 
-All `5` compiled C programs (`453` LOC), `22` portable Python scripts (`21` in `scripts/` plus root `check_ncbi_jobs.py`; `3,097` LOC total, zero hardcoded personal paths), `10` archived data files (`data/`), and `1` completed BLAST result table (`results/blast_env_nt_JB0R5V6R016.tsv`) are stored under `conjecture-68-phage-16s/` (with shared plotting style in `../style/figure_style.py`). All scripts read archived inputs from `data/` automatically and resolve large external caches (`7K00.cif.gz`, `7O5H.cif.gz`, `OZ248351.fna`, `LR796341.fna`, `SRR12063611.unitigs.fa.zst`) via `scripts/_paths.py` (`C68_CACHE` environment variable).
+All `5` compiled C programs (`453` LOC), `23` portable Python scripts (`22` in `scripts/` plus root `check_ncbi_jobs.py`; `3,277` LOC total, zero hardcoded personal paths), `10` archived data files (`data/`), and `1` completed BLAST result table (`results/blast_env_nt_JB0R5V6R016.tsv`) are stored under `conjecture-68-phage-16s/` (with shared plotting style in `../style/figure_style.py`). All scripts read archived inputs from `data/` automatically and resolve external reference caches (`7K00.cif.gz`, `7O5H.cif.gz`, `OZ248351.fna`, `LR796341.fna`, `CBBGJA010000009.1.fna`, fetched in ~3 s via `scripts/fetch_cache.py`) via `scripts/_paths.py` (`C68_CACHE` environment variable).
 
 | File | Type (LOC) | Role |
 |---|---:|---|
 | `scripts/kscan_gz.c` | C (113) | Native-`zlib` (`gzdopen`, 1 MB buffer) 12-mer FASTQ scanner for multi-member ENA `.fastq.gz` streams |
 | `scripts/fscan_fa.c` | C (87) | 24-bit direct-LUT 14-locus 12-mer FASTA scanner for streamed Logan `c/` contigs |
-| `scripts/find_bs21.c` | C (109) | 6-frame translator & 45-aa sliding-window `bS21` finder against phage `LR796341.1` and *E. coli* `7K00` |
+| `scripts/find_bs21.c` | C (108) | 6-frame translator & 45-aa sliding-window `bS21` finder against phage `LR796341.1` and *E. coli* `7K00` |
 | `scripts/u1498_scan.c` | C (80) | 19-probe bidirectional Logan `u/` unitig scanner for `U1498`, `h45`, and clade upstream tracts |
-| `scripts/c611_census.c` | C (64) | Exhaustive 3-pass `U1498` × `h45` census on `SRR12063611` Logan `u/` unitigs |
-| `scripts/_paths.py` | Py (24) | Portable path resolver (`data/` first, then `C68_CACHE` / `cache/`) |
-| `scripts/audit_16s.py` | Py (158) | MAG chimera breakpoint, GC profile, and flanking ORF audit (`CBBGJA`, `CBBVLC`, `OZ248351.1`) |
-| `scripts/align_clade.py` | Py (149) | Banded semi-global NW aligner (`band = 90`, `+2/-1/-2`) into 1-based *E. coli* `rrsA` frame |
+| `scripts/c611_census.c` | C (65) | Exhaustive 3-pass `U1498` × `h45` census on `SRR12063611` Logan `u/` unitigs |
+| `scripts/_paths.py` | Py (111) | Portable path, compiled-binary, and Python 3.10–3.14+ `.zst` stream resolver (`data/` first, then `C68_CACHE` / `cache/`) |
+| `scripts/fetch_cache.py` | Py (61) | Idempotent downloader for public RCSB/NCBI reference files (`7K00`, `7O5H`, `OZ248351`, `LR796341`, `CBBGJA010000009.1`; ~6.8 MB) |
+| `scripts/audit_16s.py` | Py (168) | MAG chimera breakpoint, GC profile, and flanking ORF audit (`CBBGJA`, `CBBVLC`, `OZ248351.1`) |
+| `scripts/align_clade.py` | Py (154) | Banded semi-global NW aligner (`band = 90`, `+2/-1/-2`) into 1-based *E. coli* `rrsA` frame |
 | `scripts/check_lethal_16s.py` | Py (60) | Audit of 49 classic dominant-lethal / universal bacterial 16S positions |
 | `scripts/audit_bs21_rbs.py` | Py (138) | `7K00` base/backbone contact check and genome-wide Shine–Dalgarno RBS audit (`LR796341.1` vs. `OZ248351.1`) |
 | `scripts/audit_its_and_virion_rbs.py` | Py (72) | Operon ITS length (`252–263 bp`), tRNA-Ile check, and virion/structural module RBS listing |
@@ -294,22 +295,27 @@ All `5` compiled C programs (`453` LOC), `22` portable Python scripts (`21` in `
 | `scripts/map_ksga_7o5h.py` | Py (84) | `7O5H` 30S–KsgA heavy-atom contact mapper (`<= 4.5 Å`, backbone vs. nucleobase) |
 | `scripts/check_base_contacts_clean.py` | Py (96) | Initial nucleobase-contact prototype (preserved for audit trail; superseded by `stress_test_h45_part2.py`) |
 | `scripts/stress_test_h45_part2.py` | Py (201) | Corrected `7K00` disjoint Fisher audit, `HETATM` sensitivity check, bridges, and cellular `bS21` controls |
-| `scripts/pull_operons_zlib.py` | Py (61) | Parallel 3-stream ENA `.fastq.gz` dispatcher piping into `kscan_gz` for `PRJNA780327` |
+| `scripts/pull_operons_zlib.py` | Py (64) | Parallel 3-stream ENA `.fastq.gz` dispatcher piping into `kscan_gz` for `PRJNA780327` |
 | `scripts/stream_resume.py` | Py (53) | Resumable ENA FASTQ streaming helper |
 | `scripts/polish_operon_consensus.py` | Py (86) | 11-mer operon specificity scoring (`ph11 - oz11 >= 50`) and majority-vote 16S consensus polishing |
-| `scripts/walk_logan.py` | Py (63) | Depth-limited BFS traversal of Logan `L:` de Bruijn graph links for 5′/3′ flanking recovery |
-| `scripts/scan_raritan_logan.py` | Py (74) | Complete 135-run `PRJNA780327` Logan `c/` screen for `TAGGG` vs. generic `TAGCC` `h45` alleles |
+| `scripts/walk_logan.py` | Py (64) | Depth-limited BFS traversal of Logan `L:` de Bruijn graph links for 5′/3′ flanking recovery |
+| `scripts/scan_raritan_logan.py` | Py (75) | Complete 135-run `PRJNA780327` Logan `c/` screen for `TAGGG` vs. generic `TAGCC` `h45` alleles |
 | `scripts/run_u1498_more.py` | Py (36) | Batch `max_workers = 3` Logan `u/` unitig dispatcher piping into `u1498_scan` |
-| `scripts/audit_3p_trailer_cliff.py` | Py (196) | Empirical 3′-trailer maturation cliff control (`P. hahnii` vs. phage `+24 nt` & spacer check) |
+| `scripts/audit_3p_trailer_cliff.py` | Py (195) | Empirical 3′-trailer maturation cliff control (`P. hahnii` vs. phage `+24 nt` & spacer check) |
 | `scripts/quant_stress_test.py` | Py (81) | Exact hypergeometric Fisher tests, leave-k-out sensitivity, and two-source mixture/stoichiometry models |
 | `scripts/render_7k00_h45_bs21.py` | Py (195) | Headless PyMOL OSMesa ray-tracer for `PDB: 7K00` `h45`–`bS21` 3D cryo-EM inset + `.pse` session |
-| `scripts/make_figures.py` | Py (719) | Generates verified `>= 9 pt` *Nature*-style Figures 1–3 (`PNG` 300 DPI + `SVG`) using `../style/figure_style.py` |
-| `scripts/extract_telemetry.py` | Py (203) | Reproducible extraction of session time, token/cache counts, tool calls, and LOC inventory |
+| `scripts/make_figures.py` | Py (727) | Generates verified `>= 9 pt` *Nature*-style Figures 1–3 (`PNG` 300 DPI + `SVG`) using `../style/figure_style.py` |
+| `scripts/extract_telemetry.py` | Py (208) | Reproducible extraction of session time, token/cache counts, tool calls, and LOC inventory |
 | `check_ncbi_jobs.py` | Py (145) | Status & error auditor for all 8 NCBI QBlast RIDs (archives `results/blast_env_nt_JB0R5V6R016.tsv`) |
 
 ```bash
-# 1. Re-run exact Fisher tests and two-source cellular+phage mixture calculations
+# 0. Populate local public reference cache (~6.8 MB from RCSB PDB + NCBI GenBank)
+python3 conjecture-68-phage-16s/scripts/fetch_cache.py
+
+# 1. Re-run exact Fisher tests, 3D contact audit, and RBS / alignment analyses
 python3 conjecture-68-phage-16s/scripts/quant_stress_test.py
+python3 conjecture-68-phage-16s/scripts/stress_test_h45_part2.py
+python3 conjecture-68-phage-16s/scripts/audit_bs21_rbs.py
 
 # 2. Re-run 3'-trailer maturation cliff control (streams Logan S3 if cache absent)
 python3 conjecture-68-phage-16s/scripts/audit_3p_trailer_cliff.py
@@ -321,9 +327,9 @@ clang -O3 conjecture-68-phage-16s/scripts/find_bs21.c -o find_bs21
 clang -O3 conjecture-68-phage-16s/scripts/u1498_scan.c -o u1498_scan
 clang -O3 conjecture-68-phage-16s/scripts/c611_census.c -o c611_census
 
-# 4. Render 3D 7K00 cryo-EM inset (requires 7K00.cif.gz in C68_CACHE) and Figures 1–3 (>= 9 pt verified)
-C68_CACHE=/path/to/cache uv run conjecture-68-phage-16s/scripts/render_7k00_h45_bs21.py
-uv run --with matplotlib --with numpy python3 conjecture-68-phage-16s/scripts/make_figures.py
+# 4. Render 3D 7K00 cryo-EM inset and Figures 1–3 (>= 9 pt verified; PEP 723 uv scripts)
+uv run conjecture-68-phage-16s/scripts/render_7k00_h45_bs21.py
+uv run conjecture-68-phage-16s/scripts/make_figures.py
 
 # 5. Recompute session telemetry (pass local JSONL transcript path)
 python3 conjecture-68-phage-16s/scripts/extract_telemetry.py /path/to/transcript_full.jsonl

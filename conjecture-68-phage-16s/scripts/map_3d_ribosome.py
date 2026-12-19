@@ -11,7 +11,7 @@ chain_to_entity = {}
 atoms_by_chain_res = collections.defaultdict(lambda: collections.defaultdict(list))
 
 # Parse mmCIF tables cleanly
-with gzip.open(f"{base}/7K00.cif.gz", "rt") as f:
+with gzip.open(_resolve_file("7K00.cif.gz"), "rt") as f:
     lines = f.read().splitlines()
 
 # 1. Parse _entity.id and _entity.pdbx_description

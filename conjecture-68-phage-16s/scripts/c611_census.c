@@ -12,7 +12,8 @@ static void check_one(const char *hdr, const char *s, char st) {
     // Check 1: AAAGTCG followed by 0 or 1 base + AACAAGGTAGG (phage G1509!)
     const char *p = strstr(s, "AAAGTCG");
     while (p) {
-        if (strncmp(p + 8, "AACAAGGTAGG", 11) == 0 || strncmp(p + 7, "AACAAGGTAGG", 11) == 0) {
+        if ((p[7] != '\0' && strncmp(p + 8, "AACAAGGTAGG", 11) == 0) ||
+            strncmp(p + 7, "AACAAGGTAGG", 11) == 0) {
             char u = (strncmp(p + 7, "AACAAGGTAGG", 11) == 0) ? '-' : p[7];
             printf("PH_G1509\tU=%c\t%c\t%s\t%s\n", u, st, hdr, s);
             return;
