@@ -1,0 +1,73 @@
+{
+  "7EO0_cattle_fab": {
+    "cys47_res": "H:CYS47",
+    "cdr3_partner_res": "H:CYS106",
+    "cys47_cdr3_SG_SG_A": 2.04,
+    "met44_vs_vl": {
+      "closest_core_vl_A": 3.79,
+      "closest_core_vl_res": "L:PHE102",
+      "atoms": [
+        "CE",
+        "O"
+      ],
+      "to_L_Phe102_A": 3.79,
+      "to_L_Phe102_atoms": [
+        "CE",
+        "O"
+      ]
+    },
+    "leu45_vs_vl": {
+      "closest_core_vl_A": 2.91,
+      "closest_core_vl_res": "L:PHE102",
+      "atoms": [
+        "CB",
+        "CD2"
+      ],
+      "to_L_Phe102_A": 2.91,
+      "to_L_Phe102_atoms": [
+        "CB",
+        "CD2"
+      ]
+    },
+    "cys47_vs_vl": {
+      "closest_core_vl_A": 4.19,
+      "closest_core_vl_res": "L:PHE102",
+      "atoms": [
+        "N",
+        "CE1"
+      ],
+      "to_L_Phe102_A": 4.19,
+      "to_L_Phe102_atoms": [
+        "N",
+        "CE1"
+      ]
+    },
+    "vh_vl_residue_contacts_4.5A": 63
+  },
+  "1HZH_igg1_fc": {
+    "EU_232_res": "PRO245 / PRO245",
+    "EU_232_CA_CA_A": 9.9,
+    "EU_234_CA_CA_A": 7.37,
+    "EU_329_res": "PRO348",
+    "EU_329_CA_CA_A": 23.89,
+    "EU_409_res": "LYS440",
+    "EU_K409_to_partner_D399_min_A": 2.6,
+    "EU_K409_K_to_H_D399_min_A": 3.01,
+    "EU_Y407_CA_CA_A": 7.09,
+    "EU_H435_CA_CA_A": 47.84
+  },
+  "5DK3_igg4_fc": {
+    "EU_409_res": "ARG409",
+    "EU_R409_to_partner_D399_min_A": 2.73,
+    "EU_R409_G_to_B_D399_min_A": 2.99,
+    "EU_329_res": "PRO329"
+  },
+  "1MEL_camelid_vhh": {
+    "fr2_motif": "WFRQAPGKEREGVA",
+    "cdr3_len": 26,
+    "g47_to_cdr3_min_A": 3.74,
+    "g47_cdr3_partner": "A:LEU113",
+    "f37_to_cdr3_min_A": 3.5,
+    "f37_cdr3_partner": "A:ALA97"
+  }
+}
