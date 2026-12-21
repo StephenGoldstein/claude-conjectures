@@ -9,7 +9,7 @@
 
 ## Executive Verdict
 
-**Core conjecture strongly confirmed (~85–90% confidence), with four mechanistic discoveries that resolve Anthropic's open puzzles and reframe how these antibodies work.** Independent re-analysis of the gap-free diploid common hippo `IGH` locus (`GCF_030028045.1`, `0` gaps), 5 hippo WGS runs, `60.47M` raw paired-end RNA-seq reads (`SRR2183469`), and 4 antibody crystal structures confirms that common hippos independently evolved an actively expressed, germinal-center-selected heavy-chain-only IgG (`G3 / H1`) alongside conventional 4-chain IgGs (`~65–75%` of spleen IgG RNA).
+**Core conjecture strongly supported, with four mechanistic discoveries that resolve Anthropic's open puzzles and reframe how these antibodies work.** Independent re-analysis of the gap-free diploid common hippo `IGH` locus (`GCF_030028045.1`, `0` gaps), 5 hippo WGS runs, `60.47M` raw paired-end RNA-seq reads (`SRR2183469`), and 4 antibody crystal structures confirms that common hippos independently evolved an actively expressed, germinal-center-selected heavy-chain-only IgG (`G3 / H1`) alongside conventional 4-chain IgGs (`~65–75%` of spleen IgG RNA).
 
 ### What Anthropic Found vs. What This Audit Resolves & Adds
 
@@ -68,7 +68,7 @@
 
 ---
 
-## Remaining Open Caveats (~10–15% Uncertainty)
+## Remaining Open Caveats
 
 1. **Single-animal bulk RNA-seq (`SRR2183469`):** All expression, neo-hinge, `CDR3`, and `FR2` repertoire metrics derive from one adult female common hippo tissue pool (`SRR2183469`; the three other public hippo RNA-seq runs — `SRR5642359`, `SRR5642367`, `SRR8270566` — are cell cultures or skin lacking B-cell transcripts). Replicating in spleen/PBMC RNA-seq from a second common hippo (and a pygmy hippo to test `G1/H2` directly) would eliminate single-individual sampling risk.
 2. **No direct serum proteomics or biochemical light-chain assay:** Purely computational evidence proves heavy-chain-only *transcript* maturation, somatic `FR2` hydropathization, `CDR3` lengthening, and `J→CH2` neo-hinge protein-level selection, but cannot directly measure circulating serum `H1` dimer mass, `Cys232–Cys232` disulfide occupancy, or absence of non-covalently bound light chains in native hippo serum (especially for the `~26%` of `H1` clones retaining `Gly44`).

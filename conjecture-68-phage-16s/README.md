@@ -9,7 +9,7 @@
 ## Executive Verdict
 
 - **Genomic capture & active transcription hold up.** Uncultured freshwater T4-like huge phages (`Maltschvirus`-related, ~330–370 kb) across Europe and Texas genuinely carry a full-length, structurally intact 16S rRNA gene (no 23S/5S) with tandem bacterial `P1/P2` σ⁷⁰ promoters and a `29/30-bp` RNase III processing stem between `bS21` and `dnaK`/`ibpA` — and actively transcribe and cleave it at the RNase III stem base (`+24 nt`) in German kettle-hole ponds (`SRR12063583`, `SRR12063611`, `SRR12063542`).
-- **Functional hybrid-ribosome claim downgraded to ~10–15%.** The main evidence for 30S ribosome assembly was reverse-transcriptase misincorporation at `U1498` (`m³U1498`, deposited by RsmE only on assembled 30S subunits). Separating German pond RNA molecules on the phage's own helix-45 (`h45`) mutation 11 bp downstream (`TAGGG` vs. cellular `TAGCC`) and calibrating 3′-trailer maturation against co-occurring *Polynucleobacter* overturns that inference:
+- **Functional hybrid-ribosome claim unsupported / largely refuted.** The main evidence for 30S ribosome assembly was reverse-transcriptase misincorporation at `U1498` (`m³U1498`, deposited by RsmE only on assembled 30S subunits). Separating German pond RNA molecules on the phage's own helix-45 (`h45`) mutation 11 bp downstream (`TAGGG` vs. cellular `TAGCC`) and calibrating 3′-trailer maturation against co-occurring *Polynucleobacter* overturns that inference:
   - **Phage `TAGGG` RNAs** in three German ponds show **`0%` `U1498` methylation (`T` only)**, and both 3′-spanning phage `TAGGG` transcripts (`SRR12063583_55071`, `SRR12063611_535088`) arrest with an **uncut `+24 nt` 3′ RNase III trailer** (`84.6%` [`3.3/3.9 ka:f`] in pond 583; `100%` of the `+24 nt`-spanning unitig [`4.4/4.4`, or `74.6%` of all pond 611 phage `TAGGG` unitigs] with `0` intergenic spacer reads, versus **`0.0` [`< 0.02%`]** at `+15..+24 nt` in co-occurring *P. hahnii* — a `>2,000×` maturation stall).
   - **All `U1498` methylation (`G`/`A` misreads)** in the exact same ponds maps to co-occurring cellular sister lineages carrying bacterial `h45` (`TAGCC`, `C1509`), including `SRR12063567_598049` (`116 bp`, `102/104 bp = 98.1%` identical to German pond phage DNA upstream of `U1498`, carrying `U1498A` linked directly to `C1509`) and clade-pure `SRR12063611` sister lineages (`15.5–43.6%` `U1498` mismatch).
   - **Phage `bS21` shows zero co-mutation** with the remodeled phage `h45` stem (`Y38–K40–P41–T42–R45–K46` `100%` conserved), despite `G1525C/G1526C` deleting the direct purine H-bonds to `bS21 Lys40` (`2.51–3.40 Å`).
@@ -71,7 +71,7 @@ PHAGE_CBBGJA  : TATTTTAACCGCAAGGAGGAAGTTCACCACAGTGGTAGCGATGACTGGGGTAAAGTCGTAACAA
 
 ---
 
-## Remaining Open Caveats (~10–15% Uncertainty)
+## Remaining Open Caveats
 
 1. **Singleton filtering in Logan unitigs:** Logan `u/` discards `abundance = 1` k-mers, so rare single-read `U1498`-misread phage `TAGGG` RNAs remain theoretically possible (though internal positive controls recover `U1498` mismatches down to `ka:f = 1.5–1.8`, and standard QBlast SRA endpoints proved unsupported for server-side raw-read queries).
 2. **Closed genome of the exact `98%`-identical donor cell not yet recovered:** Our physical `16S–ITS–23S` cellular operons (`PRJNA780327`) are `~90–91%` identical sister lineages rather than the exact `98.1%`-identical pond bacterium (`SRR12063567_598049`). Physically linking a `98%`-identical `TAGCC` 16S to a bacterial 23S gene on long reads would close the final loophole.

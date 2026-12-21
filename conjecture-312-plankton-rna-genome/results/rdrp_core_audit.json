@@ -1,0 +1,2053 @@
+{
+  "audit": "Conjecture #312 Pillar 4 \u2014 Split RdRp Halves, Core Protein Families, 3D Palm Geometry & Helper-Virus Census",
+  "verdict": "PILLAR 4 IS THE WEAKEST PILLAR \u2014 UNCONFIRMED AS AN AUTHENTIC SPLIPALMIVIRUS RdRp, WITH TWO MAJOR ALTERNATIVES EXPOSED: (1) 0/827 canonical flagship segments and 0/1,946 9-ocean segments hit ANY of 20 RdRp HMMs (13 Pfam viral RdRps, published fungal Splipalmivirus RNA1/RNA2 HMMs, full Narnaviridae/Mitoviridae, or trimmed F+A / B+C Lenarviricota palm HMMs, even at E<=10), and even whole-library >=120 nt scans of Tara Stn 81 (ERR1740120/121) and ERR550514 yield 0 Narna/Splipalmivirus hits at E<=0.01; (2) Blind motif scans show zero enrichment of GDD (p=0.154), Motif B+C (p=1.0), or Motif F+A (4-aa, p=0.584) over matched dinoSL controls, and apparent 5-aa DxxxxxD enrichment (p=1.4e-5 vs dinoSL) collapses against AA-composition-shuffled controls (high G% -> elevated Asp/Gly/Arg); (3) Real published & marine Splipalmiviruses split between Motif B and C (RNA1=F+A+B, RNA2=C[GDD]+D+E), NOT A and B; (4) 11/11 libraries harbor abundant conventional helper RNA viruses (136 viral RdRp contigs, including 38 bona fide marine Splipalmivirus RNA1/RNA2 contigs at E=1e-98 to 1e-12 in Stn 67, Arctic, Baltic, ERR6349682, ERR1711972 + 25 unsplit Narna/Mitoviruses + 53 Marnaviridae) AND 9/11 libraries encode host eukaryotic cellular RdRPs (PF05183, 39 contigs, E down to 1.4e-82); (5) YET the segments themselves ARE genuine, conserved, purifying-selected (dN/dS=0.065-0.272) RNA-metabolism-enriched replicons encoding KptA (RNA 2'-phosphotransferase), RNase_T/REXO4 exonuclease, Viral_helicase1 (SF1), DEAD helicase, NUDIX decapping hydrolase, NPPF RNA methyltransferase (8/8 oceans), RRM_1, PPR, and 5+ single-copy 6-ocean dark core families (zero capsids).",
+  "rdrp_halves_fasta_count": 49,
+  "killer_test_A1_hmm_and_splipalmivirus_comparison": {
+    "canonical_segments_vs_20_rdrp_hmms_E10": {
+      "flagship_4sets_827_orfs_hits": 0,
+      "pooled_9oceans_1946_orfs_hits": 0,
+      "hmms_tested": 20,
+      "note": "13 Pfam viral RdRp HMMs (incl. PF05919 Mitovir_RNA_pol) + Splipalmi_N_clean + Splipalmi_C_clean + NarnaMito_full + trimmed Lenar_Palm_FA/BC + Narna_Only_FA/BC"
+    },
+    "published_splipalmivirus_pf05919_blindspot": {
+      "n_published_splipalmivirus_pols_tested": 60,
+      "hits_to_pfam_PF05919_E10": 0,
+      "conclusion": "Even authentic published fungal Splipalmiviruses (RNA1/RNA2) miss Pfam PF05919 completely, yet hit our dedicated Splipalmi_N/C HMMs at E=1e-98 to 1e-12 across marine plankton libraries \u2014 whereas 0/1,946 canonical plankton segments hit either PF05919 or Splipalmi_N/C."
+    },
+    "whole_library_ge120nt_narna_splipalmi_scan_E001": {
+      "ERR1740120": {
+        "n_hits_E001": 0,
+        "top_hits": []
+      },
+      "ERR1740121": {
+        "n_hits_E001": 0,
+        "top_hits": []
+      },
+      "ERR1719296": {
+        "n_hits_E001": 10,
+        "top_hits": [
+          {
+            "orf": "ERR1719296_815154|+1|1_858|L=858",
+            "hmm": "Splipalmi_N_clean",
+            "evalue": 3.8e-80,
+            "score": 278.0
+          },
+          {
+            "orf": "ERR1719296_169368|+2|2_1180|L=1180",
+            "hmm": "Splipalmi_N_clean",
+            "evalue": 9.5e-73,
+            "score": 253.5
+          },
+          {
+            "orf": "ERR1719296_1289553|-0|0_179|L=179",
+            "hmm": "Splipalmi_N_clean",
+            "evalue": 1.2e-07,
+            "score": 38.4
+          },
+          {
+            "orf": "ERR1719296_1955318|+0|0_174|L=174",
+            "hmm": "Splipalmi_N_clean",
+            "evalue": 0.00014,
+            "score": 28.3
+          },
+          {
+            "orf": "ERR1719296_455806|+0|0_1176|L=1176",
+            "hmm": "Splipalmi_C_clean",
+            "evalue": 1.2e-23,
+            "score": 91.8
+          }
+        ]
+      },
+      "ERR6349682": {
+        "n_hits_E001": 8,
+        "top_hits": [
+          {
+            "orf": "ERR6349682_3157360|-2|2_169|L=169",
+            "hmm": "Splipalmi_N_clean",
+            "evalue": 5.8e-14,
+            "score": 60.6
+          },
+          {
+            "orf": "ERR6349682_1642246|-0|0_217|L=217",
+            "hmm": "Splipalmi_N_clean",
+            "evalue": 7e-13,
+            "score": 57.0
+          },
+          {
+            "orf": "ERR6349682_837167|+2|2_368|L=368",
+            "hmm": "Splipalmi_N_clean",
+            "evalue": 1.9e-12,
+            "score": 55.5
+          },
+          {
+            "orf": "ERR6349682_3374127|-0|0_226|L=226",
+            "hmm": "Splipalmi_N_clean",
+            "evalue": 4.5e-12,
+            "score": 54.3
+          },
+          {
+            "orf": "ERR6349682_1783218|+1|1_169|L=169",
+            "hmm": "Splipalmi_N_clean",
+            "evalue": 9.1e-07,
+            "score": 36.8
+          }
+        ]
+      },
+      "ERR1711972": {
+        "n_hits_E001": 9,
+        "top_hits": [
+          {
+            "orf": "ERR1711972_104096|+0|0_1638|L=1817",
+            "hmm": "Splipalmi_N_clean",
+            "evalue": 6.9e-17,
+            "score": 68.9
+          },
+          {
+            "orf": "ERR1711972_211559|+0|0_165|L=165",
+            "hmm": "Splipalmi_N_clean",
+            "evalue": 6.6e-05,
+            "score": 29.3
+          },
+          {
+            "orf": "ERR1711972_73391|-1|31_1966|L=1966",
+            "hmm": "Narna_Only_FA",
+            "evalue": 0.0014,
+            "score": 26.4
+          },
+          {
+            "orf": "ERR1711972_1855276|-1|1_154|L=154",
+            "hmm": "Narna_Only_FA",
+            "evalue": 0.0026,
+            "score": 25.6
+          },
+          {
+            "orf": "ERR1711972_2409900|+1|1_154|L=154",
+            "hmm": "Narna_Only_FA",
+            "evalue": 0.005,
+            "score": 24.6
+          }
+        ]
+      },
+      "ERR550514": {
+        "n_hits_E001": 0,
+        "top_hits": []
+      }
+    },
+    "helper_virus_and_host_rdrp_census_11_libraries": {
+      "total_viral_rdrp_contigs": 136,
+      "total_host_pf05183_contigs": 39,
+      "libraries_with_viral_helper_rdrps": 11,
+      "libraries_with_host_pf05183_rdrp": 9,
+      "totals_by_viral_family": {
+        "Picornavirales/Marnaviridae (+ssRNA)": 53,
+        "Tombus/Botourmia/Alpha-like (+ssRNA)": 11,
+        "Splipalmivirus_RNA1_N (split +ssRNA)": 27,
+        "Splipalmivirus_RNA2_C (split +ssRNA)": 11,
+        "Narnaviridae/Mitoviridae (+ssRNA)": 25,
+        "Mitoviridae (+ssRNA)": 1,
+        "Tombus/Luteoviridae (+ssRNA)": 2,
+        "Bunyavirales (-ssRNA)": 3,
+        "Luteo/Sobemo/Dinornavirus (+ssRNA)": 1,
+        "Mononegavirales (-ssRNA)": 2
+      },
+      "per_library": {
+        "ERR1740120": {
+          "ocean": "st81",
+          "viral_rdrp_contigs_ge400nt_E1e3": 1,
+          "host_cellular_pf05183_contigs": 1,
+          "by_family": {
+            "Picornavirales/Marnaviridae (+ssRNA)": 1,
+            "Host_Eukaryotic_Cellular_RdRP (PF05183)": 1
+          },
+          "top_hits": [
+            {
+              "contig": "ERR1740120_4162",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 1.8e-23,
+              "score": 86.7
+            },
+            {
+              "contig": "ERR1740120_408927",
+              "family": "Host_Eukaryotic_Cellular_RdRP (PF05183)",
+              "hmm": "RdRP",
+              "evalue": 2.6e-12,
+              "score": 49.9
+            }
+          ]
+        },
+        "ERR1740121": {
+          "ocean": "st81",
+          "viral_rdrp_contigs_ge400nt_E1e3": 5,
+          "host_cellular_pf05183_contigs": 10,
+          "by_family": {
+            "Picornavirales/Marnaviridae (+ssRNA)": 4,
+            "Tombus/Botourmia/Alpha-like (+ssRNA)": 1,
+            "Host_Eukaryotic_Cellular_RdRP (PF05183)": 10
+          },
+          "top_hits": [
+            {
+              "contig": "ERR1740121_737635",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 1e-63,
+              "score": 221.7
+            },
+            {
+              "contig": "ERR1740121_1724021",
+              "family": "Host_Eukaryotic_Cellular_RdRP (PF05183)",
+              "hmm": "RdRP",
+              "evalue": 5.4e-29,
+              "score": 107.3
+            },
+            {
+              "contig": "ERR1740121_1394638",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 8.9e-27,
+              "score": 99.9
+            },
+            {
+              "contig": "ERR1740121_266463",
+              "family": "Host_Eukaryotic_Cellular_RdRP (PF05183)",
+              "hmm": "RdRP",
+              "evalue": 4.2e-24,
+              "score": 91.2
+            },
+            {
+              "contig": "ERR1740121_1516081",
+              "family": "Host_Eukaryotic_Cellular_RdRP (PF05183)",
+              "hmm": "RdRP",
+              "evalue": 3.4e-20,
+              "score": 78.3
+            },
+            {
+              "contig": "ERR1740121_3036392",
+              "family": "Host_Eukaryotic_Cellular_RdRP (PF05183)",
+              "hmm": "RdRP",
+              "evalue": 9.5e-18,
+              "score": 70.2
+            }
+          ]
+        },
+        "ERR1719296": {
+          "ocean": "st67",
+          "viral_rdrp_contigs_ge400nt_E1e3": 11,
+          "host_cellular_pf05183_contigs": 10,
+          "by_family": {
+            "Picornavirales/Marnaviridae (+ssRNA)": 6,
+            "Host_Eukaryotic_Cellular_RdRP (PF05183)": 10,
+            "Splipalmivirus_RNA1_N (split +ssRNA)": 2,
+            "Splipalmivirus_RNA2_C (split +ssRNA)": 1,
+            "Narnaviridae/Mitoviridae (+ssRNA)": 2
+          },
+          "top_hits": [
+            {
+              "contig": "ERR1719296_571912",
+              "family": "Host_Eukaryotic_Cellular_RdRP (PF05183)",
+              "hmm": "RdRP",
+              "evalue": 1.4e-82,
+              "score": 282.7
+            },
+            {
+              "contig": "ERR1719296_815154",
+              "family": "Splipalmivirus_RNA1_N (split +ssRNA)",
+              "hmm": "Splipalmi_N_clean",
+              "evalue": 2.7e-81,
+              "score": 278.0
+            },
+            {
+              "contig": "ERR1719296_78506",
+              "family": "Host_Eukaryotic_Cellular_RdRP (PF05183)",
+              "hmm": "RdRP",
+              "evalue": 1.1e-80,
+              "score": 276.4
+            },
+            {
+              "contig": "ERR1719296_169368",
+              "family": "Splipalmivirus_RNA1_N (split +ssRNA)",
+              "hmm": "Splipalmi_N_clean",
+              "evalue": 6.7e-74,
+              "score": 253.5
+            },
+            {
+              "contig": "ERR1719296_43556",
+              "family": "Host_Eukaryotic_Cellular_RdRP (PF05183)",
+              "hmm": "RdRP",
+              "evalue": 1.2e-71,
+              "score": 246.6
+            },
+            {
+              "contig": "ERR1719296_74021",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 3.3e-39,
+              "score": 139.3
+            }
+          ]
+        },
+        "ERR1719416": {
+          "ocean": "st67",
+          "viral_rdrp_contigs_ge400nt_E1e3": 6,
+          "host_cellular_pf05183_contigs": 5,
+          "by_family": {
+            "Picornavirales/Marnaviridae (+ssRNA)": 3,
+            "Host_Eukaryotic_Cellular_RdRP (PF05183)": 5,
+            "Splipalmivirus_RNA1_N (split +ssRNA)": 1,
+            "Splipalmivirus_RNA2_C (split +ssRNA)": 1,
+            "Narnaviridae/Mitoviridae (+ssRNA)": 1
+          },
+          "top_hits": [
+            {
+              "contig": "ERR1719416_74417",
+              "family": "Splipalmivirus_RNA1_N (split +ssRNA)",
+              "hmm": "Splipalmi_N_clean",
+              "evalue": 2.8e-74,
+              "score": 253.8
+            },
+            {
+              "contig": "ERR1719416_1863",
+              "family": "Host_Eukaryotic_Cellular_RdRP (PF05183)",
+              "hmm": "RdRP",
+              "evalue": 5.4e-48,
+              "score": 167.5
+            },
+            {
+              "contig": "ERR1719416_5642",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 1.6e-39,
+              "score": 139.3
+            },
+            {
+              "contig": "ERR1719416_36427",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 1.3e-26,
+              "score": 96.8
+            },
+            {
+              "contig": "ERR1719416_155613",
+              "family": "Host_Eukaryotic_Cellular_RdRP (PF05183)",
+              "hmm": "RdRP",
+              "evalue": 2.1e-22,
+              "score": 83.0
+            },
+            {
+              "contig": "ERR1719416_40089",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 2.1e-15,
+              "score": 59.8
+            }
+          ]
+        },
+        "SRR39733258": {
+          "ocean": "arctic",
+          "viral_rdrp_contigs_ge400nt_E1e3": 55,
+          "host_cellular_pf05183_contigs": 0,
+          "by_family": {
+            "Mitoviridae (+ssRNA)": 1,
+            "Narnaviridae/Mitoviridae (+ssRNA)": 19,
+            "Picornavirales/Marnaviridae (+ssRNA)": 11,
+            "Tombus/Luteoviridae (+ssRNA)": 1,
+            "Bunyavirales (-ssRNA)": 3,
+            "Splipalmivirus_RNA1_N (split +ssRNA)": 15,
+            "Splipalmivirus_RNA2_C (split +ssRNA)": 5
+          },
+          "top_hits": [
+            {
+              "contig": "SRR39733258_54779",
+              "family": "Splipalmivirus_RNA1_N (split +ssRNA)",
+              "hmm": "Splipalmi_N_clean",
+              "evalue": 5.4e-49,
+              "score": 169.9
+            },
+            {
+              "contig": "SRR39733258_81018",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 1.2e-41,
+              "score": 146.1
+            },
+            {
+              "contig": "SRR39733258_106358",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 1.7e-40,
+              "score": 142.3
+            },
+            {
+              "contig": "SRR39733258_22639",
+              "family": "Narnaviridae/Mitoviridae (+ssRNA)",
+              "hmm": "NarnaMito_full",
+              "evalue": 6.3e-38,
+              "score": 134.0
+            },
+            {
+              "contig": "SRR39733258_26470",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 1.4e-35,
+              "score": 126.1
+            },
+            {
+              "contig": "SRR39733258_190489",
+              "family": "Mitoviridae (+ssRNA)",
+              "hmm": "Mitovir_RNA_pol",
+              "evalue": 4.1e-35,
+              "score": 125.0
+            }
+          ]
+        },
+        "ERR15133526": {
+          "ocean": "baltic",
+          "viral_rdrp_contigs_ge400nt_E1e3": 17,
+          "host_cellular_pf05183_contigs": 2,
+          "by_family": {
+            "Picornavirales/Marnaviridae (+ssRNA)": 7,
+            "Tombus/Botourmia/Alpha-like (+ssRNA)": 2,
+            "Luteo/Sobemo/Dinornavirus (+ssRNA)": 1,
+            "Host_Eukaryotic_Cellular_RdRP (PF05183)": 2,
+            "Mononegavirales (-ssRNA)": 1,
+            "Splipalmivirus_RNA1_N (split +ssRNA)": 4,
+            "Splipalmivirus_RNA2_C (split +ssRNA)": 2
+          },
+          "top_hits": [
+            {
+              "contig": "ERR15133526_86903",
+              "family": "Splipalmivirus_RNA1_N (split +ssRNA)",
+              "hmm": "Splipalmi_N_clean",
+              "evalue": 7.9e-63,
+              "score": 216.1
+            },
+            {
+              "contig": "ERR15133526_751484",
+              "family": "Tombus/Botourmia/Alpha-like (+ssRNA)",
+              "hmm": "RdRP_2",
+              "evalue": 2e-41,
+              "score": 145.9
+            },
+            {
+              "contig": "ERR15133526_278899",
+              "family": "Splipalmivirus_RNA1_N (split +ssRNA)",
+              "hmm": "Splipalmi_N_clean",
+              "evalue": 2.5e-41,
+              "score": 145.1
+            },
+            {
+              "contig": "ERR15133526_96944",
+              "family": "Tombus/Botourmia/Alpha-like (+ssRNA)",
+              "hmm": "RdRP_2",
+              "evalue": 6.8e-38,
+              "score": 134.3
+            },
+            {
+              "contig": "ERR15133526_56431",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 2.8e-37,
+              "score": 132.1
+            },
+            {
+              "contig": "ERR15133526_459815",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 1.6e-36,
+              "score": 129.7
+            }
+          ]
+        },
+        "ERR15133527": {
+          "ocean": "baltic",
+          "viral_rdrp_contigs_ge400nt_E1e3": 13,
+          "host_cellular_pf05183_contigs": 2,
+          "by_family": {
+            "Picornavirales/Marnaviridae (+ssRNA)": 4,
+            "Tombus/Botourmia/Alpha-like (+ssRNA)": 3,
+            "Host_Eukaryotic_Cellular_RdRP (PF05183)": 2,
+            "Mononegavirales (-ssRNA)": 1,
+            "Splipalmivirus_RNA1_N (split +ssRNA)": 4,
+            "Splipalmivirus_RNA2_C (split +ssRNA)": 1
+          },
+          "top_hits": [
+            {
+              "contig": "ERR15133527_20609",
+              "family": "Splipalmivirus_RNA1_N (split +ssRNA)",
+              "hmm": "Splipalmi_N_clean",
+              "evalue": 4.3e-72,
+              "score": 247.1
+            },
+            {
+              "contig": "ERR15133527_62765",
+              "family": "Tombus/Botourmia/Alpha-like (+ssRNA)",
+              "hmm": "RdRP_2",
+              "evalue": 3.9e-64,
+              "score": 221.1
+            },
+            {
+              "contig": "ERR15133527_257260",
+              "family": "Tombus/Botourmia/Alpha-like (+ssRNA)",
+              "hmm": "RdRP_2",
+              "evalue": 6.4e-51,
+              "score": 177.5
+            },
+            {
+              "contig": "ERR15133527_387031",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 2.3e-36,
+              "score": 129.4
+            },
+            {
+              "contig": "ERR15133527_432340",
+              "family": "Tombus/Botourmia/Alpha-like (+ssRNA)",
+              "hmm": "RdRP_2",
+              "evalue": 3.9e-32,
+              "score": 115.6
+            },
+            {
+              "contig": "ERR15133527_240204",
+              "family": "Splipalmivirus_RNA2_C (split +ssRNA)",
+              "hmm": "Splipalmi_C_clean",
+              "evalue": 1.4e-21,
+              "score": 80.8
+            }
+          ]
+        },
+        "ERR6349682": {
+          "ocean": "err6349682",
+          "viral_rdrp_contigs_ge400nt_E1e3": 7,
+          "host_cellular_pf05183_contigs": 6,
+          "by_family": {
+            "Picornavirales/Marnaviridae (+ssRNA)": 4,
+            "Tombus/Botourmia/Alpha-like (+ssRNA)": 1,
+            "Host_Eukaryotic_Cellular_RdRP (PF05183)": 6,
+            "Splipalmivirus_RNA2_C (split +ssRNA)": 1,
+            "Narnaviridae/Mitoviridae (+ssRNA)": 1
+          },
+          "top_hits": [
+            {
+              "contig": "ERR6349682_1416906",
+              "family": "Host_Eukaryotic_Cellular_RdRP (PF05183)",
+              "hmm": "RdRP",
+              "evalue": 3.2e-50,
+              "score": 177.3
+            },
+            {
+              "contig": "ERR6349682_6292",
+              "family": "Host_Eukaryotic_Cellular_RdRP (PF05183)",
+              "hmm": "RdRP",
+              "evalue": 1.1e-21,
+              "score": 83.0
+            },
+            {
+              "contig": "ERR6349682_622973",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 1.2e-20,
+              "score": 79.5
+            },
+            {
+              "contig": "ERR6349682_614201",
+              "family": "Host_Eukaryotic_Cellular_RdRP (PF05183)",
+              "hmm": "RdRP",
+              "evalue": 2e-19,
+              "score": 75.6
+            },
+            {
+              "contig": "ERR6349682_2914851",
+              "family": "Tombus/Botourmia/Alpha-like (+ssRNA)",
+              "hmm": "RdRP_2",
+              "evalue": 2.3e-19,
+              "score": 75.5
+            },
+            {
+              "contig": "ERR6349682_3317372",
+              "family": "Splipalmivirus_RNA2_C (split +ssRNA)",
+              "hmm": "Splipalmi_C_clean",
+              "evalue": 3.7e-17,
+              "score": 68.1
+            }
+          ]
+        },
+        "ERR1711972": {
+          "ocean": "err1711972",
+          "viral_rdrp_contigs_ge400nt_E1e3": 11,
+          "host_cellular_pf05183_contigs": 0,
+          "by_family": {
+            "Picornavirales/Marnaviridae (+ssRNA)": 4,
+            "Tombus/Luteoviridae (+ssRNA)": 1,
+            "Tombus/Botourmia/Alpha-like (+ssRNA)": 3,
+            "Splipalmivirus_RNA1_N (split +ssRNA)": 1,
+            "Narnaviridae/Mitoviridae (+ssRNA)": 2
+          },
+          "top_hits": [
+            {
+              "contig": "ERR1711972_44064",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 7.3e-49,
+              "score": 170.0
+            },
+            {
+              "contig": "ERR1711972_30623",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 3.2e-34,
+              "score": 121.7
+            },
+            {
+              "contig": "ERR1711972_531984",
+              "family": "Tombus/Luteoviridae (+ssRNA)",
+              "hmm": "RdRP_3",
+              "evalue": 2.5e-20,
+              "score": 75.9
+            },
+            {
+              "contig": "ERR1711972_104096",
+              "family": "Splipalmivirus_RNA1_N (split +ssRNA)",
+              "hmm": "Splipalmi_N_clean",
+              "evalue": 2.3e-18,
+              "score": 68.9
+            },
+            {
+              "contig": "ERR1711972_143099",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 2.7e-18,
+              "score": 69.2
+            },
+            {
+              "contig": "ERR1711972_1239816",
+              "family": "Tombus/Botourmia/Alpha-like (+ssRNA)",
+              "hmm": "RdRP_2",
+              "evalue": 2.8e-14,
+              "score": 56.2
+            }
+          ]
+        },
+        "ERR550514": {
+          "ocean": "err550514",
+          "viral_rdrp_contigs_ge400nt_E1e3": 9,
+          "host_cellular_pf05183_contigs": 1,
+          "by_family": {
+            "Picornavirales/Marnaviridae (+ssRNA)": 8,
+            "Tombus/Botourmia/Alpha-like (+ssRNA)": 1,
+            "Host_Eukaryotic_Cellular_RdRP (PF05183)": 1
+          },
+          "top_hits": [
+            {
+              "contig": "ERR550514_60373",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 1.7e-60,
+              "score": 210.8
+            },
+            {
+              "contig": "ERR550514_855219",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 3.7e-36,
+              "score": 130.5
+            },
+            {
+              "contig": "ERR550514_1810026",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 6.5e-35,
+              "score": 126.4
+            },
+            {
+              "contig": "ERR550514_3304319",
+              "family": "Tombus/Botourmia/Alpha-like (+ssRNA)",
+              "hmm": "RdRP_2",
+              "evalue": 1.7e-22,
+              "score": 85.6
+            },
+            {
+              "contig": "ERR550514_2793186",
+              "family": "Host_Eukaryotic_Cellular_RdRP (PF05183)",
+              "hmm": "RdRP",
+              "evalue": 9.3e-20,
+              "score": 76.5
+            },
+            {
+              "contig": "ERR550514_297625",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 1.1e-11,
+              "score": 49.9
+            }
+          ]
+        },
+        "SRR29179197": {
+          "ocean": "antarctic",
+          "viral_rdrp_contigs_ge400nt_E1e3": 1,
+          "host_cellular_pf05183_contigs": 2,
+          "by_family": {
+            "Picornavirales/Marnaviridae (+ssRNA)": 1,
+            "Host_Eukaryotic_Cellular_RdRP (PF05183)": 2
+          },
+          "top_hits": [
+            {
+              "contig": "SRR29179197_74239",
+              "family": "Picornavirales/Marnaviridae (+ssRNA)",
+              "hmm": "RdRP_1",
+              "evalue": 1.1e-38,
+              "score": 138.9
+            },
+            {
+              "contig": "SRR29179197_713846",
+              "family": "Host_Eukaryotic_Cellular_RdRP (PF05183)",
+              "hmm": "RdRP",
+              "evalue": 3e-16,
+              "score": 64.9
+            },
+            {
+              "contig": "SRR29179197_98603",
+              "family": "Host_Eukaryotic_Cellular_RdRP (PF05183)",
+              "hmm": "RdRP",
+              "evalue": 1.6e-06,
+              "score": 32.8
+            }
+          ]
+        }
+      }
+    }
+  },
+  "killer_test_A2_authentic_splipalmivirus_motifs": {
+    "authentic_split_topology_finding": "Published fungal Splipalmiviruses and all recovered co-occurring marine plankton Splipalmiviruses (Stn 67, Arctic, Baltic, ERR6349682, ERR1711972) encode Motifs F + A (DxxxxxD, 5-aa spacing matching Qbeta 3MMP) + B on RNA1 and Motif C (VGDD) + D/E on RNA2 (split between B and C). By contrast, Anthropic's proposed plankton segment pair splits between A and B (F+A vs B+C), a topology distinct from canonical Splipalmiviruses.",
+    "rna1_N_half_motifs": [
+      {
+        "id": "BHS71524.1",
+        "source": "published_splipalmivirus_ref",
+        "len_aa": 614,
+        "motif_F": "VSELGKYRGITVSHL",
+        "motif_A_DxxxxxD": "YVFSTDWEDATNYC",
+        "motif_A_both_D_intact": false,
+        "motif_B_MGDPT": "TTRGVLMGDPVTKVILHCYHH",
+        "split_architecture": "RNA1 carries F + A + B (split between B and C)"
+      },
+      {
+        "id": "YCG58052.1",
+        "source": "published_splipalmivirus_ref",
+        "len_aa": 626,
+        "motif_F": "VAELGKYRTITVSSL",
+        "motif_A_DxxxxxD": "SVLSTDWESATDYC",
+        "motif_A_both_D_intact": true,
+        "motif_B_MGDPT": "TSRGVLMGDPVTKVVLHLHHL",
+        "split_architecture": "RNA1 carries F + A + B (split between B and C)"
+      },
+      {
+        "id": "YCG58045.1",
+        "source": "published_splipalmivirus_ref",
+        "len_aa": 806,
+        "motif_F": "VKEPGKGRSVTKGRA",
+        "motif_A_DxxxxxD": "YQSSTDYQEATDRM",
+        "motif_A_both_D_intact": true,
+        "motif_B_MGDPT": "LVRGILMGDPLTKVVLHLSNI",
+        "split_architecture": "RNA1 carries F + A + B (split between B and C)"
+      },
+      {
+        "id": "QNN89179.1",
+        "source": "published_splipalmivirus_ref",
+        "len_aa": 768,
+        "motif_F": "ISEPGKERNLTKSHA",
+        "motif_A_DxxxxxD": "RQVFKDWTESTDFI",
+        "motif_A_both_D_intact": true,
+        "motif_B_MGDPT": "INEGFMMGNPMTKTILHLVHT",
+        "split_architecture": "RNA1 carries F + A + B (split between B and C)"
+      },
+      {
+        "id": "QIR30299.1",
+        "source": "published_splipalmivirus_ref",
+        "len_aa": 760,
+        "motif_F": "ISEPGKERNLTKSTG",
+        "motif_A_DxxxxxD": "IQSFKDWTESTDFI",
+        "motif_A_both_D_intact": true,
+        "motif_B_MGDPT": "INEGFMMGNPMTKTILHLIHV",
+        "split_architecture": "RNA1 carries F + A + B (split between B and C)"
+      },
+      {
+        "id": "WAK75322.1",
+        "source": "published_splipalmivirus_ref",
+        "len_aa": 684,
+        "motif_F": "VREPGKGRSVTKASA",
+        "motif_A_DxxxxxD": "FVSSTDYETATDYL",
+        "motif_A_both_D_intact": true,
+        "motif_B_MGDPT": "LVRGVLMGDPLTKIVLHLVNI",
+        "split_architecture": "RNA1 carries F + A + B (split between B and C)"
+      },
+      {
+        "id": "ERR1719296|ERR1719296_169368|+2|2_1180|L=1180|Splipalmi_N_clean|E=6.7e-74|sc=253.5",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 392,
+        "motif_F": "INEPGKARFLVKSMS",
+        "motif_A_DxxxxxD": "FMGYMDWTEATDKI",
+        "motif_A_both_D_intact": true,
+        "motif_B_MGDPT": "INEGFMMGNQMTKTILHLLHL",
+        "split_architecture": "RNA1 carries F + A + B (split between B and C)"
+      },
+      {
+        "id": "ERR1719296|ERR1719296_815154|+1|1_858|L=858|Splipalmi_N_clean|E=2.7e-81|sc=278.0",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 285,
+        "motif_F": "VKEPAKARTVTKARA",
+        "motif_A_DxxxxxD": "FASSTDYEEATDAF",
+        "motif_A_both_D_intact": true,
+        "motif_B_MGDPT": "LKQGVLMGDPLTKVVLHLLNI",
+        "split_architecture": "RNA1 carries F + A + B (split between B and C)"
+      },
+      {
+        "id": "ERR1719416|ERR1719416_74417|-2|2_1286|L=1318|Splipalmi_N_clean|E=2.8e-74|sc=253.8",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 428,
+        "motif_F": "INEPGKARFLVKSMS",
+        "motif_A_DxxxxxD": "FMGYMDWTEATDKI",
+        "motif_A_both_D_intact": true,
+        "motif_B_MGDPT": "INEGFMMGNQMTKTILHLLHL",
+        "split_architecture": "RNA1 carries F + A + B (split between B and C)"
+      },
+      {
+        "id": "ERR1711972|ERR1711972_104096|+0|0_1638|L=1817|Splipalmi_N_clean|E=2.3e-18|sc=68.9",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 546,
+        "motif_F": "VPEPGGKARIYTIQSW",
+        "motif_A_DxxxxxD": "RVLTSDLERATDFA",
+        "motif_A_both_D_intact": true,
+        "motif_B_MGDPT": "ITKRT",
+        "split_architecture": "RNA1 carries F + A + B (split between B and C)"
+      },
+      {
+        "id": "SRR39733258|SRR39733258_16374|-0|33_1502|L=1502|Splipalmi_N_clean|E=3.2e-18|sc=68.3",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 489,
+        "motif_F": "KYRKFCKR",
+        "motif_A_DxxxxxD": "TSYI",
+        "motif_A_both_D_intact": false,
+        "motif_B_MGDPT": "VMH",
+        "split_architecture": "RNA1 carries F + A + B (split between B and C)"
+      },
+      {
+        "id": "SRR39733258|SRR39733258_54779|+1|1_2122|L=2205|Splipalmi_N_clean|E=5.4e-49|sc=169.9",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 707,
+        "motif_F": "VSEPGYKLRSLIKSHA",
+        "motif_A_DxxxxxD": "GVGCYDWVEATDFI",
+        "motif_A_both_D_intact": true,
+        "motif_B_MGDPT": "CSDGVGMGLPYAKFVLHMLQD",
+        "split_architecture": "RNA1 carries F + A + B (split between B and C)"
+      },
+      {
+        "id": "SRR39733258|SRR39733258_77363|-0|0_1511|L=1511|Splipalmi_N_clean|E=1.6e-14|sc=56.0",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 503,
+        "motif_F": "VIEISKSRSASISHP",
+        "motif_A_DxxxxxD": "ELFFGDLEEATDKG",
+        "motif_A_both_D_intact": true,
+        "motif_B_MGDPT": "TKRAWLMGDGLTKSVLFLANT",
+        "split_architecture": "RNA1 carries F + A + B (split between B and C)"
+      },
+      {
+        "id": "SRR39733258|SRR39733258_163215|+0|0_1668|L=1765|Splipalmi_N_clean|E=3.9e-24|sc=87.8",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 556,
+        "motif_F": "VPEPGKSRFLTKGSA",
+        "motif_A_DxxxxxD": "YAGFSDWKEATDSI",
+        "motif_A_both_D_intact": true,
+        "motif_B_MGDPT": "MKDSIPMGTAWAKIILHSLQS",
+        "split_architecture": "RNA1 carries F + A + B (split between B and C)"
+      },
+      {
+        "id": "SRR39733258|SRR39733258_213163|+0|0_1445|L=1445|Splipalmi_N_clean|E=1.9e-19|sc=72.3",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 481,
+        "motif_F": "LLESGKVRNL",
+        "motif_A_DxxxxxD": "",
+        "motif_A_both_D_intact": false,
+        "motif_B_MGDPT": "",
+        "split_architecture": "RNA1 carries F + A + B (split between B and C)"
+      },
+      {
+        "id": "SRR39733258|SRR39733258_230914|+1|1_758|L=758|Splipalmi_N_clean|E=2.7e-06|sc=28.9",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 252,
+        "motif_F": "KV",
+        "motif_A_DxxxxxD": "",
+        "motif_A_both_D_intact": false,
+        "motif_B_MGDPT": "",
+        "split_architecture": "RNA1 carries F + A + B (split between B and C)"
+      }
+    ],
+    "rna2_C_half_motifs": [
+      {
+        "id": "YFV98806.1",
+        "source": "published_splipalmivirus_ref",
+        "len_aa": 795,
+        "motif_C_GDD": "NRNLHVIKSVVGDDEYTTTDSISLG",
+        "motif_C_GDD_intact": true,
+        "split_architecture": "RNA2 carries C (GDD) + D + E (split between B and C)"
+      },
+      {
+        "id": "BHS71525.1",
+        "source": "published_splipalmivirus_ref",
+        "len_aa": 658,
+        "motif_C_GDD": "SKTVKSISAEVGDDEIDVSNNICYT",
+        "motif_C_GDD_intact": true,
+        "split_architecture": "RNA2 carries C (GDD) + D + E (split between B and C)"
+      },
+      {
+        "id": "YCG58054.1",
+        "source": "published_splipalmivirus_ref",
+        "len_aa": 649,
+        "motif_C_GDD": "VTPPNSIASEVGDDEIEISSNKASI",
+        "motif_C_GDD_intact": true,
+        "split_architecture": "RNA2 carries C (GDD) + D + E (split between B and C)"
+      },
+      {
+        "id": "YCG58051.1",
+        "source": "published_splipalmivirus_ref",
+        "len_aa": 649,
+        "motif_C_GDD": "VEAFQHIGAEVGDDEIGVSTCPEYP",
+        "motif_C_GDD_intact": true,
+        "split_architecture": "RNA2 carries C (GDD) + D + E (split between B and C)"
+      },
+      {
+        "id": "YCG58046.1",
+        "source": "published_splipalmivirus_ref",
+        "len_aa": 676,
+        "motif_C_GDD": "PGKERVYGMEVGDDRKDQSRSASKL",
+        "motif_C_GDD_intact": true,
+        "split_architecture": "RNA2 carries C (GDD) + D + E (split between B and C)"
+      },
+      {
+        "id": "QNN89180.1",
+        "source": "published_splipalmivirus_ref",
+        "len_aa": 786,
+        "motif_C_GDD": "GRDLHLIQSVVGDDEHTTTDSISLG",
+        "motif_C_GDD_intact": true,
+        "split_architecture": "RNA2 carries C (GDD) + D + E (split between B and C)"
+      },
+      {
+        "id": "ERR1719296|ERR1719296_455806|+0|0_1176|L=1176|Splipalmi_C_clean|E=8.7e-25|sc=91.8",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 392,
+        "motif_C_GDD": "",
+        "motif_C_GDD_intact": false,
+        "split_architecture": "RNA2 carries C (GDD) + D + E (split between B and C)"
+      },
+      {
+        "id": "ERR1719416|ERR1719416_256578|+1|1_683|L=683|Splipalmi_C_clean|E=2.0e-11|sc=46.7",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 227,
+        "motif_C_GDD": "",
+        "motif_C_GDD_intact": false,
+        "split_architecture": "RNA2 carries C (GDD) + D + E (split between B and C)"
+      },
+      {
+        "id": "ERR6349682|ERR6349682_3317372|-0|0_434|L=434|Splipalmi_C_clean|E=3.7e-17|sc=68.1",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 144,
+        "motif_C_GDD": "",
+        "motif_C_GDD_intact": false,
+        "split_architecture": "RNA2 carries C (GDD) + D + E (split between B and C)"
+      },
+      {
+        "id": "SRR39733258|SRR39733258_42192|+0|0_686|L=686|Splipalmi_C_clean|E=3.6e-05|sc=25.7",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 228,
+        "motif_C_GDD": "GSFYPPICSGVGDDRICTSHNLLHP",
+        "motif_C_GDD_intact": true,
+        "split_architecture": "RNA2 carries C (GDD) + D + E (split between B and C)"
+      },
+      {
+        "id": "SRR39733258|SRR39733258_46316|+2|2_1628|L=1690|Splipalmi_C_clean|E=1.4e-12|sc=50.2",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 542,
+        "motif_C_GDD": "EEYIEERDCQTV",
+        "motif_C_GDD_intact": false,
+        "split_architecture": "RNA2 carries C (GDD) + D + E (split between B and C)"
+      },
+      {
+        "id": "SRR39733258|SRR39733258_321134|-0|0_1776|L=1787|Splipalmi_C_clean|E=7.7e-04|sc=21.3",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 592,
+        "motif_C_GDD": "KFQIEYVTTDVGDDLVIDTNDISFG",
+        "motif_C_GDD_intact": true,
+        "split_architecture": "RNA2 carries C (GDD) + D + E (split between B and C)"
+      },
+      {
+        "id": "SRR39733258|SRR39733258_446667|+0|0_704|L=704|Splipalmi_C_clean|E=1.8e-07|sc=33.3",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 234,
+        "motif_C_GDD": "KDYNLYLEVVGDDGFIATDQPDYV",
+        "motif_C_GDD_intact": true,
+        "split_architecture": "RNA2 carries C (GDD) + D + E (split between B and C)"
+      },
+      {
+        "id": "ERR15133526|ERR15133526_71572|+0|0_819|L=923|Splipalmi_C_clean|E=1.1e-21|sc=80.8",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 273,
+        "motif_C_GDD": "",
+        "motif_C_GDD_intact": false,
+        "split_architecture": "RNA2 carries C (GDD) + D + E (split between B and C)"
+      },
+      {
+        "id": "ERR15133526|ERR15133526_110616|-0|0_667|L=667|Splipalmi_C_clean|E=6.2e-32|sc=114.6",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 222,
+        "motif_C_GDD": "",
+        "motif_C_GDD_intact": false,
+        "split_architecture": "RNA2 carries C (GDD) + D + E (split between B and C)"
+      },
+      {
+        "id": "ERR15133527|ERR15133527_240204|-0|0_816|L=895|Splipalmi_C_clean|E=1.4e-21|sc=80.8",
+        "source": "marine_plankton_cooccurring_virus",
+        "len_aa": 272,
+        "motif_C_GDD": "",
+        "motif_C_GDD_intact": false,
+        "split_architecture": "RNA2 carries C (GDD) + D + E (split between B and C)"
+      }
+    ]
+  },
+  "killer_test_A3_blind_motif_scan_and_composition_control": {
+    "n_canonical_segments_st81_st67_arctic": 626,
+    "n_matched_dinoSL_controls": 509,
+    "n_aa_shuffled_controls_5x": 3130,
+    "amino_acid_composition_bias": {
+      "D": {
+        "segments_pct": 5.55,
+        "controls_pct": 4.95
+      },
+      "G": {
+        "segments_pct": 9.58,
+        "controls_pct": 8.37
+      },
+      "R": {
+        "segments_pct": 9.62,
+        "controls_pct": 6.44
+      },
+      "A": {
+        "segments_pct": 8.95,
+        "controls_pct": 12.09
+      },
+      "K": {
+        "segments_pct": 3.8,
+        "controls_pct": 4.73
+      },
+      "S": {
+        "segments_pct": 7.87,
+        "controls_pct": 7.55
+      },
+      "T": {
+        "segments_pct": 5.6,
+        "controls_pct": 4.85
+      },
+      "N": {
+        "segments_pct": 2.01,
+        "controls_pct": 2.38
+      }
+    },
+    "motif_enrichment_table": {
+      "Motif_C_GDD_any": {
+        "segments_hits": 48,
+        "segments_n": 626,
+        "segments_pct": 7.67,
+        "dinoSL_ctrl_hits": 28,
+        "dinoSL_ctrl_n": 509,
+        "dinoSL_ctrl_pct": 5.5,
+        "vs_dinoSL_OR": 1.427,
+        "vs_dinoSL_fisher_p": 0.1537,
+        "aa_shuffled_ctrl_hits": 252,
+        "aa_shuffled_ctrl_n": 3130,
+        "aa_shuffled_ctrl_pct": 8.05,
+        "vs_aa_shuffled_OR": 0.948,
+        "vs_aa_shuffled_fisher_p": 0.8087
+      },
+      "Motif_C_hGDD": {
+        "segments_hits": 26,
+        "segments_n": 626,
+        "segments_pct": 4.15,
+        "dinoSL_ctrl_hits": 17,
+        "dinoSL_ctrl_n": 509,
+        "dinoSL_ctrl_pct": 3.34,
+        "vs_dinoSL_OR": 1.254,
+        "vs_dinoSL_fisher_p": 0.5336,
+        "aa_shuffled_ctrl_hits": 139,
+        "aa_shuffled_ctrl_n": 3130,
+        "aa_shuffled_ctrl_pct": 4.44,
+        "vs_aa_shuffled_OR": 0.932,
+        "vs_aa_shuffled_fisher_p": 0.831
+      },
+      "Motif_B_strict_SGxxxTxxxN": {
+        "segments_hits": 1,
+        "segments_n": 626,
+        "segments_pct": 0.16,
+        "dinoSL_ctrl_hits": 2,
+        "dinoSL_ctrl_n": 509,
+        "dinoSL_ctrl_pct": 0.39,
+        "vs_dinoSL_OR": 0.406,
+        "vs_dinoSL_fisher_p": 0.5903,
+        "aa_shuffled_ctrl_hits": 14,
+        "aa_shuffled_ctrl_n": 3130,
+        "aa_shuffled_ctrl_pct": 0.45,
+        "vs_aa_shuffled_OR": 0.356,
+        "vs_aa_shuffled_fisher_p": 0.4903
+      },
+      "Motif_BC_pair_strict": {
+        "segments_hits": 1,
+        "segments_n": 626,
+        "segments_pct": 0.16,
+        "dinoSL_ctrl_hits": 0,
+        "dinoSL_ctrl_n": 509,
+        "dinoSL_ctrl_pct": 0.0,
+        "vs_dinoSL_OR": "inf",
+        "vs_dinoSL_fisher_p": 1.0,
+        "aa_shuffled_ctrl_hits": 3,
+        "aa_shuffled_ctrl_n": 3130,
+        "aa_shuffled_ctrl_pct": 0.1,
+        "vs_aa_shuffled_OR": 1.668,
+        "vs_aa_shuffled_fisher_p": 0.5179
+      },
+      "Motif_BC_pair_broad": {
+        "segments_hits": 3,
+        "segments_n": 626,
+        "segments_pct": 0.48,
+        "dinoSL_ctrl_hits": 2,
+        "dinoSL_ctrl_n": 509,
+        "dinoSL_ctrl_pct": 0.39,
+        "vs_dinoSL_OR": 1.221,
+        "vs_dinoSL_fisher_p": 1.0,
+        "aa_shuffled_ctrl_hits": 8,
+        "aa_shuffled_ctrl_n": 3130,
+        "aa_shuffled_ctrl_pct": 0.26,
+        "vs_aa_shuffled_OR": 1.879,
+        "vs_aa_shuffled_fisher_p": 0.4073
+      },
+      "Motif_A_hDxxxxD_4aa": {
+        "segments_hits": 157,
+        "segments_n": 626,
+        "segments_pct": 25.08,
+        "dinoSL_ctrl_hits": 110,
+        "dinoSL_ctrl_n": 509,
+        "dinoSL_ctrl_pct": 21.61,
+        "vs_dinoSL_OR": 1.214,
+        "vs_dinoSL_fisher_p": 0.1816,
+        "aa_shuffled_ctrl_hits": 636,
+        "aa_shuffled_ctrl_n": 3130,
+        "aa_shuffled_ctrl_pct": 20.32,
+        "vs_aa_shuffled_OR": 1.313,
+        "vs_aa_shuffled_fisher_p": 0.008571
+      },
+      "Motif_A_strict_palm_4aa": {
+        "segments_hits": 26,
+        "segments_n": 626,
+        "segments_pct": 4.15,
+        "dinoSL_ctrl_hits": 17,
+        "dinoSL_ctrl_n": 509,
+        "dinoSL_ctrl_pct": 3.34,
+        "vs_dinoSL_OR": 1.254,
+        "vs_dinoSL_fisher_p": 0.5336,
+        "aa_shuffled_ctrl_hits": 88,
+        "aa_shuffled_ctrl_n": 3130,
+        "aa_shuffled_ctrl_pct": 2.81,
+        "vs_aa_shuffled_OR": 1.498,
+        "vs_aa_shuffled_fisher_p": 0.09563
+      },
+      "Motif_FA_pair_4aa": {
+        "segments_hits": 19,
+        "segments_n": 626,
+        "segments_pct": 3.04,
+        "dinoSL_ctrl_hits": 12,
+        "dinoSL_ctrl_n": 509,
+        "dinoSL_ctrl_pct": 2.36,
+        "vs_dinoSL_OR": 1.296,
+        "vs_dinoSL_fisher_p": 0.584,
+        "aa_shuffled_ctrl_hits": 68,
+        "aa_shuffled_ctrl_n": 3130,
+        "aa_shuffled_ctrl_pct": 2.17,
+        "vs_aa_shuffled_OR": 1.409,
+        "vs_aa_shuffled_fisher_p": 0.1908
+      },
+      "Motif_A_Lenar_DxxxxxD_5aa": {
+        "segments_hits": 161,
+        "segments_n": 626,
+        "segments_pct": 25.72,
+        "dinoSL_ctrl_hits": 77,
+        "dinoSL_ctrl_n": 509,
+        "dinoSL_ctrl_pct": 15.13,
+        "vs_dinoSL_OR": 1.943,
+        "vs_dinoSL_fisher_p": 1.41e-05,
+        "aa_shuffled_ctrl_hits": 646,
+        "aa_shuffled_ctrl_n": 3130,
+        "aa_shuffled_ctrl_pct": 20.64,
+        "vs_aa_shuffled_OR": 1.331,
+        "vs_aa_shuffled_fisher_p": 0.005544
+      },
+      "Motif_A_Narna_DxxxxSTD_5aa": {
+        "segments_hits": 68,
+        "segments_n": 626,
+        "segments_pct": 10.86,
+        "dinoSL_ctrl_hits": 30,
+        "dinoSL_ctrl_n": 509,
+        "dinoSL_ctrl_pct": 5.89,
+        "vs_dinoSL_OR": 1.946,
+        "vs_dinoSL_fisher_p": 0.002907,
+        "aa_shuffled_ctrl_hits": 385,
+        "aa_shuffled_ctrl_n": 3130,
+        "aa_shuffled_ctrl_pct": 12.3,
+        "vs_aa_shuffled_OR": 0.869,
+        "vs_aa_shuffled_fisher_p": 0.3466
+      },
+      "Motif_FA_Lenar_pair_5aa": {
+        "segments_hits": 19,
+        "segments_n": 626,
+        "segments_pct": 3.04,
+        "dinoSL_ctrl_hits": 5,
+        "dinoSL_ctrl_n": 509,
+        "dinoSL_ctrl_pct": 0.98,
+        "vs_dinoSL_OR": 3.155,
+        "vs_dinoSL_fisher_p": 0.02099,
+        "aa_shuffled_ctrl_hits": 80,
+        "aa_shuffled_ctrl_n": 3130,
+        "aa_shuffled_ctrl_pct": 2.56,
+        "vs_aa_shuffled_OR": 1.193,
+        "vs_aa_shuffled_fisher_p": 0.4943
+      }
+    }
+  },
+  "killer_test_B_3d_structural_palm_geometry": {
+    "esmfold_api_status": {
+      "endpoint": "https://api.esmatlas.com/foldSequence/v1/pdb/",
+      "http_status": 410,
+      "note": "Public Meta ESM Atlas API returned HTTP 410 Gone (retired); verified against solved Lenarviricota RdRp crystal structure (Qbeta 3MMP chain G) and live Foldseek API (BFVD v3 + PDB100)."
+    },
+    "solved_lenarviricota_rdrp_reference": {
+      "pdb_id": "3MMP",
+      "chain": "G",
+      "organism": "Enterobacteria phage Qbeta (Leviviridae, phylum Lenarviricota \u2014 same phylum as Narnaviridae/Splipalmiviruses)",
+      "length_aa": 549,
+      "motif_A_sequence": "ATVDLSAASDS (D274..D280, 5-aa spacing DxxxxxD)",
+      "motif_B_sequence": "MGNGYTFELES",
+      "motif_C_sequence": "TVYGDDIIL (D359, D360)",
+      "catalytic_triad_geometry_angstrom": {
+        "D_A1_to_D_C1_CA": 6.59,
+        "D_A1_to_D_C2_CA": 5.79,
+        "D_A2_to_D_C1_CA": 10.78,
+        "D_A1_to_D_A2_CA": 13.92,
+        "D_A1_to_D_C1_CG": 6.03,
+        "D_A1_to_D_C2_CG": 6.44,
+        "D_A2_to_D_C1_CG": 9.41
+      },
+      "arctic_motif_A_second_aspartate_implication": "In Lenarviricota RdRps (3MMP), D_A1 (D274) and D_C1/D_C2 (D359/D360) chelate the two catalytic Mg2+ ions at 5.8-6.6 A CA-CA (6.0-6.4 A CG-CG), whereas D_A2 (D280, 9.4-10.8 A from D_C1) forms the hydrogen bond recognizing the 2'-OH of incoming rNTPs. Loss of D_A2 (as reported by Anthropic in the Arctic N-half, and seen in our pan-oceanic dark family ERR1719296_824044 in Arctic) severely compromises rNTP discrimination or marks catalytic inactivation/pseudogenization unless complemented in trans."
+    },
+    "live_foldseek_api_benchmark_3MMP_chainG": {
+      "bfvd_v3": {
+        "n_top_saved": 8,
+        "top_hit": {
+          "target": "A0A2U8UHR3 RNA-directed RNA polymerase (EC 2.7.7.48) (RNA replicase beta chain)",
+          "eval": 4.943e-95,
+          "score": 3849,
+          "prob": 1,
+          "seqId": 96.4
+        }
+      },
+      "pdb100": {
+        "n_top_saved": 8,
+        "top_hit": {
+          "target": "3mmp-assembly1.cif.gz_G Structure of the Qb replicase, an RNA-dependent RNA polymerase consisting of viral and host proteins",
+          "eval": 0,
+          "score": 4819,
+          "prob": 1,
+          "seqId": 100
+        }
+      }
+    },
+    "anthropic_structural_claim_evaluation": {
+      "anthropic_reported_pLDDT": "62-70 (3 ESMFold2 seeds)",
+      "anthropic_reported_foldseek_E": 6e-06,
+      "benchmark_3MMP_foldseek_BFVD_E": 4.943e-95,
+      "caveat": "pLDDT 62-70 is borderline/low-medium backbone confidence, and Foldseek E=6e-6 without prefilter on an artificially concatenated chimera is 89 orders of magnitude weaker than authentic Lenarviricota RdRps in BFVD v3 (E=4.9e-95). Without released sequences/PDB coordinates or verified catalytic triad spacing (D_A1-D_C1 ~6 A), the structural claim remains unverified on independent public data."
+    }
+  },
+  "killer_test_C_core_families_and_dN_dS": {
+    "pfam_rna_metabolism_domains_in_canonical_segments_cut_ga": {
+      "BTB": {
+        "n_segments": 2,
+        "oceans": [
+          "arctic",
+          "st67"
+        ],
+        "best_hit": {
+          "orf": "st67|ERR1719296|ERR1719296_54343|Lnt=1272|Laa=410",
+          "ocean": "st67",
+          "evalue": 8.7e-28,
+          "score": 92.4
+        }
+      },
+      "DEAD": {
+        "n_segments": 2,
+        "oceans": [
+          "arctic",
+          "st67"
+        ],
+        "best_hit": {
+          "orf": "st67|ERR1719296|ERR1719296_90913|Lnt=1318|Laa=389",
+          "ocean": "st67",
+          "evalue": 1.9e-44,
+          "score": 147.0
+        }
+      },
+      "Helicase_C": {
+        "n_segments": 1,
+        "oceans": [
+          "st67"
+        ],
+        "best_hit": {
+          "orf": "st67|ERR1719296|ERR1719296_90913|Lnt=1318|Laa=389",
+          "ocean": "st67",
+          "evalue": 3.8e-34,
+          "score": 112.9
+        }
+      },
+      "NUDIX": {
+        "n_segments": 2,
+        "oceans": [
+          "arctic"
+        ],
+        "best_hit": {
+          "orf": "arctic|SRR39733258|SRR39733258_71721|Lnt=899|Laa=288",
+          "ocean": "arctic",
+          "evalue": 7.9e-16,
+          "score": 54.0
+        }
+      },
+      "PPR": {
+        "n_segments": 1,
+        "oceans": [
+          "st81"
+        ],
+        "best_hit": {
+          "orf": "st81|ERR1740121|ERR1740121_462618|Lnt=819|Laa=269",
+          "ocean": "st81",
+          "evalue": 2.1e-27,
+          "score": 89.2
+        }
+      },
+      "PTS_2-RNA": {
+        "n_segments": 4,
+        "oceans": [
+          "arctic",
+          "st67",
+          "st81"
+        ],
+        "best_hit": {
+          "orf": "st81|ERR1740121|ERR1740121_999284|Lnt=903|Laa=284",
+          "ocean": "st81",
+          "evalue": 2.6e-21,
+          "score": 72.1
+        }
+      },
+      "RNase_T": {
+        "n_segments": 3,
+        "oceans": [
+          "arctic",
+          "st81"
+        ],
+        "best_hit": {
+          "orf": "arctic|SRR39733258|SRR39733258_68088|Lnt=1262|Laa=420",
+          "ocean": "arctic",
+          "evalue": 8.1e-13,
+          "score": 44.9
+        }
+      },
+      "RRM_1": {
+        "n_segments": 10,
+        "oceans": [
+          "arctic",
+          "baltic",
+          "st67",
+          "st81"
+        ],
+        "best_hit": {
+          "orf": "st67|ERR1719296|ERR1719296_169862|Lnt=1285|Laa=358",
+          "ocean": "st67",
+          "evalue": 2.5e-38,
+          "score": 125.5
+        }
+      },
+      "Viral_helicase1": {
+        "n_segments": 1,
+        "oceans": [
+          "arctic"
+        ],
+        "best_hit": {
+          "orf": "arctic|SRR39733258|SRR39733258_350453|Lnt=2168|Laa=622",
+          "ocean": "arctic",
+          "evalue": 1.5e-12,
+          "score": 43.4
+        }
+      }
+    },
+    "capsid_proteins_found": 0,
+    "core_functional_summary": "Zero viral capsid/structural proteins appear in any conserved cross-ocean segment family (matching capsidless narnavirus/splipalmivirus biology). Instead, conserved recognizable enzymes are heavily enriched in RNA metabolism: KptA RNA 2'-phosphotransferase (PF01885, E=2.6e-21, Stn81+Stn67+Arctic), RNase_T/REXO4 3'->5' RNA exonuclease (PF00929, E=8.1e-13, Stn81+Arctic + all 8 oceans), Viral_helicase1 SF1 helicase (PF01443, E=1.5e-12, Arctic), DEAD/Helicase_C (PF00270/71, E=1.9e-44), NUDIX decapping hydrolase (PF00293, E=7.9e-16), NPPF-motif RNA methyltransferase (ERR1719296_436735, 8/8 oceans, double-ended 12-bp panhandle in Stn67), RRM_1/RBP1 (PF00076, E=2.5e-38, 5 oceans), PPR (PF01535, E=2.1e-27, 4 oceans), and BTB/MATH (PF00651, E=8.7e-28). Alongside these RNA-processing enzymes, several eukaryotic host families (dynein, PRKX, PI5K, MRP1, Cyclin-O, eS7) and 5+ pure single-copy orphan core families (under strong purifying selection dN/dS=0.065-0.272) span 3-6 oceans.",
+    "pan_oceanic_single_copy_dark_core_dN_dS": {
+      "ERR1719296_415312": {
+        "note": "Single-copy 6-ocean dark core (1-1-1-1-1 in Stn81/Stn67/6349682/1711972/550514 + Arctic SRR39733258_83810 with Arctic 3'-end TTACTATACAAG); Arctic vs Stn81 = 23.3% aa id",
+        "oceans_recovered": 6,
+        "arctic_vs_st81_aa_pct": 23.3,
+        "pairwise_dN_dS": {
+          "ERR1740121_vs_ERR1719296": {
+            "aligned_codons": 309,
+            "pN": 0.1666,
+            "pS": 0.734,
+            "pN_pS": 0.227,
+            "dN": 0.1884,
+            "dS": 2.8858,
+            "dN_dS": 0.0653,
+            "synonymous_saturated": false
+          },
+          "ERR1719296_vs_ERR1711972": {
+            "aligned_codons": 301,
+            "pN": 0.3874,
+            "pS": 0.7491,
+            "pN_pS": 0.5172,
+            "dN": 0.5451,
+            "dS": null,
+            "dN_dS": null,
+            "synonymous_saturated": true
+          },
+          "ERR1740121_vs_ERR550514": {
+            "aligned_codons": 161,
+            "pN": 0.4287,
+            "pS": 0.8425,
+            "pN_pS": 0.5088,
+            "dN": 0.6358,
+            "dS": null,
+            "dN_dS": null,
+            "synonymous_saturated": true
+          }
+        }
+      },
+      "ERR1719296_824044": {
+        "note": "Single-copy pan-oceanic dark core (Stn81/Stn67/1711972/550514 + Arctic SRR39733258_28717); carries conserved DxxxxD (GFDPCGED/GFDPLGED/AFDPLLED/GYDPGGQD) in 4 oceans broken in Arctic (FPWLAPDER); Arctic vs Stn81 = 29.1% aa id",
+        "oceans_recovered": 5,
+        "arctic_vs_st81_aa_pct": 29.1,
+        "pairwise_dN_dS": {
+          "ERR1740121_vs_ERR1719296": {
+            "aligned_codons": 239,
+            "pN": 0.2243,
+            "pS": 0.6473,
+            "pN_pS": 0.3465,
+            "dN": 0.2665,
+            "dS": 1.4915,
+            "dN_dS": 0.1787,
+            "synonymous_saturated": false
+          },
+          "ERR1719296_vs_ERR1711972": {
+            "aligned_codons": 223,
+            "pN": 0.4503,
+            "pS": 0.715,
+            "pN_pS": 0.6298,
+            "dN": 0.6881,
+            "dS": 2.2983,
+            "dN_dS": 0.2994,
+            "synonymous_saturated": false
+          },
+          "ERR1740121_vs_ERR550514": {
+            "aligned_codons": 190,
+            "pN": 0.5446,
+            "pS": 0.7029,
+            "pN_pS": 0.7748,
+            "dN": 0.9715,
+            "dS": 2.0762,
+            "dN_dS": 0.4679,
+            "synonymous_saturated": false
+          }
+        }
+      },
+      "ERR1719296_223169": {
+        "note": "Single-copy 6-ocean dark core (5/5 core Tara + Arctic SRR39733258_16853); Arctic vs Stn81 = 19.7% aa id",
+        "oceans_recovered": 6,
+        "arctic_vs_st81_aa_pct": 19.7,
+        "pairwise_dN_dS": {
+          "ERR1740121_vs_ERR1719296": {
+            "aligned_codons": 357,
+            "pN": 0.4001,
+            "pS": 0.7045,
+            "pN_pS": 0.5679,
+            "dN": 0.5718,
+            "dS": 2.1013,
+            "dN_dS": 0.2721,
+            "synonymous_saturated": false
+          },
+          "ERR1719296_vs_ERR1711972": {
+            "aligned_codons": 172,
+            "pN": 0.3812,
+            "pS": 0.7148,
+            "pN_pS": 0.5332,
+            "dN": 0.5323,
+            "dS": 2.2953,
+            "dN_dS": 0.2319,
+            "synonymous_saturated": false
+          },
+          "ERR1740121_vs_ERR550514": {
+            "aligned_codons": 166,
+            "pN": 0.5165,
+            "pS": 0.7393,
+            "pN_pS": 0.6987,
+            "dN": 0.8752,
+            "dS": 3.1877,
+            "dN_dS": 0.2746,
+            "synonymous_saturated": false
+          }
+        }
+      },
+      "ERR1740121_1405350": {
+        "note": "Single-copy 6-ocean dark core (5/5 core Tara + Arctic SRR39733258_344632); Arctic vs Stn81 = 18.2% aa id",
+        "oceans_recovered": 6,
+        "arctic_vs_st81_aa_pct": 18.2,
+        "pairwise_dN_dS": {
+          "ERR1740121_vs_ERR1719296": {
+            "aligned_codons": 177,
+            "pN": 0.3665,
+            "pS": 0.7048,
+            "pN_pS": 0.52,
+            "dN": 0.503,
+            "dS": 2.1065,
+            "dN_dS": 0.2388,
+            "synonymous_saturated": false
+          },
+          "ERR1719296_vs_ERR1711972": {
+            "aligned_codons": 123,
+            "pN": 0.5177,
+            "pS": 0.6611,
+            "pN_pS": 0.783,
+            "dN": 0.8789,
+            "dS": 1.5998,
+            "dN_dS": 0.5494,
+            "synonymous_saturated": false
+          },
+          "ERR1740121_vs_ERR550514": {
+            "aligned_codons": 135,
+            "pN": 0.4001,
+            "pS": 0.868,
+            "pN_pS": 0.4609,
+            "dN": 0.5718,
+            "dS": null,
+            "dN_dS": null,
+            "synonymous_saturated": true
+          }
+        }
+      },
+      "ERR1719296_436735": {
+        "note": "Pan-oceanic (8/8 oceans) NPPF-motif Rossmann-fold RNA methyltransferase (double-ended 12-bp panhandle in Stn 67 1,764 nt + Stn 81 ERR1740121_205460)",
+        "oceans_recovered": 8,
+        "arctic_vs_st81_aa_pct": null,
+        "pairwise_dN_dS": {
+          "ERR1740121_vs_ERR1719296": {
+            "aligned_codons": 263,
+            "pN": 0.5946,
+            "pS": 0.7766,
+            "pN_pS": 0.7656,
+            "dN": 1.1805,
+            "dS": null,
+            "dN_dS": null,
+            "synonymous_saturated": true
+          },
+          "ERR1719296_vs_ERR1711972": {
+            "aligned_codons": 219,
+            "pN": 0.3832,
+            "pS": 0.7214,
+            "pN_pS": 0.5312,
+            "dN": 0.5364,
+            "dS": 2.4507,
+            "dN_dS": 0.2189,
+            "synonymous_saturated": false
+          },
+          "ERR1740121_vs_ERR550514": {
+            "aligned_codons": 122,
+            "pN": 0.5491,
+            "pS": 0.7117,
+            "pN_pS": 0.7715,
+            "dN": 0.9878,
+            "dS": 2.2312,
+            "dN_dS": 0.4427,
+            "synonymous_saturated": false
+          }
+        }
+      }
+    },
+    "segment_miner_9ocean_core_integration": {
+      "six_ocean_benchmark": {
+        "oceans": [
+          "antarctic",
+          "arctic",
+          "err550514",
+          "err6349682",
+          "st67",
+          "st81"
+        ],
+        "total_families": 1156,
+        "families_in_ge3_oceans": 9
+      },
+      "core_families_ge3_of_9_oceans": [
+        {
+          "rep": "SRR29179197|SRR29179197_305753",
+          "n_members": 44,
+          "n_oceans": 5,
+          "oceans": [
+            "antarctic",
+            "arctic",
+            "baltic",
+            "st67",
+            "st81"
+          ],
+          "members_by_ocean": {
+            "arctic": 1,
+            "st81": 2,
+            "st67": 8,
+            "baltic": 30,
+            "antarctic": 3
+          },
+          "sample_members": [
+            "SRR39733258|SRR39733258_375906",
+            "ERR1740121|ERR1740121_1239114",
+            "ERR1740121|ERR1740121_1884263",
+            "ERR1719296|ERR1719296_80165",
+            "ERR1719296|ERR1719296_162559",
+            "ERR1719296|ERR1719296_169862",
+            "ERR1719296|ERR1719296_178190",
+            "ERR1719296|ERR1719296_181147"
+          ],
+          "best_sprot": "sp|Q9C652|RBP1_ARATH RNA-binding protein 1 OS=Arabidopsis thaliana OX=3702 GN=RBP1 PE=2 SV=1",
+          "best_sprot_evalue": 2.901e-26,
+          "category": "rna_metabolism"
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_419672",
+          "n_members": 11,
+          "n_oceans": 5,
+          "oceans": [
+            "antarctic",
+            "arctic",
+            "err550514",
+            "err6349682",
+            "st201"
+          ],
+          "members_by_ocean": {
+            "arctic": 3,
+            "st201": 2,
+            "antarctic": 3,
+            "err6349682": 1,
+            "err550514": 2
+          },
+          "sample_members": [
+            "SRR39733258|SRR39733258_23251",
+            "SRR39733258|SRR39733258_242128",
+            "SRR39733258|SRR39733258_419672",
+            "ERR6349735|ERR6349735_1100502",
+            "ERR6349735|ERR6349735_2158108",
+            "SRR29179197|SRR29179197_123558",
+            "SRR29179197|SRR29179197_504657",
+            "SRR29179197|SRR29179197_793470"
+          ],
+          "best_sprot": "sp|I7M9J2|DYH4_TETTS Dynein axonemal heavy chain beta OS=Tetrahymena thermophila (strain SB210) OX=312017 GN=TTHERM_0049",
+          "best_sprot_evalue": 0.0,
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "rep": "ERR6349682|ERR6349682_61261",
+          "n_members": 5,
+          "n_oceans": 4,
+          "oceans": [
+            "antarctic",
+            "arctic",
+            "err550514",
+            "err6349682"
+          ],
+          "members_by_ocean": {
+            "arctic": 2,
+            "antarctic": 1,
+            "err6349682": 1,
+            "err550514": 1
+          },
+          "sample_members": [
+            "SRR39733258|SRR39733258_12596",
+            "SRR39733258|SRR39733258_270886",
+            "SRR29179197|SRR29179197_343215",
+            "ERR6349682|ERR6349682_61261",
+            "ERR550514|ERR550514_770634"
+          ],
+          "best_sprot": "ORPHAN",
+          "best_sprot_evalue": null,
+          "category": "orphan"
+        },
+        {
+          "rep": "ERR15133527|ERR15133527_137025",
+          "n_members": 38,
+          "n_oceans": 3,
+          "oceans": [
+            "antarctic",
+            "arctic",
+            "baltic"
+          ],
+          "members_by_ocean": {
+            "arctic": 3,
+            "baltic": 31,
+            "antarctic": 4
+          },
+          "sample_members": [
+            "SRR39733258|SRR39733258_75837",
+            "SRR39733258|SRR39733258_82888",
+            "SRR39733258|SRR39733258_101057",
+            "ERR15133526|ERR15133526_91654",
+            "ERR15133526|ERR15133526_154579",
+            "ERR15133526|ERR15133526_186624",
+            "ERR15133526|ERR15133526_233035",
+            "ERR15133526|ERR15133526_250598"
+          ],
+          "best_sprot": "sp|Q2XVR5|SC4AA_TETNG Sodium channel protein type 4 subunit alpha A OS=Tetraodon nigroviridis OX=99883 GN=scn4aa PE=3 SV",
+          "best_sprot_evalue": 2.68e-11,
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "rep": "ERR1719296|ERR1719296_436526",
+          "n_members": 19,
+          "n_oceans": 3,
+          "oceans": [
+            "arctic",
+            "err6349682",
+            "st67"
+          ],
+          "members_by_ocean": {
+            "arctic": 1,
+            "st67": 16,
+            "err6349682": 2
+          },
+          "sample_members": [
+            "SRR39733258|SRR39733258_255870",
+            "ERR1719296|ERR1719296_44397",
+            "ERR1719296|ERR1719296_119391",
+            "ERR1719296|ERR1719296_120716",
+            "ERR1719296|ERR1719296_155445",
+            "ERR1719296|ERR1719296_170177",
+            "ERR1719296|ERR1719296_229092",
+            "ERR1719296|ERR1719296_263908"
+          ],
+          "best_sprot": "sp|Q9SLG9|PI5K5_ARATH Phosphatidylinositol 4-phosphate 5-kinase 5 OS=Arabidopsis thaliana OX=3702 GN=PIP5K5 PE=2 SV=1",
+          "best_sprot_evalue": 5.874e-35,
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "rep": "ERR1719296|ERR1719296_233988",
+          "n_members": 6,
+          "n_oceans": 3,
+          "oceans": [
+            "baltic",
+            "st201",
+            "st67"
+          ],
+          "members_by_ocean": {
+            "st67": 2,
+            "baltic": 3,
+            "st201": 1
+          },
+          "sample_members": [
+            "ERR1719296|ERR1719296_136791",
+            "ERR1719296|ERR1719296_233988",
+            "ERR15133526|ERR15133526_327213",
+            "ERR15133527|ERR15133527_101645",
+            "ERR15133527|ERR15133527_217041",
+            "ERR6349735|ERR6349735_1048367"
+          ],
+          "best_sprot": "sp|Q9LZ82|BTR1_ARATH Protein BTR1 OS=Arabidopsis thaliana OX=3702 GN=BTR1 PE=1 SV=1",
+          "best_sprot_evalue": 5.263e-13,
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "rep": "ERR6349731|ERR6349731_748819",
+          "n_members": 6,
+          "n_oceans": 3,
+          "oceans": [
+            "antarctic",
+            "err6349682",
+            "st201"
+          ],
+          "members_by_ocean": {
+            "st201": 3,
+            "antarctic": 2,
+            "err6349682": 1
+          },
+          "sample_members": [
+            "ERR6349731|ERR6349731_748819",
+            "ERR6349735|ERR6349735_768006",
+            "ERR6349735|ERR6349735_2372727",
+            "SRR29179197|SRR29179197_81773",
+            "SRR29179197|SRR29179197_1693203",
+            "ERR6349682|ERR6349682_3268978"
+          ],
+          "best_sprot": "sp|P51817|PRKX_HUMAN cAMP-dependent protein kinase catalytic subunit PRKX OS=Homo sapiens OX=9606 GN=PRKX PE=1 SV=1",
+          "best_sprot_evalue": 2.58e-111,
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_185313",
+          "n_members": 4,
+          "n_oceans": 3,
+          "oceans": [
+            "arctic",
+            "err6349682",
+            "st201"
+          ],
+          "members_by_ocean": {
+            "arctic": 1,
+            "st201": 2,
+            "err6349682": 1
+          },
+          "sample_members": [
+            "SRR39733258|SRR39733258_185313",
+            "ERR6349731|ERR6349731_493180",
+            "ERR6349735|ERR6349735_884957",
+            "ERR6349682|ERR6349682_952170"
+          ],
+          "best_sprot": "ORPHAN",
+          "best_sprot_evalue": null,
+          "category": "orphan"
+        },
+        {
+          "rep": "ERR6349735|ERR6349735_71091",
+          "n_members": 4,
+          "n_oceans": 3,
+          "oceans": [
+            "antarctic",
+            "err6349682",
+            "st201"
+          ],
+          "members_by_ocean": {
+            "st201": 2,
+            "antarctic": 1,
+            "err6349682": 1
+          },
+          "sample_members": [
+            "ERR6349731|ERR6349731_15459",
+            "ERR6349735|ERR6349735_71091",
+            "SRR29179197|SRR29179197_225517",
+            "ERR6349682|ERR6349682_241394"
+          ],
+          "best_sprot": "sp|Q6UR05|MRP1_CANLF ATP-binding cassette sub-family C member 1 OS=Canis lupus familiaris OX=9615 GN=ABCC1 PE=1 SV=1",
+          "best_sprot_evalue": 1.605e-231,
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "rep": "ERR1740121|ERR1740121_603261",
+          "n_members": 3,
+          "n_oceans": 3,
+          "oceans": [
+            "arctic",
+            "st67",
+            "st81"
+          ],
+          "members_by_ocean": {
+            "arctic": 1,
+            "st81": 1,
+            "st67": 1
+          },
+          "sample_members": [
+            "SRR39733258|SRR39733258_38899",
+            "ERR1740121|ERR1740121_603261",
+            "ERR1719296|ERR1719296_171453"
+          ],
+          "best_sprot": "ORPHAN",
+          "best_sprot_evalue": null,
+          "category": "orphan"
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_259893",
+          "n_members": 3,
+          "n_oceans": 3,
+          "oceans": [
+            "arctic",
+            "st67",
+            "st81"
+          ],
+          "members_by_ocean": {
+            "arctic": 1,
+            "st81": 1,
+            "st67": 1
+          },
+          "sample_members": [
+            "SRR39733258|SRR39733258_259893",
+            "ERR1740121|ERR1740121_1328938",
+            "ERR1719296|ERR1719296_54343"
+          ],
+          "best_sprot": "sp|Q9M8J9|BPM2_ARATH BTB/POZ and MATH domain-containing protein 2 OS=Arabidopsis thaliana OX=3702 GN=BPM2 PE=1 SV=1",
+          "best_sprot_evalue": 9.693e-23,
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "rep": "ERR1719296|ERR1719296_94585",
+          "n_members": 3,
+          "n_oceans": 3,
+          "oceans": [
+            "arctic",
+            "st67",
+            "st81"
+          ],
+          "members_by_ocean": {
+            "arctic": 1,
+            "st81": 1,
+            "st67": 1
+          },
+          "sample_members": [
+            "SRR39733258|SRR39733258_269383",
+            "ERR1740121|ERR1740121_999284",
+            "ERR1719296|ERR1719296_94585"
+          ],
+          "best_sprot": "sp|B1VP90|KPTA_STRGG Probable RNA 2'-phosphotransferase OS=Streptomyces griseus subsp. griseus (strain JCM 4626 / CBS 65",
+          "best_sprot_evalue": 1.001e-11,
+          "category": "rna_metabolism"
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_612466",
+          "n_members": 3,
+          "n_oceans": 3,
+          "oceans": [
+            "antarctic",
+            "arctic",
+            "st201"
+          ],
+          "members_by_ocean": {
+            "arctic": 1,
+            "st201": 1,
+            "antarctic": 1
+          },
+          "sample_members": [
+            "SRR39733258|SRR39733258_612466",
+            "ERR6349735|ERR6349735_1506939",
+            "SRR29179197|SRR29179197_284977"
+          ],
+          "best_sprot": "sp|Q9XH45|RS7_BRAOL Small ribosomal subunit protein eS7 OS=Brassica oleracea OX=3712 GN=RPS7 PE=2 SV=1",
+          "best_sprot_evalue": 1.061e-77,
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "rep": "SRR29179197|SRR29179197_1155494",
+          "n_members": 3,
+          "n_oceans": 3,
+          "oceans": [
+            "antarctic",
+            "err6349682",
+            "st81"
+          ],
+          "members_by_ocean": {
+            "st81": 1,
+            "antarctic": 1,
+            "err6349682": 1
+          },
+          "sample_members": [
+            "ERR1740121|ERR1740121_462618",
+            "SRR29179197|SRR29179197_1155494",
+            "ERR6349682|ERR6349682_783025"
+          ],
+          "best_sprot": "sp|Q76C99|RF1_ORYSI Protein Rf1, mitochondrial OS=Oryza sativa subsp. indica OX=39946 GN=Rf1 PE=2 SV=1",
+          "best_sprot_evalue": 4.758e-28,
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "rep": "ERR550514|ERR550514_33003",
+          "n_members": 3,
+          "n_oceans": 3,
+          "oceans": [
+            "err550514",
+            "st67",
+            "st81"
+          ],
+          "members_by_ocean": {
+            "st81": 1,
+            "st67": 1,
+            "err550514": 1
+          },
+          "sample_members": [
+            "ERR1740121|ERR1740121_3446952",
+            "ERR1719296|ERR1719296_145559",
+            "ERR550514|ERR550514_33003"
+          ],
+          "best_sprot": "ORPHAN",
+          "best_sprot_evalue": null,
+          "category": "orphan"
+        },
+        {
+          "rep": "ERR1719296|ERR1719296_346413",
+          "n_members": 3,
+          "n_oceans": 3,
+          "oceans": [
+            "baltic",
+            "st201",
+            "st67"
+          ],
+          "members_by_ocean": {
+            "st67": 1,
+            "baltic": 1,
+            "st201": 1
+          },
+          "sample_members": [
+            "ERR1719296|ERR1719296_346413",
+            "ERR15133526|ERR15133526_231848",
+            "ERR6349731|ERR6349731_410603"
+          ],
+          "best_sprot": "ORPHAN",
+          "best_sprot_evalue": null,
+          "category": "orphan"
+        },
+        {
+          "rep": "ERR6349735|ERR6349735_13249",
+          "n_members": 3,
+          "n_oceans": 3,
+          "oceans": [
+            "antarctic",
+            "err6349682",
+            "st201"
+          ],
+          "members_by_ocean": {
+            "st201": 1,
+            "antarctic": 1,
+            "err6349682": 1
+          },
+          "sample_members": [
+            "ERR6349735|ERR6349735_13249",
+            "SRR29179197|SRR29179197_608592",
+            "ERR6349682|ERR6349682_407031"
+          ],
+          "best_sprot": "sp|Q6DHB1|DNAL1_DANRE Dynein axonemal light chain 1 OS=Danio rerio OX=7955 GN=dnal1 PE=2 SV=1",
+          "best_sprot_evalue": 8.024e-44,
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "rep": "ERR6349735|ERR6349735_1901009",
+          "n_members": 3,
+          "n_oceans": 3,
+          "oceans": [
+            "err1711972",
+            "err6349682",
+            "st201"
+          ],
+          "members_by_ocean": {
+            "st201": 1,
+            "err6349682": 1,
+            "err1711972": 1
+          },
+          "sample_members": [
+            "ERR6349735|ERR6349735_1901009",
+            "ERR6349682|ERR6349682_25313",
+            "ERR1711972|ERR1711972_138904"
+          ],
+          "best_sprot": "sp|Q32NM1|CCNOB_XENLA Cyclin-O protein B OS=Xenopus laevis OX=8355 GN=ccno-b PE=2 SV=1",
+          "best_sprot_evalue": 1.116e-19,
+          "category": "eukaryotic_cellular"
+        }
+      ]
+    }
+  }
+}

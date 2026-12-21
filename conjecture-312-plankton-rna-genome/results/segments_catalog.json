@@ -1,0 +1,2962 @@
+{
+  "flagship_sets": {
+    "arctic": {
+      "n_segments": 362,
+      "total_kb": 356.73,
+      "tiers": {
+        "3_utr": 187,
+        "5_motif": 135,
+        "both_ends": 40
+      },
+      "length_nt": {
+        "min": 300,
+        "p25": 426,
+        "median": 949,
+        "mean": 985.448,
+        "p75": 1406,
+        "max": 3858
+      },
+      "ka_coverage": {
+        "min": 3.5,
+        "p25": 9.44,
+        "median": 19.14,
+        "mean": 19.252,
+        "p75": 25.79,
+        "max": 147.77
+      },
+      "orf_architecture": {
+        "n_with_orf_ge60aa": 361,
+        "n_single_orf_ge100aa": 231,
+        "n_multi_orf_ge100aa": 49,
+        "n_no_orf_ge100aa": 82,
+        "orf_aa_len": {
+          "min": 0,
+          "p25": 104,
+          "median": 256,
+          "mean": 266.45,
+          "p75": 388,
+          "max": 1263
+        },
+        "coding_fraction": {
+          "min": 0.0,
+          "p25": 0.724,
+          "median": 0.84,
+          "mean": 0.792,
+          "p75": 0.893,
+          "max": 1.0
+        }
+      },
+      "composition_mean": {
+        "A": 0.2467,
+        "C": 0.2715,
+        "G": 0.2716,
+        "T": 0.2102,
+        "GC": 0.5432,
+        "G2": 0.221,
+        "GC3": 0.5762,
+        "A3": 0.2164,
+        "T3": 0.2046,
+        "TpA_OE": 0.6563,
+        "CpG_OE": 0.873
+      },
+      "terminal_forensics": {
+        "n_5p_ctcaag": 177,
+        "n_5p_extend_upstream_of_ctcaag": 76,
+        "n_5p_dino_sl_match": 60,
+        "dino_sl_extension_rate": 0.7895,
+        "up_len_stats": {
+          "min": 1,
+          "p25": 1,
+          "median": 3,
+          "mean": 6.105,
+          "p75": 6,
+          "max": 35
+        },
+        "3p_cttgag_g_run_dist": {
+          "0": 36
+        },
+        "3p_polya_after_cttgag_polyg": 0,
+        "3p_arctic_utr_motifs": {
+          "CTGTCAGAG[CT]GG": 61,
+          "GGTCCACCGGTCG": 30,
+          "TCCCCACAGG": 56,
+          "A[CT]AAGCTTGAG": 65
+        },
+        "3p_extends_into_rc_dino_sl": 3,
+        "panhandle_bp_all": {
+          "min": 3,
+          "p25": 4,
+          "median": 4,
+          "mean": 4.677,
+          "p75": 5,
+          "max": 9
+        },
+        "panhandle_bp_both_ends": {
+          "min": 3,
+          "p25": 4,
+          "median": 5,
+          "mean": 5.317,
+          "p75": 7,
+          "max": 9
+        },
+        "true_5p_motif_sl_extension": {
+          "n_true_5p_motif": 175,
+          "n_extend_upstream_any": 75,
+          "n_match_dino_sl_any": 61,
+          "rate_any": 0.8133,
+          "n_extend_upstream_tip_le18nt": 66,
+          "n_match_dino_sl_tip_le18nt": 61,
+          "rate_tip_le18nt": 0.9242
+        }
+      },
+      "control_comparison": {
+        "n_controls": 109,
+        "ctrl_cttgag_polyg_hits": 0,
+        "ctrl_arc3_utr_hits": 0,
+        "codon_usage_pearson_r": 0.7698,
+        "ctrl_mean_comp": {
+          "A": 0.2337,
+          "C": 0.2696,
+          "G": 0.2815,
+          "T": 0.2153,
+          "GC": 0.5511,
+          "G2": 0.1681,
+          "GC3": 0.6618,
+          "TpA_OE": 0.4592,
+          "CpG_OE": 0.8634
+        }
+      },
+      "both_ends_full_length_check": {
+        "n_both_ends": 40,
+        "median_nt": 1489.5,
+        "mean_nt": 1586,
+        "min_nt": 1033,
+        "max_nt": 3098,
+        "implied_full_length_segments_in_logan_c": 224.9
+      }
+    },
+    "st81": {
+      "n_segments": 94,
+      "total_kb": 84.75,
+      "tiers": {
+        "end_motif_polyG": 54,
+        "end_motif_trunc": 40
+      },
+      "length_nt": {
+        "min": 402,
+        "p25": 627,
+        "median": 819,
+        "mean": 901.543,
+        "p75": 1166,
+        "max": 1740
+      },
+      "ka_coverage": {
+        "min": 4.1,
+        "p25": 8.71,
+        "median": 11.57,
+        "mean": 12.614,
+        "p75": 13.63,
+        "max": 51.09
+      },
+      "orf_architecture": {
+        "n_with_orf_ge60aa": 93,
+        "n_single_orf_ge100aa": 69,
+        "n_multi_orf_ge100aa": 17,
+        "n_no_orf_ge100aa": 8,
+        "orf_aa_len": {
+          "min": 0,
+          "p25": 133,
+          "median": 196,
+          "mean": 220.436,
+          "p75": 325,
+          "max": 539
+        },
+        "coding_fraction": {
+          "min": 0.0,
+          "p25": 0.632,
+          "median": 0.726,
+          "mean": 0.717,
+          "p75": 0.842,
+          "max": 1.0
+        }
+      },
+      "composition_mean": {
+        "A": 0.2525,
+        "C": 0.2427,
+        "G": 0.34,
+        "T": 0.1649,
+        "GC": 0.5826,
+        "G2": 0.2945,
+        "GC3": 0.6212,
+        "A3": 0.2208,
+        "T3": 0.1474,
+        "TpA_OE": 0.5735,
+        "CpG_OE": 1.0793
+      },
+      "terminal_forensics": {
+        "n_5p_ctcaag": 1,
+        "n_5p_extend_upstream_of_ctcaag": 1,
+        "n_5p_dino_sl_match": 1,
+        "dino_sl_extension_rate": 1.0,
+        "up_len_stats": {
+          "min": 5,
+          "p25": 5,
+          "median": 5,
+          "mean": 5.0,
+          "p75": 5,
+          "max": 5
+        },
+        "3p_cttgag_g_run_dist": {
+          "0": 4,
+          "1": 5,
+          "2": 5,
+          "3": 1,
+          "4": 11,
+          "5": 27,
+          "6": 5
+        },
+        "3p_polya_after_cttgag_polyg": 3,
+        "3p_arctic_utr_motifs": {},
+        "3p_extends_into_rc_dino_sl": 0,
+        "panhandle_bp_all": {
+          "min": 2,
+          "p25": 4,
+          "median": 4,
+          "mean": 4.351,
+          "p75": 5,
+          "max": 8
+        },
+        "panhandle_bp_both_ends": {}
+      },
+      "control_comparison": {
+        "n_controls": 200,
+        "ctrl_cttgag_polyg_hits": 0,
+        "ctrl_arc3_utr_hits": 0,
+        "codon_usage_pearson_r": 0.6037,
+        "ctrl_mean_comp": {
+          "A": 0.1963,
+          "C": 0.2899,
+          "G": 0.3226,
+          "T": 0.1912,
+          "GC": 0.6125,
+          "G2": 0.2165,
+          "GC3": 0.7386,
+          "TpA_OE": 0.4186,
+          "CpG_OE": 0.9439
+        }
+      }
+    },
+    "st67": {
+      "n_segments": 172,
+      "total_kb": 200.43,
+      "tiers": {
+        "end_motif": 6,
+        "comp_shift": 158,
+        "st81_homolog": 8
+      },
+      "length_nt": {
+        "min": 520,
+        "p25": 882,
+        "median": 1091,
+        "mean": 1165.285,
+        "p75": 1446,
+        "max": 1924
+      },
+      "ka_coverage": {
+        "min": 12.21,
+        "p25": 23.75,
+        "median": 36.2,
+        "mean": 37.453,
+        "p75": 45.93,
+        "max": 102.82
+      },
+      "orf_architecture": {
+        "n_with_orf_ge60aa": 172,
+        "n_single_orf_ge100aa": 107,
+        "n_multi_orf_ge100aa": 65,
+        "n_no_orf_ge100aa": 0,
+        "orf_aa_len": {
+          "min": 128,
+          "p25": 230,
+          "median": 298,
+          "mean": 307.674,
+          "p75": 383,
+          "max": 571
+        },
+        "coding_fraction": {
+          "min": 0.378,
+          "p25": 0.711,
+          "median": 0.833,
+          "mean": 0.798,
+          "p75": 0.907,
+          "max": 0.999
+        }
+      },
+      "composition_mean": {
+        "A": 0.1918,
+        "C": 0.2912,
+        "G": 0.3566,
+        "T": 0.1603,
+        "GC": 0.6479,
+        "G2": 0.308,
+        "GC3": 0.7321,
+        "A3": 0.1343,
+        "T3": 0.1336,
+        "TpA_OE": 0.6473,
+        "CpG_OE": 0.9499
+      },
+      "terminal_forensics": {
+        "n_5p_ctcaag": 12,
+        "n_5p_extend_upstream_of_ctcaag": 7,
+        "n_5p_dino_sl_match": 3,
+        "dino_sl_extension_rate": 0.4286,
+        "up_len_stats": {
+          "min": 1,
+          "p25": 1,
+          "median": 2,
+          "mean": 2.0,
+          "p75": 3,
+          "max": 4
+        },
+        "3p_cttgag_g_run_dist": {
+          "3": 1,
+          "4": 4,
+          "9": 1
+        },
+        "3p_polya_after_cttgag_polyg": 0,
+        "3p_arctic_utr_motifs": {},
+        "3p_extends_into_rc_dino_sl": 0,
+        "panhandle_bp_all": {
+          "min": 3,
+          "p25": 4,
+          "median": 5,
+          "mean": 4.89,
+          "p75": 5,
+          "max": 12
+        },
+        "panhandle_bp_both_ends": {
+          "min": 12,
+          "p25": 12,
+          "median": 12,
+          "mean": 12.0,
+          "p75": 12,
+          "max": 12
+        }
+      },
+      "control_comparison": {
+        "n_controls": 200,
+        "ctrl_cttgag_polyg_hits": 0,
+        "ctrl_arc3_utr_hits": 0,
+        "codon_usage_pearson_r": 0.8486,
+        "ctrl_mean_comp": {
+          "A": 0.1999,
+          "C": 0.2819,
+          "G": 0.3183,
+          "T": 0.1999,
+          "GC": 0.6003,
+          "G2": 0.2148,
+          "GC3": 0.7284,
+          "TpA_OE": 0.4198,
+          "CpG_OE": 0.8882
+        }
+      }
+    },
+    "baltic": {
+      "n_segments": 201,
+      "total_kb": 199.5,
+      "tiers": {
+        "arc_homolog": 66,
+        "st67_homolog": 133,
+        "st81_homolog": 1,
+        "cttgag_polyg": 1
+      },
+      "length_nt": {
+        "min": 689,
+        "p25": 779,
+        "median": 916,
+        "mean": 992.537,
+        "p75": 1144,
+        "max": 1785
+      },
+      "ka_coverage": {
+        "min": 4.5,
+        "p25": 8.8,
+        "median": 12.77,
+        "mean": 23.004,
+        "p75": 21.01,
+        "max": 455.49
+      },
+      "orf_architecture": {
+        "n_with_orf_ge60aa": 201,
+        "n_single_orf_ge100aa": 173,
+        "n_multi_orf_ge100aa": 21,
+        "n_no_orf_ge100aa": 7,
+        "orf_aa_len": {
+          "min": 62,
+          "p25": 188,
+          "median": 232,
+          "mean": 243.527,
+          "p75": 283,
+          "max": 526
+        },
+        "coding_fraction": {
+          "min": 0.243,
+          "p25": 0.648,
+          "median": 0.763,
+          "mean": 0.737,
+          "p75": 0.879,
+          "max": 0.993
+        }
+      },
+      "composition_mean": {
+        "A": 0.2529,
+        "C": 0.2275,
+        "G": 0.282,
+        "T": 0.2376,
+        "GC": 0.5095,
+        "G2": 0.218,
+        "GC3": 0.5463,
+        "A3": 0.2032,
+        "T3": 0.2505,
+        "TpA_OE": 0.5184,
+        "CpG_OE": 0.7654
+      },
+      "terminal_forensics": {
+        "n_5p_ctcaag": 2,
+        "n_5p_extend_upstream_of_ctcaag": 1,
+        "n_5p_dino_sl_match": 0,
+        "dino_sl_extension_rate": 0.0,
+        "up_len_stats": {
+          "min": 42,
+          "p25": 42,
+          "median": 42,
+          "mean": 42.0,
+          "p75": 42,
+          "max": 42
+        },
+        "3p_cttgag_g_run_dist": {
+          "0": 3,
+          "3": 1
+        },
+        "3p_polya_after_cttgag_polyg": 0,
+        "3p_arctic_utr_motifs": {
+          "A[CT]AAGCTTGAG": 1
+        },
+        "3p_extends_into_rc_dino_sl": 0,
+        "panhandle_bp_all": {
+          "min": 3,
+          "p25": 4,
+          "median": 4,
+          "mean": 4.632,
+          "p75": 5,
+          "max": 14
+        },
+        "panhandle_bp_both_ends": {}
+      },
+      "control_comparison": null
+    }
+  },
+  "control_3p_specificity_full_sl_pool": {
+    "ERR1719296": {
+      "n_dino_sl_mRNAs_ge500bp": 526,
+      "cttgag_polyg_hits": 0,
+      "arctic_3utr_hits": 1
+    },
+    "ERR1740120": {
+      "n_dino_sl_mRNAs_ge500bp": 97,
+      "cttgag_polyg_hits": 0,
+      "arctic_3utr_hits": 0
+    },
+    "SRR39733258": {
+      "n_dino_sl_mRNAs_ge500bp": 37,
+      "cttgag_polyg_hits": 0,
+      "arctic_3utr_hits": 0
+    }
+  },
+  "clustering_stress_test": {
+    "arctic": {
+      "mmseqs_95": {
+        "n_proteins": 361,
+        "n_clusters": 361,
+        "reduction_pct": 0.0,
+        "n_multi_member_clusters": 0,
+        "proteins_in_multi_clusters": 0,
+        "max_cluster_size": 1,
+        "top10_cluster_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "mmseqs_70": {
+        "n_proteins": 361,
+        "n_clusters": 359,
+        "reduction_pct": 0.55,
+        "n_multi_member_clusters": 2,
+        "proteins_in_multi_clusters": 4,
+        "max_cluster_size": 2,
+        "top10_cluster_sizes": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "mmseqs_50": {
+        "n_proteins": 361,
+        "n_clusters": 354,
+        "reduction_pct": 1.94,
+        "n_multi_member_clusters": 7,
+        "proteins_in_multi_clusters": 14,
+        "max_cluster_size": 2,
+        "top10_cluster_sizes": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1
+        ]
+      },
+      "mmseqs_30": {
+        "n_proteins": 361,
+        "n_clusters": 345,
+        "reduction_pct": 4.43,
+        "n_multi_member_clusters": 15,
+        "proteins_in_multi_clusters": 31,
+        "max_cluster_size": 3,
+        "top10_cluster_sizes": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "profile_4iter_E1e5": {
+        "method": "mmseqs_profile_search_4iter_E1e-05",
+        "n_proteins": 361,
+        "n_families": 325,
+        "n_edges": 79,
+        "reduction_pct": 9.97,
+        "n_multi_member_families": 22,
+        "proteins_in_multi_families": 58,
+        "max_family_size": 9,
+        "top15_family_sizes": [
+          9,
+          6,
+          3,
+          3,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    "st67": {
+      "mmseqs_95": {
+        "n_proteins": 172,
+        "n_clusters": 172,
+        "reduction_pct": 0.0,
+        "n_multi_member_clusters": 0,
+        "proteins_in_multi_clusters": 0,
+        "max_cluster_size": 1,
+        "top10_cluster_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "mmseqs_70": {
+        "n_proteins": 172,
+        "n_clusters": 171,
+        "reduction_pct": 0.58,
+        "n_multi_member_clusters": 1,
+        "proteins_in_multi_clusters": 2,
+        "max_cluster_size": 2,
+        "top10_cluster_sizes": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "mmseqs_50": {
+        "n_proteins": 172,
+        "n_clusters": 167,
+        "reduction_pct": 2.91,
+        "n_multi_member_clusters": 4,
+        "proteins_in_multi_clusters": 9,
+        "max_cluster_size": 3,
+        "top10_cluster_sizes": [
+          3,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "mmseqs_30": {
+        "n_proteins": 172,
+        "n_clusters": 154,
+        "reduction_pct": 10.47,
+        "n_multi_member_clusters": 4,
+        "proteins_in_multi_clusters": 22,
+        "max_cluster_size": 15,
+        "top10_cluster_sizes": [
+          15,
+          3,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "profile_4iter_E1e5": {
+        "method": "mmseqs_profile_search_4iter_E1e-05",
+        "n_proteins": 172,
+        "n_families": 148,
+        "n_edges": 253,
+        "reduction_pct": 13.95,
+        "n_multi_member_families": 9,
+        "proteins_in_multi_families": 33,
+        "max_family_size": 16,
+        "top15_family_sizes": [
+          16,
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "st81": {
+      "mmseqs_95": {
+        "n_proteins": 93,
+        "n_clusters": 93,
+        "reduction_pct": 0.0,
+        "n_multi_member_clusters": 0,
+        "proteins_in_multi_clusters": 0,
+        "max_cluster_size": 1,
+        "top10_cluster_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "mmseqs_70": {
+        "n_proteins": 93,
+        "n_clusters": 93,
+        "reduction_pct": 0.0,
+        "n_multi_member_clusters": 0,
+        "proteins_in_multi_clusters": 0,
+        "max_cluster_size": 1,
+        "top10_cluster_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "mmseqs_50": {
+        "n_proteins": 93,
+        "n_clusters": 93,
+        "reduction_pct": 0.0,
+        "n_multi_member_clusters": 0,
+        "proteins_in_multi_clusters": 0,
+        "max_cluster_size": 1,
+        "top10_cluster_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "mmseqs_30": {
+        "n_proteins": 93,
+        "n_clusters": 93,
+        "reduction_pct": 0.0,
+        "n_multi_member_clusters": 0,
+        "proteins_in_multi_clusters": 0,
+        "max_cluster_size": 1,
+        "top10_cluster_sizes": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "profile_4iter_E1e5": {
+        "method": "mmseqs_profile_search_4iter_E1e-05",
+        "n_proteins": 93,
+        "n_families": 92,
+        "n_edges": 2,
+        "reduction_pct": 1.08,
+        "n_multi_member_families": 1,
+        "proteins_in_multi_families": 2,
+        "max_family_size": 2,
+        "top15_family_sizes": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "baltic": {
+      "mmseqs_95": {
+        "n_proteins": 201,
+        "n_clusters": 200,
+        "reduction_pct": 0.5,
+        "n_multi_member_clusters": 1,
+        "proteins_in_multi_clusters": 2,
+        "max_cluster_size": 2,
+        "top10_cluster_sizes": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      "mmseqs_70": {
+        "n_proteins": 201,
+        "n_clusters": 193,
+        "reduction_pct": 3.98,
+        "n_multi_member_clusters": 7,
+        "proteins_in_multi_clusters": 15,
+        "max_cluster_size": 3,
+        "top10_cluster_sizes": [
+          3,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1
+        ]
+      },
+      "mmseqs_50": {
+        "n_proteins": 201,
+        "n_clusters": 163,
+        "reduction_pct": 18.91,
+        "n_multi_member_clusters": 25,
+        "proteins_in_multi_clusters": 63,
+        "max_cluster_size": 4,
+        "top10_cluster_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          3,
+          3,
+          3,
+          2,
+          2
+        ]
+      },
+      "mmseqs_30": {
+        "n_proteins": 201,
+        "n_clusters": 98,
+        "reduction_pct": 51.24,
+        "n_multi_member_clusters": 36,
+        "proteins_in_multi_clusters": 139,
+        "max_cluster_size": 12,
+        "top10_cluster_sizes": [
+          12,
+          8,
+          8,
+          7,
+          7,
+          5,
+          5,
+          5,
+          5,
+          5
+        ]
+      },
+      "profile_4iter_E1e5": {
+        "method": "mmseqs_profile_search_4iter_E1e-05",
+        "n_proteins": 201,
+        "n_families": 65,
+        "n_edges": 1779,
+        "reduction_pct": 67.66,
+        "n_multi_member_families": 22,
+        "proteins_in_multi_families": 158,
+        "max_family_size": 32,
+        "top15_family_sizes": [
+          32,
+          31,
+          13,
+          13,
+          7,
+          7,
+          6,
+          5,
+          5,
+          5,
+          5,
+          4,
+          4,
+          3,
+          3
+        ]
+      }
+    },
+    "nt_fragment_allele_check": {
+      "arctic": {
+        "n_contigs": 362,
+        "nt90_cov40_clusters": 362,
+        "nt_redundant_or_allelic_contigs": 0
+      },
+      "st67": {
+        "n_contigs": 172,
+        "nt90_cov40_clusters": 172,
+        "nt_redundant_or_allelic_contigs": 0
+      },
+      "st81": {
+        "n_contigs": 94,
+        "nt90_cov40_clusters": 94,
+        "nt_redundant_or_allelic_contigs": 0
+      }
+    },
+    "top_paralog_families": {
+      "arctic": [
+        {
+          "rep": "SRR39733258|SRR39733258_235212",
+          "size": 9,
+          "best_sprot": "sp|Q6CE69|REXO4_YARLI RNA exonuclease 4 OS=Yarrowia lipolytica (strain CLIB 122 / E 150) OX=284591 GN=REX4 PE=3 SV=1",
+          "category": "rna_metabolism",
+          "members": [
+            "SRR39733258|SRR39733258_5319",
+            "SRR39733258|SRR39733258_52892",
+            "SRR39733258|SRR39733258_68088",
+            "SRR39733258|SRR39733258_112336",
+            "SRR39733258|SRR39733258_112987",
+            "SRR39733258|SRR39733258_127932"
+          ]
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_149554",
+          "size": 6,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "SRR39733258|SRR39733258_7243",
+            "SRR39733258|SRR39733258_11354",
+            "SRR39733258|SRR39733258_89919",
+            "SRR39733258|SRR39733258_109740",
+            "SRR39733258|SRR39733258_149554",
+            "SRR39733258|SRR39733258_266580"
+          ]
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_101935",
+          "size": 3,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "SRR39733258|SRR39733258_30204",
+            "SRR39733258|SRR39733258_101935",
+            "SRR39733258|SRR39733258_154884"
+          ]
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_75837",
+          "size": 3,
+          "best_sprot": "sp|Q2XVR5|SC4AA_TETNG Sodium channel protein type 4 subunit alpha A OS=Tetraodon nigroviridis OX=99883 GN=scn4aa PE=3 SV",
+          "category": "eukaryotic_cellular",
+          "members": [
+            "SRR39733258|SRR39733258_75837",
+            "SRR39733258|SRR39733258_82888",
+            "SRR39733258|SRR39733258_101057"
+          ]
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_76230",
+          "size": 3,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "SRR39733258|SRR39733258_76230",
+            "SRR39733258|SRR39733258_78052",
+            "SRR39733258|SRR39733258_239905"
+          ]
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_4394",
+          "size": 2,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "SRR39733258|SRR39733258_4394",
+            "SRR39733258|SRR39733258_47751"
+          ]
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_72700",
+          "size": 2,
+          "best_sprot": "sp|A0A059TC02|CCR1_PETHY Cinnamoyl-CoA reductase 1 OS=Petunia hybrida OX=4102 GN=CCR1 PE=1 SV=1",
+          "category": "eukaryotic_cellular",
+          "members": [
+            "SRR39733258|SRR39733258_7355",
+            "SRR39733258|SRR39733258_72700"
+          ]
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_10491",
+          "size": 2,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "SRR39733258|SRR39733258_10491",
+            "SRR39733258|SRR39733258_177217"
+          ]
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_107004",
+          "size": 2,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "SRR39733258|SRR39733258_17552",
+            "SRR39733258|SRR39733258_107004"
+          ]
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_524885",
+          "size": 2,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "SRR39733258|SRR39733258_20320",
+            "SRR39733258|SRR39733258_524885"
+          ]
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_57795",
+          "size": 2,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "SRR39733258|SRR39733258_21832",
+            "SRR39733258|SRR39733258_57795"
+          ]
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_34107",
+          "size": 2,
+          "best_sprot": "sp|P33190|RL40_TETPY Ubiquitin-ribosomal protein eL40 fusion protein OS=Tetrahymena pyriformis OX=5908 GN=TUF11 PE=3 SV=",
+          "category": "eukaryotic_cellular",
+          "members": [
+            "SRR39733258|SRR39733258_34107",
+            "SRR39733258|SRR39733258_345154"
+          ]
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_154038",
+          "size": 2,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "SRR39733258|SRR39733258_38269",
+            "SRR39733258|SRR39733258_154038"
+          ]
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_39630",
+          "size": 2,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "SRR39733258|SRR39733258_39630",
+            "SRR39733258|SRR39733258_355724"
+          ]
+        },
+        {
+          "rep": "SRR39733258|SRR39733258_75230",
+          "size": 2,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "SRR39733258|SRR39733258_42696",
+            "SRR39733258|SRR39733258_75230"
+          ]
+        }
+      ],
+      "st67": [
+        {
+          "rep": "ERR1719296|ERR1719296_868118",
+          "size": 16,
+          "best_sprot": "sp|Q9SLG9|PI5K5_ARATH Phosphatidylinositol 4-phosphate 5-kinase 5 OS=Arabidopsis thaliana OX=3702 GN=PIP5K5 PE=2 SV=1",
+          "category": "eukaryotic_cellular",
+          "members": [
+            "ERR1719296|ERR1719296_44397",
+            "ERR1719296|ERR1719296_119391",
+            "ERR1719296|ERR1719296_120716",
+            "ERR1719296|ERR1719296_155445",
+            "ERR1719296|ERR1719296_170177",
+            "ERR1719296|ERR1719296_229092"
+          ]
+        },
+        {
+          "rep": "ERR1719296|ERR1719296_178190",
+          "size": 3,
+          "best_sprot": "sp|Q9C652|RBP1_ARATH RNA-binding protein 1 OS=Arabidopsis thaliana OX=3702 GN=RBP1 PE=2 SV=1",
+          "category": "rna_metabolism",
+          "members": [
+            "ERR1719296|ERR1719296_169862",
+            "ERR1719296|ERR1719296_178190",
+            "ERR1719296|ERR1719296_268394"
+          ]
+        },
+        {
+          "rep": "ERR1719296|ERR1719296_20125",
+          "size": 2,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "ERR1719296|ERR1719296_20125",
+            "ERR1719296|ERR1719296_191794"
+          ]
+        },
+        {
+          "rep": "ERR1719296|ERR1719296_22227",
+          "size": 2,
+          "best_sprot": "sp|Q15785|TOM34_HUMAN Mitochondrial import receptor subunit TOM34 OS=Homo sapiens OX=9606 GN=TOMM34 PE=1 SV=2",
+          "category": "eukaryotic_cellular",
+          "members": [
+            "ERR1719296|ERR1719296_22227",
+            "ERR1719296|ERR1719296_122199"
+          ]
+        },
+        {
+          "rep": "ERR1719296|ERR1719296_60406",
+          "size": 2,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "ERR1719296|ERR1719296_60406",
+            "ERR1719296|ERR1719296_191802"
+          ]
+        },
+        {
+          "rep": "ERR1719296|ERR1719296_181147",
+          "size": 2,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "ERR1719296|ERR1719296_181147",
+            "ERR1719296|ERR1719296_234133"
+          ]
+        },
+        {
+          "rep": "ERR1719296|ERR1719296_267823",
+          "size": 2,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "ERR1719296|ERR1719296_267823",
+            "ERR1719296|ERR1719296_399212"
+          ]
+        },
+        {
+          "rep": "ERR1719296|ERR1719296_1195943",
+          "size": 2,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "ERR1719296|ERR1719296_329303",
+            "ERR1719296|ERR1719296_1195943"
+          ]
+        },
+        {
+          "rep": "ERR1719296|ERR1719296_589148",
+          "size": 2,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "ERR1719296|ERR1719296_589148",
+            "ERR1719296|ERR1719296_666385"
+          ]
+        }
+      ],
+      "st81": [
+        {
+          "rep": "ERR1740121|ERR1740121_255427",
+          "size": 2,
+          "best_sprot": "ORPHAN",
+          "category": "orphan",
+          "members": [
+            "ERR1740121|ERR1740121_255427",
+            "ERR1740121|ERR1740121_1451124"
+          ]
+        }
+      ]
+    }
+  },
+  "functional_annotation": {
+    "arctic": {
+      "n_proteins": 361,
+      "n_annotated_sprot_E1e4": 60,
+      "annotated_pct": 16.62,
+      "orphan_pct": 83.38,
+      "category_counts": {
+        "orphan_no_sprot_hit": 301,
+        "eukaryotic_cellular": 50,
+        "rna_metabolism": 7,
+        "virus_related": 3
+      },
+      "top_25_hits": [
+        {
+          "id": "SRR39733258|SRR39733258_170494",
+          "tier": "3_utr",
+          "len": 943,
+          "ka": 13.85,
+          "target": "Q9I7C4",
+          "pident": 59.4,
+          "alnlen": 291,
+          "evalue": 8.189e-111,
+          "bits": 360.0,
+          "qcov": 1.0,
+          "desc": "sp|Q9I7C4|DPO3B_PSEAE Beta sliding clamp OS=Pseudomonas aeruginosa (strain ATCC 15692 / DSM 22644 / CIP 104116 / JCM 148",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_207892",
+          "tier": "3_utr",
+          "len": 810,
+          "ka": 9.17,
+          "target": "Q1LVE8",
+          "pident": 57.4,
+          "alnlen": 247,
+          "evalue": 3.498e-88,
+          "bits": 293.0,
+          "qcov": 0.942,
+          "desc": "sp|Q1LVE8|SF3B3_DANRE Splicing factor 3B subunit 3 OS=Danio rerio OX=7955 GN=sf3b3 PE=2 SV=1",
+          "category": "rna_metabolism"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_12360",
+          "tier": "3_utr",
+          "len": 1726,
+          "ka": 20.38,
+          "target": "P83373",
+          "pident": 50.4,
+          "alnlen": 321,
+          "evalue": 1.248e-82,
+          "bits": 288.0,
+          "qcov": 0.643,
+          "desc": "sp|P83373|MDHM_FRAAN Malate dehydrogenase, mitochondrial OS=Fragaria ananassa OX=3747 GN=MMDHI PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_23251",
+          "tier": "3_utr",
+          "len": 937,
+          "ka": 40.79,
+          "target": "Q22A67",
+          "pident": 50.8,
+          "alnlen": 273,
+          "evalue": 4.918e-83,
+          "bits": 279.0,
+          "qcov": 0.978,
+          "desc": "sp|Q22A67|DYH3_TETTS Dynein axonemal heavy chain gamma OS=Tetrahymena thermophila (strain SB210) OX=312017 GN=TTHERM_012",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_456845",
+          "tier": "3_utr",
+          "len": 837,
+          "ka": 19.82,
+          "target": "Q4G3A9",
+          "pident": 70.8,
+          "alnlen": 175,
+          "evalue": 3.587e-78,
+          "bits": 259.0,
+          "qcov": 0.962,
+          "desc": "sp|Q4G3A9|YCF4_EMIHU Photosystem I assembly protein Ycf4 OS=Emiliania huxleyi OX=2903 GN=ycf4 PE=3 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_58857",
+          "tier": "3_utr",
+          "len": 779,
+          "ka": 21.58,
+          "target": "A7SDW5",
+          "pident": 49.1,
+          "alnlen": 236,
+          "evalue": 5.017e-70,
+          "bits": 239.0,
+          "qcov": 1.0,
+          "desc": "sp|A7SDW5|EIF3L_NEMVE Eukaryotic translation initiation factor 3 subunit L OS=Nematostella vectensis OX=45351 GN=v1g1694",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_242128",
+          "tier": "3_utr",
+          "len": 643,
+          "ka": 8.76,
+          "target": "I7M6H4",
+          "pident": 53.5,
+          "alnlen": 198,
+          "evalue": 4.051e-62,
+          "bits": 214.0,
+          "qcov": 1.0,
+          "desc": "sp|I7M6H4|DYH5_TETTS Dynein axonemal heavy chain beta OS=Tetrahymena thermophila (strain SB210) OX=312017 GN=TTHERM_0048",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_326508",
+          "tier": "3_utr",
+          "len": 488,
+          "ka": 5.44,
+          "target": "P74956",
+          "pident": 86.4,
+          "alnlen": 111,
+          "evalue": 1.227e-61,
+          "bits": 208.0,
+          "qcov": 0.991,
+          "desc": "sp|P74956|LON_VIBPA Lon protease OS=Vibrio parahaemolyticus serotype O3:K6 (strain RIMD 2210633) OX=223926 GN=lon PE=3 S",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_20027",
+          "tier": "both_ends",
+          "len": 3098,
+          "ka": 44.96,
+          "target": "Q8I6Z7",
+          "pident": 43.5,
+          "alnlen": 240,
+          "evalue": 3.424e-52,
+          "bits": 206.0,
+          "qcov": 0.244,
+          "desc": "sp|Q8I6Z7|PDEB_PLAF7 Dual 3',5'-cyclic-AMP and -GMP phosphodiesterase beta OS=Plasmodium falciparum (isolate 3D7) OX=363",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_77535",
+          "tier": "3_utr",
+          "len": 759,
+          "ka": 10.02,
+          "target": "Q23551",
+          "pident": 41.3,
+          "alnlen": 215,
+          "evalue": 1.997e-54,
+          "bits": 193.0,
+          "qcov": 1.0,
+          "desc": "sp|Q23551|UNC22_CAEEL Twitchin OS=Caenorhabditis elegans OX=6239 GN=unc-22 PE=1 SV=3",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_248400",
+          "tier": "3_utr",
+          "len": 531,
+          "ka": 5.36,
+          "target": "E9Q8T7",
+          "pident": 52.9,
+          "alnlen": 153,
+          "evalue": 2.787e-52,
+          "bits": 183.0,
+          "qcov": 0.994,
+          "desc": "sp|E9Q8T7|DYH1_MOUSE Dynein axonemal heavy chain 1 OS=Mus musculus OX=10090 GN=Dnah1 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_510098",
+          "tier": "3_utr",
+          "len": 536,
+          "ka": 14.09,
+          "target": "B7F958",
+          "pident": 50.5,
+          "alnlen": 166,
+          "evalue": 3.171e-51,
+          "bits": 181.0,
+          "qcov": 0.975,
+          "desc": "sp|B7F958|UGDH2_ORYSJ UDP-glucose 6-dehydrogenase 2 OS=Oryza sativa subsp. japonica OX=39947 GN=UGD2 PE=2 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_22946",
+          "tier": "5_motif",
+          "len": 1358,
+          "ka": 25.05,
+          "target": "Q9SZ63",
+          "pident": 38.4,
+          "alnlen": 246,
+          "evalue": 4.66e-42,
+          "bits": 163.0,
+          "qcov": 0.681,
+          "desc": "sp|Q9SZ63|NUD14_ARATH Nudix hydrolase 14, chloroplastic OS=Arabidopsis thaliana OX=3702 GN=NUDT14 PE=1 SV=2",
+          "category": "rna_metabolism"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_476461",
+          "tier": "5_motif",
+          "len": 1731,
+          "ka": 11.93,
+          "target": "Q9P4R4",
+          "pident": 37.5,
+          "alnlen": 247,
+          "evalue": 3.362e-38,
+          "bits": 150.0,
+          "qcov": 0.805,
+          "desc": "sp|Q9P4R4|LYS9_PYRO7 Saccharopine dehydrogenase [NADP(+), L-glutamate-forming] OS=Pyricularia oryzae (strain 70-15 / ATC",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_611508",
+          "tier": "3_utr",
+          "len": 325,
+          "ka": 5.94,
+          "target": "Q8WXX0",
+          "pident": 69.2,
+          "alnlen": 91,
+          "evalue": 8.198e-37,
+          "bits": 136.0,
+          "qcov": 0.875,
+          "desc": "sp|Q8WXX0|DYH7_HUMAN Dynein axonemal heavy chain 7 OS=Homo sapiens OX=9606 GN=DNAH7 PE=1 SV=2",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_207819",
+          "tier": "3_utr",
+          "len": 318,
+          "ka": 5.8,
+          "target": "Q9NYC9",
+          "pident": 62.6,
+          "alnlen": 91,
+          "evalue": 1.329e-33,
+          "bits": 126.0,
+          "qcov": 0.978,
+          "desc": "sp|Q9NYC9|DYH9_HUMAN Dynein axonemal heavy chain 9 OS=Homo sapiens OX=9606 GN=DNAH9 PE=1 SV=3",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_255870",
+          "tier": "5_motif",
+          "len": 1234,
+          "ka": 23.65,
+          "target": "Q9SFB8",
+          "pident": 31.8,
+          "alnlen": 198,
+          "evalue": 2.302e-28,
+          "bits": 122.0,
+          "qcov": 0.559,
+          "desc": "sp|Q9SFB8|PI5K6_ARATH Phosphatidylinositol 4-phosphate 5-kinase 6 OS=Arabidopsis thaliana OX=3702 GN=PIP5K6 PE=2 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_55359",
+          "tier": "3_utr",
+          "len": 776,
+          "ka": 5.8,
+          "target": "I7M6H4",
+          "pident": 33.5,
+          "alnlen": 193,
+          "evalue": 8.685e-29,
+          "bits": 118.0,
+          "qcov": 0.94,
+          "desc": "sp|I7M6H4|DYH5_TETTS Dynein axonemal heavy chain beta OS=Tetrahymena thermophila (strain SB210) OX=312017 GN=TTHERM_0048",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_101994",
+          "tier": "3_utr",
+          "len": 370,
+          "ka": 18.88,
+          "target": "Q9CTH6",
+          "pident": 58.4,
+          "alnlen": 106,
+          "evalue": 1.309e-30,
+          "bits": 118.0,
+          "qcov": 1.0,
+          "desc": "sp|Q9CTH6|FCF1_MOUSE rRNA-processing protein FCF1 homolog OS=Mus musculus OX=10090 GN=Fcf1 PE=2 SV=2",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_111807",
+          "tier": "3_utr",
+          "len": 345,
+          "ka": 14.8,
+          "target": "O48670",
+          "pident": 61.2,
+          "alnlen": 93,
+          "evalue": 5.574e-30,
+          "bits": 117.0,
+          "qcov": 0.817,
+          "desc": "sp|O48670|RER1A_ARATH Protein RER1A OS=Arabidopsis thaliana OX=3702 GN=RER1A PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_612466",
+          "tier": "3_utr",
+          "len": 375,
+          "ka": 23.98,
+          "target": "P02362",
+          "pident": 59.0,
+          "alnlen": 104,
+          "evalue": 3.708e-30,
+          "bits": 117.0,
+          "qcov": 0.963,
+          "desc": "sp|P02362|RS7_XENLA Small ribosomal subunit protein eS7 OS=Xenopus laevis OX=8355 GN=rps7 PE=1 SV=2",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_158259",
+          "tier": "5_motif",
+          "len": 1338,
+          "ka": 30.75,
+          "target": "A0A5K1K8Y8",
+          "pident": 30.7,
+          "alnlen": 282,
+          "evalue": 2.548e-26,
+          "bits": 115.0,
+          "qcov": 0.844,
+          "desc": "sp|A0A5K1K8Y8|ALBA4_PLAF7 DNA/RNA-binding protein ALBA4 OS=Plasmodium falciparum (isolate 3D7) OX=36329 GN=ALBA4 PE=1 SV",
+          "category": "rna_metabolism"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_125808",
+          "tier": "3_utr",
+          "len": 479,
+          "ka": 6.33,
+          "target": "Q9W5Y0",
+          "pident": 33.5,
+          "alnlen": 164,
+          "evalue": 2.821e-27,
+          "bits": 111.0,
+          "qcov": 0.987,
+          "desc": "sp|Q9W5Y0|NEP3_DROME Neprilysin-3 OS=Drosophila melanogaster OX=7227 GN=Nep3 PE=2 SV=2",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_11061",
+          "tier": "3_utr",
+          "len": 2607,
+          "ka": 26.96,
+          "target": "Q08806",
+          "pident": 24.4,
+          "alnlen": 373,
+          "evalue": 3.409e-22,
+          "bits": 108.0,
+          "qcov": 0.483,
+          "desc": "sp|Q08806|AMY2_SCHOC Alpha-amylase 2 OS=Schwanniomyces occidentalis OX=27300 GN=SWA2 PE=3 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "SRR39733258|SRR39733258_87943",
+          "tier": "3_utr",
+          "len": 1717,
+          "ka": 11.16,
+          "target": "Q9TU34",
+          "pident": 23.4,
+          "alnlen": 498,
+          "evalue": 2.785e-22,
+          "bits": 107.0,
+          "qcov": 0.775,
+          "desc": "sp|Q9TU34|ITPR1_BOVIN Inositol 1,4,5-trisphosphate-gated calcium channel ITPR1 OS=Bos taurus OX=9913 GN=ITPR1 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        }
+      ]
+    },
+    "st67": {
+      "n_proteins": 172,
+      "n_annotated_sprot_E1e4": 40,
+      "annotated_pct": 23.26,
+      "orphan_pct": 76.74,
+      "category_counts": {
+        "eukaryotic_cellular": 36,
+        "orphan_no_sprot_hit": 132,
+        "rna_metabolism": 4
+      },
+      "top_25_hits": [
+        {
+          "id": "ERR1719296|ERR1719296_90913",
+          "tier": "comp_shift",
+          "len": 1318,
+          "ka": 39.46,
+          "target": "Q9LYJ9",
+          "pident": 51.6,
+          "alnlen": 325,
+          "evalue": 8.113e-101,
+          "bits": 335.0,
+          "qcov": 0.883,
+          "desc": "sp|Q9LYJ9|RH46_ARATH DEAD-box ATP-dependent RNA helicase 46 OS=Arabidopsis thaliana OX=3702 GN=RH46 PE=2 SV=2",
+          "category": "rna_metabolism"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_147237",
+          "tier": "comp_shift",
+          "len": 1002,
+          "ka": 32.05,
+          "target": "P50199",
+          "pident": 32.4,
+          "alnlen": 249,
+          "evalue": 7.961e-40,
+          "bits": 154.0,
+          "qcov": 0.814,
+          "desc": "sp|P50199|GNO_GLUOX Gluconate 5-dehydrogenase OS=Gluconobacter oxydans (strain 621H) OX=290633 GN=gno PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_119391",
+          "tier": "comp_shift",
+          "len": 1433,
+          "ka": 35.76,
+          "target": "Q9SLG9",
+          "pident": 33.1,
+          "alnlen": 247,
+          "evalue": 5.874e-35,
+          "bits": 144.0,
+          "qcov": 0.567,
+          "desc": "sp|Q9SLG9|PI5K5_ARATH Phosphatidylinositol 4-phosphate 5-kinase 5 OS=Arabidopsis thaliana OX=3702 GN=PIP5K5 PE=2 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_670326",
+          "tier": "comp_shift",
+          "len": 983,
+          "ka": 76.11,
+          "target": "Q56YP2",
+          "pident": 38.4,
+          "alnlen": 177,
+          "evalue": 4.48e-36,
+          "bits": 143.0,
+          "qcov": 0.6,
+          "desc": "sp|Q56YP2|PI5K1_ARATH Phosphatidylinositol 4-phosphate 5-kinase 1 OS=Arabidopsis thaliana OX=3702 GN=PIP5K1 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_120716",
+          "tier": "comp_shift",
+          "len": 922,
+          "ka": 68.79,
+          "target": "Q9SLG9",
+          "pident": 36.5,
+          "alnlen": 200,
+          "evalue": 3.19e-35,
+          "bits": 139.0,
+          "qcov": 0.772,
+          "desc": "sp|Q9SLG9|PI5K5_ARATH Phosphatidylinositol 4-phosphate 5-kinase 5 OS=Arabidopsis thaliana OX=3702 GN=PIP5K5 PE=2 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_352954",
+          "tier": "comp_shift",
+          "len": 949,
+          "ka": 96.96,
+          "target": "Q56YP2",
+          "pident": 37.5,
+          "alnlen": 197,
+          "evalue": 9.989e-35,
+          "bits": 139.0,
+          "qcov": 0.644,
+          "desc": "sp|Q56YP2|PI5K1_ARATH Phosphatidylinositol 4-phosphate 5-kinase 1 OS=Arabidopsis thaliana OX=3702 GN=PIP5K1 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_170177",
+          "tier": "comp_shift",
+          "len": 1098,
+          "ka": 59.06,
+          "target": "Q56YP2",
+          "pident": 42.0,
+          "alnlen": 157,
+          "evalue": 5.525e-34,
+          "bits": 138.0,
+          "qcov": 0.503,
+          "desc": "sp|Q56YP2|PI5K1_ARATH Phosphatidylinositol 4-phosphate 5-kinase 1 OS=Arabidopsis thaliana OX=3702 GN=PIP5K1 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_454430",
+          "tier": "comp_shift",
+          "len": 890,
+          "ka": 41.27,
+          "target": "Q8L850",
+          "pident": 37.2,
+          "alnlen": 185,
+          "evalue": 3.319e-34,
+          "bits": 137.0,
+          "qcov": 0.651,
+          "desc": "sp|Q8L850|PI5K9_ARATH Phosphatidylinositol 4-phosphate 5-kinase 9 OS=Arabidopsis thaliana OX=3702 GN=PIP5K9 PE=1 SV=2",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_44397",
+          "tier": "comp_shift",
+          "len": 1124,
+          "ka": 35.55,
+          "target": "Q8RY89",
+          "pident": 34.7,
+          "alnlen": 216,
+          "evalue": 4.808e-32,
+          "bits": 133.0,
+          "qcov": 0.632,
+          "desc": "sp|Q8RY89|PI5K8_ARATH Phosphatidylinositol 4-phosphate 5-kinase 8 OS=Arabidopsis thaliana OX=3702 GN=PIP5K8 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_85982",
+          "tier": "comp_shift",
+          "len": 1601,
+          "ka": 26.14,
+          "target": "C0HLK0",
+          "pident": 46.5,
+          "alnlen": 244,
+          "evalue": 2.162e-30,
+          "bits": 132.0,
+          "qcov": 0.421,
+          "desc": "sp|C0HLK0|CO1A2_PARHA Collagen alpha-2(I) chain (Fragments) OS=Paramylodon harlani OX=2546661 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_319398",
+          "tier": "comp_shift",
+          "len": 1446,
+          "ka": 43.8,
+          "target": "Q9VR91",
+          "pident": 36.3,
+          "alnlen": 250,
+          "evalue": 5.279e-31,
+          "bits": 132.0,
+          "qcov": 0.585,
+          "desc": "sp|Q9VR91|HERC2_DROME Probable E3 ubiquitin-protein ligase HERC2 OS=Drosophila melanogaster OX=7227 GN=HERC2 PE=1 SV=3",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_589530",
+          "tier": "comp_shift",
+          "len": 1482,
+          "ka": 25.94,
+          "target": "Q9SLG9",
+          "pident": 32.5,
+          "alnlen": 215,
+          "evalue": 1.826e-30,
+          "bits": 132.0,
+          "qcov": 0.441,
+          "desc": "sp|Q9SLG9|PI5K5_ARATH Phosphatidylinositol 4-phosphate 5-kinase 5 OS=Arabidopsis thaliana OX=3702 GN=PIP5K5 PE=2 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_1240780",
+          "tier": "comp_shift",
+          "len": 1193,
+          "ka": 41.13,
+          "target": "Q9SFB8",
+          "pident": 35.7,
+          "alnlen": 182,
+          "evalue": 3.253e-31,
+          "bits": 131.0,
+          "qcov": 0.489,
+          "desc": "sp|Q9SFB8|PI5K6_ARATH Phosphatidylinositol 4-phosphate 5-kinase 6 OS=Arabidopsis thaliana OX=3702 GN=PIP5K6 PE=2 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_403069",
+          "tier": "comp_shift",
+          "len": 1193,
+          "ka": 48.0,
+          "target": "Q8RY89",
+          "pident": 36.7,
+          "alnlen": 177,
+          "evalue": 2.225e-31,
+          "bits": 130.0,
+          "qcov": 0.536,
+          "desc": "sp|Q8RY89|PI5K8_ARATH Phosphatidylinositol 4-phosphate 5-kinase 8 OS=Arabidopsis thaliana OX=3702 GN=PIP5K8 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_303317",
+          "tier": "comp_shift",
+          "len": 732,
+          "ka": 13.25,
+          "target": "Q56YP2",
+          "pident": 39.1,
+          "alnlen": 156,
+          "evalue": 1.042e-31,
+          "bits": 128.0,
+          "qcov": 0.675,
+          "desc": "sp|Q56YP2|PI5K1_ARATH Phosphatidylinositol 4-phosphate 5-kinase 1 OS=Arabidopsis thaliana OX=3702 GN=PIP5K1 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_436526",
+          "tier": "comp_shift",
+          "len": 1311,
+          "ka": 28.45,
+          "target": "Q56YP2",
+          "pident": 39.1,
+          "alnlen": 156,
+          "evalue": 7.988e-29,
+          "bits": 124.0,
+          "qcov": 0.432,
+          "desc": "sp|Q56YP2|PI5K1_ARATH Phosphatidylinositol 4-phosphate 5-kinase 1 OS=Arabidopsis thaliana OX=3702 GN=PIP5K1 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_178203",
+          "tier": "comp_shift",
+          "len": 1254,
+          "ka": 68.95,
+          "target": "Q5U2S3",
+          "pident": 36.1,
+          "alnlen": 213,
+          "evalue": 5.339e-29,
+          "bits": 119.0,
+          "qcov": 0.959,
+          "desc": "sp|Q5U2S3|ZUP1_RAT Zinc finger-containing ubiquitin peptidase 1 OS=Rattus norvegicus OX=10116 GN=Zup1 PE=2 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_229092",
+          "tier": "comp_shift",
+          "len": 1071,
+          "ka": 21.17,
+          "target": "Q9SLG9",
+          "pident": 39.2,
+          "alnlen": 158,
+          "evalue": 2.226e-28,
+          "bits": 119.0,
+          "qcov": 0.64,
+          "desc": "sp|Q9SLG9|PI5K5_ARATH Phosphatidylinositol 4-phosphate 5-kinase 5 OS=Arabidopsis thaliana OX=3702 GN=PIP5K5 PE=2 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_155445",
+          "tier": "comp_shift",
+          "len": 763,
+          "ka": 43.55,
+          "target": "Q8L796",
+          "pident": 37.5,
+          "alnlen": 164,
+          "evalue": 1.931e-27,
+          "bits": 115.0,
+          "qcov": 0.722,
+          "desc": "sp|Q8L796|PI5K2_ARATH Phosphatidylinositol 4-phosphate 5-kinase 2 OS=Arabidopsis thaliana OX=3702 GN=PIP5K2 PE=1 SV=2",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_268394",
+          "tier": "comp_shift",
+          "len": 1060,
+          "ka": 59.4,
+          "target": "Q9C652",
+          "pident": 32.8,
+          "alnlen": 256,
+          "evalue": 2.901e-26,
+          "bits": 115.0,
+          "qcov": 0.818,
+          "desc": "sp|Q9C652|RBP1_ARATH RNA-binding protein 1 OS=Arabidopsis thaliana OX=3702 GN=RBP1 PE=2 SV=1",
+          "category": "rna_metabolism"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_263908",
+          "tier": "comp_shift",
+          "len": 1202,
+          "ka": 51.62,
+          "target": "Q56YP2",
+          "pident": 40.8,
+          "alnlen": 125,
+          "evalue": 1.679e-23,
+          "bits": 107.0,
+          "qcov": 0.365,
+          "desc": "sp|Q56YP2|PI5K1_ARATH Phosphatidylinositol 4-phosphate 5-kinase 1 OS=Arabidopsis thaliana OX=3702 GN=PIP5K1 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_54343",
+          "tier": "comp_shift",
+          "len": 1272,
+          "ka": 31.24,
+          "target": "Q9M8J9",
+          "pident": 31.1,
+          "alnlen": 231,
+          "evalue": 9.693e-23,
+          "bits": 106.0,
+          "qcov": 0.591,
+          "desc": "sp|Q9M8J9|BPM2_ARATH BTB/POZ and MATH domain-containing protein 2 OS=Arabidopsis thaliana OX=3702 GN=BPM2 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_4503",
+          "tier": "end_motif",
+          "len": 1767,
+          "ka": 57.48,
+          "target": "Q9UN86",
+          "pident": 40.2,
+          "alnlen": 132,
+          "evalue": 2.154e-17,
+          "bits": 91.0,
+          "qcov": 0.258,
+          "desc": "sp|Q9UN86|G3BP2_HUMAN Ras GTPase-activating protein-binding protein 2 OS=Homo sapiens OX=9606 GN=G3BP2 PE=1 SV=2",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_370195",
+          "tier": "comp_shift",
+          "len": 951,
+          "ka": 32.14,
+          "target": "Q9ERK0",
+          "pident": 36.3,
+          "alnlen": 153,
+          "evalue": 2.644e-19,
+          "bits": 91.0,
+          "qcov": 0.657,
+          "desc": "sp|Q9ERK0|RIPK4_MOUSE Receptor-interacting serine/threonine-protein kinase 4 OS=Mus musculus OX=10090 GN=Ripk4 PE=1 SV=2",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1719296|ERR1719296_400668",
+          "tier": "comp_shift",
+          "len": 758,
+          "ka": 15.92,
+          "target": "Q6DW76",
+          "pident": 31.7,
+          "alnlen": 186,
+          "evalue": 3.075e-18,
+          "bits": 89.0,
+          "qcov": 0.759,
+          "desc": "sp|Q6DW76|DGDG1_SOYBN Digalactosyldiacylglycerol synthase 1, chloroplastic OS=Glycine max OX=3847 GN=DGD1 PE=2 SV=2",
+          "category": "eukaryotic_cellular"
+        }
+      ]
+    },
+    "st81": {
+      "n_proteins": 93,
+      "n_annotated_sprot_E1e4": 5,
+      "annotated_pct": 5.38,
+      "orphan_pct": 94.62,
+      "category_counts": {
+        "orphan_no_sprot_hit": 88,
+        "eukaryotic_cellular": 2,
+        "rna_metabolism": 3
+      },
+      "top_25_hits": [
+        {
+          "id": "ERR1740121|ERR1740121_462618",
+          "tier": "end_motif_trunc",
+          "len": 819,
+          "ka": 14.09,
+          "target": "Q9ZUA2",
+          "pident": 26.9,
+          "alnlen": 197,
+          "evalue": 2.089e-21,
+          "bits": 98.0,
+          "qcov": 0.835,
+          "desc": "sp|Q9ZUA2|PP141_ARATH Pentatricopeptide repeat-containing protein At2g01740 OS=Arabidopsis thaliana OX=3702 GN=At2g01740",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1740121|ERR1740121_1884263",
+          "tier": "end_motif_trunc",
+          "len": 1086,
+          "ka": 25.9,
+          "target": "P42696",
+          "pident": 35.0,
+          "alnlen": 200,
+          "evalue": 3.619e-18,
+          "bits": 91.0,
+          "qcov": 0.576,
+          "desc": "sp|P42696|RBM34_HUMAN RNA-binding protein 34 OS=Homo sapiens OX=9606 GN=RBM34 PE=1 SV=2",
+          "category": "rna_metabolism"
+        },
+        {
+          "id": "ERR1740120|ERR1740120_484792",
+          "tier": "end_motif_trunc",
+          "len": 716,
+          "ka": 12.34,
+          "target": "C5P3X6",
+          "pident": 48.8,
+          "alnlen": 85,
+          "evalue": 3.745e-19,
+          "bits": 89.0,
+          "qcov": 0.491,
+          "desc": "sp|C5P3X6|MEP1_COCP7 Extracellular metalloprotease 1 OS=Coccidioides posadasii (strain C735) OX=222929 GN=MEP1 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR1740121|ERR1740121_999284",
+          "tier": "end_motif_polyG",
+          "len": 903,
+          "ka": 11.7,
+          "target": "B1VP90",
+          "pident": 32.3,
+          "alnlen": 155,
+          "evalue": 1.001e-11,
+          "bits": 68.0,
+          "qcov": 0.791,
+          "desc": "sp|B1VP90|KPTA_STRGG Probable RNA 2'-phosphotransferase OS=Streptomyces griseus subsp. griseus (strain JCM 4626 / CBS 65",
+          "category": "rna_metabolism"
+        },
+        {
+          "id": "ERR1740121|ERR1740121_1989012",
+          "tier": "end_motif_polyG",
+          "len": 766,
+          "ka": 11.5,
+          "target": "Q6C462",
+          "pident": 32.5,
+          "alnlen": 118,
+          "evalue": 1.264e-06,
+          "bits": 52.0,
+          "qcov": 0.597,
+          "desc": "sp|Q6C462|PAN2_YARLI PAN2-PAN3 deadenylation complex catalytic subunit PAN2 OS=Yarrowia lipolytica (strain CLIB 122 / E ",
+          "category": "rna_metabolism"
+        }
+      ]
+    },
+    "baltic": {
+      "n_proteins": 201,
+      "n_annotated_sprot_E1e4": 43,
+      "annotated_pct": 21.39,
+      "orphan_pct": 78.61,
+      "category_counts": {
+        "orphan_no_sprot_hit": 158,
+        "eukaryotic_cellular": 38,
+        "rna_metabolism": 4,
+        "virus_related": 1
+      },
+      "top_25_hits": [
+        {
+          "id": "ERR15133526|ERR15133526_42992",
+          "tier": "arc_homolog",
+          "len": 1752,
+          "ka": 17.01,
+          "target": "Q8IJN7",
+          "pident": 59.6,
+          "alnlen": 439,
+          "evalue": 9.542e-157,
+          "bits": 505.0,
+          "qcov": 0.817,
+          "desc": "sp|Q8IJN7|ENO_PLAF7 Enolase OS=Plasmodium falciparum (isolate 3D7) OX=36329 GN=ENO PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133527|ERR15133527_13181",
+          "tier": "arc_homolog",
+          "len": 1197,
+          "ka": 37.17,
+          "target": "Q9RBP5",
+          "pident": 28.3,
+          "alnlen": 233,
+          "evalue": 1.005e-17,
+          "bits": 90.0,
+          "qcov": 0.653,
+          "desc": "sp|Q9RBP5|ISOH_RHOSX 1-hydroxy-2-glutathionyl-2-methyl-3-butene dehydrogenase OS=Rhodococcus sp. (strain AD45) OX=103808",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133527|ERR15133527_46382",
+          "tier": "arc_homolog",
+          "len": 712,
+          "ka": 12.19,
+          "target": "P25631",
+          "pident": 41.8,
+          "alnlen": 127,
+          "evalue": 1.784e-18,
+          "bits": 89.0,
+          "qcov": 0.567,
+          "desc": "sp|P25631|YCU1_YEAST Ankyrin repeat-containing protein YCR051W OS=Saccharomyces cerevisiae (strain ATCC 204508 / S288c) ",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133526|ERR15133526_95768",
+          "tier": "st67_homolog",
+          "len": 782,
+          "ka": 27.43,
+          "target": "P10979",
+          "pident": 50.6,
+          "alnlen": 73,
+          "evalue": 1.871e-15,
+          "bits": 79.0,
+          "qcov": 0.371,
+          "desc": "sp|P10979|GRPA_MAIZE Glycine-rich RNA-binding, abscisic acid-inducible protein OS=Zea mays OX=4577 GN=RAB15 PE=1 SV=1",
+          "category": "rna_metabolism"
+        },
+        {
+          "id": "ERR15133526|ERR15133526_262504",
+          "tier": "st67_homolog",
+          "len": 850,
+          "ka": 77.41,
+          "target": "P10979",
+          "pident": 53.5,
+          "alnlen": 71,
+          "evalue": 6.077e-15,
+          "bits": 77.0,
+          "qcov": 0.364,
+          "desc": "sp|P10979|GRPA_MAIZE Glycine-rich RNA-binding, abscisic acid-inducible protein OS=Zea mays OX=4577 GN=RAB15 PE=1 SV=1",
+          "category": "rna_metabolism"
+        },
+        {
+          "id": "ERR15133527|ERR15133527_497411",
+          "tier": "arc_homolog",
+          "len": 1644,
+          "ka": 7.51,
+          "target": "Q26678",
+          "pident": 26.0,
+          "alnlen": 337,
+          "evalue": 6.314e-13,
+          "bits": 76.0,
+          "qcov": 0.78,
+          "desc": "sp|Q26678|FCA3_TRYBB Flagellar calcium-binding protein TB-44A OS=Trypanosoma brucei brucei OX=5702 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133527|ERR15133527_217041",
+          "tier": "st67_homolog",
+          "len": 1451,
+          "ka": 34.74,
+          "target": "Q9LZ82",
+          "pident": 24.5,
+          "alnlen": 307,
+          "evalue": 5.263e-13,
+          "bits": 75.0,
+          "qcov": 0.834,
+          "desc": "sp|Q9LZ82|BTR1_ARATH Protein BTR1 OS=Arabidopsis thaliana OX=3702 GN=BTR1 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133527|ERR15133527_493036",
+          "tier": "arc_homolog",
+          "len": 1585,
+          "ka": 31.54,
+          "target": "Q8N7U6",
+          "pident": 26.3,
+          "alnlen": 200,
+          "evalue": 1.726e-12,
+          "bits": 74.0,
+          "qcov": 0.401,
+          "desc": "sp|Q8N7U6|EFHB_HUMAN EF-hand domain-containing family member B OS=Homo sapiens OX=9606 GN=EFHB PE=1 SV=4",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133527|ERR15133527_365292",
+          "tier": "st67_homolog",
+          "len": 1777,
+          "ka": 35.31,
+          "target": "P27484",
+          "pident": 40.7,
+          "alnlen": 148,
+          "evalue": 3.212e-12,
+          "bits": 73.0,
+          "qcov": 0.352,
+          "desc": "sp|P27484|GRP2_NICSY Glycine-rich protein 2 OS=Nicotiana sylvestris OX=4096 GN=GRP-2 PE=2 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133526|ERR15133526_32031",
+          "tier": "arc_homolog",
+          "len": 1248,
+          "ka": 17.81,
+          "target": "Q26678",
+          "pident": 25.4,
+          "alnlen": 281,
+          "evalue": 3.544e-12,
+          "bits": 72.0,
+          "qcov": 0.859,
+          "desc": "sp|Q26678|FCA3_TRYBB Flagellar calcium-binding protein TB-44A OS=Trypanosoma brucei brucei OX=5702 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133527|ERR15133527_122832",
+          "tier": "st67_homolog",
+          "len": 1110,
+          "ka": 19.7,
+          "target": "P27484",
+          "pident": 42.3,
+          "alnlen": 113,
+          "evalue": 1.021e-10,
+          "bits": 66.0,
+          "qcov": 0.485,
+          "desc": "sp|P27484|GRP2_NICSY Glycine-rich protein 2 OS=Nicotiana sylvestris OX=4096 GN=GRP-2 PE=2 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133527|ERR15133527_98457",
+          "tier": "st67_homolog",
+          "len": 778,
+          "ka": 6.45,
+          "target": "O67327",
+          "pident": 50.0,
+          "alnlen": 66,
+          "evalue": 5.348e-10,
+          "bits": 64.0,
+          "qcov": 0.273,
+          "desc": "sp|O67327|CSP_AQUAE Cold shock-like protein OS=Aquifex aeolicus (strain VF5) OX=224324 GN=csp PE=3 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133527|ERR15133527_705892",
+          "tier": "st67_homolog",
+          "len": 814,
+          "ka": 4.78,
+          "target": "Q03606",
+          "pident": 26.6,
+          "alnlen": 207,
+          "evalue": 2.118e-10,
+          "bits": 64.0,
+          "qcov": 0.924,
+          "desc": "sp|Q03606|YN02_CAEEL CRAL-TRIO domain-containing protein T23G5.2 OS=Caenorhabditis elegans OX=6239 GN=T23G5.2 PE=4 SV=3",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133526|ERR15133526_327213",
+          "tier": "st67_homolog",
+          "len": 736,
+          "ka": 17.65,
+          "target": "Q2PFW9",
+          "pident": 28.2,
+          "alnlen": 168,
+          "evalue": 6.617e-10,
+          "bits": 63.0,
+          "qcov": 0.679,
+          "desc": "sp|Q2PFW9|NOVA1_MACFA RNA-binding protein Nova-1 OS=Macaca fascicularis OX=9541 GN=NOVA1 PE=2 SV=1",
+          "category": "rna_metabolism"
+        },
+        {
+          "id": "ERR15133527|ERR15133527_170851",
+          "tier": "arc_homolog",
+          "len": 892,
+          "ka": 15.6,
+          "target": "Q6TEK5",
+          "pident": 30.6,
+          "alnlen": 137,
+          "evalue": 9.174e-10,
+          "bits": 62.0,
+          "qcov": 0.662,
+          "desc": "sp|Q6TEK5|VKORL_MOUSE Vitamin K epoxide reductase complex subunit 1-like protein 1 OS=Mus musculus OX=10090 GN=Vkorc1l1 ",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133526|ERR15133526_360347",
+          "tier": "arc_homolog",
+          "len": 1042,
+          "ka": 29.07,
+          "target": "P30115",
+          "pident": 27.1,
+          "alnlen": 213,
+          "evalue": 9.735e-09,
+          "bits": 61.0,
+          "qcov": 0.689,
+          "desc": "sp|P30115|GSTA3_MOUSE Glutathione S-transferase A3 OS=Mus musculus OX=10090 GN=Gsta3 PE=1 SV=2",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133527|ERR15133527_238200",
+          "tier": "arc_homolog",
+          "len": 1494,
+          "ka": 19.14,
+          "target": "Q9UI33",
+          "pident": 26.0,
+          "alnlen": 203,
+          "evalue": 3.031e-08,
+          "bits": 60.0,
+          "qcov": 0.522,
+          "desc": "sp|Q9UI33|SCNBA_HUMAN Sodium channel protein type 11 subunit alpha OS=Homo sapiens OX=9606 GN=SCN11A PE=1 SV=2",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133526|ERR15133526_206029",
+          "tier": "st81_homolog",
+          "len": 763,
+          "ka": 10.71,
+          "target": "P71478",
+          "pident": 51.6,
+          "alnlen": 62,
+          "evalue": 9.977e-09,
+          "bits": 58.0,
+          "qcov": 0.337,
+          "desc": "sp|P71478|CSP1_LACPL Cold shock protein 1 OS=Lactiplantibacillus plantarum (strain ATCC BAA-793 / NCIMB 8826 / WCFS1) OX",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133527|ERR15133527_1008079",
+          "tier": "st67_homolog",
+          "len": 721,
+          "ka": 4.5,
+          "target": "O34586",
+          "pident": 30.8,
+          "alnlen": 117,
+          "evalue": 2.795e-08,
+          "bits": 58.0,
+          "qcov": 0.552,
+          "desc": "sp|O34586|YLBC_BACSU Uncharacterized membrane protein YlbC OS=Bacillus subtilis (strain 168) OX=224308 GN=ylbC PE=4 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133526|ERR15133526_130612",
+          "tier": "st67_homolog",
+          "len": 1162,
+          "ka": 18.16,
+          "target": "Q2NLB0",
+          "pident": 28.8,
+          "alnlen": 104,
+          "evalue": 1.514e-07,
+          "bits": 57.0,
+          "qcov": 0.313,
+          "desc": "sp|Q2NLB0|KHDC4_XENLA KH homology domain-containing protein 4 OS=Xenopus laevis OX=8355 GN=khdc4 PE=2 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133526|ERR15133526_591650",
+          "tier": "arc_homolog",
+          "len": 848,
+          "ka": 7.29,
+          "target": "P72188",
+          "pident": 46.2,
+          "alnlen": 67,
+          "evalue": 2.229e-07,
+          "bits": 56.0,
+          "qcov": 0.268,
+          "desc": "sp|P72188|CAPA_PSEFR Cold shock protein CapA (Fragment) OS=Pseudomonas fragi OX=296 GN=capA PE=2 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133526|ERR15133526_786489",
+          "tier": "arc_homolog",
+          "len": 1162,
+          "ka": 12.45,
+          "target": "Q27052",
+          "pident": 26.7,
+          "alnlen": 181,
+          "evalue": 1.662e-07,
+          "bits": 56.0,
+          "qcov": 0.696,
+          "desc": "sp|Q27052|FCA1_TRYRA Flagellar calcium-binding protein OS=Trypanosoma rangeli OX=5698 GN=FCABP PE=3 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133527|ERR15133527_36180",
+          "tier": "st67_homolog",
+          "len": 836,
+          "ka": 9.42,
+          "target": "P27484",
+          "pident": 39.5,
+          "alnlen": 85,
+          "evalue": 2.113e-07,
+          "bits": 56.0,
+          "qcov": 0.315,
+          "desc": "sp|P27484|GRP2_NICSY Glycine-rich protein 2 OS=Nicotiana sylvestris OX=4096 GN=GRP-2 PE=2 SV=1",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133527|ERR15133527_242106",
+          "tier": "st67_homolog",
+          "len": 1315,
+          "ka": 80.76,
+          "target": "Q09911",
+          "pident": 25.8,
+          "alnlen": 112,
+          "evalue": 5.032e-07,
+          "bits": 56.0,
+          "qcov": 0.331,
+          "desc": "sp|Q09911|YAJE_SCHPO Uncharacterized protein C30D11.14c OS=Schizosaccharomyces pombe (strain 972 / ATCC 24843) OX=284812",
+          "category": "eukaryotic_cellular"
+        },
+        {
+          "id": "ERR15133527|ERR15133527_721901",
+          "tier": "arc_homolog",
+          "len": 1145,
+          "ka": 12.05,
+          "target": "Q38896",
+          "pident": 38.2,
+          "alnlen": 66,
+          "evalue": 1.772e-07,
+          "bits": 56.0,
+          "qcov": 0.251,
+          "desc": "sp|Q38896|CSP4_ARATH Cold shock domain-containing protein 4 OS=Arabidopsis thaliana OX=3702 GN=CSP4 PE=1 SV=1",
+          "category": "eukaryotic_cellular"
+        }
+      ]
+    }
+  },
+  "cross_ocean_sharing": {
+    "n_pooled_proteins": 1946,
+    "n_pooled_families_4iter_E1e5": 1543,
+    "family_ocean_span_histogram": {
+      "1": 1446,
+      "2": 79,
+      "3": 15,
+      "4": 1,
+      "5": 2
+    },
+    "six_ocean_benchmark": {
+      "oceans": [
+        "antarctic",
+        "arctic",
+        "err550514",
+        "err6349682",
+        "st67",
+        "st81"
+      ],
+      "total_families": 1156,
+      "families_in_ge3_oceans": 9
+    },
+    "pairwise_shared_families_matrix": {
+      "arctic": {
+        "arctic": 322,
+        "st201": 5,
+        "st81": 6,
+        "st67": 5,
+        "baltic": 11,
+        "antarctic": 5,
+        "err6349682": 6,
+        "err1711972": 1,
+        "err550514": 2
+      },
+      "st201": {
+        "arctic": 5,
+        "st201": 331,
+        "st81": 0,
+        "st67": 2,
+        "baltic": 2,
+        "antarctic": 10,
+        "err6349682": 18,
+        "err1711972": 1,
+        "err550514": 1
+      },
+      "st81": {
+        "arctic": 6,
+        "st201": 0,
+        "st81": 91,
+        "st67": 18,
+        "baltic": 1,
+        "antarctic": 2,
+        "err6349682": 2,
+        "err1711972": 0,
+        "err550514": 1
+      },
+      "st67": {
+        "arctic": 5,
+        "st201": 2,
+        "st81": 18,
+        "st67": 143,
+        "baltic": 24,
+        "antarctic": 2,
+        "err6349682": 4,
+        "err1711972": 0,
+        "err550514": 1
+      },
+      "baltic": {
+        "arctic": 11,
+        "st201": 2,
+        "st81": 1,
+        "st67": 24,
+        "baltic": 66,
+        "antarctic": 2,
+        "err6349682": 0,
+        "err1711972": 0,
+        "err550514": 0
+      },
+      "antarctic": {
+        "arctic": 5,
+        "st201": 10,
+        "st81": 2,
+        "st67": 2,
+        "baltic": 2,
+        "antarctic": 260,
+        "err6349682": 10,
+        "err1711972": 0,
+        "err550514": 5
+      },
+      "err6349682": {
+        "arctic": 6,
+        "st201": 18,
+        "st81": 2,
+        "st67": 4,
+        "baltic": 0,
+        "antarctic": 10,
+        "err6349682": 258,
+        "err1711972": 1,
+        "err550514": 2
+      },
+      "err1711972": {
+        "arctic": 1,
+        "st201": 1,
+        "st81": 0,
+        "st67": 0,
+        "baltic": 0,
+        "antarctic": 0,
+        "err6349682": 1,
+        "err1711972": 54,
+        "err550514": 0
+      },
+      "err550514": {
+        "arctic": 2,
+        "st201": 1,
+        "st81": 1,
+        "st67": 1,
+        "baltic": 0,
+        "antarctic": 5,
+        "err6349682": 2,
+        "err1711972": 0,
+        "err550514": 138
+      }
+    },
+    "core_families_ge3_oceans_count": 18,
+    "core_families_ge3_oceans_top30": [
+      {
+        "rep": "SRR29179197|SRR29179197_305753",
+        "n_members": 44,
+        "n_oceans": 5,
+        "oceans": [
+          "antarctic",
+          "arctic",
+          "baltic",
+          "st67",
+          "st81"
+        ],
+        "members_by_ocean": {
+          "arctic": 1,
+          "st81": 2,
+          "st67": 8,
+          "baltic": 30,
+          "antarctic": 3
+        },
+        "sample_members": [
+          "SRR39733258|SRR39733258_375906",
+          "ERR1740121|ERR1740121_1239114",
+          "ERR1740121|ERR1740121_1884263",
+          "ERR1719296|ERR1719296_80165",
+          "ERR1719296|ERR1719296_162559",
+          "ERR1719296|ERR1719296_169862",
+          "ERR1719296|ERR1719296_178190",
+          "ERR1719296|ERR1719296_181147"
+        ],
+        "best_sprot": "sp|Q9C652|RBP1_ARATH RNA-binding protein 1 OS=Arabidopsis thaliana OX=3702 GN=RBP1 PE=2 SV=1",
+        "best_sprot_evalue": 2.901e-26,
+        "category": "rna_metabolism"
+      },
+      {
+        "rep": "SRR39733258|SRR39733258_419672",
+        "n_members": 11,
+        "n_oceans": 5,
+        "oceans": [
+          "antarctic",
+          "arctic",
+          "err550514",
+          "err6349682",
+          "st201"
+        ],
+        "members_by_ocean": {
+          "arctic": 3,
+          "st201": 2,
+          "antarctic": 3,
+          "err6349682": 1,
+          "err550514": 2
+        },
+        "sample_members": [
+          "SRR39733258|SRR39733258_23251",
+          "SRR39733258|SRR39733258_242128",
+          "SRR39733258|SRR39733258_419672",
+          "ERR6349735|ERR6349735_1100502",
+          "ERR6349735|ERR6349735_2158108",
+          "SRR29179197|SRR29179197_123558",
+          "SRR29179197|SRR29179197_504657",
+          "SRR29179197|SRR29179197_793470"
+        ],
+        "best_sprot": "sp|I7M9J2|DYH4_TETTS Dynein axonemal heavy chain beta OS=Tetrahymena thermophila (strain SB210) OX=312017 GN=TTHERM_0049",
+        "best_sprot_evalue": 0.0,
+        "category": "eukaryotic_cellular"
+      },
+      {
+        "rep": "ERR6349682|ERR6349682_61261",
+        "n_members": 5,
+        "n_oceans": 4,
+        "oceans": [
+          "antarctic",
+          "arctic",
+          "err550514",
+          "err6349682"
+        ],
+        "members_by_ocean": {
+          "arctic": 2,
+          "antarctic": 1,
+          "err6349682": 1,
+          "err550514": 1
+        },
+        "sample_members": [
+          "SRR39733258|SRR39733258_12596",
+          "SRR39733258|SRR39733258_270886",
+          "SRR29179197|SRR29179197_343215",
+          "ERR6349682|ERR6349682_61261",
+          "ERR550514|ERR550514_770634"
+        ],
+        "best_sprot": "ORPHAN",
+        "best_sprot_evalue": null,
+        "category": "orphan"
+      },
+      {
+        "rep": "ERR15133527|ERR15133527_137025",
+        "n_members": 38,
+        "n_oceans": 3,
+        "oceans": [
+          "antarctic",
+          "arctic",
+          "baltic"
+        ],
+        "members_by_ocean": {
+          "arctic": 3,
+          "baltic": 31,
+          "antarctic": 4
+        },
+        "sample_members": [
+          "SRR39733258|SRR39733258_75837",
+          "SRR39733258|SRR39733258_82888",
+          "SRR39733258|SRR39733258_101057",
+          "ERR15133526|ERR15133526_91654",
+          "ERR15133526|ERR15133526_154579",
+          "ERR15133526|ERR15133526_186624",
+          "ERR15133526|ERR15133526_233035",
+          "ERR15133526|ERR15133526_250598"
+        ],
+        "best_sprot": "sp|Q2XVR5|SC4AA_TETNG Sodium channel protein type 4 subunit alpha A OS=Tetraodon nigroviridis OX=99883 GN=scn4aa PE=3 SV",
+        "best_sprot_evalue": 2.68e-11,
+        "category": "eukaryotic_cellular"
+      },
+      {
+        "rep": "ERR1719296|ERR1719296_436526",
+        "n_members": 19,
+        "n_oceans": 3,
+        "oceans": [
+          "arctic",
+          "err6349682",
+          "st67"
+        ],
+        "members_by_ocean": {
+          "arctic": 1,
+          "st67": 16,
+          "err6349682": 2
+        },
+        "sample_members": [
+          "SRR39733258|SRR39733258_255870",
+          "ERR1719296|ERR1719296_44397",
+          "ERR1719296|ERR1719296_119391",
+          "ERR1719296|ERR1719296_120716",
+          "ERR1719296|ERR1719296_155445",
+          "ERR1719296|ERR1719296_170177",
+          "ERR1719296|ERR1719296_229092",
+          "ERR1719296|ERR1719296_263908"
+        ],
+        "best_sprot": "sp|Q9SLG9|PI5K5_ARATH Phosphatidylinositol 4-phosphate 5-kinase 5 OS=Arabidopsis thaliana OX=3702 GN=PIP5K5 PE=2 SV=1",
+        "best_sprot_evalue": 5.874e-35,
+        "category": "eukaryotic_cellular"
+      },
+      {
+        "rep": "ERR1719296|ERR1719296_233988",
+        "n_members": 6,
+        "n_oceans": 3,
+        "oceans": [
+          "baltic",
+          "st201",
+          "st67"
+        ],
+        "members_by_ocean": {
+          "st67": 2,
+          "baltic": 3,
+          "st201": 1
+        },
+        "sample_members": [
+          "ERR1719296|ERR1719296_136791",
+          "ERR1719296|ERR1719296_233988",
+          "ERR15133526|ERR15133526_327213",
+          "ERR15133527|ERR15133527_101645",
+          "ERR15133527|ERR15133527_217041",
+          "ERR6349735|ERR6349735_1048367"
+        ],
+        "best_sprot": "sp|Q9LZ82|BTR1_ARATH Protein BTR1 OS=Arabidopsis thaliana OX=3702 GN=BTR1 PE=1 SV=1",
+        "best_sprot_evalue": 5.263e-13,
+        "category": "eukaryotic_cellular"
+      },
+      {
+        "rep": "ERR6349731|ERR6349731_748819",
+        "n_members": 6,
+        "n_oceans": 3,
+        "oceans": [
+          "antarctic",
+          "err6349682",
+          "st201"
+        ],
+        "members_by_ocean": {
+          "st201": 3,
+          "antarctic": 2,
+          "err6349682": 1
+        },
+        "sample_members": [
+          "ERR6349731|ERR6349731_748819",
+          "ERR6349735|ERR6349735_768006",
+          "ERR6349735|ERR6349735_2372727",
+          "SRR29179197|SRR29179197_81773",
+          "SRR29179197|SRR29179197_1693203",
+          "ERR6349682|ERR6349682_3268978"
+        ],
+        "best_sprot": "sp|P51817|PRKX_HUMAN cAMP-dependent protein kinase catalytic subunit PRKX OS=Homo sapiens OX=9606 GN=PRKX PE=1 SV=1",
+        "best_sprot_evalue": 2.58e-111,
+        "category": "eukaryotic_cellular"
+      },
+      {
+        "rep": "SRR39733258|SRR39733258_185313",
+        "n_members": 4,
+        "n_oceans": 3,
+        "oceans": [
+          "arctic",
+          "err6349682",
+          "st201"
+        ],
+        "members_by_ocean": {
+          "arctic": 1,
+          "st201": 2,
+          "err6349682": 1
+        },
+        "sample_members": [
+          "SRR39733258|SRR39733258_185313",
+          "ERR6349731|ERR6349731_493180",
+          "ERR6349735|ERR6349735_884957",
+          "ERR6349682|ERR6349682_952170"
+        ],
+        "best_sprot": "ORPHAN",
+        "best_sprot_evalue": null,
+        "category": "orphan"
+      },
+      {
+        "rep": "ERR6349735|ERR6349735_71091",
+        "n_members": 4,
+        "n_oceans": 3,
+        "oceans": [
+          "antarctic",
+          "err6349682",
+          "st201"
+        ],
+        "members_by_ocean": {
+          "st201": 2,
+          "antarctic": 1,
+          "err6349682": 1
+        },
+        "sample_members": [
+          "ERR6349731|ERR6349731_15459",
+          "ERR6349735|ERR6349735_71091",
+          "SRR29179197|SRR29179197_225517",
+          "ERR6349682|ERR6349682_241394"
+        ],
+        "best_sprot": "sp|Q6UR05|MRP1_CANLF ATP-binding cassette sub-family C member 1 OS=Canis lupus familiaris OX=9615 GN=ABCC1 PE=1 SV=1",
+        "best_sprot_evalue": 1.605e-231,
+        "category": "eukaryotic_cellular"
+      },
+      {
+        "rep": "ERR1740121|ERR1740121_603261",
+        "n_members": 3,
+        "n_oceans": 3,
+        "oceans": [
+          "arctic",
+          "st67",
+          "st81"
+        ],
+        "members_by_ocean": {
+          "arctic": 1,
+          "st81": 1,
+          "st67": 1
+        },
+        "sample_members": [
+          "SRR39733258|SRR39733258_38899",
+          "ERR1740121|ERR1740121_603261",
+          "ERR1719296|ERR1719296_171453"
+        ],
+        "best_sprot": "ORPHAN",
+        "best_sprot_evalue": null,
+        "category": "orphan"
+      },
+      {
+        "rep": "SRR39733258|SRR39733258_259893",
+        "n_members": 3,
+        "n_oceans": 3,
+        "oceans": [
+          "arctic",
+          "st67",
+          "st81"
+        ],
+        "members_by_ocean": {
+          "arctic": 1,
+          "st81": 1,
+          "st67": 1
+        },
+        "sample_members": [
+          "SRR39733258|SRR39733258_259893",
+          "ERR1740121|ERR1740121_1328938",
+          "ERR1719296|ERR1719296_54343"
+        ],
+        "best_sprot": "sp|Q9M8J9|BPM2_ARATH BTB/POZ and MATH domain-containing protein 2 OS=Arabidopsis thaliana OX=3702 GN=BPM2 PE=1 SV=1",
+        "best_sprot_evalue": 9.693e-23,
+        "category": "eukaryotic_cellular"
+      },
+      {
+        "rep": "ERR1719296|ERR1719296_94585",
+        "n_members": 3,
+        "n_oceans": 3,
+        "oceans": [
+          "arctic",
+          "st67",
+          "st81"
+        ],
+        "members_by_ocean": {
+          "arctic": 1,
+          "st81": 1,
+          "st67": 1
+        },
+        "sample_members": [
+          "SRR39733258|SRR39733258_269383",
+          "ERR1740121|ERR1740121_999284",
+          "ERR1719296|ERR1719296_94585"
+        ],
+        "best_sprot": "sp|B1VP90|KPTA_STRGG Probable RNA 2'-phosphotransferase OS=Streptomyces griseus subsp. griseus (strain JCM 4626 / CBS 65",
+        "best_sprot_evalue": 1.001e-11,
+        "category": "rna_metabolism"
+      },
+      {
+        "rep": "SRR39733258|SRR39733258_612466",
+        "n_members": 3,
+        "n_oceans": 3,
+        "oceans": [
+          "antarctic",
+          "arctic",
+          "st201"
+        ],
+        "members_by_ocean": {
+          "arctic": 1,
+          "st201": 1,
+          "antarctic": 1
+        },
+        "sample_members": [
+          "SRR39733258|SRR39733258_612466",
+          "ERR6349735|ERR6349735_1506939",
+          "SRR29179197|SRR29179197_284977"
+        ],
+        "best_sprot": "sp|Q9XH45|RS7_BRAOL Small ribosomal subunit protein eS7 OS=Brassica oleracea OX=3712 GN=RPS7 PE=2 SV=1",
+        "best_sprot_evalue": 1.061e-77,
+        "category": "eukaryotic_cellular"
+      },
+      {
+        "rep": "SRR29179197|SRR29179197_1155494",
+        "n_members": 3,
+        "n_oceans": 3,
+        "oceans": [
+          "antarctic",
+          "err6349682",
+          "st81"
+        ],
+        "members_by_ocean": {
+          "st81": 1,
+          "antarctic": 1,
+          "err6349682": 1
+        },
+        "sample_members": [
+          "ERR1740121|ERR1740121_462618",
+          "SRR29179197|SRR29179197_1155494",
+          "ERR6349682|ERR6349682_783025"
+        ],
+        "best_sprot": "sp|Q76C99|RF1_ORYSI Protein Rf1, mitochondrial OS=Oryza sativa subsp. indica OX=39946 GN=Rf1 PE=2 SV=1",
+        "best_sprot_evalue": 4.758e-28,
+        "category": "eukaryotic_cellular"
+      },
+      {
+        "rep": "ERR550514|ERR550514_33003",
+        "n_members": 3,
+        "n_oceans": 3,
+        "oceans": [
+          "err550514",
+          "st67",
+          "st81"
+        ],
+        "members_by_ocean": {
+          "st81": 1,
+          "st67": 1,
+          "err550514": 1
+        },
+        "sample_members": [
+          "ERR1740121|ERR1740121_3446952",
+          "ERR1719296|ERR1719296_145559",
+          "ERR550514|ERR550514_33003"
+        ],
+        "best_sprot": "ORPHAN",
+        "best_sprot_evalue": null,
+        "category": "orphan"
+      },
+      {
+        "rep": "ERR1719296|ERR1719296_346413",
+        "n_members": 3,
+        "n_oceans": 3,
+        "oceans": [
+          "baltic",
+          "st201",
+          "st67"
+        ],
+        "members_by_ocean": {
+          "st67": 1,
+          "baltic": 1,
+          "st201": 1
+        },
+        "sample_members": [
+          "ERR1719296|ERR1719296_346413",
+          "ERR15133526|ERR15133526_231848",
+          "ERR6349731|ERR6349731_410603"
+        ],
+        "best_sprot": "ORPHAN",
+        "best_sprot_evalue": null,
+        "category": "orphan"
+      },
+      {
+        "rep": "ERR6349735|ERR6349735_13249",
+        "n_members": 3,
+        "n_oceans": 3,
+        "oceans": [
+          "antarctic",
+          "err6349682",
+          "st201"
+        ],
+        "members_by_ocean": {
+          "st201": 1,
+          "antarctic": 1,
+          "err6349682": 1
+        },
+        "sample_members": [
+          "ERR6349735|ERR6349735_13249",
+          "SRR29179197|SRR29179197_608592",
+          "ERR6349682|ERR6349682_407031"
+        ],
+        "best_sprot": "sp|Q6DHB1|DNAL1_DANRE Dynein axonemal light chain 1 OS=Danio rerio OX=7955 GN=dnal1 PE=2 SV=1",
+        "best_sprot_evalue": 8.024e-44,
+        "category": "eukaryotic_cellular"
+      },
+      {
+        "rep": "ERR6349735|ERR6349735_1901009",
+        "n_members": 3,
+        "n_oceans": 3,
+        "oceans": [
+          "err1711972",
+          "err6349682",
+          "st201"
+        ],
+        "members_by_ocean": {
+          "st201": 1,
+          "err6349682": 1,
+          "err1711972": 1
+        },
+        "sample_members": [
+          "ERR6349735|ERR6349735_1901009",
+          "ERR6349682|ERR6349682_25313",
+          "ERR1711972|ERR1711972_138904"
+        ],
+        "best_sprot": "sp|Q32NM1|CCNOB_XENLA Cyclin-O protein B OS=Xenopus laevis OX=8355 GN=ccno-b PE=2 SV=1",
+        "best_sprot_evalue": 1.116e-19,
+        "category": "eukaryotic_cellular"
+      }
+    ]
+  }
+}

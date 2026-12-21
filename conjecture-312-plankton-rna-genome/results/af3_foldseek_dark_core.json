@@ -1,0 +1,985 @@
+{
+  "audit": "Conjecture #312 Structural Follow-Up \u2014 AlphaFold 3 Server + Live Foldseek (5 DBs) on 6 Pan-Oceanic Dark Cores",
+  "af3_engine": "AlphaFold Server (AlphaFold 3, auto seed, monomer proteinChain, full stop-to-stop sense ORFs, non-commercial personal account)",
+  "foldseek_mode": "3diaa",
+  "foldseek_databases": [
+    "bfvd_v3",
+    "pdb100",
+    "afdb50",
+    "cath50",
+    "mgnify_esm30"
+  ],
+  "summary": "Anthropic did not publish contig IDs or ESMFold2 coordinates for their proposed split-RdRp halves. Folding 6 pan-oceanic dark-core candidates on AlphaFold 3 Server yields 0/6 RdRp or viral RRM palm folds and reveals a sharp provenance split: (1) strict motif-verified, DNA-absent ERR1740121_1405350 (end_motif_polyG, 6 oceans) resolves at high confidence (pTM=0.65, 160 res >=90) as an AlkB-family Fe(II)/2OG RNA/DNA repair dioxygenase (AFDB50 E=9.96e-19, 276 viral BFVD v3 hits E=2.82e-12, PDB 3RZL/3BTZ E=1.60e-11); (2) two strict/motif-backed orphans (ERR1719296_415312, ERR1740121_603261) yield unresolved low-pTM folds (0.15-0.19, 0 BFVD hits); (3) comp_shift candidate ERR1719296_824044 (29.1% Arctic id, 4-ocean DxxxxD broken in Arctic, 0 DNA hits) yields only a tentative low-global-confidence local core hit (pTM=0.36, mean pLDDT=41.0, AFDB50 E=0.022, CATH 3.30.420.10 E=0.019, 0 BFVD hits) to an RNase H-like / 3'->5' exonuclease fold; and (4) Stn 67 comp_shift candidates ERR1719296_97028 (GDD; GT-A transferase, 56.5% id to Alexandrium catenella) and ERR1719296_223169 (LRR solenoid, 32.6% id to Alexandrium andersonii; DIRECTLY hits Stn 67 metagenomic DNA ERR599295) expose Alexandrium-clade host dinoflagellate spillover inside Stn 67's non-strict comp_shift tier.",
+  "candidates": [
+    {
+      "job": "c312_dark4_1405350_core6oc",
+      "contig": "ERR1740121_1405350",
+      "ocean_span": "6/6 oceans",
+      "tier": "end_motif_polyG (Stn 81)",
+      "terminal_motif": "AAAACTTGAGGGGG (g_run=4)",
+      "same_filter_dna_hits": 0,
+      "provenance_status": "strict_verified_segment",
+      "dN_dS": 0.239,
+      "arctic_id_pct": 18.2,
+      "motif_note": "Single-copy 6-ocean strict segment (end_motif_polyG, 0 DNA hits)",
+      "inferred_fold": "High-confidence AlkB-family Fe(II)/2-oxoglutarate nucleic-acid repair dioxygenase (CATH 2.60.120.590; AFDB50 E=9.96e-19; 276 viral BFVD v3 hits E=2.82e-12; PDB 3RZL/3BTZ E=1.60e-11)",
+      "is_rdrp_palm": false,
+      "af3_metrics": {
+        "n_residues": 343,
+        "ptm": 0.65,
+        "ranking_score": 0.82,
+        "fraction_disordered": 0.33,
+        "mean_plddt": 70.5,
+        "n_res_plddt_ge70": 214,
+        "n_res_plddt_ge90": 160
+      },
+      "foldseek": {
+        "afdb50": {
+          "n_hits": 1000,
+          "top_hits": [
+            {
+              "target": "AF-A0A2E9D5Y3-F1-model_v6 Alpha-ketoglutarate-dependent dioxygenase AlkB-like domain-containing protein",
+              "prob": 1,
+              "eval": 9.957e-19,
+              "seqId": 25,
+              "qStart": 24,
+              "qEnd": 307,
+              "taxName": "Chromatiales bacterium"
+            },
+            {
+              "target": "AF-F0YNN8-F1-model_v6 Fe2OG dioxygenase domain-containing protein",
+              "prob": 1,
+              "eval": 5.574e-13,
+              "seqId": 29.6,
+              "qStart": 36,
+              "qEnd": 236,
+              "taxName": "Aureococcus anophagefferens"
+            },
+            {
+              "target": "AF-A0AAW1P0H2-F1-model_v6 Fe2OG dioxygenase domain-containing protein",
+              "prob": 1,
+              "eval": 1.96e-12,
+              "seqId": 21.5,
+              "qStart": 36,
+              "qEnd": 239,
+              "taxName": "[Myrmecia] bisecta"
+            }
+          ]
+        },
+        "bfvd_v3": {
+          "n_hits": 276,
+          "top_hits": [
+            {
+              "target": "A0A3G5ACH7 Fe2OG dioxygenase domain-containing protein",
+              "prob": 1,
+              "eval": 2.817e-12,
+              "seqId": 20,
+              "qStart": 36,
+              "qEnd": 235,
+              "taxName": "Satyrvirus sp."
+            },
+            {
+              "target": "A0AAV1SYC5 Alpha-ketoglutarate-dependent dioxygenase AlkB-like homologous superfamily domain-containing protein",
+              "prob": 1,
+              "eval": 8.278e-12,
+              "seqId": 21.7,
+              "qStart": 36,
+              "qEnd": 236,
+              "taxName": "Catovirus sp. 'naegleriensis'"
+            },
+            {
+              "target": "A0A2P1EMK1 2OG-Fe(II) oxygenase",
+              "prob": 1,
+              "eval": 9.907e-12,
+              "seqId": 19.9,
+              "qStart": 36,
+              "qEnd": 235,
+              "taxName": "Moumouvirus australiensis"
+            }
+          ]
+        },
+        "cath50": {
+          "n_hits": 613,
+          "top_hits": [
+            {
+              "target": "3rzlA00",
+              "prob": 1,
+              "eval": 9.669e-11,
+              "seqId": 21.9,
+              "qStart": 36,
+              "qEnd": 235,
+              "taxName": "Homo sapiens"
+            },
+            {
+              "target": "2iuwA00",
+              "prob": 1,
+              "eval": 9.994e-10,
+              "seqId": 19.7,
+              "qStart": 36,
+              "qEnd": 234,
+              "taxName": "Homo sapiens"
+            },
+            {
+              "target": "af_L7N6A4_38_203_2.60.120.590",
+              "prob": 1,
+              "eval": 7.408e-10,
+              "seqId": 23.3,
+              "qStart": 52,
+              "qEnd": 235,
+              "taxName": "Mycobacterium tuberculosis"
+            }
+          ]
+        },
+        "mgnify_esm30": {
+          "n_hits": 1000,
+          "top_hits": [
+            {
+              "target": "MGYP003326349062.pdb.gz",
+              "prob": 1,
+              "eval": 4.387e-17,
+              "seqId": 30.8,
+              "qStart": 31,
+              "qEnd": 264,
+              "taxName": null
+            },
+            {
+              "target": "MGYP002527060240.pdb.gz",
+              "prob": 1,
+              "eval": 4.844e-14,
+              "seqId": 34.8,
+              "qStart": 72,
+              "qEnd": 236,
+              "taxName": null
+            },
+            {
+              "target": "MGYP000093010150.pdb.gz",
+              "prob": 1,
+              "eval": 1.027e-12,
+              "seqId": 24.8,
+              "qStart": 36,
+              "qEnd": 235,
+              "taxName": null
+            }
+          ]
+        },
+        "pdb100": {
+          "n_hits": 517,
+          "top_hits": [
+            {
+              "target": "3rzl-assembly2.cif.gz_D Duplex Interrogation by a Direct DNA Repair Protein in the Search of Damage",
+              "prob": 1,
+              "eval": 1.599e-11,
+              "seqId": 20,
+              "qStart": 36,
+              "qEnd": 235,
+              "taxName": "Homo sapiens"
+            },
+            {
+              "target": "3btz-assembly1.cif.gz_A Crystal structure of human ABH2 cross-linked to dsDNA",
+              "prob": 1,
+              "eval": 1.698e-11,
+              "seqId": 21.9,
+              "qStart": 41,
+              "qEnd": 235,
+              "taxName": "Homo sapiens"
+            },
+            {
+              "target": "3buc-assembly1.cif.gz_A X-ray structure of human ABH2 bound to dsDNA with Mn(II) and 2KG",
+              "prob": 1,
+              "eval": 2.157e-11,
+              "seqId": 22.2,
+              "qStart": 41,
+              "qEnd": 235,
+              "taxName": "Homo sapiens"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "job": "c312_dark2_415312_core6oc",
+      "contig": "ERR1719296_415312",
+      "ocean_span": "6/6 oceans",
+      "tier": "comp_shift (Stn 67); Stn 81 ortholog ERR1740121_377797 = end_motif_trunc",
+      "terminal_motif": "Stn 81 ortholog: AAACAAAAAACTTGAG",
+      "same_filter_dna_hits": 0,
+      "provenance_status": "motif_backed_ortholog_segment",
+      "dN_dS": 0.065,
+      "arctic_id_pct": 23.3,
+      "motif_note": "Single-copy 6-ocean core (strongest purifying selection; 23.3% Arctic id, no GDD)",
+      "inferred_fold": "Unresolved low-confidence fold (pTM 0.15, mean pLDDT 33.7; 0 BFVD viral hits; weak PPAT/MTase hints)",
+      "is_rdrp_palm": false,
+      "af3_metrics": {
+        "n_residues": 585,
+        "ptm": 0.15,
+        "ranking_score": 0.43,
+        "fraction_disordered": 0.56,
+        "mean_plddt": 33.7,
+        "n_res_plddt_ge70": 0,
+        "n_res_plddt_ge90": 0
+      },
+      "foldseek": {
+        "afdb50": {
+          "n_hits": 29,
+          "top_hits": [
+            {
+              "target": "AF-A0A8S1WIE9-F1-model_v6 Transmembrane protein",
+              "prob": 0.956,
+              "eval": 0.007198,
+              "seqId": 9.8,
+              "qStart": 170,
+              "qEnd": 406,
+              "taxName": "Paramecium octaurelia"
+            },
+            {
+              "target": "AF-A0A484LS12-F1-model_v6 DNA (cytosine-5-)-methyltransferase",
+              "prob": 0.887,
+              "eval": 0.3109,
+              "seqId": 19.1,
+              "qStart": 377,
+              "qEnd": 475,
+              "taxName": "Cuscuta campestris"
+            },
+            {
+              "target": "AF-A0AA35ZED3-F1-model_v6 Uncharacterized protein",
+              "prob": 0.772,
+              "eval": 0.1577,
+              "seqId": 15.1,
+              "qStart": 355,
+              "qEnd": 458,
+              "taxName": "Lactuca saligna"
+            }
+          ]
+        },
+        "bfvd_v3": {
+          "n_hits": 0,
+          "top_hits": []
+        },
+        "cath50": {
+          "n_hits": 117,
+          "top_hits": [
+            {
+              "target": "af_Q8ID22_1346_1484_3.40.50.10130",
+              "prob": 0.353,
+              "eval": 0.3767,
+              "seqId": 11.9,
+              "qStart": 270,
+              "qEnd": 356,
+              "taxName": "Plasmodium falciparum"
+            },
+            {
+              "target": "af_Q24087_697_840_3.40.50.10130",
+              "prob": 0.326,
+              "eval": 0.4533,
+              "seqId": 11.8,
+              "qStart": 270,
+              "qEnd": 358,
+              "taxName": "Drosophila melanogaster"
+            },
+            {
+              "target": "3nv7A00",
+              "prob": 0.301,
+              "eval": 0.04618,
+              "seqId": 13.6,
+              "qStart": 270,
+              "qEnd": 419,
+              "taxName": "Helicobacter pylori 26695"
+            }
+          ]
+        },
+        "mgnify_esm30": {
+          "n_hits": 1000,
+          "top_hits": [
+            {
+              "target": "MGYP003439682712.pdb.gz",
+              "prob": 0.817,
+              "eval": 0.5207,
+              "seqId": 11.9,
+              "qStart": 271,
+              "qEnd": 337,
+              "taxName": null
+            },
+            {
+              "target": "MGYP001564792982.pdb.gz",
+              "prob": 0.772,
+              "eval": 0.6267,
+              "seqId": 14.8,
+              "qStart": 271,
+              "qEnd": 351,
+              "taxName": null
+            },
+            {
+              "target": "MGYP000509361837.pdb.gz",
+              "prob": 0.72,
+              "eval": 0.3178,
+              "seqId": 11.9,
+              "qStart": 250,
+              "qEnd": 337,
+              "taxName": null
+            }
+          ]
+        },
+        "pdb100": {
+          "n_hits": 58,
+          "top_hits": [
+            {
+              "target": "4nah-assembly1.cif.gz_B Inhibitors of 4-Phosphopanthetheine Adenylyltransferase (PPAT)",
+              "prob": 0.326,
+              "eval": 0.1227,
+              "seqId": 10.1,
+              "qStart": 271,
+              "qEnd": 406,
+              "taxName": "Staphylococcus aureus subsp. aureus MW2"
+            },
+            {
+              "target": "3nv7-assembly1.cif.gz_A Crystal structure of H.pylori phosphopantetheine adenylyltransferase mutant I4V/N76Y",
+              "prob": 0.301,
+              "eval": 0.05851,
+              "seqId": 13.6,
+              "qStart": 270,
+              "qEnd": 419,
+              "taxName": "Helicobacter pylori 26695"
+            },
+            {
+              "target": "3k9w-assembly1.cif.gz_A Crystal structure of phosphopantetheine adenylyltransferase from Burkholderia pseudomallei with hydrolyzed 3'-dephospho Coenzyme A",
+              "prob": 0.164,
+              "eval": 0.3296,
+              "seqId": 12,
+              "qStart": 271,
+              "qEnd": 419,
+              "taxName": "Burkholderia pseudomallei 1710b"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "job": "c312_dark6_603261_core3oc",
+      "contig": "ERR1740121_603261",
+      "ocean_span": "3/6 oceans (arctic+st67+st81)",
+      "tier": "end_motif_polyG (Stn 81) + end_motif (Stn 67) + 5_motif (Arctic)",
+      "terminal_motif": "AGAAACTTGAGG (Stn 81); Stn 67 g_run=4",
+      "same_filter_dna_hits": 0,
+      "provenance_status": "strict_verified_segment",
+      "dN_dS": null,
+      "arctic_id_pct": null,
+      "motif_note": "Strict motif-verified 3-ocean single-copy orphan",
+      "inferred_fold": "Unresolved low-confidence fold (pTM 0.19, mean pLDDT 30.8; 0 BFVD viral hits)",
+      "is_rdrp_palm": false,
+      "af3_metrics": {
+        "n_residues": 430,
+        "ptm": 0.19,
+        "ranking_score": 0.51,
+        "fraction_disordered": 0.63,
+        "mean_plddt": 30.8,
+        "n_res_plddt_ge70": 0,
+        "n_res_plddt_ge90": 0
+      },
+      "foldseek": {
+        "afdb50": {
+          "n_hits": 24,
+          "top_hits": [
+            {
+              "target": "AF-A0A951HRK0-F1-model_v6 Histidine kinase",
+              "prob": 0.817,
+              "eval": 1.526,
+              "seqId": 16.9,
+              "qStart": 24,
+              "qEnd": 80,
+              "taxName": "Alphaproteobacteria bacterium"
+            },
+            {
+              "target": "AF-A0A2Z6D3T2-F1-model_v6 Protein TolB",
+              "prob": 0.747,
+              "eval": 2.177,
+              "seqId": 9.8,
+              "qStart": 22,
+              "qEnd": 81,
+              "taxName": "Nostoc sp. HK-01"
+            },
+            {
+              "target": "AF-A0A9D6S843-F1-model_v6 Uncharacterized protein",
+              "prob": 0.663,
+              "eval": 5.621,
+              "seqId": 13.5,
+              "qStart": 26,
+              "qEnd": 84,
+              "taxName": "Candidatus Gottesmanbacteria bacterium"
+            }
+          ]
+        },
+        "bfvd_v3": {
+          "n_hits": 0,
+          "top_hits": []
+        },
+        "cath50": {
+          "n_hits": 60,
+          "top_hits": [
+            {
+              "target": "af_Q4DGD8_661_776_2.60.450.20",
+              "prob": 0.301,
+              "eval": 2.718,
+              "seqId": 23,
+              "qStart": 25,
+              "qEnd": 63,
+              "taxName": "Trypanosoma cruzi"
+            },
+            {
+              "target": "4mpzA00",
+              "prob": 0.301,
+              "eval": 3.446,
+              "seqId": 24.1,
+              "qStart": 34,
+              "qEnd": 62,
+              "taxName": "Drosophila melanogaster"
+            },
+            {
+              "target": "4by2A00",
+              "prob": 0.233,
+              "eval": 4.634,
+              "seqId": 24.1,
+              "qStart": 34,
+              "qEnd": 62,
+              "taxName": "Drosophila melanogaster"
+            }
+          ]
+        },
+        "mgnify_esm30": {
+          "n_hits": 337,
+          "top_hits": [
+            {
+              "target": "MGYP000671195382.pdb.gz",
+              "prob": 0.923,
+              "eval": 1.079,
+              "seqId": 17.6,
+              "qStart": 28,
+              "qEnd": 61,
+              "taxName": null
+            },
+            {
+              "target": "MGYP000600228070.pdb.gz",
+              "prob": 0.887,
+              "eval": 0.6331,
+              "seqId": 25.4,
+              "qStart": 33,
+              "qEnd": 87,
+              "taxName": null
+            },
+            {
+              "target": "MGYP000610319692.pdb.gz",
+              "prob": 0.817,
+              "eval": 1.452,
+              "seqId": 25.6,
+              "qStart": 27,
+              "qEnd": 62,
+              "taxName": null
+            }
+          ]
+        },
+        "pdb100": {
+          "n_hits": 61,
+          "top_hits": [
+            {
+              "target": "4mpz-assembly1.cif.gz_A Crystal structure of TCP10c domain of Drosophila melanogaster Sas-4",
+              "prob": 0.301,
+              "eval": 4.366,
+              "seqId": 24.1,
+              "qStart": 34,
+              "qEnd": 62,
+              "taxName": "Drosophila melanogaster"
+            },
+            {
+              "target": "4by2-assembly2.cif.gz_B SAS-4 (dCPAP) TCP domain in complex with a Proline Rich Motif of Ana2 (dSTIL) of Drosophila Melanogaster",
+              "prob": 0.254,
+              "eval": 5.534,
+              "seqId": 24.1,
+              "qStart": 34,
+              "qEnd": 62,
+              "taxName": "Drosophila melanogaster"
+            },
+            {
+              "target": "6ha1-assembly1.cif.gz_o Cryo-EM structure of a 70S Bacillus subtilis ribosome translating the ErmD leader peptide in complex with telithromycin",
+              "prob": 0.233,
+              "eval": 1.053,
+              "seqId": 20,
+              "qStart": 345,
+              "qEnd": 421,
+              "taxName": "Bacillus subtilis subsp. subtilis str. 168"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "job": "c312_dark1_824044_d4d",
+      "contig": "ERR1719296_824044",
+      "ocean_span": "5/6 oceans (incl. Arctic)",
+      "tier": "comp_shift (Stn 67; no terminal motif in Stn 67/81/Arctic Logan c/)",
+      "terminal_motif": "none (g_run=0)",
+      "same_filter_dna_hits": 0,
+      "provenance_status": "comp_shift_unverified_tier",
+      "dN_dS": 0.179,
+      "arctic_id_pct": 29.1,
+      "motif_note": "Closest behavioral twin to Anthropic N-half (29.1% Arctic id; 4-ocean GFDP[CL]GED broken in Arctic; comp_shift tier)",
+      "inferred_fold": "Tentative, low-global-confidence local core hit (pTM 0.36, mean pLDDT 41.0; core q=134-262 mean pLDDT 54.7) to RNase H-like / 3'->5' exonuclease fold (AFDB50 prob=0.999 E=0.022; CATH 3.30.420.10 prob=0.992 E=0.019; 0 BFVD viral hits)",
+      "is_rdrp_palm": false,
+      "af3_metrics": {
+        "n_residues": 345,
+        "ptm": 0.36,
+        "ranking_score": 0.57,
+        "fraction_disordered": 0.42,
+        "mean_plddt": 41.0,
+        "n_res_plddt_ge70": 17,
+        "n_res_plddt_ge90": 0
+      },
+      "foldseek": {
+        "afdb50": {
+          "n_hits": 40,
+          "top_hits": [
+            {
+              "target": "AF-A0A7S0B228-F1-model_v6 3'-5' exonuclease domain-containing protein (Fragment)",
+              "prob": 0.999,
+              "eval": 0.02164,
+              "seqId": 22.9,
+              "qStart": 134,
+              "qEnd": 262,
+              "taxName": "Minutocellus polymorphus"
+            },
+            {
+              "target": "AF-A0A7S0WFU1-F1-model_v6 DRBM domain-containing protein",
+              "prob": 0.992,
+              "eval": 0.002487,
+              "seqId": 15,
+              "qStart": 160,
+              "qEnd": 343,
+              "taxName": "Ostreococcus mediterraneus"
+            },
+            {
+              "target": "AF-A0A8J2PND1-F1-model_v6 3'-5' exonuclease domain-containing protein",
+              "prob": 0.941,
+              "eval": 0.02771,
+              "seqId": 16.4,
+              "qStart": 76,
+              "qEnd": 302,
+              "taxName": "Allacma fusca"
+            }
+          ]
+        },
+        "bfvd_v3": {
+          "n_hits": 0,
+          "top_hits": []
+        },
+        "cath50": {
+          "n_hits": 191,
+          "top_hits": [
+            {
+              "target": "af_A0A0R0F1Q1_86_198_3.30.420.10",
+              "prob": 0.992,
+              "eval": 0.0193,
+              "seqId": 26.6,
+              "qStart": 154,
+              "qEnd": 249,
+              "taxName": "Glycine max"
+            },
+            {
+              "target": "af_Q2FZD4_152_259_3.30.460.10",
+              "prob": 0.301,
+              "eval": 0.3313,
+              "seqId": 13.8,
+              "qStart": 305,
+              "qEnd": 339,
+              "taxName": "Staphylococcus aureus"
+            },
+            {
+              "target": "af_P9WMN3_2_263_3.90.550.10",
+              "prob": 0.254,
+              "eval": 3.261,
+              "seqId": 14.2,
+              "qStart": 145,
+              "qEnd": 186,
+              "taxName": "Mycobacterium tuberculosis"
+            }
+          ]
+        },
+        "mgnify_esm30": {
+          "n_hits": 1000,
+          "top_hits": [
+            {
+              "target": "MGYP003962681843.pdb.gz",
+              "prob": 0.999,
+              "eval": 0.002878,
+              "seqId": 21.2,
+              "qStart": 157,
+              "qEnd": 302,
+              "taxName": null
+            },
+            {
+              "target": "MGYP001263199155.pdb.gz",
+              "prob": 0.999,
+              "eval": 0.00568,
+              "seqId": 25.7,
+              "qStart": 148,
+              "qEnd": 289,
+              "taxName": null
+            },
+            {
+              "target": "MGYP003343028048.pdb.gz",
+              "prob": 0.998,
+              "eval": 0.03627,
+              "seqId": 23.1,
+              "qStart": 147,
+              "qEnd": 258,
+              "taxName": null
+            }
+          ]
+        },
+        "pdb100": {
+          "n_hits": 106,
+          "top_hits": [
+            {
+              "target": "5hr9-assembly2.cif.gz_B The crystal structure of Se-AsfvPolX(L52/163M mutant) in complex with 1nt-gap DNA1",
+              "prob": 0.301,
+              "eval": 0.4197,
+              "seqId": 10.3,
+              "qStart": 310,
+              "qEnd": 338,
+              "taxName": "African swine fever virus"
+            },
+            {
+              "target": "5hrf-assembly1.cif.gz_B The crystal structure of AsfvPolX: DNA5: dGTP ternary complex",
+              "prob": 0.277,
+              "eval": 0.475,
+              "seqId": 10.3,
+              "qStart": 310,
+              "qEnd": 338,
+              "taxName": "African swine fever virus"
+            },
+            {
+              "target": "5hrh-assembly1.cif.gz_A The crystal structure of AsfvPolX(H115F/R127A mutant): 1nt-gap(P) DNA2:dGTP ternary complex",
+              "prob": 0.254,
+              "eval": 0.3946,
+              "seqId": 9,
+              "qStart": 306,
+              "qEnd": 338,
+              "taxName": "African swine fever virus"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "job": "c312_dark5_97028_gdd",
+      "contig": "ERR1719296_97028",
+      "ocean_span": "5/6 oceans",
+      "tier": "comp_shift (Stn 67; no motif-verified ortholog in segments_st81/arctic)",
+      "terminal_motif": "none (g_run=0)",
+      "same_filter_dna_hits": 0,
+      "provenance_status": "likely_host_comp_shift_spillover",
+      "dN_dS": null,
+      "arctic_id_pct": null,
+      "motif_note": "GDD-bearing dark candidate (RGVGDDACQ) from Stn 67 comp_shift tier",
+      "inferred_fold": "High-confidence GT-A nucleotide-diphospho-sugar glycosyltransferase (CATH 3.90.550.10 prob=1.0; AFDB50 E=1.58e-12, 56.5% id to dinoflagellate Alexandrium catenella; 0 BFVD hits \u2014 likely host comp_shift spillover)",
+      "is_rdrp_palm": false,
+      "af3_metrics": {
+        "n_residues": 292,
+        "ptm": 0.76,
+        "ranking_score": 0.86,
+        "fraction_disordered": 0.21,
+        "mean_plddt": 78.4,
+        "n_res_plddt_ge70": 211,
+        "n_res_plddt_ge90": 153
+      },
+      "foldseek": {
+        "afdb50": {
+          "n_hits": 188,
+          "top_hits": [
+            {
+              "target": "AF-A0A7S1PUN7-F1-model_v6 Uncharacterized protein (Fragment)",
+              "prob": 1,
+              "eval": 1.58e-12,
+              "seqId": 56.5,
+              "qStart": 69,
+              "qEnd": 259,
+              "taxName": "Alexandrium catenella"
+            },
+            {
+              "target": "AF-A0A7S0CC93-F1-model_v6 Uncharacterized protein (Fragment)",
+              "prob": 1,
+              "eval": 5.965e-09,
+              "seqId": 20.1,
+              "qStart": 5,
+              "qEnd": 245,
+              "taxName": "Proboscia inermis"
+            },
+            {
+              "target": "AF-A0A7R9WQI9-F1-model_v6 Nucleotide-diphospho-sugar transferase domain-containing protein (Fragment)",
+              "prob": 1,
+              "eval": 5.031e-09,
+              "seqId": 22.5,
+              "qStart": 1,
+              "qEnd": 245,
+              "taxName": "Craspedostauros australis"
+            }
+          ]
+        },
+        "bfvd_v3": {
+          "n_hits": 0,
+          "top_hits": []
+        },
+        "cath50": {
+          "n_hits": 11,
+          "top_hits": [
+            {
+              "target": "af_Q8W4E6_70_362_3.90.550.10",
+              "prob": 1,
+              "eval": 9.448e-05,
+              "seqId": 13,
+              "qStart": 16,
+              "qEnd": 243,
+              "taxName": "Arabidopsis thaliana"
+            },
+            {
+              "target": "af_Q5NBG3_45_304_3.90.550.10",
+              "prob": 1,
+              "eval": 0.0002344,
+              "seqId": 16,
+              "qStart": 13,
+              "qEnd": 203,
+              "taxName": "Oryza sativa"
+            },
+            {
+              "target": "af_Q5N6W0_366_629_3.90.550.10",
+              "prob": 1,
+              "eval": 0.0006898,
+              "seqId": 17.1,
+              "qStart": 2,
+              "qEnd": 203,
+              "taxName": "Oryza sativa"
+            }
+          ]
+        },
+        "mgnify_esm30": {
+          "n_hits": 456,
+          "top_hits": [
+            {
+              "target": "MGYP003328718958.pdb.gz",
+              "prob": 1,
+              "eval": 5.45e-08,
+              "seqId": 22.2,
+              "qStart": 3,
+              "qEnd": 249,
+              "taxName": null
+            },
+            {
+              "target": "MGYP001463511660.pdb.gz",
+              "prob": 1,
+              "eval": 1.278e-07,
+              "seqId": 20.6,
+              "qStart": 3,
+              "qEnd": 245,
+              "taxName": null
+            },
+            {
+              "target": "MGYP003620109335.pdb.gz",
+              "prob": 1,
+              "eval": 2.674e-07,
+              "seqId": 17.7,
+              "qStart": 1,
+              "qEnd": 245,
+              "taxName": null
+            }
+          ]
+        },
+        "pdb100": {
+          "n_hits": 6,
+          "top_hits": [
+            {
+              "target": "4frb-assembly1.cif.gz_A-2 Crystal Structure of ABBA+UDP+Gal at pH 8.0 with MPD as the cryoprotectant",
+              "prob": 0.09,
+              "eval": 4.91,
+              "seqId": 10.1,
+              "qStart": 16,
+              "qEnd": 242,
+              "taxName": "Homo sapiens"
+            },
+            {
+              "target": "5c48-assembly1.cif.gz_A-2 Crystal structure of GTB + UDP-C-Gal + DI",
+              "prob": 0.076,
+              "eval": 6.903,
+              "seqId": 9.9,
+              "qStart": 12,
+              "qEnd": 242,
+              "taxName": "Homo sapiens"
+            },
+            {
+              "target": "4frl-assembly1.cif.gz_A Crystal Structure of BBBB+UDP+Gal at pH 8.0 with MPD as the cryoprotectant",
+              "prob": 0.069,
+              "eval": 6.903,
+              "seqId": 10.3,
+              "qStart": 5,
+              "qEnd": 242,
+              "taxName": "Homo sapiens"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "job": "c312_dark3_223169_core6oc",
+      "contig": "ERR1719296_223169",
+      "ocean_span": "6/6 oceans",
+      "tier": "comp_shift (Stn 67; DIRECT Stn 67 DNA hit in ERR599295: n_exact31=1, n_exon30=2)",
+      "terminal_motif": "none (g_run=0)",
+      "same_filter_dna_hits": 1,
+      "provenance_status": "confirmed_dna_positive_host_spillover",
+      "dN_dS": 0.272,
+      "arctic_id_pct": 19.7,
+      "motif_note": "Stn 67 comp_shift contig directly hitting Stn 67 metagenomic DNA (ERR599295 ~114 bp exact match)",
+      "inferred_fold": "High-confidence LRR horseshoe solenoid (CATH 3.80.10.10 prob=1.0; AFDB50 E=2.28e-8, 32.6% id to Alexandrium andersonii; PDB 7VTP E=4.24e-4, 3TSR E=0.011; 0 BFVD hits \u2014 DNA-positive host dinoflagellate mRNA spillover)",
+      "is_rdrp_palm": false,
+      "af3_metrics": {
+        "n_residues": 516,
+        "ptm": 0.41,
+        "ranking_score": 0.73,
+        "fraction_disordered": 0.64,
+        "mean_plddt": 58.3,
+        "n_res_plddt_ge70": 207,
+        "n_res_plddt_ge90": 127
+      },
+      "foldseek": {
+        "afdb50": {
+          "n_hits": 392,
+          "top_hits": [
+            {
+              "target": "AF-A0A7S2HP05-F1-model_v6 Uncharacterized protein (Fragment)",
+              "prob": 1,
+              "eval": 2.284e-08,
+              "seqId": 32.6,
+              "qStart": 343,
+              "qEnd": 509,
+              "taxName": "Alexandrium andersonii"
+            },
+            {
+              "target": "AF-A0A7S1SC83-F1-model_v6 Uncharacterized protein (Fragment)",
+              "prob": 1,
+              "eval": 2.579e-08,
+              "seqId": 22,
+              "qStart": 239,
+              "qEnd": 513,
+              "taxName": "Alexandrium catenella"
+            },
+            {
+              "target": "AF-A0A7S1L4Q3-F1-model_v6 Uncharacterized protein (Fragment)",
+              "prob": 1,
+              "eval": 8.197e-08,
+              "seqId": 15.8,
+              "qStart": 6,
+              "qEnd": 511,
+              "taxName": "Alexandrium catenella"
+            }
+          ]
+        },
+        "bfvd_v3": {
+          "n_hits": 0,
+          "top_hits": []
+        },
+        "cath50": {
+          "n_hits": 437,
+          "top_hits": [
+            {
+              "target": "af_Q3TKR3_830_982_3.80.10.10",
+              "prob": 1,
+              "eval": 2.301e-05,
+              "seqId": 13.6,
+              "qStart": 331,
+              "qEnd": 482,
+              "taxName": "Mus musculus"
+            },
+            {
+              "target": "af_D4A523_881_1034_3.80.10.10",
+              "prob": 1,
+              "eval": 2.446e-05,
+              "seqId": 18.9,
+              "qStart": 335,
+              "qEnd": 511,
+              "taxName": "Rattus norvegicus"
+            },
+            {
+              "target": "af_M9PCB8_961_1131_3.80.10.10",
+              "prob": 1,
+              "eval": 9.816e-06,
+              "seqId": 17.3,
+              "qStart": 292,
+              "qEnd": 444,
+              "taxName": "Drosophila melanogaster"
+            }
+          ]
+        },
+        "mgnify_esm30": {
+          "n_hits": 1000,
+          "top_hits": [
+            {
+              "target": "MGYP001483985458.pdb.gz",
+              "prob": 1,
+              "eval": 0.0001398,
+              "seqId": 27.8,
+              "qStart": 335,
+              "qEnd": 448,
+              "taxName": null
+            },
+            {
+              "target": "MGYP003328474906.pdb.gz",
+              "prob": 1,
+              "eval": 4.14e-05,
+              "seqId": 20.1,
+              "qStart": 331,
+              "qEnd": 514,
+              "taxName": null
+            },
+            {
+              "target": "MGYP000931689305.pdb.gz",
+              "prob": 1,
+              "eval": 0.0002731,
+              "seqId": 16.6,
+              "qStart": 324,
+              "qEnd": 449,
+              "taxName": null
+            }
+          ]
+        },
+        "pdb100": {
+          "n_hits": 85,
+          "top_hits": [
+            {
+              "target": "7vtp-assembly1.cif.gz_A Cryo-EM structure of PYD-deleted human NLRP3 hexamer",
+              "prob": 1,
+              "eval": 0.0004243,
+              "seqId": 16.2,
+              "qStart": 335,
+              "qEnd": 509,
+              "taxName": "Homo sapiens"
+            },
+            {
+              "target": "7ju4-assembly1.cif.gz_l Radial spoke 2 stalk, IDAc, and N-DRC attached with doublet microtubule",
+              "prob": 1,
+              "eval": 0.008895,
+              "seqId": 19.8,
+              "qStart": 332,
+              "qEnd": 491,
+              "taxName": "Chlamydomonas reinhardtii"
+            },
+            {
+              "target": "3tsr-assembly3.cif.gz_G X-ray structure of mouse ribonuclease inhibitor complexed with mouse ribonuclease 1",
+              "prob": 1,
+              "eval": 0.01068,
+              "seqId": 21,
+              "qStart": 335,
+              "qEnd": 478,
+              "taxName": "Mus musculus"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -10,9 +10,17 @@ fscan_fa
 find_bs21
 u1498_scan
 c611_census
+scan_segments
+dna_read_scan
+strand_map
+wgs_hippo_audit
+extract_ig_interleaved
+strict_pe_filter
+extract_all_vh_fr2
 
 # Local external sequence / structure caches (PDB, Logan, ENA)
 cache/
+.cache/
 *.cif.gz
 *.fa.zst
 *.fastq.gz
