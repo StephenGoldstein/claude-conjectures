@@ -1,0 +1,4841 @@
+{
+  "pillar": "Pillar 3: First Real Raw-Spectra Blind Re-Search, MS1 34S Isotope Envelopes & y1/Neutral-Loss Forensics",
+  "exact_masses_Da": {
+    "Glu_residue": 129.042593,
+    "Homocysteate_residue": 165.009579,
+    "delta_E_to_homocysteate": 35.966986,
+    "delta_E_HCl_adduct": 35.976678,
+    "delta_D_to_cysteate_isobar": 35.966986,
+    "delta_M_to_homocysteate": 33.969094,
+    "y1_free_homocysteate_MHplus": 184.02742,
+    "y1_E_HCl_adduct_MHplus": 184.037112,
+    "NL_SO3": 79.956815,
+    "NL_H2SO3": 81.972465
+  },
+  "datasets_and_databases": {
+    "swedish_palsa_spectra": "PXD009096 (34 fractions: July_P3D_02, July_P3M_07, Aug_P2M_11; 193,995 MS2 spectra; 99.3% MS2 coverage verified vs indexedmzML)",
+    "swedish_fen_bog_controls": "PXD009096 (17 fractions: July_E3D_05, Aug_S1M_09; 189,912 MS2 spectra)",
+    "minnesota_bog_spectra": "PXD019912 (SpruceW_P6_45 + SpruceW_P4_15A; 109,186 MS2 spectra)",
+    "dutch_farm_soil_tables": "PXD011738 (Sample15 + Sample16; 18,492 unique unmodified target peptides) vs ERZ23579035 + ERZ23832062 (633,981 ORFs) and GTDB Solirubrobacterales",
+    "matched_palsa_metagenome": "ERZ28653421 (sample 20120700_P3D; 53,821 scaffolds with cov>=15 = 487.2 Mb -> 484,759 ORFs, including native 742-aa LeuRS2 WOOD18-1_SAMN07125042_METAG-scaffold_17323_3 -> 14,956,713 unique target + 14,879,864 reversed decoy tryptic peptides)"
+  },
+  "blind_29channel_searches": {
+    "swedish_palsa_PXD009096_34frac_vs_ERZ28653421_cov15": {
+      "n_fractions": 34,
+      "n_ms2_spectra": 193995,
+      "db_target_peptides": 14956713,
+      "db_decoy_peptides": 14879864,
+      "unmodified_1pct_fdr": {
+        "min_score": 17,
+        "targets": 556,
+        "decoys": 4,
+        "fdr": 0.0072
+      },
+      "unmodified_5pct_fdr": {
+        "min_score": 15,
+        "targets": 1187,
+        "decoys": 42,
+        "fdr": 0.0354
+      },
+      "channels_delta_ge_3": {
+        "E_homocysteate": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 6,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 3,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 2,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 17,
+            "targets": 6,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 17,
+            "targets": 6,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_Ccam_cysteate": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "confound_Ccam_sulfinic": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 12,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 12,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_D_cysteate": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 1,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 16,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 16,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_E_HCl": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 5,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 3,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 2,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 15,
+            "targets": 12,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 15,
+            "targets": 12,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_E_K": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 3,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 15,
+            "targets": 12,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 15,
+            "targets": 12,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_M_homocysteate": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 13,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 13,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g01": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g02": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g03": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g04": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g05": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 11,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 11,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g06": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g07": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 11,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 11,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g08": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 11,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 11,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g09": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 11,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 11,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g10": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g11": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 13,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 13,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g12": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 12,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 12,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_m1": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 1,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 17,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 17,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_m2": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_m3": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 1,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 14,
+            "targets": 4,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 14,
+            "targets": 4,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_m4": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_m5": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 1,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 15,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 15,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_p1": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 13,
+            "targets": 11,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 13,
+            "targets": 11,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_p2": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 3,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 15,
+            "targets": 10,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 13,
+            "targets": 20,
+            "decoys": 1,
+            "fdr": 0.05
+          }
+        },
+        "ctrl_md_p3": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 13,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 13,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_p4": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 3,
+            "decoys": 2
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 19,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 19,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_p5": {
+          "at_unmod_1pct": {
+            "threshold": 17,
+            "targets": 0,
+            "decoys": 1
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 21,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 25,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        }
+      },
+      "control_mass_summary_delta_ge_3": {
+        "mass_defect_matched_n10": {
+          "at_unmod_1pct": {
+            "mean_targets": 0.9,
+            "mean_decoys": 0.3
+          },
+          "at_plus4": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          },
+          "at_plus8": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          }
+        },
+        "general_shifted_n12": {
+          "at_unmod_1pct": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          },
+          "at_plus4": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          },
+          "at_plus8": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          }
+        }
+      }
+    },
+    "swedish_fen_bog_controls_PXD009096_17frac_vs_ERZ28653421_cov15": {
+      "n_fractions": 17,
+      "n_ms2_spectra": 189912,
+      "db_target_peptides": 14956713,
+      "db_decoy_peptides": 14879864,
+      "unmodified_1pct_fdr": {
+        "min_score": 18,
+        "targets": 1526,
+        "decoys": 14,
+        "fdr": 0.0092
+      },
+      "unmodified_5pct_fdr": {
+        "min_score": 16,
+        "targets": 2674,
+        "decoys": 115,
+        "fdr": 0.043
+      },
+      "channels_delta_ge_3": {
+        "E_homocysteate": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 3,
+            "decoys": 1
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 1,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 20,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 20,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_Ccam_cysteate": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 1,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 16,
+            "targets": 6,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 16,
+            "targets": 6,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_Ccam_sulfinic": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "confound_D_cysteate": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 3,
+            "decoys": 1
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 1,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 21,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 21,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_E_HCl": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 1,
+            "decoys": 3
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 1,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 21,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 21,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_E_K": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 2,
+            "decoys": 2
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 1,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 1,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 20,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 20,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_M_homocysteate": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 0,
+            "decoys": 1
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g01": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g02": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g03": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 12,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 12,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g04": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 10,
+            "targets": 5,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 10,
+            "targets": 5,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g05": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g06": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 13,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 13,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g07": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g08": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 12,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 12,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g09": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g10": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 12,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 12,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g11": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 12,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 12,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g12": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_m1": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 2,
+            "decoys": 1
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 19,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 19,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_m2": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 1,
+            "decoys": 2
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_m3": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 1,
+            "decoys": 3
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 19,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 19,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_m4": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 2,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 17,
+            "targets": 5,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 17,
+            "targets": 5,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_m5": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 4,
+            "decoys": 1
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 1,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 19,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 19,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_p1": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 4,
+            "decoys": 3
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 1
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_p2": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_p3": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 2,
+            "decoys": 1
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 19,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 19,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_p4": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 3,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 18,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 18,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_p5": {
+          "at_unmod_1pct": {
+            "threshold": 18,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        }
+      },
+      "control_mass_summary_delta_ge_3": {
+        "mass_defect_matched_n10": {
+          "at_unmod_1pct": {
+            "mean_targets": 1.9,
+            "mean_decoys": 1.1
+          },
+          "at_plus4": {
+            "mean_targets": 0.1,
+            "mean_decoys": 0.1
+          },
+          "at_plus8": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          }
+        },
+        "general_shifted_n12": {
+          "at_unmod_1pct": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          },
+          "at_plus4": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          },
+          "at_plus8": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          }
+        }
+      }
+    },
+    "minnesota_bog_PXD019912_2runs_vs_ERZ28653421_cov15": {
+      "n_runs": 2,
+      "n_ms2_spectra": 109186,
+      "db_target_peptides": 14956713,
+      "db_decoy_peptides": 14879864,
+      "unmodified_1pct_fdr": {
+        "min_score": 20,
+        "targets": 902,
+        "decoys": 7,
+        "fdr": 0.0078
+      },
+      "unmodified_5pct_fdr": {
+        "min_score": 17,
+        "targets": 1657,
+        "decoys": 71,
+        "fdr": 0.0428
+      },
+      "channels_delta_ge_3": {
+        "E_homocysteate": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 2,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 20,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 20,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_Ccam_cysteate": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "confound_Ccam_sulfinic": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 19,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 19,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_D_cysteate": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 1,
+            "decoys": 2
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "confound_E_HCl": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 2,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 20,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 20,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_E_K": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 0,
+            "decoys": 3
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "confound_M_homocysteate": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 19,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 19,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g01": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g02": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g03": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 14,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 14,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g04": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 13,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 13,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g05": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g06": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 1,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 14,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 14,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g07": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 15,
+            "targets": 4,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 15,
+            "targets": 4,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g08": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g09": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 15,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 15,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g10": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g11": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 0,
+            "decoys": 1
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g12": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 1,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 13,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 13,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_m1": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 1,
+            "decoys": 3
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 22,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 22,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_m2": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 2,
+            "decoys": 2
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 22,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 22,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_m3": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 3,
+            "decoys": 1
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 21,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 21,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_m4": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 3,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 1,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 20,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 20,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_m5": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 4,
+            "decoys": 3
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_p1": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 0,
+            "decoys": 1
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_p2": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 0,
+            "decoys": 2
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_p3": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 2,
+            "decoys": 1
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 23,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 23,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_p4": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 1,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 19,
+            "targets": 6,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 19,
+            "targets": 6,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_p5": {
+          "at_unmod_1pct": {
+            "threshold": 20,
+            "targets": 2,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 24,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 28,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 19,
+            "targets": 4,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 19,
+            "targets": 4,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        }
+      },
+      "control_mass_summary_delta_ge_3": {
+        "mass_defect_matched_n10": {
+          "at_unmod_1pct": {
+            "mean_targets": 1.8,
+            "mean_decoys": 1.3
+          },
+          "at_plus4": {
+            "mean_targets": 0.1,
+            "mean_decoys": 0
+          },
+          "at_plus8": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          }
+        },
+        "general_shifted_n12": {
+          "at_unmod_1pct": {
+            "mean_targets": 0.167,
+            "mean_decoys": 0.083
+          },
+          "at_plus4": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          },
+          "at_plus8": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          }
+        }
+      }
+    },
+    "swedish_palsa_PXD009096_34frac_vs_91_GTDB_Solirubrobacterales": {
+      "n_fractions": 34,
+      "n_ms2_spectra": 193995,
+      "db_target_peptides": 9169674,
+      "db_decoy_peptides": 9104849,
+      "unmodified_1pct_fdr": {
+        "min_score": 22,
+        "targets": 6,
+        "decoys": 0,
+        "fdr": 0.0
+      },
+      "unmodified_5pct_fdr": {
+        "min_score": 22,
+        "targets": 6,
+        "decoys": 0,
+        "fdr": 0.0
+      },
+      "channels_delta_ge_3": {
+        "E_homocysteate": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 15,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 15,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_Ccam_cysteate": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 11,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 11,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_Ccam_sulfinic": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 12,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 12,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_D_cysteate": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 14,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 14,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_E_HCl": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 16,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 16,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_E_K": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "confound_M_homocysteate": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g01": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g02": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 11,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 11,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g03": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g04": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g05": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g06": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g07": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g08": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g09": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g10": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g11": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 11,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 11,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g12": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 10,
+            "targets": 5,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 10,
+            "targets": 5,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_m1": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 14,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 14,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_m2": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_m3": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_m4": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_m5": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 15,
+            "targets": 5,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 15,
+            "targets": 5,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_p1": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 15,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 15,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_p2": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_p3": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 13,
+            "targets": 5,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 13,
+            "targets": 5,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_p4": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_p5": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        }
+      },
+      "control_mass_summary_delta_ge_3": {
+        "mass_defect_matched_n10": {
+          "at_unmod_1pct": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          },
+          "at_plus4": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          },
+          "at_plus8": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          }
+        },
+        "general_shifted_n12": {
+          "at_unmod_1pct": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          },
+          "at_plus4": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          },
+          "at_plus8": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          }
+        }
+      }
+    },
+    "minnesota_bog_PXD019912_2runs_vs_91_GTDB_Solirubrobacterales": {
+      "n_runs": 2,
+      "n_ms2_spectra": 109186,
+      "db_target_peptides": 9169674,
+      "db_decoy_peptides": 9104849,
+      "unmodified_1pct_fdr": {
+        "min_score": 22,
+        "targets": 76,
+        "decoys": 0,
+        "fdr": 0.0
+      },
+      "unmodified_5pct_fdr": {
+        "min_score": 19,
+        "targets": 160,
+        "decoys": 4,
+        "fdr": 0.025
+      },
+      "channels_delta_ge_3": {
+        "E_homocysteate": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "confound_Ccam_cysteate": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 15,
+            "targets": 4,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 15,
+            "targets": 4,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "confound_Ccam_sulfinic": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "confound_D_cysteate": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "confound_E_HCl": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "confound_E_K": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "confound_M_homocysteate": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 17,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 17,
+            "targets": 3,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g01": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g02": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g03": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g04": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g05": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 14,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 14,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g06": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g07": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 16,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 16,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g08": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g09": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g10": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 13,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 13,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_g11": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_g12": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 14,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 14,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_m1": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 1,
+            "decoys": 1
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_m2": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 1
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_m3": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 1,
+            "decoys": 1
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_m4": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 20,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 20,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_m5": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_p1": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 20,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 20,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_p2": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_p3": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": null,
+          "channel_5pct_fdr": null
+        },
+        "ctrl_md_p4": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 1,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 20,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 20,
+            "targets": 2,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        },
+        "ctrl_md_p5": {
+          "at_unmod_1pct": {
+            "threshold": 22,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus4": {
+            "threshold": 26,
+            "targets": 0,
+            "decoys": 0
+          },
+          "at_unmod_1pct_plus8": {
+            "threshold": 30,
+            "targets": 0,
+            "decoys": 0
+          },
+          "channel_1pct_fdr": {
+            "min_score": 20,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          },
+          "channel_5pct_fdr": {
+            "min_score": 20,
+            "targets": 1,
+            "decoys": 0,
+            "fdr": 0.0
+          }
+        }
+      },
+      "control_mass_summary_delta_ge_3": {
+        "mass_defect_matched_n10": {
+          "at_unmod_1pct": {
+            "mean_targets": 0.3,
+            "mean_decoys": 0.3
+          },
+          "at_plus4": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          },
+          "at_plus8": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          }
+        },
+        "general_shifted_n12": {
+          "at_unmod_1pct": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          },
+          "at_plus4": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          },
+          "at_plus8": {
+            "mean_targets": 0,
+            "mean_decoys": 0
+          }
+        }
+      }
+    }
+  },
+  "precursor_mass_Hcy_vs_HCl_audit": {
+    "unmodified_1pct_fdr_n": 556,
+    "unmodified_median_ppm_offset": 2.625,
+    "n_blind_E_hcy_psms_H14_d3": 26,
+    "E_homocysteate_calibrated_median_ppm": -0.366,
+    "E_homocysteate_mean_abs_ppm": 2.079,
+    "E_HCl_adduct_calibrated_median_ppm": -8.054,
+    "E_HCl_adduct_mean_abs_ppm": 9.145,
+    "wilcoxon_abs_err_Hcy_vs_HCl_p": 6.16908073425293e-06
+  },
+  "blind_codon_stratification_swedish_palsa": {
+    "tiers": {
+      "H_ge_17_1pct_unmod_FDR": {
+        "target_psms": 6,
+        "decoy_psms": 0,
+        "palsa744_psms": 5,
+        "signal_peptide_protein_psms": 4,
+        "mod_E_GAA": 6,
+        "mod_E_GAG": 0,
+        "mod_E_GAA_pct": 100.0,
+        "unmod_E_same_pep_GAA": 0,
+        "unmod_E_same_pep_GAG": 3,
+        "unmod_E_same_orf_other_pep_GAA": 0,
+        "unmod_E_same_orf_other_pep_GAG": 2,
+        "fisher_mod_vs_same_protein_unmod": {
+          "table": [
+            [
+              6,
+              0
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "odds_ratio": "inf",
+          "p_value": 0.0021645021645021645
+        }
+      },
+      "H_ge_16": {
+        "target_psms": 11,
+        "decoy_psms": 1,
+        "palsa744_psms": 8,
+        "signal_peptide_protein_psms": 6,
+        "mod_E_GAA": 11,
+        "mod_E_GAG": 0,
+        "mod_E_GAA_pct": 100.0,
+        "unmod_E_same_pep_GAA": 0,
+        "unmod_E_same_pep_GAG": 6,
+        "unmod_E_same_orf_other_pep_GAA": 0,
+        "unmod_E_same_orf_other_pep_GAG": 2,
+        "fisher_mod_vs_same_protein_unmod": {
+          "table": [
+            [
+              11,
+              0
+            ],
+            [
+              0,
+              8
+            ]
+          ],
+          "odds_ratio": "inf",
+          "p_value": 1.3230663385462149e-05
+        }
+      },
+      "H_ge_15": {
+        "target_psms": 14,
+        "decoy_psms": 1,
+        "palsa744_psms": 10,
+        "signal_peptide_protein_psms": 8,
+        "mod_E_GAA": 15,
+        "mod_E_GAG": 1,
+        "mod_E_GAA_pct": 93.75,
+        "unmod_E_same_pep_GAA": 0,
+        "unmod_E_same_pep_GAG": 6,
+        "unmod_E_same_orf_other_pep_GAA": 0,
+        "unmod_E_same_orf_other_pep_GAG": 2,
+        "fisher_mod_vs_same_protein_unmod": {
+          "table": [
+            [
+              15,
+              1
+            ],
+            [
+              0,
+              8
+            ]
+          ],
+          "odds_ratio": "inf",
+          "p_value": 1.22370562537476e-05
+        }
+      },
+      "H_ge_14_delta3": {
+        "target_psms": 26,
+        "decoy_psms": 13,
+        "palsa744_psms": 17,
+        "signal_peptide_protein_psms": 17,
+        "mod_E_GAA": 30,
+        "mod_E_GAG": 4,
+        "mod_E_GAA_pct": 88.24,
+        "unmod_E_same_pep_GAA": 0,
+        "unmod_E_same_pep_GAG": 8,
+        "unmod_E_same_orf_other_pep_GAA": 0,
+        "unmod_E_same_orf_other_pep_GAG": 2,
+        "fisher_mod_vs_same_protein_unmod": {
+          "table": [
+            [
+              30,
+              4
+            ],
+            [
+              0,
+              10
+            ]
+          ],
+          "odds_ratio": "inf",
+          "p_value": 4.034245906652391e-07
+        }
+      }
+    },
+    "single_spectrum_dual_codon_psms": [
+      {
+        "file": "Iso_JGI_July_P3D_02_05",
+        "scan": 17245,
+        "peptide": "MYGAGELGEGPLAAR",
+        "mod_pos": "5",
+        "codons": "AG",
+        "hyperscore": 28.869,
+        "delta_vs_unmod": 21.121,
+        "loc_margin": 8.924,
+        "calibrated_ppm": -1.23,
+        "scaffold": "scaffold_816"
+      },
+      {
+        "file": "Iso_JGI_July_P3D_02_10",
+        "scan": 8017,
+        "peptide": "YADPSDNEELAAK",
+        "mod_pos": "7",
+        "codons": "AG",
+        "hyperscore": 23.011,
+        "delta_vs_unmod": 15.44,
+        "loc_margin": 0.998,
+        "calibrated_ppm": 0.68,
+        "scaffold": "scaffold_2561"
+      },
+      {
+        "file": "Iso_JGI_Aug_P2M_11_07",
+        "scan": 11364,
+        "peptide": "QIEGVTNNEIAR",
+        "mod_pos": "2",
+        "codons": "AG",
+        "hyperscore": 17.592,
+        "delta_vs_unmod": 8.179,
+        "loc_margin": 9.698,
+        "calibrated_ppm": -6.42,
+        "scaffold": "scaffold_128003"
+      },
+      {
+        "file": "Iso_JGI_July_P3D_02_04",
+        "scan": 13590,
+        "peptide": "VNAVEYAQDESR",
+        "mod_pos": "4",
+        "codons": "AG",
+        "hyperscore": 16.79,
+        "delta_vs_unmod": 8.356,
+        "loc_margin": 8.599,
+        "calibrated_ppm": -1.34,
+        "scaffold": "scaffold_538"
+      },
+      {
+        "file": "Iso_JGI_July_P3D_02_07",
+        "scan": 11854,
+        "peptide": "QIEGVTNNEIAR",
+        "mod_pos": "2",
+        "codons": "AG",
+        "hyperscore": 16.497,
+        "delta_vs_unmod": 6.094,
+        "loc_margin": 9.863,
+        "calibrated_ppm": 1.52,
+        "scaffold": "scaffold_128003"
+      },
+      {
+        "file": "Iso_JGI_July_P3D_02_03",
+        "scan": 13499,
+        "peptide": "VNAVEYAQDESR",
+        "mod_pos": "4",
+        "codons": "AG",
+        "hyperscore": 16.016,
+        "delta_vs_unmod": 8.506,
+        "loc_margin": 8.534,
+        "calibrated_ppm": -2.01,
+        "scaffold": "scaffold_538"
+      },
+      {
+        "file": "Iso_JGI_Aug_P2M_11_01",
+        "scan": 5588,
+        "peptide": "ALEGDETYKQK",
+        "mod_pos": "2",
+        "codons": "AG",
+        "hyperscore": 14.294,
+        "delta_vs_unmod": 7.255,
+        "loc_margin": 2.039,
+        "calibrated_ppm": 3.65,
+        "scaffold": "scaffold_3276"
+      },
+      {
+        "file": "Iso_JGI_July_P3M_07_08",
+        "scan": 23834,
+        "peptide": "DESDAIIPALDEAFRIGR",
+        "mod_pos": "11",
+        "codons": "GA",
+        "hyperscore": 14.251,
+        "delta_vs_unmod": 5.604,
+        "loc_margin": 2.101,
+        "calibrated_ppm": 4.56,
+        "scaffold": "scaffold_47021"
+      },
+      {
+        "file": "Iso_JGI_July_P3D_02_11",
+        "scan": 8055,
+        "peptide": "YADPSDNEELAAK",
+        "mod_pos": "7",
+        "codons": "AG",
+        "hyperscore": 13.241,
+        "delta_vs_unmod": 13.241,
+        "loc_margin": 1.932,
+        "calibrated_ppm": -1.86,
+        "scaffold": "scaffold_2561"
+      }
+    ],
+    "fen_bog_negative_control_E_hcy_codons_H18_d3": {
+      "target_psms": 3,
+      "decoy_psms": 1,
+      "mod_E_GAA": 0,
+      "mod_E_GAG": 3,
+      "median_ppm": -4.27
+    },
+    "exported_signal_peptide_convergence": {
+      "palsa744_hit_proteins_with_SP": "8/10 Palsa-744 hit proteins carry N-terminal Sec/Tat signal peptides (65-97% GAA) and 4/10 directly match Pillar 2 (@acid-charge) top cross-family conserved-GAA secreted proteins (3 homologs of OY969580.1_3731 incl. TTSAEAVIKSE scaffold_8245_38, plus giant Tat-secreted OY969580.1_701 homolog scaffold_6436_23)"
+    }
+  },
+  "ms1_34S_isotope_envelope_audit": {
+    "extraction_method": "Direct HTTP-Range indexedmzML streaming of real Orbitrap profile MS1 survey scans (80/80 PSMs recovered); symmetric tight +-18 ppm profile area & apex-height integration + M+2 intensity-weighted centroid shift",
+    "filters": {
+      "unfiltered_all": {
+        "unmod_ctrl": {
+          "n": 30,
+          "median_added_S_area": -0.024,
+          "median_added_S_area_per_site": -0.024,
+          "median_added_S_height": -0.025,
+          "median_added_S_height_per_site": -0.025,
+          "median_M1_err_pct": 0.08,
+          "median_obs_dM2_Da": 2.00548,
+          "iqr_added_S_area": [
+            -0.323,
+            0.208
+          ],
+          "iqr_added_S_height": [
+            -0.198,
+            0.06
+          ]
+        },
+        "target_E_hcy_all": {
+          "n": 31,
+          "median_added_S_area": 0.344,
+          "median_added_S_area_per_site": 0.216,
+          "median_added_S_height": 0.244,
+          "median_added_S_height_per_site": 0.244,
+          "median_M1_err_pct": -1.67,
+          "median_obs_dM2_Da": 2.00281,
+          "iqr_added_S_area": [
+            -1.038,
+            1.245
+          ],
+          "iqr_added_S_height": [
+            -1.106,
+            0.902
+          ]
+        },
+        "target_E_hcy_palsa744": {
+          "n": 19,
+          "median_added_S_area": 0.664,
+          "median_added_S_area_per_site": 0.623,
+          "median_added_S_height": 0.638,
+          "median_added_S_height_per_site": 0.638,
+          "median_M1_err_pct": -1.55,
+          "median_obs_dM2_Da": 2.0026,
+          "iqr_added_S_area": [
+            -0.741,
+            1.245
+          ],
+          "iqr_added_S_height": [
+            -0.289,
+            1.107
+          ]
+        },
+        "target_E_hcy_palsa744_H_ge_15": {
+          "n": 10,
+          "median_added_S_area": 0.75,
+          "median_added_S_area_per_site": 0.75,
+          "median_added_S_height": 0.675,
+          "median_added_S_height_per_site": 0.675,
+          "median_M1_err_pct": -1.35,
+          "median_obs_dM2_Da": 2.00245,
+          "iqr_added_S_area": [
+            0.075,
+            1.68
+          ],
+          "iqr_added_S_height": [
+            -0.392,
+            1.053
+          ]
+        },
+        "target_E_hcy_non_palsa744": {
+          "n": 12,
+          "median_added_S_area": -0.552,
+          "median_added_S_area_per_site": -0.552,
+          "median_added_S_height": -0.893,
+          "median_added_S_height_per_site": -0.893,
+          "median_M1_err_pct": -5.75,
+          "median_obs_dM2_Da": 2.00389,
+          "iqr_added_S_area": [
+            -3.877,
+            1.23
+          ],
+          "iqr_added_S_height": [
+            -3.447,
+            0.725
+          ]
+        },
+        "decoy_E_hcy": {
+          "n": 8,
+          "median_added_S_area": 0.71,
+          "median_added_S_area_per_site": 0.71,
+          "median_added_S_height": 0.224,
+          "median_added_S_height_per_site": 0.224,
+          "median_M1_err_pct": -4.12,
+          "median_obs_dM2_Da": 2.00221,
+          "iqr_added_S_area": [
+            -11.198,
+            4.275
+          ],
+          "iqr_added_S_height": [
+            -11.14,
+            1.322
+          ]
+        },
+        "ctrl_md_false": {
+          "n": 11,
+          "median_added_S_area": -0.337,
+          "median_added_S_area_per_site": -0.337,
+          "median_added_S_height": -0.312,
+          "median_added_S_height_per_site": -0.312,
+          "median_M1_err_pct": -5.03,
+          "median_obs_dM2_Da": 2.00359,
+          "iqr_added_S_area": [
+            -4.237,
+            0.148
+          ],
+          "iqr_added_S_height": [
+            -3.637,
+            0.372
+          ]
+        },
+        "statistical_tests": {
+          "mwu_palsa744_vs_unmod_S_area_p": 0.00889380223821186,
+          "mwu_palsa744_vs_unmod_S_height_p": 0.006328902273580574,
+          "mwu_palsa744_vs_unmod_dM2_leftward_34S_p": 0.013383728429388543,
+          "mwu_palsa744_vs_ctrl_md_false_S_area_p": 0.05098409579896193,
+          "mwu_palsa744_vs_ctrl_md_false_S_height_p": 0.03882431848686844,
+          "mwu_palsa744_vs_decoy_S_area_per_site_p": 0.6895226512617817,
+          "mwu_palsa744_vs_decoy_S_height_per_site_p": 0.4483105300496604
+        }
+      },
+      "clean_M1_10pct_ge5scans": {
+        "unmod_ctrl": {
+          "n": 27,
+          "median_added_S_area": 0.002,
+          "median_added_S_area_per_site": 0.002,
+          "median_added_S_height": -0.024,
+          "median_added_S_height_per_site": -0.024,
+          "median_M1_err_pct": 0.25,
+          "median_obs_dM2_Da": 2.0056,
+          "iqr_added_S_area": [
+            -0.29,
+            0.244
+          ],
+          "iqr_added_S_height": [
+            -0.184,
+            0.075
+          ]
+        },
+        "target_E_hcy_all": {
+          "n": 22,
+          "median_added_S_area": 0.641,
+          "median_added_S_area_per_site": 0.62,
+          "median_added_S_height": 0.555,
+          "median_added_S_height_per_site": 0.555,
+          "median_M1_err_pct": -1.29,
+          "median_obs_dM2_Da": 2.00263,
+          "iqr_added_S_area": [
+            -0.767,
+            1.333
+          ],
+          "iqr_added_S_height": [
+            -0.964,
+            1.176
+          ]
+        },
+        "target_E_hcy_palsa744": {
+          "n": 14,
+          "median_added_S_area": 0.75,
+          "median_added_S_area_per_site": 0.696,
+          "median_added_S_height": 0.684,
+          "median_added_S_height_per_site": 0.674,
+          "median_M1_err_pct": -1.29,
+          "median_obs_dM2_Da": 2.00218,
+          "iqr_added_S_area": [
+            0.172,
+            1.333
+          ],
+          "iqr_added_S_height": [
+            -0.176,
+            1.176
+          ]
+        },
+        "target_E_hcy_palsa744_H_ge_15": {
+          "n": 8,
+          "median_added_S_area": 0.827,
+          "median_added_S_area_per_site": 0.785,
+          "median_added_S_height": 0.747,
+          "median_added_S_height_per_site": 0.733,
+          "median_M1_err_pct": -0.32,
+          "median_obs_dM2_Da": 2.00217,
+          "iqr_added_S_area": [
+            0.645,
+            1.849
+          ],
+          "iqr_added_S_height": [
+            0.514,
+            1.356
+          ]
+        },
+        "target_E_hcy_non_palsa744": {
+          "n": 8,
+          "median_added_S_area": -0.093,
+          "median_added_S_area_per_site": -0.093,
+          "median_added_S_height": -0.585,
+          "median_added_S_height_per_site": -0.585,
+          "median_M1_err_pct": -2.06,
+          "median_obs_dM2_Da": 2.00424,
+          "iqr_added_S_area": [
+            -0.896,
+            1.385
+          ],
+          "iqr_added_S_height": [
+            -1.011,
+            1.782
+          ]
+        },
+        "decoy_E_hcy": {
+          "n": 3,
+          "median_added_S_area": 0.213,
+          "median_added_S_area_per_site": 0.213,
+          "median_added_S_height": 0.229,
+          "median_added_S_height_per_site": 0.229,
+          "median_M1_err_pct": -1.51,
+          "median_obs_dM2_Da": 2.00383,
+          "added_S_area_vals": [
+            0.182,
+            0.213,
+            1.207
+          ],
+          "iqr_added_S_area": [
+            0.198,
+            0.71
+          ],
+          "range_added_S_area": [
+            0.182,
+            1.207
+          ]
+        },
+        "ctrl_md_false": {
+          "n": 8,
+          "median_added_S_area": -0.048,
+          "median_added_S_area_per_site": -0.048,
+          "median_added_S_height": -0.139,
+          "median_added_S_height_per_site": -0.139,
+          "median_M1_err_pct": 0.7,
+          "median_obs_dM2_Da": 2.00388,
+          "iqr_added_S_area": [
+            -0.405,
+            0.813
+          ],
+          "iqr_added_S_height": [
+            -0.365,
+            0.799
+          ]
+        },
+        "statistical_tests": {
+          "mwu_palsa744_vs_unmod_S_area_p": 0.004325212675231191,
+          "mwu_palsa744_vs_unmod_S_height_p": 0.0033816099482547844,
+          "mwu_palsa744_vs_unmod_dM2_leftward_34S_p": 0.01959697209837544,
+          "mwu_palsa744_vs_ctrl_md_false_S_area_p": 0.16504362510554463,
+          "mwu_palsa744_vs_ctrl_md_false_S_height_p": 0.16504362510554463,
+          "mwu_palsa744_vs_decoy_S_area_per_site_p": 0.4294117647058824,
+          "mwu_palsa744_vs_decoy_S_height_per_site_p": 0.47647058823529415
+        }
+      },
+      "anthropic_25scans_7pct": {
+        "unmod_ctrl": {
+          "n": 25,
+          "median_added_S_area": 0.002,
+          "median_added_S_area_per_site": 0.002,
+          "median_added_S_height": -0.015,
+          "median_added_S_height_per_site": -0.015,
+          "median_M1_err_pct": 0.25,
+          "median_obs_dM2_Da": 2.00536,
+          "iqr_added_S_area": [
+            -0.249,
+            0.231
+          ],
+          "iqr_added_S_height": [
+            -0.162,
+            0.109
+          ]
+        },
+        "target_E_hcy_all": {
+          "n": 15,
+          "median_added_S_area": 0.664,
+          "median_added_S_area_per_site": 0.623,
+          "median_added_S_height": 0.638,
+          "median_added_S_height_per_site": 0.638,
+          "median_M1_err_pct": -1.55,
+          "median_obs_dM2_Da": 2.00281,
+          "iqr_added_S_area": [
+            -0.846,
+            1.136
+          ],
+          "iqr_added_S_height": [
+            -0.941,
+            0.902
+          ]
+        },
+        "target_E_hcy_palsa744": {
+          "n": 11,
+          "median_added_S_area": 0.772,
+          "median_added_S_area_per_site": 0.728,
+          "median_added_S_height": 0.712,
+          "median_added_S_height_per_site": 0.692,
+          "median_M1_err_pct": -1.55,
+          "median_obs_dM2_Da": 2.00245,
+          "iqr_added_S_area": [
+            0.617,
+            1.245
+          ],
+          "iqr_added_S_height": [
+            0.473,
+            1.107
+          ]
+        },
+        "target_E_hcy_palsa744_H_ge_15": {
+          "n": 7,
+          "median_added_S_area": 0.772,
+          "median_added_S_area_per_site": 0.772,
+          "median_added_S_height": 0.712,
+          "median_added_S_height_per_site": 0.712,
+          "median_M1_err_pct": -1.04,
+          "median_obs_dM2_Da": 2.00245,
+          "iqr_added_S_area": [
+            0.617,
+            1.934
+          ],
+          "iqr_added_S_height": [
+            0.473,
+            0.902
+          ]
+        },
+        "target_E_hcy_non_palsa744": {
+          "n": 4,
+          "median_added_S_area": -0.879,
+          "median_added_S_area_per_site": -0.879,
+          "median_added_S_height": -0.893,
+          "median_added_S_height_per_site": -0.893,
+          "median_M1_err_pct": -2.06,
+          "median_obs_dM2_Da": 2.00622,
+          "iqr_added_S_area": [
+            -1.007,
+            -0.157
+          ],
+          "iqr_added_S_height": [
+            -1.011,
+            -0.028
+          ]
+        },
+        "decoy_E_hcy": {
+          "n": 3,
+          "median_added_S_area": 0.213,
+          "median_added_S_area_per_site": 0.213,
+          "median_added_S_height": 0.229,
+          "median_added_S_height_per_site": 0.229,
+          "median_M1_err_pct": -1.51,
+          "median_obs_dM2_Da": 2.00383,
+          "added_S_area_vals": [
+            0.182,
+            0.213,
+            1.207
+          ],
+          "iqr_added_S_area": [
+            0.198,
+            0.71
+          ],
+          "range_added_S_area": [
+            0.182,
+            1.207
+          ]
+        },
+        "ctrl_md_false": {
+          "n": 7,
+          "median_added_S_area": -0.004,
+          "median_added_S_area_per_site": -0.004,
+          "median_added_S_height": -0.116,
+          "median_added_S_height_per_site": -0.116,
+          "median_M1_err_pct": -0.85,
+          "median_obs_dM2_Da": 2.00388,
+          "iqr_added_S_area": [
+            -0.337,
+            1.034
+          ],
+          "iqr_added_S_height": [
+            -0.312,
+            0.941
+          ]
+        },
+        "statistical_tests": {
+          "mwu_palsa744_vs_unmod_S_area_p": 0.0004324284935474451,
+          "mwu_palsa744_vs_unmod_S_height_p": 0.003330298815313874,
+          "mwu_palsa744_vs_unmod_dM2_leftward_34S_p": 0.06320562450507927,
+          "mwu_palsa744_vs_ctrl_md_false_S_area_p": 0.12314605329311212,
+          "mwu_palsa744_vs_ctrl_md_false_S_height_p": 0.23947335344394166,
+          "mwu_palsa744_vs_decoy_S_area_per_site_p": 0.2774725274725275,
+          "mwu_palsa744_vs_decoy_S_height_per_site_p": 0.4423076923076923
+        }
+      }
+    },
+    "palsa744_dose_response_by_n_mods": {
+      "n_mods_1": {
+        "n": 15,
+        "peptides": [
+          "ALEGDETYKQK",
+          "QIEGVTNNEIAR",
+          "SPALFEGASADGSK",
+          "LTNVYDKYER",
+          "VAAEPSSIAYANLGDAR",
+          "LIQVSAGDETDPTPGSGADVASVVR",
+          "MYGAGELGEGPLAAR",
+          "QIEGVTNNEIAR",
+          "EGVALGLPVK",
+          "EGVALGLPVK",
+          "FNTPEPGK",
+          "YADPSDNEELAAK",
+          "YADPSDNEELAAK",
+          "QAVAAAVIASEK",
+          "TTNTEHTTGPTTR"
+        ],
+        "added_S_area_vals": [
+          11.182,
+          -1.127,
+          -3.131,
+          -5.238,
+          0.617,
+          1.939,
+          0.772,
+          -5.999,
+          1.136,
+          0.728,
+          0.664,
+          0.881,
+          0.09,
+          0.476,
+          -0.741
+        ],
+        "added_S_height_vals": [
+          3.708,
+          0.097,
+          -3.103,
+          -4.846,
+          0.638,
+          -1.861,
+          0.782,
+          -5.999,
+          1.107,
+          0.712,
+          0.657,
+          0.902,
+          0.086,
+          0.473,
+          0.386
+        ],
+        "median_S_area": 0.617,
+        "median_S_height": 0.473
+      },
+      "n_mods_2": {
+        "n": 3,
+        "peptides": [
+          "TESGEFVIGTK",
+          "TTSAEAVIKSE",
+          "VAGANGGQVAIEGHDYER"
+        ],
+        "added_S_area_vals": [
+          1.245,
+          1.934,
+          1.595
+        ],
+        "added_S_height_vals": [
+          1.383,
+          1.899,
+          1.507
+        ],
+        "median_S_area": 1.595,
+        "median_S_height": 1.507
+      },
+      "n_mods_4": {
+        "n": 1,
+        "peptides": [
+          "GHMELELEEITIK"
+        ],
+        "added_S_area_vals": [
+          0.344
+        ],
+        "added_S_height_vals": [
+          -0.289
+        ],
+        "median_S_area": 0.344,
+        "median_S_height": -0.289
+      }
+    },
+    "palsa744_dose_response_clean_M1_10pct_ge5scans": {
+      "n_mods_1": {
+        "n": 11,
+        "added_S_area_vals": [
+          -5.238,
+          -3.131,
+          -0.741,
+          0.476,
+          0.617,
+          0.664,
+          0.728,
+          0.772,
+          0.881,
+          1.136,
+          1.939
+        ],
+        "median_S_area": 0.664,
+        "iqr_S_area": [
+          -0.133,
+          0.827
+        ]
+      },
+      "n_mods_2": {
+        "n": 3,
+        "added_S_area_vals": [
+          1.245,
+          1.595,
+          1.934
+        ],
+        "median_S_area": 1.595,
+        "iqr_S_area": [
+          1.42,
+          1.764
+        ],
+        "range_S_area": [
+          1.245,
+          1.934
+        ]
+      }
+    },
+    "palsa744_dose_response_anthropic_25scans_7pct": {
+      "n_mods_1": {
+        "n": 9,
+        "added_S_area_vals": [
+          -3.131,
+          0.476,
+          0.617,
+          0.664,
+          0.728,
+          0.772,
+          0.881,
+          1.136,
+          1.939
+        ],
+        "median_S_area": 0.728,
+        "iqr_S_area": [
+          0.617,
+          0.881
+        ]
+      },
+      "n_mods_2": {
+        "n": 2,
+        "added_S_area_vals": [
+          1.245,
+          1.934
+        ],
+        "median_S_area": 1.59,
+        "iqr_S_area": [
+          1.417,
+          1.762
+        ],
+        "range_S_area": [
+          1.245,
+          1.934
+        ]
+      }
+    }
+  },
+  "ms2_y1_and_neutral_loss_forensics": {
+    "protein_cterm_E_peptides_in_ERZ28653421_cov15": {
+      "total": 25379,
+      "GAA": 12132,
+      "GAG": 12988
+    },
+    "semi_tryptic_cterm_E_search_13_hit_ORFs_in_P3D_02": {
+      "searched_peptides": 763,
+      "detected_modified_cterm_E": 1
+    },
+    "c_terminal_y1_free_homocysteate_case": {
+      "file": "Iso_JGI_July_P3D_02_05_offline_27May17_Precious_16-11-43.mzML",
+      "scan": 8360,
+      "peptide": "TTSAEAVIKSE",
+      "orf_id": "WOOD18-1_SAMN07125042_METAG-scaffold_8245_38",
+      "protein_c_terminus": true,
+      "n_mods": 2,
+      "codons": "GAA,GAA",
+      "raw_float64_y1_obs_mz": 184.027679,
+      "y1_Hcy_theo_mz": 184.02742,
+      "y1_Hcy_err_ppm": 1.41,
+      "y1_HCl_theo_mz": 184.037112,
+      "y1_HCl_err_ppm": -51.25,
+      "y1_rel_intensity_pct_bp": 12.57,
+      "y2_SE_Hcy_obs_mz": 271.059753,
+      "y2_SE_Hcy_err_ppm": 1.13,
+      "y2_rel_intensity_pct_bp": 50.54,
+      "y1_unmod_Glu_148_present": false,
+      "ms1_added_S_area": 1.93,
+      "ms1_added_S_height": 1.9
+    },
+    "sulfonate_neutral_losses_H14_d3": {
+      "SO3_loss_count": 1,
+      "H2SO3_loss_count": 0,
+      "total_modified_ions_tested": 94,
+      "SO3_loss_rate": 0.0106,
+      "H2SO3_loss_rate": 0.0
+    }
+  },
+  "dutch_farm_soil_PXD011738_dropout_audit": {
+    "matched_farm_metagenomes_ERZ23579035_ERZ23832062": {
+      "total_orfs": 633981,
+      "groups": {
+        "soliru_target": {
+          "matched_orfs": 191,
+          "matched_peps": 344,
+          "codons": {
+            "GAA/GAG": {
+              "det": [
+                38,
+                221
+              ],
+              "same_orf": [
+                938,
+                3684
+              ],
+              "det_pct": 14.672,
+              "orf_pct": 20.294,
+              "OR": 0.6753,
+              "p": 0.0307637747772889
+            },
+            "AAA/AAG": {
+              "det": [
+                15,
+                144
+              ],
+              "same_orf": [
+                604,
+                2060
+              ],
+              "det_pct": 9.434,
+              "orf_pct": 22.673,
+              "OR": 0.3553,
+              "p": 2.9084707713961986e-05
+            },
+            "CAA/CAG": {
+              "det": [
+                16,
+                145
+              ],
+              "same_orf": [
+                217,
+                1720
+              ],
+              "det_pct": 9.938,
+              "orf_pct": 11.203,
+              "OR": 0.8746,
+              "p": 0.696675381133758
+            },
+            "GAT/GAC": {
+              "det": [
+                41,
+                143
+              ],
+              "same_orf": [
+                721,
+                2930
+              ],
+              "det_pct": 22.283,
+              "orf_pct": 19.748,
+              "OR": 1.1651,
+              "p": 0.3948064231759486
+            }
+          }
+        },
+        "soliru_sister": {
+          "matched_orfs": 3779,
+          "matched_peps": 7814,
+          "codons": {
+            "GAA/GAG": {
+              "det": [
+                1719,
+                4244
+              ],
+              "same_orf": [
+                27700,
+                62678
+              ],
+              "det_pct": 28.828,
+              "orf_pct": 30.649,
+              "OR": 0.9165,
+              "p": 0.003062811997735419
+            },
+            "AAA/AAG": {
+              "det": [
+                629,
+                3614
+              ],
+              "same_orf": [
+                14196,
+                50926
+              ],
+              "det_pct": 14.824,
+              "orf_pct": 21.799,
+              "OR": 0.6244,
+              "p": 6.05548206883376e-29
+            },
+            "CAA/CAG": {
+              "det": [
+                325,
+                2684
+              ],
+              "same_orf": [
+                6887,
+                38974
+              ],
+              "det_pct": 10.801,
+              "orf_pct": 15.017,
+              "OR": 0.6852,
+              "p": 6.215317092251188e-11
+            },
+            "GAT/GAC": {
+              "det": [
+                1557,
+                4477
+              ],
+              "same_orf": [
+                23198,
+                65623
+              ],
+              "det_pct": 25.804,
+              "orf_pct": 26.118,
+              "OR": 0.9838,
+              "p": 0.5960588180772133
+            }
+          }
+        },
+        "non_soliru_bg": {
+          "matched_orfs": 5006,
+          "matched_peps": 9570,
+          "codons": {
+            "GAA/GAG": {
+              "det": [
+                2630,
+                4369
+              ],
+              "same_orf": [
+                28022,
+                44550
+              ],
+              "det_pct": 37.577,
+              "orf_pct": 38.613,
+              "OR": 0.957,
+              "p": 0.08961356142035433
+            },
+            "AAA/AAG": {
+              "det": [
+                1119,
+                5214
+              ],
+              "same_orf": [
+                17304,
+                56501
+              ],
+              "det_pct": 17.669,
+              "orf_pct": 23.446,
+              "OR": 0.7008,
+              "p": 5.559099524289112e-27
+            },
+            "CAA/CAG": {
+              "det": [
+                704,
+                3770
+              ],
+              "same_orf": [
+                8734,
+                38762
+              ],
+              "det_pct": 15.735,
+              "orf_pct": 18.389,
+              "OR": 0.8288,
+              "p": 8.818228683688044e-06
+            },
+            "GAT/GAC": {
+              "det": [
+                2404,
+                5789
+              ],
+              "same_orf": [
+                24957,
+                54583
+              ],
+              "det_pct": 29.342,
+              "orf_pct": 31.377,
+              "OR": 0.9082,
+              "p": 0.00014766908450754578
+            }
+          }
+        }
+      }
+    },
+    "gtdb_clade_unique_control_summary": {
+      "target_core_unique_GAA_OR": 0.08,
+      "target_core_unique_GAA_p": 1.91e-12,
+      "target_core_unique_AAA_Lys_control_OR": 0.14,
+      "target_core_unique_AAA_Lys_control_p": 4.15e-10,
+      "control_sister_unique_GAA_OR": 1.0,
+      "control_sister_unique_GAA_p": 1.0,
+      "caveat": "Most apparent GAA depletion in unmodified PXD011738 peptide tables is confounded by high-expression GC3/A-ending codon bias (Lys AAA drops almost as steeply as GAA: OR=0.14 vs 0.08 in GTDB, and OR=0.355 vs 0.675 in matched farm metagenomes), so unmodified peptide-table dropout alone is NOT sufficient proof without direct modified MS2 spectra."
+    }
+  },
+  "caveats_and_methodological_findings": [
+    "Mass-defect control bias: random non-integer-defect control shifts (.30/.40 Da) fall in the forbidden peptide mass-defect gap and under-estimate false-match background by ~10x compared to exact mass-defect-matched controls (.967 Da). Even against mass-defect-matched controls, E_homocysteate wins decisively in Swedish Palsa (6/0 vs 0.90/0.30 at 1% unmod FDR; 3/0 vs 0.00/0.00 at +4; 2/0 vs 0.00/0.00 at +8) and disappears in Swedish Fen/Bog negative controls (3/1 vs 1.90/1.10; 0/3 GAA).",
+    "Decoy 34S mass-defect artifact: unfiltered decoy +35.967 Da matches do show positive M+2/M skew (median +0.71 S area, +0.22 S height, clean +0.21 S n=3), confirming Anthropic's caution that M+2/M alone on low-score hits can be biased. However, Palsa-744 hits cleanly beat unmodified controls (+0.77 vs +0.002 S, p=4.3e-4), mass-defect control-shift false hits (-0.004 S), and non-Palsa-744 hits (-0.88 S), scale linearly from 1x (+0.73 S) to 2x (+1.60 S), and exhibit a leftward 34S M+2 centroid shift (2.0022 vs 2.0056 Da, p=0.013-0.020).",
+    "Single C-terminal E observation: y1=184.027679 Da (+1.41 ppm) is real and decisively rules out E+HCl (-51.25 ppm), but rests on a single natural protein C-terminal peptide (TTSAEAVIKSE, scaffold_8245_38) \u2014 synthetic standard co-elution / MS2 comparison remains essential to exclude structural isomers like 3-methylcysteate (already disfavored by 0% -SO3/-H2SO3 neutral loss)."
+  ]
+}

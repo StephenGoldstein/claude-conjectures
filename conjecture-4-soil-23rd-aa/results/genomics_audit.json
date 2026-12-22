@@ -1,0 +1,2015 @@
+{
+  "metadata": {
+    "conjecture": "Anthropic Claude Conjecture #4 (Solirubrobacterales GAA -> 23rd amino acid)",
+    "gtdb_release": "R232",
+    "total_order_genomes_in_gtdb_r232": 2592,
+    "total_order_families_in_gtdb_r232": 6,
+    "total_order_genera_in_gtdb_r232": 146,
+    "audited_genomes": 333,
+    "audited_genera": 146,
+    "genus_coverage_pct": 100.0,
+    "median_checkm2_completeness_pct": 92.84,
+    "total_proteins_audited": 1129924
+  },
+  "target_9_genera_summary": {
+    "lineages": {
+      "f__Solirubrobacteraceae": [
+        "g__Palsa-744"
+      ],
+      "f__70-9_major_CTTTCAA": [
+        "g__VAYN01",
+        "g__VRUE01"
+      ],
+      "f__70-9_minor_CTTTCCA": [
+        "g__CAVUPF01",
+        "g__CAVUWL01",
+        "g__CAVVNN01",
+        "g__DATCBF01",
+        "g__DATLSM01",
+        "g__DATMRN01"
+      ]
+    },
+    "n_complete_target_genomes": 34,
+    "canon_trna_glu_uuc_present": 1,
+    "canon_trna_glu_uuc_absent_pct": 97.06,
+    "control_canon_trna_glu_uuc_present": 197,
+    "control_canon_trna_glu_uuc_total": 233,
+    "trna_loss_fisher_or": 0.00554,
+    "trna_loss_fisher_p": 8.812710532965295e-22,
+    "long96_trna_present": 32,
+    "long96_lengths": {
+      "96": 32
+    },
+    "long96_d_gap": {
+      "42": 32
+    },
+    "long96_disc_base": {
+      "A": 32
+    },
+    "long96_genomic_cca_count": 0,
+    "long96_anticodon_loops": {
+      "CTTTCCA": 8,
+      "CTTTCAA": 24
+    },
+    "metm2_without_leurs2_anywhere_in_333_genomes": 0,
+    "leurs2_metm2_same_contig": 33,
+    "leurs2_metm2_within_3_genes": 32,
+    "leurs2_metm2_adjacent_dist1": 23,
+    "meto_sulfur_carrier_near_metm2": 0
+  },
+  "two_lineage_anomaly_discovery": {
+    "summary": "100% genus-level sweep across all 146 Solirubrobacterales genera identifies the exact TWO non-MetM2 lineages encoding a long tRNA(UUC): g__Conexibacter (f__Solirubrobacteraceae, 14/20 genomes, 194-209 nt giant-D-loop tRNA(UUC), CTTTCAA, A73) and g__JAAYBF01 (f__Thermoleophilaceae, 9/25 genomes, 191-205 nt giant-D-loop tRNA(UUC), CTTTCAA, A73). Crucially, BOTH lineages co-encode a homologous CP1-deleted/CTD-deleted spare LeuRS2 (~725-752 aa, KMSKH, F493H, NO MetM2) right next to the giant tRNA (27-729 bp in syntenic assemblies; 100% co-occurrence in JAAYBF01: 9/9 vs 0/16, Fisher p=4.9e-7). Within-genus natural experiments prove spare LeuRS2 ALONE causes zero catalytic GAA avoidance (Conexibacter without giant tRNA incl. complete C. woesei GCF_000025265.1: 3.27% CAT GAA; Solirubrobacter spare-LeuRS2-only: 3.78% vs 3.86% control, p=0.95), whereas spare LeuRS2 + giant tRNA collapses catalytic GAA 14x in Conexibacter (0.23% vs 3.27%, p=1.10e-18; MWU p=3.56e-4) and 56x in JAAYBF01 (0.05% vs 2.61%, p=1.58e-18; MWU p=3.86e-5, with global GAA purging to 0.21% C95).",
+    "jaaybf01_giant_trna_leurs2_cooccurrence_fisher_p": 4.894822501499039e-07,
+    "trna_3prime_homology_pct": {
+      "Conex206_vs_JAAYB203_last45nt": 97.8,
+      "Conex206_vs_JAAYB203_D_insertion": 58.0,
+      "Palsa96_vs_Conex206_last45nt": 78.3,
+      "Palsa96_vs_JAAYB192_last45nt": 82.6
+    },
+    "vayn01_transketolase_exception": {
+      "gene": "tkt (Transketolase, single-copy, Mtb P9WG25 E441 / VAYN01 E419 TPP-N1' H-bond partner)",
+      "vayn01_gaa_genomes": "6/8 VAYN01 genomes encode E419 as GAA (2/8 GAG); accounts for 100% (18/18) of raw ACT_SITE GAA hits across all 34 target genomes due to 3 paralogous Swiss-Prot queries (tkt/tktA/tktB).",
+      "other_clades": "0/10 Palsa-744, 0/7 VRUE01, 0/4 CAVUPF01, 0/20 Conexibacter, 0/21 JAAYBF01 use GAA at tkt E441 (100% GAG)."
+    }
+  },
+  "catalytic_glu_audit": {
+    "n_universal_swissprot_enzymes": 202,
+    "columns_audited": {
+      "cons95_other_glu": 818,
+      "cons85_other_glu": 1093,
+      "mod_other_glu": 785,
+      "cons85_lys": 572,
+      "cons85_gln": 430,
+      "bind_glu": 181,
+      "act_glu": 77
+    },
+    "groups": {
+      "target_major_CTTTCAA": {
+        "n_genomes": 25,
+        "genera": {
+          "g__Palsa-744": 10,
+          "g__VAYN01": 8,
+          "g__VRUE01": 7
+        },
+        "median_gc_pct": 68.71,
+        "median_gc3_pct": 87.34,
+        "genomewide_gaa_median_pct": 19.26,
+        "trna_canon_uuc_present": 1,
+        "trna_glu_cuc_present": 23,
+        "trna_long96_present": 24,
+        "trna_giant200_present": 0,
+        "leurs2_present": 25,
+        "metm2_present": 25,
+        "gluq_present": 2,
+        "catalytic_glu_pooled": {
+          "act_glu": {
+            "gaa_or_a": 18,
+            "gag_or_g": 1793,
+            "total": 1811,
+            "pct": 0.9939
+          },
+          "bind_glu": {
+            "gaa_or_a": 6,
+            "gag_or_g": 4229,
+            "total": 4235,
+            "pct": 0.1417
+          },
+          "cat_all_glu": {
+            "gaa_or_a": 24,
+            "gag_or_g": 6022,
+            "total": 6046,
+            "pct": 0.397
+          },
+          "cons95_other_glu": {
+            "gaa_or_a": 808,
+            "gag_or_g": 18006,
+            "total": 18814,
+            "pct": 4.2947
+          },
+          "cons85_other_glu": {
+            "gaa_or_a": 1343,
+            "gag_or_g": 23516,
+            "total": 24859,
+            "pct": 5.4025
+          },
+          "cons85_gln": {
+            "gaa_or_a": 409,
+            "gag_or_g": 9396,
+            "total": 9805,
+            "pct": 4.1713
+          },
+          "cons85_lys": {
+            "gaa_or_a": 394,
+            "gag_or_g": 12848,
+            "total": 13242,
+            "pct": 2.9754
+          }
+        },
+        "cat_over_c95_ratio": 0.0924,
+        "per_genome_cat_gaa_median_pct": 0.0,
+        "per_genome_cat_gaa_iqr_pct": [
+          0.0,
+          0.427
+        ],
+        "per_genome_c95_gaa_median_pct": 4.132,
+        "paired_wilcoxon_cat_vs_c95_p": 5.960464477539063e-08
+      },
+      "target_minor_CTTTCCA": {
+        "n_genomes": 9,
+        "genera": {
+          "g__CAVUPF01": 2,
+          "g__CAVUWL01": 2,
+          "g__DATLSM01": 2,
+          "g__CAVVNN01": 1,
+          "g__DATCBF01": 1,
+          "g__DATMRN01": 1
+        },
+        "median_gc_pct": 67.16,
+        "median_gc3_pct": 84.37,
+        "genomewide_gaa_median_pct": 19.33,
+        "trna_canon_uuc_present": 0,
+        "trna_glu_cuc_present": 8,
+        "trna_long96_present": 8,
+        "trna_giant200_present": 0,
+        "leurs2_present": 9,
+        "metm2_present": 9,
+        "gluq_present": 0,
+        "catalytic_glu_pooled": {
+          "act_glu": {
+            "gaa_or_a": 0,
+            "gag_or_g": 662,
+            "total": 662,
+            "pct": 0.0
+          },
+          "bind_glu": {
+            "gaa_or_a": 0,
+            "gag_or_g": 1510,
+            "total": 1510,
+            "pct": 0.0
+          },
+          "cat_all_glu": {
+            "gaa_or_a": 0,
+            "gag_or_g": 2172,
+            "total": 2172,
+            "pct": 0.0
+          },
+          "cons95_other_glu": {
+            "gaa_or_a": 248,
+            "gag_or_g": 6657,
+            "total": 6905,
+            "pct": 3.5916
+          },
+          "cons85_other_glu": {
+            "gaa_or_a": 429,
+            "gag_or_g": 8697,
+            "total": 9126,
+            "pct": 4.7009
+          },
+          "cons85_gln": {
+            "gaa_or_a": 292,
+            "gag_or_g": 3293,
+            "total": 3585,
+            "pct": 8.145
+          },
+          "cons85_lys": {
+            "gaa_or_a": 155,
+            "gag_or_g": 4638,
+            "total": 4793,
+            "pct": 3.2339
+          }
+        },
+        "cat_over_c95_ratio": 0.0,
+        "per_genome_cat_gaa_median_pct": 0.0,
+        "per_genome_cat_gaa_iqr_pct": [
+          0.0,
+          0.0
+        ],
+        "per_genome_c95_gaa_median_pct": 3.338,
+        "paired_wilcoxon_cat_vs_c95_p": 0.00390625
+      },
+      "Conexibacter_giant_tRNA_spareL2": {
+        "n_genomes": 14,
+        "genera": {
+          "g__Conexibacter": 14
+        },
+        "median_gc_pct": 72.27,
+        "median_gc3_pct": 93.62,
+        "genomewide_gaa_median_pct": 6.31,
+        "trna_canon_uuc_present": 14,
+        "trna_glu_cuc_present": 13,
+        "trna_long96_present": 0,
+        "trna_giant200_present": 14,
+        "leurs2_present": 14,
+        "metm2_present": 0,
+        "gluq_present": 13,
+        "catalytic_glu_pooled": {
+          "act_glu": {
+            "gaa_or_a": 1,
+            "gag_or_g": 1041,
+            "total": 1042,
+            "pct": 0.096
+          },
+          "bind_glu": {
+            "gaa_or_a": 7,
+            "gag_or_g": 2433,
+            "total": 2440,
+            "pct": 0.2869
+          },
+          "cat_all_glu": {
+            "gaa_or_a": 8,
+            "gag_or_g": 3474,
+            "total": 3482,
+            "pct": 0.2298
+          },
+          "cons95_other_glu": {
+            "gaa_or_a": 147,
+            "gag_or_g": 10610,
+            "total": 10757,
+            "pct": 1.3666
+          },
+          "cons85_other_glu": {
+            "gaa_or_a": 217,
+            "gag_or_g": 13885,
+            "total": 14102,
+            "pct": 1.5388
+          },
+          "cons85_gln": {
+            "gaa_or_a": 124,
+            "gag_or_g": 5495,
+            "total": 5619,
+            "pct": 2.2068
+          },
+          "cons85_lys": {
+            "gaa_or_a": 89,
+            "gag_or_g": 7391,
+            "total": 7480,
+            "pct": 1.1898
+          }
+        },
+        "cat_over_c95_ratio": 0.1681,
+        "per_genome_cat_gaa_median_pct": 0.0,
+        "per_genome_cat_gaa_iqr_pct": [
+          0.0,
+          0.305
+        ],
+        "per_genome_c95_gaa_median_pct": 1.205,
+        "paired_wilcoxon_cat_vs_c95_p": 0.0001220703125
+      },
+      "Conexibacter_noGiant_spareL2": {
+        "n_genomes": 6,
+        "genera": {
+          "g__Conexibacter": 6
+        },
+        "median_gc_pct": 72.66,
+        "median_gc3_pct": 94.05,
+        "genomewide_gaa_median_pct": 6.18,
+        "trna_canon_uuc_present": 6,
+        "trna_glu_cuc_present": 6,
+        "trna_long96_present": 0,
+        "trna_giant200_present": 0,
+        "leurs2_present": 6,
+        "metm2_present": 0,
+        "gluq_present": 6,
+        "catalytic_glu_pooled": {
+          "act_glu": {
+            "gaa_or_a": 8,
+            "gag_or_g": 443,
+            "total": 451,
+            "pct": 1.7738
+          },
+          "bind_glu": {
+            "gaa_or_a": 42,
+            "gag_or_g": 1034,
+            "total": 1076,
+            "pct": 3.9033
+          },
+          "cat_all_glu": {
+            "gaa_or_a": 50,
+            "gag_or_g": 1477,
+            "total": 1527,
+            "pct": 3.2744
+          },
+          "cons95_other_glu": {
+            "gaa_or_a": 103,
+            "gag_or_g": 4650,
+            "total": 4753,
+            "pct": 2.1671
+          },
+          "cons85_other_glu": {
+            "gaa_or_a": 161,
+            "gag_or_g": 6047,
+            "total": 6208,
+            "pct": 2.5934
+          },
+          "cons85_gln": {
+            "gaa_or_a": 46,
+            "gag_or_g": 2413,
+            "total": 2459,
+            "pct": 1.8707
+          },
+          "cons85_lys": {
+            "gaa_or_a": 24,
+            "gag_or_g": 3247,
+            "total": 3271,
+            "pct": 0.7337
+          }
+        },
+        "cat_over_c95_ratio": 1.511,
+        "per_genome_cat_gaa_median_pct": 2.958,
+        "per_genome_cat_gaa_iqr_pct": [
+          2.466,
+          3.137
+        ],
+        "per_genome_c95_gaa_median_pct": 2.281,
+        "paired_wilcoxon_cat_vs_c95_p": 0.15625
+      },
+      "JAAYBF01_giant_tRNA_spareL2": {
+        "n_genomes": 9,
+        "genera": {
+          "g__JAAYBF01": 9
+        },
+        "median_gc_pct": 71.37,
+        "median_gc3_pct": 92.88,
+        "genomewide_gaa_median_pct": 2.77,
+        "trna_canon_uuc_present": 9,
+        "trna_glu_cuc_present": 7,
+        "trna_long96_present": 0,
+        "trna_giant200_present": 9,
+        "leurs2_present": 9,
+        "metm2_present": 0,
+        "gluq_present": 8,
+        "catalytic_glu_pooled": {
+          "act_glu": {
+            "gaa_or_a": 0,
+            "gag_or_g": 663,
+            "total": 663,
+            "pct": 0.0
+          },
+          "bind_glu": {
+            "gaa_or_a": 1,
+            "gag_or_g": 1472,
+            "total": 1473,
+            "pct": 0.0679
+          },
+          "cat_all_glu": {
+            "gaa_or_a": 1,
+            "gag_or_g": 2135,
+            "total": 2136,
+            "pct": 0.0468
+          },
+          "cons95_other_glu": {
+            "gaa_or_a": 14,
+            "gag_or_g": 6587,
+            "total": 6601,
+            "pct": 0.2121
+          },
+          "cons85_other_glu": {
+            "gaa_or_a": 21,
+            "gag_or_g": 8703,
+            "total": 8724,
+            "pct": 0.2407
+          },
+          "cons85_gln": {
+            "gaa_or_a": 79,
+            "gag_or_g": 3363,
+            "total": 3442,
+            "pct": 2.2952
+          },
+          "cons85_lys": {
+            "gaa_or_a": 43,
+            "gag_or_g": 4515,
+            "total": 4558,
+            "pct": 0.9434
+          }
+        },
+        "cat_over_c95_ratio": 0.2207,
+        "per_genome_cat_gaa_median_pct": 0.0,
+        "per_genome_cat_gaa_iqr_pct": [
+          0.0,
+          0.0
+        ],
+        "per_genome_c95_gaa_median_pct": 0.133,
+        "paired_wilcoxon_cat_vs_c95_p": 0.21875
+      },
+      "JAAYBF01_control_noL2": {
+        "n_genomes": 16,
+        "genera": {
+          "g__JAAYBF01": 16
+        },
+        "median_gc_pct": 70.5,
+        "median_gc3_pct": 91.09,
+        "genomewide_gaa_median_pct": 7.45,
+        "trna_canon_uuc_present": 13,
+        "trna_glu_cuc_present": 12,
+        "trna_long96_present": 0,
+        "trna_giant200_present": 0,
+        "leurs2_present": 0,
+        "metm2_present": 0,
+        "gluq_present": 12,
+        "catalytic_glu_pooled": {
+          "act_glu": {
+            "gaa_or_a": 37,
+            "gag_or_g": 1105,
+            "total": 1142,
+            "pct": 3.2399
+          },
+          "bind_glu": {
+            "gaa_or_a": 63,
+            "gag_or_g": 2623,
+            "total": 2686,
+            "pct": 2.3455
+          },
+          "cat_all_glu": {
+            "gaa_or_a": 100,
+            "gag_or_g": 3728,
+            "total": 3828,
+            "pct": 2.6123
+          },
+          "cons95_other_glu": {
+            "gaa_or_a": 378,
+            "gag_or_g": 11450,
+            "total": 11828,
+            "pct": 3.1958
+          },
+          "cons85_other_glu": {
+            "gaa_or_a": 531,
+            "gag_or_g": 14942,
+            "total": 15473,
+            "pct": 3.4318
+          },
+          "cons85_gln": {
+            "gaa_or_a": 119,
+            "gag_or_g": 5912,
+            "total": 6031,
+            "pct": 1.9731
+          },
+          "cons85_lys": {
+            "gaa_or_a": 87,
+            "gag_or_g": 8130,
+            "total": 8217,
+            "pct": 1.0588
+          }
+        },
+        "cat_over_c95_ratio": 0.8174,
+        "per_genome_cat_gaa_median_pct": 2.226,
+        "per_genome_cat_gaa_iqr_pct": [
+          1.144,
+          3.45
+        ],
+        "per_genome_c95_gaa_median_pct": 3.14,
+        "paired_wilcoxon_cat_vs_c95_p": 0.07391357421875
+      },
+      "Solirubrobacter_spareL2_noLong": {
+        "n_genomes": 5,
+        "genera": {
+          "g__Solirubrobacter": 5
+        },
+        "median_gc_pct": 72.15,
+        "median_gc3_pct": 93.81,
+        "genomewide_gaa_median_pct": 7.91,
+        "trna_canon_uuc_present": 5,
+        "trna_glu_cuc_present": 4,
+        "trna_long96_present": 0,
+        "trna_giant200_present": 0,
+        "leurs2_present": 5,
+        "metm2_present": 0,
+        "gluq_present": 4,
+        "catalytic_glu_pooled": {
+          "act_glu": {
+            "gaa_or_a": 16,
+            "gag_or_g": 345,
+            "total": 361,
+            "pct": 4.4321
+          },
+          "bind_glu": {
+            "gaa_or_a": 29,
+            "gag_or_g": 802,
+            "total": 831,
+            "pct": 3.4898
+          },
+          "cat_all_glu": {
+            "gaa_or_a": 45,
+            "gag_or_g": 1147,
+            "total": 1192,
+            "pct": 3.7752
+          },
+          "cons95_other_glu": {
+            "gaa_or_a": 131,
+            "gag_or_g": 3595,
+            "total": 3726,
+            "pct": 3.5158
+          },
+          "cons85_other_glu": {
+            "gaa_or_a": 202,
+            "gag_or_g": 4651,
+            "total": 4853,
+            "pct": 4.1624
+          },
+          "cons85_gln": {
+            "gaa_or_a": 26,
+            "gag_or_g": 1900,
+            "total": 1926,
+            "pct": 1.3499
+          },
+          "cons85_lys": {
+            "gaa_or_a": 53,
+            "gag_or_g": 2547,
+            "total": 2600,
+            "pct": 2.0385
+          }
+        },
+        "cat_over_c95_ratio": 1.0738,
+        "per_genome_cat_gaa_median_pct": 3.524,
+        "per_genome_cat_gaa_iqr_pct": [
+          1.6,
+          6.198
+        ],
+        "per_genome_c95_gaa_median_pct": 3.815,
+        "paired_wilcoxon_cat_vs_c95_p": 0.8125
+      },
+      "Solirubrobacter_control_noL2": {
+        "n_genomes": 10,
+        "genera": {
+          "g__Solirubrobacter": 10
+        },
+        "median_gc_pct": 71.75,
+        "median_gc3_pct": 94.31,
+        "genomewide_gaa_median_pct": 8.81,
+        "trna_canon_uuc_present": 9,
+        "trna_glu_cuc_present": 10,
+        "trna_long96_present": 0,
+        "trna_giant200_present": 0,
+        "leurs2_present": 0,
+        "metm2_present": 0,
+        "gluq_present": 7,
+        "catalytic_glu_pooled": {
+          "act_glu": {
+            "gaa_or_a": 23,
+            "gag_or_g": 706,
+            "total": 729,
+            "pct": 3.155
+          },
+          "bind_glu": {
+            "gaa_or_a": 70,
+            "gag_or_g": 1610,
+            "total": 1680,
+            "pct": 4.1667
+          },
+          "cat_all_glu": {
+            "gaa_or_a": 93,
+            "gag_or_g": 2316,
+            "total": 2409,
+            "pct": 3.8605
+          },
+          "cons95_other_glu": {
+            "gaa_or_a": 402,
+            "gag_or_g": 7176,
+            "total": 7578,
+            "pct": 5.3048
+          },
+          "cons85_other_glu": {
+            "gaa_or_a": 563,
+            "gag_or_g": 9232,
+            "total": 9795,
+            "pct": 5.7478
+          },
+          "cons85_gln": {
+            "gaa_or_a": 71,
+            "gag_or_g": 3793,
+            "total": 3864,
+            "pct": 1.8375
+          },
+          "cons85_lys": {
+            "gaa_or_a": 67,
+            "gag_or_g": 5130,
+            "total": 5197,
+            "pct": 1.2892
+          }
+        },
+        "cat_over_c95_ratio": 0.7277,
+        "per_genome_cat_gaa_median_pct": 3.618,
+        "per_genome_cat_gaa_iqr_pct": [
+          2.596,
+          5.227
+        ],
+        "per_genome_c95_gaa_median_pct": 5.33,
+        "paired_wilcoxon_cat_vs_c95_p": 0.046875
+      },
+      "other_controls": {
+        "n_genomes": 233,
+        "genera": {
+          "g__Palsa-465": 8,
+          "g__67-14": 6,
+          "g__Palsa-513": 6,
+          "g__AC-56": 5,
+          "g__Baekduia": 5,
+          "g__CADCVQ01": 5,
+          "g__CAXMST01": 5,
+          "g__DASUPK01": 5,
+          "g__F1-60-MAGs163": 5,
+          "g__JACVRW01": 5,
+          "g__Patulibacter": 5,
+          "g__RHKX01": 5,
+          "g__WHSW01": 5,
+          "g__AC-37": 3,
+          "g__DASSUW01": 3
+        },
+        "median_gc_pct": 70.76,
+        "median_gc3_pct": 91.31,
+        "genomewide_gaa_median_pct": 7.22,
+        "trna_canon_uuc_present": 197,
+        "trna_glu_cuc_present": 185,
+        "trna_long96_present": 0,
+        "trna_giant200_present": 0,
+        "leurs2_present": 0,
+        "metm2_present": 0,
+        "gluq_present": 110,
+        "catalytic_glu_pooled": {
+          "act_glu": {
+            "gaa_or_a": 939,
+            "gag_or_g": 15599,
+            "total": 16538,
+            "pct": 5.6778
+          },
+          "bind_glu": {
+            "gaa_or_a": 1973,
+            "gag_or_g": 36660,
+            "total": 38633,
+            "pct": 5.107
+          },
+          "cat_all_glu": {
+            "gaa_or_a": 2912,
+            "gag_or_g": 52259,
+            "total": 55171,
+            "pct": 5.2781
+          },
+          "cons95_other_glu": {
+            "gaa_or_a": 9247,
+            "gag_or_g": 161307,
+            "total": 170554,
+            "pct": 5.4217
+          },
+          "cons85_other_glu": {
+            "gaa_or_a": 12293,
+            "gag_or_g": 210349,
+            "total": 222642,
+            "pct": 5.5214
+          },
+          "cons85_gln": {
+            "gaa_or_a": 2980,
+            "gag_or_g": 84854,
+            "total": 87834,
+            "pct": 3.3928
+          },
+          "cons85_lys": {
+            "gaa_or_a": 3102,
+            "gag_or_g": 116027,
+            "total": 119129,
+            "pct": 2.6039
+          }
+        },
+        "cat_over_c95_ratio": 0.9735,
+        "per_genome_cat_gaa_median_pct": 3.017,
+        "per_genome_cat_gaa_iqr_pct": [
+          1.587,
+          6.122
+        ],
+        "per_genome_c95_gaa_median_pct": 3.185,
+        "paired_wilcoxon_cat_vs_c95_p": 0.014636364660822701
+      },
+      "target_incomplete_MAG": {
+        "n_genomes": 6,
+        "genera": {
+          "g__CAVUPF01": 2,
+          "g__VRUE01": 1,
+          "g__DATCBF01": 1,
+          "g__CAVVNN01": 1,
+          "g__DATLSM01": 1
+        },
+        "median_gc_pct": 67.56,
+        "median_gc3_pct": 85.48,
+        "genomewide_gaa_median_pct": 17.14,
+        "trna_canon_uuc_present": 1,
+        "trna_glu_cuc_present": 4,
+        "trna_long96_present": 5,
+        "trna_giant200_present": 0,
+        "leurs2_present": 2,
+        "metm2_present": 0,
+        "gluq_present": 1,
+        "catalytic_glu_pooled": {
+          "act_glu": {
+            "gaa_or_a": 0,
+            "gag_or_g": 397,
+            "total": 397,
+            "pct": 0.0
+          },
+          "bind_glu": {
+            "gaa_or_a": 1,
+            "gag_or_g": 887,
+            "total": 888,
+            "pct": 0.1126
+          },
+          "cat_all_glu": {
+            "gaa_or_a": 1,
+            "gag_or_g": 1284,
+            "total": 1285,
+            "pct": 0.0778
+          },
+          "cons95_other_glu": {
+            "gaa_or_a": 169,
+            "gag_or_g": 3968,
+            "total": 4137,
+            "pct": 4.0851
+          },
+          "cons85_other_glu": {
+            "gaa_or_a": 277,
+            "gag_or_g": 5206,
+            "total": 5483,
+            "pct": 5.052
+          },
+          "cons85_gln": {
+            "gaa_or_a": 106,
+            "gag_or_g": 2038,
+            "total": 2144,
+            "pct": 4.944
+          },
+          "cons85_lys": {
+            "gaa_or_a": 92,
+            "gag_or_g": 2806,
+            "total": 2898,
+            "pct": 3.1746
+          }
+        },
+        "cat_over_c95_ratio": 0.0191,
+        "per_genome_cat_gaa_median_pct": 0.0,
+        "per_genome_cat_gaa_iqr_pct": [
+          0.0,
+          0.0
+        ],
+        "per_genome_c95_gaa_median_pct": 4.243,
+        "paired_wilcoxon_cat_vs_c95_p": 0.03125
+      }
+    },
+    "statistical_tests": {
+      "target_major_vs_controls": {
+        "fisher_or": 0.07152,
+        "fisher_p": 1.240551850583827e-99,
+        "mwu_u": 484.0,
+        "mwu_p": 7.254204593773723e-12,
+        "g1_pooled_pct": 0.397,
+        "g2_pooled_pct": 5.2781,
+        "g1_median_pct": 0.0,
+        "g2_median_pct": 3.017
+      },
+      "target_minor_vs_controls": {
+        "fisher_or": 0.0,
+        "fisher_p": 1.1854806891656335e-50,
+        "mwu_u": 72.0,
+        "mwu_p": 2.1484878739169206e-06,
+        "g1_pooled_pct": 0.0,
+        "g2_pooled_pct": 5.2781,
+        "g1_median_pct": 0.0,
+        "g2_median_pct": 3.017
+      },
+      "conexibacter_giant_vs_noGiant": {
+        "fisher_or": 0.06803,
+        "fisher_p": 1.1000250588711055e-18,
+        "mwu_u": 1.0,
+        "mwu_p": 0.0003561142997875751,
+        "g1_pooled_pct": 0.2298,
+        "g2_pooled_pct": 3.2744,
+        "g1_median_pct": 0.0,
+        "g2_median_pct": 2.958
+      },
+      "conexibacter_giant_vs_controls": {
+        "fisher_or": 0.04133,
+        "fisher_p": 2.1057358638265962e-66,
+        "mwu_u": 197.5,
+        "mwu_p": 3.344676578433703e-08,
+        "g1_pooled_pct": 0.2298,
+        "g2_pooled_pct": 5.2781,
+        "g1_median_pct": 0.0,
+        "g2_median_pct": 3.017
+      },
+      "jaaybf01_giant_vs_control": {
+        "fisher_or": 0.01746,
+        "fisher_p": 1.5794018403223355e-18,
+        "mwu_u": 0.0,
+        "mwu_p": 3.859630788553129e-05,
+        "g1_pooled_pct": 0.0468,
+        "g2_pooled_pct": 2.6123,
+        "g1_median_pct": 0.0,
+        "g2_median_pct": 2.226
+      },
+      "solirubrobacter_spareL2_vs_control": {
+        "fisher_or": 0.97702,
+        "fisher_p": 0.9268152419581448,
+        "mwu_u": 24.0,
+        "mwu_p": 0.9511266674623212,
+        "g1_pooled_pct": 3.7752,
+        "g2_pooled_pct": 3.8605,
+        "g1_median_pct": 3.524,
+        "g2_median_pct": 3.618
+      }
+    }
+  },
+  "wobble_u34_modification_audit": {
+    "key_finding": "MnmE (0.0% targets, 0.4-0.8% controls) and MnmG (0.0% targets, 0.4-1.2% controls) are absent across ~99% of ALL Solirubrobacterales (phylum-wide Actinobacterial loss, NOT target-specific). Instead, Solirubrobacterales universally retain a catalytically intact C-type [4Fe-4S] MnmA (s2U34 2-thiouridylase: 97.1% targets, 100% intact SGGxDS P-loop, median 483 aa; TusB/C/D/E absent) PLUS a dedicated GAG-decoding tRNA-Glu(CUC) (91.2% targets, 87.0% anomaly, 79.5% controls). Because s2U34 without xm5U34 (MnmE/MnmG) inherently restricts U34 wobble to A-ending codons (GAA) while disfavoring GAG, the pre-existing Actinobacterial tRNA-modification background pre-adapted Solirubrobacterales for clean GAA/GAG splitting.",
+    "machinery_by_group": {
+      "mnmE_PF10396": {
+        "target_LeuRS2_MetM2": {
+          "n_present": 0,
+          "n_total": 34,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Conexibacter_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 14,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "JAAYBF01_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 9,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Solirubrobacter_spareL2": {
+          "n_present": 0,
+          "n_total": 5,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "control": {
+          "n_present": 1,
+          "n_total": 260,
+          "pct": 0.38,
+          "mean_copy": 0.004
+        }
+      },
+      "mnmE_phm180": {
+        "target_LeuRS2_MetM2": {
+          "n_present": 0,
+          "n_total": 34,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Conexibacter_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 14,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "JAAYBF01_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 9,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Solirubrobacter_spareL2": {
+          "n_present": 0,
+          "n_total": 5,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "control": {
+          "n_present": 2,
+          "n_total": 260,
+          "pct": 0.77,
+          "mean_copy": 0.008
+        }
+      },
+      "mnmG_PF13932": {
+        "target_LeuRS2_MetM2": {
+          "n_present": 0,
+          "n_total": 34,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Conexibacter_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 14,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "JAAYBF01_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 9,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Solirubrobacter_spareL2": {
+          "n_present": 0,
+          "n_total": 5,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "control": {
+          "n_present": 1,
+          "n_total": 260,
+          "pct": 0.38,
+          "mean_copy": 0.004
+        }
+      },
+      "mnmG_phm150": {
+        "target_LeuRS2_MetM2": {
+          "n_present": 0,
+          "n_total": 34,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Conexibacter_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 14,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "JAAYBF01_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 9,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Solirubrobacter_spareL2": {
+          "n_present": 0,
+          "n_total": 5,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "control": {
+          "n_present": 3,
+          "n_total": 260,
+          "pct": 1.15,
+          "mean_copy": 0.012
+        }
+      },
+      "mnmA_PF03054": {
+        "target_LeuRS2_MetM2": {
+          "n_present": 33,
+          "n_total": 34,
+          "pct": 97.06,
+          "mean_copy": 0.971
+        },
+        "Conexibacter_giant_tRNA": {
+          "n_present": 14,
+          "n_total": 14,
+          "pct": 100.0,
+          "mean_copy": 1.071
+        },
+        "JAAYBF01_giant_tRNA": {
+          "n_present": 9,
+          "n_total": 9,
+          "pct": 100.0,
+          "mean_copy": 1.0
+        },
+        "Solirubrobacter_spareL2": {
+          "n_present": 5,
+          "n_total": 5,
+          "pct": 100.0,
+          "mean_copy": 1.0
+        },
+        "control": {
+          "n_present": 240,
+          "n_total": 260,
+          "pct": 92.31,
+          "mean_copy": 0.946
+        }
+      },
+      "mnmA_phm150": {
+        "target_LeuRS2_MetM2": {
+          "n_present": 33,
+          "n_total": 34,
+          "pct": 97.06,
+          "mean_copy": 0.971
+        },
+        "Conexibacter_giant_tRNA": {
+          "n_present": 14,
+          "n_total": 14,
+          "pct": 100.0,
+          "mean_copy": 1.0
+        },
+        "JAAYBF01_giant_tRNA": {
+          "n_present": 9,
+          "n_total": 9,
+          "pct": 100.0,
+          "mean_copy": 1.0
+        },
+        "Solirubrobacter_spareL2": {
+          "n_present": 4,
+          "n_total": 5,
+          "pct": 80.0,
+          "mean_copy": 0.8
+        },
+        "control": {
+          "n_present": 229,
+          "n_total": 260,
+          "pct": 88.08,
+          "mean_copy": 0.888
+        }
+      },
+      "tusA_PF01206": {
+        "target_LeuRS2_MetM2": {
+          "n_present": 0,
+          "n_total": 34,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Conexibacter_giant_tRNA": {
+          "n_present": 1,
+          "n_total": 14,
+          "pct": 7.14,
+          "mean_copy": 0.071
+        },
+        "JAAYBF01_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 9,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Solirubrobacter_spareL2": {
+          "n_present": 5,
+          "n_total": 5,
+          "pct": 100.0,
+          "mean_copy": 2.2
+        },
+        "control": {
+          "n_present": 60,
+          "n_total": 260,
+          "pct": 23.08,
+          "mean_copy": 0.35
+        }
+      },
+      "tusA_phm40": {
+        "target_LeuRS2_MetM2": {
+          "n_present": 0,
+          "n_total": 34,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Conexibacter_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 14,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "JAAYBF01_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 9,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Solirubrobacter_spareL2": {
+          "n_present": 1,
+          "n_total": 5,
+          "pct": 20.0,
+          "mean_copy": 0.2
+        },
+        "control": {
+          "n_present": 4,
+          "n_total": 260,
+          "pct": 1.54,
+          "mean_copy": 0.015
+        }
+      },
+      "tusB_PF04077": {
+        "target_LeuRS2_MetM2": {
+          "n_present": 0,
+          "n_total": 34,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Conexibacter_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 14,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "JAAYBF01_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 9,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Solirubrobacter_spareL2": {
+          "n_present": 0,
+          "n_total": 5,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "control": {
+          "n_present": 0,
+          "n_total": 260,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        }
+      },
+      "tusE_PF04358": {
+        "target_LeuRS2_MetM2": {
+          "n_present": 1,
+          "n_total": 34,
+          "pct": 2.94,
+          "mean_copy": 0.029
+        },
+        "Conexibacter_giant_tRNA": {
+          "n_present": 1,
+          "n_total": 14,
+          "pct": 7.14,
+          "mean_copy": 0.071
+        },
+        "JAAYBF01_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 9,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Solirubrobacter_spareL2": {
+          "n_present": 2,
+          "n_total": 5,
+          "pct": 40.0,
+          "mean_copy": 0.4
+        },
+        "control": {
+          "n_present": 12,
+          "n_total": 260,
+          "pct": 4.62,
+          "mean_copy": 0.046
+        }
+      },
+      "tilS_phm100": {
+        "target_LeuRS2_MetM2": {
+          "n_present": 11,
+          "n_total": 34,
+          "pct": 32.35,
+          "mean_copy": 0.324
+        },
+        "Conexibacter_giant_tRNA": {
+          "n_present": 8,
+          "n_total": 14,
+          "pct": 57.14,
+          "mean_copy": 0.571
+        },
+        "JAAYBF01_giant_tRNA": {
+          "n_present": 6,
+          "n_total": 9,
+          "pct": 66.67,
+          "mean_copy": 0.667
+        },
+        "Solirubrobacter_spareL2": {
+          "n_present": 1,
+          "n_total": 5,
+          "pct": 20.0,
+          "mean_copy": 0.2
+        },
+        "control": {
+          "n_present": 139,
+          "n_total": 260,
+          "pct": 53.46,
+          "mean_copy": 0.538
+        }
+      },
+      "trmL_phm60": {
+        "target_LeuRS2_MetM2": {
+          "n_present": 0,
+          "n_total": 34,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Conexibacter_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 14,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "JAAYBF01_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 9,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Solirubrobacter_spareL2": {
+          "n_present": 0,
+          "n_total": 5,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "control": {
+          "n_present": 5,
+          "n_total": 260,
+          "pct": 1.92,
+          "mean_copy": 0.019
+        }
+      },
+      "trmL_PF00588": {
+        "target_LeuRS2_MetM2": {
+          "n_present": 34,
+          "n_total": 34,
+          "pct": 100.0,
+          "mean_copy": 2.971
+        },
+        "Conexibacter_giant_tRNA": {
+          "n_present": 14,
+          "n_total": 14,
+          "pct": 100.0,
+          "mean_copy": 2.857
+        },
+        "JAAYBF01_giant_tRNA": {
+          "n_present": 9,
+          "n_total": 9,
+          "pct": 100.0,
+          "mean_copy": 3.0
+        },
+        "Solirubrobacter_spareL2": {
+          "n_present": 5,
+          "n_total": 5,
+          "pct": 100.0,
+          "mean_copy": 2.6
+        },
+        "control": {
+          "n_present": 259,
+          "n_total": 260,
+          "pct": 99.62,
+          "mean_copy": 2.169
+        }
+      },
+      "gltX_PF00749": {
+        "target_LeuRS2_MetM2": {
+          "n_present": 34,
+          "n_total": 34,
+          "pct": 100.0,
+          "mean_copy": 1.0
+        },
+        "Conexibacter_giant_tRNA": {
+          "n_present": 14,
+          "n_total": 14,
+          "pct": 100.0,
+          "mean_copy": 2.0
+        },
+        "JAAYBF01_giant_tRNA": {
+          "n_present": 9,
+          "n_total": 9,
+          "pct": 100.0,
+          "mean_copy": 1.889
+        },
+        "Solirubrobacter_spareL2": {
+          "n_present": 5,
+          "n_total": 5,
+          "pct": 100.0,
+          "mean_copy": 1.8
+        },
+        "control": {
+          "n_present": 250,
+          "n_total": 260,
+          "pct": 96.15,
+          "mean_copy": 1.431
+        }
+      },
+      "gltX_PF19269": {
+        "target_LeuRS2_MetM2": {
+          "n_present": 34,
+          "n_total": 34,
+          "pct": 100.0,
+          "mean_copy": 1.0
+        },
+        "Conexibacter_giant_tRNA": {
+          "n_present": 14,
+          "n_total": 14,
+          "pct": 100.0,
+          "mean_copy": 1.0
+        },
+        "JAAYBF01_giant_tRNA": {
+          "n_present": 9,
+          "n_total": 9,
+          "pct": 100.0,
+          "mean_copy": 1.0
+        },
+        "Solirubrobacter_spareL2": {
+          "n_present": 5,
+          "n_total": 5,
+          "pct": 100.0,
+          "mean_copy": 1.0
+        },
+        "control": {
+          "n_present": 247,
+          "n_total": 260,
+          "pct": 95.0,
+          "mean_copy": 0.969
+        }
+      },
+      "thiS_metO_phm30": {
+        "target_LeuRS2_MetM2": {
+          "n_present": 0,
+          "n_total": 34,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Conexibacter_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 14,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "JAAYBF01_giant_tRNA": {
+          "n_present": 0,
+          "n_total": 9,
+          "pct": 0.0,
+          "mean_copy": 0.0
+        },
+        "Solirubrobacter_spareL2": {
+          "n_present": 2,
+          "n_total": 5,
+          "pct": 40.0,
+          "mean_copy": 0.4
+        },
+        "control": {
+          "n_present": 39,
+          "n_total": 260,
+          "pct": 15.0,
+          "mean_copy": 0.15
+        }
+      }
+    },
+    "mnma_motif_integrity": {
+      "control": {
+        "n": 244,
+        "has_ploop": 228,
+        "median_len": 478
+      },
+      "target_LeuRS2_MetM2": {
+        "n": 33,
+        "has_ploop": 33,
+        "median_len": 483
+      },
+      "Conexibacter_giant_tRNA": {
+        "n": 15,
+        "has_ploop": 15,
+        "median_len": 508
+      },
+      "JAAYBF01_giant_tRNA": {
+        "n": 9,
+        "has_ploop": 9,
+        "median_len": 495
+      },
+      "Solirubrobacter_spareL2": {
+        "n": 5,
+        "has_ploop": 5,
+        "median_len": 470
+      }
+    },
+    "gluq_paralog_depletion_in_targets": {
+      "target_gluq_present": 2,
+      "target_total": 34,
+      "anomaly_gluq_present": 21,
+      "control_gluq_present": 110,
+      "control_total": 233
+    }
+  },
+  "leurs2_pocket_motifs": [
+    {
+      "id": "LeuRS2_target|g__Palsa-744|GCA_034664965.1|GCA_034664965.1__JAXDGQ010000215.1_4",
+      "length": 762,
+      "cp1_aligned_aa": 161,
+      "residues": {
+        "L38": "K",
+        "M40": "S",
+        "L41": "A",
+        "Y43": "F",
+        "H49": "H",
+        "M50": "M",
+        "G51": "G",
+        "H52": "H",
+        "D80": "D",
+        "F493": "H",
+        "Y500": "W",
+        "H537": "F",
+        "K619": "K",
+        "M620": "M",
+        "S621": "S",
+        "K622": "K",
+        "S623": "H"
+      }
+    },
+    {
+      "id": "LeuRS2_target|g__VAYN01|GCA_005885405.1|GCA_005885405.1__VAYN01000010.1_81",
+      "length": 747,
+      "cp1_aligned_aa": 158,
+      "residues": {
+        "L38": "K",
+        "M40": "S",
+        "L41": "S",
+        "Y43": "F",
+        "H49": "H",
+        "M50": "M",
+        "G51": "G",
+        "H52": "H",
+        "D80": "D",
+        "F493": "H",
+        "Y500": "W",
+        "H537": "F",
+        "K619": "K",
+        "M620": "M",
+        "S621": "S",
+        "K622": "K",
+        "S623": "H"
+      }
+    },
+    {
+      "id": "LeuRS2_target|g__VRUE01|GCA_019456285.1|GCA_019456285.1__VRUE01000052.1_6",
+      "length": 740,
+      "cp1_aligned_aa": 153,
+      "residues": {
+        "L38": "K",
+        "M40": "S",
+        "L41": "S",
+        "Y43": "F",
+        "H49": "H",
+        "M50": "M",
+        "G51": "G",
+        "H52": "H",
+        "D80": "D",
+        "F493": "H",
+        "Y500": "W",
+        "H537": "F",
+        "K619": "K",
+        "M620": "M",
+        "S621": "S",
+        "K622": "K",
+        "S623": "H"
+      }
+    },
+    {
+      "id": "LeuRS2_target|g__DATMRN01|GCA_035566275.1|GCA_035566275.1__DATMRN010000159.1_1",
+      "length": 722,
+      "cp1_aligned_aa": 152,
+      "residues": {
+        "L38": "K",
+        "M40": "S",
+        "L41": "S",
+        "Y43": "F",
+        "H49": "H",
+        "M50": "M",
+        "G51": "G",
+        "H52": "H",
+        "D80": "D",
+        "F493": "H",
+        "Y500": "W",
+        "H537": "F",
+        "K619": "K",
+        "M620": "M",
+        "S621": "S",
+        "K622": "K",
+        "S623": "H"
+      }
+    },
+    {
+      "id": "LeuRS2_target|g__CAVUPF01|GCA_963743285.1|GCA_963743285.1__CAVUPF010000007.1_11",
+      "length": 739,
+      "cp1_aligned_aa": 152,
+      "residues": {
+        "L38": "K",
+        "M40": "S",
+        "L41": "S",
+        "Y43": "F",
+        "H49": "H",
+        "M50": "M",
+        "G51": "G",
+        "H52": "H",
+        "D80": "D",
+        "F493": "H",
+        "Y500": "W",
+        "H537": "F",
+        "K619": "K",
+        "M620": "M",
+        "S621": "S",
+        "K622": "K",
+        "S623": "H"
+      }
+    },
+    {
+      "id": "LeuRS2_target|g__CAVUWL01|GCA_963787415.1|GCA_963787415.1__CAWBCO010000002.1_387",
+      "length": 745,
+      "cp1_aligned_aa": 149,
+      "residues": {
+        "L38": "K",
+        "M40": "S",
+        "L41": "S",
+        "Y43": "F",
+        "H49": "H",
+        "M50": "M",
+        "G51": "G",
+        "H52": "H",
+        "D80": "D",
+        "F493": "H",
+        "Y500": "W",
+        "H537": "F",
+        "K619": "K",
+        "M620": "M",
+        "S621": "S",
+        "K622": "K",
+        "S623": "H"
+      }
+    },
+    {
+      "id": "LeuRS2_target|g__CAVVNN01|GCA_963838035.1|GCA_963838035.1__CAWIPM010000006.1_327",
+      "length": 750,
+      "cp1_aligned_aa": 154,
+      "residues": {
+        "L38": "K",
+        "M40": "S",
+        "L41": "S",
+        "Y43": "F",
+        "H49": "H",
+        "M50": "M",
+        "G51": "G",
+        "H52": "H",
+        "D80": "D",
+        "F493": "H",
+        "Y500": "W",
+        "H537": "F",
+        "K619": "K",
+        "M620": "M",
+        "S621": "S",
+        "K622": "K",
+        "S623": "H"
+      }
+    },
+    {
+      "id": "LeuRS2_target|g__DATCBF01|GCA_964401995.1|GCA_964401995.1__CAYOAP010000006.1_139",
+      "length": 740,
+      "cp1_aligned_aa": 153,
+      "residues": {
+        "L38": "K",
+        "M40": "S",
+        "L41": "S",
+        "Y43": "F",
+        "H49": "H",
+        "M50": "M",
+        "G51": "G",
+        "H52": "H",
+        "D80": "D",
+        "F493": "H",
+        "Y500": "W",
+        "H537": "F",
+        "K619": "K",
+        "M620": "M",
+        "S621": "S",
+        "K622": "K",
+        "S623": "H"
+      }
+    },
+    {
+      "id": "LeuRS2_target|g__DATLSM01|GCA_035534175.1|GCA_035534175.1__DATLSM010000028.1_2",
+      "length": 728,
+      "cp1_aligned_aa": 151,
+      "residues": {
+        "L38": "K",
+        "M40": "S",
+        "L41": "S",
+        "Y43": "F",
+        "H49": "H",
+        "M50": "M",
+        "G51": "G",
+        "H52": "H",
+        "D80": "D",
+        "F493": "H",
+        "Y500": "W",
+        "H537": "F",
+        "K619": "K",
+        "M620": "M",
+        "S621": "S",
+        "K622": "K",
+        "S623": "H"
+      }
+    },
+    {
+      "id": "LeuRS2_spare_noMetM2|g__Conexibacter|GCA_963746145.1|GCA_963746145.1__CAVVAC010000003.1_947",
+      "length": 725,
+      "cp1_aligned_aa": 152,
+      "residues": {
+        "L38": "F",
+        "M40": "A",
+        "L41": "C",
+        "Y43": "F",
+        "H49": "H",
+        "M50": "M",
+        "G51": "G",
+        "H52": "H",
+        "D80": "D",
+        "F493": "H",
+        "Y500": "W",
+        "H537": "S",
+        "K619": "K",
+        "M620": "M",
+        "S621": "S",
+        "K622": "K",
+        "S623": "H"
+      }
+    },
+    {
+      "id": "LeuRS2_spare_noMetM2|g__JAAYBF01|GCA_963716445.1|GCA_963716445.1__OY970313.1_228",
+      "length": 752,
+      "cp1_aligned_aa": 170,
+      "residues": {
+        "L38": "K",
+        "M40": "V",
+        "L41": "C",
+        "Y43": "F",
+        "H49": "H",
+        "M50": "V",
+        "G51": "G",
+        "H52": "H",
+        "D80": "D",
+        "F493": "H",
+        "Y500": "W",
+        "H537": "-",
+        "K619": "K",
+        "M620": "M",
+        "S621": "S",
+        "K622": "K",
+        "S623": "H"
+      }
+    },
+    {
+      "id": "LeuRS2_spare_noMetM2|g__Solirubrobacter|GCA_963792915.1|GCA_963792915.1__CAWBYD010000007.1_570",
+      "length": 719,
+      "cp1_aligned_aa": 158,
+      "residues": {
+        "L38": "L",
+        "M40": "S",
+        "L41": "H",
+        "Y43": "F",
+        "H49": "H",
+        "M50": "M",
+        "G51": "G",
+        "H52": "H",
+        "D80": "D",
+        "F493": "H",
+        "Y500": "Q",
+        "H537": "F",
+        "K619": "K",
+        "M620": "M",
+        "S621": "S",
+        "K622": "K",
+        "S623": "H"
+      }
+    },
+    {
+      "id": "LeuRS_canonical|g__Palsa-744|GCA_963715925.1|GCA_963715925.1__OY970282.1_212",
+      "length": 882,
+      "cp1_aligned_aa": 206,
+      "residues": {
+        "L38": "L",
+        "M40": "M",
+        "L41": "L",
+        "Y43": "Y",
+        "H49": "H",
+        "M50": "I",
+        "G51": "G",
+        "H52": "H",
+        "D80": "D",
+        "F493": "F",
+        "Y500": "F",
+        "H537": "H",
+        "K619": "K",
+        "M620": "M",
+        "S621": "S",
+        "K622": "K",
+        "S623": "S"
+      }
+    },
+    {
+      "id": "LeuRS_canonical|g__Conexibacter|GCA_035572475.1|GCA_035572475.1__DATNAP010000002.1_5",
+      "length": 813,
+      "cp1_aligned_aa": 191,
+      "residues": {
+        "L38": "L",
+        "M40": "M",
+        "L41": "L",
+        "Y43": "Y",
+        "H49": "H",
+        "M50": "M",
+        "G51": "G",
+        "H52": "H",
+        "D80": "D",
+        "F493": "F",
+        "Y500": "F",
+        "H537": "H",
+        "K619": "K",
+        "M620": "M",
+        "S621": "S",
+        "K622": "K",
+        "S623": "S"
+      }
+    }
+  ],
+  "soil_smrna_cca_verification": {
+    "project": "PRJNA1107220 (ligated soil small RNA)",
+    "n_runs_verified": 3,
+    "pooled_long96_3p_total": 83,
+    "pooled_long96_3p_mature_cc_cca": 42,
+    "pooled_long96_3p_mature_pct": 50.6,
+    "runs": [
+      {
+        "srr": "SRR28876308",
+        "sample": "PRJNA1107220 Bulk soil Control NH4NO3",
+        "n_reads": 8507879,
+        "elapsed_s": 18.8,
+        "long96_5p_reads": 396,
+        "long96_ac_reads": 35,
+        "long96_3p_total": 27,
+        "long96_3p_mature_cc_cca": 16,
+        "long96_3p_mature_cc_cca_pct": 59.26,
+        "long96_3p_mature_c_cc_cca": 16,
+        "long96_3p_breakdown": {
+          "ADAPT:CC": 11,
+          "ADAPT:CCA": 5,
+          "ADAPT:TRIM_A73": 4,
+          "ADAPT:NONE": 3,
+          "ADAPT:CT": 1,
+          "OTHER:GATGGGAA": 1,
+          "ADAPT:CA": 1,
+          "ADAPT:A": 1
+        },
+        "giant200_3p_total": 2,
+        "giant200_3p_mature_cc_cca": 0,
+        "giant200_3p_breakdown": {
+          "ADAPT:NONE": 2
+        },
+        "canon_glu_3p_total": 0,
+        "canon_glu_3p_breakdown": {},
+        "long96_examples": [
+          {
+            "class": "ADAPT:CCA",
+            "motif": "GTCGCGGGTTCGACTCCCGTCGGGCGCA",
+            "tail": "CCAAGATCGGAAGAGCACACGT",
+            "read": "GTCGCGGGTTCGACTCCCGTCGGGCGCACCAAGATCGGAAGAGCACACGT"
+          },
+          {
+            "class": "ADAPT:NONE",
+            "motif": "GTCGTGGGTTCGAATCCCGCCGGGCGCA",
+            "tail": "AGATCGGAAGAGCACACG",
+            "read": "AGGGGTCGTGGGTTCGAATCCCGCCGGGCGCAAGATCGGAAGAGCACACG"
+          },
+          {
+            "class": "ADAPT:CCA",
+            "motif": "GTCGCGGGTTCGACTCCCGTCGGGCGCA",
+            "tail": "CCAAGATCGG",
+            "read": "TTCAAGCCGAAGGTCGCGGGTTCGACTCCCGTCGGGCGCACCAAGATCGG"
+          },
+          {
+            "class": "ADAPT:CC",
+            "motif": "GTCGCGGGTTCGACTCCCGTCGGGCGCA",
+            "tail": "CCAGATCGGAAGAGCA",
+            "read": "CCGAAGGTCGCGGGTTCGACTCCCGTCGGGCGCACCAGATCGGAAGAGCA"
+          },
+          {
+            "class": "ADAPT:TRIM_A73",
+            "motif": "GTCGCGGGTTCGACTCCCGTCGGGCGCA",
+            "tail": "GATCGGAAGA",
+            "read": "TTCAAGCCGAAGGTCGCGGGTTCGACTCCCGTCGGGCGCAGATCGGAAGA"
+          },
+          {
+            "class": "ADAPT:CC",
+            "motif": "GTCGCGAGTTCGATTCTCGTCGGGCGCA",
+            "tail": "CCAGATCGGAAAAGCA",
+            "read": "CCGAAGGTCGCGAGTTCGATTCTCGTCGGGCGCACCAGATCGGAAAAGCA"
+          },
+          {
+            "class": "ADAPT:CT",
+            "motif": "GTCGCGAGTTCGATTCTCGTCGGGCGCA",
+            "tail": "CTAGATCGGAAGAG",
+            "read": "AGCCGAAGGTCGCGAGTTCGATTCTCGTCGGGCGCACTAGATCGGAAGAG"
+          },
+          {
+            "class": "ADAPT:NONE",
+            "motif": "GTCGCGAGTTCGATTCTCGTCGGGCGCA",
+            "tail": "AGATCGGAAGAGC",
+            "read": "AAGCCGAAGGTCGCGAGTTCGATTCTCGTCGGGCGCAAGATCGGAAGAGC"
+          }
+        ],
+        "giant200_examples": [
+          {
+            "class": "ADAPT:NONE",
+            "motif": "GATACGGGTTCGAGTCCCGTCGGGCGTA",
+            "tail": "AGATCGGAAGAGCACACG",
+            "read": "CAGAGATACGGGTTCGAGTCCCGTCGGGCGTAAGATCGGAAGAGCACACG"
+          },
+          {
+            "class": "ADAPT:NONE",
+            "motif": "GATACGGGTTCGAGTCCCGTCGGGCGTA",
+            "tail": "AGATCGGAAGAGCACACGTCT",
+            "read": "AGATACGGGTTCGAGTCCCGTCGGGCGTAAGATCGGAAGAGCACACGTCT"
+          }
+        ]
+      },
+      {
+        "srr": "SRR28876338",
+        "sample": "PRJNA1107220 Bulk soil Control Amino Acids",
+        "n_reads": 12692905,
+        "elapsed_s": 27.2,
+        "long96_5p_reads": 372,
+        "long96_ac_reads": 101,
+        "long96_3p_total": 31,
+        "long96_3p_mature_cc_cca": 15,
+        "long96_3p_mature_cc_cca_pct": 48.39,
+        "long96_3p_mature_c_cc_cca": 17,
+        "long96_3p_breakdown": {
+          "ADAPT:CC": 11,
+          "ADAPT:TRIM_A73": 6,
+          "ADAPT:CT": 5,
+          "ADAPT:CCA": 4,
+          "ADAPT:C": 2,
+          "ADAPT:NONE": 2,
+          "ADAPT:CA": 1
+        },
+        "giant200_3p_total": 1,
+        "giant200_3p_mature_cc_cca": 1,
+        "giant200_3p_breakdown": {
+          "ADAPT:CC": 1
+        },
+        "canon_glu_3p_total": 1,
+        "canon_glu_3p_breakdown": {
+          "OTHER:TCTTGAAT": 1
+        },
+        "long96_examples": [
+          {
+            "class": "ADAPT:TRIM_A73",
+            "motif": "GTCGCGAGTTCGATTCTCGTCGGGCGCA",
+            "tail": "GATCGGAAGAGCACAC",
+            "read": "CCGAAGGTCGCGAGTTCGATTCTCGTCGGGCGCAGATCGGAAGAGCACAC"
+          },
+          {
+            "class": "ADAPT:TRIM_A73",
+            "motif": "GTCGTGGGTTCGAGTCCCGCCGGGCGCA",
+            "tail": "GATCGGAAGAGCACAC",
+            "read": "CTGAAGGTCGTGGGTTCGAGTCCCGCCGGGCGCAGATCGGAAGAGCACAC"
+          },
+          {
+            "class": "ADAPT:CC",
+            "motif": "GTCGCGGGTTCGACTCCCGTCGGGCGCA",
+            "tail": "CCAGATCGGAAGAGCA",
+            "read": "CCGAAGGTCGCGGGTTCGACTCCCGTCGGGCGCACCAGATCGGAAGAGCA"
+          },
+          {
+            "class": "ADAPT:CC",
+            "motif": "GTCGCCGGTTCGAATCCGGTCGGGCGCA",
+            "tail": "CCAGATCGGAAG",
+            "read": "CAAGCCGAAGGTCGCCGGTTCGAATCCGGTCGGGCGCACCAGATCGGAAG"
+          },
+          {
+            "class": "ADAPT:C",
+            "motif": "GTCGCGGGTTCGGCTCCCGTCGGGCGCA",
+            "tail": "CAGATCGGAAGAGCACA",
+            "read": "CGAAGGTCGCGGGTTCGGCTCCCGTCGGGCGCACAGATCGGAAGAGCACA"
+          },
+          {
+            "class": "ADAPT:CCA",
+            "motif": "GTCGCGGGTTCGACTCCCGTCGGGCGCA",
+            "tail": "CCAAGATCGGAAGA",
+            "read": "AGCCGAAGGTCGCGGGTTCGACTCCCGTCGGGCGCACCAAGATCGGAAGA"
+          },
+          {
+            "class": "ADAPT:CCA",
+            "motif": "GTCGCGGGTTCGACTCCCGTCGGGCGCA",
+            "tail": "CCAAGATCG",
+            "read": "TTTCAAGCCGAAGGTCGCGGGTTCGACTCCCGTCGGGCGCACCAAGATCG"
+          },
+          {
+            "class": "ADAPT:CC",
+            "motif": "GTCGCGAGTTCGATTCTCGTCGGGCGCA",
+            "tail": "CCAGATCGGA",
+            "read": "TTCAAGCCGAAGGTCGCGAGTTCGATTCTCGTCGGGCGCACCAGATCGGA"
+          }
+        ],
+        "giant200_examples": [
+          {
+            "class": "ADAPT:CC",
+            "motif": "GATACGGGTTCGAGTCCCGTCGGGCGTA",
+            "tail": "CCAGATCGGAAGAGCAC",
+            "read": "CCGGAGATACGGGTTCGAGTCCCGTCGGGCGTACCAGATCGGAAGAGCAC"
+          }
+        ]
+      },
+      {
+        "srr": "SRR28876379",
+        "sample": "PRJNA1107220 Bulk soil Brachypodium Amino Acids",
+        "n_reads": 12708517,
+        "elapsed_s": 27.1,
+        "long96_5p_reads": 344,
+        "long96_ac_reads": 65,
+        "long96_3p_total": 25,
+        "long96_3p_mature_cc_cca": 11,
+        "long96_3p_mature_cc_cca_pct": 44.0,
+        "long96_3p_mature_c_cc_cca": 13,
+        "long96_3p_breakdown": {
+          "ADAPT:CC": 8,
+          "ADAPT:CT": 4,
+          "ADAPT:TRIM_A73": 3,
+          "ADAPT:NONE": 3,
+          "ADAPT:CCA": 3,
+          "ADAPT:C": 2,
+          "ADAPT:TTA": 1,
+          "ADAPT:CA": 1
+        },
+        "giant200_3p_total": 0,
+        "giant200_3p_mature_cc_cca": 0,
+        "giant200_3p_breakdown": {},
+        "canon_glu_3p_total": 1,
+        "canon_glu_3p_breakdown": {
+          "ADAPT:CA": 1
+        },
+        "long96_examples": [
+          {
+            "class": "ADAPT:CC",
+            "motif": "GTCGCGAGTTCGATTCTCGTCGGGCGCA",
+            "tail": "CCAGATCGGAAGA",
+            "read": "AAGCCGAAGGTCGCGAGTTCGATTCTCGTCGGGCGCACCAGATCGGAAGA"
+          },
+          {
+            "class": "ADAPT:TRIM_A73",
+            "motif": "GTCGCGAGTTCGATTCTCGTCGGGCGCA",
+            "tail": "GATCGGAAGAGCACACG",
+            "read": "CGAAGGTCGCGAGTTCGATTCTCGTCGGGCGCAGATCGGAAGAGCACACG"
+          },
+          {
+            "class": "ADAPT:NONE",
+            "motif": "GTCGTGGGTTCGAGTCCCGCCGGGCGCA",
+            "tail": "AGATCGGAAGAGCACACG",
+            "read": "GAAGGTCGTGGGTTCGAGTCCCGCCGGGCGCAAGATCGGAAGAGCACACG"
+          },
+          {
+            "class": "ADAPT:CC",
+            "motif": "GTCGCGAGTTCGATTCTCGTCGGGCGCA",
+            "tail": "CCAGATCGGAAGAGC",
+            "read": "GCCGAAGGTCGCGAGTTCGATTCTCGTCGGGCGCACCAGATCGGAAGAGC"
+          },
+          {
+            "class": "ADAPT:CC",
+            "motif": "GTCGCGAGTTCGATTCTCGTCGGGCGCA",
+            "tail": "CCAGATCGGAAGAGC",
+            "read": "GCCGAAGGTCGCGAGTTCGATTCTCGTCGGGCGCACCAGATCGGAAGAGC"
+          },
+          {
+            "class": "ADAPT:TRIM_A73",
+            "motif": "GTCGCGAGTTCGATTCTCGTCGGGCGCA",
+            "tail": "GATCGGAAGA",
+            "read": "TTCAAGCCGAAGGTCGCGAGTTCGATTCTCGTCGGGCGCAGATCGGAAGA"
+          },
+          {
+            "class": "ADAPT:TRIM_A73",
+            "motif": "GTCGCGAGTTCGATTCTCGTCGGGCGCA",
+            "tail": "GATCGGAAG",
+            "read": "TTTCAAGCCGAAGGTCGCGAGTTCGATTCTCGTCGGGCGCAGATCGGAAG"
+          },
+          {
+            "class": "ADAPT:C",
+            "motif": "GTCGCGAGTTCGATTCTCGTCGGGCGCA",
+            "tail": "CAGATCGGAAGAGCACACGTC",
+            "read": "GGTCGCGAGTTCGATTCTCGTCGGGCGCACAGATCGGAAGAGCACACGTC"
+          }
+        ],
+        "giant200_examples": []
+      }
+    ]
+  }
+}

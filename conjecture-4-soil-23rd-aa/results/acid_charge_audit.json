@@ -1,0 +1,1927 @@
+{
+  "pillar": "Pillar 2: Acid-Proof Permanent Negative Charge & Exported-Protein GAA Selection (Follow-up #1 Deep Dive)",
+  "verdict": "STRONGLY SUPPORTED \u2014 Convergent, site-conserved, GC3-independent, de novo recruitment of GAA onto exported cell-surface proteins across all 9 LeuRS2+MetM2+long96-tRNA target genera in 2 independent families, accompanied by an extracellular Asp->Glu(GAA) compositional inversion, massive acid-pH charge-inversion rescue, and ~4-fold ecological enrichment in acidic heath/forest/bog soils.",
+  "task1_subcellular_and_controls_76_panel": {
+    "targets_core_26": {
+      "n_genomes": 26,
+      "mean_gc_pct": 68.81,
+      "subcategories": {
+        "Sec_secreted": {
+          "mean_gaa_pct": 52.5,
+          "sd_gaa_pct": 8.63,
+          "mean_gc3_noglu_pct": 86.45
+        },
+        "Tat_secreted": {
+          "mean_gaa_pct": 42.83,
+          "sd_gaa_pct": 7.68,
+          "mean_gc3_noglu_pct": 87.75
+        },
+        "Lipoprotein_soluble": {
+          "mean_gaa_pct": 63.12,
+          "sd_gaa_pct": 9.44,
+          "mean_gc3_noglu_pct": 88.49
+        },
+        "ALL_EXPORTED_MATURE": {
+          "mean_gaa_pct": 52.21,
+          "sd_gaa_pct": 7.59,
+          "mean_gc3_noglu_pct": 86.98
+        },
+        "Cytosolic": {
+          "mean_gaa_pct": 13.9,
+          "sd_gaa_pct": 1.55,
+          "mean_gc3_noglu_pct": 88.31
+        }
+      },
+      "nine_twofold_pairs": {
+        "GAA/GAG": {
+          "aa": "Glu",
+          "exported_pct": 52.21,
+          "cytosolic_pct": 13.9,
+          "ratio": 3.755,
+          "diff_pp": 38.3,
+          "wilcoxon_p": 2.9802322387695312e-08
+        },
+        "AAA/AAG": {
+          "aa": "Lys",
+          "exported_pct": 28.46,
+          "cytosolic_pct": 17.01,
+          "ratio": 1.673,
+          "diff_pp": 11.44,
+          "wilcoxon_p": 2.980232238769531e-07
+        },
+        "CAA/CAG": {
+          "aa": "Gln",
+          "exported_pct": 10.45,
+          "cytosolic_pct": 10.37,
+          "ratio": 1.009,
+          "diff_pp": 0.09,
+          "wilcoxon_p": 0.8221841156482697
+        },
+        "GAT/GAC": {
+          "aa": "Asp",
+          "exported_pct": 18.25,
+          "cytosolic_pct": 16.81,
+          "ratio": 1.086,
+          "diff_pp": 1.44,
+          "wilcoxon_p": 0.05251908302307129
+        },
+        "TTT/TTC": {
+          "aa": "Phe",
+          "exported_pct": 9.95,
+          "cytosolic_pct": 9.33,
+          "ratio": 1.067,
+          "diff_pp": 0.62,
+          "wilcoxon_p": 0.2798910140991211
+        },
+        "TAT/TAC": {
+          "aa": "Tyr",
+          "exported_pct": 15.12,
+          "cytosolic_pct": 12.51,
+          "ratio": 1.209,
+          "diff_pp": 2.61,
+          "wilcoxon_p": 0.00041159987449645996
+        },
+        "CAT/CAC": {
+          "aa": "His",
+          "exported_pct": 15.42,
+          "cytosolic_pct": 13.83,
+          "ratio": 1.115,
+          "diff_pp": 1.59,
+          "wilcoxon_p": 0.005133181810379028
+        },
+        "AAT/AAC": {
+          "aa": "Asn",
+          "exported_pct": 11.51,
+          "cytosolic_pct": 9.71,
+          "ratio": 1.186,
+          "diff_pp": 1.8,
+          "wilcoxon_p": 0.00066414475440979
+        },
+        "TGT/TGC": {
+          "aa": "Cys",
+          "exported_pct": 14.78,
+          "cytosolic_pct": 11.64,
+          "ratio": 1.27,
+          "diff_pp": 3.15,
+          "wilcoxon_p": 1.5974044799804688e-05
+        }
+      },
+      "mature_vs_signal_peptide": {
+        "MAT": {
+          "gaa_pct": 52.21,
+          "aaa_pct": 28.46
+        },
+        "SP": {
+          "gaa_pct": 16.71,
+          "aaa_pct": 21.93
+        },
+        "wilcoxon_p_gaa": 2.9802322387695312e-08
+      }
+    },
+    "gc_matched_controls_23": {
+      "n_genomes": 23,
+      "mean_gc_pct": 69.24,
+      "subcategories": {
+        "Sec_secreted": {
+          "mean_gaa_pct": 10.68,
+          "sd_gaa_pct": 3.53,
+          "mean_gc3_noglu_pct": 88.15
+        },
+        "Tat_secreted": {
+          "mean_gaa_pct": 10.25,
+          "sd_gaa_pct": 3.39,
+          "mean_gc3_noglu_pct": 88.05
+        },
+        "Lipoprotein_soluble": {
+          "mean_gaa_pct": 10.77,
+          "sd_gaa_pct": 3.76,
+          "mean_gc3_noglu_pct": 88.32
+        },
+        "ALL_EXPORTED_MATURE": {
+          "mean_gaa_pct": 10.61,
+          "sd_gaa_pct": 3.45,
+          "mean_gc3_noglu_pct": 88.14
+        },
+        "Cytosolic": {
+          "mean_gaa_pct": 10.45,
+          "sd_gaa_pct": 2.79,
+          "mean_gc3_noglu_pct": 87.7
+        }
+      },
+      "nine_twofold_pairs": {
+        "GAA/GAG": {
+          "aa": "Glu",
+          "exported_pct": 10.61,
+          "cytosolic_pct": 10.45,
+          "ratio": 1.016,
+          "diff_pp": 0.16,
+          "wilcoxon_p": 0.6433901786804199
+        },
+        "AAA/AAG": {
+          "aa": "Lys",
+          "exported_pct": 4.88,
+          "cytosolic_pct": 5.59,
+          "ratio": 0.873,
+          "diff_pp": -0.71,
+          "wilcoxon_p": 0.0021359920501708984
+        },
+        "CAA/CAG": {
+          "aa": "Gln",
+          "exported_pct": 8.59,
+          "cytosolic_pct": 9.32,
+          "ratio": 0.922,
+          "diff_pp": -0.73,
+          "wilcoxon_p": 0.0034525394439697266
+        },
+        "GAT/GAC": {
+          "aa": "Asp",
+          "exported_pct": 19.21,
+          "cytosolic_pct": 19.85,
+          "ratio": 0.968,
+          "diff_pp": -0.64,
+          "wilcoxon_p": 0.005414485931396484
+        },
+        "TTT/TTC": {
+          "aa": "Phe",
+          "exported_pct": 7.79,
+          "cytosolic_pct": 9.13,
+          "ratio": 0.854,
+          "diff_pp": -1.34,
+          "wilcoxon_p": 1.1920928955078125e-06
+        },
+        "TAT/TAC": {
+          "aa": "Tyr",
+          "exported_pct": 13.95,
+          "cytosolic_pct": 14.73,
+          "ratio": 0.947,
+          "diff_pp": -0.79,
+          "wilcoxon_p": 0.01486515998840332
+        },
+        "CAT/CAC": {
+          "aa": "His",
+          "exported_pct": 17.67,
+          "cytosolic_pct": 18.12,
+          "ratio": 0.975,
+          "diff_pp": -0.45,
+          "wilcoxon_p": 0.021372318267822266
+        },
+        "AAT/AAC": {
+          "aa": "Asn",
+          "exported_pct": 9.99,
+          "cytosolic_pct": 10.02,
+          "ratio": 0.997,
+          "diff_pp": -0.03,
+          "wilcoxon_p": 0.7313888072967529
+        },
+        "TGT/TGC": {
+          "aa": "Cys",
+          "exported_pct": 12.25,
+          "cytosolic_pct": 12.08,
+          "ratio": 1.014,
+          "diff_pp": 0.17,
+          "wilcoxon_p": 0.39307284355163574
+        }
+      },
+      "mature_vs_signal_peptide": {
+        "MAT": {
+          "gaa_pct": 10.61,
+          "aaa_pct": 4.88
+        },
+        "SP": {
+          "gaa_pct": 16.51,
+          "aaa_pct": 15.69
+        },
+        "wilcoxon_p_gaa": 2.384185791015625e-07
+      }
+    },
+    "gc3_noglu_matched_bins_targets": [
+      {
+        "gc3_bin": "[0.75,0.80)",
+        "n_exported_genes": 669,
+        "n_cytosolic_genes": 4318,
+        "gaa_exp_pct": 64.23,
+        "gaa_cyto_pct": 21.05,
+        "gaa_ratio": 3.051,
+        "aaa_exp_pct": 41.11,
+        "aaa_cyto_pct": 23.26,
+        "aaa_ratio": 1.767,
+        "caa_exp_pct": 19.18,
+        "caa_cyto_pct": 21.04
+      },
+      {
+        "gc3_bin": "[0.80,0.84)",
+        "n_exported_genes": 908,
+        "n_cytosolic_genes": 5295,
+        "gaa_exp_pct": 58.31,
+        "gaa_cyto_pct": 17.65,
+        "gaa_ratio": 3.304,
+        "aaa_exp_pct": 31.37,
+        "aaa_cyto_pct": 18.99,
+        "aaa_ratio": 1.652,
+        "caa_exp_pct": 15.43,
+        "caa_cyto_pct": 17.3
+      },
+      {
+        "gc3_bin": "[0.84,0.87)",
+        "n_exported_genes": 981,
+        "n_cytosolic_genes": 4883,
+        "gaa_exp_pct": 56.12,
+        "gaa_cyto_pct": 15.2,
+        "gaa_ratio": 3.691,
+        "aaa_exp_pct": 29.35,
+        "aaa_cyto_pct": 18.56,
+        "aaa_ratio": 1.582,
+        "caa_exp_pct": 11.02,
+        "caa_cyto_pct": 13.15
+      },
+      {
+        "gc3_bin": "[0.87,0.90)",
+        "n_exported_genes": 1361,
+        "n_cytosolic_genes": 6305,
+        "gaa_exp_pct": 55.03,
+        "gaa_cyto_pct": 13.08,
+        "gaa_ratio": 4.208,
+        "aaa_exp_pct": 27.42,
+        "aaa_cyto_pct": 17.88,
+        "aaa_ratio": 1.534,
+        "caa_exp_pct": 8.75,
+        "caa_cyto_pct": 9.22
+      },
+      {
+        "gc3_bin": "[0.90,0.93)",
+        "n_exported_genes": 1644,
+        "n_cytosolic_genes": 8086,
+        "gaa_exp_pct": 48.18,
+        "gaa_cyto_pct": 11.53,
+        "gaa_ratio": 4.18,
+        "aaa_exp_pct": 23.33,
+        "aaa_cyto_pct": 15.3,
+        "aaa_ratio": 1.524,
+        "caa_exp_pct": 6.25,
+        "caa_cyto_pct": 6.73
+      },
+      {
+        "gc3_bin": "[0.93,0.98)",
+        "n_exported_genes": 2039,
+        "n_cytosolic_genes": 10846,
+        "gaa_exp_pct": 42.08,
+        "gaa_cyto_pct": 10.3,
+        "gaa_ratio": 4.084,
+        "aaa_exp_pct": 15.25,
+        "aaa_cyto_pct": 12.15,
+        "aaa_ratio": 1.255,
+        "caa_exp_pct": 3.72,
+        "caa_cyto_pct": 3.66
+      }
+    ],
+    "paired_dual_domain_tm_test": {
+      "targets_12_genomes": {
+        "n_dual_domain_tm_proteins": 2800,
+        "gaa_out_pct": 23.17,
+        "gaa_in_pct": 17.73,
+        "wilcoxon_p_gaa": 1.48e-17,
+        "aaa_out_pct": 13.39,
+        "aaa_in_pct": 15.0,
+        "wilcoxon_p_aaa": 0.0223,
+        "n_aaa_paired": 1238
+      },
+      "gc_controls_10_genomes": {
+        "n_dual_domain_tm_proteins": 2233,
+        "gaa_out_pct": 10.23,
+        "gaa_in_pct": 10.66,
+        "wilcoxon_p_gaa": 0.0771,
+        "aaa_out_pct": 5.61,
+        "aaa_in_pct": 6.4,
+        "wilcoxon_p_aaa": 0.134,
+        "n_aaa_paired": 895
+      }
+    }
+  },
+  "task1b_full_333_genome_4group_and_anomaly_sweep": {
+    "total_genomes_audited": 333,
+    "four_group_summary": {
+      "target_LeuRS2_MetM2": {
+        "n_genomes": 34,
+        "mean_gc_pct": 68.02,
+        "gaa_exported_pct": 44.73,
+        "gaa_cytosolic_pct": 12.98,
+        "gaa_exp_over_cyto": 3.446,
+        "gaa_lipoprotein_pct": 56.45,
+        "gaa_signal_peptide_pct": 14.98,
+        "aaa_exported_pct": 25.51,
+        "aaa_cytosolic_pct": 16.87,
+        "E_over_DE_exported": 0.5581,
+        "E_over_DE_cytosolic": 0.5849,
+        "delta_E_over_DE": -0.0267
+      },
+      "anomaly_giant_tRNA_no_MetM2": {
+        "n_genomes": 23,
+        "mean_gc_pct": 71.71,
+        "gaa_exported_pct": 9.66,
+        "gaa_cytosolic_pct": 4.97,
+        "gaa_exp_over_cyto": 1.942,
+        "gaa_lipoprotein_pct": 7.92,
+        "gaa_signal_peptide_pct": 8.08,
+        "aaa_exported_pct": 2.17,
+        "aaa_cytosolic_pct": 2.79,
+        "E_over_DE_exported": 0.425,
+        "E_over_DE_cytosolic": 0.5279,
+        "delta_E_over_DE": -0.1029
+      },
+      "spare_LeuRS2_only": {
+        "n_genomes": 13,
+        "mean_gc_pct": 71.55,
+        "gaa_exported_pct": 12.37,
+        "gaa_cytosolic_pct": 8.23,
+        "gaa_exp_over_cyto": 1.503,
+        "gaa_lipoprotein_pct": 14.73,
+        "gaa_signal_peptide_pct": 14.91,
+        "aaa_exported_pct": 4.98,
+        "aaa_cytosolic_pct": 5.82,
+        "E_over_DE_exported": 0.4129,
+        "E_over_DE_cytosolic": 0.5278,
+        "delta_E_over_DE": -0.1149
+      },
+      "control": {
+        "n_genomes": 263,
+        "mean_gc_pct": 70.42,
+        "gaa_exported_pct": 9.57,
+        "gaa_cytosolic_pct": 9.33,
+        "gaa_exp_over_cyto": 1.026,
+        "gaa_lipoprotein_pct": 9.65,
+        "gaa_signal_peptide_pct": 14.77,
+        "aaa_exported_pct": 4.41,
+        "aaa_cytosolic_pct": 4.88,
+        "E_over_DE_exported": 0.4377,
+        "E_over_DE_cytosolic": 0.5481,
+        "delta_E_over_DE": -0.1104
+      }
+    },
+    "within_genus_anomaly_tests": {
+      "g__Conexibacter": {
+        "anomaly_giant_tRNA_no_MetM2": {
+          "n": 14,
+          "mean_gc_pct": 72.04,
+          "gaa_exp_pct": 13.52,
+          "gaa_cyto_pct": 6.12,
+          "gaa_sec_pct": 16.0,
+          "gaa_lipo_pct": 11.67,
+          "gaa_sp_pct": 9.44,
+          "mean_ratio": 2.247,
+          "aaa_exp_pct": 2.35,
+          "aaa_cyto_pct": 2.98,
+          "E_over_DE_exp": 0.4128,
+          "E_over_DE_cyto": 0.5297
+        },
+        "spare_LeuRS2_only": {
+          "n": 6,
+          "mean_gc_pct": 72.59,
+          "gaa_exp_pct": 5.25,
+          "gaa_cyto_pct": 6.07,
+          "gaa_sec_pct": 5.56,
+          "gaa_lipo_pct": 4.55,
+          "gaa_sp_pct": 14.24,
+          "mean_ratio": 0.859,
+          "aaa_exp_pct": 1.45,
+          "aaa_cyto_pct": 2.32,
+          "E_over_DE_exp": 0.4038,
+          "E_over_DE_cyto": 0.5218
+        },
+        "mwu_gaa_ratio_p": 5.159958720330237e-05,
+        "mwu_E_over_DE_exp_p": 0.23911248710010322
+      },
+      "g__JAAYBF01": {
+        "anomaly_giant_tRNA_no_MetM2": {
+          "n": 9,
+          "mean_gc_pct": 71.2,
+          "gaa_exp_pct": 3.65,
+          "gaa_cyto_pct": 3.2,
+          "gaa_sec_pct": 4.29,
+          "gaa_lipo_pct": 2.1,
+          "gaa_sp_pct": 5.97,
+          "mean_ratio": 1.103,
+          "aaa_exp_pct": 1.89,
+          "aaa_cyto_pct": 2.49,
+          "E_over_DE_exp": 0.4439,
+          "E_over_DE_cyto": 0.525
+        },
+        "control": {
+          "n": 16,
+          "mean_gc_pct": 70.5,
+          "gaa_exp_pct": 7.57,
+          "gaa_cyto_pct": 7.68,
+          "gaa_sec_pct": 7.65,
+          "gaa_lipo_pct": 7.35,
+          "gaa_sp_pct": 13.19,
+          "mean_ratio": 0.988,
+          "aaa_exp_pct": 3.07,
+          "aaa_cyto_pct": 3.45,
+          "E_over_DE_exp": 0.4647,
+          "E_over_DE_cyto": 0.5508
+        },
+        "mwu_gaa_ratio_p": 1.0,
+        "mwu_E_over_DE_exp_p": 0.07453157105461942
+      },
+      "g__Solirubrobacter": {
+        "control": {
+          "n": 10,
+          "mean_gc_pct": 71.57,
+          "gaa_exp_pct": 7.79,
+          "gaa_cyto_pct": 9.57,
+          "gaa_sec_pct": 7.53,
+          "gaa_lipo_pct": 7.97,
+          "gaa_sp_pct": 16.46,
+          "mean_ratio": 0.82,
+          "aaa_exp_pct": 2.08,
+          "aaa_cyto_pct": 4.3,
+          "E_over_DE_exp": 0.4086,
+          "E_over_DE_cyto": 0.5184
+        },
+        "spare_LeuRS2_only": {
+          "n": 5,
+          "mean_gc_pct": 71.89,
+          "gaa_exp_pct": 7.91,
+          "gaa_cyto_pct": 8.74,
+          "gaa_sec_pct": 7.81,
+          "gaa_lipo_pct": 7.95,
+          "gaa_sp_pct": 15.02,
+          "mean_ratio": 0.883,
+          "aaa_exp_pct": 2.31,
+          "aaa_cyto_pct": 5.0,
+          "E_over_DE_exp": 0.3723,
+          "E_over_DE_cyto": 0.5134
+        }
+      }
+    },
+    "all_nine_target_genera": {
+      "g__CAVUPF01": {
+        "family": "f__70-9",
+        "n": 2,
+        "mean_gc_pct": 67.14,
+        "gaa_exp_pct": 45.89,
+        "gaa_cyto_pct": 12.01,
+        "ratio": 3.821,
+        "lipo_gaa_pct": 54.33,
+        "E_over_DE_exp": 0.5777,
+        "E_over_DE_cyto": 0.5962
+      },
+      "g__CAVUWL01": {
+        "family": "f__70-9",
+        "n": 2,
+        "mean_gc_pct": 63.89,
+        "gaa_exp_pct": 52.2,
+        "gaa_cyto_pct": 15.64,
+        "ratio": 3.338,
+        "lipo_gaa_pct": 60.92,
+        "E_over_DE_exp": 0.5842,
+        "E_over_DE_cyto": 0.5895
+      },
+      "g__CAVVNN01": {
+        "family": "f__70-9",
+        "n": 1,
+        "mean_gc_pct": 68.54,
+        "gaa_exp_pct": 42.7,
+        "gaa_cyto_pct": 12.39,
+        "ratio": 3.445,
+        "lipo_gaa_pct": 63.87,
+        "E_over_DE_exp": 0.5433,
+        "E_over_DE_cyto": 0.5858
+      },
+      "g__DATCBF01": {
+        "family": "f__70-9",
+        "n": 1,
+        "mean_gc_pct": 68.3,
+        "gaa_exp_pct": 49.95,
+        "gaa_cyto_pct": 12.21,
+        "ratio": 4.092,
+        "lipo_gaa_pct": 66.33,
+        "E_over_DE_exp": 0.5242,
+        "E_over_DE_cyto": 0.5795
+      },
+      "g__DATLSM01": {
+        "family": "f__70-9",
+        "n": 2,
+        "mean_gc_pct": 66.91,
+        "gaa_exp_pct": 46.86,
+        "gaa_cyto_pct": 11.85,
+        "ratio": 3.955,
+        "lipo_gaa_pct": 56.89,
+        "E_over_DE_exp": 0.5787,
+        "E_over_DE_cyto": 0.6004
+      },
+      "g__DATMRN01": {
+        "family": "f__70-9",
+        "n": 1,
+        "mean_gc_pct": 69.8,
+        "gaa_exp_pct": 33.06,
+        "gaa_cyto_pct": 8.55,
+        "ratio": 3.869,
+        "lipo_gaa_pct": 52.53,
+        "E_over_DE_exp": 0.5324,
+        "E_over_DE_cyto": 0.5946
+      },
+      "g__Palsa-744": {
+        "family": "f__Solirubrobacteraceae",
+        "n": 10,
+        "mean_gc_pct": 67.78,
+        "gaa_exp_pct": 46.95,
+        "gaa_cyto_pct": 13.3,
+        "ratio": 3.53,
+        "lipo_gaa_pct": 56.22,
+        "E_over_DE_exp": 0.5816,
+        "E_over_DE_cyto": 0.5727
+      },
+      "g__VAYN01": {
+        "family": "f__70-9",
+        "n": 8,
+        "mean_gc_pct": 69.14,
+        "gaa_exp_pct": 45.7,
+        "gaa_cyto_pct": 13.67,
+        "ratio": 3.342,
+        "lipo_gaa_pct": 58.95,
+        "E_over_DE_exp": 0.5487,
+        "E_over_DE_cyto": 0.5892
+      },
+      "g__VRUE01": {
+        "family": "f__70-9",
+        "n": 7,
+        "mean_gc_pct": 68.47,
+        "gaa_exp_pct": 38.58,
+        "gaa_cyto_pct": 12.41,
+        "ratio": 3.109,
+        "lipo_gaa_pct": 51.21,
+        "E_over_DE_exp": 0.527,
+        "E_over_DE_cyto": 0.5875
+      }
+    }
+  },
+  "task2_cross_family_conservation_and_ancestral_origin": {
+    "exported_orthologs_conservation": {
+      "n_groups": 291,
+      "cross_family_codon_conservation": {
+        "Glu": {
+          "pair": "GAA/GAG",
+          "n_genes": 195,
+          "n_cols": 2104,
+          "table_11_10_01_00": [
+            665,
+            307,
+            203,
+            929
+          ],
+          "pooled_OR": 9.913,
+          "pooled_fisher_p": 1.483270927619381e-126,
+          "within_gene_obs_11": 665,
+          "within_gene_exp_11": 601.25,
+          "within_gene_excess_ratio": 1.106,
+          "within_gene_z": 9.59,
+          "within_gene_p_norm": 4.350333899500116e-22,
+          "within_gene_p_perm": 0.0004997501249375312
+        },
+        "Lys": {
+          "pair": "AAA/AAG",
+          "n_genes": 65,
+          "n_cols": 547,
+          "table_11_10_01_00": [
+            42,
+            70,
+            109,
+            326
+          ],
+          "pooled_OR": 1.794,
+          "pooled_fisher_p": 0.012470134042996144,
+          "within_gene_obs_11": 42,
+          "within_gene_exp_11": 44.51,
+          "within_gene_excess_ratio": 0.944,
+          "within_gene_z": -0.75,
+          "within_gene_p_norm": 0.7736110319530083,
+          "within_gene_p_perm": 0.8180909545227386
+        },
+        "Gln": {
+          "pair": "CAA/CAG",
+          "n_genes": 69,
+          "n_cols": 526,
+          "table_11_10_01_00": [
+            3,
+            20,
+            42,
+            461
+          ],
+          "pooled_OR": 1.646,
+          "pooled_fisher_p": 0.435245132836188,
+          "within_gene_obs_11": 3,
+          "within_gene_exp_11": 3.57,
+          "within_gene_excess_ratio": 0.841,
+          "within_gene_z": -0.38,
+          "within_gene_p_norm": 0.6484823113353759,
+          "within_gene_p_perm": 0.7511244377811095
+        },
+        "Asp": {
+          "pair": "GAT/GAC",
+          "n_genes": 169,
+          "n_cols": 1730,
+          "table_11_10_01_00": [
+            68,
+            339,
+            201,
+            1122
+          ],
+          "pooled_OR": 1.12,
+          "pooled_fisher_p": 0.4815346483480679,
+          "within_gene_obs_11": 68,
+          "within_gene_exp_11": 61.4,
+          "within_gene_excess_ratio": 1.108,
+          "within_gene_z": 1.24,
+          "within_gene_p_norm": 0.10670208340989285,
+          "within_gene_p_perm": 0.11644177911044477
+        }
+      },
+      "ancestral_ctrl_strict_75pct_GAA": {
+        "Glu_total": 18.63,
+        "Glu_GAG": 16.77,
+        "Glu_GAA": 1.86,
+        "Asp_D": 14.91,
+        "Acidic_E_or_D": 33.54,
+        "Polar_QNST": 31.06,
+        "Basic_KRH": 8.7,
+        "Small_AGP": 17.39,
+        "Hydrophobic_VILMFWYC": 9.32
+      },
+      "ancestral_ctrl_strict_75pct_GAG": {
+        "Glu_total": 76.03,
+        "Glu_GAG": 72.28,
+        "Glu_GAA": 3.75,
+        "Asp_D": 6.42,
+        "Acidic_E_or_D": 82.45,
+        "Polar_QNST": 6.29,
+        "Basic_KRH": 3.21,
+        "Small_AGP": 5.63,
+        "Hydrophobic_VILMFWYC": 2.42
+      },
+      "ancestral_ctrl_largeN_50pct": {
+        "gaa": {
+          "n": 1762,
+          "Glu_total": 18.1,
+          "Glu_GAG": 16.8,
+          "Glu_GAA": 1.31,
+          "Asp_D": 12.83,
+          "Acidic_ED": 30.93,
+          "Polar_QNST": 27.81,
+          "Basic_KRH": 9.36,
+          "Small_AGP": 21.23,
+          "Hydrophobic": 10.67
+        },
+        "gag": {
+          "n": 6265,
+          "Glu_total": 54.41,
+          "Glu_GAG": 51.21,
+          "Glu_GAA": 3.21,
+          "Asp_D": 8.44,
+          "Acidic_ED": 62.86,
+          "Polar_QNST": 11.09,
+          "Basic_KRH": 7.25,
+          "Small_AGP": 12.99,
+          "Hydrophobic": 5.81
+        }
+      },
+      "n_sites_largeN_50pct": {
+        "gaa": 259,
+        "gag": 724
+      },
+      "ancestral_largeN_fisher_tests": {
+        "non_glu_de_novo_gain": {
+          "gaa_pct": 81.9,
+          "gag_pct": 45.6,
+          "OR": 5.4,
+          "p": 2.28e-172
+        },
+        "ancestral_asp_D_to_GAA": {
+          "gaa_pct": 12.8,
+          "gag_pct": 8.4,
+          "OR": 1.6,
+          "p": 7.52e-08
+        },
+        "ancestral_polar_QNST_to_GAA": {
+          "gaa_pct": 27.8,
+          "gag_pct": 11.1,
+          "OR": 3.09,
+          "p": 1.12e-60
+        },
+        "ancestral_small_AGP_to_GAA": {
+          "gaa_pct": 21.2,
+          "gag_pct": 13.0,
+          "OR": 1.8,
+          "p": 1.16e-16
+        }
+      },
+      "local_context_largeN_50pct_i_pm_1_to_6": {
+        "another_gaa_within_4aa": {
+          "gaa_pct": 41.7,
+          "gag_pct": 10.5,
+          "OR": 6.1,
+          "p": 1.64e-25
+        },
+        "lys_K_neighbor": {
+          "gaa_pct": 4.2,
+          "gag_pct": 1.95,
+          "OR": 2.2,
+          "p": 9.55e-11
+        },
+        "arg_R_neighbor": {
+          "gaa_pct": 2.85,
+          "gag_pct": 9.24,
+          "OR": 0.29,
+          "p": 2.41e-36
+        },
+        "polar_STQN_neighbor": {
+          "gaa_pct": 23.93,
+          "gag_pct": 13.97,
+          "OR": 1.94,
+          "p": 2.98e-35
+        },
+        "coil_PG_neighbor": {
+          "gaa_pct": 19.15,
+          "gag_pct": 13.96,
+          "OR": 1.46,
+          "p": 1.64e-11
+        },
+        "hydrophobic_VILMFW_neighbor": {
+          "gaa_pct": 24.29,
+          "gag_pct": 29.59,
+          "OR": 0.76,
+          "p": 1.46e-08
+        }
+      }
+    },
+    "cytosolic_orthologs_conservation": {
+      "n_groups": 347,
+      "cross_family_codon_conservation": {
+        "Glu": {
+          "pair": "GAA/GAG",
+          "n_genes": 314,
+          "n_cols": 3780,
+          "table_11_10_01_00": [
+            99,
+            268,
+            331,
+            3082
+          ],
+          "pooled_OR": 3.44,
+          "pooled_fisher_p": 1.567897911337034e-18,
+          "within_gene_obs_11": 99,
+          "within_gene_exp_11": 60.02,
+          "within_gene_excess_ratio": 1.649,
+          "within_gene_z": 7.18,
+          "within_gene_p_norm": 3.5774949543136205e-13,
+          "within_gene_p_perm": 0.0004997501249375312
+        },
+        "Lys": {
+          "pair": "AAA/AAG",
+          "n_genes": 94,
+          "n_cols": 612,
+          "table_11_10_01_00": [
+            7,
+            14,
+            75,
+            516
+          ],
+          "pooled_OR": 3.44,
+          "pooled_fisher_p": 0.0144850619581641,
+          "within_gene_obs_11": 7,
+          "within_gene_exp_11": 4.44,
+          "within_gene_excess_ratio": 1.575,
+          "within_gene_z": 1.57,
+          "within_gene_p_norm": 0.05766590349704591,
+          "within_gene_p_perm": 0.10344827586206896
+        },
+        "Gln": {
+          "pair": "CAA/CAG",
+          "n_genes": 90,
+          "n_cols": 542,
+          "table_11_10_01_00": [
+            5,
+            21,
+            34,
+            482
+          ],
+          "pooled_OR": 3.375,
+          "pooled_fisher_p": 0.03178054741620686,
+          "within_gene_obs_11": 5,
+          "within_gene_exp_11": 3.52,
+          "within_gene_excess_ratio": 1.422,
+          "within_gene_z": 1.05,
+          "within_gene_p_norm": 0.1475657302975869,
+          "within_gene_p_perm": 0.2433783108445777
+        },
+        "Asp": {
+          "pair": "GAT/GAC",
+          "n_genes": 274,
+          "n_cols": 2680,
+          "table_11_10_01_00": [
+            76,
+            249,
+            333,
+            2022
+          ],
+          "pooled_OR": 1.853,
+          "pooled_fisher_p": 3.500267410081697e-05,
+          "within_gene_obs_11": 76,
+          "within_gene_exp_11": 61.25,
+          "within_gene_excess_ratio": 1.241,
+          "within_gene_z": 2.6,
+          "within_gene_p_norm": 0.004640287372634804,
+          "within_gene_p_perm": 0.0079960019990005
+        }
+      },
+      "ancestral_ctrl_strict_75pct_GAA": {
+        "Glu_total": 66.42,
+        "Glu_GAG": 54.01,
+        "Glu_GAA": 12.41,
+        "Asp_D": 13.87,
+        "Acidic_E_or_D": 80.29,
+        "Polar_QNST": 8.03,
+        "Basic_KRH": 2.19,
+        "Small_AGP": 5.11,
+        "Hydrophobic_VILMFWYC": 4.38
+      },
+      "ancestral_ctrl_strict_75pct_GAG": {
+        "Glu_total": 82.06,
+        "Glu_GAG": 78.07,
+        "Glu_GAA": 3.99,
+        "Asp_D": 5.29,
+        "Acidic_E_or_D": 87.35,
+        "Polar_QNST": 4.09,
+        "Basic_KRH": 2.3,
+        "Small_AGP": 4.74,
+        "Hydrophobic_VILMFWYC": 1.51
+      }
+    },
+    "curated_15_conserved_gaa_proteins": [
+      {
+        "gene_id": "GCA_963701215.1|OY969580.1_3619",
+        "category": "Sec_secreted",
+        "full_len": 479,
+        "sp_end": 33,
+        "pfam_annotations": [
+          "PF00905:PF00905",
+          "PF21922:PF21922",
+          "PF13354:PF13354"
+        ],
+        "n_cons_gaa_50": 6,
+        "n_cons_gaa_75": 3,
+        "n_all_gaa": 15,
+        "n_all_gag": 10,
+        "gaa_frac_mature": 0.6,
+        "mean_f70_pid": 0.449,
+        "pi_glu": 6.48,
+        "pi_hcy": 6.46,
+        "z_glu_40": 27.7,
+        "z_hcy_40": 18.1,
+        "cons_gaa_50_pos_1based": [
+          36,
+          195,
+          399,
+          404,
+          425,
+          474
+        ]
+      },
+      {
+        "gene_id": "GCA_963701215.1|OY969580.1_3094",
+        "category": "Lipoprotein_soluble",
+        "full_len": 188,
+        "sp_end": 30,
+        "pfam_annotations": [
+          "PF00254:PF00254",
+          "PF05564:PF05564"
+        ],
+        "n_cons_gaa_50": 5,
+        "n_cons_gaa_75": 3,
+        "n_all_gaa": 6,
+        "n_all_gag": 3,
+        "gaa_frac_mature": 0.667,
+        "mean_f70_pid": 0.573,
+        "pi_glu": 5.23,
+        "pi_hcy": 4.81,
+        "z_glu_40": 6.2,
+        "z_hcy_40": 2.4,
+        "cons_gaa_50_pos_1based": [
+          53,
+          88,
+          96,
+          126,
+          161
+        ]
+      },
+      {
+        "gene_id": "GCA_963701215.1|OY969580.1_2406",
+        "category": "Sec_secreted",
+        "full_len": 521,
+        "sp_end": 33,
+        "pfam_annotations": [
+          "PF02470:PF02470",
+          "PF11887:PF11887",
+          "PF01904:DUF72 (Protein of unknown function DUF72)"
+        ],
+        "n_cons_gaa_50": 5,
+        "n_cons_gaa_75": 2,
+        "n_all_gaa": 22,
+        "n_all_gag": 13,
+        "gaa_frac_mature": 0.629,
+        "mean_f70_pid": 0.355,
+        "pi_glu": 5.13,
+        "pi_hcy": 4.83,
+        "z_glu_40": 26.4,
+        "z_hcy_40": 12.3,
+        "cons_gaa_50_pos_1based": [
+          57,
+          115,
+          396,
+          457,
+          465
+        ]
+      },
+      {
+        "gene_id": "GCA_963701215.1|OY969580.1_1382",
+        "category": "Sec_secreted",
+        "full_len": 319,
+        "sp_end": 33,
+        "pfam_annotations": [
+          "PF01391:Collagen (Collagen triple helix repeat (20 copies))"
+        ],
+        "n_cons_gaa_50": 5,
+        "n_cons_gaa_75": 0,
+        "n_all_gaa": 21,
+        "n_all_gag": 3,
+        "gaa_frac_mature": 0.875,
+        "mean_f70_pid": 0.434,
+        "pi_glu": 6.22,
+        "pi_hcy": 6.05,
+        "z_glu_40": 16.9,
+        "z_hcy_40": 3.5,
+        "cons_gaa_50_pos_1based": [
+          126,
+          151,
+          228,
+          255,
+          302
+        ]
+      },
+      {
+        "gene_id": "GCA_963701215.1|OY969580.1_3914",
+        "category": "Sec_secreted",
+        "full_len": 240,
+        "sp_end": 25,
+        "pfam_annotations": [
+          "PF05402:PqqD (Coenzyme PQQ synthesis protein D (PqqD))"
+        ],
+        "n_cons_gaa_50": 5,
+        "n_cons_gaa_75": 0,
+        "n_all_gaa": 20,
+        "n_all_gag": 4,
+        "gaa_frac_mature": 0.833,
+        "mean_f70_pid": 0.318,
+        "pi_glu": 4.58,
+        "pi_hcy": 3.58,
+        "z_glu_40": 10.0,
+        "z_hcy_40": -2.8,
+        "cons_gaa_50_pos_1based": [
+          143,
+          174,
+          180,
+          206,
+          222
+        ]
+      },
+      {
+        "gene_id": "GCA_963701215.1|OY969580.1_3731",
+        "category": "Sec_secreted",
+        "full_len": 301,
+        "sp_end": 34,
+        "pfam_annotations": [
+          "PF02823:ATP-synt_DE_N (ATP synthase, Delta/Epsilon chain, beta-sandwich domain)"
+        ],
+        "n_cons_gaa_50": 4,
+        "n_cons_gaa_75": 1,
+        "n_all_gaa": 22,
+        "n_all_gag": 5,
+        "gaa_frac_mature": 0.815,
+        "mean_f70_pid": 0.472,
+        "pi_glu": 4.58,
+        "pi_hcy": 2.36,
+        "z_glu_40": 9.7,
+        "z_hcy_40": -4.4,
+        "cons_gaa_50_pos_1based": [
+          93,
+          152,
+          230,
+          261
+        ]
+      },
+      {
+        "gene_id": "GCA_963701215.1|OY969580.1_1504",
+        "category": "Lipoprotein_soluble",
+        "full_len": 141,
+        "sp_end": 28,
+        "pfam_annotations": [
+          "PF21827:New_glue (New glue protein family)",
+          "PF06933:PF06933",
+          "PF14920:PF14920"
+        ],
+        "n_cons_gaa_50": 4,
+        "n_cons_gaa_75": 0,
+        "n_all_gaa": 7,
+        "n_all_gag": 0,
+        "gaa_frac_mature": 1.0,
+        "mean_f70_pid": 0.426,
+        "pi_glu": 8.04,
+        "pi_hcy": 8.04,
+        "z_glu_40": 10.0,
+        "z_hcy_40": 5.5,
+        "cons_gaa_50_pos_1based": [
+          58,
+          75,
+          101,
+          133
+        ]
+      },
+      {
+        "gene_id": "GCA_963701215.1|OY969580.1_3949",
+        "category": "Sec_secreted",
+        "full_len": 242,
+        "sp_end": 20,
+        "pfam_annotations": [],
+        "n_cons_gaa_50": 4,
+        "n_cons_gaa_75": 0,
+        "n_all_gaa": 24,
+        "n_all_gag": 4,
+        "gaa_frac_mature": 0.857,
+        "mean_f70_pid": 0.305,
+        "pi_glu": 4.94,
+        "pi_hcy": 3.97,
+        "z_glu_40": 15.2,
+        "z_hcy_40": -0.1,
+        "cons_gaa_50_pos_1based": [
+          96,
+          113,
+          175,
+          189
+        ]
+      },
+      {
+        "gene_id": "GCA_963701215.1|OY969580.1_2727",
+        "category": "Sec_secreted",
+        "full_len": 225,
+        "sp_end": 31,
+        "pfam_annotations": [
+          "PF02669:PF02669"
+        ],
+        "n_cons_gaa_50": 3,
+        "n_cons_gaa_75": 3,
+        "n_all_gaa": 10,
+        "n_all_gag": 1,
+        "gaa_frac_mature": 0.909,
+        "mean_f70_pid": 0.586,
+        "pi_glu": 7.28,
+        "pi_hcy": 7.27,
+        "z_glu_40": 13.2,
+        "z_hcy_40": 6.8,
+        "cons_gaa_50_pos_1based": [
+          95,
+          118,
+          122
+        ]
+      },
+      {
+        "gene_id": "GCA_963701215.1|OY969580.1_701",
+        "category": "Tat_secreted",
+        "full_len": 2494,
+        "sp_end": 31,
+        "pfam_annotations": [
+          "PF05593:PF05593",
+          "PF01833:PF01833",
+          "PF20148:DUF6531 (Domain of unknown function (DUF6531))"
+        ],
+        "n_cons_gaa_50": 19,
+        "n_cons_gaa_75": 2,
+        "n_all_gaa": 148,
+        "n_all_gag": 20,
+        "gaa_frac_mature": 0.881,
+        "mean_f70_pid": 0.327,
+        "pi_glu": 5.04,
+        "pi_hcy": 4.42,
+        "z_glu_40": 117.2,
+        "z_hcy_40": 22.5,
+        "cons_gaa_50_pos_1based": [
+          293,
+          380,
+          513,
+          521,
+          541,
+          626,
+          755,
+          810,
+          885,
+          928,
+          1415,
+          1524,
+          1614,
+          1643,
+          1752,
+          2029,
+          2073,
+          2398,
+          2486
+        ]
+      },
+      {
+        "gene_id": "GCA_963701215.1|OY969580.1_1446",
+        "category": "Sec_secreted",
+        "full_len": 2850,
+        "sp_end": 38,
+        "pfam_annotations": [
+          "PF24684:PF24684",
+          "PF08450:PF08450",
+          "PF01436:NHL (NHL repeat)"
+        ],
+        "n_cons_gaa_50": 17,
+        "n_cons_gaa_75": 2,
+        "n_all_gaa": 245,
+        "n_all_gag": 47,
+        "gaa_frac_mature": 0.839,
+        "mean_f70_pid": 0.319,
+        "pi_glu": 4.56,
+        "pi_hcy": 3.54,
+        "z_glu_40": 120.0,
+        "z_hcy_40": -36.7,
+        "cons_gaa_50_pos_1based": [
+          62,
+          381,
+          515,
+          559,
+          1340,
+          1469,
+          1603,
+          1646,
+          1902,
+          2004,
+          2037,
+          2089,
+          2165,
+          2223,
+          2290,
+          2398,
+          2694
+        ]
+      },
+      {
+        "gene_id": "GCA_963701215.1|OY969580.1_1825",
+        "category": "Sec_secreted",
+        "full_len": 1373,
+        "sp_end": 28,
+        "pfam_annotations": [
+          "PF16656:Pur_ac_phosph_N (Purple acid Phosphatase, N-terminal domain)",
+          "PF00041:fn3 (Fibronectin type III domain)",
+          "PF16655:PhoD_N (PhoD-like phosphatase, N-terminal domain)"
+        ],
+        "n_cons_gaa_50": 5,
+        "n_cons_gaa_75": 0,
+        "n_all_gaa": 73,
+        "n_all_gag": 27,
+        "gaa_frac_mature": 0.73,
+        "mean_f70_pid": 0.391,
+        "pi_glu": 4.25,
+        "pi_hcy": 3.64,
+        "z_glu_40": 25.1,
+        "z_hcy_40": -21.6,
+        "cons_gaa_50_pos_1based": [
+          141,
+          482,
+          888,
+          942,
+          1131
+        ]
+      },
+      {
+        "gene_id": "GCA_963701215.1|OY969580.1_2879",
+        "category": "Sec_secreted",
+        "full_len": 1013,
+        "sp_end": 32,
+        "pfam_annotations": [
+          "PF14728:PF14728"
+        ],
+        "n_cons_gaa_50": 4,
+        "n_cons_gaa_75": 0,
+        "n_all_gaa": 44,
+        "n_all_gag": 5,
+        "gaa_frac_mature": 0.898,
+        "mean_f70_pid": 0.381,
+        "pi_glu": 6.74,
+        "pi_hcy": 6.71,
+        "z_glu_40": 52.2,
+        "z_hcy_40": 24.1,
+        "cons_gaa_50_pos_1based": [
+          270,
+          340,
+          447,
+          862
+        ]
+      },
+      {
+        "gene_id": "GCA_963701215.1|OY969580.1_2508",
+        "category": "Sec_secreted",
+        "full_len": 1091,
+        "sp_end": 38,
+        "pfam_annotations": [
+          "PF01345:CLIPPER (CLIPPER domain)"
+        ],
+        "n_cons_gaa_50": 4,
+        "n_cons_gaa_75": 0,
+        "n_all_gaa": 49,
+        "n_all_gag": 15,
+        "gaa_frac_mature": 0.766,
+        "mean_f70_pid": 0.398,
+        "pi_glu": 4.82,
+        "pi_hcy": 4.33,
+        "z_glu_40": 40.4,
+        "z_hcy_40": 9.0,
+        "cons_gaa_50_pos_1based": [
+          186,
+          214,
+          215,
+          537
+        ]
+      },
+      {
+        "gene_id": "GCA_963701215.1|OY969580.1_354",
+        "category": "Sec_secreted",
+        "full_len": 1300,
+        "sp_end": 20,
+        "pfam_annotations": [],
+        "n_cons_gaa_50": 9,
+        "n_cons_gaa_75": 0,
+        "n_all_gaa": 68,
+        "n_all_gag": 17,
+        "gaa_frac_mature": 0.8,
+        "mean_f70_pid": 0.401,
+        "pi_glu": 4.82,
+        "pi_hcy": 4.27,
+        "z_glu_40": 53.1,
+        "z_hcy_40": 9.6,
+        "cons_gaa_50_pos_1based": [
+          191,
+          215,
+          216,
+          286,
+          290,
+          291,
+          750,
+          776,
+          1167
+        ]
+      }
+    ]
+  },
+  "task3_biophysical_acid_ph_modeling_and_E_over_DE": {
+    "targets_exported_26": {
+      "D_pct": {
+        "mean": 4.803,
+        "sd": 0.605
+      },
+      "E_pct": {
+        "mean": 6.486,
+        "sd": 0.49
+      },
+      "E_over_DE": {
+        "mean": 0.575,
+        "sd": 0.04
+      },
+      "K_pct": {
+        "mean": 3.31,
+        "sd": 0.393
+      },
+      "R_pct": {
+        "mean": 5.653,
+        "sd": 0.535
+      },
+      "K_over_KR": {
+        "mean": 0.369,
+        "sd": 0.039
+      },
+      "median_pi_glu": {
+        "mean": 5.506,
+        "sd": 0.28
+      },
+      "median_pi_hcy": {
+        "mean": 5.387,
+        "sd": 0.321
+      },
+      "mean_delta_z_35": {
+        "mean": -9.992,
+        "sd": 2.23
+      },
+      "mean_delta_z_40": {
+        "mean": -7.538,
+        "sd": 1.682
+      },
+      "mean_delta_z_45": {
+        "mean": -4.24,
+        "sd": 0.946
+      },
+      "pct_anionic_35_glu": {
+        "mean": 0.3,
+        "sd": 0.346
+      },
+      "pct_anionic_35_hcy": {
+        "mean": 8.014,
+        "sd": 4.15
+      },
+      "pct_anionic_40_glu": {
+        "mean": 3.61,
+        "sd": 2.84
+      },
+      "pct_anionic_40_hcy": {
+        "mean": 15.677,
+        "sd": 4.571
+      },
+      "pct_anionic_45_glu": {
+        "mean": 18.073,
+        "sd": 7.224
+      },
+      "pct_anionic_45_hcy": {
+        "mean": 29.47,
+        "sd": 5.868
+      },
+      "pct_rescued_charge_flip_35": {
+        "mean": 7.714,
+        "sd": 3.992
+      },
+      "pct_rescued_charge_flip_40": {
+        "mean": 12.067,
+        "sd": 3.732
+      },
+      "pct_rescued_of_acidic_35": {
+        "mean": 12.407,
+        "sd": 6.456
+      },
+      "pct_rescued_of_acidic_40": {
+        "mean": 19.226,
+        "sd": 5.349
+      }
+    },
+    "targets_cytosolic_26": {
+      "D_pct": {
+        "mean": 5.887,
+        "sd": 0.297
+      },
+      "E_pct": {
+        "mean": 8.265,
+        "sd": 0.569
+      },
+      "E_over_DE": {
+        "mean": 0.584,
+        "sd": 0.013
+      },
+      "K_pct": {
+        "mean": 2.602,
+        "sd": 0.355
+      },
+      "R_pct": {
+        "mean": 8.88,
+        "sd": 0.531
+      },
+      "K_over_KR": {
+        "mean": 0.227,
+        "sd": 0.033
+      },
+      "median_pi_glu": {
+        "mean": 5.315,
+        "sd": 0.423
+      },
+      "median_pi_hcy": {
+        "mean": 5.28,
+        "sd": 0.439
+      },
+      "mean_delta_z_35": {
+        "mean": -2.631,
+        "sd": 0.34
+      },
+      "mean_delta_z_40": {
+        "mean": -1.985,
+        "sd": 0.256
+      },
+      "mean_delta_z_45": {
+        "mean": -1.116,
+        "sd": 0.144
+      },
+      "pct_anionic_35_glu": {
+        "mean": 0.13,
+        "sd": 0.061
+      },
+      "pct_anionic_35_hcy": {
+        "mean": 0.731,
+        "sd": 0.261
+      },
+      "pct_anionic_40_glu": {
+        "mean": 1.377,
+        "sd": 0.304
+      },
+      "pct_anionic_40_hcy": {
+        "mean": 2.894,
+        "sd": 0.557
+      },
+      "pct_anionic_45_glu": {
+        "mean": 15.217,
+        "sd": 4.851
+      },
+      "pct_anionic_45_hcy": {
+        "mean": 18.634,
+        "sd": 5.971
+      },
+      "pct_rescued_charge_flip_35": {
+        "mean": 0.602,
+        "sd": 0.258
+      },
+      "pct_rescued_charge_flip_40": {
+        "mean": 1.517,
+        "sd": 0.405
+      },
+      "pct_rescued_of_acidic_35": {
+        "mean": 0.902,
+        "sd": 0.478
+      },
+      "pct_rescued_of_acidic_40": {
+        "mean": 2.234,
+        "sd": 0.751
+      }
+    },
+    "gc_controls_exported_23": {
+      "D_pct": {
+        "mean": 6.106,
+        "sd": 0.979
+      },
+      "E_pct": {
+        "mean": 4.643,
+        "sd": 1.002
+      },
+      "E_over_DE": {
+        "mean": 0.43,
+        "sd": 0.028
+      },
+      "K_pct": {
+        "mean": 2.883,
+        "sd": 0.8
+      },
+      "R_pct": {
+        "mean": 6.534,
+        "sd": 0.832
+      },
+      "K_over_KR": {
+        "mean": 0.303,
+        "sd": 0.063
+      },
+      "median_pi_glu": {
+        "mean": 6.303,
+        "sd": 1.098
+      },
+      "median_pi_hcy": {
+        "mean": 6.29,
+        "sd": 1.114
+      },
+      "mean_delta_z_35": {
+        "mean": -1.287,
+        "sd": 0.639
+      },
+      "mean_delta_z_40": {
+        "mean": -0.971,
+        "sd": 0.482
+      },
+      "mean_delta_z_45": {
+        "mean": -0.546,
+        "sd": 0.271
+      },
+      "pct_anionic_35_glu": {
+        "mean": 1.948,
+        "sd": 3.146
+      },
+      "pct_anionic_35_hcy": {
+        "mean": 2.747,
+        "sd": 4.44
+      },
+      "pct_anionic_40_glu": {
+        "mean": 7.744,
+        "sd": 8.5
+      },
+      "pct_anionic_40_hcy": {
+        "mean": 8.732,
+        "sd": 9.457
+      },
+      "pct_anionic_45_glu": {
+        "mean": 19.307,
+        "sd": 13.184
+      },
+      "pct_anionic_45_hcy": {
+        "mean": 20.42,
+        "sd": 13.545
+      },
+      "pct_rescued_charge_flip_35": {
+        "mean": 0.799,
+        "sd": 1.466
+      },
+      "pct_rescued_charge_flip_40": {
+        "mean": 0.988,
+        "sd": 1.215
+      },
+      "pct_rescued_of_acidic_35": {
+        "mean": 1.157,
+        "sd": 2.009
+      },
+      "pct_rescued_of_acidic_40": {
+        "mean": 1.629,
+        "sd": 1.607
+      }
+    },
+    "palsa513_acid_peat_control_exported_4": {
+      "D_pct": {
+        "mean": 5.071,
+        "sd": 0.133
+      },
+      "E_pct": {
+        "mean": 4.01,
+        "sd": 0.315
+      },
+      "E_over_DE": {
+        "mean": 0.441,
+        "sd": 0.022
+      },
+      "K_pct": {
+        "mean": 1.922,
+        "sd": 0.134
+      },
+      "R_pct": {
+        "mean": 6.399,
+        "sd": 0.517
+      },
+      "K_over_KR": {
+        "mean": 0.231,
+        "sd": 0.004
+      },
+      "median_pi_glu": {
+        "mean": 6.7,
+        "sd": 0.769
+      },
+      "median_pi_hcy": {
+        "mean": 6.697,
+        "sd": 0.772
+      },
+      "mean_delta_z_35": {
+        "mean": -1.002,
+        "sd": 0.113
+      },
+      "mean_delta_z_40": {
+        "mean": -0.756,
+        "sd": 0.085
+      },
+      "mean_delta_z_45": {
+        "mean": -0.425,
+        "sd": 0.048
+      },
+      "pct_anionic_35_glu": {
+        "mean": 0.364,
+        "sd": 0.288
+      },
+      "pct_anionic_35_hcy": {
+        "mean": 0.457,
+        "sd": 0.333
+      },
+      "pct_anionic_40_glu": {
+        "mean": 1.954,
+        "sd": 0.605
+      },
+      "pct_anionic_40_hcy": {
+        "mean": 2.27,
+        "sd": 0.544
+      },
+      "pct_anionic_45_glu": {
+        "mean": 8.107,
+        "sd": 2.983
+      },
+      "pct_anionic_45_hcy": {
+        "mean": 9.216,
+        "sd": 3.058
+      },
+      "pct_rescued_charge_flip_35": {
+        "mean": 0.093,
+        "sd": 0.162
+      },
+      "pct_rescued_charge_flip_40": {
+        "mean": 0.316,
+        "sd": 0.187
+      },
+      "pct_rescued_of_acidic_35": {
+        "mean": 0.147,
+        "sd": 0.255
+      },
+      "pct_rescued_of_acidic_40": {
+        "mean": 0.618,
+        "sd": 0.415
+      }
+    },
+    "compositional_2x2_interaction": {
+      "D_pct": {
+        "target_exp": 4.8029,
+        "target_cyto": 5.8872,
+        "target_delta": -1.0842,
+        "control_exp": 6.1057,
+        "control_cyto": 6.3508,
+        "control_delta": -0.2452,
+        "mwu_exp_direct_p": 2.704729302253391e-05,
+        "mwu_interaction_dd_p": 0.0005093360879716534
+      },
+      "E_pct": {
+        "target_exp": 6.4857,
+        "target_cyto": 8.2652,
+        "target_delta": -1.7794,
+        "control_exp": 4.6434,
+        "control_cyto": 7.8289,
+        "control_delta": -3.1855,
+        "mwu_exp_direct_p": 6.414382085234224e-07,
+        "mwu_interaction_dd_p": 1.0709252561390728e-06
+      },
+      "E_over_DE": {
+        "target_exp": 0.5753,
+        "target_cyto": 0.5837,
+        "target_delta": -0.0084,
+        "control_exp": 0.4303,
+        "control_cyto": 0.5513,
+        "control_delta": -0.1211,
+        "mwu_exp_direct_p": 2.2317194499953356e-09,
+        "mwu_interaction_dd_p": 2.8518188087902066e-09
+      },
+      "K_over_KR": {
+        "target_exp": 0.3695,
+        "target_cyto": 0.2269,
+        "target_delta": 0.1425,
+        "control_exp": 0.3025,
+        "control_cyto": 0.2051,
+        "control_delta": 0.0974,
+        "mwu_exp_direct_p": 0.00021888038838782984,
+        "mwu_interaction_dd_p": 0.0010548868387433986
+      }
+    },
+    "gaa_pct_by_protein_pi_glu_stratum_targets": {
+      "0.0-4.5": {
+        "n_proteins": 1544,
+        "gaa": 31132,
+        "gag": 18153,
+        "gaa_pct": 63.17
+      },
+      "4.5-5.2": {
+        "n_proteins": 2212,
+        "gaa": 35732,
+        "gag": 31554,
+        "gaa_pct": 53.1
+      },
+      "5.2-6.0": {
+        "n_proteins": 1179,
+        "gaa": 13146,
+        "gag": 13342,
+        "gaa_pct": 49.63
+      },
+      "6.0-7.5": {
+        "n_proteins": 969,
+        "gaa": 8037,
+        "gag": 9453,
+        "gaa_pct": 45.95
+      },
+      "7.5-14.0": {
+        "n_proteins": 2711,
+        "gaa": 15456,
+        "gag": 17416,
+        "gaa_pct": 47.02
+      }
+    }
+  },
+  "task4_biome_and_soil_acidity_2592_genomes": {
+    "total_gtdb_solirubrobacterales_genomes": 2592,
+    "all_genomes_2592": {
+      "all_targets_vs_all_controls": {
+        "target_acidic": 304,
+        "target_classified": 681,
+        "target_acidic_pct": 44.64,
+        "control_acidic": 296,
+        "control_classified": 1489,
+        "control_acidic_pct": 19.88,
+        "acidic_vs_nonacidic_OR": 3.25,
+        "acidic_vs_nonacidic_p": 1.2080104101986212e-31,
+        "acidic_vs_alk_arid_aq_OR": 3.75,
+        "acidic_vs_alk_arid_aq_p": 3.507836622814674e-33
+      },
+      "palsa744_vs_solirubrobacteraceae_controls": {
+        "target_acidic": 234,
+        "target_classified": 411,
+        "target_acidic_pct": 56.93,
+        "control_acidic": 232,
+        "control_classified": 836,
+        "control_acidic_pct": 27.75,
+        "acidic_vs_nonacidic_OR": 3.442,
+        "acidic_vs_nonacidic_p": 4.3325200853320686e-23,
+        "acidic_vs_alk_arid_aq_OR": 3.564,
+        "acidic_vs_alk_arid_aq_p": 9.076700156309608e-22
+      },
+      "vayn01_vrue01_vs_f70_9_controls": {
+        "target_acidic": 70,
+        "target_classified": 270,
+        "target_acidic_pct": 25.93,
+        "control_acidic": 35,
+        "control_classified": 417,
+        "control_acidic_pct": 8.39,
+        "acidic_vs_nonacidic_OR": 3.82,
+        "acidic_vs_nonacidic_p": 1.0002879720494e-09,
+        "acidic_vs_alk_arid_aq_OR": 5.2,
+        "acidic_vs_alk_arid_aq_p": 3.645588078968505e-12
+      }
+    },
+    "species_reps_deduplicated_2214": {
+      "all_targets_vs_all_controls": {
+        "target_acidic": 291,
+        "target_classified": 657,
+        "target_acidic_pct": 44.29,
+        "control_acidic": 251,
+        "control_classified": 1210,
+        "control_acidic_pct": 20.74,
+        "acidic_vs_nonacidic_OR": 3.038,
+        "acidic_vs_nonacidic_p": 6.158286042352209e-26,
+        "acidic_vs_alk_arid_aq_OR": 3.297,
+        "acidic_vs_alk_arid_aq_p": 1.0409205118125997e-24
+      },
+      "palsa744_vs_solirubrobacteraceae_controls": {
+        "target_acidic": 223,
+        "target_classified": 395,
+        "target_acidic_pct": 56.46,
+        "control_acidic": 190,
+        "control_classified": 679,
+        "control_acidic_pct": 27.98,
+        "acidic_vs_nonacidic_OR": 3.337,
+        "acidic_vs_nonacidic_p": 3.8064163705707135e-20,
+        "acidic_vs_alk_arid_aq_OR": 3.312,
+        "acidic_vs_alk_arid_aq_p": 1.1933748904048783e-17
+      },
+      "vayn01_vrue01_vs_f70_9_controls": {
+        "target_acidic": 68,
+        "target_classified": 262,
+        "target_acidic_pct": 25.95,
+        "control_acidic": 33,
+        "control_classified": 321,
+        "control_acidic_pct": 10.28,
+        "acidic_vs_nonacidic_OR": 3.059,
+        "acidic_vs_nonacidic_p": 9.318510427258979e-07,
+        "acidic_vs_alk_arid_aq_OR": 3.694,
+        "acidic_vs_alk_arid_aq_p": 1.7948728618761042e-07
+      }
+    },
+    "microflora_danica_PRJEB58634_single_study_1141": {
+      "by_env_broad_scale": {
+        "Bogs, mires and fens": {
+          "total": 61,
+          "targets": 33,
+          "target_pct": 54.1,
+          "is_acidic_biome": true
+        },
+        "Coastal": {
+          "total": 134,
+          "targets": 42,
+          "target_pct": 31.34,
+          "is_acidic_biome": false
+        },
+        "Dunes": {
+          "total": 278,
+          "targets": 115,
+          "target_pct": 41.37,
+          "is_acidic_biome": false
+        },
+        "Fields": {
+          "total": 46,
+          "targets": 2,
+          "target_pct": 4.35,
+          "is_acidic_biome": false
+        },
+        "Forests": {
+          "total": 100,
+          "targets": 67,
+          "target_pct": 67.0,
+          "is_acidic_biome": true
+        },
+        "Freshwater": {
+          "total": 39,
+          "targets": 23,
+          "target_pct": 58.97,
+          "is_acidic_biome": false
+        },
+        "Grassland formations": {
+          "total": 256,
+          "targets": 72,
+          "target_pct": 28.12,
+          "is_acidic_biome": false
+        },
+        "Rocky habitats and caves": {
+          "total": 65,
+          "targets": 6,
+          "target_pct": 9.23,
+          "is_acidic_biome": false
+        },
+        "Saltwater": {
+          "total": 17,
+          "targets": 0,
+          "target_pct": 0.0,
+          "is_acidic_biome": false
+        },
+        "Temperate heath and scrub": {
+          "total": 93,
+          "targets": 63,
+          "target_pct": 67.74,
+          "is_acidic_biome": true
+        },
+        "Urban": {
+          "total": 39,
+          "targets": 16,
+          "target_pct": 41.03,
+          "is_acidic_biome": false
+        }
+      },
+      "fisher_tests": {
+        "all_targets_vs_all_controls": {
+          "target_acidic": 163,
+          "target_total": 439,
+          "target_acidic_pct": 37.13,
+          "control_acidic": 91,
+          "control_total": 689,
+          "control_acidic_pct": 13.21,
+          "OR": 3.881,
+          "fisher_p": 2.3625721073513436e-20
+        },
+        "palsa744_vs_solirubrobacteraceae_controls": {
+          "target_acidic": 134,
+          "target_total": 277,
+          "target_acidic_pct": 48.38,
+          "control_acidic": 76,
+          "control_total": 377,
+          "control_acidic_pct": 20.16,
+          "OR": 3.711,
+          "fisher_p": 2.650241745000077e-14
+        },
+        "vayn01_vrue01_vs_f70_9_controls": {
+          "target_acidic": 29,
+          "target_total": 162,
+          "target_acidic_pct": 17.9,
+          "control_acidic": 10,
+          "control_total": 209,
+          "control_acidic_pct": 4.78,
+          "OR": 4.339,
+          "fisher_p": 5.7931921511730975e-05
+        }
+      }
+    }
+  },
+  "task5_handoff_file": "data/conserved_gaa_proteins.faa"
+}

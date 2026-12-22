@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Soil bacteria reading GAA as a 23rd amino acid &middot; Audit of Conjecture #4</title>
+<style>
+:root {
+  --paper: #ffffff;
+  --paper-tint: #f7f7f5;
+  --ink: #111315;
+  --ink-2: #22262b;
+  --ink-3: #555c65;
+  --ink-faint: #767e88;
+  --rule: #d8dce0;
+  --rule-soft: #eaedf0;
+  --rule-strong: #141619;
+  --teal: #0a8a76;
+  --teal-dark: #065e50;
+  --vermilion: #c85228;
+  --vermilion-dark: #923614;
+  --indigo: #4c5b8c;
+  --indigo-dark: #2f3b63;
+  --ochre: #8a4b08;
+  --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, "Times New Roman", serif;
+  --sans: "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --mono: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--paper); color: var(--ink-2);
+  font-family: var(--sans); font-size: 14.5px; line-height: 1.62;
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+
+a {
+  color: var(--indigo-dark); text-decoration: underline;
+  text-decoration-color: rgba(47, 59, 99, 0.35); text-underline-offset: 2px;
+}
+a:hover { color: var(--ink); text-decoration-color: var(--ink); }
+
+code { font-family: var(--mono); font-size: 0.89em; color: var(--ink); font-variant-numeric: tabular-nums; }
+sup, sub { line-height: 0; font-size: 0.68em; }
+sup { vertical-align: 0.36em; }
+sub { vertical-align: -0.22em; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+
+.container { max-width: 1140px; margin: 0 auto; padding: 0 36px; }
+@media (max-width: 760px) { .container { padding: 0 18px; } }
+
+/* ==================== EDITORIAL MASTHEAD ==================== */
+.masthead { background: var(--paper); padding-top: 32px; }
+.masthead-inner { padding-bottom: 20px; border-bottom: 2px solid var(--rule-strong); }
+.masthead-kicker {
+  font-family: var(--sans); font-size: 11px; font-weight: 600;
+  letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 10px;
+}
+.masthead-title {
+  margin: 0; font-family: var(--serif); font-size: 25.5px; font-weight: 600;
+  line-height: 1.24; letter-spacing: -0.014em; color: var(--ink); max-width: 1060px;
+}
+@media (max-width: 760px) { .masthead-title { font-size: 21.5px; } }
+.masthead-meta {
+  margin-top: 13px; display: flex; flex-wrap: wrap; align-items: baseline;
+  gap: 5px 14px; font-size: 13px; color: var(--ink-3); font-variant-numeric: tabular-nums;
+}
+.masthead-meta .meta-sep { color: #c2c8d0; user-select: none; }
+.conf-hi { color: var(--teal-dark); font-weight: 600; }
+.conf-mod { color: var(--ochre); font-weight: 600; }
+.conf-low { color: var(--vermilion-dark); font-weight: 600; }
+
+/* ==================== STICKY HORIZONTAL TAB NAV ==================== */
+.sticky-nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(255, 255, 255, 0.98); border-bottom: 1px solid var(--rule);
+}
+.nav-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.tab-strip {
+  display: flex; align-items: center; gap: 18px; overflow-x: auto;
+  scrollbar-width: none; -ms-overflow-style: none;
+}
+.tab-strip::-webkit-scrollbar { display: none; }
+.tab-btn {
+  appearance: none; background: none; border: none;
+  border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 12px 0 11px;
+  font-family: var(--sans); font-size: 12.8px; font-weight: 500; color: var(--ink-3);
+  cursor: pointer; white-space: nowrap; transition: color 0.12s ease, border-color 0.12s ease;
+}
+.tab-btn:hover { color: var(--ink); }
+.tab-btn.active { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
+.nav-links-ext { display: flex; gap: 12px; font-size: 12px; color: var(--ink-3); flex-shrink: 0; }
+@media (max-width: 960px) {
+  .nav-row { flex-wrap: wrap; gap: 0; }
+  .tab-strip { width: 100%; border-bottom: 1px solid var(--rule-soft); }
+  .nav-links-ext { width: 100%; justify-content: flex-end; padding: 7px 0; }
+}
+
+/* ==================== MAIN READING CANVAS ==================== */
+.main-content { padding-top: 30px; padding-bottom: 72px; }
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+
+.sec-header { margin-bottom: 22px; }
+.sec-title {
+  margin: 0; font-family: var(--serif); font-size: 22.5px; font-weight: 600;
+  line-height: 1.24; letter-spacing: -0.012em; color: var(--ink);
+}
+.sec-sub { margin: 6px 0 0; font-size: 14px; color: var(--ink-3); max-width: 880px; }
+
+.sub-block { margin-top: 34px; padding-top: 24px; border-top: 1px solid var(--rule); }
+.sub-head {
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 16px; flex-wrap: wrap; margin-bottom: 14px;
+}
+.sub-title {
+  margin: 0; font-family: var(--serif); font-size: 17.5px; font-weight: 600;
+  line-height: 1.28; color: var(--ink);
+}
+.sub-note { font-size: 12.2px; color: var(--ink-3); }
+
+/* ==================== TUFTE KEY NUMBERS STRIP ==================== */
+.metrics-strip {
+  display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 16px 20px; padding: 16px 0; margin: 0 0 30px;
+  border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+}
+@media (max-width: 980px) { .metrics-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .metrics-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.metric-val {
+  font-family: var(--sans); font-size: 19.5px; font-weight: 600;
+  font-variant-numeric: tabular-nums; letter-spacing: -0.02em; line-height: 1.15; color: var(--ink);
+}
+.metric-lbl {
+  margin-top: 4px; font-size: 10.2px; font-weight: 600;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3);
+}
+.metric-sub { margin-top: 2px; font-family: var(--mono); font-size: 10.2px; color: var(--ink-faint); }
+
+/* ==================== GRID LAYOUTS ==================== */
+.cols-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; }
+.cols-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; }
+@media (max-width: 880px) { .cols-2, .cols-3 { grid-template-columns: 1fr; gap: 20px; } }
+
+.prose p { margin: 0 0 12px; color: var(--ink-2); }
+.prose p:last-child { margin-bottom: 0; }
+.prose h3 {
+  margin: 0 0 8px; font-family: var(--sans); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink-3);
+}
+.prose ul { margin: 0; padding-left: 18px; }
+.prose li { margin-bottom: 7px; font-size: 13.6px; line-height: 1.54; color: var(--ink-2); }
+
+/* ==================== ACADEMIC BOOKTABS TABLES ==================== */
+.tbl-scroll { overflow-x: auto; }
+.tbl-scroll.tall { max-height: 470px; overflow: auto; border-top: 1.5px solid var(--rule-strong); border-bottom: 1.5px solid var(--rule-strong); }
+.tbl-scroll.tall table.booktabs { border-top: none; border-bottom: none; }
+table.booktabs {
+  width: 100%; border-collapse: collapse;
+  border-top: 1.5px solid var(--rule-strong); border-bottom: 1.5px solid var(--rule-strong);
+  font-size: 12.8px; line-height: 1.46; font-variant-numeric: tabular-nums;
+}
+table.booktabs thead th {
+  text-align: left; padding: 9px 10px; background: var(--paper-tint); color: var(--ink-3);
+  font-size: 10.6px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase;
+  border-bottom: 1px solid var(--rule-strong); white-space: nowrap;
+  position: sticky; top: 0; z-index: 2;
+}
+table.booktabs thead th.sortable { cursor: pointer; user-select: none; }
+table.booktabs thead th.sortable:hover { color: var(--ink); }
+table.booktabs tbody td {
+  padding: 8px 10px; border-bottom: 1px solid var(--rule-soft);
+  vertical-align: top; color: var(--ink-2);
+}
+table.booktabs tbody tr:last-child td { border-bottom: none; }
+table.booktabs tbody tr.row-tint td { background: var(--paper-tint); }
+
+/* Small-caps ink-first ratings (zero pill badges) */
+.rating {
+  display: inline-block; font-family: var(--sans); font-size: 10.8px;
+  font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; white-space: nowrap;
+}
+.rating-high { color: var(--teal-dark); }
+.rating-mod { color: var(--ochre); }
+.rating-low { color: var(--vermilion-dark); }
+.rating-indigo { color: var(--indigo-dark); }
+.rating-sub {
+  display: block; font-size: 11.6px; font-weight: 400; font-style: italic;
+  color: var(--ink-3); margin-top: 2px;
+}
+
+/* ==================== HAIRLINE CONTROLS & EDITORIAL NOTES ==================== */
+.ctl-row { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 16px; align-items: center; }
+.ctl-btn {
+  appearance: none; padding: 5px 11px; border: 1px solid #c9ced6; border-radius: 2px;
+  background: var(--paper); color: var(--ink-2); font-family: var(--sans);
+  font-size: 12.2px; font-weight: 500; cursor: pointer;
+  transition: border-color 0.12s ease, background 0.12s ease, color 0.12s ease;
+}
+.ctl-btn:hover { border-color: var(--ink); color: var(--ink); }
+.ctl-btn.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+.ctl-input, .ctl-select {
+  padding: 5px 10px; border: 1px solid #c9ced6; border-radius: 2px;
+  background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 12.5px;
+}
+.ctl-input:focus, .ctl-select:focus { outline: none; border-color: var(--ink); }
+
+.ed-note {
+  border-left: 2px solid #9aa2ac; padding: 6px 0 6px 15px; margin: 16px 0;
+  font-size: 13.4px; line-height: 1.56; color: var(--ink-2);
+}
+.ed-note-ink { border-left-color: var(--rule-strong); }
+.ed-note-teal { border-left-color: var(--teal); }
+.ed-note-verm { border-left-color: var(--vermilion); }
+.ed-note-indigo { border-left-color: var(--indigo); }
+
+/* ==================== HAIRLINE HORIZONTAL BARS ==================== */
+.bar-row {
+  display: grid; grid-template-columns: 290px 1fr 135px; gap: 12px;
+  align-items: center; padding: 6px 0; border-bottom: 1px solid var(--rule-soft); font-size: 12.8px;
+}
+.bar-row:last-child { border-bottom: none; }
+@media (max-width: 720px) { .bar-row { grid-template-columns: 165px 1fr 90px; } }
+.bar-track { height: 11px; background: var(--rule-soft); position: relative; }
+.bar-fill { height: 100%; transition: width 0.22s ease; }
+
+/* ==================== ACID-PH SIMULATOR ==================== */
+.sim-bar-wrap {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 18px 28px;
+  border-top: 1.5px solid var(--rule-strong); border-bottom: 1.5px solid var(--rule-strong);
+  padding: 18px 0;
+}
+@media (max-width: 780px) { .sim-bar-wrap { grid-template-columns: 1fr; } }
+.sim-item { padding-bottom: 6px; }
+.sim-name { font-weight: 600; font-size: 13.4px; color: var(--ink); }
+.sim-meta { font-size: 11.8px; color: var(--ink-3); margin: 2px 0 8px; font-family: var(--mono); }
+.sim-vals { font-size: 12.8px; line-height: 1.55; font-variant-numeric: tabular-nums; }
+input[type=range] { accent-color: var(--ink); cursor: pointer; }
+
+/* ==================== FIGURES & LIGHTBOX ==================== */
+.fig-frame {
+  border-top: 1.5px solid var(--rule-strong); border-bottom: 1px solid var(--rule);
+  padding: 18px 0 14px; margin: 22px 0;
+}
+.fig-frame img { width: 100%; height: auto; display: block; cursor: zoom-in; }
+.fig-cap {
+  margin-top: 12px; font-size: 12.8px; line-height: 1.54; color: var(--ink-3);
+}
+.fig-cap strong { color: var(--ink); }
+
+#lightbox {
+  display: none; position: fixed; inset: 0; z-index: 200;
+  background: rgba(17, 19, 21, 0.90); padding: 24px;
+  align-items: center; justify-content: center; cursor: zoom-out;
+}
+#lightbox.open { display: flex; }
+#lightbox img { max-width: 96vw; max-height: 92vh; background: #fff; padding: 8px; }
+
+/* ==================== EDITORIAL COLLAPSIBLES & FOOTER ==================== */
+details.ed-qa { border-top: 1px solid var(--rule); padding: 12px 0; }
+details.ed-qa:last-of-type { border-bottom: 1px solid var(--rule); }
+details.ed-qa summary {
+  cursor: pointer; font-family: var(--serif); font-size: 15.5px; font-weight: 600;
+  color: var(--ink); list-style: none; display: flex; justify-content: space-between; gap: 12px;
+}
+details.ed-qa summary::after { content: "+"; font-family: var(--mono); font-size: 15px; color: var(--ink-3); }
+details.ed-qa[open] summary::after { content: "−"; }
+details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58; color: var(--ink-2); max-width: 940px; }
+
+.site-footer {
+  border-top: 1.5px solid var(--rule-strong); padding: 18px 0 40px; margin-top: 20px;
+  font-size: 12.4px; color: var(--ink-3); display: flex; justify-content: space-between;
+  flex-wrap: wrap; gap: 8px 18px;
+}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="container">
+    <div class="masthead-inner">
+      <div class="masthead-kicker">Claude Conjectures Audit &middot; Genome Gazing #4 &middot; Interactive Supplement</div>
+      <h1 class="masthead-title">Soil bacteria reading the glutamate codon <code>GAA</code> as L-homocysteate: cross-pillar confirmation of a 23rd amino acid and acid-proof permanent surface charge</h1>
+      <div class="masthead-meta">
+        <span>2026-12-21</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Core conjecture (<code>GAA</code> &rarr; homocysteate): <span class="conf-hi">Strongly Supported</span></span>
+        <span class="meta-sep">&middot;</span>
+        <span>Follow-up #1 (acid-proof charge): <span class="conf-hi">Strongly Supported</span></span>
+        <span class="meta-sep">&middot;</span>
+        <span>2-lineage anomaly &amp; Follow-up #2: <span class="conf-hi">Solved</span></span>
+        <span class="meta-sep">&middot;</span>
+        <span>5-agent swarm + fresh-context QC (<code>qc-c4-1</code>)</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="sticky-nav" aria-label="Supplement sections">
+  <div class="container">
+    <div class="nav-row">
+      <div class="tab-strip" id="tabStrip">
+        <button class="tab-btn active" data-tab="tab-overview">1. Debrief &amp; Scorecard</button>
+        <button class="tab-btn" data-tab="tab-genomics">2. Genomes &amp; Anomaly</button>
+        <button class="tab-btn" data-tab="tab-acid">3. Acid-Proof Charge</button>
+        <button class="tab-btn" data-tab="tab-ms">4. Raw PRIDE MS &amp; PSMs</button>
+        <button class="tab-btn" data-tab="tab-struct">5. LeuRS2 &amp; MetM2 3D</button>
+        <button class="tab-btn" data-tab="tab-figures">6. Figures (1&ndash;4)</button>
+        <button class="tab-btn" data-tab="tab-caveats">7. Caveats &amp; Bench Tests</button>
+      </div>
+      <div class="nav-links-ext">
+        <a href="https://conjectures.claude.com/genome-gazing/4" target="_blank" rel="noopener">Original #4</a>
+        <a href="https://github.com/StephenGoldstein/claude-conjectures/blob/main/conjecture-4-soil-23rd-aa/README.md">README</a>
+        <a href="https://github.com/StephenGoldstein/claude-conjectures/blob/main/conjecture-4-soil-23rd-aa/METHODS.md">Methods</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="container main-content">
+
+  <!-- ==================== TAB 1: DEBRIEF & SCORECARD ==================== -->
+  <section class="tab-panel active" id="tab-overview">
+    <div class="metrics-strip">
+      <div>
+        <div class="metric-val">33 / 34</div>
+        <div class="metric-lbl">Canon. tRNA Loss</div>
+        <div class="metric-sub">97.1% vs 15.5% (P=8.8e-22)</div>
+      </div>
+      <div>
+        <div class="metric-val">3.76&times;</div>
+        <div class="metric-lbl">Exported GAA</div>
+        <div class="metric-sub">52.2% vs 13.9% (P=3.0e-8)</div>
+      </div>
+      <div>
+        <div class="metric-val">P = 2.6e-56</div>
+        <div class="metric-lbl">3D Surface rSASA</div>
+        <div class="metric-sub">0.448 vs 0.253 (42/43 AFDB)</div>
+      </div>
+      <div>
+        <div class="metric-val">11/11 vs 0/8</div>
+        <div class="metric-lbl">Blind GAA Codons</div>
+        <div class="metric-sub">H&ge;16 (P=1.3e-5; 6 dual)</div>
+      </div>
+      <div>
+        <div class="metric-val">+1.41 ppm</div>
+        <div class="metric-lbl">Float64 y1 Hcy</div>
+        <div class="metric-sub">184.0277 Da (&minus;51.3 off HCl)</div>
+      </div>
+      <div>
+        <div class="metric-val">2.23&times;</div>
+        <div class="metric-lbl">LeuRS2 Pocket</div>
+        <div class="metric-sub">85.2 &rarr; 190.4 &Aring;&sup3; (K45/Q521)</div>
+      </div>
+    </div>
+
+    <div class="ed-note ed-note-teal" style="margin-top:0;">
+      <strong>TL;DR:</strong> Four independent computational pillars converge on the <strong>exact same secreted <code>Palsa-744</code> proteins, residues, and catalytic atoms</strong>, strongly supporting both the core <code>GAA</code> &rarr; L-homocysteate genetic code expansion and Follow-up #1 (<em>acid-proof permanent negative surface charge</em>). We also solve Anthropic's 2-lineage non-<code>MetM2</code> anomaly (<code>g__Conexibacter</code> &amp; <code>g__JAAYBF01</code> giant-D-loop <code>tRNA(UUC)</code> + spare <code>LeuRS2</code>) and reframe Follow-up #2 (order-wide Actinobacterial loss of <code>MnmE</code>/<code>MnmG</code>). Recombinant <code>MetM2</code> catalysis and <code>LeuRS2</code> HCA-vs-Glu biochemical selectivity remain the decisive wet-lab tests.
+    </div>
+
+    <div class="sec-header">
+      <h2 class="sec-title">Debrief of Anthropic's Conjecture #4 &amp; Follow-ups</h2>
+      <p class="sec-sub">
+        <a href="https://conjectures.claude.com/genome-gazing/4" target="_blank" rel="noopener">Conjecture #4</a>
+        proposed that soil bacteria in order <em>Solirubrobacterales</em> reassign the glutamate codon <code>GAA</code> to a 23rd amino acid (L-homocysteate) via a specialized <code>LeuRS2</code> + <code>MetM2</code> + enlarged-D-loop <code>tRNA(UUC)</code> cassette. Select each pillar below to compare Anthropic's original evidence against what our 4-worker swarm independently verified, refuted, or solved.
+      </p>
+    </div>
+
+    <div class="ctl-row" id="debriefBtns">
+      <button class="ctl-btn active" data-db="p1">Pillar 1: Genomes, Anomaly &amp; Follow-up #2</button>
+      <button class="ctl-btn" data-db="p2">Pillar 2: Follow-up #1 Acid-Proof Charge</button>
+      <button class="ctl-btn" data-db="p3">Pillar 3: Raw PRIDE MS, 34S &amp; y1</button>
+      <button class="ctl-btn" data-db="p4">Pillar 4: 3D LeuRS2 &amp; MetM2 Geometry</button>
+    </div>
+    <div id="debriefPanel"></div>
+
+    <div class="sub-block">
+      <div class="sub-head">
+        <h3 class="sub-title">At-a-glance adjudication scorecard</h3>
+        <span class="sub-note">All metrics verified from <code>results/*.json</code> and audited by fresh-context QC (<code>qc-c4-1</code>)</span>
+      </div>
+      <div class="tbl-scroll">
+        <table class="booktabs">
+          <thead>
+            <tr>
+              <th>Pillar / Question</th>
+              <th>Anthropic's Claim / Open Puzzle</th>
+              <th>Our Independent Swarm Audit</th>
+              <th>Adjudication</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Machinery, 2-lineage anomaly &amp; Follow-up #2</strong></td>
+              <td><code>LeuRS2 + MetM2 + 96-nt tRNA(UUC)</code>; unexplained catalytic <code>GAA</code> depletion in 2 non-<code>MetM2</code> lineages; Follow-up #2 on wobble <code>U34</code> modification.</td>
+              <td><code>333</code> genomes (<code>146/146</code> genera): <code>33/34</code> lose canon. <code>tRNA(UUC)</code> (<em>P</em> = <code>8.8&times;10<sup>&minus;22</sup></code>), <code>0/34</code> <code>MetO</code>, <code>42/83</code> soil smRNA <code>3&prime;-CC/CCA</code>. <strong>Anomaly solved:</strong> <code>Conexibacter</code> &amp; <code>JAAYBF01</code> pair <code>~200-nt</code> giant tRNA + spare <code>LeuRS2</code> (<code>14.2&times;</code> / <code>55.8&times;</code> drop; spare alone flat). <code>MnmE/MnmG</code> absent order-wide (~99%); <code>MnmA</code> kept (<code>97.1%</code>).</td>
+              <td><span class="rating rating-high">Confirmed</span><span class="rating-sub">Anomaly &amp; F#2 solved</span></td>
+            </tr>
+            <tr class="row-tint">
+              <td><strong>2. Follow-up #1: acid-proof permanent negative charge</strong></td>
+              <td>Do exported proteins need permanent sulfonate negative charge (<code>pK<sub>a</sub> &lt; 1</code>) in acidic soil?</td>
+              <td>Exported mature domains hit <strong>52.2% GAA</strong> (lipoproteins <code>63.1%</code>) vs <code>13.9%</code> cytosolic (<code>3.76&times;</code>, controls <code>1.02&times;</code>); dual-TM OUT &gt; IN (<em>P</em> = <code>1.5&times;10<sup>&minus;17</sup></code>); cross-family <code>Z = +9.59</code> (<code>81.9%</code> <em>de novo</em> non-Glu); <code>E/(D+E)</code> inversion (<em>P</em> = <code>2.9&times;10<sup>&minus;9</sup></code>); acidic biome <code>OR = 3.88</code> (<em>P</em> = <code>2.4&times;10<sup>&minus;20</sup></code>); <strong>3D outer-surface rSASA <code>0.448</code> vs <code>0.253</code></strong> (<em>P</em> = <code>2.6&times;10<sup>&minus;56</sup></code>, <code>42/43</code> AFDB).</td>
+              <td><span class="rating rating-high">Strongly Supported</span><span class="rating-sub">4 independent modalities</span></td>
+            </tr>
+            <tr>
+              <td><strong>3. Blind raw-spectra MS/MS, MS1 <sup>34</sup>S &amp; float64 y1</strong></td>
+              <td>Targeted search on Swedish palsa MS/MS + MS1 <code><sup>34</sup>S</code> excess; <code>E+HCl</code> adduct &amp; neutral-loss caveats; Dutch farm unmodified dropout.</td>
+              <td>First blind 29-channel re-search (<code>193,995</code> Palsa + <code>189,912</code> Fen/Bog MS2 vs <code>14.96M</code> T / <code>14.88M</code> D): <strong><code>6/0</code> (H&ge;17), <code>3/0</code> (H&ge;21)</strong>; rejects <code>E+HCl</code> (<em>P</em> = <code>6.2&times;10<sup>&minus;6</sup></code>); blind mod-<code>E</code> <code>GAA</code> <code>11/11</code> vs <code>0/8</code> unmod (<em>P</em> = <code>1.3&times;10<sup>&minus;5</sup></code>; <code>6</code> dual-codon); <code>8/10</code> <code>Palsa-744</code> SP+; float64 <code>y1 = 184.027679 Da</code> (<code>+1.41 ppm</code>), <code>0/94</code> <code>&minus;H<sub>2</sub>SO<sub>3</sub></code>; real MS1 <code>+0.75 S</code> clean QC (<code>&minus;3.4 mDa</code>, <em>P</em> = <code>0.020</code>). Farm dropout confounded by GC3 (<code>AAA</code> <code>OR=0.14</code>).</td>
+              <td><span class="rating rating-high">Strongly Supported</span><span class="rating-sub">Real raw spectra + y1</span></td>
+            </tr>
+            <tr class="row-tint">
+              <td><strong>4. 3D catalytic geometry of LeuRS2 &amp; MetM2</strong></td>
+              <td>Proposed sulfonate-binding <code>LeuRS2</code> pocket, disabled CP1 editing, and <code>MetM2</code> sulfite-using homocysteate synthase.</td>
+              <td><code>AF-A0A1M3BLX3</code> pocket expands <strong>2.23&times;</strong> (<code>85.2 &rarr; 190.4 &Aring;&sup3;</code>) with conserved <code>K45/Q521</code> (<code>10/10</code>) + <code>S48</code> (<code>9/10</code>) tridentate <code>&minus;SO<sub>3</sub><sup>&minus;</sup></code> coordination (<code>3.14&ndash;3.48 &Aring;</code>); CP1 <code>73%</code> clash; <code>65-aa</code> CTD deleted; spare <code>LeuRS2</code> lack pocket (<code>Conexibacter W499</code> plug). <code>MetM2</code> loses <code>MetO</code> (<code>0/6</code>) and doubles basic channel (<code>3 &rarr; 6</code>), <strong>but retains <code>Y218</code></strong> rather than CapA2's <code>1.96 &Aring;</code> <code>Arg215</code>.</td>
+              <td><span class="rating rating-mod">Supported + Caveat</span><span class="rating-sub">Wet-lab kinetics needed</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 2: GENOMES & ANOMALY ==================== -->
+  <section class="tab-panel" id="tab-genomics">
+    <div class="sec-header">
+      <h2 class="sec-title">Pillar 1 &middot; 333-Genome Census, 2-Lineage Anomaly &amp; Follow-up #2</h2>
+      <p class="sec-sub">
+        Auditing 100% of GTDB R232 <em>Solirubrobacterales</em> genera (<code>146/146</code> genera, <code>333</code> genomes, <code>1,129,924</code> CDS) against live Swiss-Prot catalytic/binding Glu annotations across <code>202</code> universal bacterial enzymes, plus <code>33.9M</code> ligated soil small-RNA reads (<code>PRJNA1107220</code>).
+      </p>
+    </div>
+
+    <div class="ctl-row" id="genMetricBtns">
+      <button class="ctl-btn active" data-gm="cat">Catalytic / metal-binding Glu GAA (%)</button>
+      <button class="ctl-btn" data-gm="c95">&ge;95%-conserved non-catalytic Glu GAA (%)</button>
+      <button class="ctl-btn" data-gm="gw">Genome-wide median GAA (%)</button>
+    </div>
+    <div id="genBars"></div>
+    <div id="genNote" class="ed-note ed-note-indigo"></div>
+
+    <div class="sub-block">
+      <div class="sub-head">
+        <h3 class="sub-title">Within-genus natural experiments &amp; 2-lineage anomaly table</h3>
+        <span class="sub-note">Source: <code>results/genomics_audit.json</code> &middot; Spare <code>LeuRS2</code> alone = null; <code>spare LeuRS2 + ~200-nt giant tRNA</code> = <code>14.2&times;</code> / <code>55.8&times;</code> collapse</span>
+      </div>
+      <div class="tbl-scroll">
+        <table class="booktabs">
+          <thead>
+            <tr>
+              <th>Lineage / Cohort</th>
+              <th>n</th>
+              <th>LeuRS2 / MetM2</th>
+              <th>Extra tRNA(UUC)</th>
+              <th>Canon. UUC</th>
+              <th>Catalytic GAA</th>
+              <th>&ge;95% Non-cat. GAA</th>
+            </tr>
+          </thead>
+          <tbody id="anomalyTbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="sub-block">
+      <div class="sub-head">
+        <h3 class="sub-title">Follow-up #2: Wobble <code>U34</code> modification machinery &amp; soil small-RNA <code>3&prime;-CCA</code></h3>
+        <span class="sub-note">Why the 96-nt tRNA reads <code>GAA</code> cleanly without spilling onto <code>GAG</code></span>
+      </div>
+      <div class="cols-2 prose">
+        <div>
+          <h3>Order-wide Actinobacterial pre-adaptation</h3>
+          <ul>
+            <li><strong><code>MnmE</code> &amp; <code>MnmG</code> are absent across ~99% of ALL <em>Solirubrobacterales</em></strong> (<code>0.0%</code> targets vs <code>0.4%</code> controls) &mdash; proving the lack of <code>xm<sup>5</sup>U34</code> is an ancestral Actinobacterial background, not a target-specific exclusion by the enlarged D-loop.</li>
+            <li><strong><code>MnmA</code> (<code>s<sup>2</sup>U34</code>) is preserved in <code>97.1%</code> (<code>33/34</code>) of targets</strong> (<code>33/33</code> intact <code>SGGxDS</code> catalytic motif) alongside canonical <code>tRNA-Glu(CUC)</code> (<code>91.2%</code>), while the <code>&lt;400-aa</code> <code>GluQ</code> paralog is selectively shed (<code>5.9%</code> vs <code>47.2&ndash;92.9%</code>).</li>
+            <li><strong>Single target active-site exception:</strong> <code>18/18</code> raw active-site <code>GAA</code> hits in targets map to one conserved transketolase site (<code>tkt E419</code> in <code>6/8</code> <code>VAYN01</code> genomes); all other 8 target genera are <strong><code>0/1,892</code> (<code>0.00%</code>)</strong>.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Living-soil small-RNA <code>3&prime;-CCA</code> maturation</h3>
+          <ul>
+            <li><strong><code>0/32</code> target genomes encode a genomic <code>3&prime;-CCA</code></strong> on the 96-nt <code>tRNA(UUC)</code> (all terminate at discriminator <code>A73</code>).</li>
+            <li>Across <code>3</code> independent ligated bulk-soil small-RNA runs in <code>PRJNA1107220</code> (<code>33.91M</code> raw reads: <code>SRR28876308</code> <code>16/27</code>, <code>SRR28876338</code> <code>15/31</code>, <code>SRR28876379</code> <code>11/25</code>), <strong><code>42/83</code> (<code>50.6%</code>)</strong> carry untemplated post-transcriptional <code>+CC</code>/<code>+CCA</code> directly before the Illumina ligation adapter.</li>
+            <li><strong>Bonus anomaly confirmation:</strong> <code>SRR28876338</code> also recovers <code>1/1</code> mature untemplated <code>+CC</code> read from the newly discovered <code>~200-nt</code> giant-D-loop <code>tRNA(UUC)</code>.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="fig-frame">
+      <img src="figures/fig1_genomics_anomaly_and_trna.png" alt="Figure 1" onclick="openLB(this.src)" />
+      <div class="fig-cap"><strong>Figure 1.</strong> Catalytic vs &ge;95%-conserved non-catalytic <code>GAA</code> usage across 333 GTDB R232 genomes resolving the 2-lineage anomaly via within-genus natural experiments (<strong>a</strong>); tRNA loss and Follow-up #2 wobble <code>U34</code> machinery heatmap (<strong>b</strong>); target cassette synteny and 0/34 <code>MetO</code> absence (<strong>c</strong>); and untemplated <code>3&prime;-CC/CCA</code> maturation across 33.9M bulk-soil small-RNA reads (<strong>d</strong>). Click to zoom.</div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 3: ACID-PROOF CHARGE (FOLLOW-UP #1) ==================== -->
+  <section class="tab-panel" id="tab-acid">
+    <div class="sec-header">
+      <h2 class="sec-title">Pillar 2 &middot; Follow-up #1: Acid-Proof Permanent Negative Surface Charge</h2>
+      <p class="sec-sub">
+        At acidic soil/periplasmic pH (<code>3.5&ndash;4.5</code>), glutamate (<code>pK<sub>a</sub> &approx; 4.25</code>) protonates and loses its negative charge, whereas homocysteate sulfonate (<code>pK<sub>a</sub> &lt; 1</code>) stays permanently ionized (<code>&minus;1</code>). Slide soil pH below to inspect four real exported <code>Palsa-744</code> proteins, then compare subcellular polarity, biome acidity, and 3D outer-surface confinement.
+      </p>
+    </div>
+
+    <div class="sub-head">
+      <h3 class="sub-title">Interactive acid-pH Henderson&ndash;Hasselbalch charge simulator</h3>
+      <span class="sub-note">Soil / Periplasmic pH: <strong class="mono" id="phVal" style="color:var(--ink);font-size:14px;">4.0</strong> &nbsp;<input id="phSlider" type="range" min="2.5" max="7.5" step="0.1" value="4.0" oninput="updatePH()" style="width:240px;vertical-align:middle;" /></span>
+    </div>
+    <div class="sim-bar-wrap" id="simCards"></div>
+    <div class="ed-note ed-note-verm">
+      <strong>Proteome-wide biophysical impact:</strong> Replacing <code>GAA</code> Glu with permanently anionic homocysteate shifts exported mature domains by median <strong>&Delta;Z = &minus;9.99 at pH 3.5</strong> (and <code>&minus;7.54</code> at pH 4.0), increasing net-anionic exported proteins <strong>26.7&times;</strong> at pH 3.5 (<code>0.30% &rarr; 8.01%</code>) and abolishing the conventional control surface shift from Glu toward lower-pK<sub>a</sub> Asp (<code>E/(D+E)</code> 2&times;2 interaction <em>P</em> = <code>2.9&times;10<sup>&minus;9</sup></code>).
+    </div>
+
+    <div class="sub-block">
+      <div class="sub-head">
+        <h3 class="sub-title">Topological polarity, <em>de novo</em> recruitment &amp; acidic biome enrichment</h3>
+        <span class="sub-note">Switch views below &middot; Source: <code>results/acid_charge_audit.json</code> &amp; <code>results/structure_audit.json</code></span>
+      </div>
+      <div class="ctl-row" id="acidBtns">
+        <button class="ctl-btn active" data-ac="subcell">Subcellular &amp; Dual-TM Polarity</button>
+        <button class="ctl-btn" data-ac="biome">Microflora Danica Biomes (n=1,128)</button>
+        <button class="ctl-btn" data-ac="origin">De Novo Origin &amp; 3D rSASA (65 AFDB)</button>
+      </div>
+      <div id="acidPanel"></div>
+    </div>
+
+    <div class="fig-frame">
+      <img src="figures/fig2_acid_charge_and_3d_surface.png" alt="Figure 2" onclick="openLB(this.src)" />
+      <div class="fig-cap"><strong>Figure 2.</strong> Subcellular (26 target vs 23 GC-matched control genomes) and dual-TM topological <code>GAA</code> enrichment (<strong>a</strong>); sister-control ancestral residues proving 81.9% <em>de novo</em> non-Glu recruitment at cross-family conserved exported <code>GAA</code> sites (<strong>b</strong>); single-study Microflora Danica (<code>PRJEB58634</code>, 1,128 habitat-classified of 1,141 MAGs) acidic biome enrichment (<strong>c</strong>); and 3D relative solvent accessibility (<code>rSASA</code>) across 65 exact <code>70-9</code> AFDB structures (<strong>d</strong>). Click to zoom.</div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 4: RAW PRIDE MS & PSM BROWSER ==================== -->
+  <section class="tab-panel" id="tab-ms">
+    <div class="sec-header">
+      <h2 class="sec-title">Pillar 3 &middot; Blind 29-Channel Raw PRIDE Re-Search, MS1 <sup>34</sup>S &amp; Float64 <code>y1</code></h2>
+      <p class="sec-sub">
+        Searching <code>193,995</code> Swedish palsa MS2 spectra (<code>PXD009096</code>, 34 fractions) and <code>189,912</code> Fen/Bog negative-control MS2 spectra blindly against <code>14.96M</code> target / <code>14.88M</code> decoy peptides from matched metagenome <code>ERZ28653421</code> with zero codon or taxonomic priors, followed by HTTP-Range <code>indexedmzML</code> MS1 <sup>34</sup>S envelope streaming and float64 MS2 <code>y1</code> verification.
+      </p>
+    </div>
+
+    <div class="ctl-row" id="msBtns">
+      <button class="ctl-btn active" data-ms="channels">Blind 29-Channel Search Leaderboard</button>
+      <button class="ctl-btn" data-ms="ms1_clean">MS1 34S Envelopes (Clean QC, n=14 vs 27)</button>
+      <button class="ctl-btn" data-ms="ms1_anth">MS1 34S Envelopes (Anthropic Filter, n=11 vs 25)</button>
+      <button class="ctl-btn" data-ms="y1">Float64 y1 Ion &amp; Neutral-Loss Forensics</button>
+    </div>
+    <div id="msPanel"></div>
+
+    <div class="sub-block">
+      <div class="sub-head">
+        <h3 class="sub-title">Interactive blind Swedish Palsa PSM browser (<code>n = 31</code> top modified PSMs)</h3>
+        <span class="sub-note">Click any column header to sort &middot; Full untruncated taxonomy from <code>results/ms_top_psms.tsv</code></span>
+      </div>
+      <div class="ctl-row">
+        <input id="psmFilter" class="ctl-input" type="text" placeholder="Filter peptide, codon, or taxon..." oninput="renderPSMs()" style="min-width:240px;" />
+        <select id="spFilter" class="ctl-select" onchange="renderPSMs()">
+          <option value="all">All 31 top blind PSMs</option>
+          <option value="p744">g__Palsa-744 only</option>
+          <option value="sp">Sec/Tat signal-peptide only</option>
+          <option value="dual">Single-spectrum dual-codon (GAA+GAG)</option>
+        </select>
+        <span class="sub-note" id="psmCount"></span>
+      </div>
+      <div class="tbl-scroll tall">
+        <table class="booktabs">
+          <thead>
+            <tr>
+              <th class="sortable" onclick="sortPSMs('pep', this)">Peptide &#8597;</th>
+              <th class="sortable" onclick="sortPSMs('H', this)">H-score &#8595;</th>
+              <th class="sortable" onclick="sortPSMs('dU', this)">&Delta;Unmod &#8597;</th>
+              <th class="sortable" onclick="sortPSMs('mod_c', this)">Mod &#8597;</th>
+              <th class="sortable" onclick="sortPSMs('codons', this)">All E &#8597;</th>
+              <th class="sortable" onclick="sortPSMs('ppm', this)">Calib ppm &#8597;</th>
+              <th class="sortable" onclick="sortPSMs('hcl', this)">HCl ppm &#8597;</th>
+              <th class="sortable" onclick="sortPSMs('S', this)">MS1 +S &#8597;</th>
+              <th class="sortable" onclick="sortPSMs('dM2', this)">M+2 Da &#8597;</th>
+              <th class="sortable" onclick="sortPSMs('sp', this)">SP? &#8597;</th>
+              <th class="sortable" onclick="sortPSMs('tax', this)">Taxonomy / 7-mer Support &#8597;</th>
+            </tr>
+          </thead>
+          <tbody id="psmBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="fig-frame">
+      <img src="figures/fig3_raw_ms_isotopes_and_y1.png" alt="Figure 3" onclick="openLB(this.src)" />
+      <div class="fig-cap"><strong>Figure 3.</strong> Blind 29-channel mass-shift and isobar search in <code>PXD009096</code> Swedish palsa vs Fen/Bog controls (<strong>a</strong>); calibrated precursor mass errors rejecting <code>E + HCl</code> (<em>P</em> = <code>6.2&times;10<sup>&minus;6</sup></code>) and blind modified-vs-unmodified <code>GAA</code> share (<strong>b</strong>); real Orbitrap MS1 <sup>34</sup>S dose&ndash;response under unified clean QC (<strong>c</strong>); and direct float64 MS2 <code>y1</code> / <code>y2</code> mass accuracy and 0/94 <code>&minus;H<sub>2</sub>SO<sub>3</sub></code> neutral-loss test on <code>TTSAEAVIKSE</code> (<strong>d</strong>). Click to zoom.</div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 5: 3D GEOMETRY ==================== -->
+  <section class="tab-panel" id="tab-struct">
+    <div class="sec-header">
+      <h2 class="sec-title">Pillar 4 &middot; 3D Catalytic Geometry of <code>LeuRS2</code> &amp; <code>MetM2</code></h2>
+      <p class="sec-sub">
+        Quantitative 3D superpositions of <code>70-9</code> <code>LeuRS2</code> (<code>AF-A0A1M3BLX3</code>, core RMSD <code>1.12 &Aring;</code> vs crystal <code>4AQ7</code>) and <code>MetM2</code> (<code>AF-A0A1M3BM49</code>, <code>0.99 &Aring;</code> vs same-genome canonical <code>AF-A0A1M3BK71</code>) against crystal complexes <code>4AQ7</code>, <code>2V0C</code>, <code>1N78</code>, <code>1V7C</code>, and <code>9K3O</code>, cross-checked across 10 target sequences (all 9 GTDB genera + <code>70-9</code> ref) and 3 spare-only lineages.
+      </p>
+    </div>
+
+    <div class="ctl-row" id="structBtns">
+      <button class="ctl-btn active" data-st="pocket">LeuRS2 Cavity Expansion &amp; Triad</button>
+      <button class="ctl-btn" data-st="coord">HCA vs L-Glu Donor Distances</button>
+      <button class="ctl-btn" data-st="metm2">MetM2 Channel, MetO Loss &amp; Y218 Caveat</button>
+      <button class="ctl-btn" data-st="af3">Staged AlphaFold 3 Payloads (4 Jobs)</button>
+    </div>
+    <div id="structPanel"></div>
+
+    <div class="fig-frame">
+      <img src="figures/fig4_leurs2_metm2_catalytic_geometry.png" alt="Figure 4" onclick="openLB(this.src)" />
+      <div class="fig-cap"><strong>Figure 4.</strong> Amino-acid binding cavity expansion (2.23&times;) and hydrophobicity drop in <code>70-9</code> <code>LeuRS2</code> vs canonical and spare <code>LeuRS2</code> controls (<strong>a</strong>); tridentate <code>&minus;SO<sub>3</sub><sup>&minus;</sup></code> donor&ndash;oxygen distances for L-homocysteate vs L-glutamate (<strong>b</strong>); CP1 editing collapse (24/33 clashes) and 65-aa CTD deletion rewiring tRNA contacts (<strong>c</strong>); and <code>MetM2</code> basic channel doubling (3 &rarr; 6), <code>MetO</code> loss, and <code>Y218</code> catalytic comparison to <code>9K3O</code> CapA2 (<strong>d</strong>). Click to zoom.</div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 6: FIGURES GALLERY ==================== -->
+  <section class="tab-panel" id="tab-figures">
+    <div class="sec-header">
+      <h2 class="sec-title">Publication Figures (1&ndash;4)</h2>
+      <p class="sec-sub">
+        All four multi-panel figures follow <code>style/figure_style.py</code> (300-DPI PNG + editable SVG, pure white background, programmatically verified <code>&ge; 9.0 pt</code> minimum font, generated deterministically from <code>results/</code> and <code>data/</code>). Click any figure to open full-resolution lightbox.
+      </p>
+    </div>
+
+    <div class="fig-frame">
+      <img src="figures/fig1_genomics_anomaly_and_trna.png" alt="Figure 1" onclick="openLB(this.src)" />
+      <div class="fig-cap"><strong>Figure 1 &middot; Comparative genomics, 2-lineage anomaly causal dissection &amp; soil small-RNA CCA maturation.</strong> Live Swiss-Prot catalytic vs non-catalytic <code>GAA</code> across 333 genomes (<strong>a</strong>); tRNA loss &amp; Follow-up #2 wobble <code>U34</code> machinery (<strong>b</strong>); cassette synteny &amp; 0/34 <code>MetO</code> absence (<strong>c</strong>); and <code>PRJNA1107220</code> untemplated <code>3&prime;-CC/CCA</code> across 33.9M reads (<strong>d</strong>).</div>
+    </div>
+    <div class="fig-frame">
+      <img src="figures/fig2_acid_charge_and_3d_surface.png" alt="Figure 2" onclick="openLB(this.src)" />
+      <div class="fig-cap"><strong>Figure 2 &middot; Follow-up #1: Acid-proof permanent negative surface charge.</strong> Subcellular and dual-TM topological <code>GAA</code> polarity (<strong>a</strong>); 81.9% <em>de novo</em> non-Glu recruitment at cross-family conserved exported <code>GAA</code> sites (<strong>b</strong>); Microflora Danica <code>PRJEB58634</code> acidic biome enrichment across 1,128 classified MAGs (<strong>c</strong>); and 3D outer-surface <code>rSASA</code> confinement across 65 exact <code>70-9</code> AFDB structures (<strong>d</strong>).</div>
+    </div>
+    <div class="fig-frame">
+      <img src="figures/fig3_raw_ms_isotopes_and_y1.png" alt="Figure 3" onclick="openLB(this.src)" />
+      <div class="fig-cap"><strong>Figure 3 &middot; First blind raw-spectra PRIDE re-search, real MS1 <sup>34</sup>S &amp; float64 <code>y1</code> forensics.</strong> Blind 29-channel search across 193,995 Palsa vs 189,912 Fen/Bog MS2 spectra (<strong>a</strong>); calibrated precursor mass errors rejecting <code>E+HCl</code> &amp; blind <code>GAA</code> occupancy (<strong>b</strong>); empirical Orbitrap MS1 <sup>34</sup>S dose&ndash;response under clean QC (<strong>c</strong>); and float64 MS2 <code>y1</code> / <code>y2</code> + neutral-loss verification on <code>TTSAEAVIKSE</code> (<strong>d</strong>).</div>
+    </div>
+    <div class="fig-frame">
+      <img src="figures/fig4_leurs2_metm2_catalytic_geometry.png" alt="Figure 4" onclick="openLB(this.src)" />
+      <div class="fig-cap"><strong>Figure 4 &middot; 3D catalytic geometry of <code>LeuRS2</code> and <code>MetM2</code>.</strong> <code>LeuRS2</code> cavity expansion (2.23&times;) vs canonical &amp; spare controls (<strong>a</strong>); tridentate <code>&minus;SO<sub>3</sub><sup>&minus;</sup></code> donor distances for L-homocysteate vs L-glutamate (<strong>b</strong>); CP1 editing collapse &amp; 65-aa CTD deletion (<strong>c</strong>); and <code>MetM2</code> basic channel doubling, <code>MetO</code> loss &amp; <code>Y218</code> comparison to <code>9K3O</code> CapA2 (<strong>d</strong>).</div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 7: CAVEATS & BENCH TESTS ==================== -->
+  <section class="tab-panel" id="tab-caveats">
+    <div class="sec-header">
+      <h2 class="sec-title">Open Caveats, Decisive Bench Tests &amp; Swarm Telemetry</h2>
+      <p class="sec-sub">
+        Where computational evidence stops, which wet-lab experiments close the remaining mechanistic loops, and the exact reproducible code &amp; 6-agent compute manifest.
+      </p>
+    </div>
+
+    <details class="ed-qa" open>
+      <summary>1. MetM2 direct sulfite mechanism &amp; LeuRS2 HCA-vs-Glu selectivity (decisive wet-lab tests)</summary>
+      <div class="qa-body">
+        <p>Unlike convergently evolved CBS-family cysteate synthase <code>9K3O</code> CapA2 (which clamps sulfite directly with <code>Arg215</code> at <code>1.96 &Aring;</code>), <code>MetM2</code> retains <code>Tyr218</code> at the immediate 3 &Aring; site rather than introducing a direct sulfite-clamping Arg — though it loses <code>MetO</code> (<code>0/6</code>), shifts the MetO-docking loop <code>13.76 &Aring;</code>, and doubles basic channel residues (<code>3 &rarr; 6</code>). Similarly, in our rigid AF2 <code>LeuRS2</code> pocket, L-glutamate sits <code>0.35&ndash;0.49 &Aring;</code> farther from <code>K45/Q521</code> (and <code>&gt;4.2 &Aring;</code> from <code>S48</code>) without a rigid steric clash. <strong>Decisive bench tests:</strong> (i) express recombinant <code>70-9</code>/<code>Palsa-744</code> <code>MetM2</code> + PLP + <em>O</em>-phospho-L-homoserine + bisulfite (LC-MS detection of L-homocysteate); (ii) <em>in vitro</em> aminoacylation of <code>96-nt tRNA(UUC)</code> by recombinant <code>LeuRS2</code> comparing <em>k</em><sub>cat</sub>/<em>K</em><sub>M</sub> on L-homocysteate vs L-glutamate and L-leucine; (iii) run the 4 staged AlphaFold 3 ternary-complex jobs in <code>data/structures/af3_jobs.json</code>.</p>
+      </div>
+    </details>
+
+    <details class="ed-qa">
+      <summary>2. Three metaproteomic caveats quantified by our blind re-search</summary>
+      <div class="qa-body">
+        <p><strong>(i) Small-<em>n</em> decoy MS1 <sup>34</sup>S variance:</strong> Unfiltered decoys (<code>n = 8</code>) show positive <code><sup>34</sup>S</code> area skew (<code>+0.710 S</code>; clean QC <code>n = 3</code> span <code>[0.182, 0.213, 1.207]</code>, median <code>+0.213 S</code>), proving MS1 <sup>34</sup>S alone is supportive alongside MS2/codon/taxonomy rather than standalone proof. <strong>(ii) Mass-defect gap artifact:</strong> Naive random <code>.30/.40 Da</code> shifted controls fall in the forbidden peptide mass-defect gap (<code>0.00</code> hits) and underestimate false matches ~10&times; compared to mass-defect-matched <code>.967 Da</code> controls. <strong>(iii) Dutch farm soil (<code>PXD011738</code>) GC3 dropout confound:</strong> Unmodified target <code>GAA</code> dropout (<code>OR = 0.08</code>) is heavily confounded by high-expression GC3 bias (Lys <code>AAA</code> drops nearly identically: <code>OR = 0.14</code>, <em>P</em> = <code>4.2&times;10<sup>&minus;10</sup></code>).</p>
+      </div>
+    </details>
+
+    <details class="ed-qa">
+      <summary>3. Single VAYN01 active-site GAA exception (tkt E419)</summary>
+      <div class="qa-body">
+        <p>Across all <code>34</code> complete target genomes, <code>100%</code> (<code>18/18</code>) of raw Swiss-Prot active-site <code>GAA</code> hits map to a single conserved transketolase residue (<code>tkt E419</code>, TPP <code>N1&prime;</code> H-bond partner) in <code>6/8</code> <code>g__VAYN01</code> genomes; all other <code>8</code> target genera record <strong><code>0/1,892</code> (<code>0.00%</code>)</strong>. Because TPP <code>N1&prime;</code> requires a negatively charged H-bond acceptor rather than acid/base proton shuttling, <code>VAYN01</code> <code>tkt E419</code> may tolerate (or exploit) a permanently anionic sulfonate — or reflect local <code>GAA</code> ambiguity in <code>VAYN01</code>.</p>
+      </div>
+    </details>
+
+    <details class="ed-qa">
+      <summary>4. What is the ~200-nt giant-D-loop tRNA(UUC) + spare LeuRS2 system doing in Conexibacter &amp; JAAYBF01?</summary>
+      <div class="qa-body">
+        <p>Our within-genus natural experiments prove that <code>spare LeuRS2 + ~200-nt giant tRNA(UUC)</code> causes a massive catalytic <code>GAA</code> collapse (<code>14.2&times;</code> in <code>Conexibacter</code>, <code>55.8&times;</code> in <code>JAAYBF01</code>), even though neither genus carries <code>MetM2</code> and neither spare <code>LeuRS2</code> carries the sulfonate-binding <code>K45/Q521</code> triad (<code>Conexibacter</code> inserts a bulky <code>G529&rarr;W499</code> plug; <code>JAAYBF01</code> inserts acidic <code>S496&rarr;D</code>). Determining what amino acid (likely leucine or another canonical/non-canonical substrate) is charged onto the <code>~200-nt</code> giant tRNA is an exciting independent follow-up.</p>
+      </div>
+    </details>
+
+    <div class="sub-block">
+      <div class="sub-head">
+        <h3 class="sub-title">6-agent swarm &amp; fresh-context QC compute telemetry</h3>
+        <span class="sub-note">Extracted reproducibly via <code>scripts/extract_telemetry.py</code> &middot; All agents: Gemini 4 Neon (High)</span>
+      </div>
+      <div class="tbl-scroll">
+        <table class="booktabs">
+          <thead>
+            <tr>
+              <th>Coded Session</th>
+              <th>Role</th>
+              <th>Wall / Active</th>
+              <th>Calls</th>
+              <th>Tools</th>
+              <th>Uncached In</th>
+              <th>Cache Reads (Hit%)</th>
+              <th>Output</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="mono">session-c4-main</td><td>Coordinator + synthesis, figures, explainer, QC fixes &amp; docs</td><td class="mono">97.2m / 82.2m</td><td class="mono">70 (+1 cp)</td><td class="mono">142</td><td class="mono">1,255,306</td><td class="mono">22,638,005 (94.8%)</td><td class="mono">169,019</td></tr>
+            <tr><td class="mono">worker-1-genomics</td><td>Pillar 1: 333-genome census, 2-lineage anomaly &amp; smRNA</td><td class="mono">42.6m / 42.6m</td><td class="mono">101</td><td class="mono">151</td><td class="mono">746,479</td><td class="mono">21,665,027 (96.7%)</td><td class="mono">173,189</td></tr>
+            <tr><td class="mono">worker-2-acid-charge</td><td>Pillar 2: Follow-up #1 acid-charge &amp; 2,592-genome biome</td><td class="mono">73.4m / 73.4m</td><td class="mono">71</td><td class="mono">94</td><td class="mono">430,324</td><td class="mono">8,683,106 (95.3%)</td><td class="mono">133,131</td></tr>
+            <tr><td class="mono">worker-3-ms-search</td><td>Pillar 3: Blind 29-ch raw MS/MS, MS1 <sup>34</sup>S &amp; float64 y1</td><td class="mono">73.2m / 73.2m</td><td class="mono">121</td><td class="mono">141</td><td class="mono">800,356</td><td class="mono">29,855,952 (97.4%)</td><td class="mono">217,010</td></tr>
+            <tr><td class="mono">worker-4-structure</td><td>Pillar 4: LeuRS2/MetM2 3D geometry &amp; 65 AFDB rSASA</td><td class="mono">42.8m / 42.8m</td><td class="mono">66</td><td class="mono">105</td><td class="mono">642,284</td><td class="mono">11,103,388 (94.5%)</td><td class="mono">158,275</td></tr>
+            <tr><td class="mono">qc-c4-1</td><td>Fresh-context adversarial QC auditor (numbers, figures, JS)</td><td class="mono">7.1m / 7.1m</td><td class="mono">19</td><td class="mono">49</td><td class="mono">311,368</td><td class="mono">4,234,563 (93.2%)</td><td class="mono">54,119</td></tr>
+            <tr class="row-tint"><td><strong>6-Agent Total</strong></td><td><strong>1 C (1,033 LOC) + 1 Bash (92 LOC) + 7 Py (3,819 LOC)</strong></td><td class="mono"><strong>97.2m wall</strong></td><td class="mono"><strong>448</strong></td><td class="mono"><strong>682</strong></td><td class="mono"><strong>4,186,117</strong></td><td class="mono"><strong>98,180,041 (95.9%)</strong></td><td class="mono"><strong>904,743</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="lightbox" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="Zoomed figure" /></div>
+
+<footer class="container site-footer">
+  <div>Independent computational stress test of <a href="https://conjectures.claude.com/genome-gazing/4" target="_blank" rel="noopener">Anthropic Claude Conjecture #4</a> &middot; Self-contained zero-dependency supplement</div>
+  <div><a href="https://github.com/StephenGoldstein/claude-conjectures/blob/main/conjecture-4-soil-23rd-aa/README.md">README</a> &middot; <a href="https://github.com/StephenGoldstein/claude-conjectures/blob/main/conjecture-4-soil-23rd-aa/METHODS.md">Online Methods</a> &middot; <a href="https://github.com/StephenGoldstein/claude-conjectures">Repository Index</a></div>
+</footer>
+
+<script>
+const DATA = {"cohorts": [{"label": "Targets major (CTTTCAA; 3 genera)", "n": 25, "mach": "True + MetM2", "trna": "96-nt tRNA(UUC)", "canon": "1/25", "cat": 0.4, "c95": 4.29, "gw": 19.3, "kind": "verm"}, {"label": "Targets minor (CTTTCCA; 6 genera)", "n": 9, "mach": "True + MetM2", "trna": "96-nt tRNA(UUC)", "canon": "0/9", "cat": 0.0, "c95": 3.59, "gw": 19.3, "kind": "verm"}, {"label": "Conexibacter + giant tRNA", "n": 14, "mach": "Spare only (0 MetM2)", "trna": "194–209 nt giant", "canon": "14/14", "cat": 0.23, "c95": 1.37, "gw": 6.3, "kind": "indigo"}, {"label": "Conexibacter spare-L2 only", "n": 6, "mach": "Spare only (0 MetM2)", "trna": "None (canon. only)", "canon": "6/6", "cat": 3.27, "c95": 2.17, "gw": 6.2, "kind": "slate"}, {"label": "JAAYBF01 + giant tRNA", "n": 9, "mach": "Spare only (0 MetM2)", "trna": "191–205 nt giant", "canon": "9/9", "cat": 0.05, "c95": 0.21, "gw": 2.8, "kind": "indigo"}, {"label": "JAAYBF01 sister controls", "n": 16, "mach": "None", "trna": "None (canon. only)", "canon": "13/16", "cat": 2.61, "c95": 3.2, "gw": 7.5, "kind": "teal"}, {"label": "Solirubrobacter spare-L2 only", "n": 5, "mach": "Spare only (0 MetM2)", "trna": "None (canon. only)", "canon": "5/5", "cat": 3.78, "c95": 3.52, "gw": 7.9, "kind": "slate"}, {"label": "Solirubrobacter sister controls", "n": 10, "mach": "None", "trna": "None (canon. only)", "canon": "9/10", "cat": 3.86, "c95": 5.3, "gw": 8.8, "kind": "teal"}, {"label": "Outgroup controls (other genera)", "n": 233, "mach": "None", "trna": "None (canon. only)", "canon": "197/233", "cat": 5.28, "c95": 5.42, "gw": 7.2, "kind": "teal"}], "biomes": [{"env": "Temperate heath and scrub", "total": 93, "targets": 63, "pct": 67.7, "acidic": true}, {"env": "Forests", "total": 100, "targets": 67, "pct": 67.0, "acidic": true}, {"env": "Bogs, mires and fens", "total": 61, "targets": 33, "pct": 54.1, "acidic": true}, {"env": "Freshwater", "total": 39, "targets": 23, "pct": 59.0, "acidic": false}, {"env": "Dunes", "total": 278, "targets": 115, "pct": 41.4, "acidic": false}, {"env": "Urban", "total": 39, "targets": 16, "pct": 41.0, "acidic": false}, {"env": "Coastal", "total": 134, "targets": 42, "pct": 31.3, "acidic": false}, {"env": "Grassland formations", "total": 256, "targets": 72, "pct": 28.1, "acidic": false}, {"env": "Rocky habitats and caves", "total": 65, "targets": 6, "pct": 9.2, "acidic": false}, {"env": "Fields", "total": 46, "targets": 2, "pct": 4.3, "acidic": false}, {"env": "Saltwater", "total": 17, "targets": 0, "pct": 0.0, "acidic": false}], "subcell": [{"label": "Lipoprotein mature domains", "tgt": 63.1, "ctrl": 10.9, "kind": "verm"}, {"label": "Sec-secreted mature domains", "tgt": 52.5, "ctrl": 10.7, "kind": "verm"}, {"label": "Tat-secreted mature domains", "tgt": 42.8, "ctrl": 10.1, "kind": "verm"}, {"label": "All exported mature (pooled)", "tgt": 52.2, "ctrl": 10.6, "kind": "verm"}, {"label": "TM extracellular domains (dual-TM)", "tgt": 23.2, "ctrl": 10.1, "kind": "indigo"}, {"label": "TM cytoplasmic domains (dual-TM)", "tgt": 17.7, "ctrl": 10.6, "kind": "slate"}, {"label": "Cleaved N-terminal signal peptides", "tgt": 16.7, "ctrl": 16.6, "kind": "slate"}, {"label": "Cytosolic proteins (baseline)", "tgt": 13.9, "ctrl": 10.5, "kind": "teal"}], "ms_channels": [{"label": "E→Homocysteate (+35.967 Da, Palsa)", "t17": 6, "d17": 0, "t21": 3, "kind": "verm"}, {"label": "E+K salt adduct (+37.956 Da, Palsa)", "t17": 3, "d17": 0, "t21": 0, "kind": "slate"}, {"label": "D→Cysteate exact isobar (Palsa)", "t17": 1, "d17": 0, "t21": 0, "kind": "slate"}, {"label": "M→Hcy / C→Cya / C→Sulfinic (Palsa)", "t17": 0, "d17": 0, "t21": 0, "kind": "slate"}, {"label": "10 mass-defect .967 ctrls (mean, Palsa)", "t17": 0.9, "d17": 0.3, "t21": 0, "kind": "teal"}, {"label": "12 general .30/.40 ctrls (mean, Palsa)", "t17": 0, "d17": 0, "t21": 0, "kind": "teal"}, {"label": "E→Hcy in Fen/Bog neg. ctrl (0/3 GAA)", "t17": 3, "d17": 1, "t21": 1, "kind": "indigo"}], "ms1_clean": [{"cohort": "Unmodified Palsa controls", "n": 27, "s_med": 0.002, "dm2": "2.00560 Da", "note": "Empirical zero-sulfur baseline"}, {"cohort": "Mass-defect false hits", "n": 8, "s_med": -0.048, "dm2": "2.00512 Da", "note": "Null (no excess ³⁴S)"}, {"cohort": "Non-Palsa-744 hits", "n": 8, "s_med": -0.093, "dm2": "2.00490 Da", "note": "Null (no excess ³⁴S)"}, {"cohort": "Decoy hits (small-n variance)", "n": 3, "s_med": 0.213, "dm2": "—", "note": "Individual values: [0.182, 0.213, 1.207]"}, {"cohort": "Palsa-744 1× GAA targets", "n": 11, "s_med": 0.664, "dm2": "2.00239 Da", "note": "1× added sulfur tier"}, {"cohort": "Palsa-744 2× GAA targets", "n": 3, "s_med": 1.595, "dm2": "2.00153 Da", "note": "TTSAEAVIKSE (+1.93), VAGANG… (+1.60), TESGEF… (+1.25)"}, {"cohort": "Palsa-744 pooled (all clean)", "n": 14, "s_med": 0.75, "dm2": "2.00218 Da", "note": "P = 4.3×10⁻³ vs unmod; M+2 shift −3.4 mDa (P = 0.020)"}], "ms1_anth": [{"cohort": "Unmodified Palsa controls", "n": 25, "s_med": 0.002, "dm2": "2.00557 Da", "note": "Anthropic exact filter (≥25 scans, |M+1| ≤ 7%)"}, {"cohort": "Palsa-744 1× GAA targets", "n": 9, "s_med": 0.728, "dm2": "2.00276 Da", "note": "1× added sulfur tier"}, {"cohort": "Palsa-744 2× GAA targets", "n": 2, "s_med": 1.59, "dm2": "2.00024 Da", "note": "TTSAEAVIKSE (+1.934 S) & TESGEFVIGTK (+1.245 S)"}, {"cohort": "Palsa-744 pooled (Anthropic filter)", "n": 11, "s_med": 0.772, "dm2": "2.00268 Da", "note": "P = 4.3×10⁻⁴ vs unmod; M+2 shift −2.9 mDa (P = 0.063)"}], "pockets": [{"label": "70-9 TRUE LeuRS2 (AF-A0A1M3BLX3)", "vol": 190.4, "c_atoms": 10, "triad": "K45 / Q521 / S47 / S514 (10/10); S48 (9/10, Ala in Palsa-744)", "kind": "verm"}, {"label": "Conexibacter spare LeuRS2 (AF-D3EZZ0)", "vol": 147.2, "c_atoms": 10, "triad": "No triad — G529→W499 steric plug (1.08 Å clash with HCA)", "kind": "indigo"}, {"label": "Solirubrobacter spare LeuRS2 (AF-A0A9X3MUZ0)", "vol": 140.5, "c_atoms": 12, "triad": "No triad — lacks giant/96-nt tRNA partner; zero GAA effect", "kind": "slate"}, {"label": "E. coli canonical LeuRS (PDB 4AQ7)", "vol": 104.5, "c_atoms": 16, "triad": "Hydrophobic L38 / M40 / L41 / F493 / F541", "kind": "teal"}, {"label": "Solirubrobacterales canonical LeuRS (AF-D3FAT5)", "vol": 85.2, "c_atoms": 18, "triad": "Tight hydrophobic Leu pocket; intact CP1 & 65-aa CTD", "kind": "teal"}], "sim_prots": [{"name": "OY969580.1_1446 — Giant Palsa-744 S-layer / Ig-like coat", "note": "Mature 2,812 aa (sp_end=38): 245 GAA / 47 GAG (83.9% GAA)", "D": 107, "E_gaa": 245, "E_gag": 47, "K": 166, "R": 79, "H": 40, "lipo": false}, {"name": "OY969580.1_3731 — Secreted Palsa-744 protein (3 blind MS hits)", "note": "Mature 267 aa (sp_end=34): 22 GAA / 5 GAG (81.5% GAA)", "D": 3, "E_gaa": 22, "E_gag": 5, "K": 13, "R": 4, "H": 4, "lipo": false}, {"name": "OY969580.1_3619 — Exported PBP transpeptidase (PF00905)", "note": "Mature 446 aa (sp_end=33): 15 GAA / 10 GAG (60.0% GAA)", "D": 15, "E_gaa": 15, "E_gag": 10, "K": 9, "R": 29, "H": 7, "lipo": false}, {"name": "OY969580.1_3094 — Exported FKBP lipoprotein chaperone (PF00254)", "note": "Mature 158 aa (sp_end=30, N-acyl Cys): 6 GAA / 3 GAG (66.7% GAA)", "D": 3, "E_gaa": 6, "E_gag": 3, "K": 8, "R": 4, "H": 0, "lipo": true}], "psms": [{"pep": "VAAEPSSIAYANLGDAR", "H": 32.44, "dU": 21.75, "n": 1, "codons": "A", "mod_c": "GAA", "ppm": "-0.772", "hcl": "-6.343", "S": "0.617", "dM2": "2.00189", "sp": "1", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=577_vs_231)", "y1": "0"}, {"pep": "MYGAGELGEGPLAAR", "H": 28.87, "dU": 21.12, "n": 1, "codons": "AG", "mod_c": "GAA", "ppm": "-1.229", "hcl": "-7.577", "S": "0.772", "dM2": "2.00536", "sp": "1", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=1374_vs_473)", "y1": "0"}, {"pep": "YADPSDNEELAAK", "H": 23.01, "dU": 15.44, "n": 1, "codons": "AG", "mod_c": "GAA", "ppm": "+0.683", "hcl": "-5.966", "S": "0.881", "dM2": "2.00281", "sp": "1", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=577_vs_231)", "y1": "0"}, {"pep": "QAVAAAVIASEK", "H": 19.81, "dU": 10.18, "n": 1, "codons": "A", "mod_c": "GAA", "ppm": "-0.760", "hcl": "-8.887", "S": "0.476", "dM2": "2.00036", "sp": "1", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=71_vs_47)", "y1": "0"}, {"pep": "IAEVVDYSNPSVLR", "H": 17.74, "dU": 9.17, "n": 1, "codons": "A", "mod_c": "GAA", "ppm": "+0.798", "hcl": "-5.272", "S": "-0.259", "dM2": "1.99934", "sp": "0", "tax": "non_Palsa-744_57GC(ambiguous_lowGC;7m=32_vs_45)", "y1": "0"}, {"pep": "QIEGVTNNEIAR", "H": 17.59, "dU": 8.18, "n": 1, "codons": "AG", "mod_c": "GAA", "ppm": "-6.419", "hcl": "-13.449", "S": "-1.127", "dM2": "2.00276", "sp": "0", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=26_vs_13)", "y1": "0"}, {"pep": "LIQVSAGDETDPTPGSGADVASVVR", "H": 16.86, "dU": 8.15, "n": 1, "codons": "A", "mod_c": "GAA", "ppm": "+2.270", "hcl": "-1.644", "S": "1.939", "dM2": "2.00592", "sp": "1", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=289_vs_142)", "y1": "0"}, {"pep": "VNAVEYAQDESR", "H": 16.79, "dU": 8.36, "n": 1, "codons": "AG", "mod_c": "GAA", "ppm": "-1.345", "hcl": "-8.192", "S": "-0.913", "dM2": "2.0071", "sp": "0", "tax": "non_Palsa-744_57GC(ambiguous_lowGC;7m=32_vs_45)", "y1": "0"}, {"pep": "EGVALGLPVK", "H": 16.55, "dU": 6.18, "n": 1, "codons": "A", "mod_c": "GAA", "ppm": "+1.115", "hcl": "-8.410", "S": "0.728", "dM2": "2.0018", "sp": "1", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=71_vs_47)", "y1": "0"}, {"pep": "QIEGVTNNEIAR", "H": 16.5, "dU": 6.09, "n": 1, "codons": "AG", "mod_c": "GAA", "ppm": "+1.517", "hcl": "-5.513", "S": "-5.999", "dM2": "", "sp": "0", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=26_vs_13)", "y1": "0"}, {"pep": "VNAVEYAQDESR", "H": 16.02, "dU": 8.51, "n": 1, "codons": "AG", "mod_c": "GAA", "ppm": "-2.006", "hcl": "-8.853", "S": "-6.364", "dM2": "", "sp": "0", "tax": "non_Palsa-744_57GC(ambiguous_lowGC;7m=32_vs_45)", "y1": "0"}, {"pep": "SGHVATASSLSGEVK", "H": 15.93, "dU": 6.26, "n": 1, "codons": "G", "mod_c": "GAG", "ppm": "-0.775", "hcl": "-7.392", "S": "0.073", "dM2": "2.00206", "sp": "0", "tax": "unclassified", "y1": "0"}, {"pep": "TTSAEAVIKSE", "H": 15.73, "dU": 8.92, "n": 2, "codons": "AA", "mod_c": "GAA,GAA", "ppm": "-0.313", "hcl": "-16.379", "S": "1.934", "dM2": "2.00245", "sp": "1", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=237_vs_61)", "y1": "1"}, {"pep": "VAGANGGQVAIEGHDYER", "H": 15.4, "dU": 15.4, "n": 2, "codons": "AA", "mod_c": "GAA,GAA", "ppm": "+1.271", "hcl": "-8.857", "S": "1.595", "dM2": "2.00153", "sp": "1", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=577_vs_231)", "y1": "0"}, {"pep": "TTNTEHTTGPTTR", "H": 14.65, "dU": 9.5, "n": 1, "codons": "A", "mod_c": "GAA", "ppm": "+6.637", "hcl": "-0.040", "S": "-0.741", "dM2": "2.00626", "sp": "1", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=85_vs_38)", "y1": "0"}, {"pep": "SPALFEGASADGSK", "H": 14.62, "dU": 8.63, "n": 1, "codons": "A", "mod_c": "GAA", "ppm": "+0.333", "hcl": "-6.734", "S": "-3.131", "dM2": "2.0126", "sp": "1", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=289_vs_142)", "y1": "0"}, {"pep": "TESGEFVIGTK", "H": 14.62, "dU": 7.48, "n": 2, "codons": "AA", "mod_c": "GAA,GAA", "ppm": "-2.834", "hcl": "-18.485", "S": "1.245", "dM2": "1.99803", "sp": "1", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=143_vs_28)", "y1": "0"}, {"pep": "LGDGSGIDAVTEIHR", "H": 14.36, "dU": 5.89, "n": 1, "codons": "A", "mod_c": "GAA", "ppm": "-5.374", "hcl": "-11.529", "S": "-4.823", "dM2": "2.00051", "sp": "0", "tax": "ambiguous_66GC(ambiguous;7m=46_vs_57)", "y1": "0"}, {"pep": "QLTGPPAGTFER", "H": 14.31, "dU": 9.45, "n": 1, "codons": "A", "mod_c": "GAA", "ppm": "-0.420", "hcl": "-7.826", "S": "-1.038", "dM2": "2.00918", "sp": "1", "tax": "unclassified", "y1": "0"}, {"pep": "LTNVYDKYER", "H": 14.3, "dU": 8.94, "n": 1, "codons": "A", "mod_c": "GAA", "ppm": "-0.660", "hcl": "-7.917", "S": "-5.238", "dM2": "1.99934", "sp": "1", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=85_vs_38)", "y1": "0"}, {"pep": "ALEGDETYKQK", "H": 14.29, "dU": 7.25, "n": 1, "codons": "AG", "mod_c": "GAA", "ppm": "+3.653", "hcl": "-3.708", "S": "11.182", "dM2": "2.00968", "sp": "0", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=1562_vs_857)", "y1": "0"}, {"pep": "DESDAIIPALDEAFRIGR", "H": 14.25, "dU": 5.6, "n": 1, "codons": "GA", "mod_c": "GAA", "ppm": "+4.563", "hcl": "-0.228", "S": "-9.39", "dM2": "2.01079", "sp": "1", "tax": "unclassified", "y1": "0"}, {"pep": "GHMELELEEITIK", "H": 14.21, "dU": 14.21, "n": 4, "codons": "AAAA", "mod_c": "GAA,GAA,GAA,GAA", "ppm": "+2.738", "hcl": "-20.274", "S": "0.344", "dM2": "2.00351", "sp": "1", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=301_vs_136)", "y1": "0"}, {"pep": "GLIEWDAQSVGK", "H": 14.15, "dU": 4.12, "n": 1, "codons": "A", "mod_c": "GAA", "ppm": "-4.351", "hcl": "-11.596", "S": "-0.846", "dM2": "2.00534", "sp": "1", "tax": "unclassified", "y1": "0"}, {"pep": "FNTPEPGK", "H": 14.06, "dU": 7.38, "n": 1, "codons": "A", "mod_c": "GAA", "ppm": "+0.114", "hcl": "-10.371", "S": "0.664", "dM2": "2.0072", "sp": "1", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=71_vs_47)", "y1": "0"}, {"pep": "EAAEAEAKAR", "H": 14.05, "dU": 14.05, "n": 3, "codons": "GGG", "mod_c": "GAG,GAG,GAG", "ppm": "-1.112", "hcl": "-26.342", "S": "2.611", "dM2": "2.00178", "sp": "0", "tax": "unclassified", "y1": "0"}, {"pep": "PGASGNIATEAVVR", "H": 13.98, "dU": 3.27, "n": 1, "codons": "G", "mod_c": "GAG", "ppm": "+5.757", "hcl": "-1.283", "S": "1.568", "dM2": "2.00377", "sp": "0", "tax": "unclassified", "y1": "0"}, {"pep": "EGVALGLPVK", "H": 13.97, "dU": 5.86, "n": 1, "codons": "A", "mod_c": "GAA", "ppm": "-1.660", "hcl": "-11.185", "S": "1.136", "dM2": "2.0019", "sp": "1", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=71_vs_47)", "y1": "0"}, {"pep": "SETASSVTPTSVR", "H": 13.58, "dU": 6.46, "n": 1, "codons": "A", "mod_c": "GAA", "ppm": "-1.974", "hcl": "-9.118", "S": "0.216", "dM2": "2.00389", "sp": "1", "tax": "unclassified", "y1": "0"}, {"pep": "YADPSDNEELAAK", "H": 13.24, "dU": 13.24, "n": 1, "codons": "AG", "mod_c": "GAA", "ppm": "-1.856", "hcl": "-8.506", "S": "0.09", "dM2": "2.00239", "sp": "1", "tax": "g__Palsa-744(target_LeuRS2_MetM2;7m=577_vs_231)", "y1": "0"}, {"pep": "DLLAGHEK", "H": 13.0, "dU": 4.61, "n": 1, "codons": "A", "mod_c": "GAA", "ppm": "+0.006", "hcl": "-10.558", "S": "1.774", "dM2": "2.00459", "sp": "1", "tax": "unclassified", "y1": "0"}]};
+const CMAP = { verm: "#c85228", teal: "#0a8a76", indigo: "#4c5b8c", slate: "#767e88" };
+
+// --- Tabs & Lightbox ---
+document.querySelectorAll("#tabStrip .tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#tabStrip .tab-btn").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById(btn.dataset.tab).classList.add("active");
+    window.scrollTo({ top: 0, behavior: "instant" });
+  });
+});
+function openLB(src) {
+  document.getElementById("lbImg").src = src;
+  document.getElementById("lightbox").classList.add("open");
+}
+document.addEventListener("keydown", e => { if (e.key === "Escape") document.getElementById("lightbox").classList.remove("open"); });
+
+// --- Tab 1: Interactive 3-Column Debrief ---
+const DEBRIEF = {
+  p1: {
+    did: [
+      "Surveyed <em>Solirubrobacterales</em> genomes for <code>LeuRS2 + MetM2 + 96-nt tRNA(UUC)</code> and canonical <code>tRNA-Glu(UUC)</code> loss.",
+      "Checked active-site Glu <code>GAA</code> depletion and soil small-RNA reads (<code>PRJNA1107220</code>) for <code>3&prime;-CCA</code>."
+    ],
+    found: [
+      "Found co-occurring <code>LeuRS2 + MetM2 + 96-nt tRNA(UUC)</code> with canonical <code>tRNA-Glu(UUC)</code> loss and strong catalytic <code>GAA</code> avoidance.",
+      "<em>Open puzzles:</em> Two non-<code>MetM2</code> lineages also showed catalytic <code>GAA</code> depletion without clear cause; Follow-up #2 asked whether enlarged D-loops block wobble <code>U34</code> modification."
+    ],
+    added: [
+      "<strong>100% genus census (<code>146/146</code> genera, <code>333</code> genomes, <code>1.13M</code> CDS):</strong> Exactly <code>9</code> target genera (incl. 6 minor <code>f__70-9</code> <code>CTTTCCA</code> genera); <code>33/34</code> lose canon. <code>UUC</code> (<em>P</em> = <code>8.8&times;10<sup>&minus;22</sup></code>), <code>0/34</code> <code>MetO</code>, <code>42/83</code> (<code>50.6%</code>) untemplated <code>3&prime;-CC/CCA</code> across <code>33.9M</code> soil reads.",
+      "<strong>2-lineage anomaly solved:</strong> <code>g__Conexibacter</code> (<code>14/20</code>) &amp; <code>g__JAAYBF01</code> (<code>9/25</code>) carry a homologous <code>~200-nt</code> giant-D-loop <code>tRNA(UUC)</code> + spare <code>LeuRS2</code> (lacking sulfonate triad). Within-genus controls prove spare <code>LeuRS2</code> alone = null, while <code>spare + giant tRNA</code> drops catalytic <code>GAA</code> <code>14.2&times;</code> / <code>55.8&times;</code>.",
+      "<strong>Follow-up #2 reframed:</strong> <code>MnmE/MnmG</code> are absent across ~99% of ALL <em>Solirubrobacterales</em> (Actinobacterial background); targets keep <code>MnmA</code> (<code>97.1%</code>) + <code>tRNA-Glu(CUC)</code> (<code>91.2%</code>) and shed <code>GluQ</code> (<code>5.9%</code>)."
+    ]
+  },
+  p2: {
+    did: [
+      "Proposed Follow-up #1: do exported proteins in acidic soils evolve to need homocysteate as a permanent negative charge that acid (pH 3.5&ndash;4.5) cannot neutralize?"
+    ],
+    found: [
+      "Noted elevated <code>GAA</code> in exported proteins of target bacteria and hypothesized acid-proof sulfonate surface charge.",
+      "<em>Open tests:</em> Needed GC3/9-codon-pair controls, within-gene topology, cross-family conservation, ancestral origin, acidic biome stratification, and 3D solvent accessibility."
+    ],
+    added: [
+      "<strong>Subcellular &amp; within-gene polarity:</strong> Exported mature domains reach <strong>52.2% GAA</strong> (lipoproteins <code>63.1%</code>) vs <code>13.9%</code> cytosolic (<code>3.76&times;</code>, controls <code>1.02&times;</code>); dual-TM OUT <code>23.2%</code> vs IN <code>17.7%</code> (<em>P</em> = <code>1.5&times;10<sup>&minus;17</sup></code>; Lys <code>AAA</code> opposite).",
+      "<strong>Active <em>de novo</em> selection:</strong> Cross-family site conservation <code>Z = +9.59</code> (<em>P</em> = <code>4.4&times;10<sup>&minus;22</sup></code>); <strong>81.9% recruited <em>de novo</em> from non-Glu</strong> (<code>OR = 5.40</code>, <em>P</em> = <code>2.3&times;10<sup>&minus;172</sup></code>); novel <code>E/(D+E)</code> surface inversion (<em>P</em> = <code>2.9&times;10<sup>&minus;9</sup></code>); <code>&Delta;Z = &minus;9.99</code> at pH 3.5 (<code>26.7&times;</code> net-anionic).",
+      "<strong>Biomes &amp; 3D outer-surface proof:</strong> Acidic heath/forest/bog MAGs <code>OR = 3.88</code> (<code>PRJEB58634</code>, <em>P</em> = <code>2.4&times;10<sup>&minus;20</sup></code>); across <strong>65 exact <code>70-9</code> AFDB structures</strong>, exported <code>GAA</code> is confined to outer surfaces (<code>rSASA 0.448</code> vs <code>0.253</code>, <strong>42/43 paired, <em>P</em> = <code>2.6&times;10<sup>&minus;56</sup></code></strong>; cytosolic flat <em>P</em> = <code>0.57</code>)."
+    ]
+  },
+  p3: {
+    did: [
+      "Searched Swedish palsa metaproteomics (<code>PXD009096</code>) for <code>E + 35.967 Da</code>, checked MS1 <sup>34</sup>S envelopes, and tested Dutch farm soil (<code>PXD011738</code>) unmodified peptide dropout."
+    ],
+    found: [
+      "Reported <code>E + 35.967 Da</code> matches at <code>GAA</code> codons and elevated MS1 <sup>34</sup>S in filtered envelopes.",
+      "<em>Caveats noted:</em> Targeted search, potential <code>E + HCl</code> (<code>+35.977 Da</code>) or cysteate isobar artifacts, and missing blind decoy-controlled raw-spectra verification."
+    ],
+    added: [
+      "<strong>First blind 29-channel raw PRIDE re-search (<code>193,995</code> Palsa + <code>189,912</code> Fen/Bog MS2 vs <code>14.96M</code> T / <code>14.88M</code> D):</strong> <code>E_homocysteate</code> hits <strong>6/0 (H&ge;17)</strong>, <strong>3/0 (H&ge;21)</strong> vs <code>0.90/0.30</code> &amp; <code>0/0</code> mass-defect <code>.967</code> controls; Fen/Bog collapses (<code>0/3 GAA</code>).",
+      "<strong><code>E+HCl</code> refuted &amp; Pillar 2 proteins detected:</strong> Calibrated error <code>&minus;0.37</code> vs <code>&minus;8.05 ppm</code> (<em>P</em> = <code>6.2&times;10<sup>&minus;6</sup></code>); blind mod-<code>E</code> <code>GAA</code> <code>11/11</code> vs <code>0/8</code> unmod (<em>P</em> = <code>1.3&times;10<sup>&minus;5</sup></code>; <code>6</code> dual-codon); <strong>8/10 <code>Palsa-744</code> proteins are Sec/Tat-secreted</strong> (4 match Pillar 2's top conserved-<code>GAA</code> proteins).",
+      "<strong>Float64 <code>y1</code> &amp; real MS1 <sup>34</sup>S:</strong> <code>TTSAEAVIKSE</code> yields <code>y1 = 184.027679 Da</code> (<code>+1.41 ppm</code>; <code>&minus;51.3 ppm</code> off HCl) &amp; <code>0/94</code> <code>&minus;H<sub>2</sub>SO<sub>3</sub></code>; real MS1 scales <code>1&times; +0.66 &rarr; 2&times; +1.60 S</code> with <code>&minus;3.4 mDa</code> shift (<em>P</em> = <code>0.020</code>). Exposed <code>PXD011738</code> GC3 dropout confound (<code>AAA OR=0.14</code>)."
+    ]
+  },
+  p4: {
+    did: [
+      "Proposed that <code>LeuRS2</code> remodels its leucine pocket to bind homocysteate, disables CP1 editing, and pairs with <code>MetM2</code> (an OPHS-dependent sulfite synthase)."
+    ],
+    found: [
+      "Identified conserved sequence substitutions in <code>LeuRS2</code> and <code>MetM2</code> relative to canonical <code>LeuRS</code> and <code>MetM</code>.",
+      "<em>Open questions:</em> Exact 3D cavity volume, H-bond geometry vs L-glutamate, spare-<code>LeuRS2</code> pocket differences, and whether <code>MetM2</code> mirrors CBS-family cysteate synthase <code>9K3O</code> CapA2."
+    ],
+    added: [
+      "<strong><code>LeuRS2</code> pocket (<code>AF-A0A1M3BLX3</code>, <code>1.12 &Aring;</code> vs <code>4AQ7</code>):</strong> Cavity expands <strong>2.23&times;</strong> (<code>85.2 &rarr; 190.4 &Aring;&sup3;</code>); <code>K45/Q521/S47/S514</code> <code>10/10</code> + <code>S48</code> <code>9/10</code> coordinate <code>&minus;SO<sub>3</sub><sup>&minus;</sup></code> at <code>3.14&ndash;3.48 &Aring;</code> (vs L-Glu <code>+0.35&ndash;0.49 &Aring;</code> farther). CP1 <code>73%</code> clash; <code>65-aa</code> CTD deleted. Spare <code>LeuRS2</code> lack pocket (<code>Conexibacter W499</code> plug).",
+      "<strong><code>MetM2</code> (<code>AF-A0A1M3BM49</code>, <code>0.99 &Aring;</code> vs <code>canMetM</code>):</strong> Loses <code>MetO</code> (<code>0/6</code> vs <code>6/6</code>), shifts MetO loop <code>13.76 &Aring;</code>, doubles basic channel (<code>3 &rarr; 6</code>).",
+      "<strong>Honest structural caveat:</strong> <code>MetM2</code> retains <code>Y218</code> rather than CapA2's direct <code>1.96 &Aring;</code> sulfite-clamping <code>Arg215</code>, making recombinant <code>MetM2</code> / <code>LeuRS2</code> kinetics the #1 wet-lab test."
+    ]
+  }
+};
+
+function renderDebrief(k) {
+  const d = DEBRIEF[k];
+  document.getElementById("debriefPanel").innerHTML = `
+    <div class="cols-3 prose" style="padding:14px 0 4px;border-top:1px solid var(--rule-soft);">
+      <div><h3>1. What Anthropic Did</h3><ul>${d.did.map(x => `<li>${x}</li>`).join("")}</ul></div>
+      <div><h3>2. What They Found &amp; Left Open</h3><ul>${d.found.map(x => `<li>${x}</li>`).join("")}</ul></div>
+      <div style="border-left:2px solid var(--teal);padding-left:16px;"><h3 style="color:var(--teal-dark);">3. What Our Swarm Proved / Added</h3><ul>${d.added.map(x => `<li>${x}</li>`).join("")}</ul></div>
+    </div>`;
+}
+document.querySelectorAll("#debriefBtns .ctl-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#debriefBtns .ctl-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderDebrief(btn.dataset.db);
+  });
+});
+renderDebrief("p1");
+
+// --- Tab 2: Genomics Bars & Anomaly Table ---
+const GEN_NOTES = {
+  cat: "<strong>Catalytic / metal-binding Glu GAA (%):</strong> Targets drop to <code>0.40%</code> (major; 100% from <code>VAYN01 tkt E419</code>) and <code>0.00%</code> (minor). Within-genus controls prove spare <code>LeuRS2</code> alone is inert (<code>3.27%</code> / <code>3.78%</code>), whereas <code>spare LeuRS2 + ~200-nt giant tRNA</code> collapses catalytic <code>GAA</code> <strong>14.2&times;</strong> in <code>Conexibacter</code> (<code>0.23%</code>, <em>P</em> = <code>1.1&times;10<sup>&minus;18</sup></code>) and <strong>55.8&times;</strong> in <code>JAAYBF01</code> (<code>0.05%</code>, <em>P</em> = <code>1.6&times;10<sup>&minus;18</sup></code>).",
+  c95: "<strong>&ge;95%-conserved non-catalytic Glu GAA (%):</strong> Target clades retain <code>3.59&ndash;4.29%</code> <code>GAA</code> at non-catalytic conserved sites (10.8&times; higher than catalytic sites; paired Wilcoxon <em>P</em> = <code>6.0&times;10<sup>&minus;8</sup></code>), proving selective exclusion specifically at functionally constrained Glu residues rather than genome-wide GC depletion.",
+  gw: "<strong>Genome-wide median GAA (%):</strong> Target genomes actually have <em>higher</em> overall <code>GAA</code> usage (<code>19.3%</code>) than controls — driven by massive <code>GAA</code> enrichment across exported surface proteins (Follow-up #1, Tab 3) despite near-total exclusion at catalytic Glu sites."
+};
+function renderGen(mode) {
+  const maxVal = mode === "gw" ? 25 : 7;
+  let h = `<div style="border-top:1.5px solid var(--rule-strong);border-bottom:1.5px solid var(--rule-strong);">`;
+  for (const r of DATA.cohorts) {
+    const v = r[mode];
+    const w = Math.max(0.8, Math.min(100, (100 * v) / maxVal));
+    h += `<div class="bar-row"><div>${r.label} <span class="mono" style="color:var(--ink-faint);">(n=${r.n})</span></div><div class="bar-track"><div class="bar-fill" style="width:${w}%;background:${CMAP[r.kind]};"></div></div><div class="mono" style="text-align:right;"><strong>${v.toFixed(mode==="gw"?1:2)}%</strong></div></div>`;
+  }
+  document.getElementById("genBars").innerHTML = h + `</div>`;
+  document.getElementById("genNote").innerHTML = GEN_NOTES[mode];
+}
+document.querySelectorAll("#genMetricBtns .ctl-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#genMetricBtns .ctl-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderGen(btn.dataset.gm);
+  });
+});
+renderGen("cat");
+document.getElementById("anomalyTbody").innerHTML = DATA.cohorts.map((r, i) => `
+  <tr class="${r.kind==='verm'||r.kind==='indigo'?'row-tint':''}">
+    <td><strong>${r.label}</strong></td><td class="mono">${r.n}</td><td>${r.mach}</td><td>${r.trna}</td>
+    <td class="mono">${r.canon}</td><td class="mono"><strong>${r.cat.toFixed(2)}%</strong></td><td class="mono">${r.c95.toFixed(2)}%</td>
+  </tr>`).join("");
+
+// --- Tab 3: Acid-pH Simulator & Sub-widgets ---
+function calcCharge(p, pH, useHcy) {
+  const neg = (n, pka) => -n / (1 + Math.pow(10, pka - pH));
+  const pos = (n, pka) =>  n / (1 + Math.pow(10, pH - pka));
+  const nTerm = p.lipo ? 0 : pos(1, 8.0);
+  return nTerm + neg(1, 3.1) + pos(p.K, 10.5) + pos(p.R, 12.5) + pos(p.H, 6.0)
+       + neg(p.D, 3.90) + neg(p.E_gag, 4.25) + neg(p.E_gaa, useHcy ? 0.5 : 4.25);
+}
+function updatePH() {
+  const pH = parseFloat(document.getElementById("phSlider").value);
+  document.getElementById("phVal").textContent = pH.toFixed(1);
+  document.getElementById("simCards").innerHTML = DATA.sim_prots.map(p => {
+    const zG = calcCharge(p, pH, false), zH = calcCharge(p, pH, true), dZ = zH - zG;
+    const flip = (zG > 0 && zH < 0)
+      ? `<span class="rating rating-low" style="margin-left:8px;">Rescues + &rarr; &minus; flip</span>`
+      : (zH < 0 ? `<span class="rating rating-high" style="margin-left:8px;">Preserves net anionic</span>` : ``);
+    return `<div class="sim-item">
+      <div class="sim-name">${p.name}</div>
+      <div class="sim-meta">${p.note}</div>
+      <div class="sim-vals">
+        GAA = Glu (pK<sub>a</sub> 4.25): <strong class="mono">${zG>=0?'+':''}${zG.toFixed(1)}</strong> &nbsp;&middot;&nbsp;
+        GAA = Hcy (pK<sub>a</sub> &lt; 1): <strong class="mono" style="color:var(--vermilion-dark);">${zH>=0?'+':''}${zH.toFixed(1)}</strong>
+        &nbsp;(&Delta;Z = <strong class="mono">${dZ.toFixed(1)}</strong>)${flip}
+      </div></div>`;
+  }).join("");
+}
+updatePH();
+
+function renderAcid(mode) {
+  const el = document.getElementById("acidPanel");
+  if (mode === "subcell") {
+    let h = `<div style="border-top:1.5px solid var(--rule-strong);border-bottom:1.5px solid var(--rule-strong);">`;
+    for (const r of DATA.subcell) {
+      h += `<div class="bar-row"><div><strong>${r.label}</strong></div><div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, r.tgt*1.45)}%;background:${CMAP[r.kind]};"></div></div><div class="mono" style="text-align:right;"><strong>${r.tgt.toFixed(1)}%</strong> <span style="color:var(--ink-faint);">(ctrl ${r.ctrl.toFixed(1)}%)</span></div></div>`;
+    }
+    el.innerHTML = h + `</div><div class="ed-note ed-note-teal"><strong>Within-gene &amp; 9-codon-pair control:</strong> Inside the exact same exported genes, mature domains jump <strong>3.12&times;</strong> over cleaved signal peptides (controls invert <code>0.64&times;</code>), and dual-TM extracellular domains beat cytoplasmic domains (<code>23.2%</code> vs <code>17.7%</code>, <em>P</em> = <code>1.5&times;10<sup>&minus;17</sup></code>; Lys <code>AAA</code> reverses). Even in the highest non-Glu GC3 bin (<code>[0.93, 0.98)</code>), exported <code>GAA</code> remains <code>4.08&times;</code> while <code>CAA</code> collapses to <code>1.00&times;</code>.</div>`;
+  } else if (mode === "biome") {
+    let h = `<div style="border-top:1.5px solid var(--rule-strong);border-bottom:1.5px solid var(--rule-strong);">`;
+    for (const r of DATA.biomes) {
+      const col = r.acidic ? CMAP.verm : CMAP.teal;
+      h += `<div class="bar-row"><div>${r.acidic ? '<strong>'+r.env+'</strong>' : r.env} <span class="mono" style="color:var(--ink-faint);">(n=${r.total})</span></div><div class="bar-track"><div class="bar-fill" style="width:${Math.max(0.8, Math.min(100, r.pct*1.3))}%;background:${col};"></div></div><div class="mono" style="text-align:right;"><strong>${r.pct.toFixed(1)}%</strong> <span style="color:var(--ink-faint);">(${r.targets})</span></div></div>`;
+    }
+    el.innerHTML = h + `</div><div class="ed-note ed-note-verm"><strong>Single-study controlled habitat test (<code>PRJEB58634</code>, 1,128 habitat-classified of 1,141 MAGs):</strong> Target clades comprise <code>67.7%</code> of temperate heath/scrub, <code>67.0%</code> of forests, and <code>54.1%</code> of bogs/mires/fens vs <code>4.3%</code> of fields and <code>0.0%</code> of saltwater (<strong>OR = 3.88, <em>P</em> = <code>2.4&times;10<sup>&minus;20</sup></code></strong>; all <code>2,592</code> GTDB genomes <code>OR = 3.25</code>, <em>P</em> = <code>1.2&times;10<sup>&minus;31</sup></code>).</div>`;
+  } else {
+    el.innerHTML = `<div class="tbl-scroll"><table class="booktabs"><thead><tr><th>Modality / Control</th><th>Exported GAA</th><th>Exported GAG</th><th>Cytosolic / Control</th><th>Statistic</th></tr></thead><tbody>
+      <tr class="row-tint"><td><strong>Cross-family site conservation (291 groups)</strong></td><td class="mono"><strong>Z = +9.59</strong></td><td class="mono">OR = 9.91</td><td class="mono">AAA Z=&minus;0.75; CAA Z=&minus;0.38</td><td class="mono">P = 4.4&times;10<sup>&minus;22</sup></td></tr>
+      <tr><td><strong>Ancestral non-Glu origin in sister ctrls</strong></td><td class="mono"><strong>81.9% non-Glu</strong></td><td class="mono">45.6% non-Glu</td><td class="mono">Q/N/S/T 27.8%; A/G/P 21.2%</td><td class="mono">OR = 5.40 (P = 2.3&times;10<sup>&minus;172</sup>)</td></tr>
+      <tr class="row-tint"><td><strong>3D outer-surface rSASA (65 exact 70-9 AFDB)</strong></td><td class="mono"><strong>0.448</strong> (2.9% buried)</td><td class="mono">0.253 (32.1% buried)</td><td class="mono">Cytosolic flat (P = 0.57)</td><td class="mono">MWU P = 2.6&times;10<sup>&minus;56</sup> (42/43)</td></tr>
+      <tr><td><strong>3D 6 &Aring; electrostatic neighborhood</strong></td><td class="mono">Lys 1.58&times; enriched</td><td class="mono">Arg 1.87&times; depleted</td><td class="mono">Asp/Glu 2.06&times; depleted</td><td class="mono">P = 2.0e-4 / 1.1e-8 / 1.5e-8</td></tr>
+      <tr class="row-tint"><td><strong>70-9 PstS phosphate-binding protein (AF-A0A1M3BFK0)</strong></td><td class="mono">37 GAA (rSASA 0.501, 0% buried)</td><td class="mono">7 GAG (rSASA 0.170)</td><td class="mono">GAA 21.1 &Aring; vs GAG 5.0 &Aring; to PO<sub>4</sub></td><td class="mono">1.15 &Aring; RMSD to 1IXH</td></tr>
+    </tbody></table></div>`;
+  }
+}
+document.querySelectorAll("#acidBtns .ctl-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#acidBtns .ctl-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderAcid(btn.dataset.ac);
+  });
+});
+renderAcid("subcell");
+
+// --- Tab 4: MS Sub-widgets & Sortable 31-PSM Browser ---
+function renderMs(mode) {
+  const el = document.getElementById("msPanel");
+  if (mode === "channels") {
+    let h = `<div style="border-top:1.5px solid var(--rule-strong);border-bottom:1.5px solid var(--rule-strong);">`;
+    for (const r of DATA.ms_channels) {
+      const w = Math.max(0.8, Math.min(100, (100 * r.t17) / 6.5));
+      h += `<div class="bar-row"><div><strong>${r.label}</strong></div><div class="bar-track"><div class="bar-fill" style="width:${w}%;background:${CMAP[r.kind]};"></div></div><div class="mono" style="text-align:right;"><strong>${r.t17}/${r.d17}</strong> <span style="color:var(--ink-faint);">(strict ${r.t21})</span></div></div>`;
+    }
+    el.innerHTML = h + `</div><div class="ed-note ed-note-teal"><strong>Zero-prior blind specificity:</strong> At <code>1%</code> unmodified FDR (<code>H&ge;17</code> Palsa / <code>H&ge;18</code> Fen, <code>&Delta;&ge;3</code>), <code>E&rarr;Homocysteate</code> yields <strong>6 T / 0 D</strong> (strict <code>H&ge;21</code>: <strong>3 T / 0 D</strong>) vs <code>0.90/0.30</code> &amp; <code>0/0</code> across 10 harsh mass-defect <code>.967 Da</code> controls, rejects <code>E + HCl</code> by calibrated mass error (<code>&minus;0.37</code> vs <code>&minus;8.05 ppm</code>, <em>P</em> = <code>6.2&times;10<sup>&minus;6</sup></code>), and splits blind codons <strong>11/11 vs 0/8</strong> at <code>H&ge;16</code> (<em>P</em> = <code>1.3&times;10<sup>&minus;5</sup></code>; <code>30/34</code> vs <code>0/10</code> at <code>H&ge;14</code>).</div>`;
+  } else if (mode === "ms1_clean" || mode === "ms1_anth") {
+    const rows = mode === "ms1_clean" ? DATA.ms1_clean : DATA.ms1_anth;
+    let h = `<div class="tbl-scroll"><table class="booktabs"><thead><tr><th>Cohort (Real Orbitrap MS1 Profile)</th><th>n</th><th>Median Added S (Area)</th><th>Median M+2 &minus; M0</th><th>Notes / Statistics</th></tr></thead><tbody>`;
+    for (const r of rows) {
+      const hi = r.cohort.startsWith("Palsa-744");
+      h += `<tr class="${hi?'row-tint':''}"><td><strong>${r.cohort}</strong></td><td class="mono">${r.n}</td><td class="mono" style="color:${hi?'var(--vermilion-dark)':'var(--ink)'};font-weight:600;">${r.s_med>=0?'+':''}${r.s_med.toFixed(3)} S</td><td class="mono">${r.dm2}</td><td>${r.note}</td></tr>`;
+    }
+    el.innerHTML = h + `</tbody></table></div>`;
+  } else {
+    el.innerHTML = `<div class="tbl-scroll"><table class="booktabs"><thead><tr><th>Ion / Test on TTSAEAVIKSE (Palsa-744 Tat C-term, 2&times; GAA)</th><th>Observed (Float64 .mzML)</th><th>Theoretical</th><th>Error / Count</th><th>Interpretation</th></tr></thead><tbody>
+      <tr class="row-tint"><td><strong>y1 free homocysteate (C<sub>4</sub>H<sub>10</sub>NO<sub>5</sub>S<sup>+</sup>)</strong></td><td class="mono"><strong>184.027679 Da</strong> (12.6% BP)</td><td class="mono">184.027420 Da</td><td class="mono" style="color:var(--teal-dark);font-weight:600;">+1.41 ppm</td><td>Direct intact C-terminal homocysteate ion; unmod Glu y1 absent</td></tr>
+      <tr><td><strong>y1 vs E + HCl adduct (C<sub>5</sub>H<sub>11</sub>NO<sub>4</sub>Cl<sup>+</sup>)</strong></td><td class="mono">184.027679 Da</td><td class="mono">184.037112 Da</td><td class="mono" style="color:var(--vermilion-dark);font-weight:600;">&minus;51.25 ppm</td><td>Decisively rules out HCl adduct on the exact y1 fragment</td></tr>
+      <tr class="row-tint"><td><strong>y2 (Ser&ndash;Hcy)</strong></td><td class="mono"><strong>271.059753 Da</strong> (50.5% BP)</td><td class="mono">271.059448 Da</td><td class="mono" style="color:var(--teal-dark);font-weight:600;">+1.13 ppm</td><td>Independent adjacent backbone confirmation</td></tr>
+      <tr><td><strong>Neutral losses across 94 modified fragment ions</strong></td><td class="mono">&minus;H<sub>2</sub>SO<sub>3</sub>: 0/94 (0.0%)</td><td class="mono">&minus;SO<sub>3</sub>: 1/94 (1.1%)</td><td class="mono">Covalent C&ndash;S</td><td>Matches stable covalent sulfonate (not labile O-sulfate ester)</td></tr>
+    </tbody></table></div>`;
+  }
+}
+document.querySelectorAll("#msBtns .ctl-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#msBtns .ctl-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderMs(btn.dataset.ms);
+  });
+});
+renderMs("channels");
+
+let sortKey = "H", sortDir = -1;
+const NUM_KEYS = new Set(["H", "dU", "ppm", "hcl", "S", "dM2", "sp"]);
+function sortPSMs(key, th) {
+  if (sortKey === key) sortDir *= -1;
+  else { sortKey = key; sortDir = NUM_KEYS.has(key) ? -1 : 1; }
+  document.querySelectorAll("#tab-ms thead th.sortable").forEach(el => {
+    el.textContent = el.textContent.replace(/[ ↑↓↕]+$/, "") + " ↕";
+  });
+  if (th) th.textContent = th.textContent.replace(/[ ↑↓↕]+$/, "") + (sortDir === 1 ? " ↑" : " ↓");
+  renderPSMs();
+}
+function renderPSMs() {
+  const q = document.getElementById("psmFilter").value.toLowerCase();
+  const mode = document.getElementById("spFilter").value;
+  const rows = DATA.psms.filter(r => {
+    if (mode === "sp" && r.sp !== "1") return false;
+    if (mode === "dual" && !(r.codons.includes("A") && r.codons.includes("G"))) return false;
+    if (mode === "p744" && !r.tax.startsWith("g__Palsa-744")) return false;
+    if (q && !(r.pep.toLowerCase().includes(q) || r.tax.toLowerCase().includes(q) || r.mod_c.toLowerCase().includes(q))) return false;
+    return true;
+  }).sort((a, b) => {
+    if (NUM_KEYS.has(sortKey)) {
+      const av = parseFloat(a[sortKey]), bv = parseFloat(b[sortKey]);
+      const na = Number.isNaN(av), nb = Number.isNaN(bv);
+      if (na && nb) return 0; if (na) return 1; if (nb) return -1;
+      return (av - bv) * sortDir;
+    }
+    return String(a[sortKey]).localeCompare(String(b[sortKey])) * sortDir;
+  });
+  document.getElementById("psmCount").textContent = `Showing ${rows.length} of ${DATA.psms.length} PSMs`;
+  document.getElementById("psmBody").innerHTML = rows.map(r => {
+    const isGaa = r.mod_c.includes("GAA");
+    const cHtml = `<span class="rating ${isGaa?'rating-low':'rating-high'}">${r.mod_c}</span>`;
+    const y1Tag = r.y1 === "1" ? ` <span class="rating rating-indigo">[y1]</span>` : ``;
+    return `<tr>
+      <td><code>${r.pep}</code>${y1Tag}</td>
+      <td class="mono"><strong>${r.H.toFixed(2)}</strong></td>
+      <td class="mono">+${r.dU.toFixed(2)}</td>
+      <td>${cHtml}</td>
+      <td class="mono">${r.codons}</td>
+      <td class="mono">${r.ppm}</td>
+      <td class="mono">${r.hcl}</td>
+      <td class="mono">${r.S}</td>
+      <td class="mono">${r.dM2 || "—"}</td>
+      <td class="mono">${r.sp === "1" ? "Yes" : "No"}</td>
+      <td class="mono" style="font-size:11.6px;">${r.tax}</td>
+    </tr>`;
+  }).join("");
+}
+renderPSMs();
+
+// --- Tab 5: Structural Sub-widgets ---
+function renderStruct(mode) {
+  const el = document.getElementById("structPanel");
+  if (mode === "pocket") {
+    let h = `<div style="border-top:1.5px solid var(--rule-strong);border-bottom:1.5px solid var(--rule-strong);">`;
+    for (const r of DATA.pockets) {
+      h += `<div class="bar-row"><div><strong>${r.label}</strong></div><div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, r.vol/2.1)}%;background:${CMAP[r.kind]};"></div></div><div class="mono" style="text-align:right;"><strong>${r.vol.toFixed(1)} &Aring;&sup3;</strong> <span style="color:var(--ink-faint);">(${r.c_atoms} C)</span></div></div>`;
+    }
+    el.innerHTML = h + `</div><div class="tbl-scroll" style="margin-top:14px;"><table class="booktabs"><thead><tr><th>Enzyme</th><th>Pocket Volume</th><th>Key Pocket Motifs</th></tr></thead><tbody>` +
+      DATA.pockets.map(r => `<tr><td><strong>${r.label}</strong></td><td class="mono">${r.vol.toFixed(1)} &Aring;&sup3; (${r.c_atoms} C)</td><td>${r.triad}</td></tr>`).join("") + `</tbody></table></div>`;
+  } else if (mode === "coord") {
+    el.innerHTML = `<div class="tbl-scroll"><table class="booktabs"><thead><tr><th>70-9 LeuRS2 Donor (AF-A0A1M3BLX3)</th><th>Conservation (10 Target Seqs)</th><th>L-Homocysteate (&minus;SO<sub>3</sub><sup>&minus;</sup>)</th><th>L-Glutamate (&minus;COO<sup>&minus;</sup>)</th><th>Selectivity Note</th></tr></thead><tbody>
+      <tr class="row-tint"><td><strong>LYS45.NZ</strong> (L38&rarr;K)</td><td class="mono">10/10 (9 genera + 70-9 ref)</td><td class="mono" style="color:var(--teal-dark);font-weight:600;">3.14 &Aring;</td><td class="mono">3.63 &Aring; (+0.49 &Aring;)</td><td>Direct salt-bridge to tetrahedral sulfonate O</td></tr>
+      <tr><td><strong>GLN521.NE2</strong> (F541&rarr;Q)</td><td class="mono">10/10 (1-aa I535 helix shift)</td><td class="mono" style="color:var(--teal-dark);font-weight:600;">3.14 &Aring;</td><td class="mono">3.49 &Aring; (+0.35 &Aring;)</td><td>Rotated inward to clamp 2nd sulfonate O</td></tr>
+      <tr class="row-tint"><td><strong>SER48.OG / SER514.OG</strong></td><td class="mono">S48 9/10 (Ala in Palsa-744); S47/S514 10/10</td><td class="mono" style="color:var(--teal-dark);font-weight:600;">3.48 &Aring; (S48)</td><td class="mono">&gt;4.2 &Aring; (S48) / 3.61 &Aring; (S514)</td><td>3rd polar donor; no rigid steric clash with Glu</td></tr>
+      <tr><td><strong>CP1 Editing &amp; 65-aa CTD</strong></td><td class="mono">10/10 T248P / T252 / R344 mut</td><td class="mono">24/33 (73%) clash vs 2V0C</td><td class="mono">CTD deleted (V-arm 0, elbow 0)</td><td>Editing ablated; basic D-arm contacts rise 4&rarr;8</td></tr>
+    </tbody></table></div>`;
+  } else if (mode === "metm2") {
+    el.innerHTML = `<div class="tbl-scroll"><table class="booktabs"><thead><tr><th>Feature</th><th>70-9 canMetM (AF-A0A1M3BK71)</th><th>70-9 MetM2 (AF-A0A1M3BM49)</th><th>CapA2 Cysteate Synth. (PDB 9K3O)</th></tr></thead><tbody>
+      <tr class="row-tint"><td><strong>Genomic MetO (ThiS, ILPAVAGG)</strong></td><td class="mono">6/6 adjacent</td><td class="mono" style="color:var(--vermilion-dark);font-weight:600;">0/6 absent</td><td class="mono">No MetO (uses free HSO<sub>3</sub><sup>&minus;</sup>)</td></tr>
+      <tr><td><strong>Basic K/R/H &le;12 &Aring; of OPHS C&gamma;</strong></td><td class="mono">3</td><td class="mono" style="color:var(--teal-dark);font-weight:600;">6 (2.0&times;)</td><td class="mono">7</td></tr>
+      <tr class="row-tint"><td><strong>C-term MetO-docking loop (382&ndash;409)</strong></td><td class="mono">Baseline (0.99 &Aring; core RMSD)</td><td class="mono">5.09 &Aring; mean / 13.76 &Aring; max shift</td><td class="mono">Distinct CBS fold</td></tr>
+      <tr><td><strong>Immediate 3 &Aring; sulfite clamp (caveat)</strong></td><td class="mono">Y208 (OPHS phosphate)</td><td class="mono" style="color:var(--ochre);font-weight:600;">Retains Y218 (no direct Arg)</td><td class="mono">Arg215 at 1.96 &Aring; to SO<sub>3</sub><sup>2&minus;</sup></td></tr>
+    </tbody></table></div>`;
+  } else {
+    el.innerHTML = `<p class="sub-note" style="margin:0 0 10px;">Four AlphaFold 3 Server ternary-complex JSON payloads are staged in <code>data/structures/af3_jobs.json</code> for immediate wet-lab / structural follow-up:</p>
+    <div class="tbl-scroll"><table class="booktabs"><thead><tr><th>#</th><th>Staged AF3 Job Name</th><th>Target Complex &amp; Purpose</th></tr></thead><tbody>
+      <tr class="row-tint"><td class="mono">1</td><td class="mono">70-9_LeuRS2_tRNAUUC_ATP_Zn_Mg_HCA_ready</td><td><code>70-9 LeuRS2</code> + <code>96-nt tRNA(UUC)</code> + ATP + Zn<sup>2+</sup> + Mg<sup>2+</sup> (enlarged D-arm docking + active-site closure)</td></tr>
+      <tr><td class="mono">2</td><td class="mono">70-9_MetM2_homodimer_PLP_OPHS_sulfite_ready</td><td><code>70-9 MetM2</code> homodimer + PLP + OPHS + sulfite channel geometry</td></tr>
+      <tr class="row-tint"><td class="mono">3</td><td class="mono">70-9_canMetM_homodimer_PLP_control</td><td>Same-genome canonical <code>MetM</code> homodimer + PLP matched control</td></tr>
+      <tr><td class="mono">4</td><td class="mono">Palsa-744_LeuRS2_tRNAUUC_ATP_Zn_Mg</td><td><code>Palsa-744 LeuRS2</code> (<code>S48A</code> variant) + native <code>Palsa-744</code> 96-nt <code>tRNA(UUC)</code></td></tr>
+    </tbody></table></div>`;
+  }
+}
+document.querySelectorAll("#structBtns .ctl-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#structBtns .ctl-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderStruct(btn.dataset.st);
+  });
+});
+renderStruct("pocket");
+</script>
+</body>
+</html>
