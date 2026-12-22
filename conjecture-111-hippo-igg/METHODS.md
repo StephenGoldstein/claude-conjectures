@@ -125,7 +125,7 @@ This audit was executed interactively via Antigravity CLI (`session-c111-main`; 
 
 ## 9. Code, Data Manifest, and Reproducibility
 
-All `4` compiled C programs (`284` LOC), `1` cache-builder shell script (`45` LOC), `8` portable Python scripts (`2,906` LOC, zero hardcoded personal paths), `1` self-contained interactive walkthrough (`explainer.html`, zero external dependencies), `6` archived data files (`data/`), and `5` machine-readable results files (`results/`) live under `conjecture-111-hippo-igg/`. External caches are resolved via `C111_CACHE` (`scripts/_paths.py`).
+All `4` compiled C programs (`284` LOC), `1` cache-builder shell script (`63` LOC), `8` portable Python scripts (`2,906` LOC, zero hardcoded personal paths), `1` self-contained interactive walkthrough (`explainer.html`, zero external dependencies), `6` archived data files (`data/`), and `5` machine-readable results files (`results/`) live under `conjecture-111-hippo-igg/`. External caches are resolved via `C111_CACHE` (`scripts/_paths.py`).
 
 | File | Type (LOC) | Role |
 |---|---:|---|
@@ -133,7 +133,7 @@ All `4` compiled C programs (`284` LOC), `1` cache-builder shell script (`45` LO
 | `scripts/extract_ig_interleaved.c` | C (65) | Streaming 15-mer paired-end IG read extractor (`fasterq-dump --stdout --split-spot` pipe) |
 | `scripts/strict_pe_filter.c` | C (30) | High-specificity coding-IG paired-end FASTQ filter |
 | `scripts/extract_all_vh_fr2.c` | C (106) | Unbiased 6-frame `FR2`/`VH` paired-end extractor across all `2.43M` IG-enriched pairs |
-| `scripts/build_cache.sh` | Bash (45) | Fetches the 8 pinned NCBI nuccore reference `IGH` intervals (Section 1.1) into `C111_CACHE` for clean-checkout replay |
+| `scripts/build_cache.sh` | Bash (63) | Fetches the 8 pinned NCBI nuccore `IGH` intervals (Section 1.1) and 4 RCSB PDB `.cif.gz` crystal structures (Section 1.3) into `C111_CACHE` for clean-checkout replay |
 | `scripts/_paths.py` | Py (20) | Portable path & `C111_CACHE` resolver |
 | `scripts/audit_igh_loci.py` | Py (434) | Diploid `IGH` gap/homozygosity, landmark EU-Fc matrix, `G1 (H2)` hinges, `dN/dS`, & exon GC% |
 | `scripts/audit_comparative_vh.py` | Py (201) | 6-species germline `VH` `Cys47`/`FR2` + RSS census, Fisher tests, & 5-genome WGS ratio parser |

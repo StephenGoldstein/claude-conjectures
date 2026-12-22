@@ -2,7 +2,8 @@
 
 **Date:** 2026-12-18  
 **Target conjecture:** [Claude Conjectures — Genome Gazing #68](https://conjectures.claude.com/genome-gazing/68) (*"Some freshwater T4-like phages may supply their own 16S ribosomal RNA to host ribosomes"*, released 2026-12-17).  
-**Scope:** Purely computational audit of primary genomic, metagenomic, metatranscriptomic, and cryo-EM data. Full algorithmic, statistical, QC, and session telemetry details are in [METHODS.md](METHODS.md).
+**Scope:** Purely computational audit of primary genomic, metagenomic, metatranscriptomic, and cryo-EM data. Full algorithmic, statistical, QC, and session telemetry details are in [METHODS.md](METHODS.md).  
+**Authorship & feedback:** Planning, execution, and fresh-context QC were driven primarily by Gemini (via Antigravity CLI) with human review; I am not a phage-biology or ribosome-biogenesis specialist, so critiques and corrections via [GitHub Issues](https://github.com/StephenGoldstein/claude-conjectures/issues) are very welcome.
 
 ---
 

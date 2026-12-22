@@ -89,13 +89,14 @@
 
 ## 7. Code, Data Manifest, and Reproducibility
 
-All `3` C scanners (`1,912` LOC), `8` portable Python scripts (`4,618` LOC, zero hardcoded personal paths), `1` self-contained interactive walkthrough (`explainer.html`), `6` archived data files (`data/`), and `5` machine-readable results JSONs (`results/`) live under `conjecture-312-plankton-rna-genome/`.
+All `3` C scanners (`1,912` LOC), `1` tiered cache-builder script (`126` LOC), `8` portable Python scripts (`4,618` LOC, zero hardcoded personal paths), `1` self-contained interactive walkthrough (`explainer.html`), `6` archived data files (`data/`), and `5` machine-readable results JSONs (`results/`) live under `conjecture-312-plankton-rna-genome/`.
 
 | File | Type (LOC) | Role |
 |---|---:|---|
 | `scripts/scan_segments.c` | C (408) | Streaming Logan `c/` terminal-motif (`CTCAAG`/`CTTGAG+polyG`/Arctic 3′ UTR) & dinoSL scanner |
 | `scripts/dna_read_scan.c` | C (791) | Multi-mode (`exact31`, `strict50`, `exon30`, `ry45`) Logan `u/`/`c/` & raw DNA read scanner |
 | `scripts/strand_map.c` | C (713) | Fast stranded paired-end RNA mapper with decile profiling & 5′/3′ SL/poly(U) end forensics |
+| `scripts/build_cache.sh` | Bash (126) | Tiered cache-builder (`--core`, `--dna`, `--stranded`, `--dsrna`, `--all`) populating `C312_CACHE` from Logan S3, RCSB PDB, UniProt, and ENA |
 | `scripts/_paths.py` | Py (16) | Portable path & `C312_CACHE` resolver |
 | `scripts/audit_segments.py` | Py (1,396) | Canonical segment orientation, terminal/SL forensics, MMseqs2 + 4-iter clustering & Swiss-Prot annotation |
 | `scripts/audit_dna_depletion.py` | Py (503) | Stratified single-copy/high-copy/organellar dinoflagellate DNA null control & PR2 18S host census |
@@ -112,8 +113,9 @@ clang -O3 conjecture-312-plankton-rna-genome/scripts/scan_segments.c -o scan_seg
 clang -O3 conjecture-312-plankton-rna-genome/scripts/dna_read_scan.c -o dna_read_scan -lm
 clang -O3 conjecture-312-plankton-rna-genome/scripts/strand_map.c -o strand_map -lz
 
-# 2. Re-run all 4 pillar audits + AF3/Foldseek summary (with C312_CACHE pointing to downloaded caches)
+# 2. Populate C312_CACHE (--core fetches 15 flagship Logan c/ + PDB 3MMP + Swiss-Prot; use --all for DNA/stranded/FLDS)
 export C312_CACHE=/path/to/c312_cache
+bash conjecture-312-plankton-rna-genome/scripts/build_cache.sh --core
 python3 conjecture-312-plankton-rna-genome/scripts/audit_segments.py
 python3 conjecture-312-plankton-rna-genome/scripts/audit_dna_depletion.py
 python3 conjecture-312-plankton-rna-genome/scripts/audit_strand_coabundance.py

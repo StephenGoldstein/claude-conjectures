@@ -41,5 +41,23 @@ fetch_interval "camel_IGH.fna"               "NC_133544.1"        "1"         "7
 fetch_interval "cattle_IGH_start.fna"        "NC_037348.1"        "1"         "900000"
 fetch_interval "pig_IGH_right.fna"           "NC_139389.1"        "136690000" "137250000"
 
+# Pinned RCSB PDB experimental crystal structures from METHODS.md Section 1.3 (1.1 MB total)
+fetch_pdb() {
+    local pdb="$1"
+    local dest="$CACHE_DIR/${pdb}.cif.gz"
+    if [[ -s "$dest" ]]; then
+        echo "[skip] ${pdb}.cif.gz already present"
+        return 0
+    fi
+    echo "[fetch] ${pdb}.cif.gz <- RCSB PDB"
+    curl -fsSL --retry 3 --retry-delay 2 "https://files.rcsb.org/download/${pdb}.cif.gz" -o "${dest}.tmp"
+    mv "${dest}.tmp" "$dest"
+}
+
+fetch_pdb "7EO0"
+fetch_pdb "1HZH"
+fetch_pdb "5DK3"
+fetch_pdb "1MEL"
+
 echo "Cache ready at: $CACHE_DIR"
-ls -lh "$CACHE_DIR"/*.fna
+ls -lh "$CACHE_DIR"/*.fna "$CACHE_DIR"/*.cif.gz
