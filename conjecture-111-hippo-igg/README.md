@@ -9,7 +9,7 @@
 
 ## Executive Verdict
 
-**Core conjecture strongly supported, with four mechanistic discoveries that resolve Anthropic's open puzzles and reframe how these antibodies work.** Independent re-analysis of the gap-free diploid common hippo `IGH` locus (`GCF_030028045.1`, `0` gaps), 5 hippo WGS runs, `60.47M` raw paired-end RNA-seq reads (`SRR2183469`), and 4 antibody crystal structures confirms that common hippos independently evolved an actively expressed, germinal-center-selected heavy-chain-only IgG (`G3 / H1`) alongside conventional 4-chain IgGs (`~65–75%` of spleen IgG RNA).
+**Core conjecture strongly supported, with four mechanistic discoveries that resolve Anthropic's open puzzles and reframe how these antibodies work.** Independent re-analysis of the gap-free diploid common hippo `IGH` locus (`GCF_030028045.1`, `0` gaps), 5 hippo WGS runs, `60.47M` raw paired-end RNA-seq reads (`SRR2183469`), and 4 antibody crystal structures confirms that common hippos independently evolved an actively expressed, germinal-center-selected heavy-chain-only IgG (`G3 / H1`) alongside conventional 4-chain IgGs (`52–79%` by marker across the multi-tissue RNA pool).
 
 ### What Anthropic Found vs. What This Audit Resolves & Adds
 
