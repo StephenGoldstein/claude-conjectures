@@ -1,0 +1,1389 @@
+{
+  "pillar3_rhesus_znf669": {
+    "parent_locus": "NC_041754.1:1902574-1928900 (ZNF669, GeneID:702447; hairpin arms 1908921-1909172, 1909248-1909500, 1910316-1910560; polyA site ~1910840)",
+    "n_canonical_rna_copies": 5,
+    "n_rna_with_tsd": 4,
+    "n_rna_with_intron_loss": 3,
+    "polya_length_range_nt": [
+      7,
+      27
+    ],
+    "n_dna_duplicates": 67,
+    "n_dna_subtel_or_unplaced": 57,
+    "divergence_NC041754_vs_dna_cons_pct": 3.29,
+    "rna_5copies_vs_dna_cons_3arms": {
+      "A_to_G": 73,
+      "A_total": 696,
+      "A_to_G_pct": 10.49,
+      "T_to_C": 12,
+      "T_total": 668,
+      "T_to_C_pct": 1.8,
+      "G_to_A": 27,
+      "G_total": 769,
+      "C_to_T": 30,
+      "C_total": 694,
+      "fisher_AG_vs_TC_p": 5.2122849661158004e-12,
+      "fisher_RNA_vs_DNA_AG_p": 3.2376807549954205e-24
+    },
+    "rna_5copies_vs_dna_cons_2arms_Alu1b_Alu2": {
+      "A_to_G": 60,
+      "A_total": 471,
+      "A_to_G_pct": 12.74,
+      "T_to_C": 11,
+      "T_total": 540,
+      "T_to_C_pct": 2.04
+    },
+    "dna_67copies_vs_dna_cons_3arms": {
+      "A_to_G": 228,
+      "A_total": 10195,
+      "A_to_G_pct": 2.24,
+      "T_to_C": 274,
+      "T_total": 9268,
+      "T_to_C_pct": 2.96,
+      "G_to_A": 383,
+      "C_to_T": 280
+    },
+    "phylogenetic_independence_tests": {
+      "collapsed_unique_sites": {
+        "A>G": {
+          "unique_sites": 42,
+          "private_singletons": 23,
+          "shared_ge2": 19
+        },
+        "T>C": {
+          "unique_sites": 10,
+          "private_singletons": 8,
+          "shared_ge2": 2
+        },
+        "G>A": {
+          "unique_sites": 26,
+          "private_singletons": 25,
+          "shared_ge2": 1
+        },
+        "C>T": {
+          "unique_sites": 24,
+          "private_singletons": 19,
+          "shared_ge2": 5
+        }
+      },
+      "binom_unique_AG_vs_TC_p": 9.063271916964766e-06,
+      "binom_private_singleton_AG_vs_TC_p": 0.010673840530216694,
+      "leave_RNA1_out": {
+        "A_to_G": 45,
+        "A_total": 541,
+        "A_to_G_pct": 8.32,
+        "T_to_C": 12,
+        "T_total": 526,
+        "T_to_C_pct": 2.28,
+        "fisher_p": 8.635356136170916e-06
+      },
+      "four_gamete_incompatibility": {
+        "shared_AG_sites_covered_all5": 13,
+        "incompatible_pairs": 36,
+        "total_pairs": 78,
+        "incompatible_pct": 46.2
+      },
+      "pairwise_shared_matrix": {
+        "RNA1_chr16__vs__RNA2_chr11": {
+          "hp_AG_shared": 8,
+          "hp_AG_n1": 28,
+          "hp_AG_n2": 11,
+          "hp_nonAG_shared": 1,
+          "nonhp_shared": 4
+        },
+        "RNA1_chr16__vs__RNA3_chr5a": {
+          "hp_AG_shared": 8,
+          "hp_AG_n1": 28,
+          "hp_AG_n2": 12,
+          "hp_nonAG_shared": 0,
+          "nonhp_shared": 3
+        },
+        "RNA1_chr16__vs__RNA4_chr5b": {
+          "hp_AG_shared": 4,
+          "hp_AG_n1": 28,
+          "hp_AG_n2": 8,
+          "hp_nonAG_shared": 0,
+          "nonhp_shared": 1
+        },
+        "RNA1_chr16__vs__RNA5_chr13a": {
+          "hp_AG_shared": 8,
+          "hp_AG_n1": 28,
+          "hp_AG_n2": 14,
+          "hp_nonAG_shared": 0,
+          "nonhp_shared": 0
+        },
+        "RNA2_chr11__vs__RNA3_chr5a": {
+          "hp_AG_shared": 5,
+          "hp_AG_n1": 11,
+          "hp_AG_n2": 12,
+          "hp_nonAG_shared": 3,
+          "nonhp_shared": 2
+        },
+        "RNA2_chr11__vs__RNA4_chr5b": {
+          "hp_AG_shared": 3,
+          "hp_AG_n1": 11,
+          "hp_AG_n2": 8,
+          "hp_nonAG_shared": 1,
+          "nonhp_shared": 1
+        },
+        "RNA2_chr11__vs__RNA5_chr13a": {
+          "hp_AG_shared": 2,
+          "hp_AG_n1": 11,
+          "hp_AG_n2": 14,
+          "hp_nonAG_shared": 1,
+          "nonhp_shared": 0
+        },
+        "RNA3_chr5a__vs__RNA4_chr5b": {
+          "hp_AG_shared": 2,
+          "hp_AG_n1": 12,
+          "hp_AG_n2": 8,
+          "hp_nonAG_shared": 0,
+          "nonhp_shared": 2
+        },
+        "RNA3_chr5a__vs__RNA5_chr13a": {
+          "hp_AG_shared": 4,
+          "hp_AG_n1": 12,
+          "hp_AG_n2": 14,
+          "hp_nonAG_shared": 1,
+          "nonhp_shared": 0
+        },
+        "RNA4_chr5b__vs__RNA5_chr13a": {
+          "hp_AG_shared": 4,
+          "hp_AG_n1": 8,
+          "hp_AG_n2": 14,
+          "hp_nonAG_shared": 4,
+          "nonhp_shared": 0
+        }
+      }
+    },
+    "adar1_biochemistry_and_followup2": {
+      "p5_G_edited": 13,
+      "p5_total_edited": 73,
+      "p5_G_edited_pct": 17.8,
+      "p5_G_unedited": 204,
+      "p5_total_unedited": 623,
+      "p5_G_unedited_pct": 32.7,
+      "fisher_5g_p": 0.01065350371502545,
+      "basepair_rates": {
+        "A:C": {
+          "edited": 5,
+          "total": 24,
+          "pct": 20.8
+        },
+        "A:U": {
+          "edited": 68,
+          "total": 624,
+          "pct": 10.9
+        },
+        "A:G": {
+          "edited": 0,
+          "total": 4,
+          "pct": 0.0
+        },
+        "A:A": {
+          "edited": 0,
+          "total": 8,
+          "pct": 0.0
+        },
+        "unpaired": {
+          "edited": 0,
+          "total": 36,
+          "pct": 0.0
+        }
+      },
+      "cpg_restoration_followup2": {
+        "CA_opp_CG_restored": 4,
+        "CA_opp_CG_total": 12,
+        "CA_opp_CG_pct": 33.3,
+        "CA_opp_U_restored": 18,
+        "CA_opp_U_total": 180,
+        "CA_opp_U_pct": 10.0,
+        "TG_to_CG_ctrl_restored": 6,
+        "TG_to_CG_ctrl_total": 239,
+        "TG_to_CG_ctrl_pct": 2.5
+      }
+    }
+  },
+  "pillar3_cross_mammal_hairpins": {
+    "n_pairs": 8,
+    "n_orders": 6,
+    "per_pair": {
+      "Rhesus_intra": {
+        "order": "Primates",
+        "asmA": "GCF_049350105.2",
+        "asmB": "GCF_003339765.1",
+        "raw_source_traced": 11611,
+        "clean_rna": 2171,
+        "rna_hp": 1159,
+        "rna_hp_2arm": 4,
+        "dna_empty_hp": 6,
+        "rna_hp_AG": 351,
+        "rna_hp_A": 66687,
+        "rna_hp_TC": 146,
+        "rna_hp_T": 45767,
+        "rna_hp_GA": 207,
+        "rna_hp_G": 78164,
+        "rna_hp_CT": 166,
+        "rna_hp_C": 60709,
+        "rna_hp_AG_pct": 0.526,
+        "rna_hp_TC_pct": 0.319,
+        "rna_hp_GA_pct": 0.265,
+        "rna_hp_CT_pct": 0.273,
+        "rna_un_AG_pct": 0.214,
+        "rna_un_TC_pct": 0.344,
+        "rna_dense": {},
+        "dna_dense": {}
+      },
+      "Rhesus_vs_Cyno": {
+        "order": "Primates",
+        "asmA": "GCF_003339765.1",
+        "asmB": "GCF_037993035.2",
+        "raw_source_traced": 12306,
+        "clean_rna": 2266,
+        "rna_hp": 1015,
+        "rna_hp_2arm": 0,
+        "dna_empty_hp": 7,
+        "rna_hp_AG": 416,
+        "rna_hp_A": 57672,
+        "rna_hp_TC": 115,
+        "rna_hp_T": 39119,
+        "rna_hp_GA": 177,
+        "rna_hp_G": 68898,
+        "rna_hp_CT": 197,
+        "rna_hp_C": 52972,
+        "rna_hp_AG_pct": 0.721,
+        "rna_hp_TC_pct": 0.294,
+        "rna_hp_GA_pct": 0.257,
+        "rna_hp_CT_pct": 0.372,
+        "rna_un_AG_pct": 0.191,
+        "rna_un_TC_pct": 0.404,
+        "rna_dense": {},
+        "dna_dense": {}
+      },
+      "Cattle": {
+        "order": "Artiodactyla",
+        "asmA": "GCF_002263795.3",
+        "asmB": "GCF_029378745.1",
+        "raw_source_traced": 3870,
+        "clean_rna": 311,
+        "rna_hp": 10,
+        "rna_hp_2arm": 0,
+        "dna_empty_hp": 3,
+        "rna_hp_AG": 6,
+        "rna_hp_A": 541,
+        "rna_hp_TC": 0,
+        "rna_hp_T": 389,
+        "rna_hp_GA": 2,
+        "rna_hp_G": 512,
+        "rna_hp_CT": 0,
+        "rna_hp_C": 284,
+        "rna_hp_AG_pct": 1.109,
+        "rna_hp_TC_pct": 0.0,
+        "rna_hp_GA_pct": 0.391,
+        "rna_hp_CT_pct": 0.0,
+        "rna_un_AG_pct": 0.164,
+        "rna_un_TC_pct": 0.359,
+        "rna_dense": {},
+        "dna_dense": {}
+      },
+      "Camel": {
+        "order": "Artiodactyla",
+        "asmA": "GCF_048773025.1",
+        "asmB": "GCF_009834535.1",
+        "raw_source_traced": 193,
+        "clean_rna": 2,
+        "rna_hp": 0,
+        "rna_hp_2arm": 0,
+        "dna_empty_hp": 0,
+        "rna_hp_AG": 0,
+        "rna_hp_A": 0,
+        "rna_hp_TC": 0,
+        "rna_hp_T": 0,
+        "rna_hp_GA": 0,
+        "rna_hp_G": 0,
+        "rna_hp_CT": 0,
+        "rna_hp_C": 0,
+        "rna_hp_AG_pct": 0.0,
+        "rna_hp_TC_pct": 0.0,
+        "rna_hp_GA_pct": 0.0,
+        "rna_hp_CT_pct": 0.0,
+        "rna_un_AG_pct": 0.379,
+        "rna_un_TC_pct": 0.676,
+        "rna_dense": {},
+        "dna_dense": {}
+      },
+      "Rabbit": {
+        "order": "Lagomorpha",
+        "asmA": "GCF_964237555.1",
+        "asmB": "GCF_009806435.1",
+        "raw_source_traced": 23234,
+        "clean_rna": 1152,
+        "rna_hp": 299,
+        "rna_hp_2arm": 0,
+        "dna_empty_hp": 40,
+        "rna_hp_AG": 230,
+        "rna_hp_A": 16270,
+        "rna_hp_TC": 220,
+        "rna_hp_T": 19279,
+        "rna_hp_GA": 219,
+        "rna_hp_G": 22360,
+        "rna_hp_CT": 145,
+        "rna_hp_C": 23963,
+        "rna_hp_AG_pct": 1.414,
+        "rna_hp_TC_pct": 1.141,
+        "rna_hp_GA_pct": 0.979,
+        "rna_hp_CT_pct": 0.605,
+        "rna_un_AG_pct": 0.349,
+        "rna_un_TC_pct": 0.456,
+        "rna_dense": {},
+        "dna_dense": {}
+      },
+      "Horse": {
+        "order": "Perissodactyla",
+        "asmA": "GCF_041296265.1",
+        "asmB": "GCF_037783145.1",
+        "raw_source_traced": 3290,
+        "clean_rna": 712,
+        "rna_hp": 80,
+        "rna_hp_2arm": 0,
+        "dna_empty_hp": 6,
+        "rna_hp_AG": 64,
+        "rna_hp_A": 3264,
+        "rna_hp_TC": 18,
+        "rna_hp_T": 2509,
+        "rna_hp_GA": 20,
+        "rna_hp_G": 3090,
+        "rna_hp_CT": 14,
+        "rna_hp_C": 2968,
+        "rna_hp_AG_pct": 1.961,
+        "rna_hp_TC_pct": 0.717,
+        "rna_hp_GA_pct": 0.647,
+        "rna_hp_CT_pct": 0.472,
+        "rna_un_AG_pct": 0.131,
+        "rna_un_TC_pct": 0.416,
+        "rna_dense": {
+          "A>G": 2
+        },
+        "dna_dense": {}
+      },
+      "Dog": {
+        "order": "Carnivora",
+        "asmA": "GCF_011100685.1",
+        "asmB": "GCF_048164855.1",
+        "raw_source_traced": 10088,
+        "clean_rna": 1288,
+        "rna_hp": 186,
+        "rna_hp_2arm": 1,
+        "dna_empty_hp": 2,
+        "rna_hp_AG": 46,
+        "rna_hp_A": 10156,
+        "rna_hp_TC": 15,
+        "rna_hp_T": 10380,
+        "rna_hp_GA": 39,
+        "rna_hp_G": 9270,
+        "rna_hp_CT": 16,
+        "rna_hp_C": 9770,
+        "rna_hp_AG_pct": 0.453,
+        "rna_hp_TC_pct": 0.145,
+        "rna_hp_GA_pct": 0.421,
+        "rna_hp_CT_pct": 0.164,
+        "rna_un_AG_pct": 0.149,
+        "rna_un_TC_pct": 0.219,
+        "rna_dense": {},
+        "dna_dense": {}
+      },
+      "Rat": {
+        "order": "Rodentia",
+        "asmA": "GCF_036323735.1",
+        "asmB": "GCF_011064425.1",
+        "raw_source_traced": 37351,
+        "clean_rna": 363,
+        "rna_hp": 97,
+        "rna_hp_2arm": 0,
+        "dna_empty_hp": 0,
+        "rna_hp_AG": 46,
+        "rna_hp_A": 3597,
+        "rna_hp_TC": 39,
+        "rna_hp_T": 3346,
+        "rna_hp_GA": 35,
+        "rna_hp_G": 3363,
+        "rna_hp_CT": 28,
+        "rna_hp_C": 3320,
+        "rna_hp_AG_pct": 1.279,
+        "rna_hp_TC_pct": 1.166,
+        "rna_hp_GA_pct": 1.041,
+        "rna_hp_CT_pct": 0.843,
+        "rna_un_AG_pct": 0.349,
+        "rna_un_TC_pct": 0.362,
+        "rna_dense": {},
+        "dna_dense": {}
+      }
+    },
+    "pooled_young_rna": {
+      "clean_rna_copies": 8265,
+      "rna_hairpins_ge20A": 2846,
+      "rna_hp_AG": 1159,
+      "rna_hp_A": 158187,
+      "rna_hp_AG_pct": 0.733,
+      "rna_hp_TC": 553,
+      "rna_hp_T": 120789,
+      "rna_hp_TC_pct": 0.458,
+      "rna_hp_GA": 699,
+      "rna_hp_G": 185657,
+      "rna_hp_GA_pct": 0.377,
+      "rna_hp_CT": 566,
+      "rna_hp_C": 153986,
+      "rna_hp_CT_pct": 0.368,
+      "ratio_AG_over_TC": 1.6,
+      "fisher_AG_vs_TC_p": 1.0197961996775813e-20,
+      "rna_unpaired_AG_pct": 0.204,
+      "rna_unpaired_TC_pct": 0.372,
+      "rna_dense_clusters": {
+        "A>G": 2
+      }
+    },
+    "dna_controls": {
+      "empty_site_dna_hp": 64,
+      "empty_site_dna_AG_pct": 1.017,
+      "empty_site_dna_TC_pct": 1.105,
+      "empty_site_dna_dense": {},
+      "dispersed_segdup_dna_hp": 132,
+      "dispersed_segdup_AG_pct": 1.054,
+      "dispersed_segdup_TC_pct": 0.81,
+      "dispersed_segdup_dense": {},
+      "dispersed_segdup_per_species": {
+        "rhesus": {
+          "n_hp": 28,
+          "AG": 80,
+          "A": 5791,
+          "TC": 69,
+          "T": 5709,
+          "dense": {}
+        },
+        "cattle": {
+          "n_hp": 19,
+          "AG": 26,
+          "A": 1970,
+          "TC": 22,
+          "T": 2034,
+          "dense": {}
+        },
+        "rabbit": {
+          "n_hp": 30,
+          "AG": 80,
+          "A": 3978,
+          "TC": 50,
+          "T": 3956,
+          "dense": {}
+        },
+        "horse": {
+          "n_hp": 8,
+          "AG": 8,
+          "A": 1765,
+          "TC": 5,
+          "T": 1444,
+          "dense": {}
+        },
+        "camel": {
+          "n_hp": 10,
+          "AG": 6,
+          "A": 1844,
+          "TC": 5,
+          "T": 1879,
+          "dense": {}
+        },
+        "dog": {
+          "n_hp": 9,
+          "AG": 3,
+          "A": 822,
+          "TC": 3,
+          "T": 846,
+          "dense": {}
+        },
+        "rat": {
+          "n_hp": 28,
+          "AG": 21,
+          "A": 5086,
+          "TC": 16,
+          "T": 5116,
+          "dense": {}
+        }
+      },
+      "combined_dna_hp": 196,
+      "combined_dna_dense_AG": 0
+    },
+    "adar1_vs_apobec3_dissection": {
+      "adar1_5g_ATG_edited": 405,
+      "adar1_5g_ATG_edited_total": 1091,
+      "adar1_5g_ATG_edited_pct": 37.12,
+      "adar1_5g_ATG_unedited_pct": 49.5,
+      "adar1_5g_ATG_fisher_p": 3.271433599888534e-16,
+      "apobec3_GA_3R_edited_pct": 52.07,
+      "apobec3_GA_3R_unedited_pct": 55.49,
+      "apobec3_GA_3R_fisher_p": 0.07312604146520699,
+      "apobec3_CT_5Y_edited_pct": 40.46,
+      "apobec3_CT_5Y_unedited_pct": 49.38,
+      "apobec3_CT_5Y_fisher_p": 2.426418641821951e-05,
+      "basepair_AU_pct": 0.324,
+      "basepair_TA_ctrl_pct": 0.18,
+      "fisher_AU_vs_TA_p": 1.6347919068433315e-12,
+      "basepair_AC_pct": 8.75,
+      "basepair_TG_ctrl_pct": 5.87,
+      "fisher_AC_vs_TG_p": 2.143122294301216e-09
+    },
+    "adar1_35nt_spacing": {
+      "exact_35nt_AG": 177,
+      "exact_35nt_allA": 15765,
+      "exact_35nt_pct": 1.123,
+      "exact_35nt_fisher_p": 3.519807178716778e-11,
+      "window_34_39nt_AG": 785,
+      "window_34_39nt_allA": 95138,
+      "window_34_39nt_pct": 0.825,
+      "flanks_10_30_42_54_pct": 0.648,
+      "window_34_39nt_fisher_p": 2.65542542592542e-09,
+      "dna_dup_34_39nt_pct": 0.89,
+      "dna_dup_flanks_pct": 1.039,
+      "dna_dup_34_39nt_fisher_p": 0.09644911065550732,
+      "bins_5nt": {
+        "5-9": {
+          "AG": 523,
+          "allA": 78051,
+          "AG_pct": 0.67,
+          "TC_pct": 0.36
+        },
+        "10-14": {
+          "AG": 444,
+          "allA": 79137,
+          "AG_pct": 0.561,
+          "TC_pct": 0.37
+        },
+        "15-19": {
+          "AG": 441,
+          "allA": 76718,
+          "AG_pct": 0.575,
+          "TC_pct": 0.359
+        },
+        "20-24": {
+          "AG": 447,
+          "allA": 76572,
+          "AG_pct": 0.584,
+          "TC_pct": 0.402
+        },
+        "25-29": {
+          "AG": 563,
+          "allA": 81512,
+          "AG_pct": 0.691,
+          "TC_pct": 0.395
+        },
+        "30-34": {
+          "AG": 471,
+          "allA": 75559,
+          "AG_pct": 0.623,
+          "TC_pct": 0.345
+        },
+        "35-39": {
+          "AG": 702,
+          "allA": 78551,
+          "AG_pct": 0.894,
+          "TC_pct": 0.359
+        },
+        "40-44": {
+          "AG": 429,
+          "allA": 70480,
+          "AG_pct": 0.609,
+          "TC_pct": 0.315
+        },
+        "45-49": {
+          "AG": 502,
+          "allA": 70347,
+          "AG_pct": 0.714,
+          "TC_pct": 0.354
+        },
+        "50-54": {
+          "AG": 469,
+          "allA": 68244,
+          "AG_pct": 0.687,
+          "TC_pct": 0.421
+        }
+      },
+      "single_nt_30_42": {
+        "30": {
+          "AG": 167,
+          "allA": 15720,
+          "AG_pct": 1.062,
+          "TC_pct": 0.303
+        },
+        "31": {
+          "AG": 86,
+          "allA": 14188,
+          "AG_pct": 0.606,
+          "TC_pct": 0.333
+        },
+        "32": {
+          "AG": 63,
+          "allA": 14486,
+          "AG_pct": 0.435,
+          "TC_pct": 0.339
+        },
+        "33": {
+          "AG": 72,
+          "allA": 14578,
+          "AG_pct": 0.494,
+          "TC_pct": 0.23
+        },
+        "34": {
+          "AG": 83,
+          "allA": 16587,
+          "AG_pct": 0.5,
+          "TC_pct": 0.54
+        },
+        "35": {
+          "AG": 177,
+          "allA": 15765,
+          "AG_pct": 1.123,
+          "TC_pct": 0.416
+        },
+        "36": {
+          "AG": 97,
+          "allA": 15507,
+          "AG_pct": 0.626,
+          "TC_pct": 0.319
+        },
+        "37": {
+          "AG": 138,
+          "allA": 15973,
+          "AG_pct": 0.864,
+          "TC_pct": 0.397
+        },
+        "38": {
+          "AG": 121,
+          "allA": 16025,
+          "AG_pct": 0.755,
+          "TC_pct": 0.331
+        },
+        "39": {
+          "AG": 169,
+          "allA": 15281,
+          "AG_pct": 1.106,
+          "TC_pct": 0.339
+        },
+        "40": {
+          "AG": 87,
+          "allA": 14557,
+          "AG_pct": 0.598,
+          "TC_pct": 0.225
+        },
+        "41": {
+          "AG": 57,
+          "allA": 12483,
+          "AG_pct": 0.457,
+          "TC_pct": 0.356
+        },
+        "42": {
+          "AG": 126,
+          "allA": 14689,
+          "AG_pct": 0.858,
+          "TC_pct": 0.302
+        }
+      }
+    }
+  },
+  "followup1_retrotransposon_subfamilies": {
+    "human_aluy_denovo": {
+      "n_scanned_full_length": 114649,
+      "single_copy_dense_ge5_ge70": {
+        "G>A": 487,
+        "T>C": 2,
+        "C>T": 84,
+        "A>G": 9
+      },
+      "subfamilies_by_channel": {
+        "A>G": [
+          {
+            "n_copies": 19,
+            "n_chroms": 11,
+            "shared_channel_muts": 4,
+            "shared_total_muts": 5,
+            "positions": [
+              96,
+              160,
+              166,
+              233
+            ],
+            "context_5p": "CTCG",
+            "context_3p": "CGGT",
+            "n_5p_G": 1,
+            "n_3p_G": 2,
+            "n_3p_R": 2,
+            "rmsk_top": [
+              [
+                "AluYh7",
+                17
+              ],
+              [
+                "AluYh9",
+                2
+              ]
+            ]
+          }
+        ],
+        "T>C": [],
+        "G>A": [
+          {
+            "n_copies": 8,
+            "n_chroms": 7,
+            "shared_channel_muts": 5,
+            "shared_total_muts": 5,
+            "positions": [
+              51,
+              66,
+              74,
+              144,
+              158
+            ],
+            "context_5p": "GAATT",
+            "context_3p": "CGAGT",
+            "n_5p_G": 1,
+            "n_3p_G": 2,
+            "n_3p_R": 3,
+            "rmsk_top": [
+              [
+                "AluY",
+                8
+              ]
+            ]
+          },
+          {
+            "n_copies": 8,
+            "n_chroms": 7,
+            "shared_channel_muts": 5,
+            "shared_total_muts": 5,
+            "positions": [
+              50,
+              152,
+              175,
+              185,
+              232
+            ],
+            "context_5p": "AGGGA",
+            "context_3p": "GCGCA",
+            "n_5p_G": 3,
+            "n_3p_G": 2,
+            "n_3p_R": 3,
+            "rmsk_top": [
+              [
+                "AluY",
+                7
+              ],
+              [
+                "AluYj4",
+                1
+              ]
+            ]
+          },
+          {
+            "n_copies": 6,
+            "n_chroms": 2,
+            "shared_channel_muts": 6,
+            "shared_total_muts": 9,
+            "positions": [
+              74,
+              89,
+              151,
+              161,
+              175,
+              178
+            ],
+            "context_5p": "ATGAGA",
+            "context_3p": "AGGTGG",
+            "n_5p_G": 2,
+            "n_3p_G": 4,
+            "n_3p_R": 5,
+            "rmsk_top": [
+              [
+                "AluY",
+                6
+              ]
+            ]
+          },
+          {
+            "n_copies": 5,
+            "n_chroms": 5,
+            "shared_channel_muts": 4,
+            "shared_total_muts": 4,
+            "positions": [
+              101,
+              152,
+              195,
+              264
+            ],
+            "context_5p": "TGTA",
+            "context_3p": "ACGA",
+            "n_5p_G": 1,
+            "n_3p_G": 1,
+            "n_3p_R": 3,
+            "rmsk_top": [
+              [
+                "AluY",
+                5
+              ]
+            ]
+          },
+          {
+            "n_copies": 5,
+            "n_chroms": 4,
+            "shared_channel_muts": 5,
+            "shared_total_muts": 5,
+            "positions": [
+              0,
+              33,
+              40,
+              99,
+              264
+            ],
+            "context_5p": "NATGA",
+            "context_3p": "GCGTA",
+            "n_5p_G": 1,
+            "n_3p_G": 2,
+            "n_3p_R": 3,
+            "rmsk_top": [
+              [
+                "AluY",
+                4
+              ],
+              [
+                "AluYm1",
+                1
+              ]
+            ]
+          },
+          {
+            "n_copies": 5,
+            "n_chroms": 5,
+            "shared_channel_muts": 4,
+            "shared_total_muts": 4,
+            "positions": [
+              178,
+              189,
+              196,
+              264
+            ],
+            "context_5p": "AGGA",
+            "context_3p": "GACA",
+            "n_5p_G": 2,
+            "n_3p_G": 1,
+            "n_3p_R": 3,
+            "rmsk_top": [
+              [
+                "AluY",
+                5
+              ]
+            ]
+          },
+          {
+            "n_copies": 4,
+            "n_chroms": 4,
+            "shared_channel_muts": 4,
+            "shared_total_muts": 4,
+            "positions": [
+              0,
+              24,
+              51,
+              189
+            ],
+            "context_5p": "NTGG",
+            "context_3p": "GTCA",
+            "n_5p_G": 2,
+            "n_3p_G": 1,
+            "n_3p_R": 2,
+            "rmsk_top": [
+              [
+                "AluY",
+                4
+              ]
+            ]
+          },
+          {
+            "n_copies": 4,
+            "n_chroms": 3,
+            "shared_channel_muts": 4,
+            "shared_total_muts": 4,
+            "positions": [
+              191,
+              210,
+              256,
+              264
+            ],
+            "context_5p": "AATA",
+            "context_3p": "AGGA",
+            "n_5p_G": 0,
+            "n_3p_G": 2,
+            "n_3p_R": 4,
+            "rmsk_top": [
+              [
+                "AluY",
+                4
+              ]
+            ]
+          },
+          {
+            "n_copies": 3,
+            "n_chroms": 3,
+            "shared_channel_muts": 4,
+            "shared_total_muts": 6,
+            "positions": [
+              144,
+              208,
+              264,
+              266
+            ],
+            "context_5p": "TGAA",
+            "context_3p": "GAAC",
+            "n_5p_G": 1,
+            "n_3p_G": 1,
+            "n_3p_R": 3,
+            "rmsk_top": [
+              [
+                "AluYd8",
+                3
+              ]
+            ]
+          },
+          {
+            "n_copies": 3,
+            "n_chroms": 3,
+            "shared_channel_muts": 4,
+            "shared_total_muts": 5,
+            "positions": [
+              24,
+              99,
+              152,
+              208
+            ],
+            "context_5p": "TGGG",
+            "context_3p": "TTCA",
+            "n_5p_G": 3,
+            "n_3p_G": 0,
+            "n_3p_R": 1,
+            "rmsk_top": [
+              [
+                "AluY",
+                3
+              ]
+            ]
+          },
+          {
+            "n_copies": 3,
+            "n_chroms": 2,
+            "shared_channel_muts": 4,
+            "shared_total_muts": 4,
+            "positions": [
+              51,
+              54,
+              58,
+              144
+            ],
+            "context_5p": "GGGT",
+            "context_3p": "CGAG",
+            "n_5p_G": 3,
+            "n_3p_G": 2,
+            "n_3p_R": 3,
+            "rmsk_top": [
+              [
+                "AluY",
+                3
+              ]
+            ]
+          }
+        ],
+        "C>T": [
+          {
+            "n_copies": 3,
+            "n_chroms": 3,
+            "shared_channel_muts": 4,
+            "shared_total_muts": 4,
+            "positions": [
+              21,
+              165,
+              228,
+              247
+            ],
+            "context_5p": "GCGA",
+            "context_3p": "CACT",
+            "n_5p_G": 2,
+            "n_3p_G": 0,
+            "n_3p_R": 1,
+            "rmsk_top": [
+              [
+                "AluY",
+                3
+              ]
+            ]
+          }
+        ]
+      },
+      "aluyh7_unique_flanks": 24,
+      "aluyh7_total_flanks": 24
+    },
+    "human_l1hs_orf_audit": {
+      "n_full_length_audited": 298,
+      "orfs": [
+        [
+          1983,
+          5808,
+          1275
+        ],
+        [
+          903,
+          1917,
+          338
+        ]
+      ],
+      "clustered_copies_ge5_ge60": {},
+      "premature_stops_by_mutation": {
+        "G>T": 17,
+        "C>G": 21,
+        "C>T": 99,
+        "A>T": 18,
+        "C>A": 23,
+        "G>A": 30,
+        "T>A": 4,
+        "T>G": 8
+      },
+      "adar_AG_premature_stops": 0,
+      "apobec_GA_CT_premature_stops": 129
+    },
+    "mammal_young_sines": {
+      "Horse_ERE1": {
+        "species": "Horse_ERE1",
+        "n_young_sines": 2009,
+        "aligned_dominant_family": 1721,
+        "consensus_len": 214,
+        "single_copy_dense": {
+          "A>G": 15,
+          "G>A": 6
+        },
+        "multi_copy_subfamilies": {
+          "A>G": [
+            {
+              "n_copies": 24,
+              "n_chroms": 17,
+              "shared_channel_muts": 4,
+              "shared_total_muts": 4,
+              "positions": [
+                26,
+                27,
+                136,
+                139
+              ],
+              "context_5p": "TAAT",
+              "context_3p": "AGCG",
+              "n_5p_G": 0,
+              "n_3p_G": 2,
+              "n_3p_R": 3,
+              "rmsk_top": [
+                [
+                  "Horse_ERE1_SINE",
+                  24
+                ]
+              ]
+            }
+          ],
+          "T>C": [],
+          "G>A": [
+            {
+              "n_copies": 4,
+              "n_chroms": 4,
+              "shared_channel_muts": 4,
+              "shared_total_muts": 6,
+              "positions": [
+                22,
+                91,
+                104,
+                144
+              ],
+              "context_5p": "TGAG",
+              "context_3p": "GCAA",
+              "n_5p_G": 2,
+              "n_3p_G": 1,
+              "n_3p_R": 3,
+              "rmsk_top": [
+                [
+                  "Horse_ERE1_SINE",
+                  4
+                ]
+              ]
+            },
+            {
+              "n_copies": 3,
+              "n_chroms": 3,
+              "shared_channel_muts": 4,
+              "shared_total_muts": 5,
+              "positions": [
+                91,
+                104,
+                130,
+                144
+              ],
+              "context_5p": "GATG",
+              "context_3p": "CACA",
+              "n_5p_G": 2,
+              "n_3p_G": 0,
+              "n_3p_R": 2,
+              "rmsk_top": [
+                [
+                  "Horse_ERE1_SINE",
+                  3
+                ]
+              ]
+            },
+            {
+              "n_copies": 3,
+              "n_chroms": 3,
+              "shared_channel_muts": 4,
+              "shared_total_muts": 6,
+              "positions": [
+                104,
+                130,
+                144,
+                186
+              ],
+              "context_5p": "ATGG",
+              "context_3p": "ACAG",
+              "n_5p_G": 2,
+              "n_3p_G": 1,
+              "n_3p_R": 3,
+              "rmsk_top": [
+                [
+                  "Horse_ERE1_SINE",
+                  3
+                ]
+              ]
+            }
+          ],
+          "C>T": []
+        },
+        "dense_AG_5g_ATG_pct": 18.2,
+        "dense_AG_5g_ATG_bg_pct": 35.4,
+        "dense_AG_5g_fisher_p": 0.0008276250185333864,
+        "dense_AG_3g_pct": 35.4,
+        "dense_AG_3g_bg_pct": 17.9,
+        "dense_AG_3g_fisher_p": 0.00014560858999212209,
+        "outgroup_polarization": {
+          "n_outgroup_copies": 116,
+          "sites": {
+            "26": {
+              "A": 111,
+              "G": 5,
+              "A_pct": 95.7,
+              "G_pct": 4.3,
+              "confirmed_ancestral_A": true
+            },
+            "27": {
+              "A": 111,
+              "G": 2,
+              "A_pct": 95.7,
+              "G_pct": 1.7,
+              "confirmed_ancestral_A": true
+            },
+            "136": {
+              "A": 110,
+              "G": 4,
+              "A_pct": 94.8,
+              "G_pct": 3.4,
+              "confirmed_ancestral_A": true
+            },
+            "139": {
+              "A": 109,
+              "G": 6,
+              "A_pct": 94.0,
+              "G_pct": 5.2,
+              "confirmed_ancestral_A": true
+            }
+          }
+        }
+      },
+      "Rat_B2_Rn": {
+        "species": "Rat_B2_Rn",
+        "n_young_sines": 7455,
+        "aligned_dominant_family": 3547,
+        "consensus_len": 177,
+        "single_copy_dense": {
+          "A>G": 10,
+          "G>A": 1
+        },
+        "multi_copy_subfamilies": {
+          "A>G": [
+            {
+              "n_copies": 10,
+              "n_chroms": 7,
+              "shared_channel_muts": 6,
+              "shared_total_muts": 6,
+              "positions": [
+                25,
+                28,
+                62,
+                99,
+                100,
+                133
+              ],
+              "context_5p": "TGATAA",
+              "context_3p": "AGTATG",
+              "n_5p_G": 1,
+              "n_3p_G": 2,
+              "n_3p_R": 4,
+              "rmsk_top": [
+                [
+                  "Rat_B2_Rn_SINE",
+                  10
+                ]
+              ]
+            }
+          ],
+          "T>C": [],
+          "G>A": [],
+          "C>T": []
+        },
+        "dense_AG_5g_ATG_pct": 25.7,
+        "dense_AG_5g_ATG_bg_pct": 36.3,
+        "dense_AG_5g_fisher_p": 0.09786369654783314,
+        "dense_AG_3g_pct": 25.7,
+        "dense_AG_3g_bg_pct": 26.2,
+        "dense_AG_3g_fisher_p": 1.0,
+        "outgroup_polarization": {
+          "n_outgroup_copies": 400,
+          "sites": {
+            "25": {
+              "A": 382,
+              "G": 12,
+              "A_pct": 95.5,
+              "G_pct": 3.0,
+              "confirmed_ancestral_A": true
+            },
+            "28": {
+              "A": 386,
+              "G": 9,
+              "A_pct": 96.5,
+              "G_pct": 2.2,
+              "confirmed_ancestral_A": true
+            },
+            "62": {
+              "A": 386,
+              "G": 9,
+              "A_pct": 96.5,
+              "G_pct": 2.2,
+              "confirmed_ancestral_A": true
+            },
+            "99": {
+              "A": 375,
+              "G": 13,
+              "A_pct": 93.8,
+              "G_pct": 3.2,
+              "confirmed_ancestral_A": true
+            },
+            "100": {
+              "A": 382,
+              "G": 13,
+              "A_pct": 95.5,
+              "G_pct": 3.2,
+              "confirmed_ancestral_A": true
+            },
+            "133": {
+              "A": 358,
+              "G": 20,
+              "A_pct": 89.5,
+              "G_pct": 5.0,
+              "confirmed_ancestral_A": true
+            }
+          }
+        }
+      },
+      "Rabbit_CSINE": {
+        "species": "Rabbit_CSINE",
+        "n_young_sines": 9414,
+        "aligned_dominant_family": 8391,
+        "consensus_len": 335,
+        "single_copy_dense": {
+          "G>A": 5,
+          "A>G": 1
+        },
+        "multi_copy_subfamilies": {
+          "A>G": [],
+          "T>C": [],
+          "G>A": [],
+          "C>T": []
+        },
+        "dense_AG_5g_ATG_pct": 0.0,
+        "dense_AG_5g_ATG_bg_pct": 63.2,
+        "dense_AG_5g_fisher_p": 0.014906832298136646,
+        "dense_AG_3g_pct": 50.0,
+        "dense_AG_3g_bg_pct": 37.8,
+        "dense_AG_3g_fisher_p": 0.6664946541054849
+      },
+      "Dog_SINEC": {
+        "species": "Dog_SINEC",
+        "n_young_sines": 8163,
+        "aligned_dominant_family": 6777,
+        "consensus_len": 182,
+        "single_copy_dense": {
+          "A>G": 1
+        },
+        "multi_copy_subfamilies": {
+          "A>G": [],
+          "T>C": [],
+          "G>A": [],
+          "C>T": []
+        },
+        "dense_AG_5g_ATG_pct": 25.0,
+        "dense_AG_5g_ATG_bg_pct": 46.2,
+        "dense_AG_5g_fisher_p": 0.3998624011007913,
+        "dense_AG_3g_pct": 12.5,
+        "dense_AG_3g_bg_pct": 16.7,
+        "dense_AG_3g_fisher_p": 1.0
+      },
+      "Rhesus_AluYRa": {
+        "species": "Rhesus_AluYRa",
+        "n_young_sines": 9320,
+        "aligned_dominant_family": 8575,
+        "consensus_len": 282,
+        "single_copy_dense": {
+          "G>A": 2,
+          "C>T": 2
+        },
+        "multi_copy_subfamilies": {
+          "A>G": [],
+          "T>C": [],
+          "G>A": [],
+          "C>T": []
+        },
+        "dense_AG_5g_ATG_pct": null,
+        "dense_AG_5g_ATG_bg_pct": null,
+        "dense_AG_5g_fisher_p": 1.0,
+        "dense_AG_3g_pct": null,
+        "dense_AG_3g_bg_pct": null,
+        "dense_AG_3g_fisher_p": 1.0
+      },
+      "Cattle_BovtA": {
+        "species": "Cattle_BovtA",
+        "n_young_sines": 517,
+        "aligned_dominant_family": 48,
+        "consensus_len": 242,
+        "single_copy_dense": {
+          "A>G": 1
+        },
+        "multi_copy_subfamilies": {
+          "A>G": [],
+          "T>C": [],
+          "G>A": [],
+          "C>T": []
+        },
+        "dense_AG_5g_ATG_pct": 12.5,
+        "dense_AG_5g_ATG_bg_pct": 32.8,
+        "dense_AG_5g_fisher_p": 0.41807030534858153,
+        "dense_AG_3g_pct": 0.0,
+        "dense_AG_3g_bg_pct": 19.1,
+        "dense_AG_3g_fisher_p": 0.33748692755173626
+      }
+    }
+  }
+}

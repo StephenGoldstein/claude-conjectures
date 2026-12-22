@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Inherited ADAR RNA edits in human retrocopies &middot; Audit of Conjecture #304</title>
+<style>
+:root {
+  --paper: #ffffff;
+  --paper-tint: #f7f7f5;
+  --ink: #111315;
+  --ink-2: #22262b;
+  --ink-3: #555c65;
+  --ink-faint: #767e88;
+  --rule: #d8dce0;
+  --rule-soft: #eaedf0;
+  --rule-strong: #141619;
+  --teal: #0a8a76;
+  --teal-dark: #065e50;
+  --vermilion: #c85228;
+  --vermilion-dark: #923614;
+  --indigo: #4c5b8c;
+  --indigo-dark: #2f3b63;
+  --ochre: #8a4b08;
+  --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, "Times New Roman", serif;
+  --sans: "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --mono: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; background: var(--paper); color: var(--ink-2);
+  font-family: var(--sans); font-size: 14.5px; line-height: 1.62;
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+a { color: var(--indigo-dark); text-decoration: underline; text-decoration-color: rgba(47,59,99,0.35); text-underline-offset: 2px; }
+a:hover { color: var(--ink); text-decoration-color: var(--ink); }
+code { font-family: var(--mono); font-size: 0.89em; color: var(--ink); font-variant-numeric: tabular-nums; }
+sup, sub { line-height: 0; font-size: 0.68em; }
+sup { vertical-align: 0.36em; }
+sub { vertical-align: -0.22em; }
+.mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.container { max-width: 1140px; margin: 0 auto; padding: 0 36px; }
+@media (max-width: 760px) { .container { padding: 0 18px; } }
+
+.masthead { background: var(--paper); padding-top: 32px; }
+.masthead-inner { padding-bottom: 20px; border-bottom: 2px solid var(--rule-strong); }
+.masthead-kicker { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 10px; }
+.masthead-title { margin: 0; font-family: var(--serif); font-size: 25.5px; font-weight: 600; line-height: 1.24; letter-spacing: -0.014em; color: var(--ink); max-width: 1060px; }
+@media (max-width: 760px) { .masthead-title { font-size: 21.5px; } }
+.masthead-meta { margin-top: 13px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 14px; font-size: 13px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.masthead-meta .meta-sep { color: #c2c8d0; user-select: none; }
+.conf-hi { color: var(--teal-dark); font-weight: 600; }
+.conf-mod { color: var(--ochre); font-weight: 600; }
+.conf-low { color: var(--vermilion-dark); font-weight: 600; }
+
+.sticky-nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.98); border-bottom: 1px solid var(--rule); }
+.nav-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.tab-strip { display: flex; align-items: center; gap: 18px; overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none; }
+.tab-strip::-webkit-scrollbar { display: none; }
+.tab-btn { appearance: none; background: none; border: none; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 12px 0 11px; font-family: var(--sans); font-size: 12.8px; font-weight: 500; color: var(--ink-3); cursor: pointer; white-space: nowrap; transition: color 0.12s ease, border-color 0.12s ease; }
+.tab-btn:hover { color: var(--ink); }
+.tab-btn.active { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
+.nav-links-ext { display: flex; gap: 12px; font-size: 12px; color: var(--ink-3); flex-shrink: 0; }
+@media (max-width: 960px) { .nav-row { flex-wrap: wrap; gap: 0; } .tab-strip { width: 100%; border-bottom: 1px solid var(--rule-soft); } .nav-links-ext { width: 100%; justify-content: flex-end; padding: 7px 0; } }
+
+.main-content { padding-top: 30px; padding-bottom: 72px; }
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+.sec-header { margin-bottom: 22px; }
+.sec-title { margin: 0; font-family: var(--serif); font-size: 22.5px; font-weight: 600; line-height: 1.24; letter-spacing: -0.012em; color: var(--ink); }
+.sec-sub { margin: 6px 0 0; font-size: 14px; color: var(--ink-3); max-width: 880px; }
+.sub-block { margin-top: 34px; padding-top: 24px; border-top: 1px solid var(--rule); }
+.sub-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 14px; }
+.sub-title { margin: 0; font-family: var(--serif); font-size: 17.5px; font-weight: 600; line-height: 1.28; color: var(--ink); }
+.sub-note { font-size: 12.2px; color: var(--ink-3); }
+
+.metrics-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px 20px; padding: 16px 0; margin: 0 0 30px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+@media (max-width: 980px) { .metrics-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .metrics-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.metric-val { font-size: 19.5px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; line-height: 1.15; color: var(--ink); }
+.metric-lbl { margin-top: 4px; font-size: 10.2px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+.metric-sub { margin-top: 2px; font-family: var(--mono); font-size: 10.2px; color: var(--ink-faint); }
+
+.cols-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; }
+.cols-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; }
+@media (max-width: 880px) { .cols-2, .cols-3 { grid-template-columns: 1fr; gap: 20px; } }
+.prose p { margin: 0 0 12px; color: var(--ink-2); }
+.prose p:last-child { margin-bottom: 0; }
+.prose h3 { margin: 0 0 8px; font-size: 11px; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink-3); }
+.prose ul { margin: 0; padding-left: 18px; }
+.prose li { margin-bottom: 7px; font-size: 13.6px; line-height: 1.54; color: var(--ink-2); }
+
+.tbl-scroll { overflow-x: auto; }
+.tbl-scroll.tall { max-height: 460px; overflow: auto; border-top: 1.5px solid var(--rule-strong); border-bottom: 1.5px solid var(--rule-strong); }
+.tbl-scroll.tall table.booktabs { border-top: none; border-bottom: none; }
+table.booktabs { width: 100%; border-collapse: collapse; border-top: 1.5px solid var(--rule-strong); border-bottom: 1.5px solid var(--rule-strong); font-size: 12.8px; line-height: 1.46; font-variant-numeric: tabular-nums; }
+table.booktabs thead th { text-align: left; padding: 9px 10px; background: var(--paper-tint); color: var(--ink-3); font-size: 10.6px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid var(--rule-strong); white-space: nowrap; position: sticky; top: 0; z-index: 2; }
+table.booktabs thead th.sortable { cursor: pointer; user-select: none; }
+table.booktabs thead th.sortable:hover { color: var(--ink); }
+table.booktabs tbody td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft); vertical-align: top; color: var(--ink-2); }
+table.booktabs tbody tr:last-child td { border-bottom: none; }
+table.booktabs tbody tr.row-tint td { background: var(--paper-tint); }
+
+.rating { display: inline-block; font-size: 10.8px; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; white-space: nowrap; }
+.rating-high { color: var(--teal-dark); }
+.rating-mod { color: var(--ochre); }
+.rating-low { color: var(--vermilion-dark); }
+.rating-indigo { color: var(--indigo-dark); }
+.rating-sub { display: block; font-size: 11.6px; font-weight: 400; font-style: italic; color: var(--ink-3); margin-top: 2px; }
+
+.ctl-row { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 16px; align-items: center; }
+.ctl-btn { appearance: none; padding: 5px 11px; border: 1px solid #c9ced6; border-radius: 2px; background: var(--paper); color: var(--ink-2); font-family: var(--sans); font-size: 12.2px; font-weight: 500; cursor: pointer; transition: border-color 0.12s ease, background 0.12s ease, color 0.12s ease; }
+.ctl-btn:hover { border-color: var(--ink); color: var(--ink); }
+.ctl-btn.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.ctl-input, .ctl-select { padding: 5px 10px; border: 1px solid #c9ced6; border-radius: 2px; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 12.5px; }
+.ctl-input:focus, .ctl-select:focus { outline: none; border-color: var(--ink); }
+
+.ed-note { border-left: 2px solid #9aa2ac; padding: 6px 0 6px 15px; margin: 16px 0; font-size: 13.4px; line-height: 1.56; color: var(--ink-2); }
+.ed-note-teal { border-left-color: var(--teal); }
+.ed-note-verm { border-left-color: var(--vermilion); }
+.ed-note-indigo { border-left-color: var(--indigo); }
+
+.bar-row { display: grid; grid-template-columns: 280px 1fr 145px; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--rule-soft); font-size: 12.8px; }
+.bar-row:last-child { border-bottom: none; }
+@media (max-width: 720px) { .bar-row { grid-template-columns: 160px 1fr 95px; } }
+.bar-track { height: 11px; background: var(--rule-soft); position: relative; }
+.bar-fill { height: 100%; transition: width 0.22s ease; }
+
+.fig-frame { border-top: 1.5px solid var(--rule-strong); border-bottom: 1px solid var(--rule); padding: 18px 0 14px; margin: 22px 0; }
+.fig-frame img { width: 100%; height: auto; display: block; cursor: zoom-in; }
+.fig-cap { margin-top: 12px; font-size: 12.8px; line-height: 1.54; color: var(--ink-3); }
+.fig-cap strong { color: var(--ink); }
+
+#lightbox { display: none; position: fixed; inset: 0; z-index: 200; background: rgba(17,19,21,0.90); padding: 24px; align-items: center; justify-content: center; cursor: zoom-out; }
+#lightbox.open { display: flex; }
+#lightbox img { max-width: 96vw; max-height: 92vh; background: #fff; padding: 8px; }
+
+details.ed-qa { border-top: 1px solid var(--rule); padding: 12px 0; }
+details.ed-qa:last-of-type { border-bottom: 1px solid var(--rule); }
+details.ed-qa summary { cursor: pointer; font-family: var(--serif); font-size: 15.5px; font-weight: 600; color: var(--ink); list-style: none; display: flex; justify-content: space-between; gap: 12px; }
+details.ed-qa summary::after { content: "+"; font-family: var(--mono); font-size: 15px; color: var(--ink-3); }
+details.ed-qa[open] summary::after { content: "−"; }
+details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58; color: var(--ink-2); max-width: 940px; }
+
+.site-footer { border-top: 1.5px solid var(--rule-strong); padding: 18px 0 40px; margin-top: 20px; font-size: 12.4px; color: var(--ink-3); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 18px; }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="container">
+    <div class="masthead-inner">
+      <div class="masthead-kicker">Claude Conjectures Audit &middot; Genome Gazing #304 &middot; Interactive Supplement</div>
+      <h1 class="masthead-title">Inherited ADAR RNA edits in human retrocopies: catalytically ADAR1-dependent, concentrated in two-arm hairpins, with empirical support for both follow-ups</h1>
+      <div class="masthead-meta">
+        <span>2026-12-22</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Core conjecture: <span class="conf-hi">Strongly Supported</span> (top &approx;10 genes)</span>
+        <span class="meta-sep">&middot;</span>
+        <span>Follow-up #1 (subfamilies): <span class="conf-hi">Supported (3 orders)</span></span>
+        <span class="meta-sep">&middot;</span>
+        <span>Follow-up #2 (CpG methylation): <span class="conf-hi">Strongly Supported</span></span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="sticky-nav" aria-label="Supplement sections">
+  <div class="container">
+    <div class="nav-row">
+      <div class="tab-strip" id="tabStrip">
+        <button class="tab-btn active" data-tab="tab-overview">1. Debrief &amp; Scorecard</button>
+        <button class="tab-btn" data-tab="tab-human">2. Human &amp; CpG WGBS</button>
+        <button class="tab-btn" data-tab="tab-rna">3. RNA-Seq &amp; ADAR1-KO</button>
+        <button class="tab-btn" data-tab="tab-mammal">4. ZNF669, 35-nt &amp; F#1</button>
+        <button class="tab-btn" data-tab="tab-adar">5. ADAR-Loss &amp; Long Reads</button>
+        <button class="tab-btn" data-tab="tab-figures">6. Figures (1&ndash;4)</button>
+        <button class="tab-btn" data-tab="tab-caveats">7. Caveats &amp; Bench Tests</button>
+      </div>
+      <div class="nav-links-ext">
+        <a href="https://conjectures.claude.com/genome-gazing/304" target="_blank" rel="noopener">Original #304</a>
+        <a href="https://github.com/StephenGoldstein/claude-conjectures/blob/main/conjecture-304-adar-retrocopies/README.md">README</a>
+        <a href="https://github.com/StephenGoldstein/claude-conjectures/blob/main/conjecture-304-adar-retrocopies/METHODS.md">Methods</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="container main-content">
+
+  <section class="tab-panel active" id="tab-overview">
+    <div class="metrics-strip">
+      <div><div class="metric-val">15.9% vs 3.6%</div><div class="metric-lbl">2-Arm A&rarr;G vs T&rarr;C</div><div class="metric-sub">4.4&times; (P=8.6e-20; 1-arm null)</div></div>
+      <div><div class="metric-val">29&times; Drop</div><div class="metric-lbl">ADAR1-E912A-KI</div><div class="metric-sub">12.8% &rarr; 0.44% (96.6% gone)</div></div>
+      <div><div class="metric-val">92.8% Meth.</div><div class="metric-lbl">Follow-up #2 WGBS</div><div class="metric-sub">53.3% CpA:CpG; 8/8 &ge;70%</div></div>
+      <div><div class="metric-val">d = 35 nt</div><div class="metric-lbl">ADAR1 Ruler Peak</div><div class="metric-sub">2,846 hairpins (P=3.5e-11)</div></div>
+      <div><div class="metric-val">3 Orders</div><div class="metric-lbl">Follow-up #1 SINEs</div><div class="metric-sub">AluYh7/9, ERE-1, B2_Rn</div></div>
+      <div><div class="metric-val">832 : 0</div><div class="metric-lbl">Long-Read Proof</div><div class="metric-sub">70/70 loci (&ge;3&times;), 99.33%</div></div>
+    </div>
+
+    <div class="ed-note ed-note-teal" style="margin-top:0;">
+      <strong>TL;DR:</strong> Four independent computational pillars converge on genuine ADAR1-catalyzed RNA editing inherited in mammalian retrocopies, while clarifying scope: in humans the signal is real and catalytically ADAR1-dependent (abolished 96.6% in catalytically dead <code>ADAR1-E912A-KI</code>), but concentrated in the top &approx;10 two-arm inverted-Alu genes (one-arm hairpins are null). Both Follow-up #1 (ADAR-seeded retrotransposon subfamilies in human, horse, and rat) and Follow-up #2 (restored retrocopy CpGs immediately hypermethylated at 92.8% across 6 human tissues) are empirically supported.
+    </div>
+
+    <div class="sec-header">
+      <h2 class="sec-title">Debrief of Anthropic's Conjecture #304 &amp; Follow-ups</h2>
+      <p class="sec-sub">Select each pillar below to compare what <a href="https://conjectures.claude.com/genome-gazing/304" target="_blank" rel="noopener">Conjecture #304</a> reported against what our 4-worker swarm independently verified, quantified, or falsified.</p>
+    </div>
+
+    <div class="ctl-row" id="debriefBtns">
+      <button class="ctl-btn active" data-db="p1">Pillar 1: Human Hairpins &amp; Follow-up #2</button>
+      <button class="ctl-btn" data-db="p2">Pillar 2: RNA-Seq, ADAR1-KO &amp; RPE-1</button>
+      <button class="ctl-btn" data-db="p3">Pillar 3: Rhesus ZNF669, 35-nt &amp; Follow-up #1</button>
+      <button class="ctl-btn" data-db="p4">Pillar 4: ADAR-Loss &amp; Long Reads</button>
+    </div>
+    <div id="debriefPanel"></div>
+
+    <div class="sub-block">
+      <div class="sub-head">
+        <h3 class="sub-title">At-a-glance adjudication scorecard</h3>
+        <span class="sub-note">All values verified directly from <code>results/*.json</code></span>
+      </div>
+      <div class="tbl-scroll">
+        <table class="booktabs">
+          <thead><tr><th>Pillar / Question</th><th>Anthropic's Claim / Caveat</th><th>Our Independent Swarm Audit</th><th>Adjudication</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Human retrocopy hairpins &amp; Follow-up #2</strong></td>
+              <td>11.4% vs 2.4% A&rarr;G in 89 retrocopies; top 5 genes drive 41&ndash;76%; asked if edits restore CpGs.</td>
+              <td>Two-arm (n=16): <strong>15.9% vs 3.6%</strong> (<em>P</em>=8.6&times;10<sup>&minus;20</sup>), APOBEC3 flat, <code>A:C</code> 41.7% vs <code>U:G</code> 10.3%, <code>5&prime;-G</code> OR=0.23. One-arm null (5.7% vs 6.0%); top 5 genes drive 54.1%. <strong>Follow-up #2:</strong> 53.3% <code>CpA:CpG</code> restoration (OR=12.8) &rarr; <strong>92.8% WGBS methylation</strong> (8/8 &ge;70%) across 6 tissues.</td>
+              <td><span class="rating rating-high">Confirmed + F#2</span><span class="rating-sub">Two-arm concentrated</span></td>
+            </tr>
+            <tr class="row-tint">
+              <td><strong>2. Germline/ESC RNA editing &amp; de novo L1</strong></td>
+              <td>H9 12.8% vs 5.0% (ADAR1-KD &lt;1%), oocytes 34.7% vs 15.0%; loses significance without top 10&ndash;14 genes; cited <code>PRJNA1197453</code>.</td>
+              <td>Oocytes 32.0% vs 18.7%; H9 WT 13.2% vs 6.0% (joint CMH OR=3.02); <strong>catalytically dead <code>ADAR1-E912A-KI</code> drops 29&times; (96.6% abolished; 94&times; on CpG sites)</strong>, ruling out mismapping. Collapses to null at leave-top-10-out (MWU <em>P</em>&gt;0.12 in H9/oocytes/HAP1/REDIportal; all WT null by CMH). 39 HiFi de novo L1s: 0/39 clusters; 0/96 HPRC polymorphic.</td>
+              <td><span class="rating rating-high">Confirmed</span><span class="rating-sub">Catalysis proved; top-10 driven</span></td>
+            </tr>
+            <tr>
+              <td><strong>3. Rhesus ZNF669, 8 mammal pairs &amp; Follow-up #1</strong></td>
+              <td>5 RNA copies (15.0% vs 1.6%) vs 62 DNA dups (1.4%), 3 sharing source; 96 mammals ~35-nt peak &amp; APOBEC3 caveat; Follow-up #1 subfamilies.</td>
+              <td>Rhesus: 5 unrelated flanks, <strong>10.5% vs 1.8%</strong> vs 67 DNA dups (2.2%, <em>P</em>=3.2&times;10<sup>&minus;24</sup>); <strong>46.2% four-gamete pairs</strong> &amp; 23 vs 8 private singletons prove recurrent independent editing. 7/7 mammal pairs (6 orders) show exact <strong>d=35 nt</strong> peak (<em>P</em>=3.5&times;10<sup>&minus;11</sup>). <strong>Follow-up #1:</strong> Human <code>AluYh7/9</code>, Horse <code>ERE-1</code>, Rat <code>B2_Rn</code> + 0 ADAR stops in <code>L1HS</code>.</td>
+              <td><span class="rating rating-high">Strongly Supported</span><span class="rating-sub">Caveat falsified; F#1 found</span></td>
+            </tr>
+            <tr class="row-tint">
+              <td><strong>4. ADAR-loss natural experiment &amp; long reads</strong></td>
+              <td>300 vs 0 runs in ADAR+ vs ADAR&minus; animals; 93 vs 5 flatworms; 2 weak plant runs; transposon-defense &amp; nematode caveats.</td>
+              <td>43 genomes (5 animal losses + 7 plants): <strong>38.9&times; drop per Mb young hairpins</strong> (65.3&times; flatworms; 0 ADAR-motif &ge;15 runs in ADAR&minus; animals/plants). <em>F. hepatica</em> has 2&times; more hairpins than <em>S. mediterranea</em> yet 0 vs 58 runs. <strong>70/70 (&ge;3&times;) long-read loci confirmed (832:0 reads, 99.33%)</strong>. Nematode low-power caveat confirmed.</td>
+              <td><span class="rating rating-high">Strongly Supported</span><span class="rating-sub">Confound refuted; 100% LR</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="tab-panel" id="tab-human">
+    <div class="sec-header">
+      <h2 class="sec-title">Pillar 1 &middot; Human GRCh38 Retrocopies, Top Parent Genes &amp; Follow-up #2 WGBS</h2>
+      <p class="sec-sub">Independent census of 14,364 GRCh38 retrocopies across 4,381 parent genes yielding 96 ViennaRNA-confirmed hairpin loci, polarized across 21+ Ensembl <code>EPO_EXTENDED</code> primates and intersected with Loyfer et al. 2023 WGBS methylation across 6 primary human tissues.</p>
+    </div>
+    <div class="ctl-row" id="humBtns">
+      <button class="ctl-btn active" data-hm="ag">A&rarr;G vs T&rarr;C across cohorts</button>
+      <button class="ctl-btn" data-hm="top15">Top 15 parent genes (gene concentration)</button>
+      <button class="ctl-btn" data-hm="wgbs">Follow-up #2 CpG restoration &amp; WGBS</button>
+    </div>
+    <div id="humPanel"></div>
+    <div class="fig-frame">
+      <img src="figures/fig1_human_retrocopies_and_cpg.png" alt="Figure 1" onclick="openLB(this.src)" />
+      <div class="fig-cap"><strong>Figure 1.</strong> Polarized substitution spectrum across human retrocopy cohorts (<strong>a</strong>); leave-top-genes-out robustness (<strong>b</strong>); two-arm ADAR1 dsRNA pairing and <code>5&prime;-G</code> depletion (<strong>c</strong>); and Follow-up #2 CpG restoration paired with Loyfer 2023 in vivo WGBS methylation across 6 primary human tissues (<strong>d</strong>). Click to zoom.</div>
+    </div>
+  </section>
+
+  <section class="tab-panel" id="tab-rna">
+    <div class="sec-header">
+      <h2 class="sec-title">Pillar 2 &middot; Primary RNA-Seq Editing, <code>ADAR1-E912A-KI</code> &amp; De Novo LINE-1 Retrocopies</h2>
+      <p class="sec-sub">Over 548 million RNA-seq spots across 15 primary SRA runs (H9 WT/ADAR1-KD, human oocytes, HAP1 WT/KO/<code>E912A-KI</code>, HEK293T WT/KO, RPE-1) plus REDIportal v3, 5 PacBio Revio HiFi Dox-induced RPE-1 clones (<code>PRJNA1197453</code>), and 464 HPRC v2.1 / HGSVC3 haplotypes.</p>
+    </div>
+    <div class="ctl-row" id="rnaFilterBtns">
+      <button class="ctl-btn active" data-rf="all">All 11 RNA-seq conditions</button>
+      <button class="ctl-btn" data-rf="wt">WT systems only</button>
+      <button class="ctl-btn" data-rf="ko">ADAR1-KD / KO / E912A-KI only</button>
+    </div>
+    <div class="tbl-scroll">
+      <table class="booktabs">
+        <thead><tr><th>System / Condition (clean non-CpA, rescue3)</th><th>Changed A&rarr;G</th><th>Trinuc. Ctrl</th><th>MWU P</th><th>Joint CMH OR</th><th>L5 P</th><th>L10 Changed vs Ctrl (P)</th></tr></thead>
+        <tbody id="rnaTbody"></tbody>
+      </table>
+    </div>
+    <div class="ed-note ed-note-indigo">
+      <strong>Why <code>HAP1 ADAR1-E912A-KI</code> is decisive:</strong> In catalytically dead <code>E912A-KI</code> cells, the ADAR1 protein is expressed at WT levels and every genomic retrocopy is 100% identical to WT, yet parent-mRNA editing at retrocopy-changed sites plunges <strong>29&times;</strong> (12.84% &rarr; 0.44%, 96.6% abolished; <strong>94&times;</strong> on Follow-up #2 CpG-restoring sites to 0.17%), definitively ruling out retrocopy read mismapping. Simultaneously, leave-top-10-out collapses to null (MWU <em>P</em> &gt; 0.12) across H9, oocytes, HAP1, and REDIportal v3 (all WT systems null by CMH).
+    </div>
+    <div class="fig-frame">
+      <img src="figures/fig2_rna_editing_and_adar1_ko.png" alt="Figure 2" onclick="openLB(this.src)" />
+      <div class="fig-cap"><strong>Figure 2.</strong> Parent mRNA editing across WT and ADAR1-depleted systems (<strong>a</strong>); leave-top-5 vs. leave-top-10 gene sensitivity (<strong>b</strong>); Follow-up #2 germline/ESC ADAR1 editing at CpG-restoring <code>CpA:CpG</code> sites (<strong>c</strong>); and substitution spectrum of 39 clone-private <em>de novo</em> LINE-1 retrocopies in <code>PRJNA1197453</code> plus HPRC fixation (<strong>d</strong>). Click to zoom.</div>
+    </div>
+  </section>
+
+  <section class="tab-panel" id="tab-mammal">
+    <div class="sec-header">
+      <h2 class="sec-title">Pillar 3 &middot; Rhesus <em>ZNF669</em>, 8 Mammal Pairs, 35-nt Peak &amp; Follow-up #1 Subfamilies</h2>
+      <p class="sec-sub">Phylogenetic dissection of the rhesus <em>ZNF669</em> natural experiment (5 RNA vs. 67 DNA copies), 101,943 young insertions across 8 mammal assembly pairs (6 orders), exact ADAR1 35-nt spacing, and outgroup-verified ADAR-seeded retrotransposon subfamilies.</p>
+    </div>
+    <div class="ctl-row" id="mamBtns">
+      <button class="ctl-btn active" data-mm="pairs">7 Informative Mammal Pairs (8 Audited)</button>
+      <button class="ctl-btn" data-mm="spacing">ADAR1 35-nt Upstream Spacing</button>
+      <button class="ctl-btn" data-mm="f1">Follow-up #1: ADAR Subfamilies &amp; L1HS</button>
+    </div>
+    <div id="mamPanel"></div>
+    <div class="fig-frame">
+      <img src="figures/fig3_rhesus_mammals_and_subfamilies.png" alt="Figure 3" onclick="openLB(this.src)" />
+      <div class="fig-cap"><strong>Figure 3.</strong> Rhesus <em>ZNF669</em> RNA vs. DNA hairpin substitutions and phylogenetic independence tests (<strong>a</strong>); young RNA hairpin rates across 6 mammalian orders (<strong>b</strong>); exact <code>d = 35 nt</code> ADAR1 structural-disruption peak across 2,846 hairpins (<strong>c</strong>); and Follow-up #1 ADAR-seeded subfamilies alongside <code>L1HS</code> stop-codon asymmetry (<strong>d</strong>). Click to zoom.</div>
+    </div>
+  </section>
+
+  <section class="tab-panel" id="tab-adar">
+    <div class="sec-header">
+      <h2 class="sec-title">Pillar 4 &middot; 43-Genome ADAR-Loss Census &amp; 80-Locus Long-Read Confirmation</h2>
+      <p class="sec-sub">HMM + 6-frame genomic ADAR verification across 5 independent animal ADAR-loss clades, 7 plants, and 3 fungi, normalized strictly per Mb of young &le;5 kb hairpin-forming repeats, paired with single-molecule PacBio HiFi and ONT ultra-long chromosomal DNA verification.</p>
+    </div>
+    <div class="ctl-row">
+      <input id="spSearch" class="ctl-input" type="text" placeholder="Filter species or clade..." oninput="renderSpecies()" style="min-width:220px;" />
+      <select id="adarSel" class="ctl-select" onchange="renderSpecies()">
+        <option value="all">All 43 genomes</option>
+        <option value="ADAR+">ADAR+ animals (16)</option>
+        <option value="ADAR-">ADAR&minus; species (27)</option>
+        <option value="flatworm">Flatworms only (4 free vs 10 parasitic)</option>
+      </select>
+      <span class="sub-note" id="spCount"></span>
+    </div>
+    <div class="tbl-scroll tall">
+      <table class="booktabs">
+        <thead><tr><th>Species</th><th>Clade</th><th>ADAR</th><th>Young Rep (Mb)</th><th>&le;5kb Hairpin (Mb)</th><th>&ge;8 AG</th><th>&ge;15 AG</th><th>&ge;15 ADAR</th><th>&ge;20 AG</th><th>&ge;15 / Mb hp5</th><th>5&prime;-G OR</th></tr></thead>
+        <tbody id="spTbody"></tbody>
+      </table>
+    </div>
+    <div class="sub-block">
+      <div class="sub-head">
+        <h3 class="sub-title">Single-molecule long-read chromosomal DNA confirmation (80 loci)</h3>
+        <span class="sub-note">Strictly unique chromosomal flanks (<code>genome_freq == 1</code>): 70/70 (&ge;3&times;) confirmed, 832 edited vs. 0 ancestral reads (99.33% site support)</span>
+      </div>
+      <div class="tbl-scroll">
+        <table class="booktabs">
+          <thead><tr><th>Species</th><th>SRA Run</th><th>Platform</th><th>Tested</th><th>&ge;3&times; Confirmed</th><th>Edited : Ancestral Reads</th><th>Site Support</th></tr></thead>
+          <tbody id="lrTbody"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="fig-frame">
+      <img src="figures/fig4_adar_loss_and_longreads.png" alt="Figure 4" onclick="openLB(this.src)" />
+      <div class="fig-cap"><strong>Figure 4.</strong> Hairpin-normalized &ge;15 <code>A&rarr;G</code> run rates across ADAR+ and ADAR&minus; clades (<strong>a</strong>); head-to-head flatworm confound falsification (<strong>b</strong>); <code>5&prime;-G</code> odds ratios confirming ADAR biochemistry (<strong>c</strong>); and 80-locus single-molecule long-read chromosomal confirmation (<strong>d</strong>). Click to zoom.</div>
+    </div>
+  </section>
+
+  <section class="tab-panel" id="tab-figures">
+    <div class="sec-header">
+      <h2 class="sec-title">Publication Figures (1&ndash;4)</h2>
+      <p class="sec-sub">All four multi-panel figures follow <code>style/figure_style.py</code> (300-DPI PNG + SVG, pure white background, minimum font &ge; 9.0 pt verified). Click any figure to zoom.</p>
+    </div>
+    <div class="fig-frame"><img src="figures/fig1_human_retrocopies_and_cpg.png" alt="Figure 1" onclick="openLB(this.src)" /><div class="fig-cap"><strong>Figure 1 &middot; Human GRCh38 retrocopy hairpins, leave-top-genes-out robustness, ADAR1 biochemistry &amp; Follow-up #2 CpG WGBS methylation.</strong></div></div>
+    <div class="fig-frame"><img src="figures/fig2_rna_editing_and_adar1_ko.png" alt="Figure 2" onclick="openLB(this.src)" /><div class="fig-cap"><strong>Figure 2 &middot; Primary RNA-seq editing, catalytically dead <code>ADAR1-E912A-KI</code> control, leave-top-10 collapse, Follow-up #2 germline editing &amp; RPE-1 de novo LINE-1 retrocopies.</strong></div></div>
+    <div class="fig-frame"><img src="figures/fig3_rhesus_mammals_and_subfamilies.png" alt="Figure 3" onclick="openLB(this.src)" /><div class="fig-cap"><strong>Figure 3 &middot; Rhesus <em>ZNF669</em> natural experiment, 6-order mammal census, exact 35-nt ADAR1 spacing peak &amp; Follow-up #1 ADAR-seeded subfamilies + <code>L1HS</code> stop-codon asymmetry.</strong></div></div>
+    <div class="fig-frame"><img src="figures/fig4_adar_loss_and_longreads.png" alt="Figure 4" onclick="openLB(this.src)" /><div class="fig-cap"><strong>Figure 4 &middot; 43-genome hairpin-normalized ADAR-loss depletion, head-to-head flatworm confound falsification, <code>5&prime;-G</code> biochemistry &amp; 80-locus single-molecule long-read proof.</strong></div></div>
+  </section>
+
+  <section class="tab-panel" id="tab-caveats">
+    <div class="sec-header">
+      <h2 class="sec-title">Open Caveats, Decisive Bench Tests &amp; Swarm Telemetry</h2>
+      <p class="sec-sub">Remaining experimental gaps, nuances confirmed by our audit, and the reproducible compute manifest.</p>
+    </div>
+    <details class="ed-qa" open>
+      <summary>1. Why an isogenic WT vs. ADAR1-E912A-KI LINE-1 reporter assay is the decisive wet-lab test</summary>
+      <div class="qa-body"><p>In human GRCh38, the inherited <code>A&rarr;G</code> excess is strongly concentrated in &approx;10 two-arm inverted-Alu parent genes, and untargeted Dox-induced LINE-1 mobilization in RPE-1 cells produces inverted-Alu retrocopies only rarely (3/39 here, 0/39 ADAR clusters; 3/235 in Mendez-Dorantes v1 without an ADAR-KO arm). Mobilizing a tagged inverted-Alu 3&prime; UTR reporter (e.g., <em>LIN28A</em> or <em>CARD8</em>) in isogenic <strong>WT vs. catalytically dead <code>ADAR1-E912A-KI</code></strong> cells and sequencing newly integrated retrocopies directly will isolate ADAR1 catalysis from reverse-transcriptase error in a single controlled experiment.</p></div>
+    </details>
+    <details class="ed-qa">
+      <summary>2. One-arm retrocopy hairpins &amp; gene concentration in humans</summary>
+      <div class="qa-body"><p>Without post-hoc subclassing, all 77 one-arm human retrocopy hairpins are statistically null in both polarized genomic substitutions (5.74% vs. 5.95% T&rarr;C) and parent mRNA RNA-seq editing (H9 <em>P</em> = 0.31; oocytes <em>P</em> = 0.60). Even across two-arm copies and primary RNA-seq datasets, removing the top 5&ndash;10 parent genes eliminates statistical significance. This does not weaken the mechanistic conclusion — the top two-arm copies pass every ADAR1 biochemical and catalytic-knock-in test — but it accurately bounds the phenomenon's footprint in the human genome.</p></div>
+    </details>
+    <details class="ed-qa">
+      <summary>3. Independent animal ADAR-loss power in nematodes</summary>
+      <div class="qa-body"><p>While free-living vs. parasitic flatworms (65.3&times; per Mb hairpin, including head-to-head <em>F. hepatica</em> vs. <em>S. mediterranea</em>) and plants (0 runs across 832 Mb) decisively link long <code>A&rarr;G</code> repeat runs to ADAR presence, all 5 ADAR+ and all 6 ADAR&minus; nematodes carry zero &ge;15 runs due to tiny young-hairpin repeat pools — confirming Anthropic's note that a second high-powered independent animal-loss contrast remains elusive in nematodes.</p></div>
+    </details>
+    <div class="sub-block">
+      <div class="sub-head">
+        <h3 class="sub-title">Swarm compute &amp; code manifest</h3>
+        <span class="sub-note">Full finalized telemetry table including fresh-context QC (<code>qc-c304-1</code>) archived in <code>METHODS.md</code></span>
+      </div>
+      <p style="font-size:13.4px;color:var(--ink-2);">9 compiled C scanners (3,054 LOC), 1 tiered cache builder &amp; compiler (<code>scripts/build_cache.sh</code>), and 7 portable Python scripts (~8.5k LOC total) executed across a 6-agent swarm + fresh-context QC auditor. See <a href="https://github.com/StephenGoldstein/claude-conjectures/blob/main/conjecture-304-adar-retrocopies/METHODS.md">METHODS.md</a> Section 8 for exact session call, tool, and token breakdowns.</p>
+    </div>
+  </section>
+</main>
+
+<div id="lightbox" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="Zoomed figure" /></div>
+
+<footer class="container site-footer">
+  <div>Independent computational stress test of <a href="https://conjectures.claude.com/genome-gazing/304" target="_blank" rel="noopener">Anthropic Claude Conjecture #304</a> &middot; Self-contained zero-dependency supplement</div>
+  <div><a href="https://github.com/StephenGoldstein/claude-conjectures/blob/main/conjecture-304-adar-retrocopies/README.md">README</a> &middot; <a href="https://github.com/StephenGoldstein/claude-conjectures/blob/main/conjecture-304-adar-retrocopies/METHODS.md">Online Methods</a> &middot; <a href="https://github.com/StephenGoldstein/claude-conjectures">Repository Index</a></div>
+</footer>
+
+<script>
+const DATA = {"human_cohorts": [{"label": "Two-arm inverted-Alu hairpins", "n": 16, "genes": 11, "ag": 15.94, "tc": 3.62, "ga": 4.8, "ct": 6.04, "excess": 12.32, "kind": "verm"}, {"label": "All ViennaRNA hairpins (pooled)", "n": 93, "genes": 50, "ag": 9.21, "tc": 5.17, "ga": 6.71, "ct": 6.69, "excess": 4.03, "kind": "verm"}, {"label": "One-arm hairpins (unsubclassed)", "n": 77, "genes": 44, "ag": 5.74, "tc": 5.95, "ga": 7.67, "ct": 7.01, "excess": -0.2, "kind": "slate"}, {"label": "Unpaired Alu controls", "n": 229, "genes": 171, "ag": 6.5, "tc": 5.54, "ga": 6.37, "ct": 6.18, "excess": 0.96, "kind": "teal"}, {"label": "Nonrepetitive controls", "n": 222, "genes": 222, "ag": 3.63, "tc": 4.04, "ga": 5.79, "ct": 5.77, "excess": -0.41, "kind": "teal"}], "top_genes": [{"gene": "FCF1", "n_copies": 4, "n_AG": 57, "n_TC": 9, "ag_pct": 20.2, "tc_pct": 3.8, "arms": true}, {"gene": "OIP5-AS1", "n_copies": 6, "n_AG": 26, "n_TC": 19, "ag_pct": 11.5, "tc_pct": 7.4, "arms": true}, {"gene": "LIN28A", "n_copies": 1, "n_AG": 22, "n_TC": 0, "ag_pct": 34.9, "tc_pct": 0.0, "arms": true}, {"gene": "AP4S1", "n_copies": 2, "n_AG": 18, "n_TC": 6, "ag_pct": 19.1, "tc_pct": 5.9, "arms": true}, {"gene": "RPL7L1", "n_copies": 15, "n_AG": 15, "n_TC": 8, "ag_pct": 3.1, "tc_pct": 2.0, "arms": true}, {"gene": "XPNPEP3", "n_copies": 5, "n_AG": 13, "n_TC": 5, "ag_pct": 7.0, "tc_pct": 2.4, "arms": true}, {"gene": "MRPL30", "n_copies": 1, "n_AG": 12, "n_TC": 0, "ag_pct": 15.4, "tc_pct": 0.0, "arms": true}, {"gene": "PAICS", "n_copies": 1, "n_AG": 8, "n_TC": 4, "ag_pct": 14.5, "tc_pct": 8.2, "arms": true}, {"gene": "SRD5A3", "n_copies": 1, "n_AG": 7, "n_TC": 0, "ag_pct": 14.6, "tc_pct": 0.0, "arms": false}, {"gene": "VHL", "n_copies": 1, "n_AG": 7, "n_TC": 4, "ag_pct": 33.3, "tc_pct": 30.8, "arms": false}, {"gene": "RPL37A", "n_copies": 2, "n_AG": 7, "n_TC": 7, "ag_pct": 7.9, "tc_pct": 6.1, "arms": true}, {"gene": "KAT6B", "n_copies": 2, "n_AG": 6, "n_TC": 6, "ag_pct": 9.7, "tc_pct": 8.6, "arms": false}, {"gene": "RPL15", "n_copies": 3, "n_AG": 5, "n_TC": 5, "ag_pct": 6.0, "tc_pct": 4.6, "arms": false}, {"gene": "SLC25A3", "n_copies": 1, "n_AG": 5, "n_TC": 5, "ag_pct": 13.2, "tc_pct": 17.9, "arms": false}, {"gene": "MTDH", "n_copies": 3, "n_AG": 5, "n_TC": 7, "ag_pct": 4.2, "tc_pct": 8.0, "arms": false}], "rna_rows": [{"label": "Human Oocyte (GV)", "group": "wt", "ch": 35.5, "tri": 16.55, "p_all": "1.50e-06", "cmh_or": "2.33", "cmh_p": "0.845", "l5_p": "6.95e-04", "l10_ch": 11.94, "l10_tri": 7.05, "l10_p": "0.225"}, {"label": "Human Oocyte (GV+MII pooled)", "group": "wt", "ch": 31.98, "tri": 18.67, "p_all": "8.15e-06", "cmh_or": "2.96", "cmh_p": "0.105", "l5_p": "6.08e-03", "l10_ch": 12.97, "l10_tri": 11.42, "l10_p": "0.506"}, {"label": "H9 hESC WT (pooled)", "group": "wt", "ch": 13.2, "tri": 5.97, "p_all": "5.56e-16", "cmh_or": "3.02", "cmh_p": "5.04e-05", "l5_p": "4.63e-05", "l10_ch": 7.15, "l10_tri": 5.15, "l10_p": "0.125"}, {"label": "H9 hESC WT (SRP040525 matched)", "group": "wt", "ch": 10.06, "tri": 2.99, "p_all": "2.17e-11", "cmh_or": "3.48", "cmh_p": "4.55e-03", "l5_p": "4.10e-03", "l10_ch": 2.15, "l10_tri": 1.9, "l10_p": "0.714"}, {"label": "H9 hESC ADAR1-KD (SRP040525)", "group": "ko", "ch": 1.51, "tri": 0.19, "p_all": "1.78e-11", "cmh_or": "1.33", "cmh_p": "1.000", "l5_p": "5.57e-04", "l10_ch": 0.48, "l10_tri": 0.15, "l10_p": "0.173"}, {"label": "HAP1 WT (GSE293278)", "group": "wt", "ch": 12.84, "tri": 6.76, "p_all": "5.51e-12", "cmh_or": "2.24", "cmh_p": "0.022", "l5_p": "7.03e-06", "l10_ch": 9.37, "l10_tri": 6.07, "l10_p": "0.161"}, {"label": "HAP1 ADAR1-KO (GSE293278)", "group": "ko", "ch": 0.58, "tri": 0.14, "p_all": "4.38e-05", "cmh_or": "0.00", "cmh_p": "1.000", "l5_p": "4.38e-05", "l10_ch": 0.5, "l10_tri": 0.13, "l10_p": "0.389"}, {"label": "HAP1 ADAR1-E912A-KI (catalytically dead)", "group": "ko", "ch": 0.44, "tri": 0.08, "p_all": "7.25e-04", "cmh_or": "0.00", "cmh_p": "1.000", "l5_p": "4.42e-03", "l10_ch": 0.95, "l10_tri": 0.1, "l10_p": "0.074"}, {"label": "HEK293T WT (GSE99249)", "group": "wt", "ch": 6.7, "tri": 2.68, "p_all": "3.34e-10", "cmh_or": "2.85", "cmh_p": "0.061", "l5_p": "1.53e-08", "l10_ch": 2.12, "l10_tri": 2.19, "l10_p": "0.042"}, {"label": "HEK293T ADAR1-KO (GSE99249)", "group": "ko", "ch": 0.88, "tri": 0.15, "p_all": "5.68e-05", "cmh_or": "inf", "cmh_p": "0.075", "l5_p": "5.22e-04", "l10_ch": 0.27, "l10_tri": 0.15, "l10_p": "0.091"}, {"label": "RPE-1 WT (PRJNA1274714)", "group": "wt", "ch": 7.93, "tri": 3.0, "p_all": "9.64e-20", "cmh_or": "2.27", "cmh_p": "0.044", "l5_p": "1.84e-07", "l10_ch": 5.51, "l10_tri": 3.1, "l10_p": "4.89e-03"}], "mammal_pairs": [{"pair": "Rhesus_intra", "order": "Primates", "n_hp": 1159, "ag": 0.526, "tc": 0.319, "ga": 0.265, "ct": 0.273, "un_ag": 0.214, "un_tc": 0.344}, {"pair": "Rhesus_vs_Cyno", "order": "Primates", "n_hp": 1015, "ag": 0.721, "tc": 0.294, "ga": 0.257, "ct": 0.372, "un_ag": 0.191, "un_tc": 0.404}, {"pair": "Cattle", "order": "Artiodactyla", "n_hp": 10, "ag": 1.109, "tc": 0.0, "ga": 0.391, "ct": 0.0, "un_ag": 0.164, "un_tc": 0.359}, {"pair": "Rabbit", "order": "Lagomorpha", "n_hp": 299, "ag": 1.414, "tc": 1.141, "ga": 0.979, "ct": 0.605, "un_ag": 0.349, "un_tc": 0.456}, {"pair": "Horse", "order": "Perissodactyla", "n_hp": 80, "ag": 1.961, "tc": 0.717, "ga": 0.647, "ct": 0.472, "un_ag": 0.131, "un_tc": 0.416}, {"pair": "Dog", "order": "Carnivora", "n_hp": 186, "ag": 0.453, "tc": 0.145, "ga": 0.421, "ct": 0.164, "un_ag": 0.149, "un_tc": 0.219}, {"pair": "Rat", "order": "Rodentia", "n_hp": 97, "ag": 1.279, "tc": 1.166, "ga": 1.041, "ct": 0.843, "un_ag": 0.349, "un_tc": 0.362}], "spacing_bins": [{"bin": "5-9", "ag": 0.67, "tc": 0.36}, {"bin": "10-14", "ag": 0.561, "tc": 0.37}, {"bin": "15-19", "ag": 0.575, "tc": 0.359}, {"bin": "20-24", "ag": 0.584, "tc": 0.402}, {"bin": "25-29", "ag": 0.691, "tc": 0.395}, {"bin": "30-34", "ag": 0.623, "tc": 0.345}, {"bin": "35-39", "ag": 0.894, "tc": 0.359}, {"bin": "40-44", "ag": 0.609, "tc": 0.315}, {"bin": "45-49", "ag": 0.714, "tc": 0.354}, {"bin": "50-54", "ag": 0.687, "tc": 0.421}], "species_rows": [{"sp": "Schmidtea mediterranea", "clade": "Platyhelminthes (Planaria)", "adar": "ADAR+", "yr": 322.7, "hp5": 0.372, "ag8": 201, "ag15": 58, "adar15": 55, "ag20": 41, "rate15": 155.7, "or5g": "0.225"}, {"sp": "Schmidtea polychroa", "clade": "Platyhelminthes (Planaria)", "adar": "ADAR+", "yr": 323.5, "hp5": 1.177, "ag8": 78, "ag15": 22, "adar15": 20, "ag20": 11, "rate15": 18.7, "or5g": "0.303"}, {"sp": "Macrostomum lignano", "clade": "Platyhelminthes (Macrostomorpha)", "adar": "ADAR+", "yr": 55.4, "hp5": 0.374, "ag8": 25, "ag15": 1, "adar15": 1, "ag20": 0, "rate15": 2.67, "or5g": "0.196"}, {"sp": "Prostheceraeus crozieri", "clade": "Platyhelminthes (Polycladida)", "adar": "ADAR+", "yr": 468.4, "hp5": 0.72, "ag8": 12, "ag15": 1, "adar15": 1, "ag20": 0, "rate15": 1.39, "or5g": "0.624"}, {"sp": "Schistosoma mansoni", "clade": "Neodermata (Trematoda)", "adar": "ADAR-", "yr": 65.8, "hp5": 0.335, "ag8": 4, "ag15": 1, "adar15": 0, "ag20": 1, "rate15": 2.98, "or5g": "1.116"}, {"sp": "Schistosoma haematobium", "clade": "Neodermata (Trematoda)", "adar": "ADAR-", "yr": 80.5, "hp5": 0.517, "ag8": 11, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "1.078"}, {"sp": "Schistosoma japonicum", "clade": "Neodermata (Trematoda)", "adar": "ADAR-", "yr": 41.5, "hp5": 0.202, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Clonorchis sinensis", "clade": "Neodermata (Trematoda)", "adar": "ADAR-", "yr": 31.6, "hp5": 0.123, "ag8": 1, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "0.935"}, {"sp": "Opisthorchis viverrini", "clade": "Neodermata (Trematoda)", "adar": "ADAR-", "yr": 26.2, "hp5": 0.077, "ag8": 1, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "1.314"}, {"sp": "Fasciola hepatica", "clade": "Neodermata (Trematoda)", "adar": "ADAR-", "yr": 338.2, "hp5": 0.754, "ag8": 20, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "0.677"}, {"sp": "Echinococcus granulosus", "clade": "Neodermata (Cestoda)", "adar": "ADAR-", "yr": 0.2, "hp5": 0.001, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Echinococcus multilocularis", "clade": "Neodermata (Cestoda)", "adar": "ADAR-", "yr": 19.4, "hp5": 0.027, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Taenia solium", "clade": "Neodermata (Cestoda)", "adar": "ADAR-", "yr": 0.7, "hp5": 0.003, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Hymenolepis microstoma", "clade": "Neodermata (Cestoda)", "adar": "ADAR-", "yr": 6.1, "hp5": 0.064, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Caenorhabditis elegans", "clade": "Nematoda (Clade V)", "adar": "ADAR+", "yr": 1.9, "hp5": 0.11, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Caenorhabditis briggsae", "clade": "Nematoda (Clade V)", "adar": "ADAR+", "yr": 2.9, "hp5": 0.053, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Pristionchus pacificus", "clade": "Nematoda (Clade V)", "adar": "ADAR+", "yr": 11.3, "hp5": 0.272, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Toxocara canis", "clade": "Nematoda (Clade III)", "adar": "ADAR+", "yr": 2.9, "hp5": 0.006, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Steinernema carpocapsae", "clade": "Nematoda (Clade IV)", "adar": "ADAR+", "yr": 1.0, "hp5": 0.022, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Brugia malayi", "clade": "Nematoda (Clade III Filaria)", "adar": "ADAR-", "yr": 1.7, "hp5": 0.023, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Loa loa", "clade": "Nematoda (Clade III Filaria)", "adar": "ADAR-", "yr": 0.0, "hp5": 0.0, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Wuchereria bancrofti", "clade": "Nematoda (Clade III Filaria)", "adar": "ADAR-", "yr": 0.0, "hp5": 0.0, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Strongyloides ratti", "clade": "Nematoda (Clade IV Strongyloides)", "adar": "ADAR-", "yr": 0.4, "hp5": 0.0, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Trichinella spiralis", "clade": "Nematoda (Clade I Enoplea)", "adar": "ADAR-", "yr": 1.0, "hp5": 0.003, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Trichuris trichiura", "clade": "Nematoda (Clade I Enoplea)", "adar": "ADAR-", "yr": 3.4, "hp5": 0.039, "ag8": 1, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "0.0"}, {"sp": "Mnemiopsis leidyi", "clade": "Ctenophora", "adar": "ADAR+", "yr": 35.5, "hp5": 2.267, "ag8": 26, "ag15": 20, "adar15": 11, "ag20": 17, "rate15": 8.82, "or5g": "0.377"}, {"sp": "Bolinopsis microptera", "clade": "Ctenophora", "adar": "ADAR+", "yr": 44.0, "hp5": 1.046, "ag8": 13, "ag15": 9, "adar15": 7, "ag20": 6, "rate15": 8.61, "or5g": "0.466"}, {"sp": "Hormiphora californensis", "clade": "Ctenophora", "adar": "ADAR+", "yr": 12.4, "hp5": 0.501, "ag8": 34, "ag15": 20, "adar15": 15, "ag20": 15, "rate15": 39.95, "or5g": "0.272"}, {"sp": "Drosophila melanogaster", "clade": "Arthropoda (Insecta)", "adar": "ADAR+", "yr": 10.7, "hp5": 0.031, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Nematostella vectensis", "clade": "Cnidaria (Anthozoa)", "adar": "ADAR+", "yr": 42.6, "hp5": 0.379, "ag8": 5, "ag15": 1, "adar15": 0, "ag20": 1, "rate15": 2.63, "or5g": "1.048"}, {"sp": "Amphimedon queenslandica", "clade": "Porifera", "adar": "ADAR+", "yr": 13.6, "hp5": 0.044, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Adineta vaga", "clade": "Rotifera (Bdelloidea)", "adar": "ADAR+", "yr": 0.3, "hp5": 0.001, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Trichoplax adhaerens", "clade": "Placozoa", "adar": "ADAR-", "yr": 1.3, "hp5": 0.004, "ag8": 1, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "0.949"}, {"sp": "Arabidopsis thaliana", "clade": "Viridiplantae (Dicot)", "adar": "ADAR-", "yr": 3.3, "hp5": 0.026, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Oryza sativa", "clade": "Viridiplantae (Monocot)", "adar": "ADAR-", "yr": 85.1, "hp5": 0.244, "ag8": 3, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "0.496"}, {"sp": "Brachypodium distachyon", "clade": "Viridiplantae (Monocot)", "adar": "ADAR-", "yr": 40.4, "hp5": 0.072, "ag8": 1, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "0.653"}, {"sp": "Populus trichocarpa", "clade": "Viridiplantae (Dicot)", "adar": "ADAR-", "yr": 37.6, "hp5": 0.093, "ag8": 2, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "1.208"}, {"sp": "Solanum lycopersicum", "clade": "Viridiplantae (Dicot)", "adar": "ADAR-", "yr": 170.6, "hp5": 0.25, "ag8": 2, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "0.577"}, {"sp": "Sorghum bicolor", "clade": "Viridiplantae (Monocot)", "adar": "ADAR-", "yr": 317.9, "hp5": 0.544, "ag8": 15, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "0.47"}, {"sp": "Physcomitrium patens", "clade": "Viridiplantae (Bryophyta)", "adar": "ADAR-", "yr": 176.9, "hp5": 0.546, "ag8": 18, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "1.005"}, {"sp": "Saccharomyces cerevisiae", "clade": "Fungi (Saccharomycetales)", "adar": "ADAR-", "yr": 0.1, "hp5": 0.001, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}, {"sp": "Neurospora crassa", "clade": "Fungi (Sordariomycetes RIP+)", "adar": "ADAR-", "yr": 0.2, "hp5": 0.0, "ag8": 1, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "0.0"}, {"sp": "Pyricularia oryzae", "clade": "Fungi (Sordariomycetes RIP+)", "adar": "ADAR-", "yr": 3.1, "hp5": 0.022, "ag8": 0, "ag15": 0, "adar15": 0, "ag20": 0, "rate15": 0.0, "or5g": "NA"}], "lr_rows": [{"sp": "Schmidtea mediterranea", "sra": "SRR34474420", "plat": "PacBio Sequel II HiFi CCS", "tested": 36, "cov3": 33, "conf3": 33, "ed_reads": 236, "anc_reads": 0, "site_pct": 99.85}, {"sp": "Schmidtea polychroa", "sra": "SRR27325392", "plat": "PacBio Sequel II HiFi CCS", "tested": 14, "cov3": 14, "conf3": 14, "ed_reads": 151, "anc_reads": 0, "site_pct": 100.0}, {"sp": "Mnemiopsis leidyi", "sra": "SRR31026025", "plat": "ONT PromethION UL", "tested": 19, "cov3": 19, "conf3": 19, "ed_reads": 417, "anc_reads": 0, "site_pct": 98.76}, {"sp": "Bolinopsis microptera", "sra": "SRR18516525", "plat": "PacBio Sequel II", "tested": 11, "cov3": 4, "conf3": 4, "ed_reads": 28, "anc_reads": 0, "site_pct": 98.87}]};
+const CMAP = { verm: "#c85228", teal: "#0a8a76", indigo: "#4c5b8c", slate: "#767e88" };
+
+document.querySelectorAll("#tabStrip .tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#tabStrip .tab-btn").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById(btn.dataset.tab).classList.add("active");
+    window.scrollTo({ top: 0, behavior: "instant" });
+  });
+});
+function openLB(src) { document.getElementById("lbImg").src = src; document.getElementById("lightbox").classList.add("open"); }
+document.addEventListener("keydown", e => { if (e.key === "Escape") document.getElementById("lightbox").classList.remove("open"); });
+
+const DEBRIEF = {
+  p1: {
+    did: ["Aligned 10,488 GRCh38/GENCODE v44 retrocopies to parent genes, polarized hairpin changes via 10&ndash;14 primates, and measured A&rarr;G vs T&rarr;C excess and 5&prime; motifs.", "Proposed Follow-up #2: could ADAR edits at CpA:CpG (A:C) mismatches restore methylated CpGs in retrocopies?"],
+    found: ["Reported 11.4% A&rarr;G vs 2.4% T&rarr;C across 89 putative hairpin retrocopies (dense clusters in 21/87), small excess in unpaired Alus, and top 5 genes contributing 41&ndash;76%.", "<em>Caveat:</em> Two-arm excess loses significance without the top 10&ndash;14 genes; one-arm classes were defined post hoc."],
+    added: ["<strong>Independent 96-locus ViennaRNA + 21-primate census:</strong> Two-arm hairpins hit <strong>15.94% vs 3.62%</strong> (4.4&times;, <em>P</em>=8.6&times;10<sup>&minus;20</sup>, APOBEC3 flat, <code>A:C</code> 41.7% vs <code>U:G</code> 10.3%, <code>5&prime;-G</code> OR=0.23). One-arm = NULL (5.74% vs 5.95%); top 5 genes drive 54.1% of A&rarr;G.", "<strong>Follow-up #2 solved with real WGBS:</strong> Exposed ancestral CpG-deamination confounding in unclustered copies, then proved <strong>53.3% CpA:CpG restoration</strong> (OR=12.75, <em>P</em>=4.6&times;10<sup>&minus;5</sup>) in clustered hairpins — immediately hypermethylated at <strong>92.8% mean (8/8 &ge;70%)</strong> across 6 human tissues (Loyfer 2023)."]
+  },
+  p2: {
+    did: ["Measured parent mRNA RNA editing at changed vs context-matched sites in H9 ESCs (WT vs ADAR1-KD) and human eggs (<code>SRP317795</code>).", "Cited <code>PRJNA1197453</code> (Mendez-Dorantes 2024 v1: 3/235 RPE-1 LINE-1 retrocopies) and HAP1/HEK293T ADAR1 knockouts."],
+    found: ["H9 edited 12.8% vs 5.0% (&lt;1% after ADAR1-KD); human eggs 34.7% vs 15.0%.", "<em>Caveats:</em> Both lose significance without top 10&ndash;14 genes; RT error vs ADAR editing remains untested in an isogenic ADAR-free retrotransposition assay."],
+    added: ["<strong>548M spots across 15 SRA runs + <code>ADAR1-E912A-KI</code>:</strong> Replicated H9 (13.2% vs 6.0%, joint CMH OR=3.02), oocytes (32.0% vs 18.7%, GV 35.5%), HAP1 (12.8% vs 6.8%), and REDIportal v3. Catalytically dead <strong><code>ADAR1-E912A-KI</code> abolishes 96.6% of signal (29&times; drop; 94&times; on CpG sites)</strong>, ruling out retrocopy mismapping!", "<strong>Gene concentration &amp; HiFi de novo L1:</strong> Collapses to null at leave-top-10-out (MWU <em>P</em>&gt;0.12 in H9/oocytes/HAP1/REDIportal; all WT null by CMH). 39 clone-private HiFi de novo L1s (<code>PRJNA1197453</code>) show 0/39 clusters (only 3/39 inverted-Alu parents); 0/96 GRCh38 hairpins are polymorphic in 464 HPRC/HGSVC3 haplotypes."]
+  },
+  p3: {
+    did: ["Compared 5 RNA-derived vs 62 DNA-duplicated copies of rhesus <em>ZNF669</em> (<code>NC_041754.1</code>), and surveyed 96 mammalian assemblies for young RNA vs DNA hairpins and 35-nt ADAR1 spacing.", "Proposed Follow-up #1: do some retrotransposon subfamilies descend from a single ADAR-edited RNA?"],
+    found: ["Rhesus RNA 15.0% vs 1.6% vs DNA 1.4%; 96 mammals showed 7.5% vs 0.15% dense clusters and ~35-nt spacing peak.", "<em>Caveats:</em> 3 rhesus RNA copies share a source; APOBEC3 G&rarr;A could mimic A&rarr;G clusters on opposite strands."],
+    added: ["<strong>Rhesus shared-source caveat falsified:</strong> All 5 RNA copies sit in unrelated flanks (~46% id, distinct TSDs), yield 10.5% vs 1.8% vs 67 DNA dups (<em>P</em>=3.2&times;10<sup>&minus;24</sup>), and show <strong>46.2% four-gamete incompatibility</strong> + 23 vs 8 private singletons &rarr; recurrent independent ADAR1 editing.", "<strong>Exact d=35 nt peak &amp; Follow-up #1 in 3 orders:</strong> 7/7 mammal pairs (6 orders) show A&rarr;G &gt; T&rarr;C with APOBEC3 motifs null and single-nt peak at exact <strong>d = 35 nt</strong> (<em>P</em>=3.5&times;10<sup>&minus;11</sup>). Found outgroup-verified ADAR subfamilies in Human (<code>AluYh7/9</code>), Horse (<code>ERE-1</code>), and Rat (<code>B2_Rn</code>), plus 0 ADAR vs 129 APOBEC3 stops in <code>L1HS</code>."]
+  },
+  p4: {
+    did: ["Searched young repeats across 92 ADAR+ vs 76 ADAR&minus; animal genomes (plus flatworms and 20 plants) for long (&ge;20) A&rarr;G runs, with long-read spot checks."],
+    found: ["300 vs 0 runs in ADAR+ vs ADAR&minus; animals; 93 vs 5 in free-living vs parasitic flatworms; 2 weak runs in plants.", "<em>Caveats:</em> Rests mainly on one ADAR loss in parasitic flatworms (which also lost transposon defense), planarian dominance, and weak nematode difference."],
+    added: ["<strong>Hairpin-content confound falsified (43 genomes, 5 animal losses + 7 plants):</strong> Normalized strictly per Mb of young &le;5 kb hairpins, ADAR&minus; animals drop <strong>38.9&times;</strong> (flatworms <strong>65.3&times;</strong>; 110 vs 0 ADAR-motif &ge;15 runs; 0 in plants). ADAR&minus; <em>F. hepatica</em> has 2&times; MORE young hairpins than ADAR+ <em>S. mediterranea</em> yet 0 vs 58 runs!", "<strong>100% long-read DNA proof &amp; caveats confirmed:</strong> <strong>70/70 (&ge;3&times;) chromosomal loci confirmed (832 edited : 0 ancestral reads, 99.33% site support)</strong>. Confirmed non-planarians carry 37 ADAR runs at &ge;8 (<em>M. lignano</em> hairpin-arm OR=16.8, non-planarians OR=6.5) and nematodes have 0 &ge;15 runs in both ADAR+ and ADAR&minus;."]
+  }
+};
+
+function renderDebrief(k) {
+  const d = DEBRIEF[k];
+  document.getElementById("debriefPanel").innerHTML = `
+    <div class="cols-3 prose" style="padding:14px 0 4px;border-top:1px solid var(--rule-soft);">
+      <div><h3>1. What Anthropic Did</h3><ul>${d.did.map(x => `<li>${x}</li>`).join("")}</ul></div>
+      <div><h3>2. What They Found &amp; Caveated</h3><ul>${d.found.map(x => `<li>${x}</li>`).join("")}</ul></div>
+      <div style="border-left:2px solid var(--teal);padding-left:16px;"><h3 style="color:var(--teal-dark);">3. What Our Swarm Proved / Added</h3><ul>${d.added.map(x => `<li>${x}</li>`).join("")}</ul></div>
+    </div>`;
+}
+document.querySelectorAll("#debriefBtns .ctl-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#debriefBtns .ctl-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active"); renderDebrief(btn.dataset.db);
+  });
+});
+renderDebrief("p1");
+
+function renderHum(mode) {
+  const el = document.getElementById("humPanel");
+  if (mode === "ag") {
+    let h = `<div style="border-top:1.5px solid var(--rule-strong);border-bottom:1.5px solid var(--rule-strong);">`;
+    for (const r of DATA.human_cohorts) {
+      h += `<div class="bar-row"><div><strong>${r.label}</strong> <span class="mono" style="color:var(--ink-faint);">(n=${r.n})</span></div><div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, r.ag*5.5)}%;background:${CMAP[r.kind]};"></div></div><div class="mono" style="text-align:right;"><strong>${r.ag.toFixed(1)}%</strong> <span style="color:var(--ink-faint);">(T&rarr;C ${r.tc.toFixed(1)}%)</span></div></div>`;
+    }
+    el.innerHTML = h + `</div><div class="ed-note ed-note-verm"><strong>Key distinction:</strong> Two-arm hairpins show a 4.4&times; excess (15.9% vs. 3.6%, <em>P</em> = 8.6&times;10<sup>&minus;20</sup>) with flat APOBEC3 channels (G&rarr;A 4.8%, C&rarr;T 6.0%), whereas unsubclassed one-arm hairpins are null (5.7% vs. 6.0%).</div>`;
+  } else if (mode === "top15") {
+    el.innerHTML = `<div class="tbl-scroll"><table class="booktabs"><thead><tr><th>Rank</th><th>Parent Gene</th><th>Copies</th><th>Two-Arm?</th><th>Polarized A&rarr;G</th><th>Polarized T&rarr;C</th><th>A&rarr;G % vs T&rarr;C %</th></tr></thead><tbody>` +
+      DATA.top_genes.map((g, i) => `<tr class="${i<5?'row-tint':''}"><td class="mono">${i+1}</td><td><strong>${g.gene}</strong></td><td class="mono">${g.n_copies}</td><td>${g.arms?'Yes':'No'}</td><td class="mono"><strong>${g.n_AG}</strong></td><td class="mono">${g.n_TC}</td><td class="mono">${g.ag_pct.toFixed(1)}% vs ${g.tc_pct.toFixed(1)}%</td></tr>`).join("") + `</tbody></table></div>`;
+  } else {
+    el.innerHTML = `<div class="tbl-scroll"><table class="booktabs"><thead><tr><th>CpG Context / WGBS Cohort</th><th>Rate or Methylation</th><th>Control / Comparison</th><th>Statistic</th></tr></thead><tbody>
+      <tr class="row-tint"><td><strong>Clustered CpA opp. CpG (A:C &rarr; CpG)</strong></td><td class="mono" style="color:var(--vermilion-dark);font-weight:600;">53.3% (8/15)</td><td>CpA opp. UpG (A:U): 8.2% (13/158)</td><td class="mono">OR = 12.75, P = 4.6&times;10<sup>&minus;5</sup></td></tr>
+      <tr><td><strong>Clustered CpA opp. CpG vs non-ADAR TpG:CpG</strong></td><td class="mono">53.3% (8/15)</td><td>TpG opp. CpG (T&rarr;C): 0.0% (0/7)</td><td class="mono">Fisher P = 0.0225</td></tr>
+      <tr class="row-tint"><td><strong>Unclustered / one-arm confounder exposed</strong></td><td class="mono">CpA:CpG 28.6%</td><td>TpG:CpG 29.7% (ancestral deamination)</td><td class="mono">P = 1.00 (confounded)</td></tr>
+      <tr><td><strong>Loyfer 2023 WGBS: two-arm A:C restored CpGs</strong></td><td class="mono" style="color:var(--indigo-dark);font-weight:600;">92.8% mean (8/8 &ge;70%)</td><td>Ancestral intact Alu CpGs: 91.7&ndash;92.3%</td><td class="mono">6 primary human tissues</td></tr>
+    </tbody></table></div>`;
+  }
+}
+document.querySelectorAll("#humBtns .ctl-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#humBtns .ctl-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active"); renderHum(btn.dataset.hm);
+  });
+});
+renderHum("ag");
+
+function renderRna(mode) {
+  const rows = DATA.rna_rows.filter(r => mode === "all" || r.group === mode);
+  document.getElementById("rnaTbody").innerHTML = rows.map(r => `
+    <tr class="${r.group==='ko'?'row-tint':''}">
+      <td><strong>${r.label}</strong></td>
+      <td class="mono" style="color:${r.group==='wt'?'var(--vermilion-dark)':'var(--indigo-dark)'};font-weight:600;">${r.ch.toFixed(2)}%</td>
+      <td class="mono">${r.tri.toFixed(2)}%</td>
+      <td class="mono">${r.p_all}</td>
+      <td class="mono">${r.cmh_or} (${r.cmh_p})</td>
+      <td class="mono">${r.l5_p}</td>
+      <td class="mono">${r.l10_ch.toFixed(1)}% vs ${r.l10_tri.toFixed(1)}% (${r.l10_p})</td>
+    </tr>`).join("");
+}
+document.querySelectorAll("#rnaFilterBtns .ctl-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#rnaFilterBtns .ctl-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active"); renderRna(btn.dataset.rf);
+  });
+});
+renderRna("all");
+
+function renderMam(mode) {
+  const el = document.getElementById("mamPanel");
+  if (mode === "pairs") {
+    el.innerHTML = `<div class="tbl-scroll"><table class="booktabs"><thead><tr><th>Assembly Pair</th><th>Order</th><th>RNA Hairpins</th><th>Hairpin A&rarr;G</th><th>Hairpin T&rarr;C</th><th>Hairpin G&rarr;A</th><th>Unpaired A&rarr;G / T&rarr;C</th></tr></thead><tbody>` +
+      DATA.mammal_pairs.map((p, i) => `<tr class="${i%2?'row-tint':''}"><td><strong>${p.pair}</strong></td><td>${p.order}</td><td class="mono">${p.n_hp}</td><td class="mono" style="color:var(--vermilion-dark);font-weight:600;">${p.ag.toFixed(2)}%</td><td class="mono">${p.tc.toFixed(2)}%</td><td class="mono">${p.ga.toFixed(2)}%</td><td class="mono">${p.un_ag.toFixed(2)}% / ${p.un_tc.toFixed(2)}%</td></tr>`).join("") + `</tbody></table></div><p class="sub-note" style="margin-top:8px;">Note: 8th audited pair (<em>Camel</em>, Artiodactyla) yielded 0 strict young RNA hairpins (&ge;20 paired A's) and is omitted from rate ratios; all 7/7 informative pairs across 6 mammalian orders show A&rarr;G &gt; T&rarr;C.</p>`;
+  } else if (mode === "spacing") {
+    let h = `<div style="border-top:1.5px solid var(--rule-strong);border-bottom:1.5px solid var(--rule-strong);">`;
+    for (const b of DATA.spacing_bins) {
+      const hi = b.bin === "35-39";
+      h += `<div class="bar-row"><div>${hi ? '<strong>' + b.bin + ' nt (ADAR1 peak)</strong>' : b.bin + ' nt upstream'}</div><div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, b.ag*95)}%;background:${hi?CMAP.verm:CMAP.slate};"></div></div><div class="mono" style="text-align:right;"><strong>${b.ag.toFixed(3)}%</strong> <span style="color:var(--ink-faint);">(T&rarr;C ${b.tc.toFixed(2)}%)</span></div></div>`;
+    }
+    el.innerHTML = h + `</div><div class="ed-note ed-note-verm"><strong>Exact single-nucleotide match:</strong> Across 2,846 young mammalian RNA hairpins, the single-base maximum across 5&ndash;55 nt falls at literally <strong>d = 35 nt</strong> (1.123%, 177/15,765, Fisher <em>P</em> = 3.5&times;10<sup>&minus;11</sup>), whereas dispersed DNA-duplicated hairpins show no 34&ndash;39 nt peak (<em>P</em> = 0.096).</div>`;
+  } else {
+    el.innerHTML = `<div class="tbl-scroll"><table class="booktabs"><thead><tr><th>Order / Family</th><th>Subfamily / Audit</th><th>Copies (Chroms)</th><th>Shared Core A&rarr;G</th><th>Outgroup &amp; Context Verification</th></tr></thead><tbody>
+      <tr class="row-tint"><td><strong>Primates (Human)</strong></td><td class="mono">AluYh7 / AluYh9</td><td class="mono">19 clust. (11 chroms; 24/24 AluYh7 unique flanks)</td><td class="mono">4 non-CpG A&rarr;G (vs 0 T&rarr;C)</td><td>3/4 <code>5&prime;-non-G</code>; intact Pol III boxes; vs 11 APOBEC3 G&rarr;A subfamilies</td></tr>
+      <tr><td><strong>Perissodactyla (Horse)</strong></td><td class="mono">Horse ERE-1 SINE</td><td class="mono">24 (17 chroms)</td><td class="mono">4/4 A&rarr;G (vs 0 T&rarr;C)</td><td>0/4 <code>5&prime;-G</code> (<code>TAAT</code>); 4/4 sites 94.0&ndash;95.7% ancestral A in <em>E. przewalskii</em></td></tr>
+      <tr class="row-tint"><td><strong>Rodentia (Rat)</strong></td><td class="mono">Rat B2_Rn SINE</td><td class="mono">10 (7 chroms)</td><td class="mono">6/6 A&rarr;G (vs 0 T&rarr;C/G&rarr;A)</td><td>5/6 <code>5&prime;-non-G</code>; 6/6 sites 89.5&ndash;96.5% ancestral A in <em>R. rattus</em></td></tr>
+      <tr><td><strong>Human L1HS ORFs (298 copies)</strong></td><td>Premature stop codons</td><td class="mono">ORF1 + ORF2</td><td class="mono" style="color:var(--teal-dark);font-weight:600;">0 ADAR A&rarr;G stops</td><td>APOBEC3 (99 C&rarr;T + 30 G&rarr;A) causes 129/220 (58.6%) of all nonsense stops</td></tr>
+    </tbody></table></div>`;
+  }
+}
+document.querySelectorAll("#mamBtns .ctl-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#mamBtns .ctl-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active"); renderMam(btn.dataset.mm);
+  });
+});
+renderMam("pairs");
+
+function renderSpecies() {
+  const q = document.getElementById("spSearch").value.toLowerCase();
+  const f = document.getElementById("adarSel").value;
+  const rows = DATA.species_rows.filter(r => {
+    if (f === "ADAR+" && r.adar !== "ADAR+") return false;
+    if (f === "ADAR-" && r.adar !== "ADAR-") return false;
+    if (f === "flatworm" && !(r.clade.toLowerCase().includes("platyhelminthes") || r.clade.toLowerCase().includes("neodermata"))) return false;
+    if (q && !(r.sp.toLowerCase().includes(q) || r.clade.toLowerCase().includes(q))) return false;
+    return true;
+  });
+  document.getElementById("spCount").textContent = `Showing ${rows.length} of ${DATA.species_rows.length} genomes`;
+  document.getElementById("spTbody").innerHTML = rows.map(r => `
+    <tr class="${r.adar==='ADAR+'&&r.ag15>0?'row-tint':''}">
+      <td><em>${r.sp}</em></td><td>${r.clade}</td>
+      <td><span class="rating ${r.adar==='ADAR+'?'rating-low':'rating-high'}">${r.adar}</span></td>
+      <td class="mono">${r.yr.toFixed(1)}</td><td class="mono">${r.hp5.toFixed(3)}</td>
+      <td class="mono">${r.ag8}</td><td class="mono"><strong>${r.ag15}</strong></td><td class="mono">${r.adar15}</td>
+      <td class="mono">${r.ag20}</td><td class="mono">${r.rate15.toFixed(2)}</td><td class="mono">${r.or5g}</td>
+    </tr>`).join("");
+}
+renderSpecies();
+
+document.getElementById("lrTbody").innerHTML = DATA.lr_rows.map((r, i) => `
+  <tr class="${i%2?'row-tint':''}">
+    <td><em>${r.sp}</em></td><td class="mono">${r.sra}</td><td>${r.plat}</td>
+    <td class="mono">${r.tested}</td><td class="mono"><strong>${r.conf3} / ${r.cov3} (100%)</strong></td>
+    <td class="mono" style="color:var(--teal-dark);font-weight:600;">${r.ed_reads} : ${r.anc_reads}</td>
+    <td class="mono">${r.site_pct.toFixed(2)}%</td>
+  </tr>`).join("");
+</script>
+</body>
+</html>

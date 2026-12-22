@@ -2,12 +2,15 @@
 
 **Date:** 2026-12-19  
 **Target conjecture:** [Claude Conjectures — Genome Gazing #111](https://conjectures.claude.com/genome-gazing/111) (*"Common hippos may make heavy-chain-only IgG antibodies that evolved independently of those in camelids"*, released 2026-12-17).  
-**Interactive walkthrough:** [Interactive Explainer](https://stephengoldstein.github.io/claude-conjectures/conjecture-111-hippo-igg/explainer.html) ([source](explainer.html)) · **Full Methods & Telemetry:** [METHODS.md](METHODS.md)  
-**Authorship & feedback:** Planning, execution, and fresh-context QC were driven primarily by Gemini (via Antigravity CLI) with human review; I am not a comparative-immunology specialist, so critiques and corrections via [GitHub Issues](https://github.com/StephenGoldstein/claude-conjectures/issues) are very welcome.
+**Interactive walkthrough:** [Interactive Explainer](https://stephengoldstein.github.io/claude-conjectures/conjecture-111-hippo-igg/explainer.html) ([source](explainer.html)) · **Full Methods & Telemetry:** [METHODS.md](METHODS.md)
 
 ---
 
-## Executive Verdict
+## Background
+
+Among mammals, heavy-chain-only IgG antibodies — which dispense with light chains by deleting the CH1 constant exon and remodeling the variable-domain (FR2) interface — were thought to be unique to camelids. Conjecture #111 proposes that the common hippopotamus independently evolved heavy-chain-only IgG via a CH1-deleted constant gene (`H1`) absent from its sister species, the pygmy hippo, while leaving open puzzles around an apparent 79% RNA-seq jump, hinge-less dimer stability, a second uncharacterized ΔCH1 gene, and split structural docking results.
+
+## Verdict
 
 **The core conjecture is strongly supported — and our audit uncovers four mechanistic features that solve Anthropic's open puzzles and reframe how these antibodies work.**
 

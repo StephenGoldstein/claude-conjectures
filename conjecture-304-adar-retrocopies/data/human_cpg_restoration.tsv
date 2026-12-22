@@ -1,0 +1,49 @@
+cohort	class	description	ref_base	alt_base	n_changed	n_total	rate_pct
+all_hairpin	CpA_opp_CpG_AC	CpA facing intact CpG (A:C mismatch -> restores CpG)	A	G	29	93	31.183
+all_hairpin	CpA_opp_UpG_AU	CpA facing UpG (A:U pair -> would restore CpG, no A:C mismatch)	A	G	90	1074	8.38
+all_hairpin	CpA_opp_C_other_AC	CpA facing non-CpG C (A:C mismatch -> restores CpG)	A	G	48	121	39.669
+all_hairpin	CpA_opp_U_other_AU	CpA facing non-UpG U (A:U pair -> restores CpG)	A	G	21	137	15.328
+all_hairpin	nonCpA_AC	Non-CpA A:C mismatch (A:C mismatch, does NOT create CpG)	A	G	90	276	32.609
+all_hairpin	nonCpA_AU	Non-CpA A:U pair (baseline paired A)	A	G	147	2275	6.462
+all_hairpin	nonCpA_AG_AA	Non-CpA A:G or A:A mismatch	A	G	9	150	6.0
+all_hairpin	nonCpA_unpaired	Non-CpA unpaired bulge/loop/outside stem	A	G	10	75	13.333
+all_hairpin	TpG_opp_CpG_TC_ctrl	CONTROL: TpG facing CpG (T->C restores CpG, non-ADAR)	T	C	22	84	26.19
+all_hairpin	TpG_opp_CpA_TC_ctrl	CONTROL: TpG facing CpA (T->C restores CpG, non-ADAR)	T	C	108	1098	9.836
+all_hairpin	TpG_other_TC_ctrl	CONTROL: TpG other pairing (T->C restores CpG, non-ADAR)	T	C	111	474	23.418
+all_hairpin	nonTpG_T	CONTROL: Non-TpG T->C baseline	T	C	139	2671	5.204
+two_arm	CpA_opp_CpG_AC	CpA facing intact CpG (A:C mismatch -> restores CpG)	A	G	13	37	35.135
+two_arm	CpA_opp_UpG_AU	CpA facing UpG (A:U pair -> would restore CpG, no A:C mismatch)	A	G	26	355	7.324
+two_arm	CpA_opp_C_other_AC	CpA facing non-CpG C (A:C mismatch -> restores CpG)	A	G	17	45	37.778
+two_arm	CpA_opp_U_other_AU	CpA facing non-UpG U (A:U pair -> restores CpG)	A	G	13	60	21.667
+two_arm	nonCpA_AC	Non-CpA A:C mismatch (A:C mismatch, does NOT create CpG)	A	G	40	96	41.667
+two_arm	nonCpA_AU	Non-CpA A:U pair (baseline paired A)	A	G	103	751	13.715
+two_arm	nonCpA_AG_AA	Non-CpA A:G or A:A mismatch	A	G	5	61	8.197
+two_arm	nonCpA_unpaired	Non-CpA unpaired bulge/loop/outside stem	A	G	2	33	6.061
+two_arm	TpG_opp_CpG_TC_ctrl	CONTROL: TpG facing CpG (T->C restores CpG, non-ADAR)	T	C	3	20	15.0
+two_arm	TpG_opp_CpA_TC_ctrl	CONTROL: TpG facing CpA (T->C restores CpG, non-ADAR)	T	C	21	366	5.738
+two_arm	TpG_other_TC_ctrl	CONTROL: TpG other pairing (T->C restores CpG, non-ADAR)	T	C	31	167	18.563
+two_arm	nonTpG_T	CONTROL: Non-TpG T->C baseline	T	C	32	885	3.616
+clustered_1e2	CpA_opp_CpG_AC	CpA facing intact CpG (A:C mismatch -> restores CpG)	A	G	8	15	53.333
+clustered_1e2	CpA_opp_UpG_AU	CpA facing UpG (A:U pair -> would restore CpG, no A:C mismatch)	A	G	13	158	8.228
+clustered_1e2	CpA_opp_C_other_AC	CpA facing non-CpG C (A:C mismatch -> restores CpG)	A	G	10	21	47.619
+clustered_1e2	CpA_opp_U_other_AU	CpA facing non-UpG U (A:U pair -> restores CpG)	A	G	9	26	34.615
+clustered_1e2	nonCpA_AC	Non-CpA A:C mismatch (A:C mismatch, does NOT create CpG)	A	G	23	41	56.098
+clustered_1e2	nonCpA_AU	Non-CpA A:U pair (baseline paired A)	A	G	67	342	19.591
+clustered_1e2	nonCpA_AG_AA	Non-CpA A:G or A:A mismatch	A	G	0	25	0.0
+clustered_1e2	nonCpA_unpaired	Non-CpA unpaired bulge/loop/outside stem	A	G	0	10	0.0
+clustered_1e2	TpG_opp_CpG_TC_ctrl	CONTROL: TpG facing CpG (T->C restores CpG, non-ADAR)	T	C	0	7	0.0
+clustered_1e2	TpG_opp_CpA_TC_ctrl	CONTROL: TpG facing CpA (T->C restores CpG, non-ADAR)	T	C	11	163	6.748
+clustered_1e2	TpG_other_TC_ctrl	CONTROL: TpG other pairing (T->C restores CpG, non-ADAR)	T	C	8	70	11.429
+clustered_1e2	nonTpG_T	CONTROL: Non-TpG T->C baseline	T	C	3	378	0.794
+one_arm_null_ctrl	CpA_opp_CpG_AC	CpA facing intact CpG (A:C mismatch -> restores CpG)	A	G	16	56	28.571
+one_arm_null_ctrl	CpA_opp_UpG_AU	CpA facing UpG (A:U pair -> would restore CpG, no A:C mismatch)	A	G	64	719	8.901
+one_arm_null_ctrl	CpA_opp_C_other_AC	CpA facing non-CpG C (A:C mismatch -> restores CpG)	A	G	31	76	40.789
+one_arm_null_ctrl	CpA_opp_U_other_AU	CpA facing non-UpG U (A:U pair -> restores CpG)	A	G	8	77	10.39
+one_arm_null_ctrl	nonCpA_AC	Non-CpA A:C mismatch (A:C mismatch, does NOT create CpG)	A	G	50	180	27.778
+one_arm_null_ctrl	nonCpA_AU	Non-CpA A:U pair (baseline paired A)	A	G	44	1524	2.887
+one_arm_null_ctrl	nonCpA_AG_AA	Non-CpA A:G or A:A mismatch	A	G	4	89	4.494
+one_arm_null_ctrl	nonCpA_unpaired	Non-CpA unpaired bulge/loop/outside stem	A	G	8	42	19.048
+one_arm_null_ctrl	TpG_opp_CpG_TC_ctrl	CONTROL: TpG facing CpG (T->C restores CpG, non-ADAR)	T	C	19	64	29.688
+one_arm_null_ctrl	TpG_opp_CpA_TC_ctrl	CONTROL: TpG facing CpA (T->C restores CpG, non-ADAR)	T	C	87	732	11.885
+one_arm_null_ctrl	TpG_other_TC_ctrl	CONTROL: TpG other pairing (T->C restores CpG, non-ADAR)	T	C	80	307	26.059
+one_arm_null_ctrl	nonTpG_T	CONTROL: Non-TpG T->C baseline	T	C	107	1786	5.991

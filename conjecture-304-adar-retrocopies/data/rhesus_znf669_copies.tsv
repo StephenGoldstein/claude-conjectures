@@ -1,0 +1,85 @@
+copy_id	route	contig	gstart	gend	strand	subtel_or_unplaced	polya_len	polya_seq	tsd_len	tsd_seq	intron_loss	cynomolgus_status	paired_A	paired_T	paired_G	paired_C	A_to_G	T_to_C	G_to_A	C_to_T	A_to_G_pct	T_to_C_pct	A_to_G_vs_NC041754	T_to_C_vs_NC041754
+RNA1_chr16	RNA_retrocopy	NC_041769.1	36180960	36183280	+	0	27	AAAAAAAAAAAAAAAAGAAAAAGAAA	16	AAAAAGAAAGAAAGAG/AAAAAAAAAGAAAAAG	1	rhesus_young_or_repetitive_flank	155	142	167	148	28	0	1	2	18.06	0.0	34	3
+RNA2_chr11	RNA_retrocopy	NC_041764.1	55155296	55157651	+	0	24	AAAAAAAAAAAAAAAAGAAAGAAA	10	AAAGAAAGAA/AAAGAAAGAA	1	rhesus_young_or_repetitive_flank	155	142	166	148	11	1	4	7	7.1	0.7	16	3
+RNA3_chr5a	RNA_retrocopy	NC_041758.1	89517886	89520323	-	0	21	AAAAACAAAATGAAACAAAAG	14	AACAGAACAGACCA/AACAAAAGAACAGACCA	1	rhesus_young_or_repetitive_flank	153	142	167	148	12	1	4	6	7.84	0.7	18	4
+RNA4_chr5b	RNA_retrocopy	NC_041758.1	91171071	91175530	-	0	7	AAAAAAA	0	none	0	present_in_cynomolgus_NC_088379.1	90	108	108	108	8	4	6	6	8.89	3.7	9	6
+RNA5_chr13a	RNA_retrocopy	NC_041766.1	79316716	79317408	-	0	16	AAAAAAAAAAAAAAAA	16	ATTAAAAAATAAAACA/ATTAAAAAAAAAAAAA	0	present_in_cynomolgus_NC_088387.1	143	134	161	142	14	6	12	9	9.79	4.48	17	9
+DNA_01	DNA_duplicate	NC_041755.1	95437410	95439821	+	0	0	none	0	none	0	dna_paralog_clade	155	142	167	148	4	2	3	1	2.58	1.41	9	5
+DNA_02	DNA_duplicate	NC_041756.1	108239580	108242035	-	0	0	none	0	none	0	dna_paralog_clade	154	142	167	148	2	0	4	3	1.3	0.0	7	3
+DNA_03	DNA_duplicate	NC_041758.1	8713922	8716374	-	0	0	none	0	none	0	dna_paralog_clade	154	142	167	148	3	0	5	5	1.95	0.0	7	2
+DNA_04	DNA_duplicate	NC_041759.1	94630277	94632588	+	0	0	none	0	none	0	dna_paralog_clade	150	140	165	147	2	1	5	2	1.33	0.71	8	3
+DNA_05	DNA_duplicate	NC_041760.1	262722	265091	-	1	0	none	0	none	0	dna_paralog_clade	154	141	167	148	3	1	3	2	1.95	0.71	7	3
+DNA_06	DNA_duplicate	NC_041761.1	53989	56367	+	1	0	none	0	none	0	dna_paralog_clade	153	142	166	147	2	1	3	1	1.31	0.7	7	3
+DNA_07	DNA_duplicate	NC_041761.1	66324	68712	+	1	0	none	0	none	0	dna_paralog_clade	154	141	166	148	3	2	6	6	1.95	1.42	7	4
+DNA_08	DNA_duplicate	NC_041761.1	749490	751864	-	1	0	none	0	none	0	dna_paralog_clade	154	141	167	148	2	2	2	3	1.3	1.42	6	5
+DNA_09	DNA_duplicate	NC_041761.1	8128473	8129579	+	0	0	none	0	none	0	dna_paralog_clade	147	134	157	143	5	6	11	10	3.4	4.48	7	8
+DNA_10	DNA_duplicate	NC_041761.1	13002027	13003132	-	0	0	none	0	none	0	dna_paralog_clade	150	135	159	139	9	9	9	7	6.0	6.67	12	11
+DNA_11	DNA_duplicate	NC_041761.1	145527173	145529472	+	1	0	none	0	none	0	dna_paralog_clade	154	141	167	148	2	2	3	2	1.3	1.42	6	4
+DNA_12	DNA_duplicate	NW_021160209.1	45614	46283	-	1	0	none	0	none	0	dna_paralog_clade	154	137	163	147	4	13	10	9	2.6	9.49	8	12
+DNA_13	DNA_duplicate	NW_021160209.1	624028	626272	-	1	0	none	0	none	0	dna_paralog_clade	155	142	166	148	1	2	7	5	0.65	1.41	7	5
+DNA_14	DNA_duplicate	NW_021160211.1	55364	57761	+	1	0	none	0	none	0	dna_paralog_clade	155	142	165	148	2	0	6	1	1.29	0.0	8	3
+DNA_15	DNA_duplicate	NW_021160222.1	4914	7311	+	1	0	none	0	none	0	dna_paralog_clade	155	142	165	148	2	0	6	1	1.29	0.0	8	3
+DNA_16	DNA_duplicate	NC_041762.1	725917	728284	-	1	0	none	0	none	0	dna_paralog_clade	154	140	167	148	3	1	2	1	1.95	0.71	6	3
+DNA_17	DNA_duplicate	NC_041763.1	15846732	15848437	-	0	0	none	0	none	0	dna_paralog_clade	154	141	166	147	10	10	3	3	6.49	7.09	14	12
+DNA_18	DNA_duplicate	NC_041764.1	11612976	11616413	-	0	0	none	0	none	0	dna_paralog_clade	154	138	166	147	11	17	2	6	7.14	12.32	13	18
+DNA_19	DNA_duplicate	NC_041764.1	12344364	12346838	-	0	0	none	0	none	0	dna_paralog_clade	155	142	166	147	4	1	6	3	2.58	0.7	8	4
+DNA_20	DNA_duplicate	NW_021160267.1	55276	58657	+	1	0	none	0	none	0	dna_paralog_clade	152	141	167	148	6	19	7	3	3.95	13.48	7	20
+DNA_21	DNA_duplicate	NC_041765.1	178	2020	-	1	0	none	0	none	0	dna_paralog_clade	153	141	165	146	1	7	4	6	0.65	4.96	6	8
+DNA_22	DNA_duplicate	NC_041765.1	358656	361021	-	1	0	none	0	none	0	dna_paralog_clade	154	141	167	148	2	0	2	2	1.3	0.0	6	2
+DNA_23	DNA_duplicate	NC_041766.1	38418835	38421448	-	0	0	none	0	none	0	dna_paralog_clade	155	142	167	148	1	2	1	2	0.65	1.41	6	5
+DNA_24	DNA_duplicate	NC_041768.1	4984440	4986743	+	1	0	none	0	none	0	dna_paralog_clade	155	142	167	148	2	2	3	4	1.29	1.41	6	5
+DNA_25	DNA_duplicate	NC_041769.1	4770	7138	-	1	0	none	0	none	0	dna_paralog_clade	154	141	167	148	2	2	3	2	1.3	1.42	6	4
+DNA_26	DNA_duplicate	NC_041771.1	349	799	-	1	0	none	0	none	0	dna_paralog_clade	152	139	163	148	12	14	6	4	7.89	10.07	15	16
+DNA_27	DNA_duplicate	NC_041772.1	1110	3770	-	1	0	none	0	none	0	dna_paralog_clade	153	139	162	144	1	1	2	4	0.65	0.72	5	4
+DNA_28	DNA_duplicate	NC_041773.1	11166	13863	-	1	0	none	0	none	0	dna_paralog_clade	155	140	167	147	2	1	2	3	1.29	0.71	7	4
+DNA_29	DNA_duplicate	NC_041774.1	1201738	1202764	+	1	0	none	0	none	0	dna_paralog_clade	150	137	163	145	6	7	1	4	4.0	5.11	11	8
+DNA_30	DNA_duplicate	NW_021160535.1	5095	7476	+	1	0	none	0	none	0	dna_paralog_clade	155	142	167	148	2	2	6	3	1.29	1.41	4	4
+DNA_31	DNA_duplicate	NW_021160790.1	1	1068	-	1	0	none	0	none	0	dna_paralog_clade	153	139	163	146	2	8	7	6	1.31	5.76	5	9
+DNA_32	DNA_duplicate	NW_021160821.1	21615	23907	+	1	0	none	0	none	0	dna_paralog_clade	155	142	166	147	2	2	6	2	1.29	1.41	4	4
+DNA_33	DNA_duplicate	NW_021160827.1	31852	34263	-	1	0	none	0	none	0	dna_paralog_clade	155	142	166	148	1	2	7	3	0.65	1.41	7	5
+DNA_34	DNA_duplicate	NW_021161027.1	21370	23612	+	1	0	none	0	none	0	dna_paralog_clade	155	142	166	148	1	2	7	5	0.65	1.41	7	5
+DNA_35	DNA_duplicate	NW_021161051.1	483	941	-	1	0	none	0	none	0	dna_paralog_clade	151	135	159	144	2	14	10	8	1.32	10.37	5	15
+DNA_36	DNA_duplicate	NW_021161052.1	550	943	-	1	0	none	0	none	0	dna_paralog_clade	152	137	161	148	3	13	13	12	1.97	9.49	4	13
+DNA_37	DNA_duplicate	NW_021161065.1	28460	29741	+	1	0	none	0	none	0	dna_paralog_clade	150	141	163	146	2	8	8	8	1.33	5.67	6	9
+DNA_38	DNA_duplicate	NW_021161075.1	23138	25395	+	1	0	none	0	none	0	dna_paralog_clade	154	142	166	147	1	2	7	4	0.65	1.41	6	5
+DNA_39	DNA_duplicate	NW_021161296.1	1	1150	+	1	0	none	0	none	0	dna_paralog_clade	146	130	160	141	6	4	5	6	4.11	3.08	10	7
+DNA_40	DNA_duplicate	NW_021161425.1	33530	36155	+	1	0	none	0	none	0	dna_paralog_clade	154	142	167	147	4	2	9	5	2.6	1.41	7	3
+DNA_41	DNA_duplicate	NW_021161428.1	33431	36046	+	1	0	none	0	none	0	dna_paralog_clade	154	142	167	147	4	2	9	5	2.6	1.41	7	3
+DNA_42	DNA_duplicate	NW_021161431.1	23880	26591	-	1	0	none	0	none	0	dna_paralog_clade	155	142	167	147	3	2	9	4	1.94	1.41	6	3
+DNA_43	DNA_duplicate	NW_021161441.1	27915	30307	+	1	0	none	0	none	0	dna_paralog_clade	154	142	165	148	2	3	4	4	1.3	2.11	6	6
+DNA_44	DNA_duplicate	NW_021161527.1	1478	4046	+	1	0	none	0	none	0	dna_paralog_clade	154	142	167	147	4	2	9	5	2.6	1.41	7	3
+DNA_45	DNA_duplicate	NW_021161562.1	26653	29048	-	1	0	none	0	none	0	dna_paralog_clade	155	141	163	147	2	3	4	4	1.29	2.13	6	6
+DNA_46	DNA_duplicate	NW_021161576.1	1475	4114	+	1	0	none	0	none	0	dna_paralog_clade	155	142	167	147	3	2	9	4	1.94	1.41	6	3
+DNA_47	DNA_duplicate	NW_021161590.1	25657	28119	-	1	0	none	0	none	0	dna_paralog_clade	154	142	167	148	0	5	5	4	0.0	3.52	4	5
+DNA_48	DNA_duplicate	NW_021161596.1	175211	177601	+	1	0	none	0	none	0	dna_paralog_clade	154	141	166	148	3	2	6	6	1.95	1.42	7	4
+DNA_49	DNA_duplicate	NW_021161596.1	243911	246383	-	1	0	none	0	none	0	dna_paralog_clade	155	141	167	148	4	2	6	3	2.58	1.42	7	3
+DNA_50	DNA_duplicate	NW_021161669.1	39616	42021	+	1	0	none	0	none	0	dna_paralog_clade	155	142	166	147	4	2	5	5	2.58	1.41	9	5
+DNA_51	DNA_duplicate	NW_021161686.1	36254	38115	-	1	0	none	0	none	0	dna_paralog_clade	154	141	166	148	7	12	5	4	4.55	8.51	12	13
+DNA_52	DNA_duplicate	NW_021161691.1	20195	22675	-	1	0	none	0	none	0	dna_paralog_clade	155	139	163	144	4	2	7	3	2.58	1.44	7	3
+DNA_53	DNA_duplicate	NW_021161696.1	34344	36755	+	1	0	none	0	none	0	dna_paralog_clade	154	142	166	148	2	2	3	0	1.3	1.41	6	4
+DNA_54	DNA_duplicate	NW_021161706.1	9011	11389	-	1	0	none	0	none	0	dna_paralog_clade	155	140	167	147	2	1	4	2	1.29	0.71	6	3
+DNA_55	DNA_duplicate	NW_021161759.1	55166	57452	+	1	0	none	0	none	0	dna_paralog_clade	155	142	165	147	2	2	6	2	1.29	1.41	4	4
+DNA_56	DNA_duplicate	NW_021161767.1	4043	6726	-	1	0	none	0	none	0	dna_paralog_clade	154	142	167	147	4	2	9	5	2.6	1.41	7	3
+DNA_57	DNA_duplicate	NW_021161769.1	54768	56511	+	1	0	none	0	none	0	dna_paralog_clade	152	141	164	147	7	12	5	5	4.61	8.51	12	13
+DNA_58	DNA_duplicate	NW_021161794.1	47781	50178	+	1	0	none	0	none	0	dna_paralog_clade	151	140	163	144	3	1	5	4	1.99	0.71	6	3
+DNA_59	DNA_duplicate	NW_021161807.1	27407	29822	+	1	0	none	0	none	0	dna_paralog_clade	155	142	166	148	1	2	8	4	0.65	1.41	7	5
+DNA_60	DNA_duplicate	NW_021161888.1	23576	25953	-	1	0	none	0	none	0	dna_paralog_clade	155	140	167	147	2	1	4	3	1.29	0.71	6	4
+DNA_61	DNA_duplicate	NW_021161918.1	53574	55381	+	1	0	none	0	none	0	dna_paralog_clade	155	142	167	147	3	2	3	3	1.94	1.41	8	4
+DNA_62	DNA_duplicate	NW_021161918.1	61936	62145	+	1	0	none	0	none	0	dna_paralog_clade	110	65	110	83	7	3	7	6	6.36	4.62	10	4
+DNA_63	DNA_duplicate	NW_021161925.1	15462	16568	+	1	0	none	0	none	0	dna_paralog_clade	145	136	163	142	9	3	12	5	6.21	2.21	11	5
+DNA_64	DNA_duplicate	NW_021161965.1	59959	62587	+	1	0	none	0	none	0	dna_paralog_clade	154	142	167	147	4	2	9	5	2.6	1.41	7	3
+DNA_65	DNA_duplicate	NW_021162005.1	73628	76010	+	1	0	none	0	none	0	dna_paralog_clade	148	141	164	147	2	3	4	5	1.35	2.13	6	6
+DNA_66	DNA_duplicate	NW_021162343.1	1405	2106	+	1	0	none	0	none	0	dna_paralog_clade	116	75	107	86	3	5	4	5	2.59	6.67	6	5
+DNA_67	DNA_duplicate	NW_021162617.1	6630	8956	+	1	0	none	0	none	0	dna_paralog_clade	154	139	166	145	2	10	10	8	1.3	7.19	5	10
+# PAIRWISE_SHARED_MUTATIONS_5_RNA_COPIES (vs 67-DNA-dup consensus, human-polarized, non-CpG)
+# pair	hp_AG_shared	hp_AG_n1	hp_AG_n2	hp_nonAG_shared	nonhp_shared
+# RNA1_chr16__vs__RNA2_chr11	8	28	11	1	4
+# RNA1_chr16__vs__RNA3_chr5a	8	28	12	0	3
+# RNA1_chr16__vs__RNA4_chr5b	4	28	8	0	1
+# RNA1_chr16__vs__RNA5_chr13a	8	28	14	0	0
+# RNA2_chr11__vs__RNA3_chr5a	5	11	12	3	2
+# RNA2_chr11__vs__RNA4_chr5b	3	11	8	1	1
+# RNA2_chr11__vs__RNA5_chr13a	2	11	14	1	0
+# RNA3_chr5a__vs__RNA4_chr5b	2	12	8	0	2
+# RNA3_chr5a__vs__RNA5_chr13a	4	12	14	1	0
+# RNA4_chr5b__vs__RNA5_chr13a	4	8	14	4	0

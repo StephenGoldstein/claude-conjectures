@@ -2,14 +2,17 @@
 
 **Date:** 2026-12-21  
 **Target conjecture:** [Claude Conjectures — Genome Gazing #4](https://conjectures.claude.com/genome-gazing/4) (*"Some soil bacteria may read the glutamate codon GAA as a 23rd amino acid"*, released 2026-12-17).  
-**Interactive walkthrough:** [Interactive Explainer](https://stephengoldstein.github.io/claude-conjectures/conjecture-4-soil-23rd-aa/explainer.html) ([source](explainer.html)) · **Full Methods & Telemetry:** [METHODS.md](METHODS.md)  
-**Authorship & feedback:** Planning, execution, and fresh-context QC were driven primarily by Gemini (via Antigravity CLI) with human review; I am not a tRNA-biochemistry or metaproteomics specialist, so critiques and corrections via [GitHub Issues](https://github.com/StephenGoldstein/claude-conjectures/issues) are very welcome.
+**Interactive walkthrough:** [Interactive Explainer](https://stephengoldstein.github.io/claude-conjectures/conjecture-4-soil-23rd-aa/explainer.html) ([source](explainer.html)) · **Full Methods & Telemetry:** [METHODS.md](METHODS.md)
 
 ---
 
-## Executive Verdict
+## Background
 
-**Both the core conjecture (reassignment of `GAA` to L-homocysteate) and Follow-up #1 (use of that residue as an acid-proof negative charge on exported protein surfaces) are strongly supported across four independent lines of evidence.** We also solve Anthropic's two-lineage non-MetM2 anomaly and reframe Follow-up #2 on wobble U34 modification. The decisive remaining test is wet-lab biochemistry: expressing recombinant MetM2 and LeuRS2 to confirm homocysteate synthesis and selective tRNA charging directly.
+In the standard genetic code, `GAA` and `GAG` both encode glutamate. Conjecture #4 proposes that a clade of acidic-soil bacteria (*Solirubrobacterales*) reassigned `GAA` to a 23rd genetically encoded amino acid — L-homocysteate, a glutamate analogue whose carboxylate (`-COO⁻`) is replaced by a sulfonate (`-SO₃⁻`). These bacteria lose canonical tRNA-Glu(UUC) and instead carry a three-part cassette: a 96-nt enlarged-D-loop tRNA(UUC), a remodeled leucine synthetase (LeuRS2), and a modified methionine-pathway enzyme (MetM2). Two follow-ups ask whether exported proteins evolved to use homocysteate as a permanent negative surface charge in acidic soil (Follow-up #1) and how the tRNA avoids wobbling onto `GAG` (Follow-up #2).
+
+## Verdict
+
+**Both the core conjecture and Follow-up #1 are strongly supported across four independent lines of evidence.** We also solve Anthropic's two-lineage non-MetM2 anomaly and reframe Follow-up #2 on wobble U34 modification. The decisive remaining test is wet-lab biochemistry: expressing recombinant MetM2 and LeuRS2 to confirm homocysteate synthesis and selective tRNA charging directly.
 
 Four independent computational audits — spanning comparative genomics, biophysics and soil ecology, raw Orbitrap mass spectrometry, and 3D protein structure — converge on the same secreted *Palsa-744* proteins, residues, and active-site atoms:
 

@@ -2,14 +2,17 @@
 
 **Date:** YYYY-MM-DD  
 **Target conjecture:** [Claude Conjectures — <Track> #<NN>](https://conjectures.claude.com/<track>/<NN>) (*"<Exact conjecture title>"*, released YYYY-MM-DD).  
-**Scope:** Purely computational audit of primary public datasets. Full algorithmic, statistical, and session telemetry details are in [METHODS.md](METHODS.md).
+**Interactive walkthrough:** [Interactive Explainer](https://stephengoldstein.github.io/claude-conjectures/conjecture-<NN>-<slug>/explainer.html) ([source](explainer.html)) · **Full Methods & Telemetry:** [METHODS.md](METHODS.md)
 
 ---
 
-## Executive Verdict
+## Background
 
-- **What holds up:** <1–2 sentences summarizing confirmed primary observations.>
-- **What breaks / revised credence (~XX%):** <1–2 sentences summarizing the decisive test(s) and updated credence.>
+<2–4 plain-English sentences framing the biological puzzle, what Anthropic's conjecture proposes, and any key follow-ups — never cold-start directly into the verdict.>
+
+## Verdict
+
+**<Qualitative verdict summarizing what holds up, what breaks, and what remains open — no subjective percentage credences.>**
 
 ---
 

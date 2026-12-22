@@ -2,12 +2,15 @@
 
 **Date:** 2026-12-18  
 **Target conjecture:** [Claude Conjectures — Genome Gazing #68](https://conjectures.claude.com/genome-gazing/68) (*"Some freshwater T4-like phages may supply their own 16S ribosomal RNA to host ribosomes"*, released 2026-12-17).  
-**Full Methods & Telemetry:** [METHODS.md](METHODS.md)  
-**Authorship & feedback:** Planning, execution, and fresh-context QC were driven primarily by Gemini (via Antigravity CLI) with human review; I am not a phage-biology or ribosome-biogenesis specialist, so critiques and corrections via [GitHub Issues](https://github.com/StephenGoldstein/claude-conjectures/issues) are very welcome.
+**Full Methods & Telemetry:** [METHODS.md](METHODS.md)
 
 ---
 
-## Executive Verdict
+## Background
+
+Bacteriophages routinely hijack host ribosomes using phage-encoded tRNAs or ribosomal proteins, yet no virus has been proven to supply its own 16S ribosomal RNA. Conjecture #68 reports uncultured freshwater T4-like huge phages carrying a full-length 16S rRNA gene next to phage ribosomal protein bS21, and argues — based primarily on reverse-transcriptase mismatches at `U1498` (`m³U1498`, a methylation deposited only on assembled 30S subunits) in German pond metatranscriptomes — that the phage 16S is incorporated into functional hybrid host ribosomes.
+
+## Verdict
 
 **Genomic capture and active transcription hold up, but the functional hybrid-ribosome claim is unsupported and largely refuted.**
 

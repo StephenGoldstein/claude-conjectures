@@ -1,0 +1,23 @@
+section	taxon_or_pair	order	route_or_channel	n_units	n_hairpins_or_subfams	AG_count	A_total	AG_pct	TC_count	T_total	TC_pct	GA_count	GA_pct	CT_count	CT_pct	dense_AG	dense_TC	dense_GA	dense_CT	key_stat_and_notes
+mammal_young_rna_hp	Rhesus_intra	Primates	RNA_hairpin	2171	1159	351	66687	0.526	146	45767	0.319	207	0.265	166	0.273	0	0	0	0	GCF_049350105.2_vs_GCF_003339765.1; unpaired_AG=0.214%_vs_TC=0.344%
+mammal_young_rna_hp	Rhesus_vs_Cyno	Primates	RNA_hairpin	2266	1015	416	57672	0.721	115	39119	0.294	177	0.257	197	0.372	0	0	0	0	GCF_003339765.1_vs_GCF_037993035.2; unpaired_AG=0.191%_vs_TC=0.404%
+mammal_young_rna_hp	Cattle	Artiodactyla	RNA_hairpin	311	10	6	541	1.109	0	389	0.0	2	0.391	0	0.0	0	0	0	0	GCF_002263795.3_vs_GCF_029378745.1; unpaired_AG=0.164%_vs_TC=0.359%
+mammal_young_rna_hp	Camel	Artiodactyla	RNA_hairpin	2	0	0	0	0.0	0	0	0.0	0	0.0	0	0.0	0	0	0	0	GCF_048773025.1_vs_GCF_009834535.1; unpaired_AG=0.379%_vs_TC=0.676%
+mammal_young_rna_hp	Rabbit	Lagomorpha	RNA_hairpin	1152	299	230	16270	1.414	220	19279	1.141	219	0.979	145	0.605	0	0	0	0	GCF_964237555.1_vs_GCF_009806435.1; unpaired_AG=0.349%_vs_TC=0.456%
+mammal_young_rna_hp	Horse	Perissodactyla	RNA_hairpin	712	80	64	3264	1.961	18	2509	0.717	20	0.647	14	0.472	2	0	0	0	GCF_041296265.1_vs_GCF_037783145.1; unpaired_AG=0.131%_vs_TC=0.416%
+mammal_young_rna_hp	Dog	Carnivora	RNA_hairpin	1288	186	46	10156	0.453	15	10380	0.145	39	0.421	16	0.164	0	0	0	0	GCF_011100685.1_vs_GCF_048164855.1; unpaired_AG=0.149%_vs_TC=0.219%
+mammal_young_rna_hp	Rat	Rodentia	RNA_hairpin	363	97	46	3597	1.279	39	3346	1.166	35	1.041	28	0.843	0	0	0	0	GCF_036323735.1_vs_GCF_011064425.1; unpaired_AG=0.349%_vs_TC=0.362%
+mammal_young_rna_hp	POOLED_8_PAIRS	6_orders	RNA_hairpin	8265	2846	1159	158187	0.733	553	120789	0.458	699	0.377	566	0.368	2	0	0	0	ratio=1.6x; Fisher_p=1.02e-20; 5pG_ATG_p=3.27e-16; d35nt_peak=1.123%_p=3.52e-11
+mammal_dna_ctrl_hp	POOLED_EMPTY_SITE_DNA	6_orders	DNA_empty_hairpin	64	64	-	-	1.017	-	-	1.105	-	-	-	-	0	0	0	0	0_dense_clusters; no_AG_excess
+mammal_dna_ctrl_hp	POOLED_DISPERSED_SEGDUP_7SPP	6_orders	DNA_segdup_hairpin	132	132	-	-	1.054	-	-	0.81	-	-	-	-	0	0	0	0	0_dense_clusters; 34-39nt=0.89%_vs_flank=1.039%_p=0.10
+followup1_human_AluY	Homo_sapiens_GRCh38	Primates	A>G	114649	1	-	-	-	-	-	-	-	-	-	-	9	2	487	84	top=N19_chrs11_pos[96, 160, 166, 233]_5pCTCG_rmskAluYh7
+followup1_human_AluY	Homo_sapiens_GRCh38	Primates	T>C	114649	0	-	-	-	-	-	-	-	-	-	-	9	2	487	84	none
+followup1_human_AluY	Homo_sapiens_GRCh38	Primates	G>A	114649	11	-	-	-	-	-	-	-	-	-	-	9	2	487	84	top=N8_chrs7_pos[51, 66, 74, 144, 158]_5pGAATT_rmskAluY
+followup1_human_AluY	Homo_sapiens_GRCh38	Primates	C>T	114649	1	-	-	-	-	-	-	-	-	-	-	9	2	487	84	top=N3_chrs3_pos[21, 165, 228, 247]_5pGCGA_rmskAluY
+followup1_human_L1HS	Homo_sapiens_GRCh38	Primates	ORF1_ORF2_stops	298	0	0	-	0.0	0	-	0.0	30	-	99	-	0	0	0	0	ADAR_AG_stops=0_vs_APOBEC_GA+CT_stops=129_of_220_total
+followup1_mammal_SINE	Horse_ERE1	Mammalia	AG_sfs=1;GA_sfs=3	1721	1	-	-	-	-	-	-	-	-	-	-	15	0	6	0	ADAR_subfam:N=24_chrs=17_shared=4/4_pos=[26, 27, 136, 139]_5p=TAAT_outgroup_confirmed=4/4_5pG_p=8.28e-04_3pG_p=1.46e-04
+followup1_mammal_SINE	Rat_B2_Rn	Mammalia	AG_sfs=1;GA_sfs=0	3547	1	-	-	-	-	-	-	-	-	-	-	10	0	1	0	ADAR_subfam:N=10_chrs=7_shared=6/6_pos=[25, 28, 62, 99, 100, 133]_5p=TGATAA_outgroup_confirmed=6/6_5pG_p=9.79e-02_3pG_p=1.00e+00
+followup1_mammal_SINE	Rabbit_CSINE	Mammalia	AG_sfs=0;GA_sfs=0	8391	0	-	-	-	-	-	-	-	-	-	-	1	0	5	0	none
+followup1_mammal_SINE	Dog_SINEC	Mammalia	AG_sfs=0;GA_sfs=0	6777	0	-	-	-	-	-	-	-	-	-	-	1	0	0	0	none
+followup1_mammal_SINE	Rhesus_AluYRa	Mammalia	AG_sfs=0;GA_sfs=0	8575	0	-	-	-	-	-	-	-	-	-	-	0	0	2	2	none
+followup1_mammal_SINE	Cattle_BovtA	Mammalia	AG_sfs=0;GA_sfs=0	48	0	-	-	-	-	-	-	-	-	-	-	1	0	0	0	none

@@ -2,14 +2,17 @@
 
 **Date:** 2026-12-20  
 **Target conjecture:** [Claude Conjectures — Genome Gazing #312](https://conjectures.claude.com/genome-gazing/312) (*"Hundreds of single-gene RNAs in plankton may form an RNA genome tenfold larger than any known"*, released 2026-12-17).  
-**Interactive walkthrough:** [Interactive Explainer](https://stephengoldstein.github.io/claude-conjectures/conjecture-312-plankton-rna-genome/explainer.html) ([source](explainer.html)) · **Full Methods & Telemetry:** [METHODS.md](METHODS.md)  
-**Authorship & feedback:** Planning, execution, and fresh-context QC were driven primarily by Gemini (via Antigravity CLI) with human review; I am not a marine-virology or dinoflagellate-genomics specialist, so critiques and corrections via [GitHub Issues](https://github.com/StephenGoldstein/claude-conjectures/issues) are very welcome.
+**Interactive walkthrough:** [Interactive Explainer](https://stephengoldstein.github.io/claude-conjectures/conjecture-312-plankton-rna-genome/explainer.html) ([source](explainer.html)) · **Full Methods & Telemetry:** [METHODS.md](METHODS.md)
 
 ---
 
-## Executive Verdict
+## Background
 
-**Split verdict: these genuinely look like actively replicating RNA replicons (strongly supported), but without a confirmed RNA-dependent RNA polymerase (RdRp) they lack the core requirement of an autonomous 640-kb RNA virus or genome (unconfirmed).** A trans-replicated satellite swarm or host-RdRP-amplified RNA system remains at least as plausible.
+The largest known RNA virus genomes top out around 64 kb because error-prone RNA replication limits genome size. Conjecture #312 reports hundreds of single-gene RNAs sharing identical terminal motifs inside marine dinoflagellates — totaling ≈640 kb in the Arctic — that appear depleted in matched metagenomic DNA, carry abundant antisense transcripts, and are proposed to encode a split narnavirus-like RNA-dependent RNA polymerase (RdRp) across two segments.
+
+## Verdict
+
+**Split verdict: these genuinely look like actively replicating RNA replicons (strongly supported), but without a confirmed RdRp they lack the core requirement of an autonomous 640-kb RNA virus or genome (unconfirmed).** A trans-replicated satellite swarm or host-RdRP-amplified RNA system remains at least as plausible.
 
 Our four-worker swarm audited 11 flagship ocean libraries (437.7M Logan unitigs, 12.6M raw stranded Arctic reads, 6.0M Atlantic pairs, 53 marine dsRNA-seq runs), 20 viral RdRp HMMs, 3,130 AA-shuffled controls, and AlphaFold 3 + Foldseek structures of 6 pan-oceanic dark-core proteins. Three empirical pillars hold up — often even more cleanly than originally reported — while the split-RdRp pillar breaks down:
 
