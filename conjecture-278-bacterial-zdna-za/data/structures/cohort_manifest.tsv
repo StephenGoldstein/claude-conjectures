@@ -1,0 +1,41 @@
+id	group	carrier_class	accession	cited_in_278	organism	full_len	dom_start	dom_end	pLDDT	tm_1QBJ	tm_query	ca_rmsd	sig9	n_exact9	wing_subtype	q_ladder3	q_iface6A	wlen_aa	omega_P192	is_cis_P192	tip_to_ZDNA_A	Z_bb22	Z_all22	Z_all25	Z_full_extra_bb22	ArsR_TM	ArsR_bb22	ArsR_all22	MarR_bb22	MarR_all22
+1QBJ_ADAR1_Za	pos_control	Euk_ADAR1	1QBJ	True	Homo sapiens	65	134	198		1.000	1.000	0.00	KKNRYTPPW	9	n/a	3	3	18	0.0	True	3.11	0	0	0	0	0.745	2	16	8	27
+2GXB_ADAR1_ZRNA	pos_control	Euk_ADAR1	2GXB	False	Homo sapiens	62	137	198		0.915	0.957	0.62	KKNRYTPPW	9	n/a	3	3	18	2.8	True	3.33	0	0	0	0	0.747	1	10	2	16
+7C0J_H5_Za	pos_control	Eng_H5_Za	7C0J	True	Gallus gallus (engineered)	59	27	97		0.716	0.773	1.29	KKNRYVPGW	7	n/a	3	3	18	0.2	True	3.67	0	6	10	0	0.679	0	14	6	23
+3EYI_ZBP1_Za2	pos_control	Euk_ZBP1	3EYI	False	Homo sapiens	64	-1	165		0.753	0.763	1.36	AKNRYS-KW	5	n/a	2	2	17		False	6.3	2	6	9	0	0.725	0	6	0	13
+1J75_ZBP1_Za1	pos_control	Euk_ZBP1	1J75	False	Mus musculus	57	113	169		0.797	0.894	0.99	KKNQY--AW	5	n/a	2	2	16		False	4.02	0	2	4	0	0.711	2	10	3	10
+1SFU_E3L_Za	pos_control	Viral_E3L	1SFU	False	Yaba-like disease virus	70	6	75		0.854	0.802	1.32	KKNQYNPPW	7	n/a	2	3	18	0.0	True	3.15	0	2	3	0	0.679	6	19	20	37
+4KMF_PKZ_Za	pos_control	Euk_PKZ	4KMF	False	Carassius auratus	62	2	63		0.872	0.909	0.93	KSNRYKPPW	7	n/a	2	1	18	1.2	True	3.83	0	1	2	0	0.769	2	13	5	18
+A0A2Y9G3B4_ZBP1	pos_control	Euk_ZBP1	A0A2Y9G3B4	True	Neomonachus schauinslandi	353	7	69	82.1	0.858	0.882	0.94	KKNQY--AW	5	n/a	2	3	16		False	4.84	0	1	3	0	0.754	0	15	6	19
+A0A0R2BT23_LactoNEG	neg_control	Lacto_FtsK_NEG	A0A0R2BT23	True	Lapidilactobacillus dextrinicus	861	1	70	74.5	0.829	0.777	1.00	RQSHNRPVW	2	n/a	1	2	18	-0.2	True	2.94	0	1	2	0	0.708	1	3	3	18
+A0A2U9NUF7_dsRBD	neg_control	Euk_dsRBD_NEG	A0A2U9NUF7	True	Epinephelus malabaricus	1027	623	688	90.2	0.254	0.251	0.47	KKKKA----	2	n/a	3	2			False	7.87	5	12	15	12	0.241	12	24	13	23
+1HST_HistoneH5	bdna_whth	LinkerHistone	1HST	False	Gallus gallus	74	24	97		0.713	0.642	1.63	DLKLRASGF	0	n/a	-1	4	20	176.1	False	4.74	0	8	10	0	0.675	5	19	18	42
+9T6T_ArsR_CadC	bdna_whth	ArsR_B_DNA	9T6T	False	Listeria monocytogenes	102	35	105		0.804	0.745	1.08	VASHKKMVY	0	n/a	0	3	19	-177.9	False	2.03	1	3	5	0	1.000	0	0	0	8
+3Q5F_MarR_SlyA	bdna_whth	MarR_B_DNA	3Q5F	False	Salmonella enterica	141	42	112		0.611	0.568	1.32	QPVRDRAKI	1	n/a	1	3	22	-170.2	False	1.92	2	3	7	0	0.665	0	7	0	1
+1H9T_GntR_FadR	bdna_whth	GntR_B_DNA	1H9T	False	Escherichia coli	232	5	76		0.711	0.661	1.96	RTREQGKPK	1	n/a	0	1	17	-179.5	False	1.84	0	6	10	0	0.616	4	18	12	28
+1VTN_FoxA3	bdna_whth	Fox_B_DNA	1VTN	False	Rattus norvegicus	102	117	195		0.617	0.536	1.88	QNRHSKGSW	1	n/a	0	2	21	-178.1	False	1.44	0	6	7	0	0.583	8	21	22	44
+A0A0K6ILA5_ZorC	bact_triad	ZorC	A0A0K6ILA5	True	Marinomonas fungiae	571	502	571	80.9	0.777	0.727	1.07	RSNSY--YW	3	SubtypeB_truncated_aromatic_wing	1	2	16		False	3.46	0	0	1	0	0.715	0	4	7	17
+A6VE71_PA7_ZorC	bact_triad	ZorC	A6VE71	True	Pseudomonas paraeruginosa PA7	670	588	662	83.7	0.716	0.636	1.55	SRNQY--FW	3	SubtypeB_truncated_aromatic_wing	1	1	15		False	4.18	0	3	4	70	0.719	0	9	0	17
+A0A370UEI2_ZorC	bact_triad	ZorC	A0A370UEI2	False	Gammaproteobacteria ZorC	645	502	574	75.5	0.754	0.682	1.17	RSNSY--YW	3	SubtypeB_truncated_aromatic_wing	1	3	16		False	3.63	0	1	1	0	0.713	0	4	3	13
+A0A5J6QR66_ZorC	bact_triad	ZorC	A0A5J6QR66	False	Pseudomonadota ZorC	662	590	662	90.0	0.716	0.649	1.45	ARNQY--FW	3	SubtypeB_truncated_aromatic_wing	1	1	15		False	4.42	0	3	4	12	0.717	0	9	2	18
+A4VJL8_ZorC	bact_triad	ZorC	A4VJL8	False	Stutzerimonas stutzeri ZorC	416	345	416	78.2	0.706	0.647	1.42	ARNQY--YW	3	SubtypeB_truncated_aromatic_wing	1	2	15		False	4.62	0	1	2	47	0.698	0	10	1	14
+A0A3E5GQV8_BacNuc	bact_triad	SmallNuclease_PDDEXK	A0A3E5GQV8	False	Dorea formicigenerans (Bacillota)	250	1	65	92.7	0.733	0.733	1.27	RSNHY--YW	3	SubtypeB_truncated_aromatic_wing	1	3	17		False	3.43	0	0	1	0	0.685	0	6	0	10
+A0A4R4FBT3_BacNuc	bact_triad	SmallNuclease_PDDEXK	A0A4R4FBT3	False	Extibacter muris (Bacillota)	250	1	65	94.7	0.705	0.705	1.46	RQNHY--YW	3	SubtypeB_truncated_aromatic_wing	1	2	17		False	4.83	1	3	5	0	0.674	0	12	2	17
+A0A2Y9BEQ0_BacNuc	bact_triad	SmallNuclease_PDDEXK	A0A2Y9BEQ0	False	Faecalicatena orotica (Bacillota)	252	1	66	91.3	0.716	0.707	1.39	RKNHY--YW	4	SubtypeB_truncated_aromatic_wing	2	2	17		False	4.43	0	3	6	0	0.688	0	10	1	15
+C0C541_BacNuc	bact_triad	SmallNuclease_PDDEXK	C0C541	False	Clostridium hylemonae (Bacillota)	279	28	94	91.5	0.702	0.685	1.46	RQNRY--YW	4	SubtypeB_truncated_aromatic_wing	2	2	17		False	4.78	1	4	5	0	0.677	0	16	3	21
+A0A7C9JJD2_BactNuc	bact_triad	SmallNuclease_PDDEXK	A0A7C9JJD2	False	Muribaculaceae bacterium	300	55	120	94.3	0.712	0.704	1.41	RTNRY--FW	4	SubtypeB_truncated_aromatic_wing	2	2	17		False	4.06	0	0	2	0	0.667	0	7	1	9
+A0A1V6HV79_RecD	bact_triad	Helicase_RecD_DNA2	A0A1V6HV79	True	Acidobacteria bacterium	1142	1	76	77.3	0.748	0.651	1.26	RANSY--YW	3	SubtypeB_truncated_aromatic_wing	1	1	16		False	4.02	0	0	1	0	0.660	0	5	3	12
+A0A009PSZ3_unchar	bact_triad	Other_Za_like	A0A009PSZ3	True	Acinetobacter baumannii	280	1	60	72.7	0.718	0.768	1.14	KKNAY--FW	5	SubtypeB_truncated_aromatic_wing	2	1	14		False	3.97	0	1	4	0	0.690	0	8	1	19
+U7GXZ5_DNA2	bact_triad	Helicase_RecD_DNA2	U7GXZ5	False	Acinetobacter DNA2/NAM7	702	1	60	77.1	0.722	0.773	1.10	KKNAY--FW	5	SubtypeB_truncated_aromatic_wing	2	2	14		False	3.9	0	0	2	0	0.682	0	10	0	15
+A0A368XSM5_UvrD	bact_triad	Helicase_UvrD	A0A368XSM5	False	Bacterial 3'-5' UvrD helicase	566	1	73	77.2	0.748	0.676	1.30	RSNSY--FW	3	SubtypeB_truncated_aromatic_wing	1	1	16		False	3.79	1	3	3	0	0.705	0	7	7	17
+A0A7M2YU36_Gaiella	bact_triad	Helicase_SF2_XPB	A0A7M2YU36	True	Gaiella occulta (WP_114797382.1)	517	1	60	79.3	0.750	0.806	0.89	KKNGYVPPW	7	SubtypeA_cisProPro_wing	2	2	16	3.2	True	2.69	0	0	1	0	0.680	1	9	1	10
+A0A9W5UQD2_SF2Hel	bact_triad	Helicase_SF2_XPB	A0A9W5UQD2	False	Micromonospora sediminimaris	539	14	86	70.8	0.823	0.743	1.05	TTNRYTPPW	7	SubtypeA_cisProPro_wing	1	2	16	0.5	True	2.63	0	5	6	0	0.759	2	18	16	36
+A0A7Y3P8X5_SF2Hel	bact_triad	Helicase_SF2_XPB	A0A7Y3P8X5	False	Actinomycetota DEAD/DEAH helicase	547	1	71	72.6	0.780	0.722	1.23	KGNPYSAPW	5	SubtypeA2_transPro_wing	1	2	18	172.8	False	3.98	0	0	2	0	0.745	0	9	1	15
+A0A930VMK7_SF2Hel	bact_triad	Helicase_SF2_XPB	A0A930VMK7	False	Actinomycetota DEAD/DEAH helicase	734	3	74	70.2	0.808	0.738	0.97	RRNRYYVPW	5	SubtypeA2_transPro_wing	3	3	15	162.8	False	1.62	0	7	11	29	0.688	1	24	14	27
+A0A5V6M4A7_CapK	bact_triad	CapK_GHKL_Kinase	A0A5V6M4A7	False	Enterobacterales CapK (Chambers2026)	368	1	62	84.5	0.654	0.677	1.52	KSNSY--WW	4	SubtypeB_truncated_aromatic_wing	1	2	13		False	3.13	6	8	8	0	0.627	6	9	10	21
+Q1LHZ8_CapK_GHKL	bact_triad	CapK_GHKL_Kinase	Q1LHZ8	False	Cupriavidus metallidurans	367	1	65	90.7	0.710	0.710	1.15	TTNQY--HW	3	SubtypeB_truncated_aromatic_wing	0	3	14		False	3.96	1	6	8	0	0.671	0	3	1	10
+A0A6C2CF84_CapK	bact_triad	CapK_GHKL_Kinase	A0A6C2CF84	False	Zoogloea oleivorans	363	1	65	89.7	0.743	0.743	0.98	KTNQY--FW	4	SubtypeB_truncated_aromatic_wing	1	1	14		False	3.93	0	3	4	0	0.687	0	7	0	7
+A0A0W0IGJ1_CapK	bact_triad	CapK_GHKL_Kinase	A0A0W0IGJ1	False	Pseudomonas viridiflava	359	1	65	90.7	0.720	0.720	1.12	KSNPY--NW	4	SubtypeB_truncated_aromatic_wing	1	2	14		False	3.91	0	1	1	0	0.685	0	5	0	5
+A0A6J6L6F9_YbjN	bact_triad	YbjN_Metagenome	A0A6J6L6F9	True	Freshwater metagenome	219	150	219	83.4	0.778	0.728	1.01	KYNNYSPPW	6	SubtypeA_cisProPro_wing	1	1	16	-18.4	True	4.2	0	3	4	113	0.708	0	6	0	16
+A0A1I0Y641_Unchar	bact_triad	Unchar_Cellulomonas	A0A1I0Y641	True	Cellulomonas marina	304	236	304	80.0	0.747	0.711	1.33	RGNRYSNPW	5	SubtypeA2_transPro_wing	2	1	16	170.7	False	3.29	0	4	4	0	0.701	0	9	5	18
+A0A7W4FGZ6_ArsR	bact_triad	ArsR_Regulator	A0A7W4FGZ6	True	Psychromonas sp. SR45-3	179	110	179	79.2	0.888	0.831	1.12	TWNSYTTLW	4	SubtypeC_other_wing	0	2	19	-170.2	False	3.91	0	3	5	0	0.729	5	20	14	34

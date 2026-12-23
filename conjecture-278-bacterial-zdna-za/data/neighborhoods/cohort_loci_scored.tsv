@@ -1,0 +1,583 @@
+acc	family	status	triad	za_score	len_aa	phylum	species	protein_name	nuc	prot_id	src	n_flanks	def_count	def_systems	any_def	any_def_non_ta	any_def_incl_partner	min_def_orf_dist	min_def_bp_dist	mge_count	mge_systems	any_mge
+A0A009PSZ3	Other_carrier	Triad+	NYW	77.3	280	Pseudomonadota	Acinetobacter baumannii	Uncharacterized protein	CP021342.1	KMV07390.1	INSDC	17	3	BREX;RM	True	True	True	1	38	5	integrase;integrase_transposase;transposase	True
+A0A023WZL5	CapK_kinase	Triad-_noZa	---	0	302	Actinomycetota	Rubrobacter radiotolerans	histidine kinase	CP007514.1	AHY45652.1	INSDC	20	1	Other_Defense;RM	True	True	True	5	3303	2	integrase	True
+A0A059EA67	Small_nuclease_like_240_270	Triad-_noZa	---	0	650	Pseudomonadota	Hyphomonas atlantica	Schlafen group 3-like DNA/RNA helicase domain-containing protein	AWFH01000002.1	KCZ64596.1	INSDC	13	1	RM	True	True	True	3	1886	2	plasmid_partition;recombinase_resolvase	True
+A0A060NRR1	ZorC	Triad-_noZa	---	0	609	Pseudomonadota	Serpentinimonas maccroryi	Zorya protein ZorC EH domain-containing protein	NZ_AP014569.1	WP_082027371.1	RefSeq	20	2	Other_Defense;RM	True	True	True	1	290	1	transposase	True
+A0A086PBS1	CapK_kinase	Triad-_noZa	---	0	313	Pseudomonadota	Sphingobium herbicidovorans	Uncharacterized protein	NZ_CP020540.1	WP_037463896.1	RefSeq	20	6	TA	True	False	True	2	743	2	integrase;transposase	True
+A0A089MFL2	Small_UvrD_helicase	Triad-_noZa	---	0	473	Bacillota	Paenibacillus graminis	DNA 3'-5' helicase	NZ_CP009287.1	WP_025705869.1	RefSeq	20	2	Other_Defense;TA	True	True	True	1	0	3	conjugation_T4SS;transposase	True
+A0A0A3W7C6	CapK_kinase	Triad+	NYW	31.0	393	Pseudomonadota	Acinetobacter sp. HR7	ATP-binding protein	NZ_JPQO01000090.1	WP_034584444.1	RefSeq	12	2	BREX	True	True	True	9	6093	1	recombinase_resolvase	True
+A0A0B1ZRZ3	Other_carrier	Triad-_noZa	---	0	270	Pseudomonadota	Novosphingobium malaysiense	Uncharacterized protein	NZ_JTDI01000001.1	WP_039279311.1	RefSeq	20	0		False	False	False			2	integrase;plasmid_partition	True
+A0A0B7MLU8	Small_nuclease_like_240_270	Triad-_noZa	---	0	630	Bacillota	Syntrophaceticus schinkii	Schlafen group 3-like DNA/RNA helicase domain-containing protein	CDRZ01000236.1	CEO89178.1	INSDC	8	4	RM	True	True	True	1	12	0		False
+A0A0C1QMD5	Small_UvrD_helicase	Triad-_noZa	---	0	694	Cyanobacteriota	Tolypothrix bouteillei	DNA 3'-5' helicase	NZ_JBFPMW010000001.1	WP_038086825.1	RefSeq	20	1	Retron	True	True	True	8	6515	1	transposase	True
+A0A0C4WI76	Other_carrier	Triad-_mutated	NLW	23.1	339	Pseudomonadota	Azotobacter chroococcum	Uncharacterized protein	NZ_CP010415.1	WP_227028711.1	RefSeq	20	0		False	False	False			0		False
+A0A0D8FYE7	XPB_like_helicase	Triad-_noZa	---	0	516	Actinomycetota	Ferrimicrobium acidiphilum	UvrABC system protein B	NZ_JXUW01000005.1	WP_035391495.1	RefSeq	20	2	BREX	True	True	True	1	10	2	transposase	True
+A0A0G3WAC6	Small_nuclease_like_240_270	Triad-_noZa	---	0	608	Bacillota	Clostridium aceticum	Schlafen group 3-like DNA/RNA helicase domain-containing protein	CP009687.1	AKL95576.1	INSDC	20	0		False	False	False			1	recombinase_resolvase	True
+A0A0H3JEP9	Other_carrier	Triad-_noZa	---	14.8	253	Pseudomonadota	Escherichia coli	DUF1627 domain-containing protein	NC_002695.2	NP_309973.2	RefSeq	20	1	RM	True	True	True	5	2198	2	phage_structural_lysis	True
+A0A0H3ZMA2	CapK_kinase	Triad-_mutated	NHW	58.5	364	Pseudomonadota	Vibrio kanaloae	ATP-binding protein	KP795447.1	AKN35687.1	INSDC	20	0		False	False	False			2	recombinase_resolvase	True
+A0A0H3ZNU7	Other_carrier	Triad+	NYW	61.5	166	Pseudomonadota	Vibrio tasmaniensis	Uncharacterized protein	KP795468.1	AKN36087.1	INSDC	14	0		False	False	False			1	recombinase_resolvase	True
+A0A0H3ZWV1	CapK_kinase	Triad+	NYW	59.5	371	Pseudomonadota	Vibrio sp. 1F_189	ATP-binding region, ATPase-like	KP795709.1	AKN40833.1	INSDC	20	0		False	False	False			1	recombinase_resolvase	True
+A0A0J6GD87	Helicase_nuclease	Triad-_noZa	---	0	1568	Pseudomonadota	Pseudomonas taetrolens	Part of AAA domain-containing protein	NZ_FNRS01000001.1	WP_048383514.1	RefSeq	20	0		False	False	False			0		False
+A0A0J6XKE6	Small_UvrD_helicase	Triad-_noZa	---	0	461	Actinomycetota	Streptomyces roseus	DNA 3'-5' helicase	NZ_LFML01000068.1	WP_048477674.1	RefSeq	20	1	Other_Defense	True	True	True	1	0	1	conjugation_T4SS	True
+A0A0J6XXW1	Other_carrier	Triad-_mutated	NG-	24.9	143	Actinomycetota	Streptomyces roseus	Transcriptional regulator	NZ_LFML01000006.1	WP_048474505.1	RefSeq	20	0		False	False	False			0		False
+A0A0K6ILA5	ZorC	Triad+	NYW	75.1	571	Pseudomonadota	Marinomonas fungiae	EH_Signature domain	NZ_CYHG01000005.1	WP_055463033.1	RefSeq	20	4	Other_Defense;RM;TA	True	True	True	2	760	2	integrase_transposase;transposase	True
+A0A0K6IWY8	Helicase_nuclease	Triad-_noZa	---	0	1518	Pseudomonadota	Tepidiphilus thermophilus	AAA domain/Part of AAA domain	NZ_CYHH01000013.1	WP_055424125.1	RefSeq	20	1	TA	True	False	True	7	5357	2	plasmid_partition;recombinase_resolvase	True
+A0A0L6JGG7	Small_UvrD_helicase	Triad-_noZa	---	0	471	Bacillota	Pseudobacteroides cellulosolvens	DNA 3'-5' helicase	NZ_JQKC01000009.1	WP_036939324.1	RefSeq	20	0		False	False	False			1	recombinase_resolvase	True
+A0A0M0G4S4	Small_UvrD_helicase	Triad-_noZa	---	0	483	Bacillota	Rossellomorea marisflavi	DNA 3'-5' helicase	NZ_LGUE01000004.1	WP_053428446.1	RefSeq	19	7	DISARM;HNH_nuclease;Other_Defense;RM	True	True	True	1	264	0		False
+A0A0M0KWU8	Small_UvrD_helicase	Triad-_noZa	---	0	468	Bacillota	Priestia koreensis	DNA 3'-5' helicase	NZ_LILC01000022.1	WP_053402483.1	RefSeq	10	1	Other_Defense	True	True	True	5	7186	0		False
+A0A0M2DWG0	CapK_kinase	Triad-_mutated	SHW	37.5	397	Pseudomonadota	Comamonas sp. E6	ATP-binding protein	NZ_CM170111.1	WP_152668647.1	RefSeq	20	2	Abi;RM	True	True	True	1	482	1	integrase_transposase;transposase	True
+A0A0M4M5R5	Helicase_nuclease	Triad-_noZa	---	0	1840	Pseudomonadota	Altererythrobacter epoxidivorans	DNA helicase, putative	NZ_CP012669.1	WP_083440146.1	RefSeq	20	2	RM;TA	True	True	True	1	0	2	conjugation_T4SS;integrase	True
+A0A0N9NHM5	XPB_like_helicase	Triad-_noZa	---	0	581	Actinomycetota	Gordonia phthalatica	Helicase	CP011853.1	ALG85296.1	INSDC	15	1	RM	True	True	True	6	5147	1	integrase	True
+A0A0Q8ECJ4	CapK_kinase	Triad-_noZa	---	0	302	Pseudomonadota	Pseudoxanthomonas sp. Root630	ATP-binding protein	NZ_LMGY01000021.1	WP_056881688.1	RefSeq	18	0		False	False	False			1	integrase	True
+A0A0R1UZE3	Other_carrier	Triad-_mutated	---	22.4	641	Bacillota	Liquorilactobacillus satsumensis	Uncharacterized protein	NZ_JAGPZX010000001.1	WP_056960671.1	RefSeq	20	0		False	False	False			0		False
+A0A0S2SJJ8	CapK_kinase	Triad-_noZa	---	0	312	Pseudomonadota	Aeromonas schubertii	ATP-binding protein	NZ_CP013067.1	WP_060587423.1	RefSeq	20	1	TA	True	False	True	8	2848	1	integrase	True
+A0A0S2W172	Small_UvrD_helicase	Triad-_noZa	---	0	469	Bacillota	Intestinimonas butyriciproducens	DNA 3'-5' helicase	NZ_CP011307.1	WP_058117112.1	RefSeq	20	3	DISARM;Other_Defense;RM	True	True	True	1	0	4	integrase;integrase_transposase;recombinase_resolvase;transposase	True
+A0A0V7ZN21	Other_carrier	Triad+	NYW	57.1	340	Cyanobacteriota	Mastigocoleus testarum	Chaperone DnaJ C-terminal domain-containing protein	LMTZ01000103.1	KST65806.1	INSDC	10	2	TA	True	False	True	2	976	0		False
+A0A0W0IGJ1	CapK_kinase	Triad+	NYW	46.6	359	Pseudomonadota	Pseudomonas viridiflava	Uncharacterized protein	LKEJ01000003.1	KTB72278.1	INSDC	13	0		False	False	False			2	plasmid_partition;recombinase_resolvase	True
+A0A0W0RQR4	Helicase_nuclease	Triad-_noZa	---	0	1540	Pseudomonadota	Legionella bozemanae	ATP-dependent RecD-like DNA helicase	NZ_LNXU01000019.1	WP_058459649.1	RefSeq	20	0		False	False	False			2	conjugation_T4SS;transposase	True
+A0A0W8I595	XPB_like_helicase	Triad-_noZa	---	0	623	Actinomycetota	Serinicoccus chungangensis	DNA helicase	LQBL01000028.1	KUG53410.1	INSDC	19	0		False	False	False			0		False
+A0A101NF90	Other_carrier	Triad-_noZa	---	16.9	284	Actinomycetota	Streptomyces cellostaticus	DNA-binding protein	NZ_KQ948039.1	WP_067006459.1	RefSeq	15	0		False	False	False			0		False
+A0A133SIB7	Small_nuclease_like_240_270	Triad-_noZa	---	0	619	Bacillota	Megasphaera sp. MJR8396C	Schlafen group 3-like DNA/RNA helicase domain-containing protein	NZ_WKYR01000006.1	WP_062412013.1	RefSeq	20	3	CRISPR_Cas	True	True	True	6	10200	1	integrase	True
+A0A150HJR0	CapK_kinase	Triad-_mutated	NAW	38.2	366	Pseudomonadota	Acinetobacter venetianus	ATP-binding protein	JRUE01000242.1	KXZ63612.1	INSDC	13	3	RM	True	True	True	1	250	1	phage_structural_lysis	True
+A0A158C498	Small_UvrD_helicase	Triad-_noZa	---	0	466	Pseudomonadota	Caballeronia glebae	DNA 3'-5' helicase	FCOJ02000042.1	SAK77175.1	INSDC	11	0		False	False	False			1	integrase;integrase_transposase	True
+A0A158KZ95	ZorC	Triad-_noZa	---	0	594	Pseudomonadota	Caballeronia arvi	Zorya protein ZorC EH domain-containing protein	FCOM02000073.1	SAL86468.1	INSDC	13	3	RM	True	True	True	1	7	0		False
+A0A177Y892	XPB_like_helicase	Triad-_noZa	---	0	571	Actinomycetota	Rhodococcoides kyotonense	Superfamily II DNA or RNA helicase	LVHI01000037.1	OAK51724.1	INSDC	20	0		False	False	False			0		False
+A0A177Y8A8	XPB_like_helicase	Triad-_noZa	---	0	564	Actinomycetota	Rhodococcoides kyotonense	Helicase C-terminal domain-containing protein	LVHI01000037.1	OAK51735.1	INSDC	17	1	RM	True	True	True	8	12157	0		False
+A0A1A9ND89	CapK_kinase	Triad-_mutated	SHW	41.8	365	Pseudomonadota	Paraburkholderia ginsengiterrae	Uncharacterized protein	NZ_LXJZ01000101.1	WP_064266940.1	RefSeq	20	3	RM	True	True	True	8	9458	3	integrase_transposase;plasmid_partition;transposase	True
+A0A1B1YPY1	Helicase_nuclease	Triad-_noZa	---	0	1497	Pseudomonadota	Immundisolibacter cernigliae	DNA helicase	NZ_CP014671.1	WP_068802337.1	RefSeq	20	0		False	False	False			1	transposase	True
+A0A1B2I4P8	Helicase_nuclease	Triad+	NYW	74.0	1102	Synergistota	Cloacibacillus porcorum	Uncharacterized protein	NZ_CP016757.1	WP_066744558.1	RefSeq	20	0		False	False	False			0		False
+A0A1B7LV43	XPB_like_helicase	Triad-_noZa	---	0	834	Actinomycetota	Enteractinococcus helveticum	RNA polymerase subunit sigma-70	LXEY01000113.1	OAV51885.1	INSDC	15	0		False	False	False			0		False
+A0A1C4ZMZ9	CapK_kinase	Triad-_noZa	---	0	281	Actinomycetota	Micromonospora chaiyaphumensis	Uncharacterized protein	NZ_FMCS01000017.1	WP_091270037.1	RefSeq	20	3	Other_Defense;RM	True	True	True	2	1072	0		False
+A0A1C5R0V7	Small_nuclease_like_240_270	Triad+	NYW	81.1	258	Bacillota	uncultured Eubacterium sp.	Uncharacterized protein	NZ_AP044841.1	WP_262581363.1	RefSeq	19	0		False	False	False			0		False
+A0A1C6AQW2	Small_nuclease_like_240_270	Triad-_noZa	---	0	292	Bacillota	uncultured Flavonifractor sp.	Uncharacterized conserved protein (DUF2075)	CZAT01000006.1	CUP70094.1	INSDC	10	2	HNH_nuclease;Other_Defense;SIR2_Thoeris	True	True	True	1	24	0		False
+A0A1C6U9U0	XPB_like_helicase	Triad+	NYW	33.3	527	Actinomycetota	Micromonospora chersina	Superfamily II DNA or RNA helicase	FMIB01000002.1	SCL50734.1	INSDC	11	0		False	False	False			0		False
+A0A1C7EA10	Small_UvrD_helicase	Triad-_noZa	---	0	474	Bacillota	Planococcus plakortidis	DNA 3'-5' helicase	NZ_CP016539.2	WP_068870689.1	RefSeq	20	3	Abi;RM	True	True	True	1	71	3	recombinase_resolvase;transposase	True
+A0A1C7FDT0	Small_nuclease_like_240_270	Triad-_noZa	---	0	589	Pseudomonadota	Vibrio scophthalmi	Schlafen group 3-like DNA/RNA helicase domain-containing protein	NZ_CP016415.1	WP_065546118.1	RefSeq	20	3	RM	True	True	True	7	7795	2	integrase;transposase	True
+A0A1D7QLD2	Small_UvrD_helicase	Triad-_noZa	---	0	497	Bacteroidota	Pedobacter steynii	DNA 3'-5' helicase	NZ_CP017141.1	WP_069381150.1	RefSeq	20	1	Other_Defense	True	True	True	1	2	0		False
+A0A1D8IKR9	Other_carrier	Triad-_noZa	---	0	418	Pseudomonadota	Acidihalobacter yilgarnensis	DUF4325 domain-containing protein	NZ_CP017415.1	WP_070077456.1	RefSeq	20	2	TA	True	False	True	1	262	0		False
+A0A1E5IYA5	Helicase_nuclease	Triad+	NYW	47.4	1903	Pseudomonadota	Shewanella colwelliana	AAA family ATPase	MCBT01000006.1	OEG75486.1	INSDC	14	0		False	False	False			2	integrase;integrase_transposase;transposase	True
+A0A1G4RC18	Small_nuclease_like_240_270	Triad-_noZa	---	0	652	Pseudomonadota	Asticcacaulis taihuensis	Uncharacterized conserved protein	NZ_CBCRYE010000004.1	WP_090646593.1	RefSeq	20	4	TA	True	False	True	1	45	0		False
+A0A1G6M223	Small_nuclease_like_240_270	Triad+	NYW	72.7	275	Actinomycetota	Parafannyhessea umbonata	Uncharacterized protein	NZ_JAXEZE010000061.1	WP_090847112.1	RefSeq	20	0		False	False	False			0		False
+A0A1G6VS59	ZorC	Triad-_noZa	---	0	480	Pseudomonadota	Belnapia rosea	EH_Signature domain-containing protein	FMZX01000009.1	SDD56389.1	INSDC	13	1	RM	True	True	True	2	3034	3	integrase;transposase	True
+A0A1G6XP84	XPB_like_helicase	Triad+	NYW	43.3	641	Actinomycetota	Sanguibacter gelidistatuariae	Superfamily II DNA or RNA helicase	NZ_FMYH01000011.1	WP_093186704.1	RefSeq	17	0		False	False	False			0		False
+A0A1G7ZNS5	Small_nuclease_like_240_270	Triad-_noZa	---	0	608	Bacteroidota	Winogradskyella thalassocola	Uncharacterized conserved protein	FNCZ01000001.1	SDH10363.1	INSDC	20	1	RM	True	True	True	1	3	1	integrase	True
+A0A1G8MM28	CapK_kinase	Triad-_mutated	NNW	57.5	369	Pseudomonadota	Pseudomonas abietaniphila	Uncharacterized protein	NZ_BBQR01000022.1	WP_062384644.1	RefSeq	20	0		False	False	False			1	integrase	True
+A0A1G8UX42	ZorC	Triad-_noZa	---	0	471	Pseudomonadota	Ferrimonas sediminum	EH_Signature domain-containing protein	NZ_FNEM01000010.1	WP_090365544.1	RefSeq	19	5	Other_Defense;RM	True	True	True	1	7	1	integrase	True
+A0A1G9KEA9	Small_UvrD_helicase	Triad-_noZa	---	0	683	Pseudomonadota	Aliiruegeria lutimaris	DNA 3'-5' helicase	NZ_FNEK01000088.1	WP_093163671.1	RefSeq	10	2	RM	True	True	True	1	569	1	integrase;integrase_transposase	True
+A0A1G9T1G7	XPB_like_helicase	Triad-_noZa	---	0	413	Actinomycetota	Geodermatophilus siccatus	Superfamily II DNA or RNA helicase	FNHE01000005.1	SDM41574.1	INSDC	18	1	TA	True	False	True	8	7687	2	transposase	True
+A0A1H0PMD9	Small_nuclease_like_240_270	Triad-_noZa	---	0	626	Bacillota	Litchfieldia salsa	8-oxo-dGTP diphosphatase	NZ_FNJU01000001.1	WP_090849426.1	RefSeq	19	5	HNH_nuclease;Other_Defense;RM	True	True	True	1	136	0		False
+A0A1H0Q0N9	XPB_like_helicase	Triad-_noZa	---	0	854	Actinomycetota	Klenkia soli	RNA polymerase sigma factor	FNIR01000010.1	SDP11017.1	INSDC	15	2	RM	True	True	True	4	3964	3	integrase_transposase;plasmid_partition;transposase	True
+A0A1H1E5N7	CapK_kinase	Triad-_mutated	TYW	60.8	369	Pseudomonadota	Pseudomonas grimontii	Uncharacterized protein	NZ_CP117433.1	WP_090401500.1	RefSeq	20	1	Other_Defense;SIR2_Thoeris	True	True	True	4	2196	1	integrase	True
+A0A1H3WFT9	ZorC	Triad-_noZa	---	0	494	Pseudomonadota	Microbulbifer marinus	EH_Signature domain-containing protein	NZ_FNQO01000001.1	WP_091385377.1	RefSeq	16	3	Other_Defense;RM	True	True	True	2	740	0		False
+A0A1H4DFD5	Small_nuclease_like_240_270	Triad-_noZa	---	0	662	Pseudomonadota	Alkalimonas amylolytica	Uncharacterized conserved protein	NZ_FNRM01000005.1	WP_342744209.1	RefSeq	20	3	TA	True	False	True	3	1070	0		False
+A0A1H5N490	Small_nuclease_like_240_270	Triad-_noZa	---	0	571	Bacteroidota	Salinimicrobium catena	Uncharacterized conserved protein	NZ_FNUG01000003.1	WP_093113250.1	RefSeq	20	6	Other_Defense;RM	True	True	True	3	1262	1	integrase	True
+A0A1H7I5V7	Other_carrier	Triad-_noZa	---	0	168	Pseudomonadota	Colwellia chukchiensis	Uncharacterized protein	FOBI01000001.1	SEK56840.1	INSDC	20	0		False	False	False			1	recombinase_resolvase	True
+A0A1H8FDT0	Small_nuclease_like_240_270	Triad-_noZa	---	0	679	Actinomycetota	Cryobacterium luteum	DUF2075 domain-containing protein	SOFF01000012.1	TFB93344.1	INSDC	20	5	Other_Defense;TA	True	True	True	7	5547	0		False
+A0A1H9CUB9	Small_UvrD_helicase	Triad-_noZa	---	0	505	Bacteroidota	Flavobacterium urocaniciphilum	DNA 3'-5' helicase	FOEI01000005.1	SEQ04687.1	INSDC	19	4	Other_Defense;RM;TA	True	True	True	2	1636	0		False
+A0A1I0EJB9	Small_nuclease_like_240_270	Triad-_noZa	---	0	606	Bacillota	Natronincola peptidivorans	Uncharacterized conserved protein	FOHU01000011.1	SET45520.1	INSDC	20	3	Other_Defense;RM;Thoeris	True	True	True	1	14	0		False
+A0A1I0GVA3	ZorC	Triad-_mutated	---	90.2	639	Pseudomonadota	Marinobacter segnicrescens	EH_Signature domain-containing protein	FOHZ01000021.1	SET75066.1	INSDC	13	0		False	False	False			0		False
+A0A1I0Y641	Other_carrier	Triad+	NYW	50.1	304	Actinomycetota	Cellulomonas marina	Uncharacterized protein	FOKA01000006.1	SFB08674.1	INSDC	18	1	RM	True	True	True	1	87	0		False
+A0A1I0YNH3	Helicase_nuclease	Triad-_noZa	---	0	1754	Pseudomonadota	Poseidonocella pacifica	Part of AAA domain-containing protein	NZ_FOJU01000006.1	WP_092066796.1	RefSeq	17	0		False	False	False			1	transposase	True
+A0A1I2TYL1	ZorC	Triad-_mutated	KHW	21.7	882	Pseudomonadota	Neptunomonas qingdaonensis	EH_Signature domain-containing protein	NZ_LJYU01000001.1	WP_177201199.1	RefSeq	19	5	Other_Defense	True	True	True	2	763	0		False
+A0A1I2VJS6	Other_carrier	Triad-_mutated	K--	27.7	163	Bacillota	Desulfotruncus arcticus	DNA-binding transcriptional regulator, Lrp family	FOOX01000011.1	SFG87736.1	INSDC	20	0		False	False	False			0		False
+A0A1I4GGT7	Other_carrier	Triad-_mutated	NLW	22.3	670	Pseudomonadota	Azotobacter beijerinckii	Uncharacterized protein	NZ_FOSX01000088.1	WP_244541174.1	RefSeq	11	0		False	False	False			2	transposase	True
+A0A1I5ED92	Helicase_nuclease	Triad-_noZa	---	0	1433	Pseudomonadota	Nitrosospira briensis	AAA domain-containing protein	NZ_FOVJ01000007.1	WP_177186985.1	RefSeq	20	3	RM	True	True	True	6	3440	2	conjugation_T4SS;integrase	True
+A0A1I5W462	Other_carrier	Triad+	NYW	56.1	184	Pseudomonadota	Pseudomonas borbori	Uncharacterized protein	NZ_FOWX01000035.1	WP_212632980.1	RefSeq	11	4	RM;Retron	True	True	True	3	2328	1	transposase	True
+A0A1I7E4T9	Other_carrier	Triad-_noZa	---	0	285	Bacteroidota	Algoriphagus locisalis	Uncharacterized protein	NZ_FPBF01000010.1	WP_091698067.1	RefSeq	20	0		False	False	False			0		False
+A0A1L8CVI9	Other_carrier	Triad-_mutated	---	28.8	160	Bacillota	Carboxydothermus pertinax	AsnC family transcriptional regulator	BDJK01000020.1	GAV22869.1	INSDC	20	0		False	False	False			0		False
+A0A1L9B7L3	XPB_like_helicase	Triad-_noZa	---	0	739	Myxococcota	Cystobacter ferrugineus	DEAD/DEAH box helicase	NZ_MPIN01000006.1	WP_071900738.1	RefSeq	20	2	RM	True	True	True	4	3901	1	transposase	True
+A0A1M2UXB5	ZorC	Triad-_mutated	---	87.2	641	Pseudomonadota	Marinobacter nauticus	Zorya protein ZorC EH domain-containing protein	NZ_MPKY01000001.1	WP_072676922.1	RefSeq	20	3	HNH_nuclease;Other_Defense;RM	True	True	True	2	766	1	recombinase_resolvase	True
+A0A1M5B0E2	Other_carrier	Triad-_noZa	---	0	419	Pseudomonadota	Thermomonas hydrothermalis	DUF4325 domain-containing protein	NZ_FQUK01000070.1	WP_072756686.1	RefSeq	5	0		False	False	False			1	transposase	True
+A0A1M5S2T7	Other_carrier	Triad-_mutated	---	23.9	169	Thermotogota	Thermosipho atlanticus	Transcriptional regulator	FQXN01000002.1	SHH32917.1	INSDC	20	0		False	False	False			0		False
+A0A1M5XQJ8	ZorC	Triad-_noZa	---	0	479	Thermodesulfobacteriota	Desulfofustis glycolicus	EH_Signature domain-containing protein	NZ_FQXS01000022.1	WP_073377620.1	RefSeq	10	1	Other_Defense	True	True	True	2	750	2	phage_structural_lysis;plasmid_partition	True
+A0A1M6ARI5	CapK_kinase	Triad-_noZa	---	0	307	Bacillota	Desulfofundulus thermosubterraneus	STAS domain-containing protein	FQZM01000003.1	SHI39082.1	INSDC	17	3	BREX;TA	True	True	True	1	351	0		False
+A0A1M6GZL7	Other_carrier	Triad-_noZa	---	0	195	Bacillota	Clostridium amylolyticum	Transcriptional regulator, TetR family	NZ_FQZO01000003.1	WP_073006634.1	RefSeq	20	0		False	False	False			0		False
+A0A1M6PX02	Helicase_nuclease	Triad-_noZa	---	0	1546	Bacteroidota	Hymenobacter psychrotolerans	Part of AAA domain-containing protein	FRAS01000001.1	SHK12406.1	INSDC	20	0		False	False	False			3	transposase	True
+A0A1N6FDQ2	Helicase_nuclease	Triad-_noZa	---	0	1553	Thermodesulfobacteriota	Halodesulfovibrio marinisediminis	AAA domain-containing protein	FSRG01000004.1	SIN93375.1	INSDC	20	3	RM	True	True	True	1	53	4	conjugation_T4SS;phage_structural_lysis	True
+A0A1N6FEI0	Helicase_nuclease	Triad-_noZa	---	0	1518	Pseudomonadota	Nitrosomonas cryotolerans	AAA domain-containing protein	NZ_FSRO01000001.1	WP_028461284.1	RefSeq	20	0		False	False	False			4	conjugation_T4SS;transposase	True
+A0A1N7C4B1	Small_UvrD_helicase	Triad-_noZa	---	0	479	Bacillota	Domibacillus enclensis	DNA 3'-5' helicase	NZ_FTLX01000011.1	WP_045850795.1	RefSeq	20	4	DISARM;RM	True	True	True	2	2085	2	recombinase_resolvase	True
+A0A1N7HBA9	XPB_like_helicase	Triad-_noZa	---	0	575	Actinomycetota	Williamsia sterculiae	RNA polymerase primary sigma factor	FTNT01000014.1	SIS21968.1	INSDC	17	2	BREX	True	True	True	3	4398	1	plasmid_partition	True
+A0A1N7JWL5	Small_nuclease_like_240_270	Triad-_noZa	---	0	641	Pseudomonadota	Thalassolituus maritimus	Uncharacterized conserved protein	FTOH01000002.1	SIS53745.1	INSDC	20	0		False	False	False			0		False
+A0A1N7PCC8	Small_UvrD_helicase	Triad+	NYW	54.2	568	Pseudomonadota	Thalassolituus maritimus	DNA 3'-5' helicase	FTOH01000009.1	SIT08069.1	INSDC	16	3	RM	True	True	True	4	7528	0		False
+A0A1N7RN77	ZorC	Triad-_noZa	---	0	574	Pseudomonadota	Paraburkholderia ribeironis	Zorya protein ZorC EH domain-containing protein	NZ_CYGX02000009.1	WP_094778296.1	RefSeq	20	6	Other_Defense;RM;TA	True	True	True	1	0	1	integrase	True
+A0A1Q6QHR8	Other_carrier	Triad+	NYW	27.6	493	Bacillota	Firmicutes bacterium CAG_194_44_15	AAA family ATPase	MNST01000043.1	OLA29681.1	INSDC	7	0		False	False	False			0		False
+A0A1Q8YHK0	Other_carrier	Triad-_mutated	E--	23.0	346	Pseudomonadota	Rhodoferax antarcticus	Putative cell filamentation protein Fic	NZ_CP019240.1	WP_075585749.1	RefSeq	20	1	RM	True	True	True	2	1196	4	conjugation_T4SS	True
+A0A1Q8ZUI5	ZorC	Triad-_noZa	---	0	446	Pseudomonadota	Rhizobium oryziradicis	Zorya protein ZorC EH domain-containing protein	NZ_MKIM01000024.1	WP_083638726.1	RefSeq	16	5	Other_Defense;RM	True	True	True	3	3364	1	integrase	True
+A0A1R4IB55	CapK_kinase	Triad+	NYW	49.6	361	Pseudomonadota	Pseudoalteromonas sp. JB197	ATP-binding protein	NZ_NRGZ01000001.1	WP_086993191.1	RefSeq	20	6	Other_Defense;RM;TA;Thoeris	True	True	True	1	57	0		False
+A0A1S1N3P1	CapK_kinase	Triad-_noZa	---	0	309	Pseudomonadota	Pseudoalteromonas byunsanensis	Uncharacterized protein	NZ_CBCSHD010000004.1	WP_070993236.1	RefSeq	20	1	RM	True	True	True	4	3488	3	integrase_transposase;transposase	True
+A0A1T5JT33	Small_nuclease_like_240_270	Triad-_noZa	---	0	658	Bacillota	Maledivibacter halophilus	Uncharacterized conserved protein	FUZT01000003.1	SKC54515.1	INSDC	20	0		False	False	False			0		False
+A0A1T5M9W7	Helicase_nuclease	Triad-_mutated	NHW	52.5	1111	Bacteroidota	Ohtaekwangia koreensis	Superfamily I DNA and/or RNA helicase	FUZU01000004.1	SKC85027.1	INSDC	18	3	RM	True	True	True	1	0	0		False
+A0A1U9NL86	Small_nuclease_like_240_270	Triad-_noZa	---	0	661	Planctomycetota	Anaerohalosphaera lusitana	Schlafen group 3-like DNA/RNA helicase domain-containing protein	NZ_CP019791.1	WP_146661535.1	RefSeq	17	0		False	False	False			1	transposase	True
+A0A1V2ACK0	CapK_kinase	Triad-_noZa	---	0	285	Bacillota	Domibacillus epiphyticus	Uncharacterized protein	MSFI01000001.1	OMP68709.1	INSDC	20	0		False	False	False			1	conjugation_T4SS	True
+A0A1V2USF3	Helicase_nuclease	Triad+	NYW	74.3	952	Pseudomonadota	Acinetobacter genomosp. 33YU	DNA helicase	NZ_LFZS01000014.1	WP_171262344.1	RefSeq	10	4	BREX;TA	True	True	True	1	63	1	transposase	True
+A0A1V2V1A9	CapK_kinase	Triad-_mutated	NDW	54.6	357	Pseudomonadota	Acinetobacter genomosp. 33YU	Uncharacterized protein	LFZS01000003.1	ONN55639.1	INSDC	20	3	RM	True	True	True	1	156	1	integrase	True
+A0A1V3IQ87	ZorC	Triad-_noZa	---	0	502	Pseudomonadota	Rodentibacter trehalosifermentans	Zorya protein ZorC EH domain-containing protein	NZ_MLHK01000053.1	WP_077419592.1	RefSeq	17	1	Other_Defense	True	True	True	2	766	1	recombinase_resolvase	True
+A0A1V5XXP8	Helicase_nuclease	Triad-_mutated	NAW	54.1	1093	Bacillota	Firmicutes bacterium ADurb.Bin182	RecBCD enzyme subunit RecD	MWCU01000117.1	OQB20467.1	INSDC	11	0		False	False	False			0		False
+A0A1V6HV79	Helicase_nuclease	Triad+	NYW	55.9	1142	Acidobacteriota	Acidobacteria bacterium ADurb.Bin051	RecBCD enzyme subunit RecD	MWEP01000016.1	OQC42070.1	INSDC	12	2	RM;TA	True	True	True	1	82	0		False
+A0A1W1HI04	Helicase_nuclease	Triad-_noZa	---	0	1554	Thermodesulfobacteriota	Desulfamplus magnetovallimortis	Putative DNA helicase	NZ_LT828540.1	WP_080797882.1	RefSeq	20	3	TA	True	False	True	1	99	1	integrase	True
+A0A1W1YYG9	Small_nuclease_like_240_270	Triad-_mutated	NFW	59.2	256	Bacillota	Clostridiales bacterium	Winged helix-turn-helix domain-containing protein	NZ_CP069421.1	WP_084094720.1	RefSeq	20	0		False	False	False			0		False
+A0A1W2GGN1	Other_carrier	Triad-_mutated	---	23.0	150	Bacteroidota	Reichenbachiella faecimaris	DNA-binding transcriptional regulator, Lrp family	NZ_OZ247585.1	WP_084373236.1	RefSeq	20	0		False	False	False			0		False
+A0A1W6ZQW7	Helicase_nuclease	Triad-_noZa	---	0	1624	Pseudomonadota	Pseudorhodoplanes sinuspersici	DNA helicase	NZ_CP021112.1	WP_086088083.1	RefSeq	20	2	Other_Defense;Thoeris	True	True	True	2	1108	1	phage_structural_lysis	True
+A0A1W9ZBP4	Other_carrier	Triad-_noZa	---	0	322	Actinomycetota	Mycobacterium arosiense	HTH asnC-type domain-containing protein	MVHG01000053.1	ORA11427.1	INSDC	20	0		False	False	False			0		False
+A0A1X0G0E5	Small_UvrD_helicase	Triad-_noZa	---	0	733	Actinomycetota	Mycobacterium mantenii	DNA 3'-5' helicase	NZ_AP022590.1	WP_083094005.1	RefSeq	10	0		False	False	False			2	transposase	True
+A0A1X3G6D6	CapK_kinase	Triad-_noZa	---	0	320	Pseudomonadota	Bradyrhizobium canariense	Patatin-like phospholipase	NZ_NAFD01000139.1	WP_085357387.1	RefSeq	20	1	TA	True	False	True	1	575	0		False
+A0A1X7AS50	Other_carrier	Triad+	NYW	42.1	183	Pseudomonadota	Parendozoicomonas haliclonae	Uncharacterized protein	NZ_CBCSCN010000015.1	WP_133060656.1	RefSeq	15	0		False	False	False			0		False
+A0A1Y0Z8V5	CapK_kinase	Triad-_noZa	---	0	310	Pseudomonadota	Methylobacterium aquaticum	Uncharacterized protein	AP014704.1	BAR47198.1	INSDC	20	0		False	False	False			0		False
+A0A1Y1NZQ4	CapK_kinase	Triad-_mutated	NFW	50.7	367	Pseudomonadota	Acinetobacter baumannii	ATP-binding protein	NZ_CP021345.1	WP_045544301.1	RefSeq	20	0		False	False	False			1	transposase	True
+A0A1Z4JCF6	Small_nuclease_like_240_270	Triad-_noZa	---	0	627	Cyanobacteriota	Leptolyngbya boryana	Schlafen group 3-like DNA/RNA helicase domain-containing protein	AP018203.1	BAY54363.1	INSDC	20	0		False	False	False			0		False
+A0A1Z9XFX9	CapK_kinase	Triad-_mutated	NSW	55.1	369	Pseudomonadota	Alteromonas sp. TMED35	ATP-binding protein	NZ_JAKRFB010000017.1	WP_239240386.1	RefSeq	16	4	CBASS;RM	True	True	True	2	2523	1	recombinase_resolvase	True
+A0A218QP04	Cyano_250_unchar	Triad+	NYW	88.4	226	Cyanobacteriota	Tolypothrix sp. NIES-4075	Uncharacterized protein	NZ_BDUC01000005.1	WP_089129315.1	RefSeq	19	2	TA	True	False	True	8	11177	1	plasmid_partition	True
+A0A220U923	Small_UvrD_helicase	Triad-_noZa	---	0	483	Bacillota	Virgibacillus phasianinus	DNA 3'-5' helicase	NZ_CP022315.1	WP_089063474.1	RefSeq	20	7	DISARM;RM;TIR_Thoeris	True	True	True	1	286	5	transposase	True
+A0A221KI00	Helicase_nuclease	Triad-_noZa	---	0	1514	Pseudomonadota	Vitreoscilla filiformis	DNA helicase	NZ_CP022423.1	WP_089417458.1	RefSeq	20	0		False	False	False			0		False
+A0A221SZR9	XPB_like_helicase	Triad-_noZa	---	0	456	Deinococcota	Deinococcus ficus	Helicase	CP021081.1	ASN82100.1	INSDC	20	0		False	False	False			0		False
+A0A223S0H4	Small_UvrD_helicase	Triad-_noZa	---	0	460	Actinomycetota	Nocardiopsis gilva	DNA 3'-5' helicase	NZ_CP022753.1	WP_017619605.1	RefSeq	20	5	Other_Defense;TA	True	True	True	1	0	0		False
+A0A239QHZ0	Small_nuclease_like_240_270	Triad-_mutated	NFW	60.7	256	Bacillota	Clostridiales bacterium	Uncharacterized protein	NZ_CP068393.1	WP_093956390.1	RefSeq	20	0		False	False	False			0		False
+A0A246S167	Small_UvrD_helicase	Triad+	NYW	63.8	574	Pseudomonadota	Halomonas campaniensis	DNA 3'-5' helicase	NZ_JPUA01000025.1	WP_088699745.1	RefSeq	20	2	RM;TA	True	True	True	2	318	3	conjugation_T4SS	True
+A0A261VKY6	ZorC	Triad-_noZa	---	0	575	Pseudomonadota	Bordetella genomosp. 12	Zorya protein ZorC EH domain-containing protein	NZ_NEVU01000002.1	WP_094811744.1	RefSeq	20	2	Other_Defense;RM	True	True	True	1	0	2	integrase_transposase;transposase	True
+A0A285V840	XPB_like_helicase	Triad-_noZa	---	0	456	Actinomycetota	Blastococcus aggregatus	Superfamily II DNA or RNA helicase	OBQI01000004.1	SOC50282.1	INSDC	12	0		False	False	False			0		False
+A0A2A2QMW9	Helicase_nuclease	Triad+	NYW	43.8	1644	Verrucomicrobiota	Opitutia bacterium Tous-C5TDCM	DNA2/NAM7 helicase-like C-terminal domain-containing protein	NEUR01000017.1	PAW72306.1	INSDC	16	0		False	False	False			0		False
+A0A2A3MHL8	CapK_kinase	Triad+	NYW	64.1	360	Pseudomonadota	Pseudomonas abyssi	ATP-binding protein	NZ_NTMR01000012.1	WP_096004979.1	RefSeq	20	0		False	False	False			2	integrase_transposase;transposase	True
+A0A2A9ETF1	ZorC	Triad-_noZa	---	0	505	Actinomycetota	Isoptericola jiangsuensis	EH signature protein	NZ_PDJJ01000001.1	WP_170023529.1	RefSeq	20	6	Abi;HNH_nuclease;Other_Defense;RM;TA	True	True	True	2	814	0		False
+A0A2B8BIS4	Helicase_nuclease	Triad-_noZa	---	0	1673	Pseudomonadota	Azospirillum palustre	Very short patch repair endonuclease	NZ_PDKW01000039.1	WP_098735652.1	RefSeq	20	0		False	False	False			1	integrase_transposase;transposase	True
+A0A2D0KL72	Other_carrier	Triad-_noZa	---	16.9	345	Pseudomonadota	Xenorhabdus stockiae	Transposase	NZ_CAWNRH010000110.1	WP_099125707.1	RefSeq	13	0		False	False	False			7	conjugation_T4SS;transposase	True
+A0A2D5GFI3	CapK_kinase	Triad-_noZa	---	0	313	Pseudomonadota	Oceanospirillum sp.	ATP-binding protein	NZ_CDSCCB010000011.1	WP_273001465.1	RefSeq	19	3	CBASS;TA	True	True	True	4	2369	0		False
+A0A2D6N140	Helicase_nuclease	Triad+	NYW	64.8	1130	Myxococcota	Deltaproteobacteria bacterium	DUF559 domain-containing protein	NZCL01000199.1	MAG34385.1	INSDC	11	0		False	False	False			2	plasmid_partition;transposase	True
+A0A2E6LT77	CapK_kinase	Triad-_mutated	NHW	51.8	359	Pseudomonadota	Gammaproteobacteria bacterium	ATP-binding protein	PBJF01000021.1	MBK81729.1	INSDC	20	6	RM;TA	True	True	True	2	733	1	transposase	True
+A0A2G1VT62	Small_nuclease_like_240_270	Triad-_noZa	---	0	657	Bacteroidota	Leeuwenhoekiella nanhaiensis	Schlafen group 3-like DNA/RNA helicase domain-containing protein	NZ_KZ319289.1	WP_099645775.1	RefSeq	20	0		False	False	False			1	phage_structural_lysis	True
+A0A2G6NCC2	Small_nuclease_like_240_270	Triad-_noZa	---	0	671	Myxococcota	Deltaproteobacteria bacterium	Schlafen group 3-like DNA/RNA helicase domain-containing protein	PDTM01000007.1	PIE69852.1	INSDC	3	1	RM	True	True	True	2	3182	0		False
+A0A2H0Q5F7	CapK_kinase	Triad-_mutated	SHW	35.9	365	Bdellovibrionota	Bdellovibrionales bacterium CG11_big_fil_rev_8_21_14_0_20_38_13	ATP-binding protein	PCTV01000108.1	PIP89013.1	INSDC	20	3	RM	True	True	True	1	34	1	recombinase_resolvase	True
+A0A2H1KA94	XPB_like_helicase	Triad-_noZa	---	0	866	Actinomycetota	Brevibacterium aurantiacum	RNA polymerase primary sigma factor	FXZB01000028.1	SMX96484.1	INSDC	13	1	TA	True	False	True	3	3370	0		False
+A0A2H9VM97	Other_carrier	Triad+	NYW	23.8	577	Bacteroidota	Mucilaginibacter auburnensis	Asparagine synthase (Glutamine-hydrolysing)	PGFJ01000002.1	PJJ79448.1	INSDC	20	0		False	False	False			0		False
+A0A2K4MTP5	Helicase_nuclease	Triad-_noZa	---	0	1519	Pseudomonadota	Chromobacterium sinusclupearum	Very short patch repair endonuclease	PPTF01000006.1	POB00454.1	INSDC	20	0		False	False	False			1	integrase	True
+A0A2L1GQX2	ZorC	Triad-_noZa	---	0	498	Thermodesulfobacteriota	Desulfobulbus oralis	Zorya protein ZorC EH domain-containing protein	NZ_CP021255.1	WP_104937298.1	RefSeq	20	2	Other_Defense;RM	True	True	True	1	7	0		False
+A0A2N3HWH5	Small_UvrD_helicase	Triad-_noZa	---	0	517	Bacteroidota	Labilibaculum manganireducens	DNA 3'-5' helicase	NZ_MVDE01000035.1	WP_101311144.1	RefSeq	10	1	Other_Defense	True	True	True	1	8	1	transposase	True
+A0A2N6PIV6	XPB_like_helicase	Triad-_noZa	---	0	893	Actinomycetota	Brevibacterium luteolum	RNA polymerase subunit sigma	PNFZ01000002.1	PMB98622.1	INSDC	20	0		False	False	False			0		False
+A0A2N7VEI0	CapK_kinase	Triad+	NYW	62.0	364	Pseudomonadota	Trinickia dabaoshanensis	ATP-binding protein	PNYA01000030.1	PMS15562.1	INSDC	20	3	RM	True	True	True	5	4320	3	integrase;transposase	True
+A0A2N8ZKY4	ZorC	Triad-_noZa	---	0	486	Pseudomonadota	Vibrio tapetis	Zorya protein ZorC EH domain-containing protein	NZ_LT960612.1	WP_231897926.1	RefSeq	20	3	Other_Defense;RM;Retron	True	True	True	1	0	0		False
+A0A2P2BQF3	Small_UvrD_helicase	Triad-_noZa	---	0	545	Bacillota	Romboutsia hominis	DNA 3'-5' helicase	NZ_LN650648.1	WP_166505207.1	RefSeq	20	5	RM;TA	True	True	True	2	3919	0		False
+A0A2R7Z0P4	Other_carrier	Triad-_noZa	---	0	320	Actinomycetota	Nocardioides currus	Uncharacterized protein	NZ_PYXZ01000001.1	WP_108342378.1	RefSeq	15	0		False	False	False			2	integrase;recombinase_resolvase	True
+A0A2R8CAM6	ZorC	Triad-_noZa	---	0	437	Pseudomonadota	Falsiruegeria mediterranea	Zorya protein ZorC EH domain-containing protein	ONZG01000007.1	SPJ29418.1	INSDC	20	0		False	False	False			0		False
+A0A2S6QBJ7	Helicase_nuclease	Triad+	NYW	66.8	1117	Pseudomonadota	Alphaproteobacteria bacterium MarineAlpha11_Bin1	ATP-dependent RecD-like DNA helicase	PTJZ01000003.1	PPR11363.1	INSDC	20	0		False	False	False			0		False
+A0A2S7CYC4	CapK_kinase	Triad-_noZa	---	0	305	Pseudomonadota	Xanthomonas pisi	Uncharacterized protein	JPLE01000025.1	KLD71230.1	INSDC	18	1	RM	True	True	True	3	4993	0		False
+A0A2S7MWV3	Small_UvrD_helicase	Triad-_noZa	---	0	470	Bacillota	Pradoshia eiseniae	DNA 3'-5' helicase	PKOZ01000011.1	PQD94302.1	INSDC	17	1	RM	True	True	True	1	646	0		False
+A0A2S7VRE6	Other_carrier	Triad-_mutated	N--	24.1	153	Pseudomonadota	Vibrio chagasii	ArsR family transcriptional regulator	NZ_MSCI01000001.1	WP_105024217.1	RefSeq	20	0		False	False	False			0		False
+A0A2S8SWA4	CapK_kinase	Triad-_noZa	---	0	307	Abditibacteriota	Abditibacterium utsteinense	Histidine kinase/HSP90-like ATPase domain-containing protein	NZ_NIGF01000002.1	WP_123580271.1	RefSeq	20	0		False	False	False			0		False
+A0A2T4ZDX9	ZorC	Triad-_noZa	---	0	437	Pseudomonadota	Phreatobacter oligotrophus	EH signature protein	NZ_PZZL01000003.1	WP_108175622.1	RefSeq	19	3	RM	True	True	True	3	5286	0		False
+A0A2U2B6W2	Small_nuclease_like_240_270	Triad-_noZa	---	0	604	Bacteroidota	Marinilabilia rubra	Schlafen group 3-like DNA/RNA helicase domain-containing protein	QEWP01000011.1	PWD98782.1	INSDC	16	1	RM	True	True	True	4	1678	0		False
+A0A2Y9BEQ0	Small_nuclease_like_240_270	Triad+	NYW	75.5	252	Bacillota	Faecalicatena orotica	Uncharacterized protein	QGDL01000006.1	PWJ29488.1	INSDC	20	0		False	False	False			0		False
+A0A2Z2NMW9	Helicase_nuclease	Triad-_noZa	---	0	1792	Pseudomonadota	Granulosicoccus antarcticus	ATP-dependent RecD-like DNA helicase	NZ_CP018632.1	WP_088918084.1	RefSeq	20	7	RM;TA	True	True	True	3	1582	2	transposase	True
+A0A317K1B6	CapK_kinase	Triad-_noZa	---	0	282	Actinomycetota	Micromonospora sp. S4605	ATP-binding protein	NZ_QGSW01000460.1	WP_109906336.1	RefSeq	12	1	CBASS	True	True	True	1	121	2	conjugation_T4SS	True
+A0A317QPC6	XPB_like_helicase	Triad-_noZa	---	0	412	Actinomycetota	Geodermatophilus normandii	Superfamily II DNA or RNA helicase	NZ_QGTX01000001.1	WP_110005881.1	RefSeq	18	5	Other_Defense	True	True	True	4	4252	0		False
+A0A317ZXD8	CapK_kinase	Triad+	NYW	69.1	360	Pseudomonadota	Vibrio sp. 11986-1-5	ATP-binding protein	NZ_CAWNVW010000054.1	WP_110168038.1	RefSeq	20	1	CBASS	True	True	True	7	4199	0		False
+A0A318ILB0	Helicase_nuclease	Triad-_noZa	---	0	1498	Pseudomonadota	Undibacterium pigrum	Uncharacterized protein DUF559	NZ_QJKB01000023.1	WP_110258347.1	RefSeq	11	0		False	False	False			1	transposase	True
+A0A327Y9T1	Other_carrier	Triad-_noZa	---	0	425	Bacillota	Paranoxybacillus vitaminiphilus	EH signature protein	NZ_QLMH01000023.1	WP_111646445.1	RefSeq	12	1	Other_Defense;Zorya	True	True	True	2	664	1	transposase	True
+A0A344L998	Other_carrier	Triad-_noZa	---	0	279	Actinomycetota	Amycolatopsis albispora	STAS domain-containing protein	NZ_CP015163.1	WP_113693876.1	RefSeq	20	1	CBASS	True	True	True	2	619	0		False
+A0A346XV15	XPB_like_helicase	Triad-_noZa	---	0	508	Actinomycetota	Euzebya pacifica	DNA helicase	CP031165.1	AXV06062.1	INSDC	20	0		False	False	False			0		False
+A0A348G321	ZorC	Triad-_noZa	---	0	484	Pseudomonadota	Blastochloris tepida	Zorya protein ZorC EH domain-containing protein	NZ_AP018907.1	WP_126401116.1	RefSeq	18	1	Other_Defense	True	True	True	3	1689	1	phage_structural_lysis	True
+A0A350MS74	Helicase_nuclease	Triad+	NYW	69.6	1117	Bacteroidota	Bacteroidales bacterium	DUF559 domain-containing protein	DNCB01000420.1	HAW59641.1	INSDC	1	0		False	False	False			0		False
+A0A351AAF9	Helicase_nuclease	Triad+	NYW	68.5	1108	Armatimonadota	Armatimonadota bacterium	DUF559 domain-containing protein	DNFK01000021.1	HAY13028.1	INSDC	11	1	RM	True	True	True	3	1702	0		False
+A0A355I988	Helicase_nuclease	Triad-_mutated	NAW	51.5	1129	Bacillota	Bacillota bacterium	DUF559 domain-containing protein	DNCW01000156.1	HAW72002.1	INSDC	13	0		False	False	False			0		False
+A0A365PPN6	CapK_kinase	Triad+	NYW	62.0	360	Pseudomonadota	Stutzerimonas zhaodongensis	ATP-binding protein	NZ_CP076683.1	WP_128121748.1	RefSeq	20	0		False	False	False			4	recombinase_resolvase;transposase	True
+A0A368XSM5	Small_UvrD_helicase	Triad+	NYW	46.8	566	Pseudomonadota	Marinobacter nauticus	DNA 3'-5' helicase	NZ_QPJI01000006.1	WP_114434423.1	RefSeq	19	4	BREX;Other_Defense;TA	True	True	True	1	8	4	conjugation_T4SS;transposase	True
+A0A369R3M9	Helicase_nuclease	Triad+	NYW	62.3	1109	Chlorobiota	Prosthecochloris sp. ZM	DNA helicase	NZ_PDNX01000007.1	WP_114617125.1	RefSeq	20	0		False	False	False			1	transposase	True
+A0A369VZ87	Other_carrier	Triad-_noZa	---	13.9	378	Pseudomonadota	Pelagibacterium lacus	Uncharacterized protein	QQNH01000039.1	RDE07714.1	INSDC	12	1	RM	True	True	True	2	500	0		False
+A0A370AXH5	CapK_kinase	Triad-_noZa	---	0	309	Spirochaetota	Oceanispirochaeta sp. M1	ATP-binding protein	NZ_JABKBW020000018.1	WP_114629306.1	RefSeq	17	3	CBASS;Other_Defense;RM	True	True	True	1	16	1	integrase_transposase;transposase	True
+A0A370UEI2	ZorC	Triad+	NYW	56.6	645	Pseudomonadota	Marinomonas piezotolerans	Zorya protein ZorC EH domain-containing protein	NZ_QKRA01000001.1	WP_115466778.1	RefSeq	20	5	Other_Defense;RM	True	True	True	2	760	1	integrase	True
+A0A371BEF6	Helicase_nuclease	Triad-_noZa	---	0	1805	Pseudomonadota	Sphingorhabdus pulchriflava	DUF559 domain-containing protein	NZ_QRGP01000001.1	WP_115547448.1	RefSeq	11	3	RM;TA	True	True	True	1	0	1	integrase	True
+A0A371YNI8	Small_nuclease_like_240_270	Triad-_noZa	---	0	228	Pseudomonadota	Acinetobacter sichuanensis	NERD domain-containing protein	NZ_PYIX02000023.1	WP_107008886.1	RefSeq	16	3	HNH_nuclease;Other_Defense;RM;TA	True	True	True	2	488	1	integrase	True
+A0A377G831	Helicase_nuclease	Triad-_noZa	---	0	1534	Pseudomonadota	Fluoribacter dumoffii	Putative DNA helicase	NZ_CM001373.1	WP_019349808.1	RefSeq	20	2	TA	True	False	True	1	397	2	integrase;transposase	True
+A0A395JR03	ZorC	Triad-_noZa	---	0	504	Pseudomonadota	Arenicella xantha	EH signature protein	NZ_QNRT01000001.1	WP_113952595.1	RefSeq	20	5	Other_Defense;RM;TA	True	True	True	2	797	0		False
+A0A396S477	ZorC	Triad+	NYW	77.7	670	Pseudomonadota	Pseudomonas jilinensis	Zorya protein ZorC EH domain-containing protein	NZ_QJSA01000006.1	WP_119701219.1	RefSeq	16	7	DISARM;Other_Defense;RM	True	True	True	2	760	1	integrase_transposase;transposase	True
+A0A3A3FV12	CapK_kinase	Triad-_mutated	NHW	62.0	362	Pseudomonadota	Noviherbaspirillum saxi	ATP-binding protein	NZ_QYUO01000001.1	WP_119769368.1	RefSeq	20	1	TA	True	False	True	6	3066	2	integrase;integrase_transposase;transposase	True
+A0A3A5AQI9	CapK_kinase	Triad-_noZa	---	0	284	Thermodesulfobacteriota	Desulfobacteraceae bacterium	ATP-binding protein	QZIQ01000112.1	RJR45237.1	INSDC	18	2	CBASS;Other_Defense;TA	True	True	True	2	639	1	recombinase_resolvase	True
+A0A3A8ARJ7	Helicase_nuclease	Triad-_noZa	---	0	1766	Pseudomonadota	Roseovarius spongiae	DUF559 domain-containing protein	NZ_RAPE01000004.1	WP_121168293.1	RefSeq	19	2	RM	True	True	True	2	1391	1	integrase	True
+A0A3B7R3U0	Helicase_nuclease	Triad-_noZa	---	0	1529	Bacteroidota	Hymenobacter oligotrophus	DUF559 domain-containing protein	NZ_CP032317.1	WP_119445614.1	RefSeq	20	0		False	False	False			0		False
+A0A3B9IBT3	Small_nuclease_like_240_270	Triad+	NYW	73.4	252	Bacillota	Lachnospiraceae bacterium	Helix-turn-helix domain containing protein	DMAZ01000203.1	HAE45342.1	INSDC	8	0		False	False	False			0		False
+A0A3D4X0I4	CapK_kinase	Triad-_noZa	---	0	282	Actinomycetota	Micromonosporaceae bacterium	ATP-binding protein	DPJL01000397.1	HCT80677.1	INSDC	20	2	RM	True	True	True	4	1798	0		False
+A0A3E0PUC6	Helicase_nuclease	Triad+	NYW	74.5	1134	Planctomycetota	Planctomycetota bacterium	DUF559 domain-containing protein	QQVJ01000078.1	REK20854.1	INSDC	9	0		False	False	False			0		False
+A0A3E5GQV8	Small_nuclease_like_240_270	Triad+	NYW	87.5	250	Bacillota	Dorea formicigenerans	Winged helix-turn-helix transcriptional regulator	NZ_OZ544214.1	WP_117614015.1	RefSeq	20	0		False	False	False			2	integrase;transposase	True
+A0A3G7TGG0	CapK_kinase	Triad+	NYW	55.8	361	Pseudomonadota	Pseudomonas chlororaphis	ATP-binding protein	NZ_CP027753.1	WP_124318518.1	RefSeq	16	0		False	False	False			2	integrase_transposase;transposase	True
+A0A3L8AUV8	CapK_kinase	Triad+	NYW	49.0	367	Pseudomonadota	Ketobacter sp. GenoA1	ATP-binding protein	NZ_RCHM01000044.1	WP_290593556.1	RefSeq	20	6	Abi;Other_Defense;RM;Thoeris	True	True	True	1	0	0		False
+A0A3M8SA52	CapK_kinase	Triad+	NYW	48.4	367	Pseudomonadota	Pseudomonas putida	ATP-binding protein	JFBC01000885.1	KXK68096.1	INSDC	6	0		False	False	False			1	integrase;integrase_transposase	True
+A0A3N5ABJ9	ZorC	Triad-_noZa	---	0	505	Actinomycetota	Georgenia muralis	EH signature protein	NZ_RKRA01000001.1	WP_123919669.1	RefSeq	17	3	Other_Defense;RM	True	True	True	2	735	0		False
+A0A3N9UCX9	Small_UvrD_helicase	Triad-_noZa	---	0	471	Bacillota	Lysinibacillus composti	DNA 3'-5' helicase	NZ_JAFBDY010000010.1	WP_124765257.1	RefSeq	18	5	RM	True	True	True	3	4523	0		False
+A0A3R8M0S3	XPB_like_helicase	Triad-_noZa	---	0	525	Bacillota	Schaedlerella arabinosiphila	DEAD/DEAH box helicase	RHJS01000002.1	RRK33408.1	INSDC	20	3	BREX;TA	True	True	True	1	51	0		False
+A0A3S0Y571	Cyano_250_unchar	Triad+	NYW	84.9	225	Cyanobacteriota	Chlorogloeopsis fritschii	Uncharacterized protein	NZ_CP170743.1	WP_016875397.1	RefSeq	20	0		False	False	False			2	plasmid_partition	True
+A0A3S3QLM5	CapK_kinase	Triad-_noZa	---	0	318	Pseudomonadota	Photobacterium chitinilyticum	Uncharacterized protein	RJLM01000023.1	RWX52890.1	INSDC	20	5	Abi;RM	True	True	True	2	920	2	plasmid_partition;recombinase_resolvase	True
+A0A411MCK9	CapK_kinase	Triad-_mutated	NHW	47.6	362	Pseudomonadota	Pseudomonas tructae	Uncharacterized protein	NZ_CP035952.1	WP_130262124.1	RefSeq	18	0		False	False	False			0		False
+A0A413QPI6	Small_nuclease_like_240_270	Triad-_noZa	---	0	608	Bacillota	Megasphaera sp. AM44-1BH	DUF2075 domain-containing protein	NZ_QSFA01000040.1	WP_118023654.1	RefSeq	5	2	RM	True	True	True	2	1094	0		False
+A0A418WYR5	Helicase_nuclease	Triad-_noZa	---	0	1491	Pseudomonadota	Noviherbaspirillum cavernae	DUF559 domain-containing protein	NZ_QYUN01000002.1	WP_119736981.1	RefSeq	20	0		False	False	False			2	integrase_transposase;transposase	True
+A0A421BXJ5	ZorC	Triad-_noZa	---	0	438	Pseudomonadota	Sinirhodobacter hankyongi	Zorya protein ZorC EH domain-containing protein	RCHI01000001.1	RLL73040.1	INSDC	20	3	RM	True	True	True	3	3485	0		False
+A0A428MUV8	Small_UvrD_helicase	Triad-_noZa	---	0	481	Bacillota	Salibacterium salarium	DNA 3'-5' helicase	NZ_RBVX01000047.1	WP_125561613.1	RefSeq	18	3	DISARM;RM	True	True	True	2	1965	1	integrase	True
+A0A430ACN4	Small_UvrD_helicase	Triad-_noZa	---	0	687	Bacillota	Vagococcus fessus	DNA 3'-5' helicase	NZ_CBCRYB010000007.1	WP_126830767.1	RefSeq	20	0		False	False	False			0		False
+A0A432XBC4	Small_UvrD_helicase	Triad+	NYW	56.0	568	Pseudomonadota	Pseudidiomarina donghaiensis	DNA 3'-5' helicase	NZ_PIPU01000010.1	WP_092842150.1	RefSeq	12	1	Other_Defense	True	True	True	4	1709	1	transposase	True
+A0A437MWZ4	Other_carrier	Triad-_noZa	---	0	189	Pseudomonadota	Novosphingobium umbonatum	Uncharacterized protein	NZ_SACO01000027.1	WP_127712064.1	RefSeq	11	1	TA	True	False	True	2	737	1	transposase	True
+A0A447CUH8	CapK_kinase	Triad-_noZa	---	0	304	Pseudomonadota	Rhodoplanes serenus	Uncharacterized protein	NZ_CAXWGY010000012.1	WP_129609361.1	RefSeq	17	4	BREX;Other_Defense	True	True	True	2	730	1	plasmid_partition	True
+A0A494WSC6	CapK_kinase	Triad-_noZa	---	0	312	Bacillota	Desulfofundulus salinus	STAS domain-containing protein	RBWE01000001.1	RKO65751.1	INSDC	20	2	TA	True	False	True	3	2501	3	integrase;recombinase_resolvase;transposase	True
+A0A496X0H7	CapK_kinase	Triad-_mutated	NAW	49.8	366	Pseudomonadota	Gammaproteobacteria bacterium	ATP-binding protein	QNFP01000027.1	RLA46692.1	INSDC	12	2	RM	True	True	True	1	43	1	integrase	True
+A0A4P6EV40	Small_UvrD_helicase	Triad-_noZa	---	0	470	Bacillota	Paenibacillus protaetiae	DNA 3'-5' helicase	NZ_CP035492.1	WP_129439897.1	RefSeq	20	1	Other_Defense	True	True	True	1	1	0		False
+A0A4P6P433	Helicase_nuclease	Triad+	NYW	60.0	1881	Pseudomonadota	Litorilituus sediminis	DUF4011 domain-containing protein	NZ_CP034759.1	WP_130599352.1	RefSeq	18	5	RM;Retron	True	True	True	2	385	0		False
+A0A4P8QRE2	CapK_kinase	Triad-_mutated	NSW	52.2	372	Pseudomonadota	Brenneria rubrifaciens	ATP-binding protein	NZ_CP034035.1	WP_137713165.1	RefSeq	17	3	RM	True	True	True	3	1941	3	integrase;integrase_transposase;transposase	True
+A0A4Q0S3A9	XPB_like_helicase	Triad-_noZa	---	0	723	Pseudomonadota	Bradyrhizobium nanningense	DEAD/DEAH box helicase	NZ_LBJC01000079.1	WP_128919047.1	RefSeq	20	1	RM	True	True	True	5	3394	3	phage_structural_lysis;plasmid_partition;recombinase_resolvase	True
+A0A4Q0YXP5	Small_nuclease_like_240_270	Triad-_noZa	---	0	651	Pseudomonadota	Veronia nyctiphanis	Schlafen group 3-like DNA/RNA helicase domain-containing protein	PEIB01000006.1	RXJ73841.1	INSDC	19	0		False	False	False			0		False
+A0A4Q1UCN5	Other_carrier	Triad-_mutated	NY-	23.1	171	Bacillota	Lacticaseibacillus chiayiensis	MarR family transcriptional regulator	NZ_CP074378.1	WP_129300929.1	RefSeq	20	1	TA	True	False	True	10	9426	0		False
+A0A4Q2S8R3	Other_carrier	Triad+	NYW	24.2	493	Actinomycetota	Nocardioides ganghwensis	ATPase AAA-type core domain-containing protein	SDWU01000019.1	RYB99424.1	INSDC	17	0		False	False	False			0		False
+A0A4Q5VP01	CapK_kinase	Triad-_mutated	NHW	41.4	369	Pseudomonadota	Moraxellaceae bacterium	ATP-binding protein	SECL01000005.1	RYY80279.1	INSDC	20	0		False	False	False			0		False
+A0A4Q7J852	Small_UvrD_helicase	Triad-_noZa	---	0	478	Actinomycetota	Amycolatopsis suaedae	DNA 3'-5' helicase	NZ_SFCC01000006.1	WP_130475642.1	RefSeq	20	1	Other_Defense	True	True	True	1	0	0		False
+A0A4R0DDH4	CapK_kinase	Triad-_mutated	SHW	29.5	386	Pseudomonadota	Acinetobacter sp. ANC 4635	ATP-binding protein	NZ_JBTKVE010000027.1	WP_131382212.1	RefSeq	6	1	TA	True	False	True	2	896	1	recombinase_resolvase	True
+A0A4R1FN41	ZorC	Triad-_noZa	---	0	490	Pseudomonadota	Volucribacter psittacicida	EH signature protein	NZ_SMFT01000006.1	WP_132692081.1	RefSeq	20	1	Other_Defense	True	True	True	2	771	0		False
+A0A4R4FBT3	Small_nuclease_like_240_270	Triad+	NYW	76.9	250	Bacillota	Extibacter muris	Helix-turn-helix domain containing protein	NZ_AP039369.1	WP_132281580.1	RefSeq	19	0		False	False	False			0		False
+A0A4R5Q9U3	CapK_kinase	Triad-_noZa	---	0	288	Pseudomonadota	Dankookia rubra	Uncharacterized protein	SMSJ01000081.1	TDH59101.1	INSDC	13	0		False	False	False			2	integrase;transposase	True
+A0A4R7T788	Other_carrier	Triad-_mutated	---	22.6	324	Actinomycetota	Kribbella voronezhensis	Putative DNA-binding transcriptional regulator YafY	SOCE01000001.1	TDU87782.1	INSDC	20	0		False	False	False			0		False
+A0A4R8H141	Small_nuclease_like_240_270	Triad-_noZa	---	0	636	Bacillota	Orenia marismortui	8-oxo-dGTP diphosphatase	NZ_SOEG01000003.1	WP_166667867.1	RefSeq	15	0		False	False	False			0		False
+A0A4S5BE08	Helicase_nuclease	Triad-_noZa	---	0	1542	Pseudomonadota	Lampropedia aestuarii	DUF559 domain-containing protein	NZ_SSWX01000043.1	WP_136407988.1	RefSeq	1	0		False	False	False			0		False
+A0A4U1ZM90	CapK_kinase	Triad+	NYW	52.3	361	Pseudomonadota	Vibrio kanaloae	ATP-binding protein	NZ_SYUV01000007.1	WP_069490134.1	RefSeq	20	1	Thoeris	True	True	True	2	697	1	integrase	True
+A0A4V2NWN8	CapK_kinase	Triad-_noZa	---	0	321	Actinomycetota	Rubrobacter taiwanensis	ATP-binding protein	NZ_SKBU01000013.1	WP_132690261.1	RefSeq	20	0		False	False	False			0		False
+A0A4V6N230	CapK_kinase	Triad-_mutated	NDW	52.7	364	Pseudomonadota	Acinetobacter sp. ANC 4635	ATP-binding protein	NZ_JBTKVE010000007.1	WP_131381782.1	RefSeq	20	3	RM	True	True	True	1	138	1	integrase	True
+A0A4Y8LXX9	Small_UvrD_helicase	Triad-_noZa	---	0	566	Bacillota	Cohnella luojiensis	DNA 3'-5' helicase	NZ_SOMN01000018.1	WP_135152715.1	RefSeq	15	2	RM	True	True	True	3	1785	0		False
+A0A4Y9VSR9	CapK_kinase	Triad-_mutated	SRW	46.3	361	Pseudomonadota	Methylotenera oryzisoli	ATP-binding protein	NZ_PQVH01000006.1	WP_135276885.1	RefSeq	20	0		False	False	False			0		False
+A0A4Z0PWR2	Other_carrier	Triad-_noZa	---	0	270	Bacteroidota	Hymenobacter aquaticus	Uncharacterized protein	SRLC01000002.1	TGE22137.1	INSDC	20	0		False	False	False			0		False
+A0A501WE99	ZorC	Triad-_noZa	---	0	441	Pseudomonadota	Amaricoccus solimangrovi	Zorya protein ZorC EH domain-containing protein	VFRP01000034.1	TPE47162.1	INSDC	12	0		False	False	False			1	integrase	True
+A0A510V7S1	XPB_like_helicase	Triad-_noZa	---	0	765	Actinomycetota	Cellulomonas xylanilytica	Helicase ATP-binding domain-containing protein	BJUB01000012.1	GEK22919.1	INSDC	20	0		False	False	False			0		False
+A0A511JLN0	XPB_like_helicase	Triad-_noZa	---	0	683	Actinomycetota	Cellulomonas terrae	Helicase ATP-binding domain-containing protein	BJWH01000012.1	GEL98907.1	INSDC	20	0		False	False	False			0		False
+A0A511JQ47	XPB_like_helicase	Triad-_noZa	---	16.7	524	Actinomycetota	Cellulomonas terrae	DEAD/DEAH box helicase	BJWH01000026.1	GEM00065.1	INSDC	17	1	RM	True	True	True	5	10758	0		False
+A0A511MVH7	XPB_like_helicase	Triad-_noZa	---	0	481	Deinococcota	Deinococcus cellulosilyticus	DNA 3'-5' helicase	NZ_JBHSNH010000001.1	WP_146881733.1	RefSeq	20	0		False	False	False			0		False
+A0A517Z591	XPB_like_helicase	Triad-_noZa	---	0	743	Planctomycetota	Maioricimonas rarisocia	Type III restriction enzyme, res subunit	NZ_CP036275.1	WP_145368607.1	RefSeq	20	3	RM	True	True	True	4	3255	0		False
+A0A518HRD7	Other_carrier	Triad-_mutated	DYW	29.9	1105	Planctomycetota	Stieleria neptunia	Dynamin family protein	NZ_CP037423.1	WP_145387541.1	RefSeq	19	4	BREX;RM	True	True	True	1	24	0		False
+A0A522LTV0	CapK_kinase	Triad-_noZa	---	0	291	Pseudomonadota	Gammaproteobacteria bacterium	ATP-binding protein	SCRL01000088.1	TAM43566.1	INSDC	20	3	RM	True	True	True	7	4066	1	conjugation_T4SS	True
+A0A553JZL9	XPB_like_helicase	Triad-_noZa	---	0	905	Actinomycetota	Tessaracoccus rhinocerotis	Sigma-70 family RNA polymerase sigma factor	NZ_VKKG01000004.1	WP_143938648.1	RefSeq	17	3	RM;TA	True	True	True	2	1725	1	integrase_transposase;transposase	True
+A0A5A9W5E8	ZorC	Triad-_noZa	---	0	620	Pseudomonadota	Nitrincola tapanii	Zorya protein ZorC EH domain-containing protein	SMRS01000003.1	KAA0875318.1	INSDC	20	1	SIR2_Thoeris	True	True	True	5	3723	1	phage_structural_lysis	True
+A0A5C0SDF0	CapK_kinase	Triad-_noZa	---	0	314	Bacillota	Crassaminicella thermophila	ATP-binding protein	NZ_CP042243.1	WP_148809717.1	RefSeq	20	0		False	False	False			2	conjugation_T4SS;phage_structural_lysis	True
+A0A5C0SDQ4	Other_carrier	Triad-_noZa	---	0	231	Bacillota	Crassaminicella thermophila	ATP-binding protein	NZ_CP042243.1	WP_148809845.1	RefSeq	20	1	TA	True	False	True	2	1045	2	phage_structural_lysis	True
+A0A5C5X8A6	Helicase_nuclease	Triad-_noZa	---	0	1637	Planctomycetota	Allorhodopirellula solitaria	RecBCD enzyme subunit RecD	SJPK01000011.1	TWT59160.1	INSDC	7	0		False	False	False			0		False
+A0A5C6C330	Helicase_nuclease	Triad+	NYW	64.0	1472	Planctomycetota	Planctomycetes bacterium Poly21	RecBCD enzyme subunit RecD	SJPU01000001.1	TWU18592.1	INSDC	20	0		False	False	False			3	integrase;integrase_transposase;transposase	True
+A0A5C7SU61	CapK_kinase	Triad-_mutated	SVW	49.3	366	Pseudomonadota	Pseudomonas sp.	ATPase	NZ_CP012901.1	WP_079384976.1	RefSeq	20	1	Other_Defense;Wadjet	True	True	True	9	7135	3	integrase;transposase	True
+A0A5C8WZ06	CapK_kinase	Triad-_noZa	---	0	303	Pseudomonadota	Methylobacterium sp. WL8	ATP-binding protein	NZ_VRVF01000010.1	WP_147828416.1	RefSeq	12	2	CBASS	True	True	True	2	690	0		False
+A0A5D6UZK9	Helicase_nuclease	Triad-_noZa	---	0	1550	Bacteroidota	Hymenobacter lutimineralis	DUF559 domain-containing protein	VTHL01000011.1	TYZ08846.1	INSDC	20	0		False	False	False			0		False
+A0A5E7JHR2	CapK_kinase	Triad-_mutated	SHW	40.5	375	Pseudomonadota	Pseudomonas fluorescens	ATPase	NZ_CABVIN010000002.1	WP_150647690.1	RefSeq	20	1	TA	True	False	True	1	305	1	conjugation_T4SS	True
+A0A5J6QR66	ZorC	Triad+	NYW	81.6	662	Pseudomonadota	Metapseudomonas lalkuanensis	Zorya protein ZorC EH domain-containing protein	NZ_CP043311.1	WP_151137120.1	RefSeq	18	3	Other_Defense;RM	True	True	True	2	739	0		False
+A0A5M8FG38	Helicase_nuclease	Triad-_noZa	---	0	1836	Pseudomonadota	Thiohalocapsa marina	DUF3320 domain-containing protein	NZ_VWXX01000041.1	WP_150094664.1	RefSeq	20	3	CRISPR_Cas;Other_Defense;TA	True	True	True	3	1908	0		False
+A0A5N1BCH6	Other_carrier	Triad-_noZa	---	15.2	511	Bacillota	Aerococcus urinae	Helix-turn-helix domain-containing protein	NZ_CP127383.2	WP_102695261.1	RefSeq	3	0		False	False	False			1	transposase	True
+A0A5N1IXA0	Small_UvrD_helicase	Triad-_noZa	---	0	509	Bacteroidota	Adhaeribacter soli	DNA 3'-5' helicase	VTWT01000006.1	KAA9332692.1	INSDC	20	0		False	False	False			1	recombinase_resolvase	True
+A0A5P8WC65	Cyano_250_unchar	Triad-_noZa	---	13.3	231	Cyanobacteriota	Nostoc sphaeroides	Sigma-70 family RNA polymerase sigma factor	NZ_CP045227.1	WP_152591050.1	RefSeq	19	1	HNH_nuclease;Other_Defense	True	True	True	1	117	1	integrase	True
+A0A5R8M5H6	Helicase_nuclease	Triad+	NYW	72.4	1106	Bacteroidota	Maribacter aurantiacus	DUF559 domain-containing protein	VBUK01000004.1	TLF44822.1	INSDC	20	6	RM	True	True	True	1	0	0		False
+A0A5R9A945	CapK_kinase	Triad-_mutated	SHW	43.6	369	Pseudomonadota	Pseudomonas nitroreducens	ATPase	NZ_VASG01000003.1	WP_138213692.1	RefSeq	20	0		False	False	False			1	integrase	True
+A0A5S9NAV2	ZorC	Triad-_noZa	---	0	496	Pseudomonadota	Zhongshania aliphaticivorans	Zorya protein ZorC EH domain-containing protein	NZ_CACSIK010000001.1	WP_159266975.1	RefSeq	20	7	Other_Defense;RM;TA	True	True	True	2	765	0		False
+A0A650GES1	CapK_kinase	Triad-_noZa	---	0	287	Actinomycetota	Janibacter melonis	Histidine kinase/HSP90-like ATPase domain-containing protein	NZ_CP046475.1	WP_148041630.1	RefSeq	20	0		False	False	False			1	plasmid_partition	True
+A0A6B0TVY4	ZorC	Triad-_noZa	---	0	451	Pseudomonadota	Oceanomicrobium pacificus	Zorya protein ZorC EH domain-containing protein	WUWG01000003.1	MXU65915.1	INSDC	19	1	Retron	True	True	True	2	4092	0		False
+A0A6B3R1Q3	Small_UvrD_helicase	Triad-_noZa	---	0	490	Bacteroidota	Psychroflexus aurantiacus	DNA 3'-5' helicase	JAAIKD010000004.1	NEV94192.1	INSDC	20	0		False	False	False			1	integrase	True
+A0A6C2CF84	CapK_kinase	Triad+	NYW	68.3	363	Pseudomonadota	Zoogloea oleivorans	ATP-binding protein	NZ_SDKK01000030.1	WP_148581263.1	RefSeq	20	0		False	False	False			3	integrase_transposase;transposase	True
+A0A6C2CKL7	CapK_kinase	Triad-_mutated	SHW	47.5	379	Pseudomonadota	Zoogloea oleivorans	ATP-binding protein	NZ_SDKK01000018.1	WP_148580529.1	RefSeq	15	0		False	False	False			2	transposase	True
+A0A6C2U5G3	Small_UvrD_helicase	Triad-_noZa	---	0	475	Kiritimatiellota	Pontiella desulfatans	DNA 3'-5' helicase	CAAHFG010000002.1	VGO14636.1	INSDC	20	0		False	False	False			0		False
+A0A6F8T2D6	Small_nuclease_like_240_270	Triad-_noZa	---	0	331	Pseudomonadota	Legionella antarctica	Schlafen group 3-like DNA/RNA helicase domain-containing protein	NZ_AP022839.1	WP_226905560.1	RefSeq	20	0		False	False	False			5	integrase;integrase_transposase;transposase	True
+A0A6G8Q163	CapK_kinase	Triad-_noZa	---	0	305	Actinomycetota	Rubrobacter marinus	histidine kinase	NZ_CP045121.1	WP_166397902.1	RefSeq	20	0		False	False	False			1	integrase	True
+A0A6G8Q5K3	CapK_kinase	Triad-_noZa	---	0	307	Actinomycetota	Rubrobacter tropicus	Histidine kinase/HSP90-like ATPase domain-containing protein	NZ_CP045119.1	WP_166173428.1	RefSeq	20	0		False	False	False			0		False
+A0A6I1KHH7	Other_carrier	Triad+	NYW	52.1	180	Thermodesulfobacteriota	Geobacteraceae bacterium	Uncharacterized protein	WSYB01000023.1	KAF0218573.1	INSDC	14	0		False	False	False			1	recombinase_resolvase	True
+A0A6I2GR87	Other_carrier	Triad-_noZa	---	0	163	Bacillota	Fundicoccus ignavus	Uncharacterized protein	WJQS01000008.1	MRI85975.1	INSDC	15	0		False	False	False			1	transposase	True
+A0A6I3KXB9	XPB_like_helicase	Triad-_noZa	---	0	757	Actinomycetota	Nocardia aurantiaca	DEAD/DEAH box helicase	WMBB01000006.1	MTE14131.1	INSDC	20	1	RM	True	True	True	4	8041	0		False
+A0A6I3LMM0	Other_carrier	Triad-_noZa	---	15.8	270	Bacteroidota	Myroides albus	Helix-turn-helix domain-containing protein	WMJX01000004.1	MTG97235.1	INSDC	14	0		False	False	False			0		False
+A0A6I3SP76	CapK_kinase	Triad-_noZa	---	0	306	Bacillota	Heliobacterium mobile	Uncharacterized protein	WNKU01000038.1	MTV50831.1	INSDC	12	2	RM;TIR_Thoeris;Thoeris	True	True	True	2	1102	1	integrase	True
+A0A6I4TUD5	Helicase_nuclease	Triad-_noZa	---	0	1508	Pseudomonadota	Croceibacterium xixiisoli	AAA family ATPase	JBHSCP010000001.1	MFC4256236.1	INSDC	20	0		False	False	False			0		False
+A0A6I7D7K4	CapK_kinase	Triad-_mutated	NHW	60.1	361	Pseudomonadota	Proteus columbae	ATP-binding protein	NZ_CP043925.1	WP_160230705.1	RefSeq	20	4	CBASS;RM	True	True	True	1	193	7	conjugation_T4SS;transposase	True
+A0A6L6CWG0	Other_carrier	Triad+	NYW	53.1	219	Actinomycetota	Actinomycetes bacterium	Uncharacterized protein	WLGR01000176.1	MSZ07764.1	INSDC	3	0		False	False	False			0		False
+A0A6M0Q5R9	Small_UvrD_helicase	Triad-_noZa	---	0	463	Bacillota	Bacillus mesophilus	DNA 3'-5' helicase	NZ_JAAIWM010000001.1	WP_163178273.1	RefSeq	18	3	Other_Defense;RM;Zorya	True	True	True	1	195	0		False
+A0A6M0RKK5	XPB_like_helicase	Triad-_noZa	---	0	491	Cyanobacteriota	Adonisia turfae	DNA 3'-5' helicase	NZ_QXHD01000004.1	WP_163698424.1	RefSeq	19	0		False	False	False			0		False
+A0A6M8VSH3	Helicase_nuclease	Triad+	NYW	70.9	1120	Pseudomonadota	Pseudomonadota bacterium	AAA family ATPase	CP053449.1	QKK05618.1	INSDC	19	2	RM;Retron	True	True	True	1	0	1	integrase	True
+A0A6N3J9N5	CapK_kinase	Triad-_mutated	NY-	49.3	361	Pseudomonadota	Shewanella sp. W3-18-1	ATP-binding region, ATPase-like protein	NC_008750.1	WP_011791219.1	RefSeq	20	0		False	False	False			1	integrase	True
+A0A6N8IMG5	CapK_kinase	Triad+	NYW	52.9	365	Pseudomonadota	Ramlibacter pinisoli	ATP-binding protein	NZ_JACEIE010000001.1	WP_157396163.1	RefSeq	20	5	Other_Defense;RM;TA	True	True	True	1	440	0		False
+A0A6P1LNR2	CapK_kinase	Triad-_mutated	NDW	55.7	364	Pseudomonadota	Acinetobacter dispersus	ATP-binding protein	NZ_CP041970.1	WP_159885990.1	RefSeq	20	3	RM	True	True	True	1	123	1	integrase	True
+A0A6P1ZR07	Cyano_250_unchar	Triad+	NYW	87.4	242	Cyanobacteriota	Nodularia sp. (in: cyanobacteria)	Uncharacterized protein	REBL01000266.1	TVP56097.1	INSDC	8	0		False	False	False			3	plasmid_partition	True
+A0A6V8N4L4	Other_carrier	Triad+	NYW	46.5	2135	Thermodesulfobacteriota	Geomonas limicola	Uncharacterized protein	BLXZ01000002.1	GFO67485.1	INSDC	19	1	RM	True	True	True	4	8580	0		False
+A0A7C8BP10	XPB_like_helicase	Triad-_noZa	---	0	804	Actinomycetota	Pseudoclavibacter caeni	Sigma-70 family RNA polymerase sigma factor	NZ_JACCFX010000001.1	WP_158036878.1	RefSeq	20	0		False	False	False			1	conjugation_T4SS	True
+A0A7C8FWM6	XPB_like_helicase	Triad-_noZa	---	0	832	Actinomycetota	Pseudoclavibacter caeni	Sigma-70 family RNA polymerase sigma factor	NZ_JACCFX010000001.1	WP_158036780.1	RefSeq	14	2	Other_Defense;RM	True	True	True	1	170	0		False
+A0A7C8KPH3	Other_carrier	Triad-_mutated	---	24.3	212	Bacillota	Gracilibacillus oryzae	Helix-turn-helix transcriptional regulator	NZ_ML762432.1	WP_153404359.1	RefSeq	13	0		False	False	False			0		False
+A0A7D7L9R2	Cyano_250_unchar	Triad+	NYW	88.2	251	Cyanobacteriota	Nostoc edaphicum	Uncharacterized protein	NZ_CP054698.1	WP_181930141.1	RefSeq	20	0		False	False	False			1	plasmid_partition	True
+A0A7H0LL58	Small_UvrD_helicase	Triad-_noZa	---	0	463	Pseudomonadota	Sphingomonas alpina	DNA 3'-5' helicase	NZ_CP061038.1	WP_187762709.1	RefSeq	20	2	Other_Defense;TA	True	True	True	1	0	0		False
+A0A7K0CX48	XPB_like_helicase	Triad-_noZa	---	0	587	Actinomycetota	Nocardia macrotermitis	Helicase/UvrB N-terminal domain-containing protein	WEGK01000002.1	MQY18087.1	INSDC	17	1	RM	True	True	True	4	7387	0		False
+A0A7K0DQE9	XPB_like_helicase	Triad-_mutated	NY-	19.5	722	Actinomycetota	Nocardia aurantia	ATP-dependent RNA helicase DbpA	WEGI01000007.1	MQY27995.1	INSDC	20	0		False	False	False			0		False
+A0A7K0VTI0	Other_carrier	Triad+	NYW	51.7	220	Actinomycetota	Actinomycetes bacterium	YbjN domain-containing protein	WLKU01000002.1	MSY28177.1	INSDC	12	0		False	False	False			0		False
+A0A7K1DR30	Other_carrier	Triad+	NYW	33.1	230	Actinomycetota	Actinomycetes bacterium	Uncharacterized protein	WLDV01000050.1	MTA71283.1	INSDC	7	0		False	False	False			0		False
+A0A7S7PPZ5	CapK_kinase	Triad-_noZa	---	0	300	Pseudomonadota	Bradyrhizobium sp. CCBAU 51765	ATP-binding protein	NZ_CP030038.1	WP_194391265.1	RefSeq	19	3	CBASS;TA	True	True	True	1	501	1	plasmid_partition	True
+A0A7V2RT80	Other_carrier	Triad+	NYW	53.5	678	Pseudomonadota	Rhodospirillales bacterium	RNA polymerase sigma-70 domain-containing protein	DRNX01000144.1	HFA59374.1	INSDC	9	1	HEPN;Other_Defense	True	True	True	2	674	0		False
+A0A7V6MTQ4	Helicase_nuclease	Triad+	NYW	61.4	1087	Bacillota	Thermoanaerobacterales bacterium	AAA family ATPase	DUNY01000002.1	HHV17248.1	INSDC	2	0		False	False	False			0		False
+A0A7V9W233	Small_UvrD_helicase	Triad+	NYW	49.5	566	Pseudomonadota	Billgrantia kenyensis	DNA 3'-5' helicase	NZ_JABFUB010000009.1	WP_181515097.1	RefSeq	20	4	RM;TA	True	True	True	1	48	0		False
+A0A7W4FGZ6	Other_carrier	Triad+	NYW	51.1	179	Pseudomonadota	Psychromonas sp. SR45-3	ArsR family transcriptional regulator	NZ_JACJDP010000020.1	WP_182690594.1	RefSeq	20	0		False	False	False			2	integrase;transposase	True
+A0A7W8E048	Helicase_nuclease	Triad-_noZa	---	0	1674	Pseudomonadota	Rhodopseudomonas rhenobacensis	Very-short-patch-repair endonuclease	NZ_JACHIH010000022.1	WP_184259337.1	RefSeq	20	0		False	False	False			1	integrase	True
+A0A7W8IGC3	Helicase_nuclease	Triad+	NYW	63.3	1027	Acidobacteriota	Edaphobacter lichenicola	AAA domain-containing protein	NZ_CP132929.1	WP_183763574.1	RefSeq	20	1	RM	True	True	True	8	9628	2	conjugation_T4SS	True
+A0A7W8QH41	Small_UvrD_helicase	Triad-_noZa	---	0	471	Actinomycetota	Nocardiopsis composta	DNA 3'-5' helicase	NZ_JBDLLH010000003.1	WP_184387992.1	RefSeq	20	1	Other_Defense	True	True	True	1	0	0		False
+A0A7W9BUP1	Helicase_nuclease	Triad-_noZa	---	0	954	Pseudomonadota	Sphingomonas prati	DNA2/NAM7 helicase helicase domain-containing protein	BMJP01000004.1	GGE92708.1	INSDC	20	0		False	False	False			0		False
+A0A7W9WYZ1	Helicase_nuclease	Triad-_noZa	---	0	1515	Pseudomonadota	Massilia aurea	Very-short-patch-repair endonuclease	NZ_JACHBX010000001.1	WP_370660800.1	RefSeq	20	0		False	False	False			0		False
+A0A7X0CEU3	CapK_kinase	Triad-_mutated	SHW	42.9	365	Pseudomonadota	Massilia aurea	Uncharacterized protein	NZ_JACHBX010000002.1	WP_183554901.1	RefSeq	20	0		False	False	False			0		False
+A0A7X1E9B9	Helicase_nuclease	Triad-_noZa	---	0	1890	Verrucomicrobiota	Pelagicoccus albus	AAA family ATPase	NZ_CAWPOO010000006.1	WP_185659501.1	RefSeq	20	3	RM;Retron	True	True	True	2	1471	3	conjugation_T4SS;integrase;recombinase_resolvase	True
+A0A7X2IET6	CapK_kinase	Triad-_mutated	NHW	42.6	368	Pseudomonadota	Herbaspirillum sp. CAH-3	ATP-binding protein	NZ_VSWE01000012.1	WP_154134317.1	RefSeq	20	1	TA	True	False	True	8	4596	0		False
+A0A7X4YWK1	Small_UvrD_helicase	Triad-_noZa	---	0	479	Bacillota	Paenibacillus sacheonensis	DNA 3'-5' helicase	NZ_JAFBDP010000014.1	WP_161704324.1	RefSeq	19	4	DISARM;RM;TA	True	True	True	2	2059	0		False
+A0A7X5C4Z6	Small_UvrD_helicase	Triad-_noZa	---	0	686	Bacillota	Paenibacillus sacheonensis	DNA 3'-5' helicase	NZ_JAFBDP010000014.1	WP_161704314.1	RefSeq	19	4	DISARM;RM	True	True	True	2	788	0		False
+A0A7X5R508	Small_UvrD_helicase	Triad-_noZa	---	0	478	Actinomycetota	Mycolicibacterium fluoranthenivorans	DNA 3'-5' helicase	JAANOW010000001.1	NIH93191.1	INSDC	20	1	HEPN;Other_Defense	True	True	True	6	5894	1	plasmid_partition	True
+A0A7X5UAI8	Helicase_nuclease	Triad-_noZa	---	0	1516	Pseudomonadota	Luteibacter anthropi	DUF559 domain-containing protein	NZ_JAARLZ010000005.1	WP_166948290.1	RefSeq	20	0		False	False	False			1	conjugation_T4SS	True
+A0A7X6DK77	Helicase_nuclease	Triad-_noZa	---	0	1533	Pseudomonadota	Ramlibacter lithotrophicus	AAA family ATPase	NZ_VTOX01000011.1	WP_168109740.1	RefSeq	20	4	Other_Defense;TA	True	True	True	2	1316	0		False
+A0A7Y6A020	XPB_like_helicase	Triad-_noZa	---	0	707	Actinomycetota	Cellulomonas humilata	DEAD/DEAH box helicase family protein	NZ_JABMCI010000060.1	WP_175347107.1	RefSeq	20	0		False	False	False			0		False
+A0A7Y6TYV4	CapK_kinase	Triad-_noZa	---	0	302	Pseudomonadota	Piscinibacter koreensis	Uncharacterized protein	NZ_JABWMJ010000015.1	WP_176071507.1	RefSeq	20	0		False	False	False			2	integrase;integrase_transposase;transposase	True
+A0A812GJ96	CapK_kinase	Triad-_mutated	NHW	51.1	359	Pseudomonadota	Vibrio sp. B1ASS3	Histidine kinase-like ATPases	NZ_HG992742.1	WP_208446092.1	RefSeq	20	0		False	False	False			4	transposase	True
+A0A839GMC0	Other_carrier	Triad-_noZa	---	0	299	Bacteroidota	Rufibacter quisquiliarum	Histidine kinase-, DNA gyrase B-, and HSP90-like ATPase	NZ_JACJIQ010000002.1	WP_182511826.1	RefSeq	20	0		False	False	False			1	phage_structural_lysis	True
+A0A840F8A6	Small_UvrD_helicase	Triad-_noZa	---	0	467	Pseudomonadota	Sphingomonas jinjuensis	DNA 3'-5' helicase	NZ_JACIEV010000001.1	WP_221364134.1	RefSeq	12	1	Other_Defense	True	True	True	1	0	2	integrase;transposase	True
+A0A840WL14	Small_UvrD_helicase	Triad-_noZa	---	0	460	Actinomycetota	Nocardiopsis metallicus	DNA 3'-5' helicase	NZ_BAAAKM010000072.1	WP_312893957.1	RefSeq	7	1	Other_Defense	True	True	True	1	0	0		False
+A0A841PS32	Small_UvrD_helicase	Triad-_noZa	---	0	482	Bacillota	Salirhabdus euzebyi	DNA 3'-5' helicase	NZ_CADDWK010000007.1	WP_174496243.1	RefSeq	17	5	BREX;DISARM;RM	True	True	True	2	1981	0		False
+A0A841RBJ6	Other_carrier	Triad-_mutated	---	23.3	212	Bacillota	Gracilibacillus halotolerans	CBS domain-containing protein/biotin operon repressor	NZ_BAAACU010000020.1	WP_184243302.1	RefSeq	20	0		False	False	False			0		False
+A0A844W3H9	ZorC	Triad-_noZa	---	0	443	Pseudomonadota	Pseudooceanicola pacificus	Zorya protein ZorC EH domain-containing protein	WNXQ01000002.1	MWB77264.1	INSDC	20	0		False	False	False			0		False
+A0A844YJK3	Helicase_nuclease	Triad-_noZa	---	0	825	Pseudomonadota	Qipengyuania oceanensis	AAA family ATPase	NZ_WTYN01000011.1	WP_160677656.1	RefSeq	0	0		False	False	False			0		False
+A0A845A2I3	Helicase_nuclease	Triad-_noZa	---	0	1786	Pseudomonadota	Aurantiacibacter arachoides	AAA family ATPase	NZ_WTYH01000001.1	WP_131451373.1	RefSeq	20	1	RM	True	True	True	1	46	2	conjugation_T4SS;integrase	True
+A0A845L406	Small_UvrD_helicase	Triad-_noZa	---	0	481	Bacillota	Heliomicrobium undosum	DNA 3'-5' helicase	NZ_WXEY01000035.1	WP_161259887.1	RefSeq	14	5	DISARM;Other_Defense;RM	True	True	True	2	2162	0		False
+A0A845L5R7	Small_UvrD_helicase	Triad-_noZa	---	0	560	Bacillota	Heliomicrobium undosum	DNA 3'-5' helicase	NZ_WXEY01000010.1	WP_161258743.1	RefSeq	20	0		False	False	False			0		False
+A0A846WCW5	XPB_like_helicase	Triad-_noZa	---	0	603	Actinomycetota	Nocardia coubleae	DEAD/DEAH box helicase family protein	JAAXOM010000008.1	NKX90975.1	INSDC	16	0		False	False	False			0		False
+A0A847MA58	Helicase_nuclease	Triad+	NYW	67.4	1112		candidate division WS1 bacterium	AAA family ATPase	JAAYSP010000185.1	NLJ36522.1	INSDC	7	1	RM	True	True	True	1	842	0		False
+A0A848VFZ3	CapK_kinase	Triad-_mutated	NHW	53.3	362	Pseudomonadota	Woeseia sp.	ATP-binding protein	JABDKF010000270.1	NNE61806.1	INSDC	16	4	RM;TA	True	True	True	1	28	1	conjugation_T4SS	True
+A0A850Q2D0	Helicase_nuclease	Triad-_mutated	ANW	42.5	1116	Candidatus Nomurabacteria	Candidatus Nomurabacteria bacterium	AAA family ATPase	JACABC010000001.1	NVN96641.1	INSDC	11	1	RM	True	True	True	7	13343	0		False
+A0A850TBC9	ZorC	Triad-_noZa	---	0	489	Thermodesulfobacteriota	Desulfobacter latus	Zorya protein ZorC EH domain-containing protein	NZ_JACADJ010000104.1	WP_178368187.1	RefSeq	4	2	Other_Defense;RM	True	True	True	1	2	0		False
+A0A853SQZ0	CapK_kinase	Triad+	NYW	50.5	365	Pseudomonadota	Janthinobacterium sp. HH102	ATP-binding protein	NZ_CP062062.1	WP_071650163.1	RefSeq	20	1	TA	True	False	True	4	2165	2	integrase;integrase_transposase;transposase	True
+A0A858ZP53	CapK_kinase	Triad-_noZa	---	0	311	Pseudomonadota	Alicycliphilus denitrificans	ATP-binding region ATPase domain protein	NZ_CP051298.1	WP_168727689.1	RefSeq	20	1	TA	True	False	True	1	1	5	conjugation_T4SS	True
+A0A8J3AFW5	XPB_like_helicase	Triad-_noZa	---	0	518	Actinomycetota	Egicoccus halophilus	Helicase	NZ_CP036250.1	WP_130651064.1	RefSeq	20	0		False	False	False			0		False
+A0A8J3PS79	Small_UvrD_helicase	Triad-_noZa	---	0	463	Actinomycetota	Planotetraspora kaengkrachanensis	DNA 3'-5' helicase	NZ_BAABHH010000005.1	WP_203883390.1	RefSeq	20	1	Other_Defense	True	True	True	1	0	3	conjugation_T4SS;integrase	True
+A0A8J6XLK6	Cyano_250_unchar	Triad+	NYW	80.3	215	Cyanobacteriota	Iningainema tapete	Uncharacterized protein	NZ_CAWPPI010000130.1	WP_190838449.1	RefSeq	12	0		False	False	False			2	plasmid_partition	True
+A0A8J7ARZ5	Small_nuclease_like_240_270	Triad-_noZa	---	0	635	Cyanobacteriota	Vasconcelosia minhoensis	DUF2075 domain-containing protein	JADEXG010000059.1	MBE9079531.1	INSDC	19	0		False	False	False			0		False
+A0A8J7DLS1	Cyano_250_unchar	Triad+	NYW	86.0	226	Cyanobacteriota	aff. Roholtiella sp. LEGE 12411	Uncharacterized protein	NZ_CAWPSC010000162.1	WP_194006485.1	RefSeq	6	0		False	False	False			2	plasmid_partition	True
+A0A8J7GKN3	Other_carrier	Triad-_mutated	NR-	24.3	190	Bacillota	Savagea serpentis	Crp/Fnr family transcriptional regulator	JADKPV010000001.1	MBF4500633.1	INSDC	20	0		False	False	False			0		False
+A0A8J7L445	Cyano_250_unchar	Triad+	NYW	84.2	244	Cyanobacteriota	Atlanticothrix silvestris	Uncharacterized protein	JAECZB010000096.1	MBH8555590.1	INSDC	20	0		False	False	False			2	plasmid_partition	True
+A0A8J7YW89	Small_nuclease_like_240_270	Triad-_noZa	---	0	634	Cyanobacteriota	Myxacorys almedinensis	DUF2075 domain-containing protein	NZ_WVIE01000001.1	WP_162421230.1	RefSeq	20	0		False	False	False			0		False
+A0A8J8KFD8	Small_nuclease_like_240_270	Triad-_noZa	---	0	603	Bacillota	Calidifontibacillus erzurumensis	DUF2075 domain-containing protein	NZ_JBSXOU010000014.1	WP_173731992.1	RefSeq	19	2	HNH_nuclease;Other_Defense;Wadjet	True	True	True	1	8	0		False
+A0A8J8MS79	ZorC	Triad-_noZa	---	0	445	Pseudomonadota	Falsirhodobacter algicola	Zorya protein ZorC EH domain-containing protein	NZ_CP047289.1	WP_211784807.1	RefSeq	16	0		False	False	False			5	conjugation_T4SS;transposase	True
+A0A8T6LHP2	Helicase_nuclease	Triad-_mutated	NVW	49.2	1123	Pseudomonadota	Gammaproteobacteria bacterium	AAA family ATPase	VXYV01000104.1	MYK44221.1	INSDC	16	8	CRISPR_Cas	True	True	True	1	2804	0		False
+A0A8T7J5H1	Other_carrier	Triad+	NYW	34.2	176	Pseudomonadota	Gammaproteobacteria bacterium	Uncharacterized protein	JABXHR010000060.1	NVK30206.1	INSDC	13	0		False	False	False			0		False
+A0A916XIC1	XPB_like_helicase	Triad+	NYW	41.5	731	Actinomycetota	Hoyosella rhizosphaerae	DEAD/DEAH box helicase	BMJH01000003.1	GGC73813.1	INSDC	14	1	RM	True	True	True	4	11461	0		False
+A0A917HTA3	Small_UvrD_helicase	Triad-_noZa	---	0	512	Bacteroidota	Parapedobacter pyrenivorans	DNA 3'-5' helicase	BMER01000001.1	GGG88283.1	INSDC	20	1	TA	True	False	True	8	5240	2	integrase_transposase;transposase	True
+A0A917KU07	Small_nuclease_like_240_270	Triad-_noZa	---	0	668	Pseudomonadota	Neoroseomonas lacus	Schlafen group 3-like DNA/RNA helicase domain-containing protein	BMKW01000010.1	GGJ29460.1	INSDC	20	0		False	False	False			0		False
+A0A917N3A7	Other_carrier	Triad-_mutated	SN-	22.7	906	Bacillota	Enterococcus alcedinis	DNA translocase FtsK	NZ_JAGGMC010000001.1	WP_188366335.1	RefSeq	20	0		False	False	False			0		False
+A0A918BYU9	CapK_kinase	Triad-_noZa	---	0	282	Actinomycetota	Streptomyces pilosus	Uncharacterized protein	BMTU01000011.1	GGQ97228.1	INSDC	19	0		False	False	False			0		False
+A0A918HC29	Other_carrier	Triad-_mutated	NY-	24.9	283	Actinomycetota	Streptomyces phaeofaciens	Transcriptional regulator	NZ_BAAIGX010000003.1	WP_189711442.1	RefSeq	17	0		False	False	False			0		False
+A0A918JUW2	Other_carrier	Triad-_mutated	---	22.5	153	Bacteroidota	Aquimarina muelleri	AsnC family transcriptional regulator	NZ_CP196409.1	WP_027410968.1	RefSeq	20	0		False	False	False			0		False
+A0A919XXV3	CapK_kinase	Triad-_noZa	---	0	300	Bacillota	Paenibacillus antibioticophila	STAS domain-containing protein	BORR01000015.1	GIO38850.1	INSDC	20	0		False	False	False			0		False
+A0A925KR58	CapK_kinase	Triad+	NYW	66.8	367	Bacteroidota	Chitinophagaceae bacterium	ATP-binding protein	JACMKU010000003.1	MBC7946275.1	INSDC	14	1	RM	True	True	True	1	365	0		False
+A0A927YXF4	Small_nuclease_like_240_270	Triad+	NYW	69.2	248	Bacillota	Lachnospiraceae bacterium	Winged helix-turn-helix domain-containing protein	SVEK01000027.1	MBE5938148.1	INSDC	14	0		False	False	False			0		False
+A0A930VMK7	XPB_like_helicase	Triad+	NYW	59.0	734	Actinomycetota	Nocardioides agariphilus	DEAD/DEAH box helicase	JADKPO010000002.1	MBF4766615.1	INSDC	17	1	Other_Defense	True	True	True	9	9263	1	integrase	True
+A0A931GV41	Small_nuclease_like_240_270	Triad-_noZa	---	0	681	Bacteroidota	Panacibacter microcysteis	DUF2075 domain-containing protein	NZ_JADWYR010000001.1	WP_196990037.1	RefSeq	20	1	TA	True	False	True	1	0	0		False
+A0A931IDA5	XPB_like_helicase	Triad+	NYW	41.4	718	Actinomycetota	Nocardia bovistercoris	DEAD/DEAH box helicase family protein	JADMLG010000010.1	MBH0779334.1	INSDC	15	0		False	False	False			0		False
+A0A931XQJ9	Other_carrier	Triad+	NYW	54.0	181	Myxococcota	Deltaproteobacteria bacterium	LysM domain-containing protein	JACPFJ010000032.1	MBI2355276.1	INSDC	20	1	Abi	True	True	True	3	5819	2	integrase	True
+A0A934SWS2	Helicase_nuclease	Triad-_noZa	---	0	1491	Pseudomonadota	Noviherbaspirillum pedocola	AAA family ATPase	JAEPBG010000009.1	MBK4736790.1	INSDC	20	0		False	False	False			2	integrase_transposase;plasmid_partition;transposase	True
+A0A934UY19	Other_carrier	Triad-_noZa	---	13.9	307	Actinomycetota	Leucobacter edaphi	MarR family transcriptional regulator	JAEHOI010000006.1	MBK0421953.1	INSDC	20	0		False	False	False			1	phage_structural_lysis	True
+A0A939H7B8	CapK_kinase	Triad-_noZa	---	0	309	Pseudomonadota	Alteromonas sp. 5E99-2	ATP-binding protein	NZ_JAFNJE010000013.1	WP_207613487.1	RefSeq	20	5	CBASS;RM	True	True	True	2	852	1	recombinase_resolvase	True
+A0A940C3V0	Small_nuclease_like_240_270	Triad+	NYW	72.6	252	Bacillota	Clostridia bacterium	Helix-turn-helix domain containing protein	JAFZRI010000078.1	MBO4879168.1	INSDC	16	0		False	False	False			1	phage_structural_lysis	True
+A0A941DKA5	Small_nuclease_like_240_270	Triad-_noZa	---	0	648	Pseudomonadota	Undibacterium luofuense	DUF2075 domain-containing protein	NZ_JAGSPN010000005.1	WP_212687669.1	RefSeq	19	0		False	False	False			2	integrase_transposase;transposase	True
+A0A944VXZ6	CapK_kinase	Triad+	NYW	65.0	361	Planctomycetota	Candidatus Scalindua sp.	ATP-binding protein	JABIKI010000219.1	MBT3880919.1	INSDC	7	0		False	False	False			0		False
+A0A946IWK3	CapK_kinase	Triad-_mutated	NHW	49.8	357	Nitrospinota	Nitrospina sp.	Sensor histidine kinase	JABHSS010000111.1	MBT6717361.1	INSDC	5	0		False	False	False			0		False
+A0A950Z694	CapK_kinase	Triad-_noZa	---	0	291	Acidobacteriota	Acidobacteriota bacterium	Histidine kinase/HSP90-like ATPase domain-containing protein	JAFALV010000024.1	MBV8518798.1	INSDC	20	0		False	False	False			0		False
+A0A952S3M9	Other_carrier	Triad+	NYW	21.3	185	Acidobacteriota	Acidobacteriota bacterium	SMC-Scp complex subunit ScpB	JAHBSK010000004.1	MBX3289374.1	INSDC	20	4	TA	True	False	True	3	1216	0		False
+A0A955X1Z1	Small_UvrD_helicase	Triad+	NYW	50.1	560	Myxococcota	Myxococcales bacterium	DNA 3'-5' helicase	JAGQJG010000026.1	MCA9549128.1	INSDC	20	0		False	False	False			0		False
+A0A963R4G0	CapK_kinase	Triad-_noZa	---	0	309	Pseudomonadota	Novosphingobium sp.	ATP-binding protein	JAWKXX010000005.1	MEZ5735631.1	INSDC	20	1	Other_Defense	True	True	True	5	3891	1	recombinase_resolvase	True
+A0A963SUG5	Other_carrier	Triad+	NYW	62.2	257	Pseudomonadota	Alphaproteobacteria bacterium	ATPase	JALDRJ010000002.1	MDR4502738.1	INSDC	20	2	TA	True	False	True	1	38	3	integrase;transposase	True
+A0A963VV56	Helicase_nuclease	Triad+	NYW	40.2	1080	Pseudomonadota	Novosphingobium sp.	AAA family ATPase	JAGREQ010000184.1	MCB2051513.1	INSDC	2	0		False	False	False			1	integrase	True
+A0A967AXI3	XPB_like_helicase	Triad-_noZa	---	0	690	Actinomycetota	Metallococcus carri	DEAD/DEAH box helicase family protein	JAAOIV010000002.1	NHN54824.1	INSDC	20	0		False	False	False			0		False
+A0A969CPB4	Cyano_250_unchar	Triad+	NYW	85.9	259	Cyanobacteriota	Scytonema sp. RU_4_4	Uncharacterized protein	JAAUSC010000295.1	NJM74062.1	INSDC	2	0		False	False	False			0		False
+A0A971CM21	Other_carrier	Triad+	NYW	74.7	183	Acidobacteriota	Acidobacteriota bacterium	MarR family transcriptional regulator	JAAYAM010000137.1	NLT67032.1	INSDC	20	0		False	False	False			0		False
+A0A971LAH7	Helicase_nuclease	Triad-_mutated	SYW	57.9	1123	Bacillota	Bacillota bacterium	AAA family ATPase	JAAYGG010000052.1	NLW09133.1	INSDC	5	0		False	False	False			1	phage_structural_lysis	True
+A0A974SQ78	Other_carrier	Triad-_noZa	---	0	257	Pseudomonadota	Azospira restricta	Uncharacterized protein	NZ_CP064781.1	WP_203387979.1	RefSeq	20	1	TA	True	False	True	1	322	0		False
+A0A975CVS2	Small_nuclease_like_240_270	Triad-_mutated	SFW	61.1	256	Bacillota	Clostridiales bacterium	MarR family transcriptional regulator	CP069419.1	QTE68233.1	INSDC	20	0		False	False	False			0		False
+A0A9D1HI49	Small_nuclease_like_240_270	Triad+	NYW	69.1	256	Bacillota	Candidatus Onthocola gallistercoris	Helix-turn-helix domain containing protein	DVLT01000067.1	HIU03683.1	INSDC	15	0		False	False	False			0		False
+A0A9D5RCF3	Small_nuclease_like_240_270	Triad-_mutated	SVW	58.6	258	Bacillota	Clostridiales bacterium	Winged helix-turn-helix domain-containing protein	SVGS01000020.1	MBE5790008.1	INSDC	17	0		False	False	False			0		False
+A0A9E3QTN6	CapK_kinase	Triad-_noZa	---	0	313	Myxococcota	Myxococcaceae bacterium	Histidine kinase/HSP90-like ATPase domain-containing protein	JAIBBQ010000003.1	MBX7096427.1	INSDC	20	3	RM	True	True	True	1	31	1	recombinase_resolvase	True
+A0A9E8ZFY6	Small_nuclease_like_240_270	Triad-_noZa	---	0	639	Cyanobacteriota	Thermocoleostomius sinensis	DUF2075 domain-containing protein	NZ_CP113797.1	WP_268613033.1	RefSeq	19	0		False	False	False			0		False
+A0A9J6RSI2	CapK_kinase	Triad-_mutated	NSW	52.5	372	Pseudomonadota	Dasania phycosphaerae	Uncharacterized protein	BAANOZ010000002.1	GAC8485805.1	INSDC	20	2	CBASS;RM	True	True	True	2	1248	2	integrase_transposase;transposase	True
+A0A9N8R579	Other_carrier	Triad-_noZa	---	12.4	314	Pseudomonadota	Paraburkholderia domus	HTH asnC-type domain-containing protein	NZ_CAJNAS010000045.1	WP_201139572.1	RefSeq	15	0		False	False	False			2	integrase	True
+A0A9W3LJH7	Small_nuclease_like_240_270	Triad-_noZa	---	0	611	Bacillota	Bacillus bombysepticus	AAA+ ATPase domain-containing protein	NZ_CP007513.1	WP_044585117.1	RefSeq	20	1	TA	True	False	True	8	5826	0		False
+A0A9W5UQD2	XPB_like_helicase	Triad+	NYW	26.5	539	Actinomycetota	Micromonospora sediminimaris	Superfamily II DNA or RNA helicase	BOPD01000013.1	GIJ33237.1	INSDC	20	0		False	False	False			0		False
+A0A9X0HHM2	Helicase_nuclease	Triad-_noZa	---	0	1529	Bacteroidota	Solirubrum puertoriconensis	DNA helicase	LNAL01000008.1	KUG06056.1	INSDC	20	0		False	False	False			0		False
+A0A9X1UMP2	CapK_kinase	Triad-_mutated	NHW	54.8	361	Pseudomonadota	Paraburkholderia tagetis	ATP-binding protein	NZ_JAKLJA010000054.1	WP_238468265.1	RefSeq	14	0		False	False	False			1	integrase_transposase;transposase	True
+A0A9X1YSL6	CapK_kinase	Triad-_mutated	TYW	41.7	356	Pseudomonadota	Pseudomonas morbosilactucae	ATPase	NZ_JALQCW010000012.1	WP_268264713.1	RefSeq	20	2	Other_Defense;TA	True	True	True	1	1364	0		False
+A0A9X2ZCS4	Helicase_nuclease	Triad-_mutated	KYW	47.2	1688	Rhodothermota	Salinibacter ruber	Very-short-patch-repair endonuclease/DNA polymerase III delta prime subunit	NZ_JANUBF010000034.1	WP_259091260.1	RefSeq	10	3	CRISPR_Cas	True	True	True	8	9853	1	integrase	True
+A0A9X3GLW3	Helicase_nuclease	Triad-_mutated	QTW	24.3	1124	Pseudomonadota	Comamonadaceae bacterium G21597-S1	AAA domain-containing protein	JAPWHR010000005.1	MCZ4314064.1	INSDC	20	2	TA	True	False	True	4	3969	0		False
+A0A9X4FN46	CapK_kinase	Triad-_mutated	NHW	44.9	361	Pseudomonadota	Vibrio aestuarianus	ATP-binding protein	NZ_JAKNAP010000049.1	WP_274674099.1	RefSeq	18	3	CBASS	True	True	True	4	2083	0		False
+A0A9X7MWK1	CapK_kinase	Triad+	NYW	50.7	361	Pseudomonadota	Pseudomonas denitrificans (nom. rej.)	ATP-binding protein	CP043626.1	QEY70728.1	INSDC	20	1	Other_Defense	True	True	True	1	86	0		False
+A0AA40SZH2	Cyano_250_unchar	Triad+	NYW	84.2	251	Cyanobacteriota	Komarekiella delphini-convector	Uncharacterized protein	NZ_VJXY01000023.1	WP_191759335.1	RefSeq	20	1	TA	True	False	True	7	8992	2	plasmid_partition	True
+A0AA41XCR3	Small_UvrD_helicase	Triad-_noZa	---	0	469	Bacillota	Ectobacillus ponti	DNA 3'-5' helicase	JANCLT010000016.1	MCP8970939.1	INSDC	20	1	RM	True	True	True	7	8309	1	transposase	True
+A0AA42DJL4	Other_carrier	Triad-_mutated	YY-	22.3	228	Bacillota	Holtiella tumoricola	Transcription regulator TrmB N-terminal domain-containing protein	NZ_LN875035.1	WP_053984718.1	RefSeq	20	0		False	False	False			0		False
+A0AA42MCR4	CapK_kinase	Triad-_mutated	NNW	54.0	385	Pseudomonadota	Acinetobacter johnsonii	ATP-binding protein	NZ_CP173798.1	WP_279679248.1	RefSeq	20	5	RM	True	True	True	1	60	3	integrase_transposase;transposase	True
+A0AA42QPD3	CapK_kinase	Triad-_mutated	SHW	30.4	386	Pseudomonadota	Acinetobacter johnsonii	ATP-binding protein	NZ_JAOCIL010000001.1	WP_279746268.1	RefSeq	20	0		False	False	False			6	integrase_transposase;transposase	True
+A0AA44VWZ6	CapK_kinase	Triad-_mutated	NHW	42.5	361	Pseudomonadota	Vibrio lentus	ATP-binding protein	NZ_CP167894.1	WP_102294560.1	RefSeq	20	2	TA;Thoeris	True	True	True	2	690	2	integrase	True
+A0AA48GU88	Small_UvrD_helicase	Triad-_noZa	---	0	465	Acidobacteriota	Mesoterricola silvestris	DNA 3'-5' helicase	NZ_AP027080.1	WP_316412833.1	RefSeq	18	0		False	False	False			0		False
+A0AAC9FC94	XPB_like_helicase	Triad-_noZa	---	0	502	Actinomycetota	Acidipropionibacterium acidipropionici	Helicase ATP-binding domain-containing protein	CP015970.1	AOZ46840.1	INSDC	20	1	SIR2_Thoeris	True	True	True	2	1914	0		False
+A0AAC9UIT6	ZorC	Triad+	NYW	69.5	575	Pseudomonadota	Pseudoalteromonas nigrifaciens	Zorya protein ZorC EH domain-containing protein	NZ_CP011036.1	WP_089368402.1	RefSeq	19	6	CRISPR_Cas;Other_Defense;RM;TA	True	True	True	2	760	0		False
+A0AAE4DZX2	CapK_kinase	Triad-_mutated	NSW	49.5	375	Pseudomonadota	Enterobacter sichuanensis	ATP-binding protein	NZ_JALLIR010000001.1	WP_059384887.1	RefSeq	20	1	TA	True	False	True	2	1153	0		False
+A0AAE9YBQ3	XPB_like_helicase	Triad-_noZa	---	0	595	Actinomycetota	Iamia majanohamensis	DEAD/DEAH box helicase	NZ_CP116942.1	WP_272737586.1	RefSeq	20	0		False	False	False			0		False
+A0AAJ2I6W1	CapK_kinase	Triad-_mutated	NAW	32.8	366	Pseudomonadota	Acinetobacter sp. RG5	ATP-binding protein	NZ_JAUZUU010000004.1	WP_311203943.1	RefSeq	20	3	RM	True	True	True	1	75	0		False
+A0AAJ5NG25	Other_carrier	Triad-_noZa	---	0	418	Pseudomonadota	Burkholderia stabilis	DUF4325 domain-containing protein	NZ_LR025743.1	WP_122170190.1	RefSeq	20	0		False	False	False			1	transposase	True
+A0AAN0K9K1	XPB_like_helicase	Triad-_noZa	---	0	838	Actinomycetota	Brooklawnia propionicigenes	RNA polymerase sigma factor	NZ_AP028056.1	WP_286268286.1	RefSeq	20	0		False	False	False			2	phage_structural_lysis;transposase	True
+A0AAU4GQM0	CapK_kinase	Triad-_noZa	---	0	282	Actinomycetota	Streptomyces sp. NBC_00343	Uncharacterized protein	NZ_CP107998.1	WP_328674926.1	RefSeq	20	0		False	False	False			2	integrase_transposase;transposase	True
+A0AAV3WBX3	CapK_kinase	Triad+	NYW	30.9	384	Pseudomonadota	Acinetobacter johnsonii	Uncharacterized protein	NZ_CP140003.1	WP_005401759.1	RefSeq	20	3	RM	True	True	True	1	9	3	integrase;integrase_transposase;transposase	True
+A0AAV4ZGF7	CapK_kinase	Triad-_noZa	---	0	303	Pseudomonadota	Methylobacterium hispanicum	ATP-binding protein	BPQO01000002.1	GJD87297.1	INSDC	12	0		False	False	False			0		False
+A0AAW3HIG1	CapK_kinase	Triad+	NYW	57.2	368	Pseudomonadota	Enterobacter chengduensis	ATP-binding protein	NZ_CP010377.1	WP_001567866.1	RefSeq	20	1	TA	True	False	True	7	5314	3	integrase;recombinase_resolvase;transposase	True
+A0AAW3MYI4	Helicase_nuclease	Triad-_noZa	---	0	1465	Pseudomonadota	Burkholderia ubonensis	DNA helicase	NZ_LPBJ01000047.1	WP_059954356.1	RefSeq	20	0		False	False	False			1	plasmid_partition	True
+A0AAW3PA77	CapK_kinase	Triad-_mutated	NHW	51.9	362	Pseudomonadota	Burkholderia diffusa	Uncharacterized protein	NZ_LPJC01000037.1	WP_060190425.1	RefSeq	20	2	TA	True	False	True	1	369	2	integrase_transposase;transposase	True
+A0AAW7YFL2	CapK_kinase	Triad-_mutated	NSW	48.6	361	Pseudomonadota	Colwellia sp. 4_MG-2023	ATP-binding protein	NZ_JAUOQK010000010.1	WP_303610239.1	RefSeq	20	4	CBASS;RM	True	True	True	1	12	0		False
+A0AAW8ZD03	CapK_kinase	Triad+	NYW	53.6	368	Pseudomonadota	Enterobacter hormaechei	Uncharacterized protein	NZ_JASGQW010000001.1	WP_317578296.1	RefSeq	20	1	TA	True	False	True	6	3577	2	integrase_transposase;transposase	True
+A0AAX0YPY8	CapK_kinase	Triad-_noZa	---	0	360	Pseudomonadota	Photobacterium kishitanii	ATP-binding protein	NZ_JZTB01000068.1	WP_052957510.1	RefSeq	6	0		False	False	False			1	recombinase_resolvase	True
+A0AB39FEQ8	Other_carrier	Triad-_mutated	---	23.5	141	Pseudomonadota	Castellaniella ginsengisoli	Lrp/AsnC family transcriptional regulator	NZ_CP158252.1	WP_343835527.1	RefSeq	20	2	TA	True	False	True	7	11732	0		False
+A0AB39VA61	Small_nuclease_like_240_270	Triad-_noZa	---	0	605	Fusobacteriota	Leptotrichia sp. HSP-342	DNA/RNA helicase domain-containing protein	NZ_CP165646.1	WP_369712893.1	RefSeq	20	1	RM	True	True	True	9	6528	0		False
+A1T030	ZorC	Triad-_noZa	---	0	541	Pseudomonadota	Psychromonas ingrahamii	Zorya protein ZorC EH domain-containing protein	NC_008709.1	WP_011771647.1	RefSeq	20	0		False	False	False			2	conjugation_T4SS;phage_structural_lysis	True
+A4GZH9	CapK_kinase	Triad+	NYW	45.6	367	Pseudomonadota	Klebsiella pneumoniae	Uncharacterized protein	NC_012731.1	WP_015875010.1	RefSeq	20	0		False	False	False			3	conjugation_T4SS	True
+A4JAI3	CapK_kinase	Triad+	NYW	58.9	362	Pseudomonadota	Burkholderia vietnamiensis	ATP-binding region, ATPase-like protein	NZ_CADFGD010000006.1	WP_011882957.1	RefSeq	20	3	RM	True	True	True	2	892	4	integrase;recombinase_resolvase	True
+A4VJL8	ZorC	Triad+	NYW	77.8	416	Pseudomonadota	Stutzerimonas stutzeri	Zorya protein ZorC EH domain-containing protein	CP000304.1	ABP79169.1	INSDC	20	3	RM;TA	True	True	True	8	7907	4	integrase;integrase_transposase;transposase	True
+A5INJ6	XPB_like_helicase	Triad-_noZa	---	0	464	Thermotogota	Thermotoga petrophila	Type III restriction enzyme, res subunit	NC_009486.1	WP_011944173.1	RefSeq	20	2	BREX;RM	True	True	True	2	631	1	integrase	True
+A6TSG4	Small_nuclease_like_240_270	Triad-_noZa	---	0	606	Bacillota	Alkaliphilus metalliredigens	Schlafen group 3-like DNA/RNA helicase domain-containing protein	NC_009633.1	WP_012064100.1	RefSeq	20	1	Other_Defense	True	True	True	1	15	1	integrase;integrase_transposase;transposase	True
+B0TQR5	Helicase_nuclease	Triad+	NYW	49.2	1916	Pseudomonadota	Shewanella halifaxensis	Uncharacterized protein	NC_010334.1	WP_012276845.1	RefSeq	20	0		False	False	False			0		False
+B2IF32	Helicase_nuclease	Triad-_noZa	---	0	1649	Pseudomonadota	Beijerinckia indica	DNA helicase, putative	NC_010581.1	WP_012384953.1	RefSeq	20	0		False	False	False			1	conjugation_T4SS	True
+B4UFL9	Other_carrier	Triad+	NYW	50.2	448	Myxococcota	Anaeromyxobacter sp. K	Uncharacterized protein	NC_011145.1	WP_012527903.1	RefSeq	19	2	BREX;RM	True	True	True	1	16	0		False
+B6IPM7	ZorC	Triad-_noZa	---	0	484	Pseudomonadota	Rhodospirillum centenum	Zorya protein ZorC EH domain-containing protein	NC_011420.2	WP_012567513.1	RefSeq	20	0		False	False	False			1	transposase	True
+C0C541	Small_nuclease_like_240_270	Triad+	NYW	74.4	279	Bacillota	[Clostridium] hylemonae	Uncharacterized protein	ABYI02000036.1	EEG72809.1	INSDC	14	0		False	False	False			0		False
+C4KBI6	Helicase_nuclease	Triad-_noZa	---	0	1652	Pseudomonadota	Thauera aminoaromatica	Very short patch repair endonuclease	NC_011662.2	WP_012585839.1	RefSeq	18	2	RM;TA	True	True	True	8	8173	4	integrase_transposase;transposase	True
+C6LAS6	XPB_like_helicase	Triad-_noZa	---	0	566	Bacillota	Marvinbryantia formatexigens	Helicase C-terminal domain protein	ACCL02000003.1	EET62057.1	INSDC	20	3	BREX;CRISPR_Cas	True	True	True	3	906	0		False
+C7MM93	CapK_kinase	Triad-_noZa	---	0	330	Actinomycetota	Cryptobacterium curtum	Histidine kinase	NC_013170.1	WP_012802721.1	RefSeq	20	5	RM;TA	True	True	True	6	3959	1	integrase	True
+D0LCG9	XPB_like_helicase	Triad-_noZa	---	0	843	Actinomycetota	Gordonia bronchialis	Type III restriction protein res subunit	CP001802.1	ACY19693.1	INSDC	15	2	RM	True	True	True	3	2965	6	integrase;integrase_transposase;transposase	True
+D2RK75	Small_nuclease_like_240_270	Triad-_noZa	---	0	742	Bacillota	Acidaminococcus fermentans	8-oxo-dGTP diphosphatase	CP001859.1	ADB47477.1	INSDC	20	4	RM;TA	True	True	True	1	101	0		False
+D2UDY6	Helicase_nuclease	Triad-_noZa	---	0	1521	Pseudomonadota	Xanthomonas albilineans	Hypothetical dna_helicase protein	NC_013722.1	WP_012916289.1	RefSeq	20	0		False	False	False			1	integrase	True
+D3HQ15	Small_nuclease_like_240_270	Triad-_noZa	---	0	656	Pseudomonadota	Legionella longbeachae	Schlafen group 3-like DNA/RNA helicase domain-containing protein	NC_013861.1	WP_012978836.1	RefSeq	20	1	TA	True	False	True	7	7629	2	integrase	True
+D5ASF7	ZorC	Triad-_noZa	---	0	444	Pseudomonadota	Rhodobacter capsulatus	Zorya protein ZorC EH domain-containing protein	NC_014034.1	WP_013067027.1	RefSeq	19	8	CRISPR_Cas;RM	True	True	True	4	6487	0		False
+D5BPE1	ZorC	Triad-_noZa	---	0	462	Pseudomonadota	Candidatus Puniceispirillum marinum	Zorya protein ZorC EH domain-containing protein	NC_014010.1	WP_013045053.1	RefSeq	20	2	Other_Defense;RM	True	True	True	1	0	1	integrase	True
+D6Y3W5	Other_carrier	Triad-_mutated	N--	23.5	164	Actinomycetota	Thermobispora bispora	Helix-turn-helix type 11 domain protein	NC_014165.1	WP_013132600.1	RefSeq	19	0		False	False	False			0		False
+D8K758	ZorC	Triad-_noZa	---	0	477	Pseudomonadota	Nitrosococcus watsonii	Zorya protein ZorC EH domain-containing protein	NC_014315.1	WP_013220827.1	RefSeq	20	3	HNH_nuclease;Other_Defense;RM	True	True	True	1	2	0		False
+D9SVQ8	Other_carrier	Triad-_mutated	NY-	24.8	162	Bacillota	Clostridium cellulovorans	RNA polymerase, sigma-24 subunit, ECF subfamily	NC_014393.1	WP_010073518.1	RefSeq	20	0		False	False	False			0		False
+E7S133	ZorC	Triad-_noZa	---	0	565	Pseudomonadota	Lautropia mirabilis	Zorya protein ZorC EH domain-containing protein	NZ_CP146288.1	WP_005675058.1	RefSeq	18	1	Other_Defense	True	True	True	2	710	0		False
+E8WWD9	ZorC	Triad-_noZa	---	0	445	Acidobacteriota	Granulicella tundricola	Zorya protein ZorC EH domain-containing protein	NC_015064.1	WP_013580918.1	RefSeq	20	1	Retron	True	True	True	6	6247	2	conjugation_T4SS;integrase	True
+F1YDZ6	XPB_like_helicase	Triad-_noZa	---	0	417	Actinomycetota	Gordonia neofelifaecis	DNA repair helicase	AEUD01000001.1	EGD57086.1	INSDC	17	1	RM	True	True	True	4	4570	0		False
+F3G2I3	CapK_kinase	Triad+	NYW	49.8	369	Pseudomonadota	Pseudomonas syringae	Uncharacterized protein	NZ_VDLW01000080.1	WP_003340140.1	RefSeq	17	5	RM	True	True	True	2	3343	0		False
+F6FPD5	ZorC	Triad-_noZa	---	0	514	Actinomycetota	Isoptericola variabilis	Zorya protein ZorC EH domain-containing protein	NC_015588.1	WP_013838040.1	RefSeq	20	4	HNH_nuclease;Other_Defense;RM	True	True	True	2	826	0		False
+G4T260	ZorC	Triad-_noZa	---	0	498	Pseudomonadota	Methylotuvimicrobium alcaliphilum	Zorya protein ZorC EH domain-containing protein	NC_016112.1	WP_014147287.1	RefSeq	20	3	HNH_nuclease;Other_Defense;TA	True	True	True	2	756	3	integrase;transposase	True
+G5GNF7	Small_nuclease_like_240_270	Triad-_noZa	---	0	652	Bacillota	Selenomonas infelix	Schlafen group 3-like DNA/RNA helicase domain-containing protein	ACZM01000007.1	EHG21494.1	INSDC	20	1	RM	True	True	True	10	11830	0		False
+H3Z9U9	ZorC	Triad-_noZa	---	0	495	Pseudomonadota	Alishewanella jeotgali	Zorya protein ZorC EH domain-containing protein	NZ_AHTH01000002.1	WP_008949187.1	RefSeq	20	2	HNH_nuclease;Other_Defense	True	True	True	2	790	3	transposase	True
+H5URC3	XPB_like_helicase	Triad-_noZa	---	0	626	Actinomycetota	Mobilicoccus pelagius	RNA polymerase sigma factor RpoH	BAFE01000049.1	GAB48281.1	INSDC	15	0		False	False	False			2	integrase_transposase;transposase	True
+H6MRB2	XPB_like_helicase	Triad-_noZa	---	0	757	Actinomycetota	Gordonia polyisoprenivorans	Putative type III restriction protein res subunit	CP003119.1	AFA71257.1	INSDC	20	0		False	False	False			4	integrase;integrase_transposase;transposase	True
+I0HQ53	ZorC	Triad-_noZa	---	0	565	Pseudomonadota	Rubrivivax gelatinosus	Zorya protein ZorC EH domain-containing protein	NC_017075.1	WP_014428003.1	RefSeq	20	3	BREX;Other_Defense;RM	True	True	True	1	0	0		False
+I1XGQ3	CapK_kinase	Triad-_mutated	NSW	61.4	368	Pseudomonadota	Methylophaga nitratireducenticrescens	Uncharacterized protein	NC_017857.3	WP_014705947.1	RefSeq	20	4	Other_Defense;TA;Wadjet	True	True	True	4	5280	4	integrase;transposase	True
+K0NKZ8	ZorC	Triad-_noZa	---	0	485	Thermodesulfobacteriota	Desulfobacula toluolica	Conserved uncharacterized protein	NC_018645.1	WP_014957904.1	RefSeq	20	2	Other_Defense;RM	True	True	True	1	1	1	integrase	True
+K6WG32	XPB_like_helicase	Triad-_noZa	---	0	741	Actinomycetota	Gordonia rhizosphera	Putative ATP-dependent DNA helicase	JBPPFY010000016.1	MGK2320644.1	INSDC	16	2	HNH_nuclease;Other_Defense	True	True	True	2	5253	0		False
+K6WXG8	XPB_like_helicase	Triad-_noZa	---	0	624	Actinomycetota	Gordonia namibiensis	Helicase C-terminal domain-containing protein	BAHE01000002.1	GAB98506.1	INSDC	17	3	RM	True	True	True	4	9004	0		False
+K7A8H3	ZorC	Triad-_noZa	---	0	475	Pseudomonadota	Paraglaciecola polaris	Zorya protein ZorC EH domain-containing protein	NZ_BAER01000023.1	WP_007103534.1	RefSeq	19	3	Abi;Other_Defense;RM	True	True	True	1	0	4	transposase	True
+L1QJ65	CapK_kinase	Triad-_noZa	---	0	298	Bacillota	Clostridium celatum	ATPase/histidine kinase/DNA gyrase B/HSP90 domain protein	NZ_CBYM010000005.1	WP_005211507.1	RefSeq	20	0		False	False	False			6	phage_structural_lysis;recombinase_resolvase	True
+M5DXL6	Small_nuclease_like_240_270	Triad-_noZa	---	0	639	Pseudomonadota	Thalassolituus oleivorans	Schlafen group 3-like DNA/RNA helicase domain-containing protein	NC_020888.1	WP_015488809.1	RefSeq	16	1	TA	True	False	True	5	5311	0		False
+N4WRX9	Other_carrier	Triad-_mutated	---	22.4	212	Bacillota	Gracilibacillus halophilus	Signal transduction protein	NZ_APML01000022.1	WP_003467084.1	RefSeq	20	0		False	False	False			0		False
+N8WCQ6	CapK_kinase	Triad+	NYW	36.9	389	Pseudomonadota	Acinetobacter vivianii	ATP-binding protein	NZ_KB849357.1	WP_004771023.1	RefSeq	20	0		False	False	False			0		False
+N8XRN8	Helicase_nuclease	Triad+	NYW	74.7	1576	Pseudomonadota	Acinetobacter schindleri	DNA2/NAM7 helicase-like C-terminal domain-containing protein	NZ_KB849445.1	WP_004811058.1	RefSeq	17	4	BREX;RM	True	True	True	1	63	2	transposase	True
+N9TA28	CapK_kinase	Triad-_mutated	NDW	52.6	385	Pseudomonadota	Acinetobacter higginsii	Uncharacterized protein	APRN01000033.1	ENX60482.1	INSDC	20	1	TA	True	False	True	5	3141	0		False
+Q1LHZ8	CapK_kinase	Triad+	NYW	67.2	367	Pseudomonadota	Cupriavidus metallidurans	ATP-binding region, ATPase-like protein	NC_007973.1	WP_011517795.1	RefSeq	20	0		False	False	False			4	integrase_transposase;transposase	True
+Q2L1P3	Helicase_nuclease	Triad-_noZa	---	0	1548	Pseudomonadota	Bordetella avium	Uncharacterized protein	NC_010645.1	WP_012417275.1	RefSeq	20	0		False	False	False			0		False
+Q2RRC4	Helicase_nuclease	Triad-_noZa	---	0	1697	Pseudomonadota	Rhodospirillum rubrum	DNA helicase, putative	NC_007643.1	WP_011390274.1	RefSeq	20	0		False	False	False			0		False
+Q2SG59	ZorC	Triad-_noZa	---	0	493	Pseudomonadota	Hahella chejuensis	Zorya protein ZorC EH domain-containing protein	NC_007645.1	WP_011397433.1	RefSeq	20	1	Other_Defense	True	True	True	2	784	0		False
+Q67PV5	Small_UvrD_helicase	Triad-_noZa	---	0	693	Bacillota	Symbiobacterium thermophilum	DNA 3'-5' helicase	NC_006177.1	WP_011195434.1	RefSeq	20	5	DISARM;RM	True	True	True	1	3	1	transposase	True
+Q817P7	Small_UvrD_helicase	Triad-_noZa	---	0	472	Bacillota	Bacillus cereus	DNA 3'-5' helicase	NC_004722.1	WP_001207706.1	RefSeq	20	1	Other_Defense;TA	True	True	True	1	186	0		False
+U2QX79	XPB_like_helicase	Triad-_noZa	---	0	504	Actinomycetota	Propionibacterium acidifaciens	Flavivirus DEAD-like domain protein	NZ_ACVN02000072.1	WP_021796715.1	RefSeq	6	4	BREX	True	True	True	1	610	0		False
+W0AAS0	Helicase_nuclease	Triad-_noZa	---	0	1696	Pseudomonadota	Sphingomonas sanxanigenens	Uncharacterized protein	NZ_CP006644.1	WP_245648832.1	RefSeq	20	0		False	False	False			0		False
+W4QEV5	Other_carrier	Triad-_mutated	---	23.0	214	Bacillota	Halalkalibacter hemicellulosilyticus	CBS domain protein	BAUU01000007.1	GAE29874.1	INSDC	20	0		False	False	False			0		False
+WP_114797382.1	XPB_like_helicase	Triad+	NYW	57.9	547	Actinomycetota	Gaiella occulta	DEAD/DEAH box helicase family protein [Gaiella occulta]	NZ_QQZY01000010.1	WP_114797382.1	RefSeq	10	0		False	False	False			0		False
+WP_134307347.1	ZorC	Triad+	NYW	95.1	721	Pseudomonadota	Pseudomonas aeruginosa	WP_134307347.1 EH signature domain-containing protein [Pseudomonas aeruginosa]	NZ_CP063237.1	WP_134307347.1	RefSeq	19	5	Other_Defense;RM	True	True	True	2	760	3	integrase	True
+WP_148606836.1	ZorC	Triad-_mutated	---	84.2	643	Pseudomonadota	Marinobacter sp. BW6	WP_148606836.1 EH signature domain-containing protein [Marinobacter sp. BW6]	NZ_VIRN01000035.1	WP_148606836.1	RefSeq	18	1	Other_Defense	True	True	True	2	787	0		False
+WP_181872315.1	ZorC	Triad-_noZa	---	0	467	Pseudomonadota	Phyllobacterium bourgognense	WP_181872315.1 EH signature domain-containing protein [Phyllobacterium bourgognense]	NZ_QPJM01000001.1	WP_181872315.1	RefSeq	18	4	Other_Defense;RM	True	True	True	2	894	0		False
+WP_231357429.1	ZorC	Triad+	NYW	83.2	627	Pseudomonadota	unclassified Pseudomonas	WP_231357429.1 MULTISPECIES: EH signature domain-containing protein [unclassified Pseudomonas]	NZ_JAJOHO010000007.1	WP_231357429.1	RefSeq	16	6	Other_Defense;RM	True	True	True	2	832	1	transposase	True
+WP_239286170.1	ZorC	Triad-_mutated	NHW	83.2	612	Pseudomonadota	Halomonadaceae	WP_239286170.1 MULTISPECIES: EH signature domain-containing protein [Halomonadaceae]	NZ_JAKRFG010000010.1	WP_239286170.1	RefSeq	20	1	Other_Defense	True	True	True	2	760	0		False
+WP_432336171.1	ZorC	Triad+	NYW	52.1	565	Pseudomonadota	Shewanella	WP_432336171.1 MULTISPECIES: EH signature domain-containing protein [Shewanella]	NZ_JBOZQB010000004.1	WP_432336171.1	RefSeq	15	3	Other_Defense;RM	True	True	True	2	760	0		False
+WP_457273736.1	ZorC	Triad+	NYW	77.7	684	Pseudomonadota	Pseudomonas fulva	WP_457273736.1 EH signature domain-containing protein [Pseudomonas fulva]	NZ_JBSSDX010000004.1	WP_457273736.1	RefSeq	20	4	Other_Defense;RM	True	True	True	2	760	1	integrase	True
+WP_474374374.1	ZorC	Triad-_mutated	NHW	66.4	613	Pseudomonadota	Cobetia	WP_474374374.1 MULTISPECIES: EH signature domain-containing protein [Cobetia]	NZ_CEYELQ010000013.1	WP_474374374.1	RefSeq	19	5	Other_Defense;RM	True	True	True	2	760	0		False
+WP_483383707.1	ZorC	Triad-_mutated	NHW	67.6	741	Pseudomonadota	Halopseudomonas aestusnigri	WP_483383707.1 EH signature domain-containing protein [Halopseudomonas aestusnigri]	NZ_CDSEKQ010000020.1	WP_483383707.1	RefSeq	18	5	Other_Defense;RM	True	True	True	2	847	0		False
+WP_488499753.1	ZorC	Triad-_noZa	---	0	442	Pseudomonadota	Mesorhizobium sp. CNPSo 4670	WP_488499753.1 EH signature domain-containing protein [Mesorhizobium sp. CNPSo 4670]	NZ_JBWJFQ010000030.1	WP_488499753.1	RefSeq	20	2	RM	True	True	True	3	3234	0		False
+WP_489378147.1	ZorC	Triad+	NYW	76.2	263	Pseudomonadota	Pseudomonas sp. KH_024_B2	WP_489378147.1 EH signature domain-containing protein [Pseudomonas sp. KH_024_B2]	NZ_CM174502.1	WP_489378147.1	RefSeq	20	1	Other_Defense	True	True	True	5	4507	3	integrase_transposase;transposase	True
+WP_491836895.1	ZorC	Triad-_mutated	NHW	66.3	704	Pseudomonadota	Pseudomonas	WP_491836895.1 MULTISPECIES: EH signature domain-containing protein [Pseudomonas]	JBZUHJ010000001.1	MHZ8998503.1	INSDC	20	3	Other_Defense;RM	True	True	True	2	742	0		False
+WP_492614789.1	ZorC	Triad-_mutated	NNW	77.3	696	Pseudomonadota	Pseudomonas sp. GW823-FHT06B06	WP_492614789.1 EH signature domain-containing protein [Pseudomonas sp. GW823-FHT06B06]	JBXAHO010000002.1	MIB4700226.1	INSDC	20	3	Other_Defense;RM	True	True	True	2	811	2	integrase	True
+WP_497073441.1	ZorC	Triad-_mutated	NNW	56.5	620	Pseudomonadota	Plesiomonas shigelloides	WP_497073441.1 EH signature domain-containing protein [Plesiomonas shigelloides]	JCASKI010000040.1	MIF9723876.1	INSDC	19	6	Other_Defense;RM	True	True	True	2	760	1	integrase	True
+WP_499043704.1	ZorC	Triad+	NYW	75.2	723	Pseudomonadota	Pseudomonadaceae	WP_499043704.1 MULTISPECIES: EH signature domain-containing protein [Pseudomonadaceae]	ABHWAZ020000006.1	EKW4642971.1	INSDC	17	3	Other_Defense;RM	True	True	True	2	739	1	integrase	True
+WP_501092829.1	ZorC	Triad-_noZa	---	0	576	Pseudomonadota	Burkholderia aenigmatica	WP_501092829.1 EH signature domain-containing protein [Burkholderia aenigmatica]	JCBJAY010000074.1	MII0534285.1	INSDC	8	2	Other_Defense;RM	True	True	True	1	0	2	transposase	True
+WP_506707565.1	ZorC	Triad+	NYW	75.7	641	Pseudomonadota	Pseudomonas sp.	WP_506707565.1 EH signature domain-containing protein [Pseudomonas sp.]	CEVUVS010000098.1	CAQ9495544.1	INSDC	19	3	RM	True	True	True	3	3691	2	integrase;integrase_transposase;transposase	True
+WP_512656252.1	ZorC	Triad+	NYW	58.5	807	Pseudomonadota	Zobellella endophytica	WP_512656252.1 EH signature domain-containing protein [Zobellella endophytica]	JBRFRA010000086.1	MIU1487434.1	INSDC	11	4	Other_Defense;TA	True	True	True	2	850	0		False
+WP_517382689.1	ZorC	Triad+	NYW	56.0	643	Pseudomonadota	Pseudomonas sp.	WP_517382689.1 EH signature domain-containing protein [Pseudomonas sp.]	JCBEXN010000001.1	MIW3413320.1	INSDC	19	2	Other_Defense	True	True	True	2	736	0		False
+WP_523925143.1	ZorC	Triad+	NYW	69.2	663	Pseudomonadota	Paraperlucidibaca sp.	WP_523925143.1 EH signature domain-containing protein [Paraperlucidibaca sp.]	JBUTOR010000035.1	MJB8273954.1	INSDC	19	1	Other_Defense	True	True	True	2	823	0		False
+WP_524213495.1	ZorC	Triad+	NYW	70.8	813	Pseudomonadota	Shewanella putrefaciens	WP_524213495.1 EH signature domain-containing protein [Shewanella putrefaciens]	JBUTCU010000187.1	MJB7372903.1	INSDC	20	7	Other_Defense;RM;TA	True	True	True	2	763	1	integrase	True
+WP_530392030.1	ZorC	Triad-_mutated	V--	75.7	641	Pseudomonadota	Marinobacter salarius	WP_530392030.1 EH signature domain-containing protein [Marinobacter salarius]	NVVZ01000014.1	PHS01573.1	INSDC	14	2	RM	True	True	True	3	3991	0		False
+WP_533474771.1	ZorC	Triad+	NYW	77.3	746	Pseudomonadota	Stutzerimonas zhaodongensis	WP_533474771.1 EH signature domain-containing protein [Stutzerimonas zhaodongensis]	JCEPDO010000001.1	MJI7839241.1	INSDC	20	6	Other_Defense;RM	True	True	True	2	760	2	integrase;phage_structural_lysis	True
+CTRL_A0A009PSZ3	Other_carrier	CTRL										21	0		False	False	False			3	integrase;integrase_transposase;transposase	True
+CTRL_A0A0K6ILA5	ZorC	CTRL										21	0		False	False	False			0		False
+CTRL_A0A0V7ZN21	Other_carrier	CTRL										19	0		False	False	False			0		False
+CTRL_A0A1B2I4P8	Helicase_nuclease	CTRL										21	0		False	False	False			6	integrase_transposase;transposase	True
+CTRL_A0A1C5R0V7	Small_nuclease_like_240_270	CTRL										21	0		False	False	False			1	recombinase_resolvase	True
+CTRL_A0A1C6U9U0	XPB_like_helicase	CTRL										21	0		False	False	False			1	conjugation_T4SS	True
+CTRL_A0A1E5IYA5	Helicase_nuclease	CTRL										21	0		False	False	False			0		False
+CTRL_A0A1G6M223	Small_nuclease_like_240_270	CTRL										21	1	TA	True	False	True			0		False
+CTRL_A0A1G6XP84	XPB_like_helicase	CTRL										21	1	TA	True	False	True			0		False
+CTRL_A0A1I0Y641	Other_carrier	CTRL										21	0		False	False	False			0		False
+CTRL_A0A1I5W462	Other_carrier	CTRL										21	0		False	False	False			2	plasmid_partition	True
+CTRL_A0A1N7PCC8	Small_UvrD_helicase	CTRL										21	1	TA	True	False	True			0		False
+CTRL_A0A1R4IB55	CapK_kinase	CTRL										21	0		False	False	False			5	transposase	True
+CTRL_A0A1X7AS50	Other_carrier	CTRL										21	0		False	False	False			0		False
+CTRL_A0A218QP04	Cyano_250_unchar	CTRL										21	1	TA	True	False	True			1	recombinase_resolvase	True
+CTRL_A0A246S167	Small_UvrD_helicase	CTRL										21	0		False	False	False			0		False
+CTRL_A0A2A2QMW9	Helicase_nuclease	CTRL										21	0		False	False	False			0		False
+CTRL_A0A2A3MHL8	CapK_kinase	CTRL										21	0		False	False	False			0		False
+CTRL_A0A2D6N140	Helicase_nuclease	CTRL										21	1	RM	True	True	True			2	plasmid_partition;recombinase_resolvase	True
+CTRL_A0A2H9VM97	Other_carrier	CTRL										21	0		False	False	False			0		False
+CTRL_A0A2N7VEI0	CapK_kinase	CTRL										21	0		False	False	False			5	conjugation_T4SS	True
+CTRL_A0A2S6QBJ7	Helicase_nuclease	CTRL										21	0		False	False	False			0		False
+CTRL_A0A2Y9BEQ0	Small_nuclease_like_240_270	CTRL										21	0		False	False	False			1	conjugation_T4SS	True
+CTRL_A0A317ZXD8	CapK_kinase	CTRL										21	2	Other_Defense;RM	True	True	True			1	integrase	True
+CTRL_A0A365PPN6	CapK_kinase	CTRL										21	0		False	False	False			1	transposase	True
+CTRL_A0A368XSM5	Small_UvrD_helicase	CTRL										21	0		False	False	False			1	conjugation_T4SS	True
+CTRL_A0A369R3M9	Helicase_nuclease	CTRL										21	0		False	False	False			1	transposase	True
+CTRL_A0A370UEI2	ZorC	CTRL										21	0		False	False	False			0		False
+CTRL_A0A396S477	ZorC	CTRL										21	0		False	False	False			0		False
+CTRL_A0A3E0PUC6	Helicase_nuclease	CTRL										21	0		False	False	False			0		False
+CTRL_A0A3E5GQV8	Small_nuclease_like_240_270	CTRL										21	1	Other_Defense;Wadjet	True	True	True			0		False
+CTRL_A0A3G7TGG0	CapK_kinase	CTRL										21	0		False	False	False			0		False
+CTRL_A0A3L8AUV8	CapK_kinase	CTRL										21	0		False	False	False			0		False
+CTRL_A0A3S0Y571	Cyano_250_unchar	CTRL										21	0		False	False	False			0		False
+CTRL_A0A4P6P433	Helicase_nuclease	CTRL										21	0		False	False	False			0		False
+CTRL_A0A4Q2S8R3	Other_carrier	CTRL										21	1	RM	True	True	True			1	integrase	True
+CTRL_A0A4R4FBT3	Small_nuclease_like_240_270	CTRL										21	0		False	False	False			2	conjugation_T4SS	True
+CTRL_A0A4U1ZM90	CapK_kinase	CTRL										14	3	RM	True	True	True			5	integrase;transposase	True
+CTRL_A0A5C6C330	Helicase_nuclease	CTRL										21	0		False	False	False			0		False
+CTRL_A0A5J6QR66	ZorC	CTRL										21	1	TA	True	False	True			0		False
+CTRL_A0A5R8M5H6	Helicase_nuclease	CTRL										21	0		False	False	False			0		False
+CTRL_A0A6I1KHH7	Other_carrier	CTRL										21	0		False	False	False			0		False
+CTRL_A0A6M8VSH3	Helicase_nuclease	CTRL										21	0		False	False	False			0		False
+CTRL_A0A6N8IMG5	CapK_kinase	CTRL										21	0		False	False	False			0		False
+CTRL_A0A6V8N4L4	Other_carrier	CTRL										21	0		False	False	False			0		False
+CTRL_A0A7D7L9R2	Cyano_250_unchar	CTRL										21	1	RM	True	True	True			0		False
+CTRL_A0A7V9W233	Small_UvrD_helicase	CTRL										21	0		False	False	False			0		False
+CTRL_A0A7W8IGC3	Helicase_nuclease	CTRL										21	0		False	False	False			1	transposase	True
+CTRL_A0A853SQZ0	CapK_kinase	CTRL										21	0		False	False	False			0		False
+CTRL_A0A8J6XLK6	Cyano_250_unchar	CTRL										1	0		False	False	False			0		False
+CTRL_A0A8J7L445	Cyano_250_unchar	CTRL										21	0		False	False	False			1	conjugation_T4SS	True
+CTRL_A0A916XIC1	XPB_like_helicase	CTRL										21	0		False	False	False			0		False
+CTRL_A0A930VMK7	XPB_like_helicase	CTRL										21	0		False	False	False			0		False
+CTRL_A0A931IDA5	XPB_like_helicase	CTRL										21	0		False	False	False			0		False
+CTRL_A0A952S3M9	Other_carrier	CTRL										21	0		False	False	False			0		False
+CTRL_A0A963SUG5	Other_carrier	CTRL										21	0		False	False	False			0		False
+CTRL_A0A9D1HI49	Small_nuclease_like_240_270	CTRL										18	0		False	False	False			1	plasmid_partition	True
+CTRL_A0A9W5UQD2	XPB_like_helicase	CTRL										21	0		False	False	False			0		False
+CTRL_A0A9X7MWK1	CapK_kinase	CTRL										21	0		False	False	False			0		False
+CTRL_A0AA40SZH2	Cyano_250_unchar	CTRL										21	0		False	False	False			0		False
+CTRL_A0AAC9UIT6	ZorC	CTRL										21	0		False	False	False			4	recombinase_resolvase;transposase	True
+CTRL_A0AAV3WBX3	CapK_kinase	CTRL										19	0		False	False	False			4	transposase	True
+CTRL_A0AAW3HIG1	CapK_kinase	CTRL										21	0		False	False	False			1	integrase	True
+CTRL_A0AAW8ZD03	CapK_kinase	CTRL										21	0		False	False	False			0		False
+CTRL_A4GZH9	CapK_kinase	CTRL										14	0		False	False	False			1	integrase	True
+CTRL_A4JAI3	CapK_kinase	CTRL										21	0		False	False	False			1	transposase	True
+CTRL_A4VJL8	ZorC	CTRL										21	0		False	False	False			0		False
+CTRL_B0TQR5	Helicase_nuclease	CTRL										21	0		False	False	False			0		False
+CTRL_B4UFL9	Other_carrier	CTRL										21	0		False	False	False			0		False
+CTRL_C0C541	Small_nuclease_like_240_270	CTRL										21	0		False	False	False			0		False
+CTRL_N8WCQ6	CapK_kinase	CTRL										21	0		False	False	False			0		False
+CTRL_N8XRN8	Helicase_nuclease	CTRL										21	0		False	False	False			1	transposase	True
+CTRL_Q1LHZ8	CapK_kinase	CTRL										21	0		False	False	False			0		False
+CTRL_WP_114797382.1	XPB_like_helicase	CTRL										21	1	RM	True	True	True			3	integrase;phage_structural_lysis	True
+CTRL_WP_134307347.1	ZorC	CTRL										21	0		False	False	False			0		False
+CTRL_WP_231357429.1	ZorC	CTRL										21	0		False	False	False			0		False
+CTRL_WP_432336171.1	ZorC	CTRL										21	1	Retron	True	True	True			1	integrase_transposase;transposase	True
+CTRL_WP_457273736.1	ZorC	CTRL										21	0		False	False	False			4	conjugation_T4SS	True
+CTRL_WP_489378147.1	ZorC	CTRL										21	0		False	False	False			0		False
+CTRL_WP_499043704.1	ZorC	CTRL										21	0		False	False	False			0		False
+CTRL_WP_506707565.1	ZorC	CTRL										9	0		False	False	False			0		False
+CTRL_WP_517382689.1	ZorC	CTRL										21	0		False	False	False			0		False
+CTRL_WP_524213495.1	ZorC	CTRL										3	0		False	False	False			0		False
+CTRL_WP_533474771.1	ZorC	CTRL										21	0		False	False	False			0		False

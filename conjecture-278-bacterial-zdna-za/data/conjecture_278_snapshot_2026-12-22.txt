@@ -1,0 +1,170 @@
+# Snapshot of Anthropic Claude Conjecture #278
+# URL: https://conjectures.claude.com/genome-gazing/278
+# Archived: 2026-12-22
+========================================================================
+
+Bacterial defense proteins may use ADAR1-like domains to sense viral Z-DNA · Claude Conjectures
+
+Bacterial defense proteins may use ADAR1-like domains to sense viral Z-DNA
+
+Outcome
+
+Grant in review
+
+Significance if true
+
+The DNA double helix is normally right-handed, but some sequences can adopt a left-handed form called Z-DNA. In animal cells, left-handed DNA and RNA serve as signs of viral infection and are detected by a small protein domain, Zα. A similar domain is found in a few homologs of ZorC, a DNA-binding protein of the antiphage system Zorya, and in helicases and other proteins from many bacterial phyla. Some carriers are encoded in or near defense islands, clusters of antiphage genes. If the conjecture is correct, this domain would allow some bacterial defense proteins to recognize phage DNA in the Z-form. The handedness of DNA could thus be a sign of viral infection in bacteria, as it is in animals.
+
+Summary
+
+Zα is a winged-helix domain of interferon-pathway proteins such as ADAR1 and ZBP1 [1], and it makes its central contacts with Z-DNA through a triad of Asn, Tyr, and Trp residues [2]. Zα-like domains have also been reported in bacteria [3][4][5], but some ArsR-family regulators, which are proposed Z-DNA binders, lack the Asn [6], and Lactobacillus domains that lack both Asn and Tyr failed to bind Z-DNA [7] (Fig. 1a). Predicted structures and sequence profiles now reveal the whole triad in a family of bacterial Zα-like domains. Carriers include a few homologs of ZorC, a DNA-binding protein of the antiphage system Zorya [8], as well as helicases, other ATPases, and nuclease-like proteins. Some loci lie near defense genes, as is typical of defense islands, although not significantly more often than matched controls. Of 34 family members chosen without regard to the triad (excluding those in CapK kinases), 24 had all three residues, whereas none of 1,498 weak matches to the family’s profile did (Fig. 1b). A wider census found triad-bearing members in 721 of 178,609 prokaryotic genomes, spanning many phyla. Although most carriers have no known role in defense, in defense proteins such as ZorC the domain may use the triad to sense phage DNA in the Z-form, as Zα detects Z-form nucleic acids in virus-infected animal cells.
+
+Some bacterial Zα-like domains may bind left-handed Z-DNA through the same Asn–Tyr–Trp triad as human ADAR1. (a) ADAR1’s Zα domain contacts Z-DNA through this triad, whereas Lactobacillus domains lacking Asn and Tyr (Trp position not shown) failed to bind. Domains of some bacterial helicases and other proteins carry the triad, and dashed outlines mark their proposed, untested binding. (b) The triad occurs in 24 of 34 bacterial Zα-like family members chosen without regard to it (excluding CapK kinase domains), but in none of 1,498 controls, which are weak matches (12–21 bits) drawn at random from the same masked search. (c) Predicted structures of five bacterial or metagenomic Zα-like domains, selected partly for the triad, match seal ZBP1 Zα with structural similarity z-scores of 9.5–10.3. The negative controls are the best decoy fold (the top-scoring decoy structure for one of these domains) and an RNA-binding fold (fish ADAR1’s double-stranded RNA-binding domain), which score 2.0 and 0.1, respectively.
+
+Supporting evidence
+
+In predicted structures, some bacterial and metagenomic domains share both the fold of Zα and its three central Z-DNA contact residues.
+
+Models of five bacterial or metagenomic domains closely matched the Zα domain of seal ZBP1, with structural similarity z-scores of 9.5–10.3 (Figs. 1c, 2b). A separate set of Zα-like models likewise matched the crystal structure of ADAR1 Zα (TM-scores 0.74–0.83; Fig. 2a). However, many proteins share this winged-helix fold, so the case for Z-DNA binding rests on the central contact residues, which in human ADAR1 are Asn173, Tyr177 and Trp195 [2]. This triad occupied the equivalent positions in all five domains, which were selected partly for it, and in 74 of 76 similarly selected Zα-like domains from multidomain proteins (Fig. 2c). By contrast, the triad is unusual in winged helices as a whole. Even among predicted protein fragments that align with Zα, only 9 of 6,386 had the triad, including these five domains (Fig. 2c). Where this rare triad has been studied, it is associated with recognition of the Z-form: a survey of published assays identified nine natural triad-bearing domains, all from eukaryotes or viruses, and every one bound or induced Z-form nucleic acid. Bacterial domains with the same triad are therefore candidates for Z-DNA binding.
+
+In the antiphage system Zorya, ZorC and the nuclease ZorD are proposed to target and degrade invading phage DNA [8]. One of the five modeled domains forms the C-terminus of a Marinomonas fungiae ZorC homolog. ZorC of Pseudomonas aeruginosa DSM 24068 (strain PA7, now P. paraeruginosa; WP_023096322.1) also carries the triad (Asn631, Tyr635, Trp650), and this strain’s Zorya system showed antiphage activity when cloned in Escherichia coli [8]. Of 42 loci examined, 18 lay near a defense gene, compared with 13.2 expected from same-family proteins lacking the domain (P = 0.06). A Zα-like domain could let a defense protein recognize phage DNA that flips to the Z-form under the negative supercoiling generated by transcription. However, the proposed sensor in Zorya is the membrane complex ZorAB, and E. coli Zorya blocks phages [8] although its DNA-binding ZorC has no match to the Zα-like family’s sequence profiles. No study was found that shows Z-DNA in a phage-infected bacterium.
+
+In predicted structures, some bacterial and metagenomic domains share Zα’s fold and Z-DNA contact residues, although their binding is untested. (a) One example, a predicted ZorC homolog domain (orange, AlphaFold DB A0A0K6ILA5), is superposed on solved human ADAR1 Zα (gray, PDB 1QBJ) on Z-DNA. The TM-score is 0.76, normalized by the predicted domain’s length. Unaligned parts are pale. Dots mark ADAR1’s Asn173, Tyr177 and Trp195 and their counterparts Asn545, Tyr549 and Trp565. The ZorC assignment is an interpretation, and UniProt lists an EH_Signature domain. (b) Five domains match seal ZBP1 Zα with structural similarity z-scores of 10.3, 9.9, 9.8, 9.6, and 9.5, compared with 2.0 for the control, the best of one domain’s 50 decoy structures. (c) Human ADAR1 contacts Z-DNA through an Asn–Tyr–Trp triad. Among domains selected partly for this triad, it occurs in all five and in 74 of 76 from multidomain proteins. In the background control (protein fragments aligning with Zα), only 9 of 6,386 have the triad, including those five domains.
+
+Limitations. Predicted structures do not establish Z-DNA binding, and the bacterial domains could instead recognize right-handed B-DNA. Three arbitrary three-residue combinations were even more enriched than the triad, and a structure search found weaker-than-predicted enrichment.
+
+Data UniProt; Protein Data Bank; SCOPe and ECOD
+
+Inputs The Zα domains of seal ZBP1 (A0A2Y9G3B4, residues 12–68) and ADAR1 (PDB 1QBJ), and the dsRBD of fish ADAR1 (A0A2U9NUF7, residues 623–688). Five bacterial or metagenomic domains for comparison with ZBP1 (A0A6J6L6F9, A0A1V6HV79, A0A0K6ILA5, A0A1I0Y641, A0A7W4FGZ6), and a separate set of five models for comparison with ADAR1. ZorC of strain PA7 (WP_023096322.1). A sixth domain (A0A009PSZ3, residues 1–60) joined the first five in the comparison with 82 winged-helix families, and took the place of A0A7W4FGZ6 among the five tested for their closest matches by shape. Predicted structures of 76 Zα-like domains from multidomain (fusion) proteins, 6,386 fragments, and 1,271,861 protein families. Solved winged helices from SCOPe a.4.5 and ECOD.
+
+Method Predicted structures were superposed on Zα and scored by z-score and TM-score, with reversed sequences, 50 decoys, and the dsRBD as controls. The number of triads expected by chance was calculated from the frequency of each residue at its position (Asn 4.7%, Tyr 1.9%, Trp 11%). Custom programs searched for the triad in the solved winged helices and, in the separate structure search, in the protein family models.
+
+Outputs For each domain, its structural similarity to Zα and its residues at the ADAR1 contact positions. For each set of structures, the number of domains with the triad.
+
+Sequence profiles identify a wider bacterial family of Zα-like domains, whose members usually retain the Asn–Tyr–Trp triad of contact residues.
+
+The resemblance to Zα extends from structure to sequence: a profile built from 63 Zα-like domains of prokaryotes and metagenomes matched animal Zα (E = 4 × 10⁻¹¹) more strongly than it matched other winged helices (best E = 2 × 10⁻⁴). Domains of this Zα-like family occur in several types of protein, including helicases, helicase–nucleases, GHKL ATPases, CapK kinases, and occasional homologs of ZorC, a DNA-binding anti-phage protein [8]. To count the triad without selecting for it, family members were compiled with the triad’s three positions masked (hidden from the search). As predicted, most had the triad (24 of 34, excluding CapK domains), whereas none of 1,498 weak matches to the masked profile (12–21 bits, drawn at random) did (Fig. 3a). In the census described below, 542 of 810 domains that scored at least 40 bits and best matched a profile built from bacterial domains (67%) had the triad, or 257 of 474 (54%) without proteins the size of the nuclease-like protein. Across the family, Trp was almost always present, but protein types differed in how often they retained both Asn and Tyr (Fig. 3b). Retention was high in small UvrD-type helicases (16 of 16 genera) and a small nuclease-like protein (72 of 76 genera). It was intermediate in helicase–nucleases and ZorC homologs (about half of genera) and low in XPB-like helicases (30 of 92 genera) and CapK kinases (15 of 79 genera, Pseudomonadota only). Across these six protein types, about half of the genera (225 of 431) retained both residues. Thus, although unevenly retained, the triad is far more common in this family than in other winged helices.
+
+Bacterial Zα-like domains usually retain the Asn–Tyr–Trp triad, through which animal Zα contacts Z-DNA. (a) The triad occurred in 24 of 34 Zα-like domains (71%) compiled without selecting for it, excluding those of CapK kinases, and in none of 1,498 weak matches to the masked profile (control). (b) Zα-like domains retained both Asn and Tyr in 100% of genera for small UvrD-type helicases, 95% for a small nuclease-like protein, 55% for helicase–nucleases and homologs of the anti-phage protein ZorC, 33% for XPB-like helicases, and 19% for CapK kinases (Pseudomonadota only). Trp was almost always present.
+
+Limitations. The resemblance to Zα could reflect convergent evolution [3]. Zα was the best-matching Pfam family for only 6 of 530 triad-bearing domains once the triad was masked, down from 211 of 669 before masking.
+
+Data Pfam; Swiss-Prot; NCBI RefSeq proteins
+
+Inputs The 63 Zα-like domains, Swiss-Prot and a database of 1.77 million protein chains. Pfam helix-turn-helix profiles (clan CL0123), including Zα (PF02295). The 59 sequence clusters, including Gaiella WP_114797382.1. Two separately compiled masked sets of 22 and 12 family members, and, as controls, 1,498 weak matches to the first set’s masked profile (12–21 bits, drawn at random).
+
+Method Searches were run with the triad masked and unmasked, and hits were ranked by E-value. Custom programs counted triad residues in the clusters. The triad was predicted to occur in at least 50% of the first masked set and 60% of the second. In two types of fusion protein, Asn and Tyr were predicted to change at most half as fast as surface residues. These two tests and the exclusion of CapK were specified in advance.
+
+Outputs The score and rank of Zα in each search. The triad residues of each cluster, domain or genus. The relative rates of change of Asn and Tyr in each protein type.
+
+A census of prokaryotic genomes shows that the triad-bearing domains are rare but widespread, occurring in 32 phyla, most of them bacterial.
+
+A search of 178,609 prokaryotic genomes found only 721 that encode a Zα-like domain with the Asn–Tyr–Trp triad. This low frequency (0.40% of genomes) agreed with that in an initial set of 19,991 other genomes (0.44%; Fig. 4a). Despite their rarity, triad-bearing domains were present in 735 proteins from 380 genera. Chance could explain no more than about 46 of these domains, and the distribution remained broad under a stricter score cutoff, which left 551 domains in 545 genomes from 29 phyla (Fig. 4b). Across the census, the triad-bearing domain occurred most often in a small nuclease-like protein, which was encoded in 256 genomes, chiefly from the phylum Bacillota. For clues to the domain’s function, neighboring genes were examined in separate, smaller sets of loci. Some of these loci lay near anti-phage defense genes, but the association weakened when related proteins without the domain served as matched controls.
+
+Zα-like domains with the Asn–Tyr–Trp triad, through which human ADAR1 contacts Z-DNA, are rare but widespread in prokaryotes. (a) In the census, 721 of 178,609 genomes (0.40%) encode a triad-bearing domain. This fraction is shown enlarged for comparison with that in a separate initial set of 19,991 other genomes (0.44%). (b) The 721 genomes span 32 mostly bacterial phyla, 12 of which are represented by one genome each. A stricter score cutoff (40 bits), which removes weaker matches to the domain’s sequence profiles, leaves 545 genomes from 29 phyla.
+
+Limitations. The exact taxonomic range is uncertain because 12 of the 32 phyla rest on one genome each. A CapK kinase responded normally to mitomycin C after deletion of its atypical Zα-like domain [9].
+
+Data GTDB release 232; Genome G+C content; Defense gene loci
+
+Inputs For the census, 178,609 of the 199,923 species representatives in Genome Taxonomy Database (GTDB) release 232, and a nonoverlapping initial set of 19,991 genomes. For defense genes, 42 loci with matched controls. For Z-prone sequence, 66 loci of the aromatic-wing domain subtype and 183 genomes.
+
+Method Genomes were searched with nine profiles in which the triad was masked, and hits were then required to have Asn, Tyr and Trp at the ADAR1 positions. The stricter cutoff was 40 bits. In a test specified in advance, the frequency was predicted to lie within twofold of that in the initial set. Proteins of 240–270 residues with an N-terminal Zα-like domain were grouped by alignment outside this domain, and custom programs counted nearby defense genes. Z-prone sequence, meaning (CA/TG)n and other alternating purine-pyrimidine tracts, was measured against shuffled sequence. Loci were then compared with random 10-kb windows, and genomes were compared with their congeners.
+
+Outputs The number of triad-bearing domains in each genome and taxon. The defense genes near each locus. Observed and expected Z-prone tracts in each 10-kb window and genome.
+
+Potential follow-ups
+
+If some bacterial Zα-like domains bind left-handed Z-DNA as human ADAR1 does…
+
+1. Do bacterial Zα-like proteins cut invading DNA where transcription has turned it left-handed? Foreign DNA is often recognized by sequence or methylation, but shape might also give it away. Z-forming sequences are generally underrepresented in prokaryotic genomes [10], but when inserted into an Escherichia coli plasmid, some turned left-handed upstream of a gene [11], where transcription should underwind DNA. The commonest triad-bearing protein is nuclease-like and might attack such sites in invaders, much as a nuclease fused to human Zα cut underwound plasmids only if they carried Z-forming inserts [12]. Cutting that spares the host could reveal a defense triggered by torsional strain.
+
+2. Can Zα-like proteins released by cell lysis cut the Z-DNA scaffold of biofilms? Bacteria that build a shelter out of unusually durable DNA may also need a way to leave it. Extracellular Z-DNA accumulates in maturing bacterial biofilms and strengthens their matrix [13], and in human dental biofilms this Z-DNA resists mammalian DNase I [14]. Some bacterial proteins that shape DNA inside cells also act in the matrix [15], and if lysis releases the nuclease-like protein, its Zα-like domain might direct cutting to these resistant strands. The answer could show whether some bacteria use DNA handedness to control biofilm dispersal.
+
+References
+
+1. Athanasiadis 2012, Seminars in Cell and Developmental Biology. “Zalpha-domains: At the intersection between RNA editing and innate immunity.” This review described Zα binding left-handed CpG repeats with high affinity and noted that similar domains occur in interferon-pathway proteins throughout vertebrates. Link
+
+2. Lee et al. 2018, Molecules. “Thermodynamic Model for B-Z Transition of DNA Induced by Z-DNA Binding Proteins.” Reviewing Z-DNA binding protein complexes, it reported that conserved N173, Y177, and W195 of human ADAR1 Zα, with equivalents in DLM-1, E3L, and DAI, centrally mediate Z-DNA contact. Link
+
+3. Bartas et al. 2022, International Journal of Molecular Sciences. “Searching for New Z-DNA/Z-RNA Binding Proteins Based on Structural Similarity to Experimentally Validated Zα Domain.” Structural searches found Zα-like folds in bacterial, archaeal, and eukaryotic proteins, which the authors judged mostly unrelated and possibly products of convergent evolution. Link
+
+4. Huang et al. 2019, Frontiers in Genetics. “DprA Is Essential for Natural Competence in Riemerella anatipestifer and Has a Conserved Evolutionary Mechanism.” Bioinformatic analysis assigned Riemerella anatipestifer DprA a C-terminal winged-helix domain labeled Zα; DNA-binding assays used ordinary ssDNA and dsDNA, with no Z-DNA binding tested. Link
+
+5. Nakashima 2019, Journal of Biomedical Science and Engineering. “Presence/Absence of Two Types of Z-DNA Binding Domains in the Genomes of Organisms from Archaea, Bacteria, and Eukaryotes and Its Implications.” A homology survey of 914 bacteria reported the Z-DNA-binding domain family of human ADAR in Firmicutes, Aquificae, Chlorobi, Proteobacteria, and Thermotogae. Link
+
+6. Herbert 2024, Royal Society Open Science. “The ancient Z-DNA and Z-RNA specific Zα fold has evolved modern roles in immunity and transcription through the natural selection of flipons.” Sequence and structure searches placed the canonical Zα fold in Capsaspora, animals, and giant viruses, and found a related fold, with arginine replacing asparagine, in a subset of bacterial ArsR-family regulators. Link
+
+7. Romero et al. 2024, Journal of Biological Chemistry. “Novel Z-DNA binding domains in giant viruses.” Bacterial Zα-like domains carrying Ser and Asn in place of the key Asn and Tyr contacts neither converted B-DNA or A-RNA to Z-form nor bound pre-stabilized Z-nucleic acids. Link
+
+8. Hu et al. 2023, bioRxiv. “Structure and mechanism of Zorya anti-phage defense system.” Cryo-EM and functional studies of type I Zorya showed ZorC binds DNA and ZorD is a nuclease, with all components acting together against phages. Link
+
+9. Chambers et al. 2026, The EMBO Journal. “A DNA damage-activated kinase phosphorylates a transcriptional repressor to control bacterial immune pathway expression.” Deleting CapK’s N-terminal helix-turn-helix domain did not affect mitomycin C-activated reporter expression or CapS phosphorylation. Link
+
+10. Huang and Mrazek 2014, DNA Research. “Assessing Diversity of DNA Structure-Related Sequence Features in Prokaryotic Genomes.” A survey of prokaryotic genomes found that sequence patterns promoting Z-DNA were generally suppressed, whereas palindromes and inverted repeats were overrepresented. Link
+
+11. Rahmouni and Wells 1989, Science. “Stabilization of Z DNA in Vivo by Localized Supercoiling.” In Escherichia coli, CG tracts as short as 12 base pairs formed Z-DNA when cloned upstream of a plasmid’s tet gene, whereas no Z-DNA was detected downstream. Link
+
+12. Kim et al. 1997, Proceedings of the National Academy of Sciences. “Construction of a Z-DNA-specific restriction endonuclease.” An engineered fusion of human ADAR1 Zα and the FokI nuclease domain cleaved negatively supercoiled (underwound) plasmids only when they contained a Z-DNA-forming insert. Link
+
+13. Buzzo et al. 2021, Cell. “Z-form extracellular DNA is a structural component of the bacterial biofilm matrix.” Z-form extracellular DNA accumulated as bacterial biofilms matured and gave the matrix structural integrity, and substances that drive Z-DNA into B-DNA disrupted existing biofilms. Link
+
+14. Evans et al. 2025, npj Biofilms and Microbiomes. “Dental biofilms contain DNase I-resistant Z-DNA and G-quadruplexes but alternative DNase overcomes this resistance.” Z-DNA in human dental biofilms resisted mammalian DNase I, and an experimental nuclease removed DNase I-resistant DNA from Streptococcus mutans biofilms. Link
+
+15. Goodman et al. 2011, Mucosal Immunology. “Biofilms can be dispersed by focusing the immune system on a common family of bacterial nucleoid-associated proteins.” DNABII proteins, which shape DNA inside bacteria, were critical for the integrity of DNA-containing biofilm matrices, and antisera against an Escherichia coli DNABII protein disrupted biofilm matrix in vitro. Link
+
+Data
+
+GTDB release 232
+
+Species-representative bacterial and archaeal genomes searched for the domain
+
+Compared UniProt domains
+
+Seal ZBP1 Zα, six bacterial or metagenome domains, and a fish ADAR1 dsRBD control
+
+A0A2Y9G3B4
+
+A0A6J6L6F9
+
+A0A1V6HV79
+
+A0A0K6ILA5
+
+A0A1I0Y641
+
+A0A7W4FGZ6
+
+A0A009PSZ3
+
+A0A2U9NUF7
+
+Zα structures
+
+ADAR1 Zα bound to Z-DNA, and histone H5 winged helix grafted with Zα contacts
+
+1QBJ
+
+7C0J
+
+Example carrier protein
+
+Gaiella protein whose domain carries Asn, Tyr, Pro, Pro, Trp
+
+WP_114797382.1
+
+Pfam families
+
+Zα domain family and double-stranded RNA-binding domain family
+
+PF02295
+
+PF00035
+
+Tested Lactobacillus domain
+
+Lactobacillus Zα-like domain with Ser and Asn at two contacts; did not bind Z-DNA
+
+A0A0R2BT23
+
+Genome Gazing

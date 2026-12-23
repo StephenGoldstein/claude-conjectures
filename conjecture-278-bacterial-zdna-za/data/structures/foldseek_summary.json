@@ -1,0 +1,2685 @@
+{
+  "za_domains": {
+    "A0A0K6ILA5_Za": {
+      "label": "Marinomonas_ZorC (cited)",
+      "afdb50_top5": [
+        {
+          "rank": 1,
+          "prob": 1.0,
+          "eval": 6.59e-12,
+          "seqId": 100.0,
+          "dbLen": 571,
+          "taxName": "Marinomonas fungiae",
+          "target": "AF-A0A0K6ILA5-F1-model_v6 EH_Signature domain"
+        },
+        {
+          "rank": 2,
+          "prob": 1.0,
+          "eval": 6.223e-08,
+          "seqId": 68.5,
+          "dbLen": 645,
+          "taxName": "Marinomonas piezotolerans",
+          "target": "AF-A0A370UEI2-F1-model_v6 Zorya protein ZorC EH domain-containing protein"
+        },
+        {
+          "rank": 3,
+          "prob": 1.0,
+          "eval": 7.037e-05,
+          "seqId": 34.6,
+          "dbLen": 566,
+          "taxName": "Marinobacter nauticus",
+          "target": "AF-A0A368XSM5-F1-model_v6 DNA 3'-5' helicase"
+        },
+        {
+          "rank": 4,
+          "prob": 1.0,
+          "eval": 0.000628,
+          "seqId": 23.8,
+          "dbLen": 273,
+          "taxName": "Candidatus Iainarchaeum archaeon",
+          "target": "AF-A0A938YYE1-F1-model_v6 Uncharacterized protein"
+        },
+        {
+          "rank": 5,
+          "prob": 1.0,
+          "eval": 0.0006711,
+          "seqId": 19.4,
+          "dbLen": 433,
+          "taxName": "Rheinheimera sp.",
+          "target": "AF-A0A2D5RRW0-F1-model_v6 Zorya protein ZorC EH domain-containing protein"
+        }
+      ],
+      "pdb100": {
+        "n_hits": 819,
+        "za_beats_nonza": true,
+        "first_za": {
+          "rank": 1,
+          "pdb": "3EYI",
+          "prob": 1.0,
+          "eval": 0.003287,
+          "seqId": 21.3,
+          "target": "3eyi-assembly1.cif.gz_B The crystal structure of the second Z-DNA binding domain of human DAI ("
+        },
+        "first_nonza": {
+          "rank": 11,
+          "class": "Other",
+          "pdb": "3O2P",
+          "prob": 1.0,
+          "eval": 0.01323,
+          "seqId": 22.5,
+          "target": "3o2p-assembly3.cif.gz_E A Dual E3 Mechanism for Rub1 Ligation to Cdc53: Dcn1(P)-Cdc53(WHB)"
+        },
+        "top20_za_count": 14,
+        "top20_class_breakdown": {
+          "Z-alpha": 14,
+          "Other": 3,
+          "Fur_wHTH": 2,
+          "Other_wHTH": 1
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "class": "Z-alpha",
+            "pdb": "3EYI",
+            "prob": 1.0,
+            "eval": 0.003287,
+            "seqId": 21.3,
+            "target": "3eyi-assembly1.cif.gz_B The crystal structure of the second Z-DNA binding domain of human "
+          },
+          {
+            "rank": 2,
+            "class": "Z-alpha",
+            "pdb": "4WCG",
+            "prob": 1.0,
+            "eval": 0.002521,
+            "seqId": 26.4,
+            "target": "4wcg-assembly1.cif.gz_A The binding mode of Cyprinid Herpesvirus3 ORF112-Zalpha to Z-DNA"
+          },
+          {
+            "rank": 3,
+            "class": "Z-alpha",
+            "pdb": "7C0I",
+            "prob": 1.0,
+            "eval": 0.008319,
+            "seqId": 21.2,
+            "target": "7c0i-assembly1.cif.gz_A Crystal structure of chimeric mutant of E3L in complex with Z-DNA"
+          },
+          {
+            "rank": 4,
+            "class": "Z-alpha",
+            "pdb": "4KA4",
+            "prob": 1.0,
+            "eval": 0.01015,
+            "seqId": 22.9,
+            "target": "4ka4-assembly1.cif.gz_A Crystal structure of a proteolytically defined Zbeta domain of hum"
+          },
+          {
+            "rank": 5,
+            "class": "Z-alpha",
+            "pdb": "7VIV",
+            "prob": 1.0,
+            "eval": 0.007785,
+            "seqId": 21.9,
+            "target": "7viv-assembly1.cif.gz_A Crystal structure of the I73R from African Swine Fever Virus"
+          }
+        ]
+      }
+    },
+    "A0A6J6L6F9_Za": {
+      "label": "Metagenome_YbjN-Za (cited)",
+      "afdb50_top5": [
+        {
+          "rank": 1,
+          "prob": 1.0,
+          "eval": 2.849e-11,
+          "seqId": 100.0,
+          "dbLen": 219,
+          "taxName": "Actinomycetes bacterium",
+          "target": "AF-A0A6L6CWG0-F1-model_v6 Uncharacterized protein"
+        },
+        {
+          "rank": 2,
+          "prob": 1.0,
+          "eval": 4.429e-06,
+          "seqId": 57.1,
+          "dbLen": 139,
+          "taxName": "freshwater metagenome",
+          "target": "AF-A0A6J6EQC2-F1-model_v6 Unannotated protein"
+        },
+        {
+          "rank": 3,
+          "prob": 1.0,
+          "eval": 0.00418,
+          "seqId": 28.8,
+          "dbLen": 67,
+          "taxName": "Actinomycetota bacterium",
+          "target": "AF-A0A938DMB5-F1-model_v6 MarR family transcriptional regulator"
+        },
+        {
+          "rank": 4,
+          "prob": 1.0,
+          "eval": 0.001526,
+          "seqId": 25.3,
+          "dbLen": 230,
+          "taxName": "Actinomycetes bacterium",
+          "target": "AF-A0A7K1DR30-F1-model_v6 Uncharacterized protein"
+        },
+        {
+          "rank": 5,
+          "prob": 1.0,
+          "eval": 0.014,
+          "seqId": 34.6,
+          "dbLen": 517,
+          "taxName": "Gaiella occulta",
+          "target": "AF-A0A7M2YU36-F1-model_v6 DNA or RNA helicase of superfamily II"
+        }
+      ],
+      "pdb100": {
+        "n_hits": 881,
+        "za_beats_nonza": true,
+        "first_za": {
+          "rank": 1,
+          "pdb": "3F23",
+          "prob": 1.0,
+          "eval": 0.001361,
+          "seqId": 28.3,
+          "target": "3f23-assembly1.cif.gz_A Crystal structure of Zalpha in complex with d(CGGCCG)"
+        },
+        "first_nonza": {
+          "rank": 10,
+          "class": "Other_wHTH",
+          "pdb": "2D1H",
+          "prob": 1.0,
+          "eval": 0.0102,
+          "seqId": 25.3,
+          "target": "2d1h-assembly1.cif.gz_B Crystal structure of ST1889 protein from thermoacidophilic archaeon Sul"
+        },
+        "top20_za_count": 17,
+        "top20_class_breakdown": {
+          "Z-alpha": 17,
+          "Other_wHTH": 1,
+          "ArsR_wHTH": 2
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "class": "Z-alpha",
+            "pdb": "3F23",
+            "prob": 1.0,
+            "eval": 0.001361,
+            "seqId": 28.3,
+            "target": "3f23-assembly1.cif.gz_A Crystal structure of Zalpha in complex with d(CGGCCG)"
+          },
+          {
+            "rank": 2,
+            "class": "Z-alpha",
+            "pdb": "3F21",
+            "prob": 1.0,
+            "eval": 0.003046,
+            "seqId": 28.3,
+            "target": "3f21-assembly1.cif.gz_A Crystal structure of Zalpha in complex with d(CACGTG)"
+          },
+          {
+            "rank": 3,
+            "class": "Z-alpha",
+            "pdb": "4KMF",
+            "prob": 1.0,
+            "eval": 0.007294,
+            "seqId": 19.6,
+            "target": "4kmf-assembly1.cif.gz_A-2 Crystal structure of Zalpha domain from Carassius auratus PKZ in"
+          },
+          {
+            "rank": 4,
+            "class": "Z-alpha",
+            "pdb": "1QGP",
+            "prob": 1.0,
+            "eval": 0.003726,
+            "seqId": 26.5,
+            "target": "1qgp-assembly1.cif.gz_A NMR STRUCTURE OF THE Z-ALPHA DOMAIN OF ADAR1, 15 STRUCTURES"
+          },
+          {
+            "rank": 5,
+            "class": "Z-alpha",
+            "pdb": "3F22",
+            "prob": 1.0,
+            "eval": 0.007294,
+            "seqId": 28.3,
+            "target": "3f22-assembly2.cif.gz_C Crystal structure of Zalpha in complex with d(CGTACG)"
+          }
+        ]
+      }
+    },
+    "A0A1V6HV79_Za": {
+      "label": "Acidobacteria_RecD (cited)",
+      "afdb50_top5": [
+        {
+          "rank": 1,
+          "prob": 1.0,
+          "eval": 7.214e-14,
+          "seqId": 100.0,
+          "dbLen": 1142,
+          "taxName": "Acidobacteria bacterium ADurb.Bin051",
+          "target": "AF-A0A1V6HV79-F1-model_v6 RecBCD enzyme subunit RecD"
+        },
+        {
+          "rank": 2,
+          "prob": 1.0,
+          "eval": 1.211e-05,
+          "seqId": 31.4,
+          "dbLen": 127,
+          "taxName": "Spirochaetota bacterium",
+          "target": "AF-A0A933UYZ3-F1-model_v6 Uncharacterized protein"
+        },
+        {
+          "rank": 3,
+          "prob": 1.0,
+          "eval": 0.0006808,
+          "seqId": 19.6,
+          "dbLen": 125,
+          "taxName": "Sphingorhabdus contaminans",
+          "target": "AF-A0A553WC13-F1-model_v6 Uncharacterized protein"
+        },
+        {
+          "rank": 4,
+          "prob": 1.0,
+          "eval": 0.001994,
+          "seqId": 29.2,
+          "dbLen": 69,
+          "taxName": "Acidobacteriota bacterium",
+          "target": "AF-A0A2V9SDU9-F1-model_v6 Uncharacterized protein"
+        },
+        {
+          "rank": 5,
+          "prob": 1.0,
+          "eval": 0.001524,
+          "seqId": 25.3,
+          "dbLen": 389,
+          "taxName": "Ornithorhynchus anatinus",
+          "target": "AF-A0A6I8NHU7-F1-model_v6 Z-DNA binding protein 1"
+        }
+      ],
+      "pdb100": {
+        "n_hits": 670,
+        "za_beats_nonza": false,
+        "first_za": {
+          "rank": 2,
+          "pdb": "7VIV",
+          "prob": 1.0,
+          "eval": 0.01865,
+          "seqId": 20.2,
+          "target": "7viv-assembly1.cif.gz_A Crystal structure of the I73R from African Swine Fever Virus"
+        },
+        "first_nonza": {
+          "rank": 1,
+          "class": "Other_Bact_Arch_wHTH",
+          "pdb": "6QFD",
+          "prob": 1.0,
+          "eval": 0.005205,
+          "seqId": 22.9,
+          "target": "6qfd-assembly1.cif.gz_A The complex structure of hsRosR-S4 (vng0258/RosR-S4)"
+        },
+        "top20_za_count": 6,
+        "top20_class_breakdown": {
+          "Other_Bact_Arch_wHTH": 5,
+          "Z-alpha": 6,
+          "Fur_wHTH": 4,
+          "Other_wHTH": 2,
+          "Other": 3
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "class": "Other_Bact_Arch_wHTH",
+            "pdb": "6QFD",
+            "prob": 1.0,
+            "eval": 0.005205,
+            "seqId": 22.9,
+            "target": "6qfd-assembly1.cif.gz_A The complex structure of hsRosR-S4 (vng0258/RosR-S4)"
+          },
+          {
+            "rank": 2,
+            "class": "Z-alpha",
+            "pdb": "7VIV",
+            "prob": 1.0,
+            "eval": 0.01865,
+            "seqId": 20.2,
+            "target": "7viv-assembly1.cif.gz_A Crystal structure of the I73R from African Swine Fever Virus"
+          },
+          {
+            "rank": 3,
+            "class": "Other_Bact_Arch_wHTH",
+            "pdb": "6QIL",
+            "prob": 1.0,
+            "eval": 0.01019,
+            "seqId": 24.6,
+            "target": "6qil-assembly2.cif.gz_C The complex structure of hsRosR-S1 (VNG0258H/RosR-S1)"
+          },
+          {
+            "rank": 4,
+            "class": "Z-alpha",
+            "pdb": "7VWV",
+            "prob": 1.0,
+            "eval": 0.02984,
+            "seqId": 21.7,
+            "target": "7vwv-assembly2.cif.gz_B The crystal structure of African swine fever virus I73R"
+          },
+          {
+            "rank": 5,
+            "class": "Z-alpha",
+            "pdb": "2LNB",
+            "prob": 0.999,
+            "eval": 0.02609,
+            "seqId": 26.9,
+            "target": "2lnb-assembly1.cif.gz_A Solution NMR structure of N-terminal domain (6-74) of human ZBP1 p"
+          }
+        ]
+      }
+    },
+    "A0A1I0Y641_Za": {
+      "label": "Cellulomonas_Unchar (cited)",
+      "afdb50_top5": [
+        {
+          "rank": 1,
+          "prob": 1.0,
+          "eval": 7.862e-12,
+          "seqId": 100.0,
+          "dbLen": 304,
+          "taxName": "Cellulomonas marina",
+          "target": "AF-A0A1I0Y641-F1-model_v6 Uncharacterized protein"
+        },
+        {
+          "rank": 2,
+          "prob": 1.0,
+          "eval": 0.002528,
+          "seqId": 35.4,
+          "dbLen": 539,
+          "taxName": "Micromonospora sediminimaris",
+          "target": "AF-A0A9W5UQD2-F1-model_v6 Superfamily II DNA or RNA helicase"
+        },
+        {
+          "rank": 3,
+          "prob": 1.0,
+          "eval": 0.003539,
+          "seqId": 23.8,
+          "dbLen": 294,
+          "taxName": "Phycisphaerae bacterium",
+          "target": "AF-A0A2E1U903-F1-model_v6 Helicase ATP-binding domain-containing protein (Fragment)"
+        },
+        {
+          "rank": 4,
+          "prob": 1.0,
+          "eval": 0.006938,
+          "seqId": 21.8,
+          "dbLen": 208,
+          "taxName": "Nitrososphaerales archaeon",
+          "target": "AF-A0A7C4WTN5-F1-model_v6 SnoaL-like domain-containing protein"
+        },
+        {
+          "rank": 5,
+          "prob": 1.0,
+          "eval": 0.0053,
+          "seqId": 23.6,
+          "dbLen": 295,
+          "taxName": "Ktedonobacter sp.",
+          "target": "AF-A0A3D2J9V1-F1-model_v6 Exonuclease domain-containing protein (Fragment)"
+        }
+      ],
+      "pdb100": {
+        "n_hits": 534,
+        "za_beats_nonza": true,
+        "first_za": {
+          "rank": 1,
+          "pdb": "7VWV",
+          "prob": 1.0,
+          "eval": 0.001234,
+          "seqId": 27.9,
+          "target": "7vwv-assembly2.cif.gz_B The crystal structure of African swine fever virus I73R"
+        },
+        "first_nonza": {
+          "rank": 4,
+          "class": "Other_Bact_Arch_wHTH",
+          "pdb": "5BQT",
+          "prob": 0.998,
+          "eval": 0.03823,
+          "seqId": 18.3,
+          "target": "5bqt-assembly1.cif.gz_B Structure of TrmBL2, an archaeal chromatin protein, shows a novel mode "
+        },
+        "top20_za_count": 12,
+        "top20_class_breakdown": {
+          "Z-alpha": 12,
+          "Other_Bact_Arch_wHTH": 3,
+          "Other_wHTH": 2,
+          "Fur_wHTH": 1,
+          "Other": 1,
+          "ArsR_wHTH": 1
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "class": "Z-alpha",
+            "pdb": "7VWV",
+            "prob": 1.0,
+            "eval": 0.001234,
+            "seqId": 27.9,
+            "target": "7vwv-assembly2.cif.gz_B The crystal structure of African swine fever virus I73R"
+          },
+          {
+            "rank": 2,
+            "class": "Z-alpha",
+            "pdb": "7VIV",
+            "prob": 1.0,
+            "eval": 0.001977,
+            "seqId": 27.9,
+            "target": "7viv-assembly1.cif.gz_A Crystal structure of the I73R from African Swine Fever Virus"
+          },
+          {
+            "rank": 3,
+            "class": "Z-alpha",
+            "pdb": "5ZU1",
+            "prob": 0.998,
+            "eval": 0.02921,
+            "seqId": 25.3,
+            "target": "5zu1-assembly1.cif.gz_C Crystal Structure of BZ junction in diverse sequence"
+          },
+          {
+            "rank": 4,
+            "class": "Other_Bact_Arch_wHTH",
+            "pdb": "5BQT",
+            "prob": 0.998,
+            "eval": 0.03823,
+            "seqId": 18.3,
+            "target": "5bqt-assembly1.cif.gz_B Structure of TrmBL2, an archaeal chromatin protein, shows a novel "
+          },
+          {
+            "rank": 5,
+            "class": "Z-alpha",
+            "pdb": "3F22",
+            "prob": 0.998,
+            "eval": 0.0273,
+            "seqId": 26.4,
+            "target": "3f22-assembly2.cif.gz_C Crystal structure of Zalpha in complex with d(CGTACG)"
+          }
+        ]
+      }
+    },
+    "A0A009PSZ3_Za": {
+      "label": "Acinetobacter_unchar_280aa (cited)",
+      "afdb50_top5": [
+        {
+          "rank": 1,
+          "prob": 1.0,
+          "eval": 6.219e-10,
+          "seqId": 100.0,
+          "dbLen": 280,
+          "taxName": "Acinetobacter baumannii 625974",
+          "target": "AF-A0A009PSZ3-F1-model_v6 Uncharacterized protein"
+        },
+        {
+          "rank": 2,
+          "prob": 1.0,
+          "eval": 8.022e-09,
+          "seqId": 93.3,
+          "dbLen": 952,
+          "taxName": "Acinetobacter genomosp. 33YU",
+          "target": "AF-A0A1V2USF3-F1-model_v6 DNA helicase (Fragment)"
+        },
+        {
+          "rank": 3,
+          "prob": 1.0,
+          "eval": 1.395e-08,
+          "seqId": 91.5,
+          "dbLen": 540,
+          "taxName": "Acinetobacter johnsonii",
+          "target": "AF-A0AA42MCU9-F1-model_v6 AAA family ATPase (Fragment)"
+        },
+        {
+          "rank": 4,
+          "prob": 1.0,
+          "eval": 1.601e-08,
+          "seqId": 94.9,
+          "dbLen": 90,
+          "taxName": "Gammaproteobacteria bacterium",
+          "target": "AF-A0A972S7V0-F1-model_v6 Uncharacterized protein (Fragment)"
+        },
+        {
+          "rank": 5,
+          "prob": 1.0,
+          "eval": 2.983e-08,
+          "seqId": 93.3,
+          "dbLen": 702,
+          "taxName": "Acinetobacter sp. COS3",
+          "target": "AF-U7GXZ5-F1-model_v6 DNA2/NAM7 helicase helicase domain-containing protein"
+        }
+      ],
+      "pdb100": {
+        "n_hits": 883,
+        "za_beats_nonza": true,
+        "first_za": {
+          "rank": 1,
+          "pdb": "4WCG",
+          "prob": 1.0,
+          "eval": 0.005737,
+          "seqId": 26.4,
+          "target": "4wcg-assembly1.cif.gz_A The binding mode of Cyprinid Herpesvirus3 ORF112-Zalpha to Z-DNA"
+        },
+        "first_nonza": {
+          "rank": 6,
+          "class": "MarR_wHTH",
+          "pdb": "5HSO",
+          "prob": 1.0,
+          "eval": 0.0346,
+          "seqId": 17.3,
+          "target": "5hso-assembly1.cif.gz_C Crystal structure of MYCOBACTERIUM TUBERCULOSIS MARR FAMILY PROTEIN Rv2"
+        },
+        "top20_za_count": 8,
+        "top20_class_breakdown": {
+          "Z-alpha": 8,
+          "MarR_wHTH": 7,
+          "Other_Bact_Arch_wHTH": 2,
+          "Other_wHTH": 1,
+          "Other": 1,
+          "ArsR_wHTH": 1
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "class": "Z-alpha",
+            "pdb": "4WCG",
+            "prob": 1.0,
+            "eval": 0.005737,
+            "seqId": 26.4,
+            "target": "4wcg-assembly1.cif.gz_A The binding mode of Cyprinid Herpesvirus3 ORF112-Zalpha to Z-DNA"
+          },
+          {
+            "rank": 2,
+            "class": "Z-alpha",
+            "pdb": "4WCG",
+            "prob": 1.0,
+            "eval": 0.01145,
+            "seqId": 27.2,
+            "target": "4wcg-assembly1.cif.gz_B The binding mode of Cyprinid Herpesvirus3 ORF112-Zalpha to Z-DNA"
+          },
+          {
+            "rank": 3,
+            "class": "Z-alpha",
+            "pdb": "4KA4",
+            "prob": 1.0,
+            "eval": 0.03014,
+            "seqId": 26.7,
+            "target": "4ka4-assembly1.cif.gz_A Crystal structure of a proteolytically defined Zbeta domain of hum"
+          },
+          {
+            "rank": 4,
+            "class": "Z-alpha",
+            "pdb": "4KMF",
+            "prob": 1.0,
+            "eval": 0.01145,
+            "seqId": 30.9,
+            "target": "4kmf-assembly1.cif.gz_A-2 Crystal structure of Zalpha domain from Carassius auratus PKZ in"
+          },
+          {
+            "rank": 5,
+            "class": "Z-alpha",
+            "pdb": "3EYI",
+            "prob": 1.0,
+            "eval": 0.03014,
+            "seqId": 27.2,
+            "target": "3eyi-assembly1.cif.gz_B The crystal structure of the second Z-DNA binding domain of human "
+          }
+        ]
+      }
+    },
+    "A6VE71_Za": {
+      "label": "PA7_ZorC WP_023096322.1 (cited)",
+      "afdb50_top5": [
+        {
+          "rank": 1,
+          "prob": 1.0,
+          "eval": 9.499e-08,
+          "seqId": 66.6,
+          "dbLen": 662,
+          "taxName": "Metapseudomonas lalkuanensis",
+          "target": "AF-A0A5J6QR66-F1-model_v6 Zorya protein ZorC EH domain-containing protein"
+        },
+        {
+          "rank": 2,
+          "prob": 1.0,
+          "eval": 1.507e-07,
+          "seqId": 56.5,
+          "dbLen": 416,
+          "taxName": "Stutzerimonas stutzeri A1501",
+          "target": "AF-A4VJL8-F1-model_v6 Zorya protein ZorC EH domain-containing protein"
+        },
+        {
+          "rank": 3,
+          "prob": 1.0,
+          "eval": 2.552e-07,
+          "seqId": 57.9,
+          "dbLen": 752,
+          "taxName": "Stutzerimonas stutzeri CCUG 29243",
+          "target": "AF-I4CRV1-F1-model_v6 Zorya protein ZorC EH domain-containing protein"
+        },
+        {
+          "rank": 4,
+          "prob": 1.0,
+          "eval": 1.325e-06,
+          "seqId": 46.3,
+          "dbLen": 813,
+          "taxName": "Shewanella xiamenensis",
+          "target": "AF-A0AAE4Q4F5-F1-model_v6 EH signature domain-containing protein"
+        },
+        {
+          "rank": 5,
+          "prob": 1.0,
+          "eval": 9.565e-06,
+          "seqId": 36.2,
+          "dbLen": 328,
+          "taxName": "Pseudomonas caspiana",
+          "target": "AF-A0A1Y3P1Q5-F1-model_v6 Uncharacterized protein"
+        }
+      ],
+      "pdb100": {
+        "n_hits": 846,
+        "za_beats_nonza": false,
+        "first_za": {
+          "rank": 8,
+          "pdb": "4WCG",
+          "prob": 1.0,
+          "eval": 0.0151,
+          "seqId": 25.0,
+          "target": "4wcg-assembly1.cif.gz_A The binding mode of Cyprinid Herpesvirus3 ORF112-Zalpha to Z-DNA"
+        },
+        "first_nonza": {
+          "rank": 1,
+          "class": "Other_Bact_Arch_wHTH",
+          "pdb": "7OYK",
+          "prob": 1.0,
+          "eval": 0.01324,
+          "seqId": 18.7,
+          "target": "7oyk-assembly1.cif.gz_AAA DNA-binding domain of CggR in complex with the DNA operator"
+        },
+        "top20_za_count": 1,
+        "top20_class_breakdown": {
+          "Other_Bact_Arch_wHTH": 2,
+          "MarR_wHTH": 9,
+          "Z-alpha": 1,
+          "Other_wHTH": 6,
+          "Other": 1,
+          "Fur_wHTH": 1
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "class": "Other_Bact_Arch_wHTH",
+            "pdb": "7OYK",
+            "prob": 1.0,
+            "eval": 0.01324,
+            "seqId": 18.7,
+            "target": "7oyk-assembly1.cif.gz_AAA DNA-binding domain of CggR in complex with the DNA operator"
+          },
+          {
+            "rank": 2,
+            "class": "MarR_wHTH",
+            "pdb": "5HSO",
+            "prob": 1.0,
+            "eval": 0.006004,
+            "seqId": 21.1,
+            "target": "5hso-assembly1.cif.gz_C Crystal structure of MYCOBACTERIUM TUBERCULOSIS MARR FAMILY PROTEI"
+          },
+          {
+            "rank": 3,
+            "class": "MarR_wHTH",
+            "pdb": "1LNW",
+            "prob": 1.0,
+            "eval": 0.01086,
+            "seqId": 13.2,
+            "target": "1lnw-assembly3.cif.gz_F CRYSTAL STRUCTURE OF THE MEXR REPRESSOR OF THE MEXAB-OPRM MULTIDRU"
+          },
+          {
+            "rank": 4,
+            "class": "MarR_wHTH",
+            "pdb": "2QWW",
+            "prob": 1.0,
+            "eval": 0.0151,
+            "seqId": 10.4,
+            "target": "2qww-assembly2.cif.gz_C Crystal structure of multiple antibiotic-resistance repressor (Mar"
+          },
+          {
+            "rank": 5,
+            "class": "MarR_wHTH",
+            "pdb": "5HSM",
+            "prob": 1.0,
+            "eval": 0.0116,
+            "seqId": 21.9,
+            "target": "5hsm-assembly1.cif.gz_A-2 CRYSTAL STRUCTURE OF MYCOBACTERIUM TUBERCULOSIS MARR FAMILY PROT"
+          }
+        ]
+      }
+    },
+    "A0A7M2YU36_Za": {
+      "label": "Gaiella_DEAD-Hel WP_114797382.1 (cited)",
+      "afdb50_top5": [
+        {
+          "rank": 1,
+          "prob": 1.0,
+          "eval": 7.693e-11,
+          "seqId": 100.0,
+          "dbLen": 517,
+          "taxName": "Gaiella occulta",
+          "target": "AF-A0A7M2YU36-F1-model_v6 DNA or RNA helicase of superfamily II"
+        },
+        {
+          "rank": 2,
+          "prob": 1.0,
+          "eval": 0.0002905,
+          "seqId": 40.7,
+          "dbLen": 547,
+          "taxName": "Acidimicrobiaceae bacterium",
+          "target": "AF-A0A7Y3P8X5-F1-model_v6 DEAD/DEAH box helicase family protein"
+        },
+        {
+          "rank": 3,
+          "prob": 1.0,
+          "eval": 0.0008198,
+          "seqId": 29.4,
+          "dbLen": 510,
+          "taxName": "Candidatus Dormiibacterota bacterium",
+          "target": "AF-A0A849IRQ8-F1-model_v6 DEAD/DEAH box helicase"
+        },
+        {
+          "rank": 4,
+          "prob": 1.0,
+          "eval": 0.001528,
+          "seqId": 36.5,
+          "dbLen": 139,
+          "taxName": "freshwater metagenome",
+          "target": "AF-A0A6J6EQC2-F1-model_v6 Unannotated protein"
+        },
+        {
+          "rank": 5,
+          "prob": 1.0,
+          "eval": 0.002014,
+          "seqId": 34.6,
+          "dbLen": 219,
+          "taxName": "Actinomycetes bacterium",
+          "target": "AF-A0A6L6CWG0-F1-model_v6 Uncharacterized protein"
+        }
+      ],
+      "pdb100": {
+        "n_hits": 856,
+        "za_beats_nonza": true,
+        "first_za": {
+          "rank": 1,
+          "pdb": "4KMF",
+          "prob": 1.0,
+          "eval": 0.0005436,
+          "seqId": 33.3,
+          "target": "4kmf-assembly1.cif.gz_A-2 Crystal structure of Zalpha domain from Carassius auratus PKZ in comp"
+        },
+        "first_nonza": {
+          "rank": 17,
+          "class": "MarR_wHTH",
+          "pdb": "4FHT",
+          "prob": 1.0,
+          "eval": 0.01063,
+          "seqId": 21.8,
+          "target": "4fht-assembly1.cif.gz_A Crystal Structure of the PcaV transcriptional regulator from Streptomyc"
+        },
+        "top20_za_count": 17,
+        "top20_class_breakdown": {
+          "Z-alpha": 17,
+          "MarR_wHTH": 1,
+          "ArsR_wHTH": 2
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "class": "Z-alpha",
+            "pdb": "4KMF",
+            "prob": 1.0,
+            "eval": 0.0005436,
+            "seqId": 33.3,
+            "target": "4kmf-assembly1.cif.gz_A-2 Crystal structure of Zalpha domain from Carassius auratus PKZ in"
+          },
+          {
+            "rank": 2,
+            "class": "Z-alpha",
+            "pdb": "3F21",
+            "prob": 1.0,
+            "eval": 0.001086,
+            "seqId": 35.7,
+            "target": "3f21-assembly1.cif.gz_A Crystal structure of Zalpha in complex with d(CACGTG)"
+          },
+          {
+            "rank": 3,
+            "class": "Z-alpha",
+            "pdb": "5ZU1",
+            "prob": 1.0,
+            "eval": 0.001336,
+            "seqId": 35.7,
+            "target": "5zu1-assembly1.cif.gz_C Crystal Structure of BZ junction in diverse sequence"
+          },
+          {
+            "rank": 4,
+            "class": "Z-alpha",
+            "pdb": "3F23",
+            "prob": 1.0,
+            "eval": 0.002323,
+            "seqId": 35.7,
+            "target": "3f23-assembly1.cif.gz_A Crystal structure of Zalpha in complex with d(CGGCCG)"
+          },
+          {
+            "rank": 5,
+            "class": "Z-alpha",
+            "pdb": "3F22",
+            "prob": 1.0,
+            "eval": 0.002323,
+            "seqId": 35.7,
+            "target": "3f22-assembly2.cif.gz_C Crystal structure of Zalpha in complex with d(CGTACG)"
+          }
+        ]
+      }
+    },
+    "A0A7W4FGZ6_Za": {
+      "label": "Psychromonas_ArsR (cited)",
+      "afdb50_top5": [
+        {
+          "rank": 1,
+          "prob": 1.0,
+          "eval": 9.44e-12,
+          "seqId": 100.0,
+          "dbLen": 179,
+          "taxName": "Psychromonas sp. SR45-3",
+          "target": "AF-A0A7W4FGZ6-F1-model_v6 ArsR family transcriptional regulator"
+        },
+        {
+          "rank": 2,
+          "prob": 1.0,
+          "eval": 5.411e-07,
+          "seqId": 45.5,
+          "dbLen": 128,
+          "taxName": "Bisbaumannia pacifica",
+          "target": "AF-A0ABD4L4E6-F1-model_v6 Uncharacterized protein"
+        },
+        {
+          "rank": 3,
+          "prob": 1.0,
+          "eval": 6.506e-06,
+          "seqId": 35.7,
+          "dbLen": 188,
+          "taxName": "Nitrosomonas oligotropha",
+          "target": "AF-A0A2T5HZY5-F1-model_v6 Uncharacterized protein"
+        },
+        {
+          "rank": 4,
+          "prob": 1.0,
+          "eval": 5.98e-05,
+          "seqId": 19.7,
+          "dbLen": 87,
+          "taxName": "Cupriavidus sp. TKC",
+          "target": "AF-A0AAI9LHY8-F1-model_v6 MarR family transcriptional regulator"
+        },
+        {
+          "rank": 5,
+          "prob": 1.0,
+          "eval": 0.0001253,
+          "seqId": 15.9,
+          "dbLen": 82,
+          "taxName": "Gemmatimonadota bacterium",
+          "target": "AF-A0A838HK49-F1-model_v6 DprA winged helix domain-containing protein"
+        }
+      ],
+      "pdb100": {
+        "n_hits": 997,
+        "za_beats_nonza": true,
+        "first_za": {
+          "rank": 1,
+          "pdb": "3F23",
+          "prob": 1.0,
+          "eval": 0.0001674,
+          "seqId": 26.1,
+          "target": "3f23-assembly1.cif.gz_A Crystal structure of Zalpha in complex with d(CGGCCG)"
+        },
+        "first_nonza": {
+          "rank": 5,
+          "class": "Other_wHTH",
+          "pdb": "3R0A",
+          "prob": 1.0,
+          "eval": 0.002817,
+          "seqId": 12.1,
+          "target": "3r0a-assembly1.cif.gz_A Possible transcriptional regulator from Methanosarcina mazei Go1 (gi 21"
+        },
+        "top20_za_count": 15,
+        "top20_class_breakdown": {
+          "Z-alpha": 15,
+          "Other_wHTH": 1,
+          "Other": 1,
+          "ArsR_wHTH": 1,
+          "MarR_wHTH": 2
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "class": "Z-alpha",
+            "pdb": "3F23",
+            "prob": 1.0,
+            "eval": 0.0001674,
+            "seqId": 26.1,
+            "target": "3f23-assembly1.cif.gz_A Crystal structure of Zalpha in complex with d(CGGCCG)"
+          },
+          {
+            "rank": 2,
+            "class": "Z-alpha",
+            "pdb": "3F22",
+            "prob": 1.0,
+            "eval": 0.0002048,
+            "seqId": 25.7,
+            "target": "3f22-assembly2.cif.gz_C Crystal structure of Zalpha in complex with d(CGTACG)"
+          },
+          {
+            "rank": 3,
+            "class": "Z-alpha",
+            "pdb": "5J6X",
+            "prob": 1.0,
+            "eval": 0.0004289,
+            "seqId": 21.8,
+            "target": "5j6x-assembly2.cif.gz_B Crystal structure of the apo-Zalpha of Zebrafish PKZ"
+          },
+          {
+            "rank": 4,
+            "class": "Z-alpha",
+            "pdb": "1QGP",
+            "prob": 1.0,
+            "eval": 0.0004906,
+            "seqId": 25.3,
+            "target": "1qgp-assembly1.cif.gz_A NMR STRUCTURE OF THE Z-ALPHA DOMAIN OF ADAR1, 15 STRUCTURES"
+          },
+          {
+            "rank": 5,
+            "class": "Other_wHTH",
+            "pdb": "3R0A",
+            "prob": 1.0,
+            "eval": 0.002817,
+            "seqId": 12.1,
+            "target": "3r0a-assembly1.cif.gz_A Possible transcriptional regulator from Methanosarcina mazei Go1 ("
+          }
+        ]
+      }
+    },
+    "A0A3E5GQV8_Za": {
+      "label": "Dorea_250aa_PD-DEXK_Nuc",
+      "afdb50_top5": [
+        {
+          "rank": 1,
+          "prob": 1.0,
+          "eval": 3.352e-11,
+          "seqId": 98.4,
+          "dbLen": 103,
+          "taxName": "Dorea formicigenerans",
+          "target": "AF-A0A564STI0-F1-model_v6 Winged helix-turn-helix transcriptional regulator"
+        },
+        {
+          "rank": 2,
+          "prob": 1.0,
+          "eval": 1.105e-10,
+          "seqId": 100.0,
+          "dbLen": 250,
+          "taxName": "Dorea formicigenerans",
+          "target": "AF-A0A412EZU8-F1-model_v6 Winged helix-turn-helix transcriptional regulator"
+        },
+        {
+          "rank": 3,
+          "prob": 1.0,
+          "eval": 4.364e-07,
+          "seqId": 53.8,
+          "dbLen": 279,
+          "taxName": "[Clostridium] hylemonae DSM 15053",
+          "target": "AF-C0C541-F1-model_v6 Uncharacterized protein"
+        },
+        {
+          "rank": 4,
+          "prob": 1.0,
+          "eval": 1.26e-06,
+          "seqId": 53.2,
+          "dbLen": 300,
+          "taxName": "Muribaculaceae bacterium Z82",
+          "target": "AF-A0A7C9JJD2-F1-model_v6 Winged helix-turn-helix domain-containing protein"
+        },
+        {
+          "rank": 5,
+          "prob": 1.0,
+          "eval": 1.368e-05,
+          "seqId": 33.8,
+          "dbLen": 1129,
+          "taxName": "Bacillota bacterium",
+          "target": "AF-A0A355I988-F1-model_v6 DUF559 domain-containing protein"
+        }
+      ],
+      "pdb100": {
+        "n_hits": 920,
+        "za_beats_nonza": true,
+        "first_za": {
+          "rank": 1,
+          "pdb": "4WCG",
+          "prob": 1.0,
+          "eval": 0.007367,
+          "seqId": 28.5,
+          "target": "4wcg-assembly1.cif.gz_A The binding mode of Cyprinid Herpesvirus3 ORF112-Zalpha to Z-DNA"
+        },
+        "first_nonza": {
+          "rank": 3,
+          "class": "BirA_wHTH",
+          "pdb": "4WF2",
+          "prob": 1.0,
+          "eval": 0.0199,
+          "seqId": 11.4,
+          "target": "4wf2-assembly1.cif.gz_A Structure of E. coli BirA G142A bound to biotinol-5'-AMP"
+        },
+        "top20_za_count": 7,
+        "top20_class_breakdown": {
+          "Z-alpha": 7,
+          "BirA_wHTH": 4,
+          "Other_Bact_Arch_wHTH": 3,
+          "MarR_wHTH": 5,
+          "Other_wHTH": 1
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "class": "Z-alpha",
+            "pdb": "4WCG",
+            "prob": 1.0,
+            "eval": 0.007367,
+            "seqId": 28.5,
+            "target": "4wcg-assembly1.cif.gz_A The binding mode of Cyprinid Herpesvirus3 ORF112-Zalpha to Z-DNA"
+          },
+          {
+            "rank": 2,
+            "class": "Z-alpha",
+            "pdb": "4WCG",
+            "prob": 1.0,
+            "eval": 0.01171,
+            "seqId": 28.5,
+            "target": "4wcg-assembly1.cif.gz_B The binding mode of Cyprinid Herpesvirus3 ORF112-Zalpha to Z-DNA"
+          },
+          {
+            "rank": 3,
+            "class": "BirA_wHTH",
+            "pdb": "4WF2",
+            "prob": 1.0,
+            "eval": 0.0199,
+            "seqId": 11.4,
+            "target": "4wf2-assembly1.cif.gz_A Structure of E. coli BirA G142A bound to biotinol-5'-AMP"
+          },
+          {
+            "rank": 4,
+            "class": "BirA_wHTH",
+            "pdb": "8FI3",
+            "prob": 1.0,
+            "eval": 0.01743,
+            "seqId": 9.0,
+            "target": "8fi3-assembly1.cif.gz_B Bifunctional ligase/repressor BirA from Klebsiella pneumoniae comp"
+          },
+          {
+            "rank": 5,
+            "class": "BirA_wHTH",
+            "pdb": "2EWN",
+            "prob": 0.999,
+            "eval": 0.03613,
+            "seqId": 11.2,
+            "target": "2ewn-assembly1.cif.gz_B Ecoli Biotin Repressor with co-repressor analog"
+          }
+        ]
+      }
+    },
+    "A0A5V6M4A7_Za": {
+      "label": "Enterobacterales_CapK (Chambers2026)",
+      "pdb100": {
+        "n_hits": 492,
+        "za_beats_nonza": true,
+        "first_za": {
+          "rank": 1,
+          "pdb": "4KA4",
+          "prob": 1.0,
+          "eval": 0.01365,
+          "seqId": 23.6,
+          "target": "4ka4-assembly1.cif.gz_A Crystal structure of a proteolytically defined Zbeta domain of human DA"
+        },
+        "first_nonza": {
+          "rank": 2,
+          "class": "MarR_wHTH",
+          "pdb": "1LNW",
+          "prob": 0.998,
+          "eval": 0.03863,
+          "seqId": 15.0,
+          "target": "1lnw-assembly2.cif.gz_C CRYSTAL STRUCTURE OF THE MEXR REPRESSOR OF THE MEXAB-OPRM MULTIDRUG EFF"
+        },
+        "top20_za_count": 9,
+        "top20_class_breakdown": {
+          "Z-alpha": 9,
+          "MarR_wHTH": 2,
+          "Other": 4,
+          "Other_Bact_Arch_wHTH": 2,
+          "Other_wHTH": 2,
+          "ArsR_wHTH": 1
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "class": "Z-alpha",
+            "pdb": "4KA4",
+            "prob": 1.0,
+            "eval": 0.01365,
+            "seqId": 23.6,
+            "target": "4ka4-assembly1.cif.gz_A Crystal structure of a proteolytically defined Zbeta domain of hum"
+          },
+          {
+            "rank": 2,
+            "class": "MarR_wHTH",
+            "pdb": "1LNW",
+            "prob": 0.998,
+            "eval": 0.03863,
+            "seqId": 15.0,
+            "target": "1lnw-assembly2.cif.gz_C CRYSTAL STRUCTURE OF THE MEXR REPRESSOR OF THE MEXAB-OPRM MULTIDRU"
+          },
+          {
+            "rank": 3,
+            "class": "Z-alpha",
+            "pdb": "4WCG",
+            "prob": 0.997,
+            "eval": 0.02731,
+            "seqId": 27.8,
+            "target": "4wcg-assembly1.cif.gz_A The binding mode of Cyprinid Herpesvirus3 ORF112-Zalpha to Z-DNA"
+          },
+          {
+            "rank": 4,
+            "class": "Z-alpha",
+            "pdb": "3EYI",
+            "prob": 0.996,
+            "eval": 0.05098,
+            "seqId": 22.5,
+            "target": "3eyi-assembly1.cif.gz_B The crystal structure of the second Z-DNA binding domain of human "
+          },
+          {
+            "rank": 5,
+            "class": "Z-alpha",
+            "pdb": "4KMF",
+            "prob": 0.988,
+            "eval": 0.04438,
+            "seqId": 27.2,
+            "target": "4kmf-assembly1.cif.gz_A-2 Crystal structure of Zalpha domain from Carassius auratus PKZ in"
+          }
+        ]
+      }
+    },
+    "A0A0R2BT23_Za": {
+      "label": "Lactobacillus_FtsK_NEG (Romero2024)",
+      "pdb100": {
+        "n_hits": 997,
+        "za_beats_nonza": true,
+        "first_za": {
+          "rank": 1,
+          "pdb": "3F21",
+          "prob": 1.0,
+          "eval": 0.0003596,
+          "seqId": 33.8,
+          "target": "3f21-assembly1.cif.gz_A Crystal structure of Zalpha in complex with d(CACGTG)"
+        },
+        "first_nonza": {
+          "rank": 14,
+          "class": "Other_wHTH",
+          "pdb": "2D1H",
+          "prob": 1.0,
+          "eval": 0.003764,
+          "seqId": 27.6,
+          "target": "2d1h-assembly1.cif.gz_B Crystal structure of ST1889 protein from thermoacidophilic archaeon Sul"
+        },
+        "top20_za_count": 13,
+        "top20_class_breakdown": {
+          "Z-alpha": 13,
+          "Other_wHTH": 1,
+          "ArsR_wHTH": 6
+        },
+        "top5": [
+          {
+            "rank": 1,
+            "class": "Z-alpha",
+            "pdb": "3F21",
+            "prob": 1.0,
+            "eval": 0.0003596,
+            "seqId": 33.8,
+            "target": "3f21-assembly1.cif.gz_A Crystal structure of Zalpha in complex with d(CACGTG)"
+          },
+          {
+            "rank": 2,
+            "class": "Z-alpha",
+            "pdb": "3F22",
+            "prob": 1.0,
+            "eval": 0.0002941,
+            "seqId": 33.3,
+            "target": "3f22-assembly2.cif.gz_C Crystal structure of Zalpha in complex with d(CGTACG)"
+          },
+          {
+            "rank": 3,
+            "class": "Z-alpha",
+            "pdb": "1QGP",
+            "prob": 1.0,
+            "eval": 0.0004113,
+            "seqId": 32.7,
+            "target": "1qgp-assembly1.cif.gz_A NMR STRUCTURE OF THE Z-ALPHA DOMAIN OF ADAR1, 15 STRUCTURES"
+          },
+          {
+            "rank": 4,
+            "class": "Z-alpha",
+            "pdb": "5ZUP",
+            "prob": 1.0,
+            "eval": 0.001052,
+            "seqId": 32.2,
+            "target": "5zup-assembly1.cif.gz_B Crystal Structure of BZ junction in diverse sequence"
+          },
+          {
+            "rank": 5,
+            "class": "Z-alpha",
+            "pdb": "3IRQ",
+            "prob": 1.0,
+            "eval": 0.001052,
+            "seqId": 31.7,
+            "target": "3irq-assembly1.cif.gz_D Crystal structure of a Z-Z junction"
+          }
+        ]
+      }
+    }
+  },
+  "partner_and_dark_nuclease_domains": {
+    "A0A3E5GQV8_Cterm": {
+      "afdb50": {
+        "n_hits": 1000,
+        "top10": [
+          {
+            "rank": 1,
+            "prob": 1.0,
+            "eval": 1.719e-36,
+            "seqId": 97.2,
+            "qStart": 1,
+            "qEnd": 185,
+            "dbLen": 250,
+            "taxName": "Dorea formicigenerans",
+            "target": "AF-A0A412EZU8-F1-model_v6 Winged helix-turn-helix transcriptional regulator"
+          },
+          {
+            "rank": 2,
+            "prob": 1.0,
+            "eval": 4.555e-26,
+            "seqId": 54.3,
+            "qStart": 1,
+            "qEnd": 181,
+            "dbLen": 279,
+            "taxName": "[Clostridium] hylemonae DSM 15053",
+            "target": "AF-C0C541-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "rank": 3,
+            "prob": 1.0,
+            "eval": 2.461e-24,
+            "seqId": 53.8,
+            "qStart": 1,
+            "qEnd": 182,
+            "dbLen": 300,
+            "taxName": "Muribaculaceae bacterium Z82",
+            "target": "AF-A0A7C9JJD2-F1-model_v6 Winged helix-turn-helix domain-containing protein"
+          },
+          {
+            "rank": 4,
+            "prob": 1.0,
+            "eval": 1.573e-11,
+            "seqId": 19.4,
+            "qStart": 2,
+            "qEnd": 178,
+            "dbLen": 702,
+            "taxName": "Chloroflexota bacterium",
+            "target": "AF-A0A2W6API8-F1-model_v6 YDG domain-containing protein (Fragment)"
+          },
+          {
+            "rank": 5,
+            "prob": 1.0,
+            "eval": 1.573e-11,
+            "seqId": 21.6,
+            "qStart": 1,
+            "qEnd": 177,
+            "dbLen": 639,
+            "taxName": "Methanomicrobiales archaeon HGW-Methanomicrobiales-1",
+            "target": "AF-A0A2I0PPV7-F1-model_v6 Schlafen group 3-like DNA/RNA helicase domain-containing protein"
+          },
+          {
+            "rank": 6,
+            "prob": 1.0,
+            "eval": 1.156e-10,
+            "seqId": 19.4,
+            "qStart": 6,
+            "qEnd": 178,
+            "dbLen": 292,
+            "taxName": "uncultured Flavonifractor sp.",
+            "target": "AF-A0A1C6AQW2-F1-model_v6 Uncharacterized conserved protein (DUF2075)"
+          },
+          {
+            "rank": 7,
+            "prob": 1.0,
+            "eval": 5.493e-10,
+            "seqId": 19.7,
+            "qStart": 6,
+            "qEnd": 174,
+            "dbLen": 635,
+            "taxName": "Vasconcelosia minhoensis LEGE 07310",
+            "target": "AF-A0A8J7ARZ5-F1-model_v6 DUF2075 domain-containing protein"
+          },
+          {
+            "rank": 8,
+            "prob": 1.0,
+            "eval": 3.779e-10,
+            "seqId": 24.0,
+            "qStart": 7,
+            "qEnd": 175,
+            "dbLen": 642,
+            "taxName": "Candidatus Fermentithermobacillaceae bacterium",
+            "target": "AF-A0AAD3VQZ3-F1-model_v6 DUF2075 domain-containing protein"
+          },
+          {
+            "rank": 9,
+            "prob": 1.0,
+            "eval": 1.903e-10,
+            "seqId": 18.1,
+            "qStart": 6,
+            "qEnd": 178,
+            "dbLen": 604,
+            "taxName": "Elusimicrobiota bacterium",
+            "target": "AF-A0A7X7WFL6-F1-model_v6 DUF2075 domain-containing protein"
+          },
+          {
+            "rank": 10,
+            "prob": 1.0,
+            "eval": 1.687e-09,
+            "seqId": 20.9,
+            "qStart": 7,
+            "qEnd": 178,
+            "dbLen": 595,
+            "taxName": "Vibrio sp. RE86",
+            "target": "AF-A0A7Y4A686-F1-model_v6 DUF2075 domain-containing protein"
+          }
+        ]
+      },
+      "cath50": {
+        "n_hits": 42,
+        "top10": [
+          {
+            "rank": 1,
+            "prob": 0.992,
+            "eval": 0.001666,
+            "seqId": 14.9,
+            "qStart": 55,
+            "qEnd": 185,
+            "dbLen": 149,
+            "taxName": "Vibrio cholerae O1 biovar El Tor str. N16961",
+            "target": "1xmxA02"
+          },
+          {
+            "rank": 2,
+            "prob": 0.971,
+            "eval": 0.00617,
+            "seqId": 14.8,
+            "qStart": 54,
+            "qEnd": 181,
+            "dbLen": 119,
+            "taxName": "Methanocaldococcus jannaschii",
+            "target": "af_Q59058_106_224_3.40.1350.10"
+          },
+          {
+            "rank": 3,
+            "prob": 0.971,
+            "eval": 0.002276,
+            "seqId": 14.0,
+            "qStart": 14,
+            "qEnd": 164,
+            "dbLen": 179,
+            "taxName": "Staphylococcus aureus",
+            "target": "af_Q2FY99_43_221_3.90.320.10"
+          },
+          {
+            "rank": 4,
+            "prob": 0.956,
+            "eval": 0.03321,
+            "seqId": 15.5,
+            "qStart": 40,
+            "qEnd": 148,
+            "dbLen": 118,
+            "taxName": "Escherichia coli",
+            "target": "af_P45423_222_339_3.40.1350.10"
+          },
+          {
+            "rank": 5,
+            "prob": 0.795,
+            "eval": 0.01781,
+            "seqId": 11.3,
+            "qStart": 52,
+            "qEnd": 149,
+            "dbLen": 125,
+            "taxName": "Archaeoglobus fulgidus DSM 4304",
+            "target": "1y88A01"
+          },
+          {
+            "rank": 6,
+            "prob": 0.772,
+            "eval": 0.01304,
+            "seqId": 12.7,
+            "qStart": 4,
+            "qEnd": 138,
+            "dbLen": 240,
+            "taxName": "Staphylococcus aureus",
+            "target": "af_Q2FZT5_976_1215_3.90.320.10"
+          },
+          {
+            "rank": 7,
+            "prob": 0.747,
+            "eval": 0.01673,
+            "seqId": 12.5,
+            "qStart": 14,
+            "qEnd": 146,
+            "dbLen": 225,
+            "taxName": "Bacillus sp. D6",
+            "target": "2ewfA03"
+          },
+          {
+            "rank": 8,
+            "prob": 0.442,
+            "eval": 0.1578,
+            "seqId": 15.5,
+            "qStart": 59,
+            "qEnd": 164,
+            "dbLen": 101,
+            "taxName": "Rhodopseudomonas palustris CGA009",
+            "target": "3fovA00"
+          },
+          {
+            "rank": 9,
+            "prob": 0.301,
+            "eval": 0.05138,
+            "seqId": 14.6,
+            "qStart": 57,
+            "qEnd": 175,
+            "dbLen": 124,
+            "taxName": "Danio rerio",
+            "target": "af_U3JAH3_47_170_3.40.1350.10"
+          },
+          {
+            "rank": 10,
+            "prob": 0.277,
+            "eval": 0.07949,
+            "seqId": 14.7,
+            "qStart": 59,
+            "qEnd": 183,
+            "dbLen": 115,
+            "taxName": "Propioniferax innocua",
+            "target": "af_A0A1D6K9H8_38_152_3.40.1350.10"
+          }
+        ]
+      },
+      "pdb100": {
+        "n_hits": 111,
+        "top10": [
+          {
+            "rank": 1,
+            "prob": 1.0,
+            "eval": 9.353e-05,
+            "seqId": 13.4,
+            "qStart": 35,
+            "qEnd": 181,
+            "dbLen": 428,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q43-assembly1.cif.gz_B Crystal structure of cA4-bound Can2 (E341A) in complex with oligo-C DNA"
+          },
+          {
+            "rank": 2,
+            "prob": 1.0,
+            "eval": 0.0001128,
+            "seqId": 13.3,
+            "qStart": 34,
+            "qEnd": 181,
+            "dbLen": 411,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q43-assembly1.cif.gz_A Crystal structure of cA4-bound Can2 (E341A) in complex with oligo-C DNA"
+          },
+          {
+            "rank": 3,
+            "prob": 1.0,
+            "eval": 4.427e-05,
+            "seqId": 12.1,
+            "qStart": 14,
+            "qEnd": 181,
+            "dbLen": 427,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q41-assembly1.cif.gz_A Crystal structure of Can2 (E341A) bound to cA4 and TTTAAA ssDNA"
+          },
+          {
+            "rank": 4,
+            "prob": 1.0,
+            "eval": 0.0001277,
+            "seqId": 13.2,
+            "qStart": 34,
+            "qEnd": 181,
+            "dbLen": 435,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q44-assembly1.cif.gz_A Crystal structure of cA4-bound Can2 (E364R) in complex with oligo-T DNA"
+          },
+          {
+            "rank": 5,
+            "prob": 1.0,
+            "eval": 8.256e-05,
+            "seqId": 12.3,
+            "qStart": 14,
+            "qEnd": 181,
+            "dbLen": 431,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q42-assembly1.cif.gz_B Crystal structure of cA4-bound Can2 (E341A) in complex with oligo-A DNA"
+          },
+          {
+            "rank": 6,
+            "prob": 1.0,
+            "eval": 8.787e-05,
+            "seqId": 11.6,
+            "qStart": 14,
+            "qEnd": 181,
+            "dbLen": 437,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q44-assembly1.cif.gz_B Crystal structure of cA4-bound Can2 (E364R) in complex with oligo-T DNA"
+          },
+          {
+            "rank": 7,
+            "prob": 1.0,
+            "eval": 8.787e-05,
+            "seqId": 12.0,
+            "qStart": 14,
+            "qEnd": 181,
+            "dbLen": 434,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q42-assembly1.cif.gz_A Crystal structure of cA4-bound Can2 (E341A) in complex with oligo-A DNA"
+          },
+          {
+            "rank": 8,
+            "prob": 1.0,
+            "eval": 9.954e-05,
+            "seqId": 12.1,
+            "qStart": 14,
+            "qEnd": 181,
+            "dbLen": 419,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q41-assembly1.cif.gz_B Crystal structure of Can2 (E341A) bound to cA4 and TTTAAA ssDNA"
+          },
+          {
+            "rank": 9,
+            "prob": 0.999,
+            "eval": 0.0007788,
+            "seqId": 12.5,
+            "qStart": 34,
+            "qEnd": 182,
+            "dbLen": 436,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q3y-assembly1.cif.gz_B Crystal structure of apo Can2 from Thermoanaerobacter brockii"
+          },
+          {
+            "rank": 10,
+            "prob": 0.998,
+            "eval": 0.0007317,
+            "seqId": 13.3,
+            "qStart": 19,
+            "qEnd": 179,
+            "dbLen": 296,
+            "taxName": "Escherichia coli K-12",
+            "target": "7vsr-assembly1.cif.gz_N Structure of McrBC (stalkless mutant)"
+          }
+        ]
+      }
+    },
+    "A0A4R4FBT3_Cterm": {
+      "afdb50": {
+        "n_hits": 1000,
+        "top10": [
+          {
+            "rank": 1,
+            "prob": 1.0,
+            "eval": 1.852e-31,
+            "seqId": 77.2,
+            "qStart": 1,
+            "qEnd": 185,
+            "dbLen": 279,
+            "taxName": "[Clostridium] hylemonae DSM 15053",
+            "target": "AF-C0C541-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "rank": 2,
+            "prob": 1.0,
+            "eval": 4.337e-26,
+            "seqId": 56.8,
+            "qStart": 1,
+            "qEnd": 183,
+            "dbLen": 250,
+            "taxName": "Dorea formicigenerans",
+            "target": "AF-A0A412EZU8-F1-model_v6 Winged helix-turn-helix transcriptional regulator"
+          },
+          {
+            "rank": 3,
+            "prob": 1.0,
+            "eval": 3.929e-20,
+            "seqId": 46.6,
+            "qStart": 3,
+            "qEnd": 180,
+            "dbLen": 300,
+            "taxName": "Muribaculaceae bacterium Z82",
+            "target": "AF-A0A7C9JJD2-F1-model_v6 Winged helix-turn-helix domain-containing protein"
+          },
+          {
+            "rank": 4,
+            "prob": 1.0,
+            "eval": 1.271e-10,
+            "seqId": 20.3,
+            "qStart": 2,
+            "qEnd": 181,
+            "dbLen": 702,
+            "taxName": "Chloroflexota bacterium",
+            "target": "AF-A0A2W6API8-F1-model_v6 YDG domain-containing protein (Fragment)"
+          },
+          {
+            "rank": 5,
+            "prob": 1.0,
+            "eval": 7.568e-10,
+            "seqId": 24.0,
+            "qStart": 9,
+            "qEnd": 181,
+            "dbLen": 604,
+            "taxName": "Marinilabilia rubra",
+            "target": "AF-A0A2U2B6W2-F1-model_v6 Schlafen group 3-like DNA/RNA helicase domain-containing protein"
+          },
+          {
+            "rank": 6,
+            "prob": 1.0,
+            "eval": 1.029e-09,
+            "seqId": 26.5,
+            "qStart": 6,
+            "qEnd": 181,
+            "dbLen": 292,
+            "taxName": "uncultured Flavonifractor sp.",
+            "target": "AF-A0A1C6AQW2-F1-model_v6 Uncharacterized conserved protein (DUF2075)"
+          },
+          {
+            "rank": 7,
+            "prob": 1.0,
+            "eval": 1.4e-09,
+            "seqId": 19.5,
+            "qStart": 1,
+            "qEnd": 180,
+            "dbLen": 639,
+            "taxName": "Methanomicrobiales archaeon HGW-Methanomicrobiales-1",
+            "target": "AF-A0A2I0PPV7-F1-model_v6 Schlafen group 3-like DNA/RNA helicase domain-containing protein"
+          },
+          {
+            "rank": 8,
+            "prob": 1.0,
+            "eval": 2.097e-08,
+            "seqId": 19.3,
+            "qStart": 2,
+            "qEnd": 174,
+            "dbLen": 184,
+            "taxName": "Candidatus Eiseniibacteriota bacterium",
+            "target": "AF-A0A937XBD4-F1-model_v6 DUF91 domain-containing protein (Fragment)"
+          },
+          {
+            "rank": 9,
+            "prob": 1.0,
+            "eval": 1.697e-07,
+            "seqId": 21.2,
+            "qStart": 8,
+            "qEnd": 184,
+            "dbLen": 586,
+            "taxName": "Niallia circulans",
+            "target": "AF-A0A553SST0-F1-model_v6 DUF2075 domain-containing protein"
+          },
+          {
+            "rank": 10,
+            "prob": 1.0,
+            "eval": 1.988e-06,
+            "seqId": 16.9,
+            "qStart": 7,
+            "qEnd": 185,
+            "dbLen": 229,
+            "taxName": "marine metagenome",
+            "target": "AF-A0A382YG55-F1-model_v6 NERD domain-containing protein (Fragment)"
+          }
+        ]
+      },
+      "cath50": {
+        "n_hits": 57,
+        "top10": [
+          {
+            "rank": 1,
+            "prob": 0.975,
+            "eval": 0.01312,
+            "seqId": 11.4,
+            "qStart": 59,
+            "qEnd": 180,
+            "dbLen": 119,
+            "taxName": "Methanocaldococcus jannaschii",
+            "target": "af_Q59058_106_224_3.40.1350.10"
+          },
+          {
+            "rank": 2,
+            "prob": 0.975,
+            "eval": 0.004337,
+            "seqId": 14.5,
+            "qStart": 13,
+            "qEnd": 167,
+            "dbLen": 179,
+            "taxName": "Staphylococcus aureus",
+            "target": "af_Q2FY99_43_221_3.90.320.10"
+          },
+          {
+            "rank": 3,
+            "prob": 0.956,
+            "eval": 0.006273,
+            "seqId": 13.4,
+            "qStart": 39,
+            "qEnd": 181,
+            "dbLen": 149,
+            "taxName": "Vibrio cholerae O1 biovar El Tor str. N16961",
+            "target": "1xmxA02"
+          },
+          {
+            "rank": 4,
+            "prob": 0.912,
+            "eval": 0.01898,
+            "seqId": 20.6,
+            "qStart": 60,
+            "qEnd": 147,
+            "dbLen": 115,
+            "taxName": "Propioniferax innocua",
+            "target": "af_A0A1D6K9H8_38_152_3.40.1350.10"
+          },
+          {
+            "rank": 5,
+            "prob": 0.795,
+            "eval": 0.08308,
+            "seqId": 13.0,
+            "qStart": 52,
+            "qEnd": 151,
+            "dbLen": 118,
+            "taxName": "Escherichia coli",
+            "target": "af_P45423_222_339_3.40.1350.10"
+          },
+          {
+            "rank": 6,
+            "prob": 0.663,
+            "eval": 0.03734,
+            "seqId": 14.0,
+            "qStart": 59,
+            "qEnd": 152,
+            "dbLen": 125,
+            "taxName": "Archaeoglobus fulgidus DSM 4304",
+            "target": "1y88A01"
+          },
+          {
+            "rank": 7,
+            "prob": 0.473,
+            "eval": 0.06108,
+            "seqId": 12.8,
+            "qStart": 13,
+            "qEnd": 145,
+            "dbLen": 240,
+            "taxName": "Staphylococcus aureus",
+            "target": "af_Q2FZT5_976_1215_3.90.320.10"
+          },
+          {
+            "rank": 8,
+            "prob": 0.353,
+            "eval": 0.01785,
+            "seqId": 8.0,
+            "qStart": 60,
+            "qEnd": 184,
+            "dbLen": 137,
+            "taxName": "Staphylococcus aureus",
+            "target": "af_Q2G1W5_108_244_3.40.1350.10"
+          },
+          {
+            "rank": 9,
+            "prob": 0.353,
+            "eval": 0.2223,
+            "seqId": 11.8,
+            "qStart": 30,
+            "qEnd": 178,
+            "dbLen": 140,
+            "taxName": "Methanocaldococcus jannaschii",
+            "target": "af_Q57868_1_140_3.40.1350.10"
+          },
+          {
+            "rank": 10,
+            "prob": 0.353,
+            "eval": 0.1848,
+            "seqId": 11.1,
+            "qStart": 26,
+            "qEnd": 181,
+            "dbLen": 290,
+            "taxName": "Methanocaldococcus jannaschii",
+            "target": "af_Q58017_1_290_3.40.1350.10"
+          }
+        ]
+      },
+      "pdb100": {
+        "n_hits": 139,
+        "top10": [
+          {
+            "rank": 1,
+            "prob": 1.0,
+            "eval": 3.544e-05,
+            "seqId": 10.6,
+            "qStart": 34,
+            "qEnd": 183,
+            "dbLen": 427,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q41-assembly1.cif.gz_A Crystal structure of Can2 (E341A) bound to cA4 and TTTAAA ssDNA"
+          },
+          {
+            "rank": 2,
+            "prob": 1.0,
+            "eval": 7.415e-05,
+            "seqId": 10.6,
+            "qStart": 35,
+            "qEnd": 183,
+            "dbLen": 428,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q43-assembly1.cif.gz_B Crystal structure of cA4-bound Can2 (E341A) in complex with oligo-C DNA"
+          },
+          {
+            "rank": 3,
+            "prob": 1.0,
+            "eval": 9.483e-05,
+            "seqId": 10.6,
+            "qStart": 34,
+            "qEnd": 183,
+            "dbLen": 411,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q43-assembly1.cif.gz_A Crystal structure of cA4-bound Can2 (E341A) in complex with oligo-C DNA"
+          },
+          {
+            "rank": 4,
+            "prob": 1.0,
+            "eval": 0.0001213,
+            "seqId": 10.6,
+            "qStart": 34,
+            "qEnd": 183,
+            "dbLen": 419,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q41-assembly1.cif.gz_B Crystal structure of Can2 (E341A) bound to cA4 and TTTAAA ssDNA"
+          },
+          {
+            "rank": 5,
+            "prob": 1.0,
+            "eval": 0.0001754,
+            "seqId": 10.6,
+            "qStart": 34,
+            "qEnd": 183,
+            "dbLen": 434,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q42-assembly1.cif.gz_A Crystal structure of cA4-bound Can2 (E341A) in complex with oligo-A DNA"
+          },
+          {
+            "rank": 6,
+            "prob": 1.0,
+            "eval": 0.0001865,
+            "seqId": 10.3,
+            "qStart": 20,
+            "qEnd": 183,
+            "dbLen": 435,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q44-assembly1.cif.gz_A Crystal structure of cA4-bound Can2 (E364R) in complex with oligo-T DNA"
+          },
+          {
+            "rank": 7,
+            "prob": 1.0,
+            "eval": 0.000114,
+            "seqId": 8.6,
+            "qStart": 13,
+            "qEnd": 183,
+            "dbLen": 431,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q42-assembly1.cif.gz_B Crystal structure of cA4-bound Can2 (E341A) in complex with oligo-A DNA"
+          },
+          {
+            "rank": 8,
+            "prob": 1.0,
+            "eval": 0.000129,
+            "seqId": 8.4,
+            "qStart": 13,
+            "qEnd": 183,
+            "dbLen": 437,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q44-assembly1.cif.gz_B Crystal structure of cA4-bound Can2 (E364R) in complex with oligo-T DNA"
+          },
+          {
+            "rank": 9,
+            "prob": 0.997,
+            "eval": 0.001606,
+            "seqId": 9.6,
+            "qStart": 34,
+            "qEnd": 183,
+            "dbLen": 436,
+            "taxName": "Thermoanaerobacter brockii subsp. finnii Ako-1",
+            "target": "8q3y-assembly1.cif.gz_B Crystal structure of apo Can2 from Thermoanaerobacter brockii"
+          },
+          {
+            "rank": 10,
+            "prob": 0.941,
+            "eval": 0.01223,
+            "seqId": 11.0,
+            "qStart": 40,
+            "qEnd": 183,
+            "dbLen": 367,
+            "taxName": "Dysgonamonadaceae bacterium",
+            "target": "8bao-assembly1.cif.gz_B Dysgonamonadaceae bacterium CRISPR ancillary nuclease 2"
+          }
+        ]
+      }
+    },
+    "A0A2J7KPZ2_Cterm": {
+      "afdb50": {
+        "n_hits": 1000,
+        "top10": [
+          {
+            "rank": 1,
+            "prob": 1.0,
+            "eval": 2.555e-14,
+            "seqId": 100.0,
+            "qStart": 1,
+            "qEnd": 86,
+            "dbLen": 339,
+            "taxName": "Escherichia coli",
+            "target": "AF-A0A376KIF7-F1-model_v6 Zorya protein ZorC EH domain-containing protein"
+          },
+          {
+            "rank": 2,
+            "prob": 1.0,
+            "eval": 1.113e-12,
+            "seqId": 77.9,
+            "qStart": 1,
+            "qEnd": 86,
+            "dbLen": 560,
+            "taxName": "Pantoea vagans",
+            "target": "AF-A0A0U3TEX2-F1-model_v6 Zorya protein ZorC EH domain-containing protein"
+          },
+          {
+            "rank": 3,
+            "prob": 1.0,
+            "eval": 1.017e-11,
+            "seqId": 77.9,
+            "qStart": 1,
+            "qEnd": 86,
+            "dbLen": 98,
+            "taxName": "Klebsiella pneumoniae",
+            "target": "AF-A0A377UWH1-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "rank": 4,
+            "prob": 1.0,
+            "eval": 3.514e-06,
+            "seqId": 40.9,
+            "qStart": 26,
+            "qEnd": 86,
+            "dbLen": 552,
+            "taxName": "Klebsiella pneumoniae",
+            "target": "AF-A0ABD7NR37-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "rank": 5,
+            "prob": 1.0,
+            "eval": 7.983e-05,
+            "seqId": 35.5,
+            "qStart": 28,
+            "qEnd": 86,
+            "dbLen": 597,
+            "taxName": "Enterobacter sp. GER_MD16_1505_Eko_090",
+            "target": "AF-A0A8B2SGE8-F1-model_v6 Zorya protein ZorC EH domain-containing protein"
+          },
+          {
+            "rank": 6,
+            "prob": 1.0,
+            "eval": 1.908e-05,
+            "seqId": 31.6,
+            "qStart": 13,
+            "qEnd": 86,
+            "dbLen": 561,
+            "taxName": "Dickeya solani D s0432-1",
+            "target": "AF-A0AAV3K6Q0-F1-model_v6 Zorya protein ZorC EH domain-containing protein"
+          },
+          {
+            "rank": 7,
+            "prob": 1.0,
+            "eval": 0.006664,
+            "seqId": 27.5,
+            "qStart": 29,
+            "qEnd": 86,
+            "dbLen": 558,
+            "taxName": "Pseudomonas songnenensis",
+            "target": "AF-A0A482UEA3-F1-model_v6 Zorya protein ZorC EH domain-containing protein"
+          },
+          {
+            "rank": 8,
+            "prob": 1.0,
+            "eval": 0.00268,
+            "seqId": 26.7,
+            "qStart": 19,
+            "qEnd": 86,
+            "dbLen": 569,
+            "taxName": "Tolumonas osonensis",
+            "target": "AF-A0A841GKN9-F1-model_v6 Zorya protein ZorC EH domain-containing protein"
+          },
+          {
+            "rank": 9,
+            "prob": 1.0,
+            "eval": 0.005137,
+            "seqId": 19.7,
+            "qStart": 19,
+            "qEnd": 86,
+            "dbLen": 663,
+            "taxName": "Aeromonas veronii",
+            "target": "AF-A0AAC9BBP8-F1-model_v6 Zorya protein ZorC EH domain-containing protein"
+          },
+          {
+            "rank": 10,
+            "prob": 1.0,
+            "eval": 0.005482,
+            "seqId": 19.5,
+            "qStart": 10,
+            "qEnd": 86,
+            "dbLen": 279,
+            "taxName": "Aeromonas rivipollensis",
+            "target": "AF-A0AAW9YIC4-F1-model_v6 Zorya protein ZorC EH domain-containing protein (Fragment)"
+          }
+        ]
+      },
+      "pdb100": {
+        "n_hits": 99,
+        "top10": [
+          {
+            "rank": 1,
+            "prob": 0.326,
+            "eval": 0.441,
+            "seqId": 12.5,
+            "qStart": 26,
+            "qEnd": 85,
+            "dbLen": 154,
+            "taxName": "Salmonella enterica subsp. enterica serovar Typhimurium",
+            "target": "7ak7-assembly1.cif.gz_A Structure of Salmonella TacT2 toxin bound to TacA2 antitoxin"
+          },
+          {
+            "rank": 2,
+            "prob": 0.277,
+            "eval": 1.97,
+            "seqId": 14.7,
+            "qStart": 52,
+            "qEnd": 85,
+            "dbLen": 625,
+            "taxName": "Saccharomyces cerevisiae",
+            "target": "7uig-assembly1.cif.gz_n Mediator-PIC Early (Mediator A)"
+          },
+          {
+            "rank": 3,
+            "prob": 0.254,
+            "eval": 1.249,
+            "seqId": 14.7,
+            "qStart": 26,
+            "qEnd": 84,
+            "dbLen": 249,
+            "taxName": "synthetic construct",
+            "target": "7mwr-assembly1.cif.gz_B Structure of De Novo designed beta sheet heterodimer LHD101A53/B4"
+          },
+          {
+            "rank": 4,
+            "prob": 0.254,
+            "eval": 1.333,
+            "seqId": 9.3,
+            "qStart": 26,
+            "qEnd": 86,
+            "dbLen": 272,
+            "taxName": "Aspergillus fumigatus Af293",
+            "target": "5dxo-assembly2.cif.gz_B Structure of Aspergillus fumigatus trehalose-6-phosphate phosphatase cr"
+          },
+          {
+            "rank": 5,
+            "prob": 0.254,
+            "eval": 1.249,
+            "seqId": 8.0,
+            "qStart": 26,
+            "qEnd": 86,
+            "dbLen": 289,
+            "taxName": "Candida albicans SC5314",
+            "target": "5dxi-assembly2.cif.gz_B Structure of C. albicans Trehalose-6-phosphate phosphatase C-terminal d"
+          },
+          {
+            "rank": 6,
+            "prob": 0.214,
+            "eval": 0.8454,
+            "seqId": 12.5,
+            "qStart": 26,
+            "qEnd": 85,
+            "dbLen": 154,
+            "taxName": "Salmonella enterica subsp. enterica serovar Typhimurium",
+            "target": "7ak7-assembly1.cif.gz_B Structure of Salmonella TacT2 toxin bound to TacA2 antitoxin"
+          },
+          {
+            "rank": 7,
+            "prob": 0.214,
+            "eval": 3.315,
+            "seqId": 13.3,
+            "qStart": 57,
+            "qEnd": 85,
+            "dbLen": 180,
+            "taxName": "Escherichia coli",
+            "target": "6gtp-assembly1.cif.gz_A-2 Structure of the AtaT Y144F mutant toxin"
+          },
+          {
+            "rank": 8,
+            "prob": 0.214,
+            "eval": 1.729,
+            "seqId": 12.0,
+            "qStart": 40,
+            "qEnd": 86,
+            "dbLen": 184,
+            "taxName": "Aquifex aeolicus",
+            "target": "1ge9-assembly1.cif.gz_A SOLUTION STRUCTURE OF THE RIBOSOME RECYCLING FACTOR"
+          },
+          {
+            "rank": 9,
+            "prob": 0.179,
+            "eval": 1.423,
+            "seqId": 15.2,
+            "qStart": 26,
+            "qEnd": 84,
+            "dbLen": 157,
+            "taxName": "Escherichia coli O157:H7",
+            "target": "7f37-assembly1.cif.gz_B Crystal structure of AtaT2-AtaR2 complex"
+          },
+          {
+            "rank": 10,
+            "prob": 0.179,
+            "eval": 2.243,
+            "seqId": 16.9,
+            "qStart": 26,
+            "qEnd": 84,
+            "dbLen": 161,
+            "taxName": "Escherichia coli O157:H7",
+            "target": "7f37-assembly1.cif.gz_A Crystal structure of AtaT2-AtaR2 complex"
+          }
+        ]
+      }
+    },
+    "A0A009PSZ3_Cterm": {
+      "afdb50": {
+        "n_hits": 77,
+        "top10": [
+          {
+            "rank": 1,
+            "prob": 1.0,
+            "eval": 1.002e-38,
+            "seqId": 100.0,
+            "qStart": 1,
+            "qEnd": 220,
+            "dbLen": 280,
+            "taxName": "Acinetobacter baumannii 625974",
+            "target": "AF-A0A009PSZ3-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "rank": 2,
+            "prob": 1.0,
+            "eval": 6.647e-29,
+            "seqId": 96.3,
+            "qStart": 1,
+            "qEnd": 218,
+            "dbLen": 702,
+            "taxName": "Acinetobacter sp. COS3",
+            "target": "AF-U7GXZ5-F1-model_v6 DNA2/NAM7 helicase helicase domain-containing protein"
+          },
+          {
+            "rank": 3,
+            "prob": 1.0,
+            "eval": 7.962e-29,
+            "seqId": 96.3,
+            "qStart": 1,
+            "qEnd": 218,
+            "dbLen": 952,
+            "taxName": "Acinetobacter genomosp. 33YU",
+            "target": "AF-A0A1V2USF3-F1-model_v6 DNA helicase (Fragment)"
+          },
+          {
+            "rank": 4,
+            "prob": 1.0,
+            "eval": 7.962e-29,
+            "seqId": 95.8,
+            "qStart": 1,
+            "qEnd": 218,
+            "dbLen": 540,
+            "taxName": "Acinetobacter johnsonii",
+            "target": "AF-A0AA42MCU9-F1-model_v6 AAA family ATPase (Fragment)"
+          },
+          {
+            "rank": 5,
+            "prob": 1.0,
+            "eval": 6.317e-26,
+            "seqId": 91.1,
+            "qStart": 5,
+            "qEnd": 218,
+            "dbLen": 476,
+            "taxName": "Acinetobacter johnsonii",
+            "target": "AF-A0AA42MCN6-F1-model_v6 AAA domain-containing protein (Fragment)"
+          },
+          {
+            "rank": 6,
+            "prob": 1.0,
+            "eval": 1.017e-07,
+            "seqId": 22.2,
+            "qStart": 14,
+            "qEnd": 208,
+            "dbLen": 215,
+            "taxName": "Pseudomonas sp. GC01",
+            "target": "AF-A0A7Y2L5D2-F1-model_v6 Uncharacterized protein (Fragment)"
+          },
+          {
+            "rank": 7,
+            "prob": 1.0,
+            "eval": 7.4e-07,
+            "seqId": 19.6,
+            "qStart": 17,
+            "qEnd": 218,
+            "dbLen": 284,
+            "taxName": "Acidithiobacillus ferrianus",
+            "target": "AF-A0A845U274-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "rank": 8,
+            "prob": 1.0,
+            "eval": 1.523e-06,
+            "seqId": 20.6,
+            "qStart": 40,
+            "qEnd": 218,
+            "dbLen": 276,
+            "taxName": "Psychrobacter sp. JCM 18903",
+            "target": "AF-X0RC20-F1-model_v6 DNA helicase"
+          },
+          {
+            "rank": 9,
+            "prob": 1.0,
+            "eval": 2.617e-06,
+            "seqId": 18.4,
+            "qStart": 15,
+            "qEnd": 217,
+            "dbLen": 239,
+            "taxName": "Pasteurellaceae bacterium",
+            "target": "AF-A0A356E6M0-F1-model_v6 Uncharacterized protein (Fragment)"
+          },
+          {
+            "rank": 10,
+            "prob": 1.0,
+            "eval": 3.754e-06,
+            "seqId": 23.8,
+            "qStart": 20,
+            "qEnd": 218,
+            "dbLen": 416,
+            "taxName": "Thauera aminoaromatica",
+            "target": "AF-A0A5C7SAU8-F1-model_v6 Very short patch repair endonuclease (Fragment)"
+          }
+        ]
+      },
+      "pdb100": {
+        "n_hits": 10,
+        "top10": [
+          {
+            "rank": 1,
+            "prob": 0.214,
+            "eval": 4.104,
+            "seqId": 17.9,
+            "qStart": 100,
+            "qEnd": 176,
+            "dbLen": 129,
+            "taxName": "Saccharomyces cerevisiae",
+            "target": "8ga8-assembly1.cif.gz_L Structure of the yeast (HDAC) Rpd3L complex"
+          },
+          {
+            "rank": 2,
+            "prob": 0.126,
+            "eval": 6.252,
+            "seqId": 9.5,
+            "qStart": 100,
+            "qEnd": 183,
+            "dbLen": 468,
+            "taxName": "Homo sapiens",
+            "target": "6xbl-assembly1.cif.gz_R Structure of human SMO-Gi complex with SAG"
+          },
+          {
+            "rank": 3,
+            "prob": 0.106,
+            "eval": 1.093,
+            "seqId": 14.1,
+            "qStart": 100,
+            "qEnd": 212,
+            "dbLen": 580,
+            "taxName": "Rattus norvegicus",
+            "target": "7rqv-assembly1.cif.gz_A Cryo-EM structure of the full-length TRPV1 with RTx at 4 degrees Celsiu"
+          },
+          {
+            "rank": 4,
+            "prob": 0.098,
+            "eval": 1.39,
+            "seqId": 21.3,
+            "qStart": 157,
+            "qEnd": 212,
+            "dbLen": 90,
+            "taxName": "Staphylococcus aureus subsp. aureus Mu50",
+            "target": "4qju-assembly1.cif.gz_B Crystal structure of DNA-bound nucleoid associated protein, SAV1473"
+          },
+          {
+            "rank": 5,
+            "prob": 0.098,
+            "eval": 8.969,
+            "seqId": 15.5,
+            "qStart": 100,
+            "qEnd": 173,
+            "dbLen": 331,
+            "taxName": "Homo sapiens",
+            "target": "6xbm-assembly1.cif.gz_R Structure of human SMO-Gi complex with 24(S),25-EC"
+          },
+          {
+            "rank": 6,
+            "prob": 0.045,
+            "eval": 5.887,
+            "seqId": 13.1,
+            "qStart": 157,
+            "qEnd": 212,
+            "dbLen": 101,
+            "taxName": "Mycobacterium tuberculosis H37Ra",
+            "target": "4dky-assembly2.cif.gz_B Crystal structure Analysis of N terminal region containing the dimeriza"
+          },
+          {
+            "rank": 7,
+            "prob": 0.04,
+            "eval": 4.915,
+            "seqId": 14.4,
+            "qStart": 100,
+            "qEnd": 212,
+            "dbLen": 634,
+            "taxName": "Rattus norvegicus",
+            "target": "7lp9-assembly1.cif.gz_B Cryo-EM structure of full-length TRPV1 at 4 degrees Celsius"
+          },
+          {
+            "rank": 8,
+            "prob": 0.029,
+            "eval": 8.446,
+            "seqId": 11.1,
+            "qStart": 160,
+            "qEnd": 213,
+            "dbLen": 682,
+            "taxName": "Homo sapiens",
+            "target": "7zi4-assembly1.cif.gz_G Cryo-EM structure of the human INO80 complex bound to a WT nucleosome"
+          },
+          {
+            "rank": 9,
+            "prob": 0.024,
+            "eval": 7.953,
+            "seqId": 17.0,
+            "qStart": 100,
+            "qEnd": 182,
+            "dbLen": 497,
+            "taxName": "Influenza A virus (A/Hong Kong/1/1968(H3N2))",
+            "target": "5k9k-assembly2.cif.gz_F Crystal structure of multidonor HV6-1-class broadly neutralizing Influe"
+          },
+          {
+            "rank": 10,
+            "prob": 0.024,
+            "eval": 8.446,
+            "seqId": 13.6,
+            "qStart": 100,
+            "qEnd": 212,
+            "dbLen": 596,
+            "taxName": "Rattus norvegicus",
+            "target": "7lpb-assembly1.cif.gz_A Cryo-EM structure of full-length TRPV1 with capsaicin at 25 degrees Cel"
+          }
+        ]
+      }
+    },
+    "A0A6J6L6F9_Nterm": {
+      "afdb50": {
+        "n_hits": 1000,
+        "top10": [
+          {
+            "rank": 1,
+            "prob": 1.0,
+            "eval": 2.713e-25,
+            "seqId": 100.0,
+            "qStart": 1,
+            "qEnd": 149,
+            "dbLen": 219,
+            "taxName": "Actinomycetes bacterium",
+            "target": "AF-A0A6L6CWG0-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "rank": 2,
+            "prob": 1.0,
+            "eval": 4.836e-11,
+            "seqId": 32.1,
+            "qStart": 1,
+            "qEnd": 136,
+            "dbLen": 149,
+            "taxName": "Actinomycetota bacterium",
+            "target": "AF-A0A965SDP6-F1-model_v6 YbjN domain-containing protein"
+          },
+          {
+            "rank": 3,
+            "prob": 1.0,
+            "eval": 9.865e-09,
+            "seqId": 26.5,
+            "qStart": 1,
+            "qEnd": 127,
+            "dbLen": 169,
+            "taxName": "Actinomycetes bacterium",
+            "target": "AF-A0A7K1DJA1-F1-model_v6 YbjN domain-containing protein"
+          },
+          {
+            "rank": 4,
+            "prob": 1.0,
+            "eval": 4.545e-08,
+            "seqId": 23.9,
+            "qStart": 2,
+            "qEnd": 133,
+            "dbLen": 181,
+            "taxName": "Actinomycetes bacterium",
+            "target": "AF-A0A4V0WY24-F1-model_v6 YbjN domain-containing protein"
+          },
+          {
+            "rank": 5,
+            "prob": 1.0,
+            "eval": 2.481e-07,
+            "seqId": 21.1,
+            "qStart": 1,
+            "qEnd": 136,
+            "dbLen": 181,
+            "taxName": "Actinomycetota bacterium",
+            "target": "AF-A0A965KSG9-F1-model_v6 YbjN domain-containing protein"
+          },
+          {
+            "rank": 6,
+            "prob": 1.0,
+            "eval": 7.562e-08,
+            "seqId": 27.5,
+            "qStart": 1,
+            "qEnd": 149,
+            "dbLen": 230,
+            "taxName": "Actinomycetes bacterium",
+            "target": "AF-A0A7K1DR30-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "rank": 7,
+            "prob": 1.0,
+            "eval": 1.517e-06,
+            "seqId": 18.9,
+            "qStart": 1,
+            "qEnd": 136,
+            "dbLen": 174,
+            "taxName": "Acidimicrobium sp. BACL19 MAG-120924-bin39",
+            "target": "AF-A0A0R2PQY3-F1-model_v6 YbjN domain-containing protein"
+          },
+          {
+            "rank": 8,
+            "prob": 1.0,
+            "eval": 7.692e-07,
+            "seqId": 25.3,
+            "qStart": 1,
+            "qEnd": 135,
+            "dbLen": 200,
+            "taxName": "Actinomycetota bacterium",
+            "target": "AF-A0A966T4M6-F1-model_v6 YbjN domain-containing protein"
+          },
+          {
+            "rank": 9,
+            "prob": 1.0,
+            "eval": 4.368e-07,
+            "seqId": 26.5,
+            "qStart": 1,
+            "qEnd": 127,
+            "dbLen": 136,
+            "taxName": "Actinomycetota bacterium",
+            "target": "AF-A0A966XJ01-F1-model_v6 YbjN domain-containing protein (Fragment)"
+          },
+          {
+            "rank": 10,
+            "prob": 1.0,
+            "eval": 4.199e-06,
+            "seqId": 17.8,
+            "qStart": 1,
+            "qEnd": 137,
+            "dbLen": 135,
+            "taxName": "Alphaproteobacteria bacterium",
+            "target": "AF-A0A7Y8MBT7-F1-model_v6 YbjN domain-containing protein"
+          }
+        ]
+      },
+      "pdb100": {
+        "n_hits": 121,
+        "top10": [
+          {
+            "rank": 1,
+            "prob": 1.0,
+            "eval": 0.0003146,
+            "seqId": 15.0,
+            "qStart": 2,
+            "qEnd": 140,
+            "dbLen": 152,
+            "taxName": "Deinococcus radiodurans R1 = ATCC 13939 = DSM 20539",
+            "target": "4h5b-assembly1.cif.gz_A Crystal Structure of DR_1245 from Deinococcus radiodurans"
+          },
+          {
+            "rank": 2,
+            "prob": 1.0,
+            "eval": 0.006309,
+            "seqId": 10.3,
+            "qStart": 4,
+            "qEnd": 137,
+            "dbLen": 144,
+            "taxName": "Methanothermobacter thermautotrophicus str. Delta H",
+            "target": "3cxj-assembly1.cif.gz_A Crystal structure of an uncharacterized protein from Methanothermobacte"
+          },
+          {
+            "rank": 3,
+            "prob": 0.998,
+            "eval": 0.03255,
+            "seqId": 11.1,
+            "qStart": 7,
+            "qEnd": 135,
+            "dbLen": 135,
+            "taxName": "Escherichia coli 55989",
+            "target": "6vu7-assembly1.cif.gz_D Crystal structure of YbjN, a putative transcription regulator from E. c"
+          },
+          {
+            "rank": 4,
+            "prob": 0.997,
+            "eval": 0.0105,
+            "seqId": 12.7,
+            "qStart": 7,
+            "qEnd": 137,
+            "dbLen": 141,
+            "taxName": "Escherichia coli 55989",
+            "target": "6vu7-assembly1.cif.gz_A Crystal structure of YbjN, a putative transcription regulator from E. c"
+          },
+          {
+            "rank": 5,
+            "prob": 0.949,
+            "eval": 0.06065,
+            "seqId": 7.9,
+            "qStart": 1,
+            "qEnd": 137,
+            "dbLen": 146,
+            "taxName": "Erwinia amylovora CFBP1430",
+            "target": "5fr7-assembly1.cif.gz_B Erwinia amylovora AmyR amylovoran repressor, a member of the YbjN prote"
+          },
+          {
+            "rank": 6,
+            "prob": 0.817,
+            "eval": 0.1679,
+            "seqId": 9.7,
+            "qStart": 4,
+            "qEnd": 138,
+            "dbLen": 127,
+            "taxName": "Shigella flexneri",
+            "target": "2xga-assembly1.cif.gz_A MTSL spin-labelled Shigella Flexneri Spa15"
+          },
+          {
+            "rank": 7,
+            "prob": 0.747,
+            "eval": 0.264,
+            "seqId": 12.2,
+            "qStart": 10,
+            "qEnd": 137,
+            "dbLen": 121,
+            "taxName": "Pseudomonas aeruginosa",
+            "target": "4akx-assembly1.cif.gz_A Structure of the heterodimeric complex ExoU-SpcU from the type III secr"
+          },
+          {
+            "rank": 8,
+            "prob": 0.747,
+            "eval": 1.913,
+            "seqId": 10.8,
+            "qStart": 60,
+            "qEnd": 105,
+            "dbLen": 225,
+            "taxName": "Methanocaldococcus jannaschii",
+            "target": "3ixq-assembly1.cif.gz_D Structure of ribose 5-phosphate isomerase a from methanocaldococcus jan"
+          },
+          {
+            "rank": 9,
+            "prob": 0.692,
+            "eval": 0.5206,
+            "seqId": 14.0,
+            "qStart": 4,
+            "qEnd": 135,
+            "dbLen": 128,
+            "taxName": "Shigella flexneri",
+            "target": "2xga-assembly1.cif.gz_B MTSL spin-labelled Shigella Flexneri Spa15"
+          },
+          {
+            "rank": 10,
+            "prob": 0.601,
+            "eval": 0.3311,
+            "seqId": 10.6,
+            "qStart": 7,
+            "qEnd": 136,
+            "dbLen": 134,
+            "taxName": "Salmonella enterica subsp. enterica serovar Typhimurium",
+            "target": "2fm8-assembly1.cif.gz_A Crystal Structure of the Salmonella Secretion Chaperone InvB in Complex"
+          }
+        ]
+      }
+    }
+  }
+}

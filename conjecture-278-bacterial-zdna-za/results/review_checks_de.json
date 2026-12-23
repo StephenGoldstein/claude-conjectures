@@ -1,0 +1,6111 @@
+{
+  "conjecture": "Anthropic Claude Conjecture #278",
+  "artifact": "Domain-review Checks D and E + redesigned Figure 3b statistics",
+  "data_sources": {
+    "cohort_loci_scored": "data/neighborhoods/cohort_loci_scored.tsv",
+    "small_nuclease_operons": "data/neighborhoods/small_nuclease_operons.tsv",
+    "defense_island_audit": "results/defense_island_audit.json",
+    "cache_gb_slices_count": 582,
+    "cache_ctrl_slices_count": 84,
+    "cache_target_slices_count": 498
+  },
+  "check_e1_known_defense_base_rates": {
+    "random_ctrl_reference": {
+      "n_windows": 84,
+      "inside": 13,
+      "outside": 71,
+      "pct_inside": 15.5,
+      "pct_outside": 84.5,
+      "ci95_inside": [
+        0.0927,
+        0.247
+      ],
+      "inside_non_ta": 8,
+      "pct_inside_non_ta": 9.5,
+      "note": "Random shifted same-contig CTRL baseline (15.5% inside / 84.5% outside), NOT known defense-system baseline."
+    },
+    "zorya_cohort_direct_excl_self": {
+      "Triad-_noZa": {
+        "inside": 38,
+        "outside": 6,
+        "n": 44,
+        "pct_inside": 86.4,
+        "pct_outside": 13.6,
+        "ci95_inside": [
+          0.7329,
+          0.936
+        ],
+        "inside_non_ta": 38,
+        "pct_inside_non_ta": 86.4
+      },
+      "Triad-_mutated": {
+        "inside": 10,
+        "outside": 1,
+        "n": 11,
+        "pct_inside": 90.9,
+        "pct_outside": 9.1,
+        "ci95_inside": [
+          0.6226,
+          0.9838
+        ],
+        "inside_non_ta": 10,
+        "pct_inside_non_ta": 90.9
+      },
+      "Triad+": {
+        "inside": 18,
+        "outside": 0,
+        "n": 18,
+        "pct_inside": 100.0,
+        "pct_outside": 0.0,
+        "ci95_inside": [
+          0.8241,
+          1.0
+        ],
+        "inside_non_ta": 18,
+        "pct_inside_non_ta": 100.0
+      },
+      "CTRL": {
+        "inside": 2,
+        "outside": 14,
+        "n": 16,
+        "pct_inside": 12.5,
+        "pct_outside": 87.5,
+        "ci95_inside": [
+          0.035,
+          0.3602
+        ],
+        "inside_non_ta": 1,
+        "pct_inside_non_ta": 6.2
+      }
+    },
+    "ctrl_windows_known_systems": {
+      "scope": "CTRL_84_unbiased_random_windows",
+      "include_target_slices": false,
+      "full_flanks_only": false,
+      "n_unique_non_anchor_def_genes": 25,
+      "systems": {
+        "Zorya": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "BREX": {
+          "n_genes_dedup": 1,
+          "n_operons": 1,
+          "median_rep_flanks": 10,
+          "inside_excl_self": 0,
+          "outside_excl_self": 1,
+          "p_inside": 0.0,
+          "p_outside": 1.0,
+          "pct_inside": 0.0,
+          "pct_outside": 100.0,
+          "ci95_inside": [
+            0.0,
+            0.7935
+          ],
+          "ci95_outside": [
+            0.2065,
+            1.0
+          ],
+          "inside_non_ta": 0,
+          "pct_inside_non_ta": 0.0,
+          "pct_outside_non_ta": 100.0,
+          "inside_strict_rm_sub": 0,
+          "pct_inside_strict_rm_sub": 0.0,
+          "pct_outside_strict_rm_sub": 100.0,
+          "examples": [
+            {
+              "slice": "CTRL_A0AAC9UIT6",
+              "pid": "WP_244181030.1",
+              "product": "protease Lon-related BREX system protein BrxL",
+              "n_members": 1,
+              "n_flanks_rep": 10,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "Wadjet": {
+          "n_genes_dedup": 1,
+          "n_operons": 1,
+          "median_rep_flanks": 20,
+          "inside_excl_self": 0,
+          "outside_excl_self": 1,
+          "p_inside": 0.0,
+          "p_outside": 1.0,
+          "pct_inside": 0.0,
+          "pct_outside": 100.0,
+          "ci95_inside": [
+            0.0,
+            0.7935
+          ],
+          "ci95_outside": [
+            0.2065,
+            1.0
+          ],
+          "inside_non_ta": 0,
+          "pct_inside_non_ta": 0.0,
+          "pct_outside_non_ta": 100.0,
+          "inside_strict_rm_sub": 0,
+          "pct_inside_strict_rm_sub": 0.0,
+          "pct_outside_strict_rm_sub": 100.0,
+          "examples": [
+            {
+              "slice": "CTRL_A0A3E5GQV8",
+              "pid": "WP_508220977.1",
+              "product": "Wadjet anti-phage system protein JetD domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "Type_I_RM": {
+          "n_genes_dedup": 4,
+          "n_operons": 3,
+          "median_rep_flanks": 17,
+          "inside_excl_self": 1,
+          "outside_excl_self": 2,
+          "p_inside": 0.3333,
+          "p_outside": 0.6667,
+          "pct_inside": 33.3,
+          "pct_outside": 66.7,
+          "ci95_inside": [
+            0.0615,
+            0.7923
+          ],
+          "ci95_outside": [
+            0.2077,
+            0.9385
+          ],
+          "inside_non_ta": 0,
+          "pct_inside_non_ta": 0.0,
+          "pct_outside_non_ta": 100.0,
+          "inside_strict_rm_sub": 2,
+          "pct_inside_strict_rm_sub": 66.7,
+          "pct_outside_strict_rm_sub": 33.3,
+          "examples": [
+            {
+              "slice": "CTRL_A0A7D7L9R2",
+              "pid": "WP_181930090.1",
+              "product": "type I restriction endonuclease subunit R",
+              "n_members": 1,
+              "n_flanks_rep": 17,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            },
+            {
+              "slice": "CTRL_WP_114797382.1",
+              "pid": "WP_114797320.1",
+              "product": "type I restriction enzyme HsdR N-terminal domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "CTRL_A0A4U1ZM90",
+              "pid": "WP_136979007.1",
+              "product": "type I restriction-modification system endonuclease",
+              "n_members": 2,
+              "n_flanks_rep": 13,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "Type_II_RM": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "Type_III_RM": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "RM_other_untyped": {
+          "n_genes_dedup": 6,
+          "n_operons": 6,
+          "median_rep_flanks": 13,
+          "inside_excl_self": 3,
+          "outside_excl_self": 3,
+          "p_inside": 0.5,
+          "p_outside": 0.5,
+          "pct_inside": 50.0,
+          "pct_outside": 50.0,
+          "ci95_inside": [
+            0.1876,
+            0.8124
+          ],
+          "ci95_outside": [
+            0.1876,
+            0.8124
+          ],
+          "inside_non_ta": 2,
+          "pct_inside_non_ta": 33.3,
+          "pct_outside_non_ta": 66.7,
+          "inside_strict_rm_sub": 3,
+          "pct_inside_strict_rm_sub": 50.0,
+          "pct_outside_strict_rm_sub": 50.0,
+          "examples": [
+            {
+              "slice": "CTRL_A0A2D6N140",
+              "pid": "MAG34359.1",
+              "product": "DNA methylase N-4",
+              "n_members": 1,
+              "n_flanks_rep": 16,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "CTRL_A0A317ZXD8",
+              "pid": "WP_110167991.1",
+              "product": "site-specific DNA-methyltransferase",
+              "n_members": 1,
+              "n_flanks_rep": 13,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense"
+              ]
+            },
+            {
+              "slice": "CTRL_A0A7D7L9R2",
+              "pid": "WP_181930084.1",
+              "product": "DNA cytosine methyltransferase",
+              "n_members": 1,
+              "n_flanks_rep": 11,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            }
+          ]
+        },
+        "RM_all": {
+          "n_genes_dedup": 10,
+          "n_operons": 8,
+          "median_rep_flanks": 14,
+          "inside_excl_self": 4,
+          "outside_excl_self": 4,
+          "p_inside": 0.5,
+          "p_outside": 0.5,
+          "pct_inside": 50.0,
+          "pct_outside": 50.0,
+          "ci95_inside": [
+            0.2152,
+            0.7848
+          ],
+          "ci95_outside": [
+            0.2152,
+            0.7848
+          ],
+          "inside_non_ta": 2,
+          "pct_inside_non_ta": 25.0,
+          "pct_outside_non_ta": 75.0,
+          "inside_strict_rm_sub": 4,
+          "pct_inside_strict_rm_sub": 50.0,
+          "pct_outside_strict_rm_sub": 50.0,
+          "examples": [
+            {
+              "slice": "CTRL_A0A2D6N140",
+              "pid": "MAG34359.1",
+              "product": "DNA methylase N-4",
+              "n_members": 1,
+              "n_flanks_rep": 16,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "CTRL_A0A317ZXD8",
+              "pid": "WP_110167991.1",
+              "product": "site-specific DNA-methyltransferase",
+              "n_members": 1,
+              "n_flanks_rep": 13,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense"
+              ]
+            },
+            {
+              "slice": "CTRL_A0A7D7L9R2",
+              "pid": "WP_181930084.1",
+              "product": "DNA cytosine methyltransferase",
+              "n_members": 1,
+              "n_flanks_rep": 11,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            }
+          ]
+        },
+        "CRISPR_Cas": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "CBASS": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "TA": {
+          "n_genes_dedup": 7,
+          "n_operons": 7,
+          "median_rep_flanks": 18,
+          "inside_excl_self": 1,
+          "outside_excl_self": 6,
+          "p_inside": 0.1429,
+          "p_outside": 0.8571,
+          "pct_inside": 14.3,
+          "pct_outside": 85.7,
+          "ci95_inside": [
+            0.0257,
+            0.5131
+          ],
+          "ci95_outside": [
+            0.4869,
+            0.9743
+          ],
+          "inside_non_ta": 1,
+          "pct_inside_non_ta": 14.3,
+          "pct_outside_non_ta": 85.7,
+          "inside_strict_rm_sub": 1,
+          "pct_inside_strict_rm_sub": 14.3,
+          "pct_outside_strict_rm_sub": 85.7,
+          "examples": [
+            {
+              "slice": "CTRL_A0A1N7PCC8",
+              "pid": "SIT07069.1",
+              "product": "serine/threonine-protein kinase HipA",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "CTRL_A0A952S3M9",
+              "pid": "MBX3289293.1",
+              "product": "type II toxin-antitoxin system RelE/ParE family toxin",
+              "n_members": 1,
+              "n_flanks_rep": 12,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "CTRL_A0A218QP04",
+              "pid": "WP_089129278.1",
+              "product": "AbrB/MazE/SpoVT family DNA-binding domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 18,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "Retron": {
+          "n_genes_dedup": 1,
+          "n_operons": 1,
+          "median_rep_flanks": 15,
+          "inside_excl_self": 0,
+          "outside_excl_self": 1,
+          "p_inside": 0.0,
+          "p_outside": 1.0,
+          "pct_inside": 0.0,
+          "pct_outside": 100.0,
+          "ci95_inside": [
+            0.0,
+            0.7935
+          ],
+          "ci95_outside": [
+            0.2065,
+            1.0
+          ],
+          "inside_non_ta": 0,
+          "pct_inside_non_ta": 0.0,
+          "pct_outside_non_ta": 100.0,
+          "inside_strict_rm_sub": 0,
+          "pct_inside_strict_rm_sub": 0.0,
+          "pct_outside_strict_rm_sub": 100.0,
+          "examples": [
+            {
+              "slice": "CTRL_WP_432336171.1",
+              "pid": "WP_432336140.1",
+              "product": "group II intron reverse transcriptase/maturase",
+              "n_members": 1,
+              "n_flanks_rep": 15,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "HNH_nuclease": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "DISARM": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "Abi": {
+          "n_genes_dedup": 1,
+          "n_operons": 1,
+          "median_rep_flanks": 13,
+          "inside_excl_self": 0,
+          "outside_excl_self": 1,
+          "p_inside": 0.0,
+          "p_outside": 1.0,
+          "pct_inside": 0.0,
+          "pct_outside": 100.0,
+          "ci95_inside": [
+            0.0,
+            0.7935
+          ],
+          "ci95_outside": [
+            0.2065,
+            1.0
+          ],
+          "inside_non_ta": 0,
+          "pct_inside_non_ta": 0.0,
+          "pct_outside_non_ta": 100.0,
+          "inside_strict_rm_sub": 0,
+          "pct_inside_strict_rm_sub": 0.0,
+          "pct_outside_strict_rm_sub": 100.0,
+          "examples": [
+            {
+              "slice": "CTRL_A0A365PPN6",
+              "pid": "WP_128119783.1",
+              "product": "abortive infection family protein",
+              "n_members": 1,
+              "n_flanks_rep": 13,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "Gabija": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "Thoeris": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "SIR2_Thoeris": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "TIR_Thoeris": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "HEPN": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "CapK_CapS": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "Other_Defense": {
+          "n_genes_dedup": 5,
+          "n_operons": 5,
+          "median_rep_flanks": 12,
+          "inside_excl_self": 2,
+          "outside_excl_self": 3,
+          "p_inside": 0.4,
+          "p_outside": 0.6,
+          "pct_inside": 40.0,
+          "pct_outside": 60.0,
+          "ci95_inside": [
+            0.1176,
+            0.7693
+          ],
+          "ci95_outside": [
+            0.2307,
+            0.8824
+          ],
+          "inside_non_ta": 2,
+          "pct_inside_non_ta": 40.0,
+          "pct_outside_non_ta": 60.0,
+          "inside_strict_rm_sub": 2,
+          "pct_inside_strict_rm_sub": 40.0,
+          "pct_outside_strict_rm_sub": 60.0,
+          "examples": [
+            {
+              "slice": "CTRL_A0A1C6U9U0",
+              "pid": "SCL50479.1",
+              "product": "drug resistance transporter, EmrB/QacA subfamily",
+              "n_members": 1,
+              "n_flanks_rep": 10,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "CTRL_A0A317ZXD8",
+              "pid": "WP_110167994.1",
+              "product": "SIR2 family protein",
+              "n_members": 1,
+              "n_flanks_rep": 16,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            },
+            {
+              "slice": "CTRL_WP_457273736.1",
+              "pid": "WP_286885649.1",
+              "product": "HNH endonuclease",
+              "n_members": 1,
+              "n_flanks_rep": 10,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        }
+      }
+    },
+    "all_cached_slices_known_systems": {
+      "scope": "All_582_slices_dedup_anchor_excluded_BIAS_NOTE_498_carrier_contigs",
+      "include_target_slices": true,
+      "full_flanks_only": false,
+      "n_unique_non_anchor_def_genes": 876,
+      "systems": {
+        "Zorya": {
+          "n_genes_dedup": 57,
+          "n_operons": 56,
+          "median_rep_flanks": 19,
+          "inside_excl_self": 44,
+          "outside_excl_self": 12,
+          "p_inside": 0.7857,
+          "p_outside": 0.2143,
+          "pct_inside": 78.6,
+          "pct_outside": 21.4,
+          "ci95_inside": [
+            0.6618,
+            0.8729
+          ],
+          "ci95_outside": [
+            0.1271,
+            0.3382
+          ],
+          "inside_non_ta": 43,
+          "pct_inside_non_ta": 76.8,
+          "pct_outside_non_ta": 23.2,
+          "inside_strict_rm_sub": 44,
+          "pct_inside_strict_rm_sub": 78.6,
+          "pct_outside_strict_rm_sub": 21.4,
+          "examples": [
+            {
+              "slice": "WP_499043704.1",
+              "pid": "EKW4642973.1",
+              "product": "anti-phage defense ZorAB system ZorA",
+              "n_members": 1,
+              "n_flanks_rep": 19,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense",
+                "RM"
+              ]
+            },
+            {
+              "slice": "WP_512656252.1",
+              "pid": "MIU1487432.1",
+              "product": "anti-phage ZorAB system protein ZorA",
+              "n_members": 1,
+              "n_flanks_rep": 11,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            },
+            {
+              "slice": "WP_524213495.1",
+              "pid": "MJB7372905.1",
+              "product": "anti-phage ZorAB system protein ZorA",
+              "n_members": 1,
+              "n_flanks_rep": 19,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense",
+                "RM",
+                "TA"
+              ]
+            }
+          ]
+        },
+        "BREX": {
+          "n_genes_dedup": 35,
+          "n_operons": 20,
+          "median_rep_flanks": 15,
+          "inside_excl_self": 13,
+          "outside_excl_self": 7,
+          "p_inside": 0.65,
+          "p_outside": 0.35,
+          "pct_inside": 65.0,
+          "pct_outside": 35.0,
+          "ci95_inside": [
+            0.4329,
+            0.8188
+          ],
+          "ci95_outside": [
+            0.1812,
+            0.5671
+          ],
+          "inside_non_ta": 10,
+          "pct_inside_non_ta": 50.0,
+          "pct_outside_non_ta": 50.0,
+          "inside_strict_rm_sub": 13,
+          "pct_inside_strict_rm_sub": 65.0,
+          "pct_outside_strict_rm_sub": 35.0,
+          "examples": [
+            {
+              "slice": "C6LAS6",
+              "pid": "EET62060.1",
+              "product": "hypothetical protein",
+              "n_members": 2,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A009PSZ3",
+              "pid": "KMV06570.1",
+              "product": "pglZ domain protein",
+              "n_members": 1,
+              "n_flanks_rep": 15,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            },
+            {
+              "slice": "A0A1M6ARI5",
+              "pid": "SHI39050.1",
+              "product": "PglZ domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 18,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            }
+          ]
+        },
+        "Wadjet": {
+          "n_genes_dedup": 5,
+          "n_operons": 5,
+          "median_rep_flanks": 15,
+          "inside_excl_self": 4,
+          "outside_excl_self": 1,
+          "p_inside": 0.8,
+          "p_outside": 0.2,
+          "pct_inside": 80.0,
+          "pct_outside": 20.0,
+          "ci95_inside": [
+            0.3755,
+            0.9638
+          ],
+          "ci95_outside": [
+            0.0362,
+            0.6245
+          ],
+          "inside_non_ta": 2,
+          "pct_inside_non_ta": 40.0,
+          "pct_outside_non_ta": 60.0,
+          "inside_strict_rm_sub": 4,
+          "pct_inside_strict_rm_sub": 80.0,
+          "pct_outside_strict_rm_sub": 20.0,
+          "examples": [
+            {
+              "slice": "I1XGQ3",
+              "pid": "WP_014705943.1",
+              "product": "Wadjet anti-phage system protein JetD domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            },
+            {
+              "slice": "A0A5C7SU61",
+              "pid": "WP_225025416.1",
+              "product": "Wadjet anti-phage system protein JetD domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 15,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            },
+            {
+              "slice": "A0A7C8FWM6",
+              "pid": "WP_158036770.1",
+              "product": "Wadjet anti-phage system protein JetD domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 12,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense",
+                "TA"
+              ]
+            }
+          ]
+        },
+        "Type_I_RM": {
+          "n_genes_dedup": 218,
+          "n_operons": 102,
+          "median_rep_flanks": 16,
+          "inside_excl_self": 55,
+          "outside_excl_self": 47,
+          "p_inside": 0.5392,
+          "p_outside": 0.4608,
+          "pct_inside": 53.9,
+          "pct_outside": 46.1,
+          "ci95_inside": [
+            0.4428,
+            0.6328
+          ],
+          "ci95_outside": [
+            0.3672,
+            0.5572
+          ],
+          "inside_non_ta": 44,
+          "pct_inside_non_ta": 43.1,
+          "pct_outside_non_ta": 56.9,
+          "inside_strict_rm_sub": 71,
+          "pct_inside_strict_rm_sub": 69.6,
+          "pct_outside_strict_rm_sub": 30.4,
+          "examples": [
+            {
+              "slice": "A0A9J6RSI2",
+              "pid": "GAC8485803.1",
+              "product": "type I restriction-modification system subunit M",
+              "n_members": 1,
+              "n_flanks_rep": 18,
+              "hit_any": true,
+              "neighbor_systems": [
+                "CBASS"
+              ]
+            },
+            {
+              "slice": "K6WXG8",
+              "pid": "GAB98499.1",
+              "product": "type I restriction enzyme R protein",
+              "n_members": 1,
+              "n_flanks_rep": 10,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A916XIC1",
+              "pid": "GGC73847.1",
+              "product": "restriction endonuclease subunit M",
+              "n_members": 1,
+              "n_flanks_rep": 10,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "Type_II_RM": {
+          "n_genes_dedup": 5,
+          "n_operons": 5,
+          "median_rep_flanks": 13,
+          "inside_excl_self": 3,
+          "outside_excl_self": 2,
+          "p_inside": 0.6,
+          "p_outside": 0.4,
+          "pct_inside": 60.0,
+          "pct_outside": 40.0,
+          "ci95_inside": [
+            0.2307,
+            0.8824
+          ],
+          "ci95_outside": [
+            0.1176,
+            0.7693
+          ],
+          "inside_non_ta": 3,
+          "pct_inside_non_ta": 60.0,
+          "pct_outside_non_ta": 40.0,
+          "inside_strict_rm_sub": 5,
+          "pct_inside_strict_rm_sub": 100.0,
+          "pct_outside_strict_rm_sub": 0.0,
+          "examples": [
+            {
+              "slice": "D0LCG9",
+              "pid": "ACY19688.1",
+              "product": "type II restriction enzyme, methylase subunit",
+              "n_members": 1,
+              "n_flanks_rep": 10,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A1C7EA10",
+              "pid": "WP_068870687.1",
+              "product": "Sau3AI family type II restriction endonuclease",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Abi"
+              ]
+            },
+            {
+              "slice": "A0A1N7C4B1",
+              "pid": "WP_045850788.1",
+              "product": "type II restriction endonuclease",
+              "n_members": 1,
+              "n_flanks_rep": 13,
+              "hit_any": true,
+              "neighbor_systems": [
+                "DISARM"
+              ]
+            }
+          ]
+        },
+        "Type_III_RM": {
+          "n_genes_dedup": 7,
+          "n_operons": 6,
+          "median_rep_flanks": 17,
+          "inside_excl_self": 5,
+          "outside_excl_self": 1,
+          "p_inside": 0.8333,
+          "p_outside": 0.1667,
+          "pct_inside": 83.3,
+          "pct_outside": 16.7,
+          "ci95_inside": [
+            0.4365,
+            0.9699
+          ],
+          "ci95_outside": [
+            0.0301,
+            0.5635
+          ],
+          "inside_non_ta": 4,
+          "pct_inside_non_ta": 66.7,
+          "pct_outside_non_ta": 33.3,
+          "inside_strict_rm_sub": 6,
+          "pct_inside_strict_rm_sub": 100.0,
+          "pct_outside_strict_rm_sub": 0.0,
+          "examples": [
+            {
+              "slice": "D2RK75",
+              "pid": "ADB47475.1",
+              "product": "putative type III restriction-modification system, res subunit",
+              "n_members": 2,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            },
+            {
+              "slice": "A0A009PSZ3",
+              "pid": "KMV07691.1",
+              "product": "type III restriction enzyme, res subunit",
+              "n_members": 1,
+              "n_flanks_rep": 18,
+              "hit_any": true,
+              "neighbor_systems": [
+                "BREX"
+              ]
+            },
+            {
+              "slice": "A0A1H0Q0N9",
+              "pid": "SDP10855.1",
+              "product": "type III restriction enzyme",
+              "n_members": 1,
+              "n_flanks_rep": 15,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "RM_other_untyped": {
+          "n_genes_dedup": 168,
+          "n_operons": 143,
+          "median_rep_flanks": 15,
+          "inside_excl_self": 80,
+          "outside_excl_self": 63,
+          "p_inside": 0.5594,
+          "p_outside": 0.4406,
+          "pct_inside": 55.9,
+          "pct_outside": 44.1,
+          "ci95_inside": [
+            0.4776,
+            0.6382
+          ],
+          "ci95_outside": [
+            0.3618,
+            0.5224
+          ],
+          "inside_non_ta": 71,
+          "pct_inside_non_ta": 49.7,
+          "pct_outside_non_ta": 50.3,
+          "inside_strict_rm_sub": 80,
+          "pct_inside_strict_rm_sub": 55.9,
+          "pct_outside_strict_rm_sub": 44.1,
+          "examples": [
+            {
+              "slice": "WP_499043704.1",
+              "pid": "EKW4642967.1",
+              "product": "class I SAM-dependent DNA methyltransferase",
+              "n_members": 1,
+              "n_flanks_rep": 13,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense",
+                "Zorya"
+              ]
+            },
+            {
+              "slice": "G5GNF7",
+              "pid": "EHG21484.1",
+              "product": "hypothetical protein",
+              "n_members": 2,
+              "n_flanks_rep": 14,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "F1YDZ6",
+              "pid": "EGD57082.1",
+              "product": "hypothetical protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "RM_all": {
+          "n_genes_dedup": 398,
+          "n_operons": 210,
+          "median_rep_flanks": 16,
+          "inside_excl_self": 115,
+          "outside_excl_self": 95,
+          "p_inside": 0.5476,
+          "p_outside": 0.4524,
+          "pct_inside": 54.8,
+          "pct_outside": 45.2,
+          "ci95_inside": [
+            0.48,
+            0.6135
+          ],
+          "ci95_outside": [
+            0.3865,
+            0.52
+          ],
+          "inside_non_ta": 96,
+          "pct_inside_non_ta": 45.7,
+          "pct_outside_non_ta": 54.3,
+          "inside_strict_rm_sub": 115,
+          "pct_inside_strict_rm_sub": 54.8,
+          "pct_outside_strict_rm_sub": 45.2,
+          "examples": [
+            {
+              "slice": "WP_499043704.1",
+              "pid": "EKW4642967.1",
+              "product": "class I SAM-dependent DNA methyltransferase",
+              "n_members": 1,
+              "n_flanks_rep": 13,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense",
+                "Zorya"
+              ]
+            },
+            {
+              "slice": "G5GNF7",
+              "pid": "EHG21484.1",
+              "product": "hypothetical protein",
+              "n_members": 2,
+              "n_flanks_rep": 14,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "F1YDZ6",
+              "pid": "EGD57082.1",
+              "product": "hypothetical protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "CRISPR_Cas": {
+          "n_genes_dedup": 36,
+          "n_operons": 8,
+          "median_rep_flanks": 15,
+          "inside_excl_self": 2,
+          "outside_excl_self": 6,
+          "p_inside": 0.25,
+          "p_outside": 0.75,
+          "pct_inside": 25.0,
+          "pct_outside": 75.0,
+          "ci95_inside": [
+            0.0715,
+            0.5907
+          ],
+          "ci95_outside": [
+            0.4093,
+            0.9285
+          ],
+          "inside_non_ta": 2,
+          "pct_inside_non_ta": 25.0,
+          "pct_outside_non_ta": 75.0,
+          "inside_strict_rm_sub": 2,
+          "pct_inside_strict_rm_sub": 25.0,
+          "pct_outside_strict_rm_sub": 75.0,
+          "examples": [
+            {
+              "slice": "C6LAS6",
+              "pid": "EET62047.1",
+              "product": "CRISPR-associated protein Cas2",
+              "n_members": 6,
+              "n_flanks_rep": 17,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "D5ASF7",
+              "pid": "WP_013067031.1",
+              "product": "CRISPR-associated endonuclease Cas3''",
+              "n_members": 7,
+              "n_flanks_rep": 16,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0AAC9UIT6",
+              "pid": "WP_089368409.1",
+              "product": "CRISPR-associated ring nuclease Csm6",
+              "n_members": 1,
+              "n_flanks_rep": 12,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense",
+                "RM",
+                "TA",
+                "Zorya"
+              ]
+            }
+          ]
+        },
+        "CBASS": {
+          "n_genes_dedup": 21,
+          "n_operons": 14,
+          "median_rep_flanks": 19,
+          "inside_excl_self": 9,
+          "outside_excl_self": 5,
+          "p_inside": 0.6429,
+          "p_outside": 0.3571,
+          "pct_inside": 64.3,
+          "pct_outside": 35.7,
+          "ci95_inside": [
+            0.3876,
+            0.8366
+          ],
+          "ci95_outside": [
+            0.1634,
+            0.6124
+          ],
+          "inside_non_ta": 6,
+          "pct_inside_non_ta": 42.9,
+          "pct_outside_non_ta": 57.1,
+          "inside_strict_rm_sub": 9,
+          "pct_inside_strict_rm_sub": 64.3,
+          "pct_outside_strict_rm_sub": 35.7,
+          "examples": [
+            {
+              "slice": "A0A9J6RSI2",
+              "pid": "GAC8485809.1",
+              "product": "SAVED domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            },
+            {
+              "slice": "A0A317ZXD8",
+              "pid": "WP_181397619.1",
+              "product": "SMODS domain-containing nucleotidyltransferase",
+              "n_members": 3,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A2D5GFI3",
+              "pid": "WP_273001470.1",
+              "product": "SAVED domain-containing protein",
+              "n_members": 2,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            }
+          ]
+        },
+        "TA": {
+          "n_genes_dedup": 173,
+          "n_operons": 122,
+          "median_rep_flanks": 17,
+          "inside_excl_self": 55,
+          "outside_excl_self": 67,
+          "p_inside": 0.4508,
+          "p_outside": 0.5492,
+          "pct_inside": 45.1,
+          "pct_outside": 54.9,
+          "ci95_inside": [
+            0.3654,
+            0.5393
+          ],
+          "ci95_outside": [
+            0.4607,
+            0.6346
+          ],
+          "inside_non_ta": 55,
+          "pct_inside_non_ta": 45.1,
+          "pct_outside_non_ta": 54.9,
+          "inside_strict_rm_sub": 55,
+          "pct_inside_strict_rm_sub": 45.1,
+          "pct_outside_strict_rm_sub": 54.9,
+          "examples": [
+            {
+              "slice": "N9TA28",
+              "pid": "ENX60477.1",
+              "product": "hypothetical protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A917HTA3",
+              "pid": "GGG88229.1",
+              "product": "hypothetical protein",
+              "n_members": 1,
+              "n_flanks_rep": 19,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A4VJL8",
+              "pid": "ABP79160.1",
+              "product": "death-on-curing family protein",
+              "n_members": 1,
+              "n_flanks_rep": 13,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            }
+          ]
+        },
+        "Retron": {
+          "n_genes_dedup": 9,
+          "n_operons": 9,
+          "median_rep_flanks": 17,
+          "inside_excl_self": 5,
+          "outside_excl_self": 4,
+          "p_inside": 0.5556,
+          "p_outside": 0.4444,
+          "pct_inside": 55.6,
+          "pct_outside": 44.4,
+          "ci95_inside": [
+            0.2667,
+            0.8112
+          ],
+          "ci95_outside": [
+            0.1888,
+            0.7333
+          ],
+          "inside_non_ta": 5,
+          "pct_inside_non_ta": 55.6,
+          "pct_outside_non_ta": 44.4,
+          "inside_strict_rm_sub": 5,
+          "pct_inside_strict_rm_sub": 55.6,
+          "pct_outside_strict_rm_sub": 44.4,
+          "examples": [
+            {
+              "slice": "A0A6M8VSH3",
+              "pid": "QKK05615.1",
+              "product": "RNA-directed DNA polymerase",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            },
+            {
+              "slice": "E8WWD9",
+              "pid": "WP_013580914.1",
+              "product": "group II intron reverse transcriptase/maturase",
+              "n_members": 1,
+              "n_flanks_rep": 17,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A7X1E9B9",
+              "pid": "WP_185659499.1",
+              "product": "antiviral reverse transcriptase Drt2",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            }
+          ]
+        },
+        "HNH_nuclease": {
+          "n_genes_dedup": 17,
+          "n_operons": 16,
+          "median_rep_flanks": 18,
+          "inside_excl_self": 14,
+          "outside_excl_self": 2,
+          "p_inside": 0.875,
+          "p_outside": 0.125,
+          "pct_inside": 87.5,
+          "pct_outside": 12.5,
+          "ci95_inside": [
+            0.6398,
+            0.965
+          ],
+          "ci95_outside": [
+            0.035,
+            0.3602
+          ],
+          "inside_non_ta": 13,
+          "pct_inside_non_ta": 81.2,
+          "pct_outside_non_ta": 18.8,
+          "inside_strict_rm_sub": 14,
+          "pct_inside_strict_rm_sub": 87.5,
+          "pct_outside_strict_rm_sub": 12.5,
+          "examples": [
+            {
+              "slice": "A0A1C6AQW2",
+              "pid": "CUP70058.1",
+              "product": "HNH endonuclease",
+              "n_members": 1,
+              "n_flanks_rep": 11,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense",
+                "SIR2_Thoeris"
+              ]
+            },
+            {
+              "slice": "A0A7X5R508",
+              "pid": "NIH93178.1",
+              "product": "5-methylcytosine-specific restriction endonuclease McrA",
+              "n_members": 1,
+              "n_flanks_rep": 10,
+              "hit_any": true,
+              "neighbor_systems": [
+                "HEPN",
+                "Other_Defense"
+              ]
+            },
+            {
+              "slice": "K6WG32",
+              "pid": "MGK2320646.1",
+              "product": "HNH endonuclease",
+              "n_members": 1,
+              "n_flanks_rep": 18,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense"
+              ]
+            }
+          ]
+        },
+        "DISARM": {
+          "n_genes_dedup": 19,
+          "n_operons": 10,
+          "median_rep_flanks": 16,
+          "inside_excl_self": 10,
+          "outside_excl_self": 0,
+          "p_inside": 1.0,
+          "p_outside": 0.0,
+          "pct_inside": 100.0,
+          "pct_outside": 0.0,
+          "ci95_inside": [
+            0.7225,
+            1.0
+          ],
+          "ci95_outside": [
+            0.0,
+            0.2775
+          ],
+          "inside_non_ta": 10,
+          "pct_inside_non_ta": 100.0,
+          "pct_outside_non_ta": 0.0,
+          "inside_strict_rm_sub": 10,
+          "pct_inside_strict_rm_sub": 100.0,
+          "pct_outside_strict_rm_sub": 0.0,
+          "examples": [
+            {
+              "slice": "Q67PV5",
+              "pid": "WP_011195435.1",
+              "product": "DISARM system phospholipase D-like protein DrmC",
+              "n_members": 3,
+              "n_flanks_rep": 19,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            },
+            {
+              "slice": "A0A841PS32",
+              "pid": "WP_174496245.1",
+              "product": "DISARM system helicase DrmA",
+              "n_members": 2,
+              "n_flanks_rep": 15,
+              "hit_any": true,
+              "neighbor_systems": [
+                "BREX",
+                "RM"
+              ]
+            },
+            {
+              "slice": "A0A0S2W172",
+              "pid": "WP_058117117.1",
+              "product": "DrmE family protein",
+              "n_members": 1,
+              "n_flanks_rep": 12,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense",
+                "RM"
+              ]
+            }
+          ]
+        },
+        "Abi": {
+          "n_genes_dedup": 9,
+          "n_operons": 9,
+          "median_rep_flanks": 14,
+          "inside_excl_self": 6,
+          "outside_excl_self": 3,
+          "p_inside": 0.6667,
+          "p_outside": 0.3333,
+          "pct_inside": 66.7,
+          "pct_outside": 33.3,
+          "ci95_inside": [
+            0.3542,
+            0.8794
+          ],
+          "ci95_outside": [
+            0.1206,
+            0.6458
+          ],
+          "inside_non_ta": 6,
+          "pct_inside_non_ta": 66.7,
+          "pct_outside_non_ta": 33.3,
+          "inside_strict_rm_sub": 6,
+          "pct_inside_strict_rm_sub": 66.7,
+          "pct_outside_strict_rm_sub": 33.3,
+          "examples": [
+            {
+              "slice": "A0A1G7ZNS5",
+              "pid": "SDH09882.1",
+              "product": "Putative phage abortive infection protein",
+              "n_members": 1,
+              "n_flanks_rep": 12,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A931XQJ9",
+              "pid": "MBI2355273.1",
+              "product": "Abi family protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "K7A8H3",
+              "pid": "WP_007103540.1",
+              "product": "AbiJ-NTD4 domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 13,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense",
+                "RM",
+                "Zorya"
+              ]
+            }
+          ]
+        },
+        "Gabija": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "Thoeris": {
+          "n_genes_dedup": 7,
+          "n_operons": 7,
+          "median_rep_flanks": 20,
+          "inside_excl_self": 6,
+          "outside_excl_self": 1,
+          "p_inside": 0.8571,
+          "p_outside": 0.1429,
+          "pct_inside": 85.7,
+          "pct_outside": 14.3,
+          "ci95_inside": [
+            0.4869,
+            0.9743
+          ],
+          "ci95_outside": [
+            0.0257,
+            0.5131
+          ],
+          "inside_non_ta": 5,
+          "pct_inside_non_ta": 71.4,
+          "pct_outside_non_ta": 28.6,
+          "inside_strict_rm_sub": 6,
+          "pct_inside_strict_rm_sub": 85.7,
+          "pct_outside_strict_rm_sub": 14.3,
+          "examples": [
+            {
+              "slice": "A0A1I0EJB9",
+              "pid": "SET45666.1",
+              "product": "TIR domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 16,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense",
+                "RM"
+              ]
+            },
+            {
+              "slice": "A0A1W6ZQW7",
+              "pid": "WP_147413645.1",
+              "product": "TIR domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 17,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense"
+              ]
+            },
+            {
+              "slice": "A0AA44VWZ6",
+              "pid": "WP_102294564.1",
+              "product": "TIR domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            }
+          ]
+        },
+        "SIR2_Thoeris": {
+          "n_genes_dedup": 5,
+          "n_operons": 5,
+          "median_rep_flanks": 20,
+          "inside_excl_self": 2,
+          "outside_excl_self": 3,
+          "p_inside": 0.4,
+          "p_outside": 0.6,
+          "pct_inside": 40.0,
+          "pct_outside": 60.0,
+          "ci95_inside": [
+            0.1176,
+            0.7693
+          ],
+          "ci95_outside": [
+            0.2307,
+            0.8824
+          ],
+          "inside_non_ta": 1,
+          "pct_inside_non_ta": 20.0,
+          "pct_outside_non_ta": 80.0,
+          "inside_strict_rm_sub": 2,
+          "pct_inside_strict_rm_sub": 40.0,
+          "pct_outside_strict_rm_sub": 60.0,
+          "examples": [
+            {
+              "slice": "A0AAC9FC94",
+              "pid": "AOZ46842.1",
+              "product": "NAD-dependent protein deacylase",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A1C6AQW2",
+              "pid": "CUP69811.1",
+              "product": "NAD-dependent protein deacetylases%2C SIR2 family",
+              "n_members": 1,
+              "n_flanks_rep": 15,
+              "hit_any": true,
+              "neighbor_systems": [
+                "HNH_nuclease",
+                "Other_Defense"
+              ]
+            },
+            {
+              "slice": "A0A9X3GLW3",
+              "pid": "MCZ4314079.1",
+              "product": "NAD-dependent deacetylase",
+              "n_members": 1,
+              "n_flanks_rep": 10,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            }
+          ]
+        },
+        "TIR_Thoeris": {
+          "n_genes_dedup": 3,
+          "n_operons": 3,
+          "median_rep_flanks": 15,
+          "inside_excl_self": 3,
+          "outside_excl_self": 0,
+          "p_inside": 1.0,
+          "p_outside": 0.0,
+          "pct_inside": 100.0,
+          "pct_outside": 0.0,
+          "ci95_inside": [
+            0.4385,
+            1.0
+          ],
+          "ci95_outside": [
+            0.0,
+            0.5615
+          ],
+          "inside_non_ta": 3,
+          "pct_inside_non_ta": 100.0,
+          "pct_outside_non_ta": 0.0,
+          "inside_strict_rm_sub": 3,
+          "pct_inside_strict_rm_sub": 100.0,
+          "pct_outside_strict_rm_sub": 0.0,
+          "examples": [
+            {
+              "slice": "A0A220U923",
+              "pid": "WP_089063477.1",
+              "product": "toll/interleukin-1 receptor domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 18,
+              "hit_any": true,
+              "neighbor_systems": [
+                "DISARM",
+                "RM"
+              ]
+            },
+            {
+              "slice": "A0A5R8M5H6",
+              "pid": "TLF44832.1",
+              "product": "toll/interleukin-1 receptor domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 15,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            },
+            {
+              "slice": "A0A6I3SP76",
+              "pid": "MTV50833.1",
+              "product": "TIR domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 12,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            }
+          ]
+        },
+        "HEPN": {
+          "n_genes_dedup": 2,
+          "n_operons": 2,
+          "median_rep_flanks": 13,
+          "inside_excl_self": 1,
+          "outside_excl_self": 1,
+          "p_inside": 0.5,
+          "p_outside": 0.5,
+          "pct_inside": 50.0,
+          "pct_outside": 50.0,
+          "ci95_inside": [
+            0.0945,
+            0.9055
+          ],
+          "ci95_outside": [
+            0.0945,
+            0.9055
+          ],
+          "inside_non_ta": 1,
+          "pct_inside_non_ta": 50.0,
+          "pct_outside_non_ta": 50.0,
+          "inside_strict_rm_sub": 1,
+          "pct_inside_strict_rm_sub": 50.0,
+          "pct_outside_strict_rm_sub": 50.0,
+          "examples": [
+            {
+              "slice": "A0A7V2RT80",
+              "pid": "HFA59372.1",
+              "product": "HEPN domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 9,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A7X5R508",
+              "pid": "NIH93185.1",
+              "product": "HEPN domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 17,
+              "hit_any": true,
+              "neighbor_systems": [
+                "HNH_nuclease",
+                "RM"
+              ]
+            }
+          ]
+        },
+        "CapK_CapS": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "Other_Defense": {
+          "n_genes_dedup": 168,
+          "n_operons": 138,
+          "median_rep_flanks": 18,
+          "inside_excl_self": 92,
+          "outside_excl_self": 46,
+          "p_inside": 0.6667,
+          "p_outside": 0.3333,
+          "pct_inside": 66.7,
+          "pct_outside": 33.3,
+          "ci95_inside": [
+            0.5844,
+            0.7399
+          ],
+          "ci95_outside": [
+            0.2601,
+            0.4156
+          ],
+          "inside_non_ta": 79,
+          "pct_inside_non_ta": 57.2,
+          "pct_outside_non_ta": 42.8,
+          "inside_strict_rm_sub": 92,
+          "pct_inside_strict_rm_sub": 66.7,
+          "pct_outside_strict_rm_sub": 33.3,
+          "examples": [
+            {
+              "slice": "WP_499043704.1",
+              "pid": "EKW4642973.1",
+              "product": "anti-phage defense ZorAB system ZorA",
+              "n_members": 2,
+              "n_flanks_rep": 19,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            },
+            {
+              "slice": "A0A023WZL5",
+              "pid": "AHY45647.1",
+              "product": "putative restriction endonuclease",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A9X7MWK1",
+              "pid": "QEY75897.1",
+              "product": "NADAR family protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        }
+      }
+    },
+    "all_cached_slices_known_systems_flanks_ge15": {
+      "scope": "All_582_slices_dedup_anchor_excluded_flanks_ge15",
+      "include_target_slices": true,
+      "full_flanks_only": true,
+      "n_unique_non_anchor_def_genes": 876,
+      "systems": {
+        "Zorya": {
+          "n_genes_dedup": 57,
+          "n_operons": 49,
+          "median_rep_flanks": 20,
+          "inside_excl_self": 40,
+          "outside_excl_self": 9,
+          "p_inside": 0.8163,
+          "p_outside": 0.1837,
+          "pct_inside": 81.6,
+          "pct_outside": 18.4,
+          "ci95_inside": [
+            0.6864,
+            0.9002
+          ],
+          "ci95_outside": [
+            0.0998,
+            0.3136
+          ],
+          "inside_non_ta": 40,
+          "pct_inside_non_ta": 81.6,
+          "pct_outside_non_ta": 18.4,
+          "inside_strict_rm_sub": 40,
+          "pct_inside_strict_rm_sub": 81.6,
+          "pct_outside_strict_rm_sub": 18.4,
+          "examples": [
+            {
+              "slice": "WP_499043704.1",
+              "pid": "EKW4642973.1",
+              "product": "anti-phage defense ZorAB system ZorA",
+              "n_members": 1,
+              "n_flanks_rep": 19,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense",
+                "RM"
+              ]
+            },
+            {
+              "slice": "WP_524213495.1",
+              "pid": "MJB7372905.1",
+              "product": "anti-phage ZorAB system protein ZorA",
+              "n_members": 1,
+              "n_flanks_rep": 19,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense",
+                "RM",
+                "TA"
+              ]
+            },
+            {
+              "slice": "WP_523925143.1",
+              "pid": "MJB8273956.1",
+              "product": "anti-phage ZorAB system protein ZorA",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "BREX": {
+          "n_genes_dedup": 35,
+          "n_operons": 11,
+          "median_rep_flanks": 18,
+          "inside_excl_self": 9,
+          "outside_excl_self": 2,
+          "p_inside": 0.8182,
+          "p_outside": 0.1818,
+          "pct_inside": 81.8,
+          "pct_outside": 18.2,
+          "ci95_inside": [
+            0.523,
+            0.9486
+          ],
+          "ci95_outside": [
+            0.0514,
+            0.477
+          ],
+          "inside_non_ta": 7,
+          "pct_inside_non_ta": 63.6,
+          "pct_outside_non_ta": 36.4,
+          "inside_strict_rm_sub": 9,
+          "pct_inside_strict_rm_sub": 81.8,
+          "pct_outside_strict_rm_sub": 18.2,
+          "examples": [
+            {
+              "slice": "C6LAS6",
+              "pid": "EET62060.1",
+              "product": "hypothetical protein",
+              "n_members": 2,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A009PSZ3",
+              "pid": "KMV06570.1",
+              "product": "pglZ domain protein",
+              "n_members": 1,
+              "n_flanks_rep": 15,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            },
+            {
+              "slice": "A0A1M6ARI5",
+              "pid": "SHI39050.1",
+              "product": "PglZ domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 18,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            }
+          ]
+        },
+        "Wadjet": {
+          "n_genes_dedup": 5,
+          "n_operons": 3,
+          "median_rep_flanks": 20,
+          "inside_excl_self": 2,
+          "outside_excl_self": 1,
+          "p_inside": 0.6667,
+          "p_outside": 0.3333,
+          "pct_inside": 66.7,
+          "pct_outside": 33.3,
+          "ci95_inside": [
+            0.2077,
+            0.9385
+          ],
+          "ci95_outside": [
+            0.0615,
+            0.7923
+          ],
+          "inside_non_ta": 0,
+          "pct_inside_non_ta": 0.0,
+          "pct_outside_non_ta": 100.0,
+          "inside_strict_rm_sub": 2,
+          "pct_inside_strict_rm_sub": 66.7,
+          "pct_outside_strict_rm_sub": 33.3,
+          "examples": [
+            {
+              "slice": "I1XGQ3",
+              "pid": "WP_014705943.1",
+              "product": "Wadjet anti-phage system protein JetD domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            },
+            {
+              "slice": "A0A5C7SU61",
+              "pid": "WP_225025416.1",
+              "product": "Wadjet anti-phage system protein JetD domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 15,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            },
+            {
+              "slice": "CTRL_A0A3E5GQV8",
+              "pid": "WP_508220977.1",
+              "product": "Wadjet anti-phage system protein JetD domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "Type_I_RM": {
+          "n_genes_dedup": 218,
+          "n_operons": 61,
+          "median_rep_flanks": 18,
+          "inside_excl_self": 38,
+          "outside_excl_self": 23,
+          "p_inside": 0.623,
+          "p_outside": 0.377,
+          "pct_inside": 62.3,
+          "pct_outside": 37.7,
+          "ci95_inside": [
+            0.4975,
+            0.7339
+          ],
+          "ci95_outside": [
+            0.2661,
+            0.5025
+          ],
+          "inside_non_ta": 31,
+          "pct_inside_non_ta": 50.8,
+          "pct_outside_non_ta": 49.2,
+          "inside_strict_rm_sub": 49,
+          "pct_inside_strict_rm_sub": 80.3,
+          "pct_outside_strict_rm_sub": 19.7,
+          "examples": [
+            {
+              "slice": "A0A9J6RSI2",
+              "pid": "GAC8485803.1",
+              "product": "type I restriction-modification system subunit M",
+              "n_members": 1,
+              "n_flanks_rep": 18,
+              "hit_any": true,
+              "neighbor_systems": [
+                "CBASS"
+              ]
+            },
+            {
+              "slice": "WP_506707565.1",
+              "pid": "CAQ9495849.1",
+              "product": "Restriction endonuclease subunit S",
+              "n_members": 2,
+              "n_flanks_rep": 16,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A1N6FDQ2",
+              "pid": "SIN93355.1",
+              "product": "type I restriction enzyme, R subunit",
+              "n_members": 3,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "Type_II_RM": {
+          "n_genes_dedup": 5,
+          "n_operons": 2,
+          "median_rep_flanks": 19,
+          "inside_excl_self": 1,
+          "outside_excl_self": 1,
+          "p_inside": 0.5,
+          "p_outside": 0.5,
+          "pct_inside": 50.0,
+          "pct_outside": 50.0,
+          "ci95_inside": [
+            0.0945,
+            0.9055
+          ],
+          "ci95_outside": [
+            0.0945,
+            0.9055
+          ],
+          "inside_non_ta": 1,
+          "pct_inside_non_ta": 50.0,
+          "pct_outside_non_ta": 50.0,
+          "inside_strict_rm_sub": 2,
+          "pct_inside_strict_rm_sub": 100.0,
+          "pct_outside_strict_rm_sub": 0.0,
+          "examples": [
+            {
+              "slice": "A0A1C7EA10",
+              "pid": "WP_068870687.1",
+              "product": "Sau3AI family type II restriction endonuclease",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Abi"
+              ]
+            },
+            {
+              "slice": "A0A4Y8LXX9",
+              "pid": "WP_205699973.1",
+              "product": "HaeIII family restriction endonuclease",
+              "n_members": 1,
+              "n_flanks_rep": 18,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "Type_III_RM": {
+          "n_genes_dedup": 7,
+          "n_operons": 5,
+          "median_rep_flanks": 17,
+          "inside_excl_self": 4,
+          "outside_excl_self": 1,
+          "p_inside": 0.8,
+          "p_outside": 0.2,
+          "pct_inside": 80.0,
+          "pct_outside": 20.0,
+          "ci95_inside": [
+            0.3755,
+            0.9638
+          ],
+          "ci95_outside": [
+            0.0362,
+            0.6245
+          ],
+          "inside_non_ta": 3,
+          "pct_inside_non_ta": 60.0,
+          "pct_outside_non_ta": 40.0,
+          "inside_strict_rm_sub": 5,
+          "pct_inside_strict_rm_sub": 100.0,
+          "pct_outside_strict_rm_sub": 0.0,
+          "examples": [
+            {
+              "slice": "D2RK75",
+              "pid": "ADB47475.1",
+              "product": "putative type III restriction-modification system, res subunit",
+              "n_members": 2,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            },
+            {
+              "slice": "A0A009PSZ3",
+              "pid": "KMV07691.1",
+              "product": "type III restriction enzyme, res subunit",
+              "n_members": 1,
+              "n_flanks_rep": 18,
+              "hit_any": true,
+              "neighbor_systems": [
+                "BREX"
+              ]
+            },
+            {
+              "slice": "A0A1H0Q0N9",
+              "pid": "SDP10855.1",
+              "product": "type III restriction enzyme",
+              "n_members": 1,
+              "n_flanks_rep": 15,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "RM_other_untyped": {
+          "n_genes_dedup": 168,
+          "n_operons": 77,
+          "median_rep_flanks": 18,
+          "inside_excl_self": 44,
+          "outside_excl_self": 33,
+          "p_inside": 0.5714,
+          "p_outside": 0.4286,
+          "pct_inside": 57.1,
+          "pct_outside": 42.9,
+          "ci95_inside": [
+            0.4601,
+            0.676
+          ],
+          "ci95_outside": [
+            0.324,
+            0.5399
+          ],
+          "inside_non_ta": 39,
+          "pct_inside_non_ta": 50.6,
+          "pct_outside_non_ta": 49.4,
+          "inside_strict_rm_sub": 44,
+          "pct_inside_strict_rm_sub": 57.1,
+          "pct_outside_strict_rm_sub": 42.9,
+          "examples": [
+            {
+              "slice": "F1YDZ6",
+              "pid": "EGD57082.1",
+              "product": "hypothetical protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A6V8N4L4",
+              "pid": "GFO67489.1",
+              "product": "hypothetical protein",
+              "n_members": 1,
+              "n_flanks_rep": 15,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "WP_506707565.1",
+              "pid": "CAQ9495797.1",
+              "product": "site-specific DNA-methyltransferase (adenine-specific)",
+              "n_members": 1,
+              "n_flanks_rep": 17,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "RM_all": {
+          "n_genes_dedup": 398,
+          "n_operons": 117,
+          "median_rep_flanks": 18,
+          "inside_excl_self": 69,
+          "outside_excl_self": 48,
+          "p_inside": 0.5897,
+          "p_outside": 0.4103,
+          "pct_inside": 59.0,
+          "pct_outside": 41.0,
+          "ci95_inside": [
+            0.4991,
+            0.6746
+          ],
+          "ci95_outside": [
+            0.3254,
+            0.5009
+          ],
+          "inside_non_ta": 58,
+          "pct_inside_non_ta": 49.6,
+          "pct_outside_non_ta": 50.4,
+          "inside_strict_rm_sub": 69,
+          "pct_inside_strict_rm_sub": 59.0,
+          "pct_outside_strict_rm_sub": 41.0,
+          "examples": [
+            {
+              "slice": "F1YDZ6",
+              "pid": "EGD57082.1",
+              "product": "hypothetical protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A9J6RSI2",
+              "pid": "GAC8485803.1",
+              "product": "type I restriction-modification system subunit M",
+              "n_members": 1,
+              "n_flanks_rep": 18,
+              "hit_any": true,
+              "neighbor_systems": [
+                "CBASS"
+              ]
+            },
+            {
+              "slice": "A0A6V8N4L4",
+              "pid": "GFO67489.1",
+              "product": "hypothetical protein",
+              "n_members": 1,
+              "n_flanks_rep": 15,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "CRISPR_Cas": {
+          "n_genes_dedup": 36,
+          "n_operons": 4,
+          "median_rep_flanks": 16,
+          "inside_excl_self": 1,
+          "outside_excl_self": 3,
+          "p_inside": 0.25,
+          "p_outside": 0.75,
+          "pct_inside": 25.0,
+          "pct_outside": 75.0,
+          "ci95_inside": [
+            0.0456,
+            0.6994
+          ],
+          "ci95_outside": [
+            0.3006,
+            0.9544
+          ],
+          "inside_non_ta": 1,
+          "pct_inside_non_ta": 25.0,
+          "pct_outside_non_ta": 75.0,
+          "inside_strict_rm_sub": 1,
+          "pct_inside_strict_rm_sub": 25.0,
+          "pct_outside_strict_rm_sub": 75.0,
+          "examples": [
+            {
+              "slice": "C6LAS6",
+              "pid": "EET62047.1",
+              "product": "CRISPR-associated protein Cas2",
+              "n_members": 6,
+              "n_flanks_rep": 17,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "D5ASF7",
+              "pid": "WP_013067031.1",
+              "product": "CRISPR-associated endonuclease Cas3''",
+              "n_members": 7,
+              "n_flanks_rep": 16,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A5M8FG38",
+              "pid": "WP_150094660.1",
+              "product": "AcrVA2 family anti-CRISPR protein",
+              "n_members": 1,
+              "n_flanks_rep": 19,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense",
+                "TA"
+              ]
+            }
+          ]
+        },
+        "CBASS": {
+          "n_genes_dedup": 21,
+          "n_operons": 11,
+          "median_rep_flanks": 20,
+          "inside_excl_self": 8,
+          "outside_excl_self": 3,
+          "p_inside": 0.7273,
+          "p_outside": 0.2727,
+          "pct_inside": 72.7,
+          "pct_outside": 27.3,
+          "ci95_inside": [
+            0.4344,
+            0.9025
+          ],
+          "ci95_outside": [
+            0.0975,
+            0.5656
+          ],
+          "inside_non_ta": 5,
+          "pct_inside_non_ta": 45.5,
+          "pct_outside_non_ta": 54.5,
+          "inside_strict_rm_sub": 8,
+          "pct_inside_strict_rm_sub": 72.7,
+          "pct_outside_strict_rm_sub": 27.3,
+          "examples": [
+            {
+              "slice": "A0A9J6RSI2",
+              "pid": "GAC8485809.1",
+              "product": "SAVED domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            },
+            {
+              "slice": "A0A317ZXD8",
+              "pid": "WP_181397619.1",
+              "product": "SMODS domain-containing nucleotidyltransferase",
+              "n_members": 3,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A2D5GFI3",
+              "pid": "WP_273001470.1",
+              "product": "SAVED domain-containing protein",
+              "n_members": 2,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            }
+          ]
+        },
+        "TA": {
+          "n_genes_dedup": 173,
+          "n_operons": 79,
+          "median_rep_flanks": 20,
+          "inside_excl_self": 35,
+          "outside_excl_self": 44,
+          "p_inside": 0.443,
+          "p_outside": 0.557,
+          "pct_inside": 44.3,
+          "pct_outside": 55.7,
+          "ci95_inside": [
+            0.3387,
+            0.5527
+          ],
+          "ci95_outside": [
+            0.4473,
+            0.6613
+          ],
+          "inside_non_ta": 35,
+          "pct_inside_non_ta": 44.3,
+          "pct_outside_non_ta": 55.7,
+          "inside_strict_rm_sub": 35,
+          "pct_inside_strict_rm_sub": 44.3,
+          "pct_outside_strict_rm_sub": 55.7,
+          "examples": [
+            {
+              "slice": "N9TA28",
+              "pid": "ENX60477.1",
+              "product": "hypothetical protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A917HTA3",
+              "pid": "GGG88229.1",
+              "product": "hypothetical protein",
+              "n_members": 1,
+              "n_flanks_rep": 19,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "D2RK75",
+              "pid": "ADB47483.1",
+              "product": "conserved hypothetical protein",
+              "n_members": 2,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            }
+          ]
+        },
+        "Retron": {
+          "n_genes_dedup": 9,
+          "n_operons": 7,
+          "median_rep_flanks": 17,
+          "inside_excl_self": 3,
+          "outside_excl_self": 4,
+          "p_inside": 0.4286,
+          "p_outside": 0.5714,
+          "pct_inside": 42.9,
+          "pct_outside": 57.1,
+          "ci95_inside": [
+            0.1582,
+            0.7495
+          ],
+          "ci95_outside": [
+            0.2505,
+            0.8418
+          ],
+          "inside_non_ta": 3,
+          "pct_inside_non_ta": 42.9,
+          "pct_outside_non_ta": 57.1,
+          "inside_strict_rm_sub": 3,
+          "pct_inside_strict_rm_sub": 42.9,
+          "pct_outside_strict_rm_sub": 57.1,
+          "examples": [
+            {
+              "slice": "A0A6M8VSH3",
+              "pid": "QKK05615.1",
+              "product": "RNA-directed DNA polymerase",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            },
+            {
+              "slice": "E8WWD9",
+              "pid": "WP_013580914.1",
+              "product": "group II intron reverse transcriptase/maturase",
+              "n_members": 1,
+              "n_flanks_rep": 17,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A7X1E9B9",
+              "pid": "WP_185659499.1",
+              "product": "antiviral reverse transcriptase Drt2",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            }
+          ]
+        },
+        "HNH_nuclease": {
+          "n_genes_dedup": 17,
+          "n_operons": 10,
+          "median_rep_flanks": 20,
+          "inside_excl_self": 9,
+          "outside_excl_self": 1,
+          "p_inside": 0.9,
+          "p_outside": 0.1,
+          "pct_inside": 90.0,
+          "pct_outside": 10.0,
+          "ci95_inside": [
+            0.5958,
+            0.9821
+          ],
+          "ci95_outside": [
+            0.0179,
+            0.4042
+          ],
+          "inside_non_ta": 9,
+          "pct_inside_non_ta": 90.0,
+          "pct_outside_non_ta": 10.0,
+          "inside_strict_rm_sub": 9,
+          "pct_inside_strict_rm_sub": 90.0,
+          "pct_outside_strict_rm_sub": 10.0,
+          "examples": [
+            {
+              "slice": "K6WG32",
+              "pid": "MGK2320646.1",
+              "product": "HNH endonuclease",
+              "n_members": 1,
+              "n_flanks_rep": 18,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense"
+              ]
+            },
+            {
+              "slice": "D8K758",
+              "pid": "WP_013220823.1",
+              "product": "RNA-guided endonuclease IscB",
+              "n_members": 1,
+              "n_flanks_rep": 18,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense",
+                "RM",
+                "Zorya"
+              ]
+            },
+            {
+              "slice": "F6FPD5",
+              "pid": "WP_013838038.1",
+              "product": "HNH endonuclease",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense",
+                "RM",
+                "Zorya"
+              ]
+            }
+          ]
+        },
+        "DISARM": {
+          "n_genes_dedup": 19,
+          "n_operons": 7,
+          "median_rep_flanks": 17,
+          "inside_excl_self": 7,
+          "outside_excl_self": 0,
+          "p_inside": 1.0,
+          "p_outside": 0.0,
+          "pct_inside": 100.0,
+          "pct_outside": 0.0,
+          "ci95_inside": [
+            0.6457,
+            1.0
+          ],
+          "ci95_outside": [
+            0.0,
+            0.3543
+          ],
+          "inside_non_ta": 7,
+          "pct_inside_non_ta": 100.0,
+          "pct_outside_non_ta": 0.0,
+          "inside_strict_rm_sub": 7,
+          "pct_inside_strict_rm_sub": 100.0,
+          "pct_outside_strict_rm_sub": 0.0,
+          "examples": [
+            {
+              "slice": "Q67PV5",
+              "pid": "WP_011195435.1",
+              "product": "DISARM system phospholipase D-like protein DrmC",
+              "n_members": 3,
+              "n_flanks_rep": 19,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            },
+            {
+              "slice": "A0A841PS32",
+              "pid": "WP_174496245.1",
+              "product": "DISARM system helicase DrmA",
+              "n_members": 2,
+              "n_flanks_rep": 15,
+              "hit_any": true,
+              "neighbor_systems": [
+                "BREX",
+                "RM"
+              ]
+            },
+            {
+              "slice": "A0A220U923",
+              "pid": "WP_089063472.1",
+              "product": "DISARM system helicase DrmA",
+              "n_members": 2,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM",
+                "TIR_Thoeris"
+              ]
+            }
+          ]
+        },
+        "Abi": {
+          "n_genes_dedup": 9,
+          "n_operons": 4,
+          "median_rep_flanks": 15,
+          "inside_excl_self": 3,
+          "outside_excl_self": 1,
+          "p_inside": 0.75,
+          "p_outside": 0.25,
+          "pct_inside": 75.0,
+          "pct_outside": 25.0,
+          "ci95_inside": [
+            0.3006,
+            0.9544
+          ],
+          "ci95_outside": [
+            0.0456,
+            0.6994
+          ],
+          "inside_non_ta": 3,
+          "pct_inside_non_ta": 75.0,
+          "pct_outside_non_ta": 25.0,
+          "inside_strict_rm_sub": 3,
+          "pct_inside_strict_rm_sub": 75.0,
+          "pct_outside_strict_rm_sub": 25.0,
+          "examples": [
+            {
+              "slice": "A0A931XQJ9",
+              "pid": "MBI2355273.1",
+              "product": "Abi family protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A0M2DWG0",
+              "pid": "WP_484614131.1",
+              "product": "AbiJ-NTD4 domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 16,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            },
+            {
+              "slice": "A0A1C7EA10",
+              "pid": "WP_068870672.1",
+              "product": "AbiJ-related protein",
+              "n_members": 1,
+              "n_flanks_rep": 15,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            }
+          ]
+        },
+        "Gabija": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "Thoeris": {
+          "n_genes_dedup": 7,
+          "n_operons": 6,
+          "median_rep_flanks": 20,
+          "inside_excl_self": 5,
+          "outside_excl_self": 1,
+          "p_inside": 0.8333,
+          "p_outside": 0.1667,
+          "pct_inside": 83.3,
+          "pct_outside": 16.7,
+          "ci95_inside": [
+            0.4365,
+            0.9699
+          ],
+          "ci95_outside": [
+            0.0301,
+            0.5635
+          ],
+          "inside_non_ta": 4,
+          "pct_inside_non_ta": 66.7,
+          "pct_outside_non_ta": 33.3,
+          "inside_strict_rm_sub": 5,
+          "pct_inside_strict_rm_sub": 83.3,
+          "pct_outside_strict_rm_sub": 16.7,
+          "examples": [
+            {
+              "slice": "A0A1I0EJB9",
+              "pid": "SET45666.1",
+              "product": "TIR domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 16,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense",
+                "RM"
+              ]
+            },
+            {
+              "slice": "A0A1W6ZQW7",
+              "pid": "WP_147413645.1",
+              "product": "TIR domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 17,
+              "hit_any": true,
+              "neighbor_systems": [
+                "Other_Defense"
+              ]
+            },
+            {
+              "slice": "A0AA44VWZ6",
+              "pid": "WP_102294564.1",
+              "product": "TIR domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": true,
+              "neighbor_systems": [
+                "TA"
+              ]
+            }
+          ]
+        },
+        "SIR2_Thoeris": {
+          "n_genes_dedup": 5,
+          "n_operons": 4,
+          "median_rep_flanks": 20,
+          "inside_excl_self": 1,
+          "outside_excl_self": 3,
+          "p_inside": 0.25,
+          "p_outside": 0.75,
+          "pct_inside": 25.0,
+          "pct_outside": 75.0,
+          "ci95_inside": [
+            0.0456,
+            0.6994
+          ],
+          "ci95_outside": [
+            0.3006,
+            0.9544
+          ],
+          "inside_non_ta": 1,
+          "pct_inside_non_ta": 25.0,
+          "pct_outside_non_ta": 75.0,
+          "inside_strict_rm_sub": 1,
+          "pct_inside_strict_rm_sub": 25.0,
+          "pct_outside_strict_rm_sub": 75.0,
+          "examples": [
+            {
+              "slice": "A0AAC9FC94",
+              "pid": "AOZ46842.1",
+              "product": "NAD-dependent protein deacylase",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A1C6AQW2",
+              "pid": "CUP69811.1",
+              "product": "NAD-dependent protein deacetylases%2C SIR2 family",
+              "n_members": 1,
+              "n_flanks_rep": 15,
+              "hit_any": true,
+              "neighbor_systems": [
+                "HNH_nuclease",
+                "Other_Defense"
+              ]
+            },
+            {
+              "slice": "A0A1H1E5N7",
+              "pid": "WP_122251782.1",
+              "product": "SIR2 family NAD-dependent protein deacylase",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        },
+        "TIR_Thoeris": {
+          "n_genes_dedup": 3,
+          "n_operons": 2,
+          "median_rep_flanks": 16,
+          "inside_excl_self": 2,
+          "outside_excl_self": 0,
+          "p_inside": 1.0,
+          "p_outside": 0.0,
+          "pct_inside": 100.0,
+          "pct_outside": 0.0,
+          "ci95_inside": [
+            0.3424,
+            1.0
+          ],
+          "ci95_outside": [
+            0.0,
+            0.6576
+          ],
+          "inside_non_ta": 2,
+          "pct_inside_non_ta": 100.0,
+          "pct_outside_non_ta": 0.0,
+          "inside_strict_rm_sub": 2,
+          "pct_inside_strict_rm_sub": 100.0,
+          "pct_outside_strict_rm_sub": 0.0,
+          "examples": [
+            {
+              "slice": "A0A220U923",
+              "pid": "WP_089063477.1",
+              "product": "toll/interleukin-1 receptor domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 18,
+              "hit_any": true,
+              "neighbor_systems": [
+                "DISARM",
+                "RM"
+              ]
+            },
+            {
+              "slice": "A0A5R8M5H6",
+              "pid": "TLF44832.1",
+              "product": "toll/interleukin-1 receptor domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 15,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            }
+          ]
+        },
+        "HEPN": {
+          "n_genes_dedup": 2,
+          "n_operons": 1,
+          "median_rep_flanks": 17,
+          "inside_excl_self": 1,
+          "outside_excl_self": 0,
+          "p_inside": 1.0,
+          "p_outside": 0.0,
+          "pct_inside": 100.0,
+          "pct_outside": 0.0,
+          "ci95_inside": [
+            0.2065,
+            1.0
+          ],
+          "ci95_outside": [
+            0.0,
+            0.7935
+          ],
+          "inside_non_ta": 1,
+          "pct_inside_non_ta": 100.0,
+          "pct_outside_non_ta": 0.0,
+          "inside_strict_rm_sub": 1,
+          "pct_inside_strict_rm_sub": 100.0,
+          "pct_outside_strict_rm_sub": 0.0,
+          "examples": [
+            {
+              "slice": "A0A7X5R508",
+              "pid": "NIH93185.1",
+              "product": "HEPN domain-containing protein",
+              "n_members": 1,
+              "n_flanks_rep": 17,
+              "hit_any": true,
+              "neighbor_systems": [
+                "HNH_nuclease",
+                "RM"
+              ]
+            }
+          ]
+        },
+        "CapK_CapS": {
+          "n_genes_dedup": 0,
+          "n_operons": 0,
+          "inside_excl_self": 0,
+          "outside_excl_self": 0,
+          "p_inside": null,
+          "p_outside": null,
+          "ci95_inside": [
+            null,
+            null
+          ],
+          "inside_non_ta": 0,
+          "p_inside_non_ta": null,
+          "p_outside_non_ta": null,
+          "inside_strict_rm_sub": 0,
+          "p_inside_strict_rm_sub": null
+        },
+        "Other_Defense": {
+          "n_genes_dedup": 168,
+          "n_operons": 98,
+          "median_rep_flanks": 20,
+          "inside_excl_self": 69,
+          "outside_excl_self": 29,
+          "p_inside": 0.7041,
+          "p_outside": 0.2959,
+          "pct_inside": 70.4,
+          "pct_outside": 29.6,
+          "ci95_inside": [
+            0.6074,
+            0.7854
+          ],
+          "ci95_outside": [
+            0.2146,
+            0.3926
+          ],
+          "inside_non_ta": 60,
+          "pct_inside_non_ta": 61.2,
+          "pct_outside_non_ta": 38.8,
+          "inside_strict_rm_sub": 69,
+          "pct_inside_strict_rm_sub": 70.4,
+          "pct_outside_strict_rm_sub": 29.6,
+          "examples": [
+            {
+              "slice": "WP_499043704.1",
+              "pid": "EKW4642973.1",
+              "product": "anti-phage defense ZorAB system ZorA",
+              "n_members": 2,
+              "n_flanks_rep": 19,
+              "hit_any": true,
+              "neighbor_systems": [
+                "RM"
+              ]
+            },
+            {
+              "slice": "A0A023WZL5",
+              "pid": "AHY45647.1",
+              "product": "putative restriction endonuclease",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            },
+            {
+              "slice": "A0A9X7MWK1",
+              "pid": "QEY75897.1",
+              "product": "NADAR family protein",
+              "n_members": 1,
+              "n_flanks_rep": 20,
+              "hit_any": false,
+              "neighbor_systems": []
+            }
+          ]
+        }
+      }
+    },
+    "method_caveats": [
+      "CTRL windows (n=84) are unbiased shifted genomic regions but have small operon counts per defense system.",
+      "All-582-slice non-anchor scan yields larger operon counts, BUT 498/582 slices are centered on candidate carrier anchors (ZorC, CapK, UvrD, XPB, Hel-nuc, Small nuc), which enriches slices for defense islands \u2014 so P(inside) is an upper bound and P(outside) is a lower bound.",
+      "Focal anchor genes are always excluded from both target counts and neighbor calls.",
+      "50-Pfam panel + annotation regexes is narrower than full DefenseFinder/PADLOC catalogs, so absolute island rates may slightly underestimate true clustering (affecting Small nuc, ZorC, and known systems alike)."
+    ]
+  },
+  "check_e2_flanking_completeness_and_truncation": {
+    "pillar3_flanks_by_family_status": {
+      "CapK_kinase": {
+        "Triad+": {
+          "n": 26,
+          "n_flanks_min": 6,
+          "n_flanks_q25": 17.8,
+          "n_flanks_median": 20.0,
+          "n_flanks_mean": 17.88,
+          "n_flanks_max": 20,
+          "n_left_min": 0,
+          "n_left_median": 10.0,
+          "n_right_min": 1,
+          "n_right_median": 10.0,
+          "n_lt10": 2,
+          "n_10_to_19": 5,
+          "n_eq20": 19,
+          "n_both_ge5": 22,
+          "n_full_10_10": 19,
+          "def_all": "15/26",
+          "def_all_pct": 57.7,
+          "def_flanks_ge10": "15/24",
+          "def_flanks_ge10_pct": 62.5,
+          "def_both_ge5": "13/22",
+          "def_both_ge5_pct": 59.1,
+          "def_full_10_10": "12/19",
+          "def_full_10_10_pct": 63.2
+        },
+        "Triad-_mutated": {
+          "n": 44,
+          "n_flanks_min": 5,
+          "n_flanks_q25": 19.5,
+          "n_flanks_median": 20.0,
+          "n_flanks_mean": 18.41,
+          "n_flanks_max": 20,
+          "n_left_min": 1,
+          "n_left_median": 10.0,
+          "n_right_min": 4,
+          "n_right_median": 10.0,
+          "n_lt10": 2,
+          "n_10_to_19": 9,
+          "n_eq20": 33,
+          "n_both_ge5": 39,
+          "n_full_10_10": 33,
+          "def_all": "30/44",
+          "def_all_pct": 68.2,
+          "def_flanks_ge10": "29/42",
+          "def_flanks_ge10_pct": 69.0,
+          "def_both_ge5": "27/39",
+          "def_both_ge5_pct": 69.2,
+          "def_full_10_10": "23/33",
+          "def_full_10_10_pct": 69.7
+        },
+        "Triad-_noZa": {
+          "n": 43,
+          "n_flanks_min": 6,
+          "n_flanks_q25": 18.0,
+          "n_flanks_median": 20.0,
+          "n_flanks_mean": 18.35,
+          "n_flanks_max": 20,
+          "n_left_min": 2,
+          "n_left_median": 10.0,
+          "n_right_min": 1,
+          "n_right_median": 10.0,
+          "n_lt10": 1,
+          "n_10_to_19": 14,
+          "n_eq20": 28,
+          "n_both_ge5": 37,
+          "n_full_10_10": 28,
+          "def_all": "25/43",
+          "def_all_pct": 58.1,
+          "def_flanks_ge10": "25/42",
+          "def_flanks_ge10_pct": 59.5,
+          "def_both_ge5": "22/37",
+          "def_both_ge5_pct": 59.5,
+          "def_full_10_10": "15/28",
+          "def_full_10_10_pct": 53.6
+        },
+        "CTRL": {
+          "n": 18,
+          "n_flanks_min": 14,
+          "n_flanks_q25": 21.0,
+          "n_flanks_median": 21.0,
+          "n_flanks_mean": 20.11,
+          "n_flanks_max": 21,
+          "n_left_min": 7,
+          "n_left_median": 10.0,
+          "n_right_min": 6,
+          "n_right_median": 10.0,
+          "n_lt10": 0,
+          "n_10_to_19": 3,
+          "n_eq20": 15,
+          "n_both_ge5": 18,
+          "n_full_10_10": 15,
+          "def_all": "2/18",
+          "def_all_pct": 11.1,
+          "def_flanks_ge10": "2/18",
+          "def_flanks_ge10_pct": 11.1,
+          "def_both_ge5": "2/18",
+          "def_both_ge5_pct": 11.1,
+          "def_full_10_10": "1/15",
+          "def_full_10_10_pct": 6.7
+        }
+      },
+      "Cyano_250_unchar": {
+        "Triad+": {
+          "n": 9,
+          "n_flanks_min": 2,
+          "n_flanks_q25": 8.0,
+          "n_flanks_median": 19.0,
+          "n_flanks_mean": 14.11,
+          "n_flanks_max": 20,
+          "n_left_min": 1,
+          "n_left_median": 9.0,
+          "n_right_min": 1,
+          "n_right_median": 10.0,
+          "n_lt10": 3,
+          "n_10_to_19": 2,
+          "n_eq20": 4,
+          "n_both_ge5": 5,
+          "n_full_10_10": 4,
+          "def_all": "2/9",
+          "def_all_pct": 22.2,
+          "def_flanks_ge10": "2/6",
+          "def_flanks_ge10_pct": 33.3,
+          "def_both_ge5": "2/5",
+          "def_both_ge5_pct": 40.0,
+          "def_full_10_10": "1/4",
+          "def_full_10_10_pct": 25.0
+        },
+        "Triad-_noZa": {
+          "n": 1,
+          "n_flanks_min": 19,
+          "n_flanks_q25": 19.0,
+          "n_flanks_median": 19.0,
+          "n_flanks_mean": 19.0,
+          "n_flanks_max": 19,
+          "n_left_min": 9,
+          "n_left_median": 9.0,
+          "n_right_min": 10,
+          "n_right_median": 10.0,
+          "n_lt10": 0,
+          "n_10_to_19": 1,
+          "n_eq20": 0,
+          "n_both_ge5": 1,
+          "n_full_10_10": 0,
+          "def_all": "1/1",
+          "def_all_pct": 100.0,
+          "def_flanks_ge10": "1/1",
+          "def_flanks_ge10_pct": 100.0,
+          "def_both_ge5": "1/1",
+          "def_both_ge5_pct": 100.0,
+          "def_full_10_10": "0/0",
+          "def_full_10_10_pct": null
+        },
+        "CTRL": {
+          "n": 6,
+          "n_flanks_min": 1,
+          "n_flanks_q25": 21.0,
+          "n_flanks_median": 21.0,
+          "n_flanks_mean": 17.67,
+          "n_flanks_max": 21,
+          "n_left_min": 0,
+          "n_left_median": 10.0,
+          "n_right_min": 0,
+          "n_right_median": 10.0,
+          "n_lt10": 1,
+          "n_10_to_19": 0,
+          "n_eq20": 5,
+          "n_both_ge5": 5,
+          "n_full_10_10": 5,
+          "def_all": "2/6",
+          "def_all_pct": 33.3,
+          "def_flanks_ge10": "2/5",
+          "def_flanks_ge10_pct": 40.0,
+          "def_both_ge5": "2/5",
+          "def_both_ge5_pct": 40.0,
+          "def_full_10_10": "2/5",
+          "def_full_10_10_pct": 40.0
+        }
+      },
+      "Helicase_nuclease": {
+        "Triad+": {
+          "n": 21,
+          "n_flanks_min": 1,
+          "n_flanks_q25": 10.0,
+          "n_flanks_median": 16.0,
+          "n_flanks_mean": 13.76,
+          "n_flanks_max": 20,
+          "n_left_min": 0,
+          "n_left_median": 10.0,
+          "n_right_min": 0,
+          "n_right_median": 9.0,
+          "n_lt10": 5,
+          "n_10_to_19": 9,
+          "n_eq20": 7,
+          "n_both_ge5": 11,
+          "n_full_10_10": 7,
+          "def_all": "9/21",
+          "def_all_pct": 42.9,
+          "def_flanks_ge10": "8/16",
+          "def_flanks_ge10_pct": 50.0,
+          "def_both_ge5": "5/11",
+          "def_both_ge5_pct": 45.5,
+          "def_full_10_10": "2/7",
+          "def_full_10_10_pct": 28.6
+        },
+        "Triad-_mutated": {
+          "n": 8,
+          "n_flanks_min": 5,
+          "n_flanks_q25": 10.8,
+          "n_flanks_median": 12.0,
+          "n_flanks_mean": 13.0,
+          "n_flanks_max": 20,
+          "n_left_min": 0,
+          "n_left_median": 7.5,
+          "n_right_min": 3,
+          "n_right_median": 8.0,
+          "n_lt10": 1,
+          "n_10_to_19": 6,
+          "n_eq20": 1,
+          "n_both_ge5": 3,
+          "n_full_10_10": 1,
+          "def_all": "5/8",
+          "def_all_pct": 62.5,
+          "def_flanks_ge10": "5/7",
+          "def_flanks_ge10_pct": 71.4,
+          "def_both_ge5": "3/3",
+          "def_both_ge5_pct": 100.0,
+          "def_full_10_10": "1/1",
+          "def_full_10_10_pct": 100.0
+        },
+        "Triad-_noZa": {
+          "n": 44,
+          "n_flanks_min": 0,
+          "n_flanks_q25": 20.0,
+          "n_flanks_median": 20.0,
+          "n_flanks_mean": 18.27,
+          "n_flanks_max": 20,
+          "n_left_min": 0,
+          "n_left_median": 10.0,
+          "n_right_min": 0,
+          "n_right_median": 10.0,
+          "n_lt10": 3,
+          "n_10_to_19": 5,
+          "n_eq20": 36,
+          "n_both_ge5": 39,
+          "n_full_10_10": 36,
+          "def_all": "15/44",
+          "def_all_pct": 34.1,
+          "def_flanks_ge10": "15/41",
+          "def_flanks_ge10_pct": 36.6,
+          "def_both_ge5": "14/39",
+          "def_both_ge5_pct": 35.9,
+          "def_full_10_10": "12/36",
+          "def_full_10_10_pct": 33.3
+        },
+        "CTRL": {
+          "n": 14,
+          "n_flanks_min": 21,
+          "n_flanks_q25": 21.0,
+          "n_flanks_median": 21.0,
+          "n_flanks_mean": 21.0,
+          "n_flanks_max": 21,
+          "n_left_min": 10,
+          "n_left_median": 10.0,
+          "n_right_min": 10,
+          "n_right_median": 10.0,
+          "n_lt10": 0,
+          "n_10_to_19": 0,
+          "n_eq20": 14,
+          "n_both_ge5": 14,
+          "n_full_10_10": 14,
+          "def_all": "1/14",
+          "def_all_pct": 7.1,
+          "def_flanks_ge10": "1/14",
+          "def_flanks_ge10_pct": 7.1,
+          "def_both_ge5": "1/14",
+          "def_both_ge5_pct": 7.1,
+          "def_full_10_10": "1/14",
+          "def_full_10_10_pct": 7.1
+        }
+      },
+      "Other_carrier": {
+        "Triad+": {
+          "n": 22,
+          "n_flanks_min": 3,
+          "n_flanks_q25": 11.2,
+          "n_flanks_median": 16.0,
+          "n_flanks_mean": 14.77,
+          "n_flanks_max": 20,
+          "n_left_min": 0,
+          "n_left_median": 10.0,
+          "n_right_min": 1,
+          "n_right_median": 9.5,
+          "n_lt10": 4,
+          "n_10_to_19": 12,
+          "n_eq20": 6,
+          "n_both_ge5": 12,
+          "n_full_10_10": 6,
+          "def_all": "10/22",
+          "def_all_pct": 45.5,
+          "def_flanks_ge10": "9/18",
+          "def_flanks_ge10_pct": 50.0,
+          "def_both_ge5": "7/12",
+          "def_both_ge5_pct": 58.3,
+          "def_full_10_10": "3/6",
+          "def_full_10_10_pct": 50.0
+        },
+        "Triad-_mutated": {
+          "n": 25,
+          "n_flanks_min": 11,
+          "n_flanks_q25": 20.0,
+          "n_flanks_median": 20.0,
+          "n_flanks_mean": 19.16,
+          "n_flanks_max": 20,
+          "n_left_min": 1,
+          "n_left_median": 10.0,
+          "n_right_min": 3,
+          "n_right_median": 10.0,
+          "n_lt10": 0,
+          "n_10_to_19": 5,
+          "n_eq20": 20,
+          "n_both_ge5": 23,
+          "n_full_10_10": 20,
+          "def_all": "4/25",
+          "def_all_pct": 16.0,
+          "def_flanks_ge10": "4/25",
+          "def_flanks_ge10_pct": 16.0,
+          "def_both_ge5": "4/23",
+          "def_both_ge5_pct": 17.4,
+          "def_full_10_10": "3/20",
+          "def_full_10_10_pct": 15.0
+        },
+        "Triad-_noZa": {
+          "n": 25,
+          "n_flanks_min": 3,
+          "n_flanks_q25": 14.0,
+          "n_flanks_median": 20.0,
+          "n_flanks_mean": 16.4,
+          "n_flanks_max": 20,
+          "n_left_min": 1,
+          "n_left_median": 10.0,
+          "n_right_min": 0,
+          "n_right_median": 10.0,
+          "n_lt10": 2,
+          "n_10_to_19": 9,
+          "n_eq20": 14,
+          "n_both_ge5": 18,
+          "n_full_10_10": 14,
+          "def_all": "8/25",
+          "def_all_pct": 32.0,
+          "def_flanks_ge10": "8/23",
+          "def_flanks_ge10_pct": 34.8,
+          "def_both_ge5": "5/18",
+          "def_both_ge5_pct": 27.8,
+          "def_full_10_10": "5/14",
+          "def_full_10_10_pct": 35.7
+        },
+        "CTRL": {
+          "n": 12,
+          "n_flanks_min": 19,
+          "n_flanks_q25": 21.0,
+          "n_flanks_median": 21.0,
+          "n_flanks_mean": 20.83,
+          "n_flanks_max": 21,
+          "n_left_min": 9,
+          "n_left_median": 10.0,
+          "n_right_min": 9,
+          "n_right_median": 10.0,
+          "n_lt10": 0,
+          "n_10_to_19": 1,
+          "n_eq20": 11,
+          "n_both_ge5": 12,
+          "n_full_10_10": 11,
+          "def_all": "1/12",
+          "def_all_pct": 8.3,
+          "def_flanks_ge10": "1/12",
+          "def_flanks_ge10_pct": 8.3,
+          "def_both_ge5": "1/12",
+          "def_both_ge5_pct": 8.3,
+          "def_full_10_10": "1/11",
+          "def_full_10_10_pct": 9.1
+        }
+      },
+      "Small_UvrD_helicase": {
+        "Triad+": {
+          "n": 6,
+          "n_flanks_min": 12,
+          "n_flanks_q25": 16.8,
+          "n_flanks_median": 19.5,
+          "n_flanks_mean": 17.83,
+          "n_flanks_max": 20,
+          "n_left_min": 7,
+          "n_left_median": 10.0,
+          "n_right_min": 3,
+          "n_right_median": 9.5,
+          "n_lt10": 0,
+          "n_10_to_19": 3,
+          "n_eq20": 3,
+          "n_both_ge5": 5,
+          "n_full_10_10": 3,
+          "def_all": "5/6",
+          "def_all_pct": 83.3,
+          "def_flanks_ge10": "5/6",
+          "def_flanks_ge10_pct": 83.3,
+          "def_both_ge5": "4/5",
+          "def_both_ge5_pct": 80.0,
+          "def_full_10_10": "2/3",
+          "def_full_10_10_pct": 66.7
+        },
+        "Triad-_noZa": {
+          "n": 45,
+          "n_flanks_min": 7,
+          "n_flanks_q25": 18.0,
+          "n_flanks_median": 20.0,
+          "n_flanks_mean": 17.8,
+          "n_flanks_max": 20,
+          "n_left_min": 1,
+          "n_left_median": 10.0,
+          "n_right_min": 0,
+          "n_right_median": 10.0,
+          "n_lt10": 1,
+          "n_10_to_19": 18,
+          "n_eq20": 26,
+          "n_both_ge5": 38,
+          "n_full_10_10": 26,
+          "def_all": "36/45",
+          "def_all_pct": 80.0,
+          "def_flanks_ge10": "35/44",
+          "def_flanks_ge10_pct": 79.5,
+          "def_both_ge5": "31/38",
+          "def_both_ge5_pct": 81.6,
+          "def_full_10_10": "20/26",
+          "def_full_10_10_pct": 76.9
+        },
+        "CTRL": {
+          "n": 4,
+          "n_flanks_min": 21,
+          "n_flanks_q25": 21.0,
+          "n_flanks_median": 21.0,
+          "n_flanks_mean": 21.0,
+          "n_flanks_max": 21,
+          "n_left_min": 10,
+          "n_left_median": 10.0,
+          "n_right_min": 10,
+          "n_right_median": 10.0,
+          "n_lt10": 0,
+          "n_10_to_19": 0,
+          "n_eq20": 4,
+          "n_both_ge5": 4,
+          "n_full_10_10": 4,
+          "def_all": "1/4",
+          "def_all_pct": 25.0,
+          "def_flanks_ge10": "1/4",
+          "def_flanks_ge10_pct": 25.0,
+          "def_both_ge5": "1/4",
+          "def_both_ge5_pct": 25.0,
+          "def_full_10_10": "1/4",
+          "def_full_10_10_pct": 25.0
+        }
+      },
+      "Small_nuclease_like_240_270": {
+        "Triad+": {
+          "n": 10,
+          "n_flanks_min": 8,
+          "n_flanks_q25": 14.2,
+          "n_flanks_median": 17.5,
+          "n_flanks_mean": 16.5,
+          "n_flanks_max": 20,
+          "n_left_min": 5,
+          "n_left_median": 10.0,
+          "n_right_min": 3,
+          "n_right_median": 9.5,
+          "n_lt10": 1,
+          "n_10_to_19": 6,
+          "n_eq20": 3,
+          "n_both_ge5": 7,
+          "n_full_10_10": 3,
+          "def_all": "0/10",
+          "def_all_pct": 0.0,
+          "def_flanks_ge10": "0/9",
+          "def_flanks_ge10_pct": 0.0,
+          "def_both_ge5": "0/7",
+          "def_both_ge5_pct": 0.0,
+          "def_full_10_10": "0/3",
+          "def_full_10_10_pct": 0.0
+        },
+        "Triad-_mutated": {
+          "n": 4,
+          "n_flanks_min": 17,
+          "n_flanks_q25": 19.2,
+          "n_flanks_median": 20.0,
+          "n_flanks_mean": 19.25,
+          "n_flanks_max": 20,
+          "n_left_min": 10,
+          "n_left_median": 10.0,
+          "n_right_min": 7,
+          "n_right_median": 10.0,
+          "n_lt10": 0,
+          "n_10_to_19": 1,
+          "n_eq20": 3,
+          "n_both_ge5": 4,
+          "n_full_10_10": 3,
+          "def_all": "0/4",
+          "def_all_pct": 0.0,
+          "def_flanks_ge10": "0/4",
+          "def_flanks_ge10_pct": 0.0,
+          "def_both_ge5": "0/4",
+          "def_both_ge5_pct": 0.0,
+          "def_full_10_10": "0/3",
+          "def_full_10_10_pct": 0.0
+        },
+        "Triad-_noZa": {
+          "n": 39,
+          "n_flanks_min": 3,
+          "n_flanks_q25": 18.0,
+          "n_flanks_median": 20.0,
+          "n_flanks_mean": 17.77,
+          "n_flanks_max": 20,
+          "n_left_min": 1,
+          "n_left_median": 10.0,
+          "n_right_min": 0,
+          "n_right_median": 10.0,
+          "n_lt10": 3,
+          "n_10_to_19": 13,
+          "n_eq20": 23,
+          "n_both_ge5": 34,
+          "n_full_10_10": 23,
+          "def_all": "25/39",
+          "def_all_pct": 64.1,
+          "def_flanks_ge10": "22/36",
+          "def_flanks_ge10_pct": 61.1,
+          "def_both_ge5": "20/34",
+          "def_both_ge5_pct": 58.8,
+          "def_full_10_10": "15/23",
+          "def_full_10_10_pct": 65.2
+        },
+        "CTRL": {
+          "n": 7,
+          "n_flanks_min": 18,
+          "n_flanks_q25": 21.0,
+          "n_flanks_median": 21.0,
+          "n_flanks_mean": 20.57,
+          "n_flanks_max": 21,
+          "n_left_min": 9,
+          "n_left_median": 10.0,
+          "n_right_min": 8,
+          "n_right_median": 10.0,
+          "n_lt10": 0,
+          "n_10_to_19": 1,
+          "n_eq20": 6,
+          "n_both_ge5": 7,
+          "n_full_10_10": 6,
+          "def_all": "2/7",
+          "def_all_pct": 28.6,
+          "def_flanks_ge10": "2/7",
+          "def_flanks_ge10_pct": 28.6,
+          "def_both_ge5": "2/7",
+          "def_both_ge5_pct": 28.6,
+          "def_full_10_10": "2/6",
+          "def_full_10_10_pct": 33.3
+        }
+      },
+      "XPB_like_helicase": {
+        "Triad+": {
+          "n": 7,
+          "n_flanks_min": 10,
+          "n_flanks_q25": 12.5,
+          "n_flanks_median": 15.0,
+          "n_flanks_mean": 14.86,
+          "n_flanks_max": 20,
+          "n_left_min": 7,
+          "n_left_median": 10.0,
+          "n_right_min": 0,
+          "n_right_median": 5.0,
+          "n_lt10": 0,
+          "n_10_to_19": 6,
+          "n_eq20": 1,
+          "n_both_ge5": 4,
+          "n_full_10_10": 1,
+          "def_all": "2/7",
+          "def_all_pct": 28.6,
+          "def_flanks_ge10": "2/7",
+          "def_flanks_ge10_pct": 28.6,
+          "def_both_ge5": "1/4",
+          "def_both_ge5_pct": 25.0,
+          "def_full_10_10": "0/1",
+          "def_full_10_10_pct": 0.0
+        },
+        "Triad-_mutated": {
+          "n": 1,
+          "n_flanks_min": 20,
+          "n_flanks_q25": 20.0,
+          "n_flanks_median": 20.0,
+          "n_flanks_mean": 20.0,
+          "n_flanks_max": 20,
+          "n_left_min": 10,
+          "n_left_median": 10.0,
+          "n_right_min": 10,
+          "n_right_median": 10.0,
+          "n_lt10": 0,
+          "n_10_to_19": 0,
+          "n_eq20": 1,
+          "n_both_ge5": 1,
+          "n_full_10_10": 1,
+          "def_all": "0/1",
+          "def_all_pct": 0.0,
+          "def_flanks_ge10": "0/1",
+          "def_flanks_ge10_pct": 0.0,
+          "def_both_ge5": "0/1",
+          "def_both_ge5_pct": 0.0,
+          "def_full_10_10": "0/1",
+          "def_full_10_10_pct": 0.0
+        },
+        "Triad-_noZa": {
+          "n": 45,
+          "n_flanks_min": 6,
+          "n_flanks_q25": 17.0,
+          "n_flanks_median": 20.0,
+          "n_flanks_mean": 17.89,
+          "n_flanks_max": 20,
+          "n_left_min": 3,
+          "n_left_median": 10.0,
+          "n_right_min": 0,
+          "n_right_median": 10.0,
+          "n_lt10": 1,
+          "n_10_to_19": 21,
+          "n_eq20": 23,
+          "n_both_ge5": 41,
+          "n_full_10_10": 23,
+          "def_all": "25/45",
+          "def_all_pct": 55.6,
+          "def_flanks_ge10": "24/44",
+          "def_flanks_ge10_pct": 54.5,
+          "def_both_ge5": "22/41",
+          "def_both_ge5_pct": 53.7,
+          "def_full_10_10": "9/23",
+          "def_full_10_10_pct": 39.1
+        },
+        "CTRL": {
+          "n": 7,
+          "n_flanks_min": 21,
+          "n_flanks_q25": 21.0,
+          "n_flanks_median": 21.0,
+          "n_flanks_mean": 21.0,
+          "n_flanks_max": 21,
+          "n_left_min": 10,
+          "n_left_median": 10.0,
+          "n_right_min": 10,
+          "n_right_median": 10.0,
+          "n_lt10": 0,
+          "n_10_to_19": 0,
+          "n_eq20": 7,
+          "n_both_ge5": 7,
+          "n_full_10_10": 7,
+          "def_all": "2/7",
+          "def_all_pct": 28.6,
+          "def_flanks_ge10": "2/7",
+          "def_flanks_ge10_pct": 28.6,
+          "def_both_ge5": "2/7",
+          "def_both_ge5_pct": 28.6,
+          "def_full_10_10": "2/7",
+          "def_full_10_10_pct": 28.6
+        }
+      },
+      "ZorC": {
+        "Triad+": {
+          "n": 18,
+          "n_flanks_min": 11,
+          "n_flanks_q25": 17.2,
+          "n_flanks_median": 19.0,
+          "n_flanks_mean": 18.22,
+          "n_flanks_max": 20,
+          "n_left_min": 5,
+          "n_left_median": 10.0,
+          "n_right_min": 5,
+          "n_right_median": 10.0,
+          "n_lt10": 0,
+          "n_10_to_19": 11,
+          "n_eq20": 7,
+          "n_both_ge5": 18,
+          "n_full_10_10": 7,
+          "def_all": "18/18",
+          "def_all_pct": 100.0,
+          "def_flanks_ge10": "18/18",
+          "def_flanks_ge10_pct": 100.0,
+          "def_both_ge5": "18/18",
+          "def_both_ge5_pct": 100.0,
+          "def_full_10_10": "7/7",
+          "def_full_10_10_pct": 100.0
+        },
+        "Triad-_mutated": {
+          "n": 11,
+          "n_flanks_min": 13,
+          "n_flanks_q25": 18.0,
+          "n_flanks_median": 19.0,
+          "n_flanks_mean": 18.18,
+          "n_flanks_max": 20,
+          "n_left_min": 3,
+          "n_left_median": 10.0,
+          "n_right_min": 5,
+          "n_right_median": 10.0,
+          "n_lt10": 0,
+          "n_10_to_19": 7,
+          "n_eq20": 4,
+          "n_both_ge5": 10,
+          "n_full_10_10": 4,
+          "def_all": "10/11",
+          "def_all_pct": 90.9,
+          "def_flanks_ge10": "10/11",
+          "def_flanks_ge10_pct": 90.9,
+          "def_both_ge5": "10/10",
+          "def_both_ge5_pct": 100.0,
+          "def_full_10_10": "4/4",
+          "def_full_10_10_pct": 100.0
+        },
+        "Triad-_noZa": {
+          "n": 44,
+          "n_flanks_min": 4,
+          "n_flanks_q25": 17.8,
+          "n_flanks_median": 20.0,
+          "n_flanks_mean": 17.98,
+          "n_flanks_max": 20,
+          "n_left_min": 0,
+          "n_left_median": 10.0,
+          "n_right_min": 2,
+          "n_right_median": 10.0,
+          "n_lt10": 2,
+          "n_10_to_19": 17,
+          "n_eq20": 25,
+          "n_both_ge5": 38,
+          "n_full_10_10": 25,
+          "def_all": "38/44",
+          "def_all_pct": 86.4,
+          "def_flanks_ge10": "36/42",
+          "def_flanks_ge10_pct": 85.7,
+          "def_both_ge5": "33/38",
+          "def_both_ge5_pct": 86.8,
+          "def_full_10_10": "21/25",
+          "def_full_10_10_pct": 84.0
+        },
+        "CTRL": {
+          "n": 16,
+          "n_flanks_min": 3,
+          "n_flanks_q25": 21.0,
+          "n_flanks_median": 21.0,
+          "n_flanks_mean": 19.12,
+          "n_flanks_max": 21,
+          "n_left_min": 1,
+          "n_left_median": 10.0,
+          "n_right_min": 1,
+          "n_right_median": 10.0,
+          "n_lt10": 2,
+          "n_10_to_19": 0,
+          "n_eq20": 14,
+          "n_both_ge5": 14,
+          "n_full_10_10": 14,
+          "def_all": "2/16",
+          "def_all_pct": 12.5,
+          "def_flanks_ge10": "2/14",
+          "def_flanks_ge10_pct": 14.3,
+          "def_both_ge5": "2/14",
+          "def_both_ge5_pct": 14.3,
+          "def_full_10_10": "2/14",
+          "def_full_10_10_pct": 14.3
+        }
+      }
+    },
+    "pillar3_flanks_by_status_pooled": {
+      "Triad+": {
+        "n": 119,
+        "n_flanks_min": 1,
+        "n_flanks_q25": 13.5,
+        "n_flanks_median": 19.0,
+        "n_flanks_mean": 16.05,
+        "n_flanks_max": 20,
+        "n_left_min": 0,
+        "n_left_median": 10.0,
+        "n_right_min": 0,
+        "n_right_median": 10.0,
+        "n_lt10": 15,
+        "n_10_to_19": 54,
+        "n_eq20": 50,
+        "n_both_ge5": 84,
+        "n_full_10_10": 50,
+        "def_all": "61/119",
+        "def_all_pct": 51.3,
+        "def_flanks_ge10": "59/104",
+        "def_flanks_ge10_pct": 56.7,
+        "def_both_ge5": "50/84",
+        "def_both_ge5_pct": 59.5,
+        "def_full_10_10": "27/50",
+        "def_full_10_10_pct": 54.0
+      },
+      "Triad-_mutated": {
+        "n": 93,
+        "n_flanks_min": 5,
+        "n_flanks_q25": 18.0,
+        "n_flanks_median": 20.0,
+        "n_flanks_mean": 18.17,
+        "n_flanks_max": 20,
+        "n_left_min": 0,
+        "n_left_median": 10.0,
+        "n_right_min": 3,
+        "n_right_median": 10.0,
+        "n_lt10": 3,
+        "n_10_to_19": 28,
+        "n_eq20": 62,
+        "n_both_ge5": 80,
+        "n_full_10_10": 62,
+        "def_all": "49/93",
+        "def_all_pct": 52.7,
+        "def_flanks_ge10": "48/90",
+        "def_flanks_ge10_pct": 53.3,
+        "def_both_ge5": "44/80",
+        "def_both_ge5_pct": 55.0,
+        "def_full_10_10": "31/62",
+        "def_full_10_10_pct": 50.0
+      },
+      "Triad-_noZa": {
+        "n": 286,
+        "n_flanks_min": 0,
+        "n_flanks_q25": 17.0,
+        "n_flanks_median": 20.0,
+        "n_flanks_mean": 17.87,
+        "n_flanks_max": 20,
+        "n_left_min": 0,
+        "n_left_median": 10.0,
+        "n_right_min": 0,
+        "n_right_median": 10.0,
+        "n_lt10": 13,
+        "n_10_to_19": 98,
+        "n_eq20": 175,
+        "n_both_ge5": 246,
+        "n_full_10_10": 175,
+        "def_all": "173/286",
+        "def_all_pct": 60.5,
+        "def_flanks_ge10": "166/273",
+        "def_flanks_ge10_pct": 60.8,
+        "def_both_ge5": "148/246",
+        "def_both_ge5_pct": 60.2,
+        "def_full_10_10": "97/175",
+        "def_full_10_10_pct": 55.4
+      },
+      "CTRL": {
+        "n": 84,
+        "n_flanks_min": 1,
+        "n_flanks_q25": 21.0,
+        "n_flanks_median": 21.0,
+        "n_flanks_mean": 20.15,
+        "n_flanks_max": 21,
+        "n_left_min": 0,
+        "n_left_median": 10.0,
+        "n_right_min": 0,
+        "n_right_median": 10.0,
+        "n_lt10": 3,
+        "n_10_to_19": 5,
+        "n_eq20": 76,
+        "n_both_ge5": 81,
+        "n_full_10_10": 76,
+        "def_all": "13/84",
+        "def_all_pct": 15.5,
+        "def_flanks_ge10": "13/81",
+        "def_flanks_ge10_pct": 16.0,
+        "def_both_ge5": "13/81",
+        "def_both_ge5_pct": 16.0,
+        "def_full_10_10": "12/76",
+        "def_full_10_10_pct": 15.8
+      }
+    },
+    "pillar3_smallnuc_loci_detail": [
+      {
+        "acc": "A0A1C5R0V7",
+        "prot_id": "WP_262581363.1",
+        "status": "Triad+",
+        "src": "RefSeq",
+        "len_aa": 258,
+        "n_left": 10,
+        "n_right": 9,
+        "n_flanks_tsv": 19,
+        "seq_len_slice": 30777,
+        "dist_left_bp": 15000,
+        "dist_right_bp": 15000,
+        "both_ge5": true,
+        "full_20": false,
+        "any_def": false
+      },
+      {
+        "acc": "A0A1G6M223",
+        "prot_id": "WP_090847112.1",
+        "status": "Triad+",
+        "src": "RefSeq",
+        "len_aa": 275,
+        "n_left": 10,
+        "n_right": 10,
+        "n_flanks_tsv": 20,
+        "seq_len_slice": 30828,
+        "dist_left_bp": 15000,
+        "dist_right_bp": 15000,
+        "both_ge5": true,
+        "full_20": true,
+        "any_def": false
+      },
+      {
+        "acc": "A0A1W1YYG9",
+        "prot_id": "WP_084094720.1",
+        "status": "Triad-_mutated",
+        "src": "RefSeq",
+        "len_aa": 256,
+        "n_left": 10,
+        "n_right": 10,
+        "n_flanks_tsv": 20,
+        "seq_len_slice": 30771,
+        "dist_left_bp": 15000,
+        "dist_right_bp": 15000,
+        "both_ge5": true,
+        "full_20": true,
+        "any_def": false
+      },
+      {
+        "acc": "A0A239QHZ0",
+        "prot_id": "WP_093956390.1",
+        "status": "Triad-_mutated",
+        "src": "RefSeq",
+        "len_aa": 256,
+        "n_left": 10,
+        "n_right": 10,
+        "n_flanks_tsv": 20,
+        "seq_len_slice": 30771,
+        "dist_left_bp": 15000,
+        "dist_right_bp": 15000,
+        "both_ge5": true,
+        "full_20": true,
+        "any_def": false
+      },
+      {
+        "acc": "A0A2Y9BEQ0",
+        "prot_id": "PWJ29488.1",
+        "status": "Triad+",
+        "src": "INSDC",
+        "len_aa": 252,
+        "n_left": 10,
+        "n_right": 10,
+        "n_flanks_tsv": 20,
+        "seq_len_slice": 30759,
+        "dist_left_bp": 15000,
+        "dist_right_bp": 15000,
+        "both_ge5": true,
+        "full_20": true,
+        "any_def": false
+      },
+      {
+        "acc": "A0A3B9IBT3",
+        "prot_id": "HAE45342.1",
+        "status": "Triad+",
+        "src": "INSDC",
+        "len_aa": 252,
+        "n_left": 5,
+        "n_right": 3,
+        "n_flanks_tsv": 8,
+        "seq_len_slice": 9572,
+        "dist_left_bp": 5370,
+        "dist_right_bp": 3443,
+        "both_ge5": false,
+        "full_20": false,
+        "any_def": false
+      },
+      {
+        "acc": "A0A3E5GQV8",
+        "prot_id": "WP_117614015.1",
+        "status": "Triad+",
+        "src": "RefSeq",
+        "len_aa": 250,
+        "n_left": 10,
+        "n_right": 10,
+        "n_flanks_tsv": 20,
+        "seq_len_slice": 30753,
+        "dist_left_bp": 15000,
+        "dist_right_bp": 15000,
+        "both_ge5": true,
+        "full_20": true,
+        "any_def": false
+      },
+      {
+        "acc": "A0A4R4FBT3",
+        "prot_id": "WP_132281580.1",
+        "status": "Triad+",
+        "src": "RefSeq",
+        "len_aa": 250,
+        "n_left": 9,
+        "n_right": 10,
+        "n_flanks_tsv": 19,
+        "seq_len_slice": 30753,
+        "dist_left_bp": 15000,
+        "dist_right_bp": 15000,
+        "both_ge5": true,
+        "full_20": false,
+        "any_def": false
+      },
+      {
+        "acc": "A0A927YXF4",
+        "prot_id": "MBE5938148.1",
+        "status": "Triad+",
+        "src": "INSDC",
+        "len_aa": 248,
+        "n_left": 10,
+        "n_right": 4,
+        "n_flanks_tsv": 14,
+        "seq_len_slice": 19484,
+        "dist_left_bp": 15000,
+        "dist_right_bp": 3737,
+        "both_ge5": false,
+        "full_20": false,
+        "any_def": false
+      },
+      {
+        "acc": "A0A940C3V0",
+        "prot_id": "MBO4879168.1",
+        "status": "Triad+",
+        "src": "INSDC",
+        "len_aa": 252,
+        "n_left": 6,
+        "n_right": 10,
+        "n_flanks_tsv": 16,
+        "seq_len_slice": 27040,
+        "dist_left_bp": 13357,
+        "dist_right_bp": 12924,
+        "both_ge5": true,
+        "full_20": false,
+        "any_def": false
+      },
+      {
+        "acc": "A0A975CVS2",
+        "prot_id": "QTE68233.1",
+        "status": "Triad-_mutated",
+        "src": "INSDC",
+        "len_aa": 256,
+        "n_left": 10,
+        "n_right": 10,
+        "n_flanks_tsv": 20,
+        "seq_len_slice": 30771,
+        "dist_left_bp": 15000,
+        "dist_right_bp": 15000,
+        "both_ge5": true,
+        "full_20": true,
+        "any_def": false
+      },
+      {
+        "acc": "A0A9D1HI49",
+        "prot_id": "HIU03683.1",
+        "status": "Triad+",
+        "src": "INSDC",
+        "len_aa": 256,
+        "n_left": 10,
+        "n_right": 5,
+        "n_flanks_tsv": 15,
+        "seq_len_slice": 20151,
+        "dist_left_bp": 15000,
+        "dist_right_bp": 4380,
+        "both_ge5": true,
+        "full_20": false,
+        "any_def": false
+      },
+      {
+        "acc": "A0A9D5RCF3",
+        "prot_id": "MBE5790008.1",
+        "status": "Triad-_mutated",
+        "src": "INSDC",
+        "len_aa": 258,
+        "n_left": 10,
+        "n_right": 7,
+        "n_flanks_tsv": 17,
+        "seq_len_slice": 24742,
+        "dist_left_bp": 15000,
+        "dist_right_bp": 8965,
+        "both_ge5": true,
+        "full_20": false,
+        "any_def": false
+      },
+      {
+        "acc": "C0C541",
+        "prot_id": "EEG72809.1",
+        "status": "Triad+",
+        "src": "INSDC",
+        "len_aa": 279,
+        "n_left": 10,
+        "n_right": 4,
+        "n_flanks_tsv": 14,
+        "seq_len_slice": 19887,
+        "dist_left_bp": 15000,
+        "dist_right_bp": 4047,
+        "both_ge5": false,
+        "full_20": false,
+        "any_def": false
+      }
+    ],
+    "pillar3_smallnuc_vs_ctrl_flank_mwu_p": 1.0682022732746395e-10,
+    "pillar3_smallnuc_vs_zorc_flank_mwu_p": 0.2653012854949486,
+    "pillar4_smallnuc_45_truncation": {
+      "n_loci": 45,
+      "n_flank_orfs_min": 1,
+      "n_flank_orfs_q25": 6.0,
+      "n_flank_orfs_median": 20.0,
+      "n_flank_orfs_mean": 17.84,
+      "n_flank_orfs_max": 37,
+      "n_lt10": 14,
+      "pct_lt10": 31.1,
+      "n_10_to_19": 5,
+      "n_ge20": 26,
+      "n_near_left_edge_le15kb": 28,
+      "nuccore_slen_matched": 7,
+      "coordinates_available_note": "smallnuc_50_neighborhoods.json stores n_flank_orfs, start/stop of anchor, operon_partners (gene product names), and flank_products (product names within window), NOT per-ORF coordinates/strands. Co-operonization is therefore assessed via cached operon_partners.",
+      "identical_flank_duplicate_pairs": [
+        [
+          {
+            "prot": "MCQ4665657.1",
+            "org": "Extibacter muris",
+            "assem": "GCA_024460335.1"
+          },
+          {
+            "prot": "MCQ4695143.1",
+            "org": "Extibacter muris",
+            "assem": "GCA_024460295.1"
+          }
+        ],
+        [
+          {
+            "prot": "MHR0046637.1",
+            "org": "Faecalimonas sp.",
+            "assem": "GCA_056796315.1"
+          },
+          {
+            "prot": "MHR0281542.1",
+            "org": "Faecalimonas sp.",
+            "assem": "GCA_056798495.1"
+          }
+        ]
+      ]
+    },
+    "pillar4_defense_rate_recomputed_with_adi_regex": {
+      "all_45": "4/45",
+      "all_45_pct": 8.9,
+      "all_45_ci95": [
+        0.0351,
+        0.2073
+      ],
+      "all_45_non_ta": "4/45",
+      "untruncated_ge10": "4/31",
+      "untruncated_ge10_pct": 12.9,
+      "untruncated_ge10_ci95": [
+        0.0513,
+        0.2885
+      ],
+      "untruncated_ge20": "3/26",
+      "untruncated_ge20_pct": 11.5,
+      "untruncated_ge20_ci95": [
+        0.04,
+        0.2898
+      ],
+      "note_raw_cache_has_defense_fp": "Raw cached has_defense_gene=True (19/45) suffers substring false positives matching 'methyltransferase' on serine/3-methyl-2-oxobutanoate hydroxymethyltransferase, L-arabinose isomerase, etc. Applying exact Pillar 3 adi.annotate_text gives 4/45 (8.9%), plus 1 truncated locus (MBO6092396.1, 5 flanks) with a lone 'DNA methylase'.",
+      "loci_matching_adi_regex": [
+        {
+          "prot": "MIY0615434.1",
+          "org": "Lachnospiraceae bacterium",
+          "nuc": "JCBTEH010000028.1",
+          "n_flank_orfs": 20,
+          "defense_hits": {
+            "CRISPR_Cas": [
+              "CRISPR-associated helicase Cas3'",
+              "type I-C CRISPR-associated protein Cas5c",
+              "type I-C CRISPR-associated protein Cas8c/Csd1",
+              "type I-C CRISPR-associated protein Cas7/Csd2",
+              "CRISPR-associated protein Cas4",
+              "type I-C CRISPR-associated endonuclease Cas1c",
+              "CRISPR-associated endonuclease Cas2"
+            ]
+          },
+          "in_operon_partners": []
+        },
+        {
+          "prot": "WP_316636818.1",
+          "org": "uncultured Ruminococcus sp.",
+          "nuc": "NZ_CACWRH010000009.1",
+          "n_flank_orfs": 31,
+          "defense_hits": {
+            "Abi": [
+              "AbiH family protein"
+            ],
+            "RM": [
+              "DNA cytosine methyltransferase"
+            ]
+          },
+          "in_operon_partners": []
+        },
+        {
+          "prot": "MIX4193309.1",
+          "org": "Extibacter sp.",
+          "nuc": "JCBUHF010000250.1",
+          "n_flank_orfs": 17,
+          "defense_hits": {
+            "RM": [
+              "PmeII family type II restriction endonuclease",
+              "DNA cytosine methyltransferase"
+            ]
+          },
+          "in_operon_partners": []
+        },
+        {
+          "prot": "MBR4550364.1",
+          "org": "Oscillospiraceae bacterium",
+          "nuc": "JAFXTM010000102.1",
+          "n_flank_orfs": 29,
+          "defense_hits": {
+            "Thoeris": [
+              "TIR domain-containing protein",
+              "TIR domain-containing protein"
+            ]
+          },
+          "in_operon_partners": []
+        }
+      ]
+    },
+    "pillar4_ber_13_audit": {
+      "n_ber_in_flanks": 13,
+      "n_ber_in_operon_partners": 2,
+      "ber_in_operon_partner_loci": [
+        "MBQ9687482.1",
+        "MBQ3704077.1"
+      ],
+      "ber_in_operon_partner_products": [
+        "DNA polymerase IV"
+      ],
+      "org_counts_within_13": {
+        "Faecalimonas sp.": 5,
+        "Lachnospiraceae bacterium": 2,
+        "Dorea sp. AF36-15AT": 2,
+        "Oscillospiraceae bacterium": 2,
+        "Acidaminococcaceae bacterium": 1,
+        "uncultured Ruminococcus sp.": 1
+      },
+      "details": [
+        {
+          "prot": "MIZ9201506.1",
+          "org": "Lachnospiraceae bacterium",
+          "assem": "GCA_062051215.1",
+          "n_flank_orfs": 20,
+          "ber_in_flanks": [
+            "3'-5' exonuclease"
+          ],
+          "ber_in_operon_partners": []
+        },
+        {
+          "prot": "WP_118452602.1",
+          "org": "Dorea sp. AF36-15AT",
+          "assem": "GCF_003477705.1",
+          "n_flank_orfs": 20,
+          "ber_in_flanks": [
+            "excinuclease ABC subunit UvrA",
+            "very short patch repair endonuclease"
+          ],
+          "ber_in_operon_partners": []
+        },
+        {
+          "prot": "RHP08197.1",
+          "org": "Dorea sp. AF36-15AT",
+          "assem": "GCA_003477705.1",
+          "n_flank_orfs": 20,
+          "ber_in_flanks": [
+            "excinuclease ABC subunit UvrA",
+            "very short patch repair endonuclease"
+          ],
+          "ber_in_operon_partners": []
+        },
+        {
+          "prot": "MBR6861106.1",
+          "org": "Acidaminococcaceae bacterium",
+          "assem": "GCA_017531245.1",
+          "n_flank_orfs": 17,
+          "ber_in_flanks": [
+            "GIY-YIG nuclease family protein"
+          ],
+          "ber_in_operon_partners": []
+        },
+        {
+          "prot": "MBQ9687482.1",
+          "org": "Oscillospiraceae bacterium",
+          "assem": "GCA_017458085.1",
+          "n_flank_orfs": 34,
+          "ber_in_flanks": [
+            "ribonuclease HII",
+            "DNA polymerase IV"
+          ],
+          "ber_in_operon_partners": [
+            "DNA polymerase IV"
+          ]
+        },
+        {
+          "prot": "WP_316636818.1",
+          "org": "uncultured Ruminococcus sp.",
+          "assem": "GCF_902763235.1",
+          "n_flank_orfs": 31,
+          "ber_in_flanks": [
+            "very short patch repair endonuclease",
+            "3'-5' exonuclease"
+          ],
+          "ber_in_operon_partners": []
+        },
+        {
+          "prot": "MBQ3704077.1",
+          "org": "Oscillospiraceae bacterium",
+          "assem": "GCA_017412775.1",
+          "n_flank_orfs": 26,
+          "ber_in_flanks": [
+            "DNA polymerase IV"
+          ],
+          "ber_in_operon_partners": [
+            "DNA polymerase IV"
+          ]
+        },
+        {
+          "prot": "MIZ8592401.1",
+          "org": "Lachnospiraceae bacterium",
+          "assem": "GCA_062050996.1",
+          "n_flank_orfs": 22,
+          "ber_in_flanks": [
+            "3'-5' exonuclease"
+          ],
+          "ber_in_operon_partners": []
+        },
+        {
+          "prot": "MHR0046637.1",
+          "org": "Faecalimonas sp.",
+          "assem": "GCA_056796315.1",
+          "n_flank_orfs": 22,
+          "ber_in_flanks": [
+            "endonuclease III domain-containing protein",
+            "GIY-YIG nuclease family protein"
+          ],
+          "ber_in_operon_partners": []
+        },
+        {
+          "prot": "MHR0118035.1",
+          "org": "Faecalimonas sp.",
+          "assem": "GCA_056797355.1",
+          "n_flank_orfs": 36,
+          "ber_in_flanks": [
+            "GIY-YIG nuclease family protein",
+            "endonuclease III domain-containing protein"
+          ],
+          "ber_in_operon_partners": []
+        },
+        {
+          "prot": "MHR0281542.1",
+          "org": "Faecalimonas sp.",
+          "assem": "GCA_056798495.1",
+          "n_flank_orfs": 22,
+          "ber_in_flanks": [
+            "endonuclease III domain-containing protein",
+            "GIY-YIG nuclease family protein"
+          ],
+          "ber_in_operon_partners": []
+        },
+        {
+          "prot": "MHR0316181.1",
+          "org": "Faecalimonas sp.",
+          "assem": "GCA_056798295.1",
+          "n_flank_orfs": 22,
+          "ber_in_flanks": [
+            "endonuclease III domain-containing protein",
+            "GIY-YIG nuclease family protein"
+          ],
+          "ber_in_operon_partners": []
+        },
+        {
+          "prot": "MHR0375162.1",
+          "org": "Faecalimonas sp.",
+          "assem": "GCA_056799655.1",
+          "n_flank_orfs": 23,
+          "ber_in_flanks": [
+            "endonuclease III domain-containing protein",
+            "GIY-YIG nuclease family protein"
+          ],
+          "ber_in_operon_partners": []
+        }
+      ]
+    },
+    "pillar4_crispr_rm_2_audit": {
+      "n_hits": 2,
+      "details": [
+        {
+          "prot": "MIY0615434.1",
+          "org": "Lachnospiraceae bacterium",
+          "nuc": "JCBTEH010000028.1",
+          "n_flank_orfs": 20,
+          "hits_in_flanks": [
+            "type I-C CRISPR-associated endonuclease Cas1c",
+            "CRISPR-associated endonuclease Cas2"
+          ],
+          "hits_in_operon_partners": [],
+          "all_defense_regex_hits": {
+            "CRISPR_Cas": [
+              "CRISPR-associated helicase Cas3'",
+              "type I-C CRISPR-associated protein Cas5c",
+              "type I-C CRISPR-associated protein Cas8c/Csd1",
+              "type I-C CRISPR-associated protein Cas7/Csd2",
+              "CRISPR-associated protein Cas4",
+              "type I-C CRISPR-associated endonuclease Cas1c",
+              "CRISPR-associated endonuclease Cas2"
+            ]
+          }
+        },
+        {
+          "prot": "MIX4193309.1",
+          "org": "Extibacter sp.",
+          "nuc": "JCBUHF010000250.1",
+          "n_flank_orfs": 17,
+          "hits_in_flanks": [
+            "PmeII family type II restriction endonuclease"
+          ],
+          "hits_in_operon_partners": [],
+          "all_defense_regex_hits": {
+            "RM": [
+              "PmeII family type II restriction endonuclease",
+              "DNA cytosine methyltransferase"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "check_d_smallnuc_solo_defense_vs_repair": {
+    "a0a3e5gqv8_anchor_detail": {
+      "slice_check": {
+        "acc": "A0A3E5GQV8",
+        "prot_id": "WP_117614015.1",
+        "species": "Dorea formicigenerans",
+        "phylum": "Bacillota",
+        "len_aa": 250,
+        "anchor_product": "winged helix-turn-helix transcriptional regulator",
+        "n_flanks": 20,
+        "carf_cas10_typeiii": [],
+        "dna_mtase": [],
+        "nondna_or_generic_mtase": [],
+        "rease": [],
+        "paired_typeII_rm": false,
+        "duf2075_or_helicase": []
+      },
+      "operon_tsv_row": {
+        "acc": "A0A3E5GQV8",
+        "status": "Triad+",
+        "triad": "NYW",
+        "za_score": "87.5",
+        "len_aa": "250",
+        "phylum": "Bacillota",
+        "species": "Dorea formicigenerans",
+        "nuc": "NZ_OZ544214.1",
+        "anchor_product": "winged helix-turn-helix transcriptional regulator",
+        "n_same_strand_100bp": "2",
+        "n_same_strand_300bp": "2",
+        "same_strand_100bp": "-1(2bp,109aa,Other_annotated):YqfO family protein; +1(0bp,136aa,Other_annotated):peptide deformylase",
+        "direct_pm2": "-2(!869bp,Transport_metabolism):MATE family efflux transporter; -1(=2bp,Other_annotated):YqfO family protein; +1(=0bp,Other_annotated):peptide deformylase; +2(!708bp,Other_annotated):Hsp20/alpha crystallin family protein",
+        "any_def_pm10": "False",
+        "def_systems_pm10": "",
+        "any_mge_pm10": "True",
+        "mge_systems_pm10": "integrase;transposase"
+      }
+    },
+    "pillar3_smallnuc_Triad_pos_10": {
+      "n": 10,
+      "carf_cas10_typeiii": 0,
+      "dna_mtase_any": 0,
+      "paired_typeII_rm": 0,
+      "nondna_or_generic_sam_mtase": 3,
+      "duf2075_or_helicase_neighbor": 0,
+      "anchor_len_range": [
+        248,
+        279
+      ],
+      "details": [
+        {
+          "acc": "A0A1C5R0V7",
+          "prot_id": "WP_262581363.1",
+          "species": "uncultured Eubacterium sp.",
+          "phylum": "Bacillota",
+          "len_aa": 258,
+          "anchor_product": "helix-turn-helix domain containing protein",
+          "n_flanks": 19,
+          "carf_cas10_typeiii": [],
+          "dna_mtase": [],
+          "nondna_or_generic_mtase": [
+            {
+              "rel_orf": -5,
+              "product": "class I SAM-dependent methyltransferase",
+              "note_excerpt": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+              "is_anchor": false
+            }
+          ],
+          "rease": [],
+          "paired_typeII_rm": false,
+          "duf2075_or_helicase": []
+        },
+        {
+          "acc": "A0A1G6M223",
+          "prot_id": "WP_090847112.1",
+          "species": "Parafannyhessea umbonata",
+          "phylum": "Actinomycetota",
+          "len_aa": 275,
+          "anchor_product": "winged helix-turn-helix domain-containing protein",
+          "n_flanks": 20,
+          "carf_cas10_typeiii": [],
+          "dna_mtase": [],
+          "nondna_or_generic_mtase": [
+            {
+              "rel_orf": -3,
+              "product": "tRNA (cytidine(34)-2'-O)-methyltransferase",
+              "note_excerpt": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+              "is_anchor": false
+            }
+          ],
+          "rease": [],
+          "paired_typeII_rm": false,
+          "duf2075_or_helicase": []
+        },
+        {
+          "acc": "A0A2Y9BEQ0",
+          "prot_id": "PWJ29488.1",
+          "species": "Faecalicatena orotica",
+          "phylum": "Bacillota",
+          "len_aa": 252,
+          "anchor_product": "hypothetical protein",
+          "n_flanks": 20,
+          "carf_cas10_typeiii": [],
+          "dna_mtase": [],
+          "nondna_or_generic_mtase": [],
+          "rease": [],
+          "paired_typeII_rm": false,
+          "duf2075_or_helicase": []
+        },
+        {
+          "acc": "A0A3B9IBT3",
+          "prot_id": "HAE45342.1",
+          "species": "Lachnospiraceae bacterium",
+          "phylum": "Bacillota",
+          "len_aa": 252,
+          "anchor_product": "helix-turn-helix domain containing protein",
+          "n_flanks": 8,
+          "carf_cas10_typeiii": [],
+          "dna_mtase": [],
+          "nondna_or_generic_mtase": [],
+          "rease": [],
+          "paired_typeII_rm": false,
+          "duf2075_or_helicase": []
+        },
+        {
+          "acc": "A0A3E5GQV8",
+          "prot_id": "WP_117614015.1",
+          "species": "Dorea formicigenerans",
+          "phylum": "Bacillota",
+          "len_aa": 250,
+          "anchor_product": "winged helix-turn-helix transcriptional regulator",
+          "n_flanks": 20,
+          "carf_cas10_typeiii": [],
+          "dna_mtase": [],
+          "nondna_or_generic_mtase": [],
+          "rease": [],
+          "paired_typeII_rm": false,
+          "duf2075_or_helicase": []
+        },
+        {
+          "acc": "A0A4R4FBT3",
+          "prot_id": "WP_132281580.1",
+          "species": "Extibacter muris",
+          "phylum": "Bacillota",
+          "len_aa": 250,
+          "anchor_product": "helix-turn-helix domain containing protein",
+          "n_flanks": 19,
+          "carf_cas10_typeiii": [],
+          "dna_mtase": [],
+          "nondna_or_generic_mtase": [],
+          "rease": [],
+          "paired_typeII_rm": false,
+          "duf2075_or_helicase": []
+        },
+        {
+          "acc": "A0A927YXF4",
+          "prot_id": "MBE5938148.1",
+          "species": "Lachnospiraceae bacterium",
+          "phylum": "Bacillota",
+          "len_aa": 248,
+          "anchor_product": "winged helix-turn-helix domain-containing protein",
+          "n_flanks": 14,
+          "carf_cas10_typeiii": [],
+          "dna_mtase": [],
+          "nondna_or_generic_mtase": [],
+          "rease": [],
+          "paired_typeII_rm": false,
+          "duf2075_or_helicase": []
+        },
+        {
+          "acc": "A0A940C3V0",
+          "prot_id": "MBO4879168.1",
+          "species": "Clostridia bacterium",
+          "phylum": "Bacillota",
+          "len_aa": 252,
+          "anchor_product": "helix-turn-helix domain containing protein",
+          "n_flanks": 16,
+          "carf_cas10_typeiii": [],
+          "dna_mtase": [],
+          "nondna_or_generic_mtase": [],
+          "rease": [],
+          "paired_typeII_rm": false,
+          "duf2075_or_helicase": []
+        },
+        {
+          "acc": "A0A9D1HI49",
+          "prot_id": "HIU03683.1",
+          "species": "Candidatus Onthocola gallistercoris",
+          "phylum": "Bacillota",
+          "len_aa": 256,
+          "anchor_product": "helix-turn-helix domain containing protein",
+          "n_flanks": 15,
+          "carf_cas10_typeiii": [],
+          "dna_mtase": [],
+          "nondna_or_generic_mtase": [],
+          "rease": [],
+          "paired_typeII_rm": false,
+          "duf2075_or_helicase": []
+        },
+        {
+          "acc": "C0C541",
+          "prot_id": "EEG72809.1",
+          "species": "[Clostridium] hylemonae",
+          "phylum": "Bacillota",
+          "len_aa": 279,
+          "anchor_product": "hypothetical protein",
+          "n_flanks": 14,
+          "carf_cas10_typeiii": [],
+          "dna_mtase": [],
+          "nondna_or_generic_mtase": [
+            {
+              "rel_orf": -6,
+              "product": "DNA-binding helix-turn-helix protein",
+              "note_excerpt": "KEGG: mmo:MMOB3450 6.6e-05 dam; adenine-specific DNA methyltransferase K06223; Psort location: Cytoplasmic, score: 8.87",
+              "is_anchor": false
+            }
+          ],
+          "rease": [],
+          "paired_typeII_rm": false,
+          "duf2075_or_helicase": []
+        }
+      ]
+    },
+    "pillar3_smallnuc_Triad_mut_4": {
+      "n": 4,
+      "carf_cas10_typeiii": 0,
+      "dna_mtase_any": 0,
+      "paired_typeII_rm": 0,
+      "nondna_or_generic_sam_mtase": 2,
+      "duf2075_or_helicase_neighbor": 0,
+      "anchor_len_range": [
+        256,
+        258
+      ],
+      "details": [
+        {
+          "acc": "A0A1W1YYG9",
+          "prot_id": "WP_084094720.1",
+          "species": "Clostridiales bacterium",
+          "phylum": "Bacillota",
+          "len_aa": 256,
+          "anchor_product": "helix-turn-helix domain containing protein",
+          "n_flanks": 20,
+          "carf_cas10_typeiii": [],
+          "dna_mtase": [],
+          "nondna_or_generic_mtase": [
+            {
+              "rel_orf": -10,
+              "product": "16S rRNA (uracil(1498)-N(3))-methyltransferase",
+              "note_excerpt": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+              "is_anchor": false
+            },
+            {
+              "rel_orf": -6,
+              "product": "TRM11 family methyltransferase",
+              "note_excerpt": "Derived by automated computational analysis using gene prediction method: GeneMarkS-2+.",
+              "is_anchor": false
+            },
+            {
+              "rel_orf": 2,
+              "product": "peptide chain release factor N(5)-glutamine methyltransferase",
+              "note_excerpt": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+              "is_anchor": false
+            }
+          ],
+          "rease": [],
+          "paired_typeII_rm": false,
+          "duf2075_or_helicase": []
+        },
+        {
+          "acc": "A0A239QHZ0",
+          "prot_id": "WP_093956390.1",
+          "species": "Clostridiales bacterium",
+          "phylum": "Bacillota",
+          "len_aa": 256,
+          "anchor_product": "helix-turn-helix domain containing protein",
+          "n_flanks": 20,
+          "carf_cas10_typeiii": [],
+          "dna_mtase": [],
+          "nondna_or_generic_mtase": [
+            {
+              "rel_orf": -10,
+              "product": "16S rRNA (uracil(1498)-N(3))-methyltransferase",
+              "note_excerpt": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+              "is_anchor": false
+            },
+            {
+              "rel_orf": -6,
+              "product": "TRM11 family methyltransferase",
+              "note_excerpt": "Derived by automated computational analysis using gene prediction method: GeneMarkS-2+.",
+              "is_anchor": false
+            },
+            {
+              "rel_orf": 2,
+              "product": "peptide chain release factor N(5)-glutamine methyltransferase",
+              "note_excerpt": "Derived by automated computational analysis using gene prediction method: Protein Homology.",
+              "is_anchor": false
+            }
+          ],
+          "rease": [],
+          "paired_typeII_rm": false,
+          "duf2075_or_helicase": []
+        },
+        {
+          "acc": "A0A975CVS2",
+          "prot_id": "QTE68233.1",
+          "species": "Clostridiales bacterium",
+          "phylum": "Bacillota",
+          "len_aa": 256,
+          "anchor_product": "MarR family transcriptional regulator",
+          "n_flanks": 20,
+          "carf_cas10_typeiii": [],
+          "dna_mtase": [],
+          "nondna_or_generic_mtase": [],
+          "rease": [],
+          "paired_typeII_rm": false,
+          "duf2075_or_helicase": []
+        },
+        {
+          "acc": "A0A9D5RCF3",
+          "prot_id": "MBE5790008.1",
+          "species": "Clostridiales bacterium",
+          "phylum": "Bacillota",
+          "len_aa": 258,
+          "anchor_product": "winged helix-turn-helix domain-containing protein",
+          "n_flanks": 17,
+          "carf_cas10_typeiii": [],
+          "dna_mtase": [],
+          "nondna_or_generic_mtase": [],
+          "rease": [],
+          "paired_typeII_rm": false,
+          "duf2075_or_helicase": []
+        }
+      ]
+    },
+    "pillar3_smallnuc_noZa_len_summary": {
+      "n": 39,
+      "min": 228,
+      "median": 635.0,
+      "max": 742,
+      "n_gt_350aa": 36
+    },
+    "pillar4_smallnuc_45": {
+      "n": 45,
+      "overlap_with_p3_by_prot_id": [],
+      "carf_cas10_typeiii_real": 0,
+      "carf_cas10_typeiii_real_details": [],
+      "carf_regex_false_positives_filtered": [
+        {
+          "prot": "WP_251178589.1",
+          "org": "Adlercreutzia agrestimuris",
+          "hits": [
+            "type III PLP-dependent enzyme domain-containing protein"
+          ]
+        }
+      ],
+      "dna_mtase_any": 3,
+      "dna_mtase_details": [
+        {
+          "prot": "WP_316636818.1",
+          "org": "uncultured Ruminococcus sp.",
+          "n_flanks": 31,
+          "dna_mtase": [
+            "DNA cytosine methyltransferase"
+          ],
+          "rease": [],
+          "in_operon_partners": []
+        },
+        {
+          "prot": "MIX4193309.1",
+          "org": "Extibacter sp.",
+          "n_flanks": 17,
+          "dna_mtase": [
+            "DNA cytosine methyltransferase"
+          ],
+          "rease": [
+            "PmeII family type II restriction endonuclease"
+          ],
+          "in_operon_partners": []
+        },
+        {
+          "prot": "MBO6092396.1",
+          "org": "Oscillospiraceae bacterium",
+          "n_flanks": 5,
+          "dna_mtase": [
+            "DNA methylase"
+          ],
+          "rease": [],
+          "in_operon_partners": []
+        }
+      ],
+      "paired_dna_mtase_plus_rease": 1,
+      "paired_dna_mtase_plus_rease_details": [
+        {
+          "prot": "MIX4193309.1",
+          "org": "Extibacter sp.",
+          "dna_mtase": [
+            "DNA cytosine methyltransferase"
+          ],
+          "rease": [
+            "PmeII family type II restriction endonuclease"
+          ]
+        }
+      ],
+      "nondna_sam_rna_protein_mtase": 5,
+      "duf2075_or_helicase_neighbor": 4,
+      "duf2075_or_helicase_in_operon_partners": 0,
+      "duf2075_or_helicase_details": [
+        {
+          "prot": "MIZ9201506.1",
+          "org": "Lachnospiraceae bacterium",
+          "hits": [
+            "DEAD/DEAH box helicase"
+          ],
+          "in_operon_partners": []
+        },
+        {
+          "prot": "MIY0615434.1",
+          "org": "Lachnospiraceae bacterium",
+          "hits": [
+            "CRISPR-associated helicase Cas3'"
+          ],
+          "in_operon_partners": []
+        },
+        {
+          "prot": "MIZ8592401.1",
+          "org": "Lachnospiraceae bacterium",
+          "hits": [
+            "DEAD/DEAH box helicase"
+          ],
+          "in_operon_partners": []
+        },
+        {
+          "prot": "MIX5267728.1",
+          "org": "Extibacter sp.",
+          "hits": [
+            "DEAD/DEAH box helicase"
+          ],
+          "in_operon_partners": []
+        }
+      ]
+    },
+    "note": "No locus in Pillar 3 (0/10 Triad+, 0/4 mut.) or Pillar 4 (0/45) encodes CARF/Cas10/Type III CRISPR or a DUF2075/helicase fusion/operon partner (the 4 Pillar 4 helicase hits are distant \u00b110-ORF neighbors: 3 DEAD/DEAH + 1 Type I-C Cas3'). Exactly 1/45 Pillar 4 locus (MIX4193309.1) has a paired Type II RM (PmeII REase + DNA cytosine MTase) in \u00b110 ORFs, 1/45 (WP_316636818.1) has a DNA cytosine MTase + AbiH + AIPR + PD-(D/E)XK defense island, and 1/45 (MBO6092396.1, truncated 5 flanks) has a lone DNA methylase; 0/10 Pillar 3 Triad+ and 0/4 mut. have a paired DNA MTase (C0C541 has a weak KEGG note 'dam' E=6.6e-5 on a HTH protein at -6 ORFs, and A0A1C5R0V7 has a generic class I SAM-dependent MTase at -5 ORFs). This is consistent with a solo Z\u03b1-like+PD-(D/E)XK architecture rather than a CRISPR-Can2 or classical paired RM locus."
+  },
+  "fig3b_per_family_stats": {
+    "metric": "primary_defense_pm10_orfs_excl_self",
+    "note": "ORs with any zero cell use Haldane-Anscombe +0.5 correction and Woolf 95% CI (matching audit_defense_islands.py). Raw OR is null when infinite/undefined.",
+    "per_family_rows": [
+      {
+        "family_key": "ZorC",
+        "display_label": "ZorC",
+        "is_length_matched_variant": false,
+        "triad_pos": {
+          "k": 18,
+          "n": 18,
+          "pct": 100.0,
+          "ci95_pct": [
+            82.4,
+            100.0
+          ]
+        },
+        "triad_mut": {
+          "k": 10,
+          "n": 11,
+          "pct": 90.9
+        },
+        "triad_noza": {
+          "k": 38,
+          "n": 44,
+          "pct": 86.4
+        },
+        "triad_neg_all": {
+          "k": 48,
+          "n": 55,
+          "pct": 87.3
+        },
+        "fam_ctrl": {
+          "k": 2,
+          "n": 16,
+          "pct": 12.5
+        },
+        "comparator_used": "Triad-_all",
+        "triad_pos_vs_comparator": {
+          "a_pos_case": 18,
+          "b_neg_case": 0,
+          "c_pos_ctrl": 48,
+          "d_neg_ctrl": 7,
+          "n_case": 18,
+          "n_ctrl": 55,
+          "rate_case": 1.0,
+          "rate_ctrl": 0.8727,
+          "odds_ratio_raw": null,
+          "odds_ratio_haldane": 5.7216,
+          "ci95_low": 0.3109,
+          "ci95_high": 105.2872,
+          "fisher_p": 0.18227109092108768
+        },
+        "triad_pos_vs_mut": {
+          "a_pos_case": 18,
+          "b_neg_case": 0,
+          "c_pos_ctrl": 10,
+          "d_neg_ctrl": 1,
+          "n_case": 18,
+          "n_ctrl": 11,
+          "rate_case": 1.0,
+          "rate_ctrl": 0.9091,
+          "odds_ratio_raw": null,
+          "odds_ratio_haldane": 5.2857,
+          "ci95_low": 0.1971,
+          "ci95_high": 141.7476,
+          "fisher_p": 0.3793103448275862
+        },
+        "triad_pos_vs_noza": {
+          "a_pos_case": 18,
+          "b_neg_case": 0,
+          "c_pos_ctrl": 38,
+          "d_neg_ctrl": 6,
+          "n_case": 18,
+          "n_ctrl": 44,
+          "rate_case": 1.0,
+          "rate_ctrl": 0.8636,
+          "odds_ratio_raw": null,
+          "odds_ratio_haldane": 6.2468,
+          "ci95_low": 0.3337,
+          "ci95_high": 116.922,
+          "fisher_p": 0.16835215904657996
+        },
+        "triad_pos_pct_minus_global_ctrl_15_5": 84.5,
+        "triad_pos_vs_global_ctrl": {
+          "a_pos_case": 18,
+          "b_neg_case": 0,
+          "c_pos_ctrl": 13,
+          "d_neg_ctrl": 71,
+          "n_case": 18,
+          "n_ctrl": 84,
+          "rate_case": 1.0,
+          "rate_ctrl": 0.1548,
+          "odds_ratio_raw": null,
+          "odds_ratio_haldane": 195.963,
+          "ci95_low": 11.1259,
+          "ci95_high": 3451.5353,
+          "fisher_p": 4.55197873254894e-12
+        },
+        "triad_pos_pct_minus_fam_ctrl": 87.5,
+        "triad_pos_vs_fam_ctrl": {
+          "a_pos_case": 18,
+          "b_neg_case": 0,
+          "c_pos_ctrl": 2,
+          "d_neg_ctrl": 14,
+          "n_case": 18,
+          "n_ctrl": 16,
+          "rate_case": 1.0,
+          "rate_ctrl": 0.125,
+          "odds_ratio_raw": null,
+          "odds_ratio_haldane": 214.6,
+          "ci95_low": 9.5401,
+          "ci95_high": 4827.3016,
+          "fisher_p": 8.620840519881512e-08
+        }
+      },
+      {
+        "family_key": "Small_UvrD_helicase",
+        "display_label": "UvrD helicase",
+        "is_length_matched_variant": false,
+        "triad_pos": {
+          "k": 5,
+          "n": 6,
+          "pct": 83.3,
+          "ci95_pct": [
+            43.6,
+            97.0
+          ]
+        },
+        "triad_mut": {
+          "k": 0,
+          "n": 0,
+          "pct": null
+        },
+        "triad_noza": {
+          "k": 36,
+          "n": 45,
+          "pct": 80.0
+        },
+        "triad_neg_all": {
+          "k": 36,
+          "n": 45,
+          "pct": 80.0
+        },
+        "fam_ctrl": {
+          "k": 1,
+          "n": 4,
+          "pct": 25.0
+        },
+        "comparator_used": "Triad-_all",
+        "triad_pos_vs_comparator": {
+          "a_pos_case": 5,
+          "b_neg_case": 1,
+          "c_pos_ctrl": 36,
+          "d_neg_ctrl": 9,
+          "n_case": 6,
+          "n_ctrl": 45,
+          "rate_case": 0.8333,
+          "rate_ctrl": 0.8,
+          "odds_ratio_raw": 1.25,
+          "odds_ratio_haldane": 1.25,
+          "ci95_low": 0.1294,
+          "ci95_high": 12.0741,
+          "fisher_p": 1.0
+        },
+        "triad_pos_vs_mut": null,
+        "triad_pos_vs_noza": {
+          "a_pos_case": 5,
+          "b_neg_case": 1,
+          "c_pos_ctrl": 36,
+          "d_neg_ctrl": 9,
+          "n_case": 6,
+          "n_ctrl": 45,
+          "rate_case": 0.8333,
+          "rate_ctrl": 0.8,
+          "odds_ratio_raw": 1.25,
+          "odds_ratio_haldane": 1.25,
+          "ci95_low": 0.1294,
+          "ci95_high": 12.0741,
+          "fisher_p": 1.0
+        },
+        "triad_pos_pct_minus_global_ctrl_15_5": 67.8,
+        "triad_pos_vs_global_ctrl": {
+          "a_pos_case": 5,
+          "b_neg_case": 1,
+          "c_pos_ctrl": 13,
+          "d_neg_ctrl": 71,
+          "n_case": 6,
+          "n_ctrl": 84,
+          "rate_case": 0.8333,
+          "rate_ctrl": 0.1548,
+          "odds_ratio_raw": 27.3077,
+          "odds_ratio_haldane": 27.3077,
+          "ci95_low": 2.9452,
+          "ci95_high": 253.1975,
+          "fisher_p": 0.0010206313333819348
+        },
+        "triad_pos_pct_minus_fam_ctrl": 58.3,
+        "triad_pos_vs_fam_ctrl": {
+          "a_pos_case": 5,
+          "b_neg_case": 1,
+          "c_pos_ctrl": 1,
+          "d_neg_ctrl": 3,
+          "n_case": 6,
+          "n_ctrl": 4,
+          "rate_case": 0.8333,
+          "rate_ctrl": 0.25,
+          "odds_ratio_raw": 15.0,
+          "odds_ratio_haldane": 15.0,
+          "ci95_low": 0.6626,
+          "ci95_high": 339.568,
+          "fisher_p": 0.19047619047619047
+        }
+      },
+      {
+        "family_key": "CapK_kinase",
+        "display_label": "CapK kinase",
+        "is_length_matched_variant": false,
+        "triad_pos": {
+          "k": 15,
+          "n": 26,
+          "pct": 57.7,
+          "ci95_pct": [
+            39.0,
+            74.5
+          ]
+        },
+        "triad_mut": {
+          "k": 30,
+          "n": 44,
+          "pct": 68.2
+        },
+        "triad_noza": {
+          "k": 25,
+          "n": 43,
+          "pct": 58.1
+        },
+        "triad_neg_all": {
+          "k": 55,
+          "n": 87,
+          "pct": 63.2
+        },
+        "fam_ctrl": {
+          "k": 2,
+          "n": 18,
+          "pct": 11.1
+        },
+        "comparator_used": "Triad-_all",
+        "triad_pos_vs_comparator": {
+          "a_pos_case": 15,
+          "b_neg_case": 11,
+          "c_pos_ctrl": 55,
+          "d_neg_ctrl": 32,
+          "n_case": 26,
+          "n_ctrl": 87,
+          "rate_case": 0.5769,
+          "rate_ctrl": 0.6322,
+          "odds_ratio_raw": 0.7934,
+          "odds_ratio_haldane": 0.7934,
+          "ci95_low": 0.3252,
+          "ci95_high": 1.9354,
+          "fisher_p": 0.6495856562019408
+        },
+        "triad_pos_vs_mut": {
+          "a_pos_case": 15,
+          "b_neg_case": 11,
+          "c_pos_ctrl": 30,
+          "d_neg_ctrl": 14,
+          "n_case": 26,
+          "n_ctrl": 44,
+          "rate_case": 0.5769,
+          "rate_ctrl": 0.6818,
+          "odds_ratio_raw": 0.6364,
+          "odds_ratio_haldane": 0.6364,
+          "ci95_low": 0.2332,
+          "ci95_high": 1.7366,
+          "fisher_p": 0.4430480340347583
+        },
+        "triad_pos_vs_noza": {
+          "a_pos_case": 15,
+          "b_neg_case": 11,
+          "c_pos_ctrl": 25,
+          "d_neg_ctrl": 18,
+          "n_case": 26,
+          "n_ctrl": 43,
+          "rate_case": 0.5769,
+          "rate_ctrl": 0.5814,
+          "odds_ratio_raw": 0.9818,
+          "odds_ratio_haldane": 0.9818,
+          "ci95_low": 0.3662,
+          "ci95_high": 2.6321,
+          "fisher_p": 1.0
+        },
+        "triad_pos_pct_minus_global_ctrl_15_5": 42.2,
+        "triad_pos_vs_global_ctrl": {
+          "a_pos_case": 15,
+          "b_neg_case": 11,
+          "c_pos_ctrl": 13,
+          "d_neg_ctrl": 71,
+          "n_case": 26,
+          "n_ctrl": 84,
+          "rate_case": 0.5769,
+          "rate_ctrl": 0.1548,
+          "odds_ratio_raw": 7.4476,
+          "odds_ratio_haldane": 7.4476,
+          "ci95_low": 2.8029,
+          "ci95_high": 19.7886,
+          "fisher_p": 5.0170048788664585e-05
+        },
+        "triad_pos_pct_minus_fam_ctrl": 46.6,
+        "triad_pos_vs_fam_ctrl": {
+          "a_pos_case": 15,
+          "b_neg_case": 11,
+          "c_pos_ctrl": 2,
+          "d_neg_ctrl": 16,
+          "n_case": 26,
+          "n_ctrl": 18,
+          "rate_case": 0.5769,
+          "rate_ctrl": 0.1111,
+          "odds_ratio_raw": 10.9091,
+          "odds_ratio_haldane": 10.9091,
+          "ci95_low": 2.0676,
+          "ci95_high": 57.5583,
+          "fisher_p": 0.0020647588170693773
+        }
+      },
+      {
+        "family_key": "Other_carrier",
+        "display_label": "Other carriers",
+        "is_length_matched_variant": false,
+        "triad_pos": {
+          "k": 10,
+          "n": 22,
+          "pct": 45.5,
+          "ci95_pct": [
+            26.9,
+            65.3
+          ]
+        },
+        "triad_mut": {
+          "k": 4,
+          "n": 25,
+          "pct": 16.0
+        },
+        "triad_noza": {
+          "k": 8,
+          "n": 25,
+          "pct": 32.0
+        },
+        "triad_neg_all": {
+          "k": 12,
+          "n": 50,
+          "pct": 24.0
+        },
+        "fam_ctrl": {
+          "k": 1,
+          "n": 12,
+          "pct": 8.3
+        },
+        "comparator_used": "Triad-_all",
+        "triad_pos_vs_comparator": {
+          "a_pos_case": 10,
+          "b_neg_case": 12,
+          "c_pos_ctrl": 12,
+          "d_neg_ctrl": 38,
+          "n_case": 22,
+          "n_ctrl": 50,
+          "rate_case": 0.4545,
+          "rate_ctrl": 0.24,
+          "odds_ratio_raw": 2.6389,
+          "odds_ratio_haldane": 2.6389,
+          "ci95_low": 0.9134,
+          "ci95_high": 7.6237,
+          "fisher_p": 0.09614209109847864
+        },
+        "triad_pos_vs_mut": {
+          "a_pos_case": 10,
+          "b_neg_case": 12,
+          "c_pos_ctrl": 4,
+          "d_neg_ctrl": 21,
+          "n_case": 22,
+          "n_ctrl": 25,
+          "rate_case": 0.4545,
+          "rate_ctrl": 0.16,
+          "odds_ratio_raw": 4.375,
+          "odds_ratio_haldane": 4.375,
+          "ci95_low": 1.1237,
+          "ci95_high": 17.0335,
+          "fisher_p": 0.053253842780882035
+        },
+        "triad_pos_vs_noza": {
+          "a_pos_case": 10,
+          "b_neg_case": 12,
+          "c_pos_ctrl": 8,
+          "d_neg_ctrl": 17,
+          "n_case": 22,
+          "n_ctrl": 25,
+          "rate_case": 0.4545,
+          "rate_ctrl": 0.32,
+          "odds_ratio_raw": 1.7708,
+          "odds_ratio_haldane": 1.7708,
+          "ci95_low": 0.54,
+          "ci95_high": 5.8071,
+          "fisher_p": 0.3823882344027431
+        },
+        "triad_pos_pct_minus_global_ctrl_15_5": 30.0,
+        "triad_pos_vs_global_ctrl": {
+          "a_pos_case": 10,
+          "b_neg_case": 12,
+          "c_pos_ctrl": 13,
+          "d_neg_ctrl": 71,
+          "n_case": 22,
+          "n_ctrl": 84,
+          "rate_case": 0.4545,
+          "rate_ctrl": 0.1548,
+          "odds_ratio_raw": 4.5513,
+          "odds_ratio_haldane": 4.5513,
+          "ci95_low": 1.6304,
+          "ci95_high": 12.7052,
+          "fisher_p": 0.0066778880000577644
+        },
+        "triad_pos_pct_minus_fam_ctrl": 37.2,
+        "triad_pos_vs_fam_ctrl": {
+          "a_pos_case": 10,
+          "b_neg_case": 12,
+          "c_pos_ctrl": 1,
+          "d_neg_ctrl": 11,
+          "n_case": 22,
+          "n_ctrl": 12,
+          "rate_case": 0.4545,
+          "rate_ctrl": 0.0833,
+          "odds_ratio_raw": 9.1667,
+          "odds_ratio_haldane": 9.1667,
+          "ci95_low": 1.0031,
+          "ci95_high": 83.7694,
+          "fisher_p": 0.052685655420720526
+        }
+      },
+      {
+        "family_key": "Helicase_nuclease",
+        "display_label": "Hel-nuc",
+        "is_length_matched_variant": false,
+        "triad_pos": {
+          "k": 9,
+          "n": 21,
+          "pct": 42.9,
+          "ci95_pct": [
+            24.5,
+            63.4
+          ]
+        },
+        "triad_mut": {
+          "k": 5,
+          "n": 8,
+          "pct": 62.5
+        },
+        "triad_noza": {
+          "k": 15,
+          "n": 44,
+          "pct": 34.1
+        },
+        "triad_neg_all": {
+          "k": 20,
+          "n": 52,
+          "pct": 38.5
+        },
+        "fam_ctrl": {
+          "k": 1,
+          "n": 14,
+          "pct": 7.1
+        },
+        "comparator_used": "Triad-_all",
+        "triad_pos_vs_comparator": {
+          "a_pos_case": 9,
+          "b_neg_case": 12,
+          "c_pos_ctrl": 20,
+          "d_neg_ctrl": 32,
+          "n_case": 21,
+          "n_ctrl": 52,
+          "rate_case": 0.4286,
+          "rate_ctrl": 0.3846,
+          "odds_ratio_raw": 1.2,
+          "odds_ratio_haldane": 1.2,
+          "ci95_low": 0.4288,
+          "ci95_high": 3.3584,
+          "fisher_p": 0.7945788244434089
+        },
+        "triad_pos_vs_mut": {
+          "a_pos_case": 9,
+          "b_neg_case": 12,
+          "c_pos_ctrl": 5,
+          "d_neg_ctrl": 3,
+          "n_case": 21,
+          "n_ctrl": 8,
+          "rate_case": 0.4286,
+          "rate_ctrl": 0.625,
+          "odds_ratio_raw": 0.45,
+          "odds_ratio_haldane": 0.45,
+          "ci95_low": 0.0845,
+          "ci95_high": 2.3954,
+          "fisher_p": 0.4269865067466267
+        },
+        "triad_pos_vs_noza": {
+          "a_pos_case": 9,
+          "b_neg_case": 12,
+          "c_pos_ctrl": 15,
+          "d_neg_ctrl": 29,
+          "n_case": 21,
+          "n_ctrl": 44,
+          "rate_case": 0.4286,
+          "rate_ctrl": 0.3409,
+          "odds_ratio_raw": 1.45,
+          "odds_ratio_haldane": 1.45,
+          "ci95_low": 0.4995,
+          "ci95_high": 4.2088,
+          "fisher_p": 0.5857606395325123
+        },
+        "triad_pos_pct_minus_global_ctrl_15_5": 27.4,
+        "triad_pos_vs_global_ctrl": {
+          "a_pos_case": 9,
+          "b_neg_case": 12,
+          "c_pos_ctrl": 13,
+          "d_neg_ctrl": 71,
+          "n_case": 21,
+          "n_ctrl": 84,
+          "rate_case": 0.4286,
+          "rate_ctrl": 0.1548,
+          "odds_ratio_raw": 4.0962,
+          "odds_ratio_haldane": 4.0962,
+          "ci95_low": 1.4374,
+          "ci95_high": 11.6725,
+          "fisher_p": 0.01332555624815546
+        },
+        "triad_pos_pct_minus_fam_ctrl": 35.8,
+        "triad_pos_vs_fam_ctrl": {
+          "a_pos_case": 9,
+          "b_neg_case": 12,
+          "c_pos_ctrl": 1,
+          "d_neg_ctrl": 13,
+          "n_case": 21,
+          "n_ctrl": 14,
+          "rate_case": 0.4286,
+          "rate_ctrl": 0.0714,
+          "odds_ratio_raw": 9.75,
+          "odds_ratio_haldane": 9.75,
+          "ci95_low": 1.0696,
+          "ci95_high": 88.8779,
+          "fisher_p": 0.028006459940635168
+        }
+      },
+      {
+        "family_key": "XPB_like_helicase",
+        "display_label": "XPB helicase",
+        "is_length_matched_variant": false,
+        "triad_pos": {
+          "k": 2,
+          "n": 7,
+          "pct": 28.6,
+          "ci95_pct": [
+            8.2,
+            64.1
+          ]
+        },
+        "triad_mut": {
+          "k": 0,
+          "n": 1,
+          "pct": 0.0
+        },
+        "triad_noza": {
+          "k": 25,
+          "n": 45,
+          "pct": 55.6
+        },
+        "triad_neg_all": {
+          "k": 25,
+          "n": 46,
+          "pct": 54.3
+        },
+        "fam_ctrl": {
+          "k": 2,
+          "n": 7,
+          "pct": 28.6
+        },
+        "comparator_used": "Triad-_all",
+        "triad_pos_vs_comparator": {
+          "a_pos_case": 2,
+          "b_neg_case": 5,
+          "c_pos_ctrl": 25,
+          "d_neg_ctrl": 21,
+          "n_case": 7,
+          "n_ctrl": 46,
+          "rate_case": 0.2857,
+          "rate_ctrl": 0.5435,
+          "odds_ratio_raw": 0.336,
+          "odds_ratio_haldane": 0.336,
+          "ci95_low": 0.059,
+          "ci95_high": 1.9133,
+          "fisher_p": 0.2500733733878939
+        },
+        "triad_pos_vs_mut": {
+          "a_pos_case": 2,
+          "b_neg_case": 5,
+          "c_pos_ctrl": 0,
+          "d_neg_ctrl": 1,
+          "n_case": 7,
+          "n_ctrl": 1,
+          "rate_case": 0.2857,
+          "rate_ctrl": 0.0,
+          "odds_ratio_raw": null,
+          "odds_ratio_haldane": 1.3636,
+          "ci95_low": 0.0399,
+          "ci95_high": 46.6546,
+          "fisher_p": 1.0
+        },
+        "triad_pos_vs_noza": {
+          "a_pos_case": 2,
+          "b_neg_case": 5,
+          "c_pos_ctrl": 25,
+          "d_neg_ctrl": 20,
+          "n_case": 7,
+          "n_ctrl": 45,
+          "rate_case": 0.2857,
+          "rate_ctrl": 0.5556,
+          "odds_ratio_raw": 0.32,
+          "odds_ratio_haldane": 0.32,
+          "ci95_low": 0.056,
+          "ci95_high": 1.827,
+          "fisher_p": 0.24068031467906315
+        },
+        "triad_pos_pct_minus_global_ctrl_15_5": 13.1,
+        "triad_pos_vs_global_ctrl": {
+          "a_pos_case": 2,
+          "b_neg_case": 5,
+          "c_pos_ctrl": 13,
+          "d_neg_ctrl": 71,
+          "n_case": 7,
+          "n_ctrl": 84,
+          "rate_case": 0.2857,
+          "rate_ctrl": 0.1548,
+          "odds_ratio_raw": 2.1846,
+          "odds_ratio_haldane": 2.1846,
+          "ci95_low": 0.3822,
+          "ci95_high": 12.4864,
+          "fisher_p": 0.3247491815900015
+        },
+        "triad_pos_pct_minus_fam_ctrl": 0.0,
+        "triad_pos_vs_fam_ctrl": {
+          "a_pos_case": 2,
+          "b_neg_case": 5,
+          "c_pos_ctrl": 2,
+          "d_neg_ctrl": 5,
+          "n_case": 7,
+          "n_ctrl": 7,
+          "rate_case": 0.2857,
+          "rate_ctrl": 0.2857,
+          "odds_ratio_raw": 1.0,
+          "odds_ratio_haldane": 1.0,
+          "ci95_low": 0.0984,
+          "ci95_high": 10.1666,
+          "fisher_p": 1.0
+        }
+      },
+      {
+        "family_key": "Cyano_250_unchar",
+        "display_label": "Cyano 250 aa",
+        "is_length_matched_variant": false,
+        "triad_pos": {
+          "k": 2,
+          "n": 9,
+          "pct": 22.2,
+          "ci95_pct": [
+            6.3,
+            54.7
+          ]
+        },
+        "triad_mut": {
+          "k": 0,
+          "n": 0,
+          "pct": null
+        },
+        "triad_noza": {
+          "k": 1,
+          "n": 1,
+          "pct": 100.0
+        },
+        "triad_neg_all": {
+          "k": 1,
+          "n": 1,
+          "pct": 100.0
+        },
+        "fam_ctrl": {
+          "k": 2,
+          "n": 6,
+          "pct": 33.3
+        },
+        "comparator_used": "Triad-_all",
+        "triad_pos_vs_comparator": {
+          "a_pos_case": 2,
+          "b_neg_case": 7,
+          "c_pos_ctrl": 1,
+          "d_neg_ctrl": 0,
+          "n_case": 9,
+          "n_ctrl": 1,
+          "rate_case": 0.2222,
+          "rate_ctrl": 1.0,
+          "odds_ratio_raw": 0.0,
+          "odds_ratio_haldane": 0.1111,
+          "ci95_low": 0.0033,
+          "ci95_high": 3.7022,
+          "fisher_p": 0.3
+        },
+        "triad_pos_vs_mut": null,
+        "triad_pos_vs_noza": {
+          "a_pos_case": 2,
+          "b_neg_case": 7,
+          "c_pos_ctrl": 1,
+          "d_neg_ctrl": 0,
+          "n_case": 9,
+          "n_ctrl": 1,
+          "rate_case": 0.2222,
+          "rate_ctrl": 1.0,
+          "odds_ratio_raw": 0.0,
+          "odds_ratio_haldane": 0.1111,
+          "ci95_low": 0.0033,
+          "ci95_high": 3.7022,
+          "fisher_p": 0.3
+        },
+        "triad_pos_pct_minus_global_ctrl_15_5": 6.7,
+        "triad_pos_vs_global_ctrl": {
+          "a_pos_case": 2,
+          "b_neg_case": 7,
+          "c_pos_ctrl": 13,
+          "d_neg_ctrl": 71,
+          "n_case": 9,
+          "n_ctrl": 84,
+          "rate_case": 0.2222,
+          "rate_ctrl": 0.1548,
+          "odds_ratio_raw": 1.5604,
+          "odds_ratio_haldane": 1.5604,
+          "ci95_low": 0.2911,
+          "ci95_high": 8.3647,
+          "fisher_p": 0.6343417377445998
+        },
+        "triad_pos_pct_minus_fam_ctrl": -11.1,
+        "triad_pos_vs_fam_ctrl": {
+          "a_pos_case": 2,
+          "b_neg_case": 7,
+          "c_pos_ctrl": 2,
+          "d_neg_ctrl": 4,
+          "n_case": 9,
+          "n_ctrl": 6,
+          "rate_case": 0.2222,
+          "rate_ctrl": 0.3333,
+          "odds_ratio_raw": 0.5714,
+          "odds_ratio_haldane": 0.5714,
+          "ci95_low": 0.0565,
+          "ci95_high": 5.7751,
+          "fisher_p": 1.0
+        }
+      },
+      {
+        "family_key": "Small_nuclease_like_240_270",
+        "display_label": "Small nuc (length-matched: vs. mut. only)",
+        "is_length_matched_variant": true,
+        "triad_pos": {
+          "k": 0,
+          "n": 10,
+          "pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            27.8
+          ]
+        },
+        "triad_mut": {
+          "k": 0,
+          "n": 4,
+          "pct": 0.0
+        },
+        "triad_noza": {
+          "k": 25,
+          "n": 39,
+          "pct": 64.1
+        },
+        "triad_neg_all": {
+          "k": 25,
+          "n": 43,
+          "pct": 58.1
+        },
+        "fam_ctrl": {
+          "k": 2,
+          "n": 7,
+          "pct": 28.6
+        },
+        "comparator_used": "Triad-_mutated",
+        "triad_pos_vs_comparator": {
+          "a_pos_case": 0,
+          "b_neg_case": 10,
+          "c_pos_ctrl": 0,
+          "d_neg_ctrl": 4,
+          "n_case": 10,
+          "n_ctrl": 4,
+          "rate_case": 0.0,
+          "rate_ctrl": 0.0,
+          "odds_ratio_raw": null,
+          "odds_ratio_haldane": 0.4286,
+          "ci95_low": 0.0073,
+          "ci95_high": 25.1608,
+          "fisher_p": 1.0
+        },
+        "triad_pos_vs_mut": {
+          "a_pos_case": 0,
+          "b_neg_case": 10,
+          "c_pos_ctrl": 0,
+          "d_neg_ctrl": 4,
+          "n_case": 10,
+          "n_ctrl": 4,
+          "rate_case": 0.0,
+          "rate_ctrl": 0.0,
+          "odds_ratio_raw": null,
+          "odds_ratio_haldane": 0.4286,
+          "ci95_low": 0.0073,
+          "ci95_high": 25.1608,
+          "fisher_p": 1.0
+        },
+        "triad_pos_vs_noza": {
+          "a_pos_case": 0,
+          "b_neg_case": 10,
+          "c_pos_ctrl": 25,
+          "d_neg_ctrl": 14,
+          "n_case": 10,
+          "n_ctrl": 39,
+          "rate_case": 0.0,
+          "rate_ctrl": 0.641,
+          "odds_ratio_raw": 0.0,
+          "odds_ratio_haldane": 0.0271,
+          "ci95_low": 0.0015,
+          "ci95_high": 0.4968,
+          "fisher_p": 0.00023865884075839814
+        },
+        "triad_pos_pct_minus_global_ctrl_15_5": -15.5,
+        "triad_pos_vs_global_ctrl": {
+          "a_pos_case": 0,
+          "b_neg_case": 10,
+          "c_pos_ctrl": 13,
+          "d_neg_ctrl": 71,
+          "n_case": 10,
+          "n_ctrl": 84,
+          "rate_case": 0.0,
+          "rate_ctrl": 0.1548,
+          "odds_ratio_raw": 0.0,
+          "odds_ratio_haldane": 0.2522,
+          "ci95_low": 0.0139,
+          "ci95_high": 4.5657,
+          "fisher_p": 0.34739674730796655
+        },
+        "triad_pos_pct_minus_fam_ctrl": -28.6,
+        "triad_pos_vs_fam_ctrl": {
+          "a_pos_case": 0,
+          "b_neg_case": 10,
+          "c_pos_ctrl": 2,
+          "d_neg_ctrl": 5,
+          "n_case": 10,
+          "n_ctrl": 7,
+          "rate_case": 0.0,
+          "rate_ctrl": 0.2857,
+          "odds_ratio_raw": 0.0,
+          "odds_ratio_haldane": 0.1048,
+          "ci95_low": 0.0042,
+          "ci95_high": 2.5879,
+          "fisher_p": 0.15441176470588233
+        }
+      },
+      {
+        "family_key": "Small_nuclease_like_240_270",
+        "display_label": "Small nuc (raw: incl. 36/39 >350 aa no-Z\u03b1)",
+        "is_length_matched_variant": false,
+        "triad_pos": {
+          "k": 0,
+          "n": 10,
+          "pct": 0.0,
+          "ci95_pct": [
+            0.0,
+            27.8
+          ]
+        },
+        "triad_mut": {
+          "k": 0,
+          "n": 4,
+          "pct": 0.0
+        },
+        "triad_noza": {
+          "k": 25,
+          "n": 39,
+          "pct": 64.1
+        },
+        "triad_neg_all": {
+          "k": 25,
+          "n": 43,
+          "pct": 58.1
+        },
+        "fam_ctrl": {
+          "k": 2,
+          "n": 7,
+          "pct": 28.6
+        },
+        "comparator_used": "Triad-_all",
+        "triad_pos_vs_comparator": {
+          "a_pos_case": 0,
+          "b_neg_case": 10,
+          "c_pos_ctrl": 25,
+          "d_neg_ctrl": 18,
+          "n_case": 10,
+          "n_ctrl": 43,
+          "rate_case": 0.0,
+          "rate_ctrl": 0.5814,
+          "odds_ratio_raw": 0.0,
+          "odds_ratio_haldane": 0.0345,
+          "ci95_low": 0.0019,
+          "ci95_high": 0.6276,
+          "fisher_p": 0.0008406475334474957
+        },
+        "triad_pos_vs_mut": {
+          "a_pos_case": 0,
+          "b_neg_case": 10,
+          "c_pos_ctrl": 0,
+          "d_neg_ctrl": 4,
+          "n_case": 10,
+          "n_ctrl": 4,
+          "rate_case": 0.0,
+          "rate_ctrl": 0.0,
+          "odds_ratio_raw": null,
+          "odds_ratio_haldane": 0.4286,
+          "ci95_low": 0.0073,
+          "ci95_high": 25.1608,
+          "fisher_p": 1.0
+        },
+        "triad_pos_vs_noza": {
+          "a_pos_case": 0,
+          "b_neg_case": 10,
+          "c_pos_ctrl": 25,
+          "d_neg_ctrl": 14,
+          "n_case": 10,
+          "n_ctrl": 39,
+          "rate_case": 0.0,
+          "rate_ctrl": 0.641,
+          "odds_ratio_raw": 0.0,
+          "odds_ratio_haldane": 0.0271,
+          "ci95_low": 0.0015,
+          "ci95_high": 0.4968,
+          "fisher_p": 0.00023865884075839814
+        },
+        "triad_pos_pct_minus_global_ctrl_15_5": -15.5,
+        "triad_pos_vs_global_ctrl": {
+          "a_pos_case": 0,
+          "b_neg_case": 10,
+          "c_pos_ctrl": 13,
+          "d_neg_ctrl": 71,
+          "n_case": 10,
+          "n_ctrl": 84,
+          "rate_case": 0.0,
+          "rate_ctrl": 0.1548,
+          "odds_ratio_raw": 0.0,
+          "odds_ratio_haldane": 0.2522,
+          "ci95_low": 0.0139,
+          "ci95_high": 4.5657,
+          "fisher_p": 0.34739674730796655
+        },
+        "triad_pos_pct_minus_fam_ctrl": -28.6,
+        "triad_pos_vs_fam_ctrl": {
+          "a_pos_case": 0,
+          "b_neg_case": 10,
+          "c_pos_ctrl": 2,
+          "d_neg_ctrl": 5,
+          "n_case": 10,
+          "n_ctrl": 7,
+          "rate_case": 0.0,
+          "rate_ctrl": 0.2857,
+          "odds_ratio_raw": 0.0,
+          "odds_ratio_haldane": 0.1048,
+          "ci95_low": 0.0042,
+          "ci95_high": 2.5879,
+          "fisher_p": 0.15441176470588233
+        }
+      }
+    ],
+    "pooled_rows": {
+      "global_ctrl": {
+        "k": 13,
+        "n": 84,
+        "pct": 15.5,
+        "ci95_pct": [
+          9.3,
+          24.7
+        ]
+      },
+      "cmh_all_8_families_vs_all_neg": {
+        "n_strata": 8,
+        "cmh_or": 0.8823,
+        "ci95_low": 0.5557,
+        "ci95_high": 1.4007,
+        "cmh_chi2_cc": 0.1749,
+        "cmh_p_cc": 0.675821766432339,
+        "cmh_chi2_uncorr": 0.289,
+        "cmh_p_uncorr": 0.5908855041076563,
+        "breslow_day_stat": 21.1071,
+        "breslow_day_df": 7,
+        "breslow_day_p": 0.0036148858330725263,
+        "pooled_unstratified": {
+          "a_pos_case": 61,
+          "b_neg_case": 58,
+          "c_pos_ctrl": 222,
+          "d_neg_ctrl": 157,
+          "n_case": 119,
+          "n_ctrl": 379,
+          "rate_case": 0.5126,
+          "rate_ctrl": 0.5858,
+          "odds_ratio_raw": 0.7438,
+          "odds_ratio_haldane": 0.7438,
+          "ci95_low": 0.4919,
+          "ci95_high": 1.1247,
+          "fisher_p": 0.1689897632665478
+        }
+      },
+      "cmh_clean_7_families_excl_smallnuc_noza": {
+        "n_strata": 7,
+        "cmh_or": 1.1711,
+        "ci95_low": 0.7121,
+        "ci95_high": 1.9261,
+        "cmh_chi2_cc": 0.2496,
+        "cmh_p_cc": 0.6173789888876329,
+        "cmh_chi2_uncorr": 0.3927,
+        "cmh_p_uncorr": 0.5308901732001654,
+        "breslow_day_stat": 10.3521,
+        "breslow_day_df": 6,
+        "breslow_day_p": 0.11058610307877327,
+        "pooled_unstratified": {
+          "a_pos_case": 61,
+          "b_neg_case": 48,
+          "c_pos_ctrl": 197,
+          "d_neg_ctrl": 139,
+          "n_case": 109,
+          "n_ctrl": 336,
+          "rate_case": 0.5596,
+          "rate_ctrl": 0.5863,
+          "odds_ratio_raw": 0.8967,
+          "odds_ratio_haldane": 0.8967,
+          "ci95_low": 0.5798,
+          "ci95_high": 1.3868,
+          "fisher_p": 0.6558195040304113
+        }
+      },
+      "cmh_clean_by_family_and_source_db": {
+        "n_strata": 13,
+        "cmh_or": 1.3227,
+        "ci95_low": 0.781,
+        "ci95_high": 2.2403,
+        "cmh_chi2_cc": 0.8242,
+        "cmh_p_cc": 0.3639621176920248,
+        "cmh_chi2_uncorr": 1.0817,
+        "cmh_p_uncorr": 0.2983154160350596,
+        "breslow_day_stat": 15.3405,
+        "breslow_day_df": 12,
+        "breslow_day_p": 0.22334045113271841,
+        "pooled_unstratified": {
+          "a_pos_case": 61,
+          "b_neg_case": 45,
+          "c_pos_ctrl": 197,
+          "d_neg_ctrl": 139,
+          "n_case": 106,
+          "n_ctrl": 336,
+          "rate_case": 0.5755,
+          "rate_ctrl": 0.5863,
+          "odds_ratio_raw": 0.9565,
+          "odds_ratio_haldane": 0.9565,
+          "ci95_low": 0.6147,
+          "ci95_high": 1.4883,
+          "fisher_p": 0.9100910748269138
+        }
+      },
+      "pooled_Triad_pos_vs_CTRL": {
+        "a_pos_case": 61,
+        "b_neg_case": 58,
+        "c_pos_ctrl": 13,
+        "d_neg_ctrl": 71,
+        "n_case": 119,
+        "n_ctrl": 84,
+        "rate_case": 0.5126,
+        "rate_ctrl": 0.1548,
+        "odds_ratio_raw": 5.744,
+        "odds_ratio_haldane": 5.744,
+        "ci95_low": 2.8754,
+        "ci95_high": 11.4746,
+        "fisher_p": 1.4248655377206073e-07
+      },
+      "pooled_Triad_neg_vs_CTRL": {
+        "a_pos_case": 222,
+        "b_neg_case": 157,
+        "c_pos_ctrl": 13,
+        "d_neg_ctrl": 71,
+        "n_case": 379,
+        "n_ctrl": 84,
+        "rate_case": 0.5858,
+        "rate_ctrl": 0.1548,
+        "odds_ratio_raw": 7.7227,
+        "odds_ratio_haldane": 7.7227,
+        "ci95_low": 4.1311,
+        "ci95_high": 14.4367,
+        "fisher_p": 1.8463670470703512e-13
+      },
+      "paired_mcnemar_Triad_pos_vs_CTRL": {
+        "n_pairs": 84,
+        "both_pos": 6,
+        "case_only": 43,
+        "ctrl_only": 7,
+        "both_neg": 28,
+        "exact_p": 2.098677427397888e-07,
+        "or_paired": 6.1429
+      }
+    }
+  }
+}
