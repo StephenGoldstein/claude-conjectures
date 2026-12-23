@@ -106,9 +106,9 @@ C278_CACHE=/path/to/c278_cache/struct    python3 conjecture-278-bacterial-zdna-z
 C278_CACHE=/path/to/c278_cache/hmm       python3 conjecture-278-bacterial-zdna-za/scripts/audit_hmm_convergence.py
 C278_CACHE=/path/to/c278_cache/defense   python3 conjecture-278-bacterial-zdna-za/scripts/audit_defense_islands.py
 C278_CACHE=/path/to/c278_cache/followups python3 conjecture-278-bacterial-zdna-za/scripts/audit_followups.py
-C278_CACHE=/path/to/c278_cache           python3 conjecture-278-bacterial-zdna-za/scripts/run_review_checks_abc.py
-C278_CACHE=/path/to/c278_cache           python3 conjecture-278-bacterial-zdna-za/scripts/run_review_checks_de.py
-C278_CACHE=/path/to/c278_cache           python3 conjecture-278-bacterial-zdna-za/scripts/run_review_checks_fg.py
+C278_CACHE=/path/to/c278_cache/struct        python3 conjecture-278-bacterial-zdna-za/scripts/run_review_checks_abc.py
+C278_CACHE=/path/to/c278_cache/defense       python3 conjecture-278-bacterial-zdna-za/scripts/run_review_checks_de.py
+C278_CACHE_DIR=/path/to/c278_cache           python3 conjecture-278-bacterial-zdna-za/scripts/run_review_checks_fg.py
 ```
 
 ---
