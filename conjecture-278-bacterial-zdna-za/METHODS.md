@@ -94,19 +94,21 @@
 | `explainer.html` | HTML/JS | Self-contained Tufte/*Nature* editorial interactive walkthrough (`7` tabs + lightbox) |
 
 ```bash
-# Regenerate all 6 verified >= 9.0 pt figures directly from archived results/ and panels
+# 1. Clean-checkout figure replay (zero external cache needed; reads tracked results/ and panel renders)
 uv run --with matplotlib --with numpy --with pillow \
   python3 conjecture-278-bacterial-zdna-za/scripts/make_figures.py
 
-# Re-run individual pillar audits and domain-review extensions with external scratch cache
-export C278_CACHE=/tmp/c278_cache
-python3 conjecture-278-bacterial-zdna-za/scripts/audit_3d_interface.py
-python3 conjecture-278-bacterial-zdna-za/scripts/audit_hmm_convergence.py
-python3 conjecture-278-bacterial-zdna-za/scripts/audit_defense_islands.py
-python3 conjecture-278-bacterial-zdna-za/scripts/audit_followups.py
-python3 conjecture-278-bacterial-zdna-za/scripts/run_review_checks_abc.py
-python3 conjecture-278-bacterial-zdna-za/scripts/run_review_checks_de.py
-python3 conjecture-278-bacterial-zdna-za/scripts/run_review_checks_fg.py
+# 2. Pillar audits and review extensions require pillar-specific C278_CACHE subdirectories
+#    (audit_3d_interface.py downloads missing PDB/AFDB files into C278_CACHE;
+#    hmm, defense, followups, and review_checks_* expect pre-populated caches,
+#    because no single build_cache.sh wrapper is archived yet for those intermediate downloads).
+C278_CACHE=/path/to/c278_cache/struct    python3 conjecture-278-bacterial-zdna-za/scripts/audit_3d_interface.py
+C278_CACHE=/path/to/c278_cache/hmm       python3 conjecture-278-bacterial-zdna-za/scripts/audit_hmm_convergence.py
+C278_CACHE=/path/to/c278_cache/defense   python3 conjecture-278-bacterial-zdna-za/scripts/audit_defense_islands.py
+C278_CACHE=/path/to/c278_cache/followups python3 conjecture-278-bacterial-zdna-za/scripts/audit_followups.py
+C278_CACHE=/path/to/c278_cache           python3 conjecture-278-bacterial-zdna-za/scripts/run_review_checks_abc.py
+C278_CACHE=/path/to/c278_cache           python3 conjecture-278-bacterial-zdna-za/scripts/run_review_checks_de.py
+C278_CACHE=/path/to/c278_cache           python3 conjecture-278-bacterial-zdna-za/scripts/run_review_checks_fg.py
 ```
 
 ---

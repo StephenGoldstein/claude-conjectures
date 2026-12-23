@@ -25,5 +25,8 @@ cache/
 *.fa.zst
 *.fastq.gz
 
+# Local-only editorial guide
+style/EDITORIAL_STYLE.md
+
 # OS
 .DS_Store

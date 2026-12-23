@@ -26,8 +26,7 @@ claude-conjectures/
 ├── LICENSE                         # MIT (code) + CC BY 4.0 (text and figures)
 ├── README.md                       # Master index and conventions (this file)
 ├── style/
-│   ├── figure_style.py             # Shared journal figure palette, typography, and SVG/PNG saver
-│   └── EDITORIAL_STYLE.md          # Prose, heading, code-span, and figure style guide
+│   └── figure_style.py             # Shared journal figure palette, typography, and SVG/PNG saver
 ├── _template/                      # Starter templates for new conjecture audits
 │   ├── README.md                   # Concise findings overview template
 │   └── METHODS.md                  # Detailed Online Methods + telemetry template
