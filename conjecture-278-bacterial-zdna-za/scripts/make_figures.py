@@ -72,14 +72,14 @@ def make_fig0_3d():
             "a",
             "Bacterial Zα-like domain vs. ADAR1 on Z-DNA",
             "Orange: M. fungiae ZorC (A0A0K6ILA5)  ·  Teal: ADAR1 1QBJ\n"
-            "Shorter aromatic wing (D560–W565) vs. cis-Pro-Pro (note: ZBP1 lacks PP)",
+            "Shorter aromatic wing (D560–W565) vs. cis-Pro-Pro (ZBP1 lacks Pro-Pro)",
         ),
         (
             FIG / "panel_b_bacillota_nuclease_3d.png",
             "b",
-            "250-aa Bacillota carrier → PD-(D/E)XK nuclease",
+            "250-aa Bacillota carrier is a PD-(D/E)XK nuclease",
             "Orange: A0A3E5GQV8 Zα-like (1–65)  ·  Teal: nuclease core (66–250)\n"
-            "White/gold: Can2-clade 8Q41 (1.01 Å active site; no CARF/CRISPR context)",
+            "White/gold: Can2 effector core 8Q41 (1.01 Å active site; no CARF/CRISPR)",
         ),
         (
             FIG / "panel_c_zorc_cryoem_3d.png",
@@ -135,7 +135,7 @@ def make_fig1(s, abc):
 
     feats = [
         ("N–Y–W\ntriad", lambda r: r["has_NYW_triad"]),
-        ("Phos. ladder\n≥ +2*", lambda r: r["electrostatics"]["ladder3_net_charge"] >= 2),
+        ("Phos. ladder\n≥ +2", lambda r: r["electrostatics"]["ladder3_net_charge"] >= 2),
         ("cis-P192\n(not diag.)", lambda r: r["beta_wing"].get("is_cis_P192", False)),
         ("P192–P193\n(not diag.)", lambda r: r["has_PP_wing"]),
         ("R174\n(K/R)", lambda r: r["sites9"]["174"]["aa"] in ("K", "R")),
@@ -148,46 +148,37 @@ def make_fig1(s, abc):
     ax.bar(x - w / 2, vp, width=w, color=C_CTRL, edgecolor=C_INK, lw=0.6, label="Non-self Zα ctrl (n=7)")
     ax.bar(x + w / 2, vb, width=w, color=C_FOCAL, edgecolor=C_INK, lw=0.6, label="Bacterial Triad+ (n=25)")
     for i, (pv, bv) in enumerate(zip(vp, vb)):
-        dx = 0.045 if abs(pv - bv) < 8 else 0.0
-        ax.text(x[i] - w / 2 - dx, pv + 2.0, f"{pv:.0f}%", ha="center", va="bottom", fontsize=9.0, color=C_CTRL)
-        ax.text(x[i] + w / 2 + dx, bv + 2.0, f"{bv:.0f}%", ha="center", va="bottom", fontsize=9.0,
-                fontweight="bold" if i == 1 else "normal", color=C_FOCAL)
+        pass  # omit crowded bar-top labels; y-axis carries values cleanly
     ax.set_xticks(x)
     ax.set_xticklabels([lbl for lbl, _ in feats], fontsize=9.0)
-    ax.set_ylim(0, 122)
+    ax.set_ylim(0, 114)
     ax.set_ylabel("Structures retaining feature (%)", fontsize=10.0)
-    ax.set_title("Canonical contacts beyond N–Y–W (1QBJ self-hit dropped)", fontsize=10.3, fontweight="bold", pad=16)
-    ax.text(0.0, 1.01, "ZBP1 lacks Pro-Pro wing; *exact K169/K170/R174 charge",
+    ax.set_title("Canonical Z-DNA contacts beyond N–Y–W", fontsize=10.3, fontweight="bold", pad=16)
+    ax.text(0.0, 1.01, "Non-self controls (1QBJ self-hit dropped); ZBP1 lacks Pro-Pro wing",
             transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, color=C_SLATE, style="italic")
     ax.legend(loc="upper right", fontsize=9.0, frameon=False)
 
-    # Panel b: Shifted vs canonical K/R within 6 Å of DNA PO4 (incl. cognate B-DNA!)
+    # Panel b: Canonical vs shifted K/R count within 6 Å of DNA PO4 (single unit!)
     ax = fig.add_subplot(gs[0, 1])
     panel_label(ax, "b", x=-0.12, y=1.08)
     gs_map = c1["group_summaries"]
     g_defs = [
-        ("pos_n7_on_1QBJ_ZDNA", "Pos. ctrl Zα\n(1QBJ Z-DNA, n=7)"),
-        ("bact_triad_n25_on_1QBJ_ZDNA", "Bact. Triad+\n(1QBJ Z-DNA, n=25)"),
+        ("pos_n7_on_1QBJ_ZDNA", "Known Zα\n(Z-DNA, n=7)"),
+        ("bact_triad_n25_on_1QBJ_ZDNA", "Bacterial Triad+\n(Z-DNA, n=25)"),
         ("bdna_cognate_primary_n4", "B-DNA wHTH\n(own B-DNA, n=4)"),
     ]
     xg = np.arange(len(g_defs))
     canon_m = [gs_map[k]["po4_6A_canonical_KR"]["median"] for k, _ in g_defs]
     noncan_m = [gs_map[k]["po4_6A_non_canonical_KR"]["median"] for k, _ in g_defs]
-    netq_m = [gs_map[k]["po4_6A_net_charge"]["median"] for k, _ in g_defs]
-    wb = 0.25
-    ax.bar(xg - wb, canon_m, width=wb, color=C_CTRL, edgecolor=C_INK, lw=0.6, label="Canonical K/R (169/170/174)")
-    ax.bar(xg, noncan_m, width=wb, color=C_SEC_L, edgecolor=C_INK, lw=0.6, label="Shifted K/R (<6 Å PO₄)")
-    ax.bar(xg + wb, netq_m, width=wb, color=C_FOCAL, edgecolor=C_INK, lw=0.6, label="Net charge (<6 Å PO₄)")
-    for i in range(len(g_defs)):
-        ax.text(xg[i] - wb, canon_m[i] + 0.12, f"{canon_m[i]:.1f}", ha="center", va="bottom", fontsize=9.0, color=C_CTRL)
-        ax.text(xg[i], noncan_m[i] + 0.12, f"{noncan_m[i]:.1f}", ha="center", va="bottom", fontsize=9.0, color=C_SEC)
-        ax.text(xg[i] + wb, netq_m[i] + 0.12, f"+{netq_m[i]:.1f}", ha="center", va="bottom", fontsize=9.0, color=C_FOCAL)
+    wb = 0.34
+    ax.bar(xg - wb / 2, canon_m, width=wb, color=C_CTRL, edgecolor=C_INK, lw=0.6, label="Canonical sites (K169/K170/R174)")
+    ax.bar(xg + wb / 2, noncan_m, width=wb, color=C_SEC_L, edgecolor=C_INK, lw=0.6, label="Other nearby K/R (<6 Å of PO₄)")
     ax.set_xticks(xg)
     ax.set_xticklabels([lbl for _, lbl in g_defs], fontsize=9.0)
-    ax.set_ylim(0, 5.6)
-    ax.set_ylabel("Median residues or net charge", fontsize=10.0)
-    ax.set_title("Basic K/R patch within 6 Å of DNA phosphates", fontsize=10.3, fontweight="bold", pad=16)
-    ax.text(0.0, 1.01, "All-DNA 6 Å net charge is NS w/o 1QBJ (P=0.069); B-DNA ≈ +2.5",
+    ax.set_ylim(0, 5.2)
+    ax.set_ylabel("Median K/R residues (<6 Å of PO₄)", fontsize=10.0)
+    ax.set_title("B-DNA winged helices carry more nearby K/R", fontsize=10.3, fontweight="bold", pad=16)
+    ax.text(0.0, 1.01, "Median PO₄ net charge: +3.0 Zα, +2.0 bact., +2.5 B-DNA (P=0.84 vs. Zα)",
             transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, color=C_SLATE, style="italic")
     ax.legend(loc="upper left", fontsize=9.0, frameon=False)
 
@@ -216,8 +207,8 @@ def make_fig1(s, abc):
     ax.set_yticklabels([r[0] for r in fam_rows], fontsize=9.0)
     ax.set_xlim(0, 114)
     ax.set_xlabel("Domains with basic ladder (K169/K170/R174) ≥ +2 (%)", fontsize=10.0)
-    ax.set_title("Phosphate ladder varies sharply by family (n=165)", fontsize=10.3, fontweight="bold", pad=16)
-    ax.text(0.0, 1.01, "All 165 bact. Triad+: 84/165 (50.9%); *Zα global hmmalign",
+    ax.set_title("Phosphate ladder varies sharply by family (Triad+, n=165)", fontsize=10.3, fontweight="bold", pad=16)
+    ax.text(0.0, 1.01, "Triad+ domains only: 84/165 bacterial (50.9%); *global Zα alignment",
             transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, color=C_SLATE, style="italic")
 
     # Panel d: 45x45 pairwise TM-score distance to natural Zα (Check A)
@@ -226,9 +217,9 @@ def make_fig1(s, abc):
     tm = ca["pairwise_block_stats_tm_mean"]
     tm_rows = [
         ("Within natural Zα\n(n=6, 15 pairs)", tm["within_Za_pos_n6_nat"]["mean"], C_CTRL),
-        ("LactoNEG A0A0R2BT23\n(no Z-DNA binding)", tm["LactoNEG_vs_Za_n6_nat"]["mean"], C_MUTED),
-        ("Bacterial IclR wHTH\n(1MKM/2G7U, triad−)", tm["Za_n6_nat_vs_iclr_n2"]["mean"], C_SLATE),
-        ("Bact. cis-PP wing\n(n=3, Gaiella-like)", tm["bact_cisPP_vs_Za_n6_nat"]["mean"], C_SEC),
+        ("Lactobacillus A0A0R2BT23\n(binding-negative)", tm["LactoNEG_vs_Za_n6_nat"]["mean"], C_MUTED),
+        ("Bacterial IclR wHTH\n(1MKM/2G7U, Triad−)", tm["Za_n6_nat_vs_iclr_n2"]["mean"], C_SLATE),
+        ("Bact. cis-Pro-Pro\n(n=3, Gaiella-like)", tm["bact_cisPP_vs_Za_n6_nat"]["mean"], C_SEC),
         ("Bact. XPB helicase\n(n=4)", tm["bact_XPB_vs_Za_n6_nat"]["mean"], C_SEC_L),
         ("All bact. Triad+\n(n=25)", tm["bact_triad_vs_Za_n6_nat"]["mean"], C_FOCAL),
         ("Bact. aromatic wing\n(n=18)", tm["bact_arom_vs_Za_n6_nat"]["mean"], C_FOCAL_L),
@@ -243,15 +234,15 @@ def make_fig1(s, abc):
     ax.set_yticklabels([r[0] for r in tm_rows], fontsize=9.0)
     ax.set_xlim(0.35, 0.92)
     ax.set_xlabel("Mean pairwise TM-score vs. natural Zα (0.5 = same fold)", fontsize=10.0)
-    ax.set_title("45×45 structural tree: fold does not isolate Zα", fontsize=10.3, fontweight="bold", pad=16)
-    ax.text(0.0, 1.01, "UPGMA: 24/25 bact. Triad+ fall outside natural Zα clade",
+    ax.set_title("Backbone similarity does not isolate Zα from IclR", fontsize=10.3, fontweight="bold", pad=16)
+    ax.text(0.0, 1.01, "24/25 bacterial Triad+ domains cluster outside natural Zα (45 domains)",
             transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, color=C_SLATE, style="italic")
 
     return save_figure(fig, str(FIG / "fig1_structure_interface_audit"), dpi=300, min_pt=9.0)
 
 
 # =============================================================================
-# FIGURE 2: Pillar 2 — "Blindfold Test" CL0123 HMMs & IQ-TREE 3 Phylogeny
+# FIGURE 2: Pillar 2 — Triad-Masked CL0123 HMMs & IQ-TREE 3 Phylogeny
 # (Zero floating boxes!)
 # =============================================================================
 def make_fig2(h):
@@ -267,9 +258,9 @@ def make_fig2(h):
     x = np.arange(len(conds))
     series = [
         ("Euk/Vir Zα pos. ctrl (n=47)", [comp["eukvir_za_positive_ctrl"][c]["pf02295_best_by_evalue_pct"] for c in conds], C_CTRL, "o-"),
-        ("Bact. Triad+ NR90 (n=106)", [comp["triad_pos_nr90"][c]["pf02295_best_by_evalue_pct"] for c in conds], C_SEC, "s--"),
+        ("Bact. Triad+ 90%-ID (n=106)", [comp["triad_pos_nr90"][c]["pf02295_best_by_evalue_pct"] for c in conds], C_SEC, "s--"),
         ("Bact. Triad+ all (n=165)", [comp["triad_pos_all"][c]["pf02295_best_by_evalue_pct"] for c in conds], C_FOCAL, "^-"),
-        ("LactoNEG A0A0R2BT23 (SNW)", [100.0 if comp["lactobacillus_A0A0R2BT23_ctrl"][c]["pf02295_rank"] == 1 else 0.0 for c in conds], C_SLATE, "D:"),
+        ("Lactobacillus A0A0R2BT23 (SNW)", [100.0 if comp["lactobacillus_A0A0R2BT23_ctrl"][c]["pf02295_rank"] == 1 else 0.0 for c in conds], C_SLATE, "D:"),
     ]
     for lbl, ys, col, fmt in series:
         ax.plot(x, ys, fmt, color=col, lw=2.0, ms=6.5, label=lbl)
@@ -282,34 +273,40 @@ def make_fig2(h):
     ax.set_xticklabels(cond_lbls, fontsize=9.0)
     ax.set_ylim(-5, 114)
     ax.set_ylabel("Queries ranking PF02295 #1 (%)", fontsize=10.0)
-    ax.set_title("Blindfold test across 832 winged-helix profiles", fontsize=10.3, fontweight="bold", pad=16)
-    ax.text(0.0, 1.01, "LactoNEG (no Z-DNA binding) stays #1 under every mask",
+    ax.set_title("Triad-masked competition across 832 CL0123 profiles", fontsize=10.3, fontweight="bold", pad=16)
+    ax.text(0.0, 1.01, "Binding-negative A0A0R2BT23 stays #1 under every mask",
             transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, color=C_SLATE, style="italic")
     ax.legend(loc="center", bbox_to_anchor=(0.50, 0.49), fontsize=9.0, frameon=False)
 
-    # Panel b: Top competing Pfam winners after triad masking (masked3, n=165)
+    # Panel b: Top competing Pfam winners after triad masking (with descriptions!)
     ax = fig.add_subplot(gs[0, 1])
     panel_label(ax, "b", x=-0.12, y=1.08)
     winners = comp["triad_pos_all"]["masked3"]["top20_winners_by_evalue"][:8]
-    wlabels = [
-        "No hit" if w["family"] == "NO_HIT" else (
-            w["family"].replace(" (PF0610-like_N)", "\nPF0610-like_N") if "PF21476" in w["family"] else w["family"]
-        )
-        for w in winners
-    ]
+    pfam_desc = {
+        "NO_HIT": "No profile match (E > 10)",
+        "PF21476 (PF0610-like_N)": "PF0610-like N-terminal domain",
+        "PF13412 (HTH_24)": "Winged HTH DNA-binding",
+        "PF19187 (HTH_PafC)": "PafC HTH domain",
+        "PF08279 (HTH_11)": "HTH domain",
+        "PF21128 (WHD_MCM4)": "MCM4 winged helix domain",
+        "PF04703 (FaeA)": "FaeA-like protein",
+        "PF13560 (HTH_31)": "Helix-turn-helix domain",
+    }
+    wlabels = ["No hit" if w["family"] == "NO_HIT" else w["family"].split(" (")[0] for w in winners]
+    wdescs = [pfam_desc.get(w["family"], w["family"]) for w in winners]
     wcnt = [w["count"] for w in winners]
     wpct = [w["pct"] for w in winners]
     y = np.arange(len(wlabels))[::-1]
     wcols = [C_MUTED if l == "No hit" else (C_FOCAL if i == 1 else C_SEC) for i, l in enumerate(wlabels)]
     ax.barh(y, wpct, height=0.64, color=wcols, edgecolor=C_INK, lw=0.6)
-    for yi, c, p in zip(y, wcnt, wpct):
-        ax.text(p + 0.6, yi, f"{c} ({p:.1f}%)", va="center", ha="left", fontsize=9.0, color=C_INK)
+    for yi, c, p, desc in zip(y, wcnt, wpct, wdescs):
+        ax.text(p + 0.6, yi, f"{c} ({p:.1f}%)  {desc}", va="center", ha="left", fontsize=9.0, color=C_INK)
     ax.set_yticks(y)
     ax.set_yticklabels(wlabels, fontsize=9.0)
-    ax.set_xlim(0, 34)
+    ax.set_xlim(0, 56)
     ax.set_xlabel("Share of 165 bacterial Triad+ queries (%)", fontsize=10.0)
-    ax.set_title("Best-matching profiles once N–Y–W are hidden", fontsize=10.3, fontweight="bold", pad=16)
-    ax.text(0.0, 1.01, "PF02295 #1: 0/165 default · 1/165 w/ --max (median rank #34)",
+    ax.set_title("Top competing profiles after masking N–Y–W", fontsize=10.3, fontweight="bold", pad=16)
+    ax.text(0.0, 1.01, "PF02295 #1 hits: 0/165 default, 1/165 with --max (median rank #34)",
             transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, color=C_FOCAL, style="italic")
 
     # Panel c: Site-wise interface conservation across 6 named carrier families
@@ -342,7 +339,7 @@ def make_fig2(h):
     ax.set_ylim(0, 118)
     ax.set_ylabel("Domains retaining feature (%)", fontsize=10.0)
     ax.set_title(f"Extended motif retention across 6 families (n={n_six})", fontsize=10.3, fontweight="bold", pad=16)
-    ax.text(0.0, 1.01, "Curated bacterial corpus (incl. Triad+ & Triad−)",
+    ax.text(0.0, 1.01, "Pools Triad+ and Triad− curated domains (unlike Fig. 1c, Triad+ only)",
             transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, color=C_SLATE, style="italic")
     ax.legend(loc="upper center", ncol=2, fontsize=9.0, frameon=False)
 
@@ -368,8 +365,8 @@ def make_fig2(h):
     ax.set_yticklabels([lbl for _, lbl, _ in pairs], fontsize=9.0)
     ax.set_xlim(0, 4.45)
     ax.set_xlabel("Mean patristic distance (subs./site; 128 domains)", fontsize=10.0)
-    ax.set_title("Phylogeny: deep common origin unresolved", fontsize=10.3, fontweight="bold", pad=16)
-    ax.text(0.0, 1.01, "AU test: triad-only jump p=1.4e-7 · deep homology p=0.38",
+    ax.set_title("Phylogeny leaves deep common origin unresolved", fontsize=10.3, fontweight="bold", pad=16)
+    ax.text(0.0, 1.01, "AU test: triad-only transfer P=1.4e-7 · deep homology P=0.38",
             transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, color=C_SLATE, style="italic")
 
     return save_figure(fig, str(FIG / "fig2_hmm_and_phylogeny"), dpi=300, min_pt=9.0)
@@ -380,8 +377,8 @@ def make_fig2(h):
 # (Zero floating boxes! Full 9-row CMH plot moved to fig3s_cmh_sensitivity.)
 # =============================================================================
 def make_fig3(d, de):
-    fig = plt.figure(figsize=(15.2, 9.8))
-    gs = GridSpec(2, 2, figure=fig, hspace=0.48, wspace=0.48)
+    fig = plt.figure(figsize=(15.6, 9.8))
+    gs = GridSpec(2, 2, figure=fig, hspace=0.48, wspace=0.54)
     enr = d["enrichment_analyses"]
     prim = enr["primary_defense_pm10_orfs_excl_self"]
     pf = prim["per_family"]
@@ -405,8 +402,8 @@ def make_fig3(d, de):
     tn = [frac_pct(pf[k]["counts"]["Triad-_noZa"])[2] if not pf[k]["counts"]["Triad-_noZa"].endswith("/0") else np.nan for k, _ in fams]
     ctrl_rate = 100.0 * prim["Triad_pos_vs_CTRL_fisher"]["rate_ctrl"]
 
-    ax.axhline(ctrl_rate, color=C_INK, ls="--", lw=1.0, alpha=0.8, label=f"Random CTRL ({ctrl_rate:.1f}%)")
-    ax.axhline(25.0, color=C_SLATE, ls=":", lw=1.0, alpha=0.85, label="CRISPR-Cas base (25%)")
+    ax.axhline(ctrl_rate, color=C_INK, ls="--", lw=1.0, alpha=0.8, label=f"Random bg ({ctrl_rate:.1f}%)")
+    ax.axhline(25.0, color=C_SLATE, ls=":", lw=1.0, alpha=0.85, label="CRISPR-Cas (25%, 2/8)")
     ax.axhline(78.6, color=C_CTRL, ls=":", lw=1.0, alpha=0.65, label="Zorya base (79%)")
     ax.bar(x - w, tp, width=w, color=C_FOCAL, edgecolor=C_INK, lw=0.55, label="Domain + NYW (Triad+)")
     ax.bar(x, [0 if np.isnan(v) else v for v in tm], width=w, color=C_SEC, edgecolor=C_INK, lw=0.55, label="Domain, broken triad")
@@ -471,8 +468,8 @@ def make_fig3(d, de):
     ax.set_yticks(yr)
     ax.set_yticklabels([r[0] for r in plot_rows], fontsize=9.0)
     ax.set_xlabel("Odds ratio, Triad+ vs. Triad− (95% CI, log scale)", fontsize=10.0)
-    ax.set_title("Per-family Triad+ effect: every CI crosses 1.0", fontsize=10.3, fontweight="bold", pad=16)
-    ax.text(0.0, 1.01, "1.0 = no triad effect · 9 CMH specs (+2 vs. CTRL) in fig3s",
+    ax.set_title("Triad+ vs. Triad− odds ratios cross 1.0 in every family", fontsize=10.3, fontweight="bold", pad=16)
+    ax.text(0.0, 1.01, "OR = 1.0 means no triad effect · full CMH sensitivity in Fig. 3S",
             transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, color=C_SLATE, style="italic")
 
     # Panel c: Zorya / ZorC modular C-terminal cassette survey
@@ -482,21 +479,21 @@ def make_fig3(d, de):
     pgap = ls["RefSeq_PGAP_ZorC"]
     ds_rows = [
         ("RefSeq Type II ZorE\n(n=200; lacks ZorC)", [0.0, 0.0, 0.0, 0.0, 100.0]),
-        (f"RefSeq PGAP ZorC\n(n={pgap['n_full']}; {pgap['n_nr85']} nr85)", [
+        (f"RefSeq PGAP ZorC\n(n={pgap['n_full']}; {pgap['n_nr85']} at 85% ID)", [
             100.0 * pgap["counts"].get("Cterm_wHTH_Za_Triad+(NYW)", 0) / pgap["n_full"],
             100.0 * pgap["counts"].get("Cterm_wHTH_Za_Triad-(mutated)", 0) / pgap["n_full"],
             100.0 * pgap["counts"].get("Cterm_Ecoli_8R68_globular", 0) / pgap["n_full"],
             100.0 * pgap["counts"].get("Cterm_other_nonZa(>=40aa)", 0) / pgap["n_full"],
             100.0 * pgap["counts"].get("Core_only_no_Cterm(<40aa)", 0) / pgap["n_full"],
         ]),
-        ("RefSeq EH_Signature\n(n=559; 366 nr85)", [
+        ("RefSeq EH_Signature\n(n=559; 366 at 85% ID)", [
             100.0 * ls["RefSeq_EH_Signature"]["counts"].get("Cterm_wHTH_Za_Triad+(NYW)", 0) / ls["RefSeq_EH_Signature"]["n_full"],
             100.0 * ls["RefSeq_EH_Signature"]["counts"].get("Cterm_wHTH_Za_Triad-(mutated)", 0) / ls["RefSeq_EH_Signature"]["n_full"],
             100.0 * ls["RefSeq_EH_Signature"]["counts"].get("Cterm_Ecoli_8R68_globular", 0) / ls["RefSeq_EH_Signature"]["n_full"],
             100.0 * ls["RefSeq_EH_Signature"]["counts"].get("Cterm_other_nonZa(>=40aa)", 0) / ls["RefSeq_EH_Signature"]["n_full"],
             100.0 * ls["RefSeq_EH_Signature"]["counts"].get("Core_only_no_Cterm(<40aa)", 0) / ls["RefSeq_EH_Signature"]["n_full"],
         ]),
-        ("UniProtKB PF15611\n(n=525; 437 nr85)", [
+        ("UniProtKB PF15611\n(n=525; 437 at 85% ID)", [
             100.0 * ls["UniProtKB_PF15611"]["counts"].get("Cterm_wHTH_Za_Triad+(NYW)", 0) / ls["UniProtKB_PF15611"]["n_full"],
             100.0 * ls["UniProtKB_PF15611"]["counts"].get("Cterm_wHTH_Za_Triad-(mutated)", 0) / ls["UniProtKB_PF15611"]["n_full"],
             100.0 * ls["UniProtKB_PF15611"]["counts"].get("Cterm_Ecoli_8R68_globular", 0) / ls["UniProtKB_PF15611"]["n_full"],
@@ -537,10 +534,10 @@ def make_fig3(d, de):
         ("CapK Triad+ (n=26)", capk["Triad+"]["ext_def_island_pct"], f"15/26 ({capk['Triad+']['ext_def_island_pct']:.1f}%)", C_FOCAL),
         ("CapK broken triad (n=44)", capk["Triad-_mutated"]["ext_def_island_pct"], f"30/44 ({capk['Triad-_mutated']['ext_def_island_pct']:.1f}%)", C_SEC),
         ("CapK no Zα (n=43)", capk["Triad-_noZa"]["ext_def_island_pct"], f"25/43 ({capk['Triad-_noZa']['ext_def_island_pct']:.1f}%)", C_CTRL),
-        ("Small nuc P3 Triad+ (n=10)", 0.0, "0/10 (0/9 untrunc.)", C_FOCAL),
-        ("Small nuc P4 all (n=45)", 100.0 * 4 / 45, "4/45 (8.9%)", C_FOCAL_L),
-        ("Small nuc P4 ≥10 flanks (n=31)", 100.0 * 4 / 31, "4/31 (12.9%)", C_SEC_L),
-        ("Small nuc P3 hskp. ≤100 bp", 50.0, "5/10 (PDF, ProRS, LysR)", C_CTRL_L),
+        ("Small nuc, Pillar 3 (n=10)", 0.0, "0/10 (0/9 untrunc.)", C_FOCAL),
+        ("Small nuc, Pillar 4 all (n=45)", 100.0 * 4 / 45, "4/45 (8.9%)", C_FOCAL_L),
+        ("Small nuc, Pillar 4 ≥10 flanks", 100.0 * 4 / 31, "4/31 (12.9%)", C_SEC_L),
+        ("Small nuc, housekeeping ≤100 bp", 50.0, "5/10 (PDF, ProRS, LysR)", C_CTRL_L),
     ]
     yb = np.arange(len(bars))[::-1]
     ax.axvline(ctrl_rate, color=C_INK, ls="--", lw=0.9, alpha=0.65)
@@ -554,7 +551,7 @@ def make_fig3(d, de):
     ax.set_xlim(0, 108)
     ax.set_xlabel("Fraction of loci (%)", fontsize=10.0)
     ax.set_title("CapK & Bacillota small-nuclease defense rates", fontsize=10.3, fontweight="bold", pad=16)
-    ax.text(0.0, 1.01, "Dashed line = random CTRL (15.5%) · P4 re-scored w/ P3 rules",
+    ax.text(0.0, 1.01, "Dashed line = random bg (15.5%) · Pillar 4 re-scored w/ Pillar 3 rules",
             transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, color=C_SLATE, style="italic")
 
     fig.subplots_adjust(bottom=0.14)
@@ -569,10 +566,10 @@ def make_fig3s(d):
     enr = d["enrichment_analyses"]
     prim = enr["primary_defense_pm10_orfs_excl_self"]
     rows = [
-        ("Triad+ vs. random CTRL (15.5%)", prim["Triad_pos_vs_CTRL_fisher"]["odds_ratio_raw"],
+        ("Triad+ vs. random background (15.5%)", prim["Triad_pos_vs_CTRL_fisher"]["odds_ratio_raw"],
          prim["Triad_pos_vs_CTRL_fisher"]["ci95_low"], prim["Triad_pos_vs_CTRL_fisher"]["ci95_high"],
          prim["Triad_pos_vs_CTRL_fisher"]["fisher_p"], C_CTRL),
-        ("Triad− vs. random CTRL (15.5%)", prim["all_Triad_neg_vs_CTRL_fisher"]["odds_ratio_raw"],
+        ("Triad− vs. random background (15.5%)", prim["all_Triad_neg_vs_CTRL_fisher"]["odds_ratio_raw"],
          prim["all_Triad_neg_vs_CTRL_fisher"]["ci95_low"], prim["all_Triad_neg_vs_CTRL_fisher"]["ci95_high"],
          prim["all_Triad_neg_vs_CTRL_fisher"]["fisher_p"], C_CTRL_L),
         ("CMH: Primary (±10 ORFs)", prim["cmh_Triad_pos_vs_all_Triad_neg"]["cmh_or"],
@@ -622,9 +619,9 @@ def make_fig3s(d):
     ax.set_xticklabels(["0.5", "1.0", "2", "5", "10"], fontsize=9.0)
     ax.set_yticks(yr)
     ax.set_yticklabels([r[0] for r in rows], fontsize=9.0)
-    ax.set_xlabel("Odds ratio (95% CI, log scale; 498 loci + 84 CTRL)", fontsize=10.0)
+    ax.set_xlabel("Odds ratio (95% CI, log scale; 498 loci + 84 random controls)", fontsize=10.0)
     ax.set_title("Supplementary Figure 3S · Full CMH sensitivity sweep", fontsize=10.5, fontweight="bold", pad=10)
-    fig.subplots_adjust(left=0.33, right=0.96, top=0.90, bottom=0.13)
+    fig.subplots_adjust(left=0.35, right=0.96, top=0.90, bottom=0.13)
     return save_figure(fig, str(FIG / "fig3s_cmh_sensitivity"), dpi=300, min_pt=9.0)
 
 
@@ -668,11 +665,11 @@ def make_fig4(f, fg):
     ax.set_yticks(y)
     ax.set_yticklabels([lbl for _, lbl in order], fontsize=9.0)
     ax.set_xlim(0, 1.25)
-    ax.set_xlabel("Observed / expected z15 tracts (ΔG ≤ 15 kcal/mol)", fontsize=10.0)
+    ax.set_xlabel("Observed / expected Z-forming tracts (ΔG ≤ 15 kcal/mol)", fontsize=10.0)
     ax.set_title("Phage Z-DNA propensity (static sequence)", fontsize=10.3, fontweight="bold", pad=16)
     ax.text(0.0, 1.01, f"144 phages (9.39 Mb) · {z15m['n_depleted']}/144 depleted (P={z15m['wilcoxon_p']:.1e})",
             transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, color=C_SLATE, style="italic")
-    ax.legend(loc="lower right", fontsize=9.0, frameon=False)
+    ax.legend(loc="upper right", bbox_to_anchor=(0.79, 1.00), fontsize=9.0, frameon=False)
 
     # Panel b: Check F1 — Divergent (←|→) vs Tandem vs Convergent (→|←) intergenic O/E
     ax = fig.add_subplot(gs[0, 1])
@@ -687,23 +684,18 @@ def make_fig4(f, fg):
     pv_15 = [fp[k]["z15_pooled_OE"] for k, _ in orients]
     hv_15 = [fh[k]["z15_pooled_OE"] for k, _ in orients]
     ax.axhline(1.0, color=C_INK, ls="--", lw=0.9, alpha=0.75)
-    ax.bar(xo - 1.5 * wo, pv_18, width=wo, color=C_FOCAL, edgecolor=C_INK, lw=0.55, label="Phages (ΔG ≤ 18)")
-    ax.bar(xo - 0.5 * wo, hv_18, width=wo, color=C_CTRL, edgecolor=C_INK, lw=0.55, label="Hosts (ΔG ≤ 18)")
-    ax.bar(xo + 0.5 * wo, pv_15, width=wo, color=C_FOCAL_L, edgecolor=C_INK, lw=0.55, label="Phages (ΔG ≤ 15, low n)")
-    ax.bar(xo + 1.5 * wo, hv_15, width=wo, color=C_CTRL_L, edgecolor=C_INK, lw=0.55, label="Hosts (ΔG ≤ 15)")
-    for i in range(len(orients)):
-        ax.text(xo[i] - 1.5 * wo, pv_18[i] + 0.04, f"{pv_18[i]:.2f}", ha="center", va="bottom", fontsize=9.0, color=C_FOCAL)
-        ax.text(xo[i] - 0.5 * wo, hv_18[i] + 0.04, f"{hv_18[i]:.2f}", ha="center", va="bottom", fontsize=9.0, color=C_CTRL)
-        ax.text(xo[i] + 0.5 * wo, pv_15[i] + 0.04, f"{pv_15[i]:.2f}", ha="center", va="bottom", fontsize=9.0, color=C_FOCAL)
-        ax.text(xo[i] + 1.5 * wo, hv_15[i] + 0.04, f"{hv_15[i]:.2f}", ha="center", va="bottom", fontsize=9.0, color=C_CTRL)
+    ax.bar(xo - 1.5 * wo, pv_18, width=wo, color=C_FOCAL, edgecolor=C_INK, lw=0.55, label="Phages (ΔG ≤ 18 kcal/mol)")
+    ax.bar(xo - 0.5 * wo, hv_18, width=wo, color=C_CTRL, edgecolor=C_INK, lw=0.55, label="Hosts (ΔG ≤ 18 kcal/mol)")
+    ax.bar(xo + 0.5 * wo, pv_15, width=wo, color=C_FOCAL_L, edgecolor=C_INK, lw=0.55, label="Phages (ΔG ≤ 15 kcal/mol, low n)")
+    ax.bar(xo + 1.5 * wo, hv_15, width=wo, color=C_CTRL_L, edgecolor=C_INK, lw=0.55, label="Hosts (ΔG ≤ 15 kcal/mol)")
     ax.set_xticks(xo)
     ax.set_xticklabels([lbl for _, lbl in orients], fontsize=9.0)
-    ax.set_ylim(0, 2.48)
+    ax.set_ylim(0, 2.35)
     ax.set_ylabel("Per-interval dinuc-normalized O/E", fontsize=10.0)
     ax.set_title("No Z-tract depletion at divergent promoters", fontsize=10.3, fontweight="bold", pad=16)
-    ax.text(0.0, 1.01, "Triad+ vs − host div. O/E: P=0.28 (z15), P=0.54 (z18); 0 phage NYW",
+    ax.text(0.0, 1.01, "Triad+ vs. Triad− host divergent O/E: P=0.28 (≤15), P=0.54 (≤18 kcal/mol)",
             transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, color=C_SLATE, style="italic")
-    ax.legend(loc="upper right", ncol=2, fontsize=9.0, frameon=False)
+    ax.legend(loc="upper right", ncol=1, fontsize=9.0, frameon=False)
 
     # Panel c (REDESIGNED): 4 clean real-unit mini-panels — ZERO rescaling, ZERO boxes!
     gs_c = GridSpecFromSubplotSpec(2, 2, subplot_spec=gs[1, 0], hspace=0.60, wspace=0.72)
@@ -750,11 +742,11 @@ def make_fig4(f, fg):
     # c4: n=45 operon neighbors (counts, clean horizontal bars)
     ax4 = fig.add_subplot(gs_c[1, 1])
     nb_rows = [
-        ("Prophage", 0, C_SLATE),
+        ("Prophage/holin", 0, C_SLATE),
         ("Biofilm DNase", 0, C_SLATE),
-        ("BER operon", 2, C_SEC),
-        ("Defense (P3)", 4, C_FOCAL),
-        ("BER (±10)", 13, C_CTRL_L),
+        ("Repair operon", 2, C_SEC),
+        ("Defense (Pillar 3)", 4, C_FOCAL),
+        ("DNA repair (±10)", 13, C_CTRL_L),
     ]
     yn = np.arange(len(nb_rows))
     ax4.barh(yn, [r[1] for r in nb_rows], height=0.60, color=[r[2] for r in nb_rows], edgecolor=C_INK, lw=0.5)

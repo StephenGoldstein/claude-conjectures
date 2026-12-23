@@ -165,7 +165,7 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
       <div class="tab-strip" id="tabStrip">
         <button class="tab-btn active" data-tab="tab-overview">1. Debrief &amp; Scorecard</button>
         <button class="tab-btn" data-tab="tab-struct">2. 3D Structure &amp; Ladder</button>
-        <button class="tab-btn" data-tab="tab-hmm">3. Blindfold Test &amp; Tree</button>
+        <button class="tab-btn" data-tab="tab-hmm">3. Masked Pfam &amp; Tree</button>
         <button class="tab-btn" data-tab="tab-defense">4. Defense Islands &amp; ZorC</button>
         <button class="tab-btn" data-tab="tab-followups">5. Follow-ups &amp; Phage Zα</button>
         <button class="tab-btn" data-tab="tab-figures">6. Figures (0&ndash;4, 3S)</button>
@@ -185,7 +185,7 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
   <section class="tab-panel active" id="tab-overview">
     <div class="metrics-strip">
       <div><div class="metric-val">85.7% vs 0%</div><div class="metric-lbl">Ladder ≥ +2 Split</div><div class="metric-sub">Small nuc vs. ZorC (n=165)</div></div>
-      <div><div class="metric-val">0 / 165</div><div class="metric-lbl">PF02295 Blindfold</div><div class="metric-sub">1/165 w/ --max (rank #34)</div></div>
+      <div><div class="metric-val">0 / 165</div><div class="metric-lbl">PF02295 Triad-Masked</div><div class="metric-sub">1/165 w/ --max (rank #34)</div></div>
       <div><div class="metric-val">p-AU 0.38</div><div class="metric-lbl">Deep Origin</div><div class="metric-sub">unresolved; TM tree mixed</div></div>
       <div><div class="metric-val">OR = 0.88</div><div class="metric-lbl">Triad Defense Effect</div><div class="metric-sub">every family CI crosses 1.0</div></div>
       <div><div class="metric-val">0 / 575,513</div><div class="metric-lbl">RefSeq Phage NYW</div><div class="metric-sub">vs. 104/104 pox/herpes</div></div>
@@ -193,7 +193,7 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
     </div>
 
     <div class="ed-note ed-note-indigo" style="margin-top:0;">
-      <strong>TL;DR:</strong> Bacterial winged-helix domains carrying ADAR1's central Asn&ndash;Tyr&ndash;Trp <strong>binding</strong> triad (<code>N173/Y177/W195</code>) are real, conserved modules &mdash; and our structural check resolves the mystery 250-aa Bacillota carrier as a <strong>PD-(D/E)XK nuclease domain</strong> (no <code>CARF</code>/CRISPR context) where <strong>85.7%</strong> keep a ≥ +2 phosphate ladder (vs. <strong>0/28</strong> in <code>ZorC</code>). Yet <strong>defense-island proximity tracks the carrier protein family, not the triad</strong> (every family's CI crosses 1.0), <strong>zero of 575,513 RefSeq phage proteins</strong> encode an intact <code>N&ndash;Y&ndash;W</code> domain, and both follow-ups lack positive support. Meanwhile, <strong>whether these bacterial domains bind Z-DNA at all — and whether they share deep common origin with animal Zα — remains genuinely open</strong> until someone tests them at the bench.
+      <strong>TL;DR:</strong> Bacterial winged-helix domains carrying ADAR1's central Asn-Tyr-Trp <strong>binding</strong> triad (<code>N173/Y177/W195</code>) are real, conserved modules. Our structural check resolves the dominant 250-aa Bacillota carrier as a <strong>PD-(D/E)XK nuclease domain</strong> (no <code>CARF</code>/CRISPR context), where <strong>85.7%</strong> keep a &ge; +2 phosphate ladder (vs. <strong>0/28</strong> in <code>ZorC</code>). Defense-island enrichment tracks carrier families rather than the triad (every family CI crosses 1.0), and <strong>0 of 575,513 RefSeq phage proteins</strong> encode an intact <code>N&ndash;Y&ndash;W</code> domain. Neither proposed follow-up has positive support yet. Z-DNA binding and deep evolutionary origin remain inconclusive until tested experimentally.
     </div>
 
     <div class="sec-header">
@@ -203,7 +203,7 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
 
     <div class="ctl-row" id="debriefBtns">
       <button class="ctl-btn active" data-db="p1">Pillar 1: 3D Structure &amp; Ladder</button>
-      <button class="ctl-btn" data-db="p2">Pillar 2: Blindfold Test &amp; Tree</button>
+      <button class="ctl-btn" data-db="p2">Pillar 2: Masked Pfam &amp; Tree</button>
       <button class="ctl-btn" data-db="p3">Pillar 3: Defense Islands &amp; ZorC</button>
       <button class="ctl-btn" data-db="p4">Pillar 4: Follow-ups &amp; Phage Zα</button>
     </div>
@@ -221,11 +221,11 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
             <tr>
               <td><strong>1. 3D interface, ladder &amp; mystery nuclease</strong></td>
               <td>Five models match seal ZBP1 &amp; ADAR1 <code>1QBJ</code> with <code>N&ndash;Y&ndash;W</code>; noted B-DNA remains untested.</td>
-              <td>Dropping <code>1QBJ</code> self-hit flips all-DNA 6 &Aring; charge NS (<em>P</em> = 0.069); TM-score (0.733 vs. 0.711 B-DNA wHTHs) &amp; Foldseek #1 (<code>LactoNEG</code> hits <code>3F21</code>) cannot identify Z-DNA binders; ZBP1 lacks <code>Pro-Pro</code>. Across all 165 sequences, ladder &ge; +2 splits sharply (<strong>85.7% small nuc vs. 0/28 <code>ZorC</code></strong>). <code>A0A3E5GQV8</code> = PD-(D/E)XK nuclease (no CARF/CRISPR).</td>
+              <td>Dropping <code>1QBJ</code> self-hit flips all-DNA 6 &Aring; charge NS (<em>P</em> = 0.069); TM-score (0.733 vs. 0.711 B-DNA wHTHs) &amp; Foldseek #1 (<code>A0A0R2BT23</code> hits <code>3F21</code>) cannot identify Z-DNA binders; ZBP1 lacks Pro-Pro. Across all 165 sequences, ladder &ge; +2 splits sharply (<strong>85.7% small nuc vs. 0/28 <code>ZorC</code></strong>). <code>A0A3E5GQV8</code> = PD-(D/E)XK nuclease (no <code>CARF</code>/CRISPR).</td>
               <td><span class="rating rating-mod">Unproven</span><span class="rating-sub">Ladder family-split</span></td>
             </tr>
             <tr class="row-tint">
-              <td><strong>2. Sequence blindfold test &amp; deep origin</strong></td>
+              <td><strong>2. Triad-masked Pfam search and phylogeny</strong></td>
               <td>Bacterial profile matches <code>PF02295</code> and recovers triad in 24/34 masked; admitted <code>PF02295</code> #1 fell to 6/530 after masking.</td>
               <td>Hiding <code>N&ndash;Y&ndash;W</code> drops bacterial <code>PF02295</code> #1 from 42/165 to <strong>0/165</strong> (1/165 w/ <code>--max</code>, rank #34) vs. 87.2% animal/viral Zα. Triad itself is conserved (#6/4,960). All 9 assayed natural examples are Euk/Vir <code>PF02295</code> (0 bacterial). Tree &amp; 45&times;45 TM matrix leave deep origin unresolved (<em>p</em>-AU = 0.38).</td>
               <td><span class="rating rating-mod">Unresolved</span><span class="rating-sub">No signal outside triad</span></td>
@@ -233,7 +233,7 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
             <tr>
               <td><strong>3. Defense islands, base rates &amp; ZorC</strong></td>
               <td>18/42 loci near defense genes vs. 13.2 expected (<em>P</em> = 0.06); dominant Bacillota carrier has no known role.</td>
-              <td>Known-defense base rates: <code>Zorya</code> 79% in, <code>BREX</code> 65%, <code>Type I RM</code> 54%, <code>CRISPR-Cas</code> 25% vs. random 15.5%. Every family OR crosses 1.0 (pooled OR = 0.88, <em>P</em> = 0.68). Small nuc: 0/9 untruncated (P3), 4/31 = 12.9% untruncated (P4), 0 CARF/CRISPR. <code>ZorC</code> triad+ = 1.9% UniProt / 0/728 PGAP.</td>
+              <td>Known-defense base rates: Zorya 79% in, BREX 65%, Type I RM 54%, CRISPR-Cas 25% (2/8) vs. random 15.5%. Every family OR crosses 1.0 (pooled OR = 0.88, <em>P</em> = 0.68). Small nuc: 0/9 untruncated (Pillar 3), 4/31 = 12.9% untruncated (Pillar 4), 0 <code>CARF</code>/CRISPR. <code>ZorC</code> Triad+ = 1.9% UniProt / 0/728 PGAP.</td>
               <td><span class="rating rating-low">No triad effect</span><span class="rating-sub">Carrier-family driven</span></td>
             </tr>
             <tr class="row-tint">
@@ -250,53 +250,53 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
 
   <section class="tab-panel" id="tab-struct">
     <div class="sec-header">
-      <h2 class="sec-title">Pillar 1 &middot; 3D Interface, K/R Phosphate Patch, 165-Domain Ladder &amp; TM Tree</h2>
+      <h2 class="sec-title">Pillar 1. 3D interface, phosphate ladder, and structural distances</h2>
       <p class="sec-sub">Non-self positive controls (<code>1QBJ</code> self-hit dropped), cognate B-DNA winged helices, full 165-domain sequence ladder breakdown, and a 45&times;45 pairwise TM-score clustering check.</p>
     </div>
     <div class="fig-frame">
-      <img src="figures/fig0_3d_structures.png" alt="Figure 0 — PyMOL 3D panels" />
+      <img src="figures/fig0_3d_structures.png" alt="Figure 0: PyMOL 3D panels" />
       <div class="fig-cap"><strong>Figure 0.</strong> Ray-traced PyMOL 3.1 panels: (<strong>a</strong>) <em>M. fungiae</em> <code>ZorC</code> (<code>A0A0K6ILA5</code>, orange) vs. ADAR1 <code>1QBJ</code> (teal) on Z-DNA; (<strong>b</strong>) 250-aa Bacillota carrier (<code>A0A3E5GQV8</code>) fused to a PD-(D/E)XK nuclease domain matching Can2's effector core (<code>8Q41</code>, 1.01 &Aring; active site; no <code>CARF</code>/CRISPR context); (<strong>c</strong>) modular C-terminal Zα-like tails mapped onto <em>E. coli</em> <code>8R68</code> <code>ZorC</code> cryo-EM.</div>
     </div>
     <div class="fig-frame">
-      <img src="figures/fig1_structure_interface_audit.png" alt="Figure 1 — Interface, ladder, and TM tree" />
-      <div class="fig-cap"><strong>Figure 1.</strong> Non-self feature retention (n = 7 vs. 25) (<strong>a</strong>); canonical vs. shifted <code>K/R</code> within 6 &Aring; of DNA phosphates, including four B-DNA winged helices on their own B-DNA (<strong>b</strong>); exact <code>K169/K170/R174</code> ladder &ge; +2 across all 165 bacterial triad-bearing sequences vs. animal/viral Zα and Zβ (<strong>c</strong>); and mean pairwise TM-score distances to natural Zα across 45 domains (<strong>d</strong>).</div>
+      <img src="figures/fig1_structure_interface_audit.png" alt="Figure 1: Interface, ladder, and TM tree" />
+      <div class="fig-cap"><strong>Figure 1.</strong> Non-self feature retention (n = 7 vs. 25) (<strong>a</strong>); canonical vs. other nearby <code>K/R</code> within 6 &Aring; of DNA phosphates, including four B-DNA winged helices on their own B-DNA (<strong>b</strong>); exact <code>K169/K170/R174</code> ladder &ge; +2 across all 165 bacterial Triad+ sequences vs. animal/viral Zα and Zβ (<strong>c</strong>); and mean pairwise TM-score distances to natural Zα across 45 domains (<strong>d</strong>).</div>
     </div>
   </section>
 
   <section class="tab-panel" id="tab-hmm">
     <div class="sec-header">
-      <h2 class="sec-title">Pillar 2 &middot; The Sequence "Blindfold Test" &amp; Phylogeny</h2>
-      <p class="sec-sub">Outside the three letters <code>N</code>, <code>Y</code>, and <code>W</code>, do these bacterial domains actually look like animal Zα (<code>PF02295</code>) &mdash; or like generic bacterial winged helices?</p>
+      <h2 class="sec-title">Pillar 2. Triad-masked Pfam competition and phylogeny</h2>
+      <p class="sec-sub">Outside <code>N173</code>, <code>Y177</code>, and <code>W195</code>, do bacterial domains still match animal Zα (<code>PF02295</code>) or generic bacterial winged helices?</p>
     </div>
     <div class="ed-note ed-note-indigo">
-      <strong>What the blindfold test does &mdash; and doesn't &mdash; prove:</strong> Covering up just <code>N173/Y177/W195</code> collapses bacterial <code>PF02295</code> #1 wins from 42/165 to <strong>0/165</strong> (1/165 even with <code>--max</code>, median rank #34), while animal/viral Zα stays at 87.2%. That proves there is almost no sequence similarity to animal Zα left outside those three letters. It does <em>not</em> disprove an ancient common origin, and testing all 4,960 triples confirms bacteria genuinely conserve <code>N&ndash;Y&ndash;W</code> (#6/4,960) &mdash; likely for DNA binding.
+      <strong>Triad masking eliminates bacterial <code>PF02295</code> #1 matches.</strong> Masking <code>N173/Y177/W195</code> drops bacterial <code>PF02295</code> #1 wins from 42/165 to <strong>0/165</strong> (1/165 with <code>--max</code>, median rank #34), while animal and viral Zα stay at 87.2%. Little sequence similarity to animal Zα remains outside those three residues. This does not disprove ancient common origin, and testing all 4,960 triples confirms purifying selection on <code>N&ndash;Y&ndash;W</code> (#6/4,960).
     </div>
     <div class="fig-frame">
-      <img src="figures/fig2_hmm_and_phylogeny.png" alt="Figure 2 — Blindfold test and phylogeny" />
-      <div class="fig-cap"><strong>Figure 2.</strong> <code>PF02295</code> #1 win rate across masking conditions (<strong>a</strong>); top competing families once <code>N&ndash;Y&ndash;W</code> are hidden (<strong>b</strong>); extended motif retention by carrier family (<strong>c</strong>); and IQ-TREE 3 mean patristic distances with AU topology tests (<strong>d</strong>).</div>
+      <img src="figures/fig2_hmm_and_phylogeny.png" alt="Figure 2: Triad-masked Pfam competition and phylogeny" />
+      <div class="fig-cap"><strong>Figure 2.</strong> <code>PF02295</code> #1 win rate across masking conditions (<strong>a</strong>); top competing profiles with plain-language descriptions once <code>N&ndash;Y&ndash;W</code> are hidden (<strong>b</strong>); extended motif retention by carrier family pooling Triad+ and Triad&minus; curated domains (unlike Figure 1c, Triad+ only) (<strong>c</strong>); and IQ-TREE 3 mean patristic distances with AU topology tests (<strong>d</strong>).</div>
     </div>
   </section>
 
   <section class="tab-panel" id="tab-defense">
     <div class="sec-header">
-      <h2 class="sec-title">Pillar 3 &middot; Defense Islands, Known-Defense Base Rates, ZorC &amp; CapK</h2>
+      <h2 class="sec-title">Pillar 3. Defense-island enrichment and carrier families</h2>
       <p class="sec-sub">498 non-redundant loci + 84 random controls (582 windows), empirical base rates for known defense systems under our exact 50-Pfam pipeline, contig-truncation check for Pillar 4's small nuclease, and redesigned per-family odds ratios.</p>
     </div>
     <div class="fig-frame">
-      <img src="figures/fig3_defense_islands_and_operons.png" alt="Figure 3 — Defense islands and per-family ORs" />
-      <div class="fig-cap"><strong>Figure 3.</strong> Defense-island rates (&plusmn;10 ORFs, excluding self-operon) vs. random background (15.5%), <code>CRISPR-Cas</code> (25%), and <code>Zorya</code> (79%) (<strong>a</strong>); redesigned per-family <code>Triad+</code> vs. <code>Triad&minus;</code> odds ratios and pooled CMH summaries (<strong>b</strong>; 9-CMH-spec sensitivity plot [+2 vs. CTRL] in <a href="figures/fig3s_cmh_sensitivity.png">fig3s_cmh_sensitivity.png</a>); <code>ZorC</code> C-terminal domain architecture (<strong>c</strong>); and <code>CapK</code> plus Bacillota small-nuclease defense rates (<strong>d</strong>).</div>
+      <img src="figures/fig3_defense_islands_and_operons.png" alt="Figure 3: Defense islands and per-family ORs" />
+      <div class="fig-cap"><strong>Figure 3.</strong> Defense-island rates (&plusmn;10 ORFs, excluding self-operon) vs. random background (15.5%), CRISPR-Cas (25%, 2/8), and Zorya (79%) (<strong>a</strong>); per-family Triad+ vs. Triad&minus; odds ratios and pooled CMH summaries (<strong>b</strong>; full CMH sensitivity sweep in <a href="figures/fig3s_cmh_sensitivity.png">Supplementary Figure 3S</a>); <code>ZorC</code> C-terminal domain architecture (<strong>c</strong>); and <code>CapK</code> plus Bacillota small-nuclease defense and housekeeping-operon rates (<strong>d</strong>).</div>
     </div>
     <div class="tbl-scroll">
       <table class="booktabs">
         <thead><tr><th>Known Defense System (582 cached slices*)</th><th>Inside Island (&plusmn;10 ORFs)</th><th>Outside Island</th><th>% Inside</th></tr></thead>
         <tbody>
-          <tr><td><code>Zorya</code> (excl. self)</td><td>44 / 56</td><td>12 / 56</td><td>78.6%</td></tr>
-          <tr class="row-tint"><td><code>Wadjet</code></td><td>4 / 5</td><td>1 / 5</td><td>80.0%</td></tr>
-          <tr><td><code>BREX</code></td><td>13 / 20</td><td>7 / 20</td><td>65.0%</td></tr>
-          <tr class="row-tint"><td><code>CBASS</code></td><td>9 / 14</td><td>5 / 14</td><td>64.3%</td></tr>
-          <tr><td><code>Type I RM</code></td><td>55 / 102</td><td>47 / 102</td><td>53.9%</td></tr>
-          <tr class="row-tint"><td><code>TA</code> systems</td><td>55 / 122</td><td>67 / 122</td><td>45.1%</td></tr>
-          <tr><td><code>CRISPR-Cas</code></td><td>2 / 8</td><td>6 / 8</td><td>25.0%</td></tr>
+          <tr><td>Zorya (excl. self)</td><td>44 / 56</td><td>12 / 56</td><td>78.6%</td></tr>
+          <tr class="row-tint"><td>Wadjet</td><td>4 / 5</td><td>1 / 5</td><td>80.0%</td></tr>
+          <tr><td>BREX</td><td>13 / 20</td><td>7 / 20</td><td>65.0%</td></tr>
+          <tr class="row-tint"><td>CBASS</td><td>9 / 14</td><td>5 / 14</td><td>64.3%</td></tr>
+          <tr><td>Type I RM</td><td>55 / 102</td><td>47 / 102</td><td>53.9%</td></tr>
+          <tr class="row-tint"><td>TA systems</td><td>55 / 122</td><td>67 / 122</td><td>45.1%</td></tr>
+          <tr><td>CRISPR-Cas</td><td>2 / 8</td><td>6 / 8</td><td>25.0% (95% CI 7&ndash;59%)</td></tr>
           <tr class="row-tint"><td>Random shifted controls (unbiased)</td><td>13 / 84</td><td>71 / 84</td><td>15.5%</td></tr>
         </tbody>
       </table>
@@ -306,15 +306,15 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
 
   <section class="tab-panel" id="tab-followups">
     <div class="sec-header">
-      <h2 class="sec-title">Pillar 4 &middot; Follow-ups #1/#2, Promoter Orientation, Phage Zα &amp; MAG Quality</h2>
+      <h2 class="sec-title">Pillar 4. Follow-ups #1 and #2, phage Zα, and assembly quality</h2>
       <p class="sec-sub">Static sequence phage Z-DNA propensity (Ho et al. 1986), divergent vs. tandem vs. convergent promoter tests across 144 phages and 42 hosts, full RefSeq Viral screen for phage-encoded <code>N&ndash;Y&ndash;W</code> domains, native-unit Follow-up #2 metrics, and assembly quality.</p>
     </div>
     <div class="fig-frame">
-      <img src="figures/fig4_followups_and_taxonomy.png" alt="Figure 4 — Follow-ups, orientation, and MAGs" />
-      <div class="fig-cap"><strong>Figure 4.</strong> Static sequence phage Z-DNA propensity across 7 host groups (<strong>a</strong>); per-interval dinucleotide-normalized O/E across divergent, tandem, and convergent intergenic regions (<strong>b</strong>); Follow-up #2 metrics in native units (no rescaling hacks) (<strong>c</strong>); and phylum retention plus gut MAG assembly quality (<strong>d</strong>).</div>
+      <img src="figures/fig4_followups_and_taxonomy.png" alt="Figure 4: Follow-ups, orientation, and MAGs" />
+      <div class="fig-cap"><strong>Figure 4.</strong> Static sequence phage Z-DNA propensity (Z-forming tracts, &Delta;G &le; 15 kcal/mol) across 7 host groups (<strong>a</strong>); per-interval dinucleotide-normalized O/E across divergent, tandem, and convergent intergenic regions at &Delta;G &le; 18 and &Delta;G &le; 15 kcal/mol (<strong>b</strong>); Follow-up #2 metrics in native units: signal peptides, cysteine content, pH 5.5 net charge, and neighbor counts out of 45 (<strong>c</strong>); and phylum retention plus gut MAG assembly quality (<strong>d</strong>).</div>
     </div>
     <div class="ed-note ed-note-teal">
-      <strong>Do bacteriophages encode Zα-like domains?</strong> Eukaryotic viruses steal Zα often (all 104 UniProt <code>PF02295</code> viral entries are poxviruses or alloherpesviruses). Across the full <strong>NCBI RefSeq Viral release (722,823 proteins; 575,513 phage-named)</strong>, our 144 complete phages, and 7,040 UniProt <code>Caudoviricetes</code> proteins, <strong>0 phage proteins carry an intact <code>N&ndash;Y&ndash;W</code> triad</strong>. (Two metagenomic keyword hits are both provenance-caveated: <code>XOR28284.1</code> is plasmid <code>p3ABAYE</code>'s BREX-1 island, and <code>DAE18505.1</code> sits truncated at a 3&prime; contig edge.)
+      <strong>Do bacteriophages encode Zα-like domains?</strong> Eukaryotic viruses steal Zα often (all 104 UniProt <code>PF02295</code> viral entries are poxviruses or alloherpesviruses). Across the full <strong>NCBI RefSeq Viral release (722,823 proteins; 575,513 phage-named)</strong>, our 144 complete phages, and 7,040 UniProt <em>Caudoviricetes</em> proteins, <strong>0 phage proteins carry an intact <code>N&ndash;Y&ndash;W</code> triad</strong>. (Two metagenomic keyword hits are both provenance-caveated: <code>XOR28284.1</code> is plasmid <code>p3ABAYE</code>'s BREX-1 island, and <code>DAE18505.1</code> sits truncated at a 3&prime; contig edge.)
     </div>
     <div class="sub-block">
       <div class="sub-head"><h3 class="sub-title">Phage Z-DNA propensity (static sequence O/E at &Delta;G &le; 15 kcal/mol)</h3></div>
@@ -328,16 +328,16 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
       <p class="sec-sub">Click any figure to open high-resolution zoom. Pure white background, zero floating text boxes, editable SVGs and 300-DPI PNGs under <code>figures/</code>.</p>
     </div>
     <div class="fig-frame"><img src="figures/fig0_3d_structures.png" alt="Figure 0" /><div class="fig-cap"><strong>Figure 0.</strong> Ray-traced PyMOL 3D panels.</div></div>
-    <div class="fig-frame"><img src="figures/fig1_structure_interface_audit.png" alt="Figure 1" /><div class="fig-cap"><strong>Figure 1.</strong> Non-self contact retention, K/R patch vs. B-DNA wHTHs, 165-domain ladder split, and 45&times;45 TM-score distances.</div></div>
-    <div class="fig-frame"><img src="figures/fig2_hmm_and_phylogeny.png" alt="Figure 2" /><div class="fig-cap"><strong>Figure 2.</strong> Sequence blindfold test, competing winners, carrier conservation, and IQ-TREE 3 phylogeny.</div></div>
+    <div class="fig-frame"><img src="figures/fig1_structure_interface_audit.png" alt="Figure 1" /><div class="fig-cap"><strong>Figure 1.</strong> Non-self contact retention, K/R patch vs. B-DNA wHTHs, 165-domain Triad+ ladder split, and 45&times;45 TM-score distances.</div></div>
+    <div class="fig-frame"><img src="figures/fig2_hmm_and_phylogeny.png" alt="Figure 2" /><div class="fig-cap"><strong>Figure 2.</strong> Triad-masked Pfam competition, top competing profiles with descriptions, carrier motif retention (Triad+ and Triad&minus; pooled), and IQ-TREE 3 phylogeny.</div></div>
     <div class="fig-frame"><img src="figures/fig3_defense_islands_and_operons.png" alt="Figure 3" /><div class="fig-cap"><strong>Figure 3.</strong> Defense-island rates with known-defense base rates, per-family odds ratios, <code>ZorC</code> architecture, and <code>CapK</code>/small-nuclease rates.</div></div>
-    <div class="fig-frame"><img src="figures/fig3s_cmh_sensitivity.png" alt="Supplementary Figure 3S" /><div class="fig-cap"><strong>Supplementary Figure 3S.</strong> Full 9-CMH-spec (+2 vs. CTRL) sensitivity forest plot across windows, HMM-only, strict score, and database-stratified controls.</div></div>
+    <div class="fig-frame"><img src="figures/fig3s_cmh_sensitivity.png" alt="Supplementary Figure 3S" /><div class="fig-cap"><strong>Supplementary Figure 3S.</strong> Full 9-CMH-spec (+2 random-background) sensitivity forest plot across windows, HMM-only, strict score, and database-stratified controls.</div></div>
     <div class="fig-frame"><img src="figures/fig4_followups_and_taxonomy.png" alt="Figure 4" /><div class="fig-cap"><strong>Figure 4.</strong> Phage Z-DNA propensity, divergent-promoter test, native-unit Follow-up #2 metrics, and MAG assembly quality.</div></div>
   </section>
 
   <section class="tab-panel" id="tab-caveats">
     <div class="sec-header">
-      <h2 class="sec-title">Decisive Bench Tests &amp; Remaining Open Questions</h2>
+      <h2 class="sec-title">Open caveats and bench tests</h2>
       <p class="sec-sub">Practical experiments to settle whether these bacterial domains actually sense Z-DNA in vitro or during phage infection.</p>
     </div>
     <details class="ed-qa" open>
@@ -354,7 +354,7 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
     </details>
     <details class="ed-qa">
       <summary>4. Does phage infection even generate Z-DNA?</summary>
-      <div class="qa-body">No study has yet observed Z-DNA forming inside a phage-infected bacterium (and no public <code>Z22</code>/<code>KMnO4</code>/<code>Psora-seq</code> phage-infection dataset exists). A <code>Z22</code> antibody dot-blot/ChIP or tagged ADAR1 Z&alpha; probe during infection settles the premise directly.</div>
+      <div class="qa-body">No study has yet observed Z-DNA forming inside a phage-infected bacterium (and no public Z22, KMnO4, or Psora-seq phage-infection dataset exists). A Z22 antibody dot-blot/ChIP or tagged ADAR1 Z&alpha; probe during infection settles the premise directly.</div>
     </details>
   </section>
 
@@ -375,21 +375,21 @@ const DEBRIEF = {
       "<em>Caveat noted:</em> Predicted structures cannot prove Z-DNA binding, and these domains could instead bind ordinary B-DNA."
     ],
     audit: [
-      "<strong>Fold &amp; wing are not diagnostic:</strong> Dropping the <code>1QBJ</code> self-hit (n = 7), TM-score 0.733 still reflects the same generic winged-helix fold as B-DNA wHTHs (0.711) and binding-negative <code>A0A0R2BT23</code> (0.829, hits <code>3F21</code> #1). Human, mouse, and seal ZBP1 all lack the <code>Pro-Pro</code> wing.",
-      "<strong>Phosphate ladder splits sharply by family:</strong> All-DNA 6 &Aring; net charge turns NS without <code>1QBJ</code> (<em>P</em> = 0.069), and B-DNA wHTHs pack <em>more</em> total K/R on their own DNA (4 vs. 3). Across all 165 bacterial triad+ sequences, ladder &ge; +2 hits <strong>85.7%</strong> in Bacillota small nucleases and <strong>84.2%</strong> in Hel–nuc, vs. <strong>0/28 in <code>ZorC</code></strong> (94.9% in Euk/Vir Z&alpha;).",
-      "<strong>Structural tree &amp; nuclease resolution:</strong> In a 45&times;45 TM-score tree, 24/25 bacterial triad+ fall outside the natural Z&alpha; clade (which interleaves <code>LactoNEG</code> and triad&minus; <code>IclR</code>). <code>A0A3E5GQV8</code> resolves as a 65-aa Z&alpha;-like domain fused to a 185-aa PD-(D/E)XK nuclease (Can2/<code>DUF2075</code> clade; no <code>CARF</code>/CRISPR)."
+      "<strong>Fold &amp; wing are not diagnostic:</strong> Dropping the <code>1QBJ</code> self-hit (n = 7), TM-score 0.733 still reflects the same generic winged-helix fold as B-DNA wHTHs (0.711) and binding-negative <code>A0A0R2BT23</code> (0.829, hits <code>3F21</code> #1). Human, mouse, and seal ZBP1 all lack the Pro-Pro wing.",
+      "<strong>Phosphate ladder splits sharply by family:</strong> All-DNA 6 &Aring; net charge turns NS without <code>1QBJ</code> (<em>P</em> = 0.069), and B-DNA wHTHs pack <em>more</em> total K/R on their own DNA (4 vs. 3). Across all 165 bacterial Triad+ sequences, ladder &ge; +2 hits <strong>85.7%</strong> in Bacillota small nucleases and <strong>84.2%</strong> in Hel&ndash;nuc, vs. <strong>0/28 in <code>ZorC</code></strong> (94.9% in Euk/Vir Z&alpha;).",
+      "<strong>Structural tree &amp; nuclease resolution:</strong> In a 45&times;45 TM-score tree, 24/25 bacterial Triad+ fall outside the natural Z&alpha; clade (which interleaves binding-negative <code>A0A0R2BT23</code> and triad&minus; <code>IclR</code>). <code>A0A3E5GQV8</code> resolves as a 65-aa Z&alpha;-like domain fused to a 185-aa PD-(D/E)XK nuclease (Can2/<code>DUF2075</code> clade; no <code>CARF</code>/CRISPR)."
     ],
     verdict: "Z-DNA binding remains unproven; fold/wing cannot identify binders, while the 165-domain ladder highlights PD-(D/E)XK nucleases over ZorC."
   },
   p2: {
     claim: [
       "A bacterial Z&alpha;-like sequence profile matched animal Z&alpha; (<code>PF02295</code>, <em>E</em> = 4&times;10<sup>&minus;11</sup>) and recovered the triad in 24/34 domains even when those three columns were hidden (vs. 0/1,498 weak controls).",
-      "<em>Caveat noted:</em> Similarity could be convergent — once the triad was hidden, <code>PF02295</code> stayed #1 for only 6 of 530 domains (down from 211/669 unmasked)."
+      "<em>Caveat noted:</em> Similarity could be convergent. Once the triad was hidden, <code>PF02295</code> stayed #1 for only 6 of 530 domains (down from 211/669 unmasked)."
     ],
     audit: [
-      "<strong>Blindfold test:</strong> Hiding just <code>N&ndash;Y&ndash;W</code> drops bacterial <code>PF02295</code> #1 wins from 42/165 (25.5%) to <strong>0/165</strong> across 832 <code>CL0123</code> profiles (1/165 with <code>--max</code>, rank #34), while animal/viral Z&alpha; stays at 87.2%.",
-      "<strong>Triad conserved, 9/9 bias noted:</strong> <code>N&ndash;Y&ndash;W</code> ranks #6/4,960 triples (genuinely conserved, likely for DNA binding). Anthropic's 9/9 assayed natural examples are all Euk/Vir <code>PF02295</code> homologs — <strong>0</strong> bacterial triad-bearing domains have been tested.",
-      "<strong>Phylogeny:</strong> Rejects a recent triad-only jump (<em>p</em>-AU = 1.4&times;10<sup>&minus;7</sup>); ancient common origin stays unresolved (<em>p</em>-AU = 0.38)."
+      "<strong>Triad-masked Pfam competition:</strong> Masking <code>N&ndash;Y&ndash;W</code> drops bacterial <code>PF02295</code> #1 wins from 42/165 (25.5%) to <strong>0/165</strong> across 832 <code>CL0123</code> profiles (1/165 with <code>--max</code>, rank #34), while animal and viral Z&alpha; stay at 87.2%.",
+      "<strong>Triad conserved, 9/9 bias noted:</strong> <code>N&ndash;Y&ndash;W</code> ranks #6/4,960 triples (likely for DNA binding). Anthropic's 9/9 assayed natural examples are all eukaryotic or viral <code>PF02295</code> homologs; zero bacterial triad-bearing domains have been tested.",
+      "<strong>Phylogeny:</strong> Rejects a recent triad-only transfer (<em>p</em>-AU = 1.4&times;10<sup>&minus;7</sup>); ancient common origin stays unresolved (<em>p</em>-AU = 0.38)."
     ],
     verdict: "Little similarity to animal Zα remains outside N–Y–W, though deep common origin is plausible and unresolved."
   },
@@ -399,9 +399,9 @@ const DEBRIEF = {
       "<em>Caveat noted:</em> Most carriers (including the dominant Bacillota protein) lack a known defense role, and deleting <code>CapK</code>'s winged helix left its kinase signaling intact."
     ],
     audit: [
-      "<strong>Every family CI crosses 1.0:</strong> Across 498 non-redundant loci + 84 random controls (15.5% inside), both <code>Triad+</code> (51.3%) and <code>Triad&minus;</code> (58.6%) sit near defense genes, yet within every family <code>Triad+</code> vs. <code>Triad&minus;</code> is null (pooled CMH OR = 0.88, <em>P</em> = 0.68; length-matched 1.17; fam &times; DB 1.32).",
-      "<strong>Known-defense base rates (50-Pfam):</strong> <code>Zorya</code> 79% in, <code>BREX</code> 65%, <code>CBASS</code> 64%, <code>Type I RM</code> 54%, <code>TA</code> 45%, <code>CRISPR-Cas</code> 25% in / 75% out (anchor-contig upper bounds).",
-      "<strong>Truncation &amp; solo context:</strong> <code>ZorC</code> triad+ is a rare swap (1.9% UniProt, 0/728 PGAP; ceiling effect noted). Small nuc: 0/9 untruncated (P3), 14/45 truncated in P4 → <strong>4/45 (8.9%)</strong> all, <strong>4/31 (12.9%)</strong> untruncated; 0 CARF/CRISPR, 1/45 paired Type II RM MTase."
+      "<strong>Every family CI crosses 1.0:</strong> Across 498 non-redundant loci + 84 random controls (15.5% inside), both Triad+ (51.3%) and Triad&minus; (58.6%) sit near defense genes, yet within every family Triad+ vs. Triad&minus; is null (pooled CMH OR = 0.88, <em>P</em> = 0.68; length-matched 1.17; fam &times; DB 1.32).",
+      "<strong>Known-defense base rates (50-Pfam):</strong> Zorya 79% in, BREX 65%, CBASS 64%, Type I RM 54%, TA 45%, CRISPR-Cas 25% (2/8, CI 7&ndash;59%) vs. random 15.5% (anchor-contig upper bounds).",
+      "<strong>Truncation and solo context:</strong> <code>ZorC</code> Triad+ is a rare swap (1.9% UniProt, 0/728 PGAP; ceiling effect noted). Small nuc: 0/9 untruncated (Pillar 3), 14/45 truncated in Pillar 4 giving <strong>4/45 (8.9%)</strong> all and <strong>4/31 (12.9%)</strong> untruncated; 0 <code>CARF</code>/CRISPR, 1/45 paired Type II RM MTase."
     ],
     verdict: "Refutes triad-specific defense-island enrichment; defense proximity tracks the carrier protein families."
   },
@@ -411,8 +411,8 @@ const DEBRIEF = {
       "<strong>Follow-up #2:</strong> Lysis-released Bacillota nuclease degrades Z-DNA stabilizing bacterial biofilms. Census: 721 genomes across 32 phyla."
     ],
     audit: [
-      "<strong>Follow-up #1:</strong> Phages mirror hosts in static depletion (O/E 0.43 vs. 0.46), show <strong>no divergent-promoter depletion</strong> (<code>&larr; | &rarr;</code> O/E 1.15 vs. 0.65 convergent at &Delta;G &le; 18 kcal/mol, <em>P</em> = 0.011), and 21 host pairs show zero extra avoidance (<em>P</em> = 0.28–0.71). Dynamic infection-time supercoiling remains untested.",
-      "<strong>Phage-encoded Z&alpha;:</strong> <strong>0 / 575,513 RefSeq phage proteins</strong> carry intact <code>NYW</code> (vs. 104/104 UniProt <code>PF02295</code> viral = pox/alloherpes). No public phage-infection Z-DNA mapping dataset exists (<code>Psora-seq</code> = <code>PRJNA805241</code>).",
+      "<strong>Follow-up #1:</strong> Phages mirror hosts in static depletion (O/E 0.43 vs. 0.46), show <strong>no divergent-promoter depletion</strong> (&larr; | &rarr; O/E 1.15 vs. 0.65 convergent at &Delta;G &le; 18 kcal/mol, <em>P</em> = 0.011), and 21 host pairs show zero extra avoidance (<em>P</em> = 0.28–0.71). Dynamic infection-time supercoiling remains untested.",
+      "<strong>Phage-encoded Z&alpha;:</strong> <strong>0 / 575,513 RefSeq phage proteins</strong> carry intact <code>NYW</code> (vs. 104/104 UniProt <code>PF02295</code> viral = pox/alloherpes). No public phage-infection Z-DNA mapping dataset exists (Psora-seq = <code>PRJNA805241</code>).",
       "<strong>Follow-up #2 &amp; MAGs:</strong> 1.2% SPs rule out active secretion (not lysis); gut anaerobes <em>do</em> form biofilms (no negative claim); 0/45 prophage/holin/biofilm-DNase clues means no positive clue. 94.6% of small nuc hits are gut MAGs; 9/10 named NCBI phyla &ge;100 kb; lone archaeon &lt;10 kb."
     ],
     verdict: "Neither follow-up has positive support yet, though dynamic phage supercoiling and general lysis release remain untested."
