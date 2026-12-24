@@ -18546,7 +18546,7 @@
             "ctrl_cov10pct": "0/31 (0.0%)",
             "fisher_cov10pct_p": 1.0,
             "pooled_dna_rna_fold_depletion": null,
-            "mannwhitney_dna_per_kb_per_rna_p": NaN
+            "mannwhitney_dna_per_kb_per_rna_p": null
           },
           "CTRL_DINO_DINOSL_UNANN::GC>=57%": {
             "seg_hit31": "0/40 (0.0%)",
@@ -18558,7 +18558,7 @@
             "ctrl_cov10pct": "0/8 (0.0%)",
             "fisher_cov10pct_p": 1.0,
             "pooled_dna_rna_fold_depletion": null,
-            "mannwhitney_dna_per_kb_per_rna_p": NaN
+            "mannwhitney_dna_per_kb_per_rna_p": null
           },
           "SM_CTRL_ARCTIC": {
             "seg_hit31": "0/40 (0.0%)",

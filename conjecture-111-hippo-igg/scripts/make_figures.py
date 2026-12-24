@@ -18,6 +18,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
+import matplotlib.patheffects as pe
 from matplotlib.gridspec import GridSpec
 import numpy as np
 from PIL import Image
@@ -672,31 +673,31 @@ def make_fig3(vh, rep, s3d, anc):
     m44_pt = to_px7("Met44")
 
     s7 = s3d["7EO0_cattle_fab"]
-    pill = dict(boxstyle="round,pad=0.22", facecolor="#ffffff", alpha=0.88, edgecolor="none")
+    halo = [pe.withStroke(linewidth=3.0, foreground="#ffffff", alpha=0.92)]
 
     mid_ss = ((c47_pt[0] + c106_pt[0]) / 2, (c47_pt[1] + c106_pt[1]) / 2)
     ax_c.annotate(
         f"H:Cys47–H:Cys106\n({s7['cys47_cdr3_SG_SG_A']:.2f} Å Sγ–Sγ)",
-        xy=mid_ss, xytext=(cw * 0.62, ch * 0.12),
+        xy=mid_ss, xytext=(cw * 0.60, ch * 0.11),
         fontsize=9.2, fontweight="bold", color=P["vermilion_dark"],
-        ha="left", va="center", bbox=pill,
+        ha="left", va="center", path_effects=halo,
         arrowprops=dict(arrowstyle="-", color=P["vermilion"], lw=1.3, shrinkA=2, shrinkB=5),
     )
     ax_c.text(cw * 0.02, ch * 0.28, "VH FR2\nβ-strand", fontsize=9.2, fontweight="bold",
-              color=P["teal_dark"], ha="left", va="center", bbox=pill)
+              color=P["teal_dark"], ha="left", va="center", path_effects=halo)
 
     ax_c.annotate(
         f"H:Leu45 ↔ L:Phe102\n({s7['leu45_vs_vl']['to_L_Phe102_A']:.2f} Å)",
         xy=l45_pt, xytext=(cw * 0.02, ch * 0.63),
         fontsize=9.1, fontweight="bold", color=P["indigo_dark"],
-        ha="left", va="center", bbox=pill,
+        ha="left", va="center", path_effects=halo,
         arrowprops=dict(arrowstyle="-", color=P["indigo"], lw=1.2, shrinkA=2, shrinkB=5),
     )
     ax_c.annotate(
         f"H:Met44 ↔ L:Phe102\n({s7['met44_vs_vl']['to_L_Phe102_A']:.2f} Å)",
-        xy=m44_pt, xytext=(cw * 0.56, ch * 0.82),
+        xy=m44_pt, xytext=(cw * 0.59, ch * 0.83),
         fontsize=9.1, fontweight="bold", color=P["charcoal"],
-        ha="left", va="center", bbox=pill,
+        ha="left", va="center", path_effects=halo,
         arrowprops=dict(arrowstyle="-", color=P["charcoal"], lw=1.2, shrinkA=2, shrinkB=5),
     )
     # Clean explanatory caption directly below the 3D panel (zero overlap with protein!)

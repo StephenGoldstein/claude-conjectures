@@ -38,7 +38,7 @@ Primary sequences, GenBank feature tables, and SRA/ENA run metadata were retriev
 
 ---
 
-## Genomic locus, chimera breakpoint, and empty-site synteny analysis
+## Locus integrity and empty-site synteny
 
 To audit assembly integrity and flanking gene order in the GenBank metagenome-assembled genomes (MAGs) cited by the conjecture, `GCA_964879565.1` (`CBBGJA010000009.1`, 80,316 bp) and `GCA_964981545.1` (`CBBVLC010000032.1`) were aligned and compared against *P. hahnii* ZE-4 (`OZ248351.1`) and five published freshwater T4-like huge phages (`LR796341.1`, `LR797502.1`, `LR797099.1`, `LR796776.1`, `LR796758.1`) using `scripts/audit_16s.py` and `scripts/audit_its_and_virion_rbs.py`.
 
@@ -47,7 +47,7 @@ To audit assembly integrity and flanking gene order in the GenBank metagenome-as
 
 ---
 
-## Direct recovery of phage `bS21`, `h45`, and processing elements from Logan assemblies
+## Phage `bS21` and `h45` recovery from Logan assemblies
 
 Because the Lavaca River Texas Nanopore metagenomes (`PRJNA1126728`) have no GenBank assemblies and raw FASTQ files span `30.1–45.7 GB` per run, we bypassed congested server-side NCBI SRA BLAST queues by streaming pre-assembled Logan `k = 31` de Bruijn contigs (`https://logan-pub.s3.amazonaws.com/c/<ACC>/<ACC>.contigs.fa.zst`) for `SRR29492075` (`273.6 MB`), `SRR29492108` (`340.1 MB`), `SRR29492104` (`451.8 MB`), Elbe estuary `ERR14949450` (`362.7 MB`), and German pond DNA `SRR33770517` (`238.0 MB`).
 
@@ -86,7 +86,7 @@ Contigs spanning the 5′ start of 16S (`AGAGTTTGATCCTGGCTCAG` and variants with
 
 ---
 
-## Sequence alignment, functional-site audit, `h45` covariation, and RBS profiling
+## Alignment, `h45` covariation, and RBS profiling
 
 All full-length and partial (`8F–1492R`) 16S sequences (`CBBGJA`, *P. hahnii* ZE-4, six GenBank freshwater clones `JN656783.1`, `JN656790.1`, `AY947960.1`, `AY948046.1`, `EF520461.1`, `EF520477.1`, and the polished Raritan cellular operon consensus) were mapped into a common 1-based *E. coli* `rrsA` (`1,542 nt`) coordinate frame via a custom banded semi-global Needleman–Wunsch aligner (`scripts/align_clade.py`: `band = 90`, `match = +2`, `mismatch = -1`, internal `gap = -2`, zero-cost terminal gaps on query ends).
 
@@ -157,17 +157,17 @@ To test whether extant freshwater bacteria carry closely related 16S rRNA genes 
 
 ---
 
-## Metatranscriptomic `U1498`–`h45` allele-linkage tie-breaker (`PRJNA640812` and `SRR37483954`)
+## Metatranscriptomic `U1498`–`h45` linkage analysis (`PRJNA640812` and `SRR37483954`)
 
 To resolve whether the `U1498` RT-mismatch signal in German kettle-hole pond metatranscriptomes (`PRJNA640812`, `98` total RNA runs, `623.6 GB` raw FASTQ) originates from phage 16S (`h45` position 1509 `G`: `TAGGG...`) or from a co-occurring cellular bacterium (`h45` position 1509 `C`: `TAGCC...`), we performed a two-tier screen of Logan `c/` contigs and high-resolution Logan `u/` unitigs (uncompacted `k = 31` de Bruijn graph branches annotated with mean k-mer abundance `ka:f`, preserving alternative single-nucleotide RT-mismatch bubbles at `U1498` down to `ka:f ≈ 1.5`).
 
 ### 1. Tier 1: Pond-wide Logan `c/` contig screen
 
-All `94` available `PRJNA640812` runs in Logan `c/` (`SRR12063528`–`SRR12063625`, `1,006.6 MB`, `28,291,435` contigs, `148.4 s`; four runs — `SRR12063588`, `SRR12063611`, `SRR12063615`, `SRR12063618` — returned HTTP 404 in `c/` but were present in `u/`) were screened with `fscan_fa` (`min_hits = 8`, `min_loci = 2`), targeted `h45`/1450/phage-`DnaK` probes, and regex extraction spanning `AACAAGGTA…ATCACCTCCT`. Luxembourg stranded RNA (`SRR37483954`, `30.6 MB`) and Elbe estuary RNA (`ERR14949533`, `304.6 MB`) were screened identically.
+All `94` available `PRJNA640812` runs in Logan `c/` (`SRR12063528`–`SRR12063625`, `1,006.6 MB`, `28,291,435` contigs, `148.4 s`; four runs [`SRR12063588`, `SRR12063611`, `SRR12063615`, `SRR12063618`] returned HTTP 404 in `c/` but were present in `u/`) were screened with `fscan_fa` (`min_hits = 8`, `min_loci = 2`), targeted `h45`/1450/phage-`DnaK` probes, and regex extraction spanning `AACAAGGTA…ATCACCTCCT`. Luxembourg stranded RNA (`SRR37483954`, `30.6 MB`) and Elbe estuary RNA (`ERR14949533`, `304.6 MB`) were screened identically.
 
 ### 2. Tier 2: Unitig-level `U1498` × `h45` linkage audit (`scripts/u1498_scan.c`, `scripts/c611_census.c`, `scripts/run_u1498_more.py`)
 
-Twelve German pond runs — all four runs absent from `c/` (`SRR12063588`, `SRR12063611`, `SRR12063615`, `SRR12063618`) plus eight ponds carrying phage 16S or `DnaK` signals (`SRR12063583`, `SRR12063608`, `SRR12063542`, `SRR12063566`, `SRR12063567`, `SRR12063576`, `SRR12063599`, `SRR12063619`) — together with Luxembourg `SRR37483954` (`401.9 MB`) were streamed from Logan `u/` (`max_workers = 3` for remote batch streaming) through compiled C scanners restricting record lengths to `30 <= len <= 5000 bp` and checking both strands:
+Twelve German pond runs, comprising all four runs absent from `c/` (`SRR12063588`, `SRR12063611`, `SRR12063615`, `SRR12063618`) plus eight ponds carrying phage 16S or `DnaK` signals (`SRR12063583`, `SRR12063608`, `SRR12063542`, `SRR12063566`, `SRR12063567`, `SRR12063576`, `SRR12063599`, `SRR12063619`), together with Luxembourg `SRR37483954` (`401.9 MB`) were streamed from Logan `u/` (`max_workers = 3` for remote batch streaming) through compiled C scanners restricting record lengths to `30 <= len <= 5000 bp` and checking both strands:
 
 - **19-probe multi-pond unitig scanner (`scripts/u1498_scan.c`):** Checked exact forward and reverse-complement matches to all 5 `U1498` phage-linked alleles (`AAGTCG[T/A/C/G]AACAAGGTAGGG` plus 1-bp deletion `AAGTCGAACAAGGTAGGG`), immediate phage `h45` junctions (`AACAAGGTAGGGGTA`, `TAGGGGTACCGGAAG`, `GGAAGGTGCCCCTGG`, `GGAAGGTGTCCCTGG`), clade-specific `1400–1495` upstream signatures (`CCATGGAAGTTGTTA`, `CCATGGAAGTTGTCG`, `GGCGTTCACCACAGT`, `GAAGTTCACCACAGT`, `GCGCCGACCACAGTA`, `GGTGGCAGTGACTGGG`, `GTAGCGGCGACTGGGG`, `GTAGCGATGACTGGGG`), and Raritan cellular operon signatures (`TAGTGAGCGATGACTG`, and `AGCGGAAGCTGCGGCT` conditioned on `TGGGGTAAAG`). Chloroplast false positives carrying `TAGGGCTACT` were excluded during post-filtering.
 - **Exhaustive `SRR12063611` census (`scripts/c611_census.c`):** Performed three non-overlapping passes on every unitig (`30 <= len <= 5000`, both strands):
@@ -258,10 +258,10 @@ Following initial drafting of `METHODS.md` (Turns 1–20), two fresh-context adv
 
 | Component | Active span | Inference calls | Tool calls | Uncached input | Cache reads (hit %) | Output tokens |
 |---|---:|---:|---:|---:|---:|---:|
-| QC Subagent 1 — Scientific & code audit (`qc-agent-1`) | `16.5 min` | `36` | `59` | `320,827` | `6,485,882` (`95.29%`) | `101,518` |
-| QC Subagent 2 — Visual & editorial audit (`qc-agent-2`) | `6.8 min` | `17` | `47` | `185,142` | `1,986,597` (`91.47%`) | `45,679` |
-| Main session (all turns through QC & final push) | —* | `429` (+2 cp) | `691` | `3,325,250` | `106,380,056` (`96.97%`) | `743,710` |
-| **Combined end-to-end total (main + 2 QC agents)** | — | **`482`** | **`797`** | **`3,831,219`** | **`114,852,535` (`96.77%`)** | **`890,907`** |
+| QC Subagent 1: Scientific & code audit (`qc-agent-1`) | `16.5 min` | `36` | `59` | `320,827` | `6,485,882` (`95.29%`) | `101,518` |
+| QC Subagent 2: Visual & editorial audit (`qc-agent-2`) | `6.8 min` | `17` | `47` | `185,142` | `1,986,597` (`91.47%`) | `45,679` |
+| Main session (all turns through QC & final push) | n/a* | `429` (+2 cp) | `691` | `3,325,250` | `106,380,056` (`96.97%`) | `743,710` |
+| **Combined end-to-end total (main + 2 QC agents)** | n/a | **`482`** | **`797`** | **`3,831,219`** | **`114,852,535` (`96.77%`)** | **`890,907`** |
 
 *\*Main-session wall-clock spanned `12.9 h` (`09:44–22:37 PST`) including an `~8.4 h` daytime break between initial drafting and the evening QC/figure revision pass.*
 

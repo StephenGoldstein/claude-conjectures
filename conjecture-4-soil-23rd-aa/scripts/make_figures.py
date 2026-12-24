@@ -14,6 +14,7 @@ from collections import defaultdict
 from pathlib import Path
 
 import numpy as np
+import matplotlib.patheffects as pe
 import matplotlib.pyplot as plt
 from matplotlib.gridspec import GridSpec
 
@@ -232,12 +233,12 @@ def make_fig1(g):
 # FIGURE 2: Follow-up #1 — Acid-Proof Permanent Charge & 3D Surface Proof
 # =============================================================================
 def make_fig2(a, s, surf):
-    fig = plt.figure(figsize=(14.0, 9.0))
-    gs = GridSpec(2, 2, figure=fig, hspace=0.40, wspace=0.30)
+    fig = plt.figure(figsize=(14.0, 9.5))
+    gs = GridSpec(2, 2, figure=fig, hspace=0.52, wspace=0.30)
 
     # Panel a: Subcellular & topological GAA enrichment + 9 two-fold codon control (Targets vs Controls)
     ax = fig.add_subplot(gs[0, 0])
-    panel_label(ax, "a", x=-0.12, y=1.04)
+    panel_label(ax, "a", x=-0.12, y=1.08)
     t_sub = a["task1_subcellular_and_controls_76_panel"]["targets_core_26"]["subcategories"]
     c_sub = a["task1_subcellular_and_controls_76_panel"]["gc_matched_controls_23"]["subcategories"]
     t_sp = a["task1_subcellular_and_controls_76_panel"]["targets_core_26"]["mature_vs_signal_peptide"]["SP"]
@@ -269,12 +270,14 @@ def make_fig2(a, s, surf):
     ax.set_xticklabels([c[0] for c in cats], fontsize=9.0)
     ax.set_ylim(0, 74)
     ax.set_ylabel("GAA fraction of Glu codons (%)", fontsize=10.0)
-    ax.set_title("Subcellular & within-gene topological GAA polarity", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("Subcellular & within-gene topological GAA polarity", fontsize=10.5, fontweight="bold", pad=22)
+    ax.text(0.0, 1.01, "26 target vs 23 GC-matched control genomes; dual-TM OUT > IN (P = 1.5×10⁻¹⁷)",
+            transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, style="italic", color=C_SLATE)
     ax.legend(loc="upper right", fontsize=9.0)
 
     # Panel b: Cross-family site conservation (Z) & de novo non-Glu recruitment + local K vs R
     ax = fig.add_subplot(gs[0, 1])
-    panel_label(ax, "b", x=-0.12, y=1.04)
+    panel_label(ax, "b", x=-0.12, y=1.08)
     anc = a["task2_cross_family_conservation_and_ancestral_origin"]["exported_orthologs_conservation"]["ancestral_ctrl_largeN_50pct"]
     # Plot ancestral sister-control amino acid breakdown for conserved exported GAA vs conserved exported GAG
     anc_cats = [
@@ -292,19 +295,18 @@ def make_fig2(a, s, surf):
     for i, (v1, v2) in enumerate(zip(gaa_a, gag_a)):
         ax.text(i - w / 2 - 0.02, v1 + 1.0, f"{v1:.1f}%", ha="center", va="bottom", fontsize=9.0, color=C_TARGET, fontweight="bold")
         ax.text(i + w / 2 + 0.04, v2 + 1.0, f"{v2:.1f}%", ha="center", va="bottom", fontsize=9.0, color=C_CTRL)
-    ax.text(0.98, 0.77, "Cross-family GAA cons.\nZ = +9.59 (P = 4.4×10⁻²²)\n81.9% de novo non-Glu\n(OR = 5.40, P = 2.3×10⁻¹⁷²)",
-            transform=ax.transAxes, ha="right", va="top", fontsize=9.0,
-            bbox=dict(boxstyle="round,pad=0.35", facecolor=PALETTE["vermilion_wash"], edgecolor=C_TARGET, lw=0.8))
     ax.set_xticks(xb)
     ax.set_xticklabels([c[0] for c in anc_cats], fontsize=9.0)
-    ax.set_ylim(0, 66)
+    ax.set_ylim(0, 68)
     ax.set_ylabel("Sister-control residue at orthologous site (%)", fontsize=10.0)
-    ax.set_title("De novo recruitment of conserved exported GAA sites", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("De novo recruitment of conserved exported GAA sites", fontsize=10.5, fontweight="bold", pad=22)
+    ax.text(0.0, 1.01, "Cross-family Z = +9.59 (P = 4.4×10⁻²²); 81.9% de novo non-Glu (OR = 5.40, P = 2.3×10⁻¹⁷²)",
+            transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, style="italic", color=C_SLATE)
     ax.legend(loc="upper right", fontsize=9.0)
 
     # Panel c: Microflora Danica (PRJEB58634, n=1,141 MAGs) acidic biome enrichment
     ax = fig.add_subplot(gs[1, 0])
-    panel_label(ax, "c", x=-0.12, y=1.04)
+    panel_label(ax, "c", x=-0.12, y=1.08)
     mf = a["task4_biome_and_soil_acidity_2592_genomes"]["microflora_danica_PRJEB58634_single_study_1141"]["by_env_broad_scale"]
     biomes = [
         ("Temperate heath and scrub", "Temperate heath & scrub"),
@@ -331,14 +333,13 @@ def make_fig2(a, s, surf):
     ax.invert_yaxis()
     ax.set_xlim(0, 94)
     ax.set_xlabel("Share of Solirubrobacterales MAGs carrying target cassette (%)", fontsize=9.8)
-    ax.set_title("PRJEB58634 biome acidity (n=1,128 classified of 1,141)", fontsize=10.5, fontweight="bold", pad=8)
-    ax.text(0.98, 0.14, "Acidic biomes (orange)\nvs non-acidic:\nOR = 3.88\nP = 2.4×10⁻²⁰",
-            transform=ax.transAxes, ha="right", va="bottom", fontsize=9.0,
-            bbox=dict(boxstyle="round,pad=0.35", facecolor=PALETTE["vermilion_wash"], edgecolor=C_TARGET, lw=0.8))
+    ax.set_title("PRJEB58634 biome acidity (n=1,128 classified of 1,141)", fontsize=10.5, fontweight="bold", pad=22)
+    ax.text(0.0, 1.01, "Acidic biomes (vermilion) vs non-acidic: OR = 3.88 (P = 2.4×10⁻²⁰)",
+            transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, style="italic", color=C_SLATE)
 
     # Panel d: 3D structural proof across 65 exact 70-9 AFDB structures (rSASA + 6A electrostatic neighbors)
     ax = fig.add_subplot(gs[1, 1])
-    panel_label(ax, "d", x=-0.12, y=1.04)
+    panel_label(ax, "d", x=-0.12, y=1.08)
     exp_gaa_sasa = [float(r["rsasa"]) for r in surf if r["cat"] != "cytosolic" and r["codon"] == "GAA"]
     exp_gag_sasa = [float(r["rsasa"]) for r in surf if r["cat"] != "cytosolic" and r["codon"] == "GAG"]
     cyt_gaa_sasa = [float(r["rsasa"]) for r in surf if r["cat"] == "cytosolic" and r["codon"] == "GAA"]
@@ -377,7 +378,9 @@ def make_fig2(a, s, surf):
     ax.set_ylim(-0.02, 1.24)
     ax.set_xlim(-0.55, 3.9)
     ax.set_ylabel("Relative solvent accessibility (rSASA)", fontsize=10.0)
-    ax.set_title("3D outer-surface confinement (65 exact 70-9 AFDB)", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("3D outer-surface confinement (65 exact 70-9 AFDB)", fontsize=10.5, fontweight="bold", pad=22)
+    ax.text(0.0, 1.01, "Exp. median rSASA 0.448 vs 0.253 (2.9% vs 32.1% buried); cyt. NS",
+            transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, style="italic", color=C_SLATE)
 
     save_figure(fig, str(FIG_DIR / "fig2_acid_charge_and_3d_surface"))
 
@@ -386,12 +389,12 @@ def make_fig2(a, s, surf):
 # FIGURE 3: Raw PRIDE Mass-Spec Re-Search, GAA/GAG, Real MS1 34S & y1 Ion
 # =============================================================================
 def make_fig3(m, psms):
-    fig = plt.figure(figsize=(14.0, 9.0))
-    gs = GridSpec(2, 2, figure=fig, hspace=0.40, wspace=0.30)
+    fig = plt.figure(figsize=(14.0, 10.0))
+    gs = GridSpec(2, 2, figure=fig, hspace=0.56, wspace=0.30)
 
     # Panel a: Blind 29-channel mass-shift & isobar leaderboard (Palsa vs Fen/Bog controls)
     ax = fig.add_subplot(gs[0, 0])
-    panel_label(ax, "a", x=-0.12, y=1.04)
+    panel_label(ax, "a", x=-0.12, y=1.12)
     palsa = m["blind_29channel_searches"]["swedish_palsa_PXD009096_34frac_vs_ERZ28653421_cov15"]
     fen = m["blind_29channel_searches"]["swedish_fen_bog_controls_PXD009096_17frac_vs_ERZ28653421_cov15"]
     ch_p = palsa["channels_delta_ge_3"]
@@ -420,12 +423,14 @@ def make_fig3(m, psms):
     ax.invert_yaxis()
     ax.set_xlim(0, 7.8)
     ax.set_xlabel("Blind target PSMs (0 Palsa decoys on E→Hcy; 1 Fen decoy)", fontsize=9.5)
-    ax.set_title("Blind 29-channel search: PXD009096 vs ERZ28653421", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("Blind 29-channel search: PXD009096 vs ERZ28653421", fontsize=10.5, fontweight="bold", pad=32)
+    ax.text(0.0, 1.01, "193,995 Palsa & 189,912 Fen/Bog MS2 vs 14.96M T / 14.88M D peptides\nLabels = targets / decoys (1% unmod. FDR; Δ ≥ 3 vs unmod.)",
+            transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, style="italic", color=C_SLATE)
     ax.legend(loc="center right", bbox_to_anchor=(0.99, 0.44), fontsize=9.0)
 
     # Panel b: Calibrated precursor mass error (Hcy vs E+HCl) & blind GAA vs GAG codon occupancy
     ax = fig.add_subplot(gs[0, 1])
-    panel_label(ax, "b", x=-0.12, y=1.04)
+    panel_label(ax, "b", x=-0.12, y=1.12)
     hcy_ppm = [float(r["calibrated_ppm_err"]) for r in psms if float(r["hyperscore"]) >= 14 and float(r["delta_score_vs_unmod"]) >= 3 and r.get("calibrated_ppm_err", "") not in ("", "NA", "-")]
     hcl_ppm = [float(r["hcl_calibrated_ppm_err"]) for r in psms if float(r["hyperscore"]) >= 14 and float(r["delta_score_vs_unmod"]) >= 3 and r.get("hcl_calibrated_ppm_err", "") not in ("", "NA", "-")]
 
@@ -438,24 +443,24 @@ def make_fig3(m, psms):
     ax.scatter(np.zeros(len(hcy_ppm)) + rng.normal(0, 0.06, len(hcy_ppm)), hcy_ppm, s=26, color=C_TARGET, edgecolor="white", lw=0.4, zorder=4)
     ax.scatter(np.ones(len(hcl_ppm)) + rng.normal(0, 0.06, len(hcl_ppm)), hcl_ppm, s=26, color=C_SLATE, edgecolor="white", lw=0.4, zorder=4)
     ax.axhline(0, color=C_CTRL, ls="--", lw=1.0)
-    ax.text(0.5, 4.8, f"Paired Wilcoxon |err|\nP = 6.2×10⁻⁶ (n={len(hcy_ppm)})", ha="center", va="bottom", fontsize=9.2, fontweight="bold", color=C_INK)
+    ax.text(0.5, 6.2, f"Paired Wilcoxon |err|\nP = 6.2×10⁻⁶ (n={len(hcy_ppm)})", ha="center", va="bottom", fontsize=9.2, fontweight="bold", color=C_INK)
     ax.text(0, -27.2, "Med −0.37 ppm", ha="center", va="top", fontsize=9.0, fontweight="bold", color=C_TARGET)
     ax.text(1, -27.2, "Med −8.05 ppm", ha="center", va="top", fontsize=9.0, color=C_SLATE)
 
-    # Inset text box summarizing blind GAA vs GAG codon stratification (mod E that are GAA vs unmod same-protein E that are GAA)
-    ax.text(0.98, 0.97, "Blind GAA share (mod vs unmod E):\n• H≥17: 6/6 vs 0/5 (P = 2.2×10⁻³)\n• H≥16: 11/11 vs 0/8 (P = 1.3×10⁻⁵)\n• H≥14: 30/34 vs 0/10 (P = 4.0×10⁻⁷)\n  (6 unique dual-codon peptides)",
-            transform=ax.transAxes, ha="right", va="top", fontsize=9.0,
-            bbox=dict(boxstyle="round,pad=0.35", facecolor=PALETTE["teal_wash"], edgecolor=C_CTRL, lw=0.8))
     ax.set_xticks([0, 1])
     ax.set_xticklabels(["E→Homocysteate\n(+35.9670 Da)", "E + HCl adduct\n(+35.9767 Da)"], fontsize=9.5)
-    ax.set_xlim(-0.55, 2.35)
-    ax.set_ylim(-30.0, 9.5)
+    ax.set_xlim(-0.55, 1.55)
+    ax.set_ylim(-30.0, 11.4)
     ax.set_ylabel("Calibrated precursor mass error (ppm)", fontsize=10.0)
-    ax.set_title("HCl adduct refutation & blind GAA/GAG specificity", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("HCl adduct refutation & blind GAA/GAG specificity", fontsize=10.5, fontweight="bold", pad=32)
+    ax.text(0.0, 1.01,
+            "Blind GAA (mod vs unmod E): H≥17: 6/6 vs 0/5 (P = 2.2×10⁻³); H≥16: 11/11 vs 0/8 (P = 1.3×10⁻⁵)\n"
+            "H≥14: 30/34 vs 0/10 (P = 4.0×10⁻⁷; 6 unique dual-codon peptides)",
+            transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, style="italic", color=C_SLATE)
 
     # Panel c: Real Orbitrap MS1 34S isotope-envelope added sulfur — unified clean_M1_10pct_ge5scans filter!
     ax = fig.add_subplot(gs[1, 0])
-    panel_label(ax, "c", x=-0.12, y=1.04)
+    panel_label(ax, "c", x=-0.12, y=1.12)
     cln = m["ms1_34S_isotope_envelope_audit"]["filters"]["clean_M1_10pct_ge5scans"]
     dose_c = m["ms1_34S_isotope_envelope_audit"]["palsa744_dose_response_clean_M1_10pct_ge5scans"]
     ms1_groups = [
@@ -486,23 +491,25 @@ def make_fig3(m, psms):
     for i, mv in enumerate(meds):
         disp = 0.0 if abs(mv) < 0.005 else mv
         lbl = f"{disp:+.2f} S" if disp != 0.0 else "0.00 S"
+        halo = [pe.withStroke(linewidth=2.6, foreground="white")]
         if i == 2:
-            ax.text(i, mv - lo_err[i] - 0.14, lbl, ha="center", va="top", fontsize=9.0, color=C_INK)
+            ax.text(i, mv - lo_err[i] - 0.14, lbl, ha="center", va="top", fontsize=9.0, color=C_INK, path_effects=halo)
         else:
-            ax.text(i, mv + hi_err[i] + 0.10, lbl, ha="center", va="bottom", fontsize=9.0, fontweight="bold" if i >= 4 else "normal", color=C_INK)
+            ax.text(i, mv + hi_err[i] + 0.10, lbl, ha="center", va="bottom", fontsize=9.0, fontweight="bold" if i >= 4 else "normal", color=C_INK, path_effects=halo)
 
-    ax.text(0.02, 0.97, "Clean QC (|M+1|≤10%, ≥5 scans; n=14 vs 27):\n• P744 +0.75 S (P = 4.3×10⁻³); M+2 −3.4 mDa (P = 0.020)\nAnthropic filter (n=11 vs 25): +0.77 S (P = 4.3×10⁻⁴)",
-            transform=ax.transAxes, ha="left", va="top", fontsize=9.0,
-            bbox=dict(boxstyle="round,pad=0.32", facecolor=PALETTE["indigo_wash"], edgecolor=C_ANOM, lw=0.8))
     ax.set_xticks(xm)
     ax.set_xticklabels([g_[0] for g_ in ms1_groups], fontsize=9.0)
-    ax.set_ylim(-1.35, 2.75)
+    ax.set_ylim(-1.35, 2.40)
     ax.set_ylabel("Inferred added sulfur atoms (real MS1 M+2/M)", fontsize=9.8)
-    ax.set_title("Empirical Orbitrap MS1 ³⁴S dose–response (clean QC)", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("Empirical Orbitrap MS1 ³⁴S dose–response (clean QC)", fontsize=10.5, fontweight="bold", pad=32)
+    ax.text(0.0, 1.01,
+            "Clean QC (|M+1|≤10%, ≥5 scans; n=14 vs 27): P744 +0.75 S (P = 4.3×10⁻³), M+2 −3.4 mDa (P = 0.020)\n"
+            "Anthropic filter (≥25 scans, |M+1|≤7%; n=11 vs 25): P744 +0.77 S (P = 4.3×10⁻⁴)",
+            transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, style="italic", color=C_SLATE)
 
     # Panel d: Direct float64 MS2 y1 free-homocysteate & neutral-loss forensics (TTSAEAVIKSE)
     ax = fig.add_subplot(gs[1, 1])
-    panel_label(ax, "d", x=-0.12, y=1.04)
+    panel_label(ax, "d", x=-0.12, y=1.12)
     y1 = m["ms2_y1_and_neutral_loss_forensics"]["c_terminal_y1_free_homocysteate_case"]
     nl = m["ms2_y1_and_neutral_loss_forensics"]["sulfonate_neutral_losses_H14_d3"]
 
@@ -525,18 +532,14 @@ def make_fig3(m, psms):
             ax.text(val + 1.5, i, f"{val:.2f} ppm (ruled out)", va="center", ha="left", fontsize=9.2, fontweight="bold", color="white")
     ax.set_yticks(yd)
     ax.set_yticklabels(cats_d, fontsize=9.2)
-    ax.set_ylim(3.75, -0.55)
+    ax.set_ylim(2.65, -0.60)
     ax.set_xlim(-60, 22)
     ax.set_xlabel("MS2 fragment mass error (ppm)", fontsize=10.0)
-    ax.set_title("Float64 MS2 y1 ion (TTSAEAVIKSE) & neutral-loss test", fontsize=10.5, fontweight="bold", pad=8)
-
-    ax.text(0.03, 0.04,
-            f"TTSAEAVIKSE (Palsa-744 Tat C-term, 2× GAA, +1.93 S):\n"
-            f"• Obs y1 = {y1['raw_float64_y1_obs_mz']:.6f} Da ({y1['y1_rel_intensity_pct_bp']:.1f}% BP); y1(Glu) absent\n"
-            f"• Obs y2 = {y1['y2_SE_Hcy_obs_mz']:.6f} Da ({y1['y2_rel_intensity_pct_bp']:.1f}% BP)\n"
-            f"• Neutral loss (94 ions): −H₂SO₃ = {nl['H2SO3_loss_count']}/94 (0%), −SO₃ = {nl['SO3_loss_count']}/94 (1.1%)",
-            transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0,
-            bbox=dict(boxstyle="round,pad=0.35", facecolor=PALETTE["gray_wash"], edgecolor=C_INK, lw=0.7))
+    ax.set_title("Float64 MS2 y1 ion (TTSAEAVIKSE) & neutral-loss test", fontsize=10.5, fontweight="bold", pad=32)
+    ax.text(0.0, 1.01,
+            f"Palsa-744 Tat C-term (2× GAA, +1.93 S): y1 = {y1['raw_float64_y1_obs_mz']:.6f} Da ({y1['y1_rel_intensity_pct_bp']:.1f}% BP; Glu y1 absent)\n"
+            f"y2 = {y1['y2_SE_Hcy_obs_mz']:.6f} Da ({y1['y2_rel_intensity_pct_bp']:.1f}% BP); NL: −H₂SO₃ {nl['H2SO3_loss_count']}/94 (0%), −SO₃ {nl['SO3_loss_count']}/94 (1.1%)",
+            transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, style="italic", color=C_SLATE)
     ax.legend(loc="upper left", fontsize=9.0)
 
     save_figure(fig, str(FIG_DIR / "fig3_raw_ms_isotopes_and_y1"))
@@ -546,8 +549,8 @@ def make_fig3(m, psms):
 # FIGURE 4: 3D Structural & Catalytic Geometry of LeuRS2 and MetM2
 # =============================================================================
 def make_fig4(s):
-    fig = plt.figure(figsize=(14.0, 8.6))
-    gs = GridSpec(2, 2, figure=fig, hspace=0.42, wspace=0.30)
+    fig = plt.figure(figsize=(14.0, 9.4))
+    gs = GridSpec(2, 2, figure=fig, hspace=0.52, wspace=0.30)
 
     # Panel a: LeuRS2 amino-acid pocket volume expansion & hydrophobicity drop across 5 structures
     ax = fig.add_subplot(gs[0, 0])
@@ -606,7 +609,7 @@ def make_fig4(s):
 
     # Panel c: CP1 editing collapse & tRNA contact surface rewiring (4AQ7 vs canLeuRS vs LeuRS2)
     ax = fig.add_subplot(gs[1, 0])
-    panel_label(ax, "c", x=-0.12, y=1.04)
+    panel_label(ax, "c", x=-0.12, y=1.12)
     tc = s["leurs2_audit"]["trna_contact_surface_audit"]
     cp1 = s["leurs2_audit"]["cp1_editing_domain_audit"]
     metrics = [
@@ -630,12 +633,14 @@ def make_fig4(s):
     ax.set_xticklabels([m_[0] for m_ in metrics], fontsize=9.0)
     ax.set_ylim(0, 54)
     ax.set_ylabel("Residue or clashing-atom count", fontsize=10.0)
-    ax.set_title("CP1 editing ablation (73% clash) & CTD deletion", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("CP1 editing ablation (73% clash) & CTD deletion", fontsize=10.5, fontweight="bold", pad=32)
+    ax.text(0.0, 1.01, "41-aa CP1 deletion disrupts editing (24/33 clashes vs 2V0C)\n65-aa CTD deletion removes V-arm & elbow contacts; D-arm basic 4→8",
+            transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, style="italic", color=C_SLATE)
     ax.legend(loc="upper right", fontsize=9.0)
 
     # Panel d: MetM2 vs canonical MetM & CapA2 cysteate synthase + honest caveat
     ax = fig.add_subplot(gs[1, 1])
-    panel_label(ax, "d", x=-0.12, y=1.04)
+    panel_label(ax, "d", x=-0.12, y=1.12)
     mb = s["metm2_audit"]["nucleophile_entry_channel_basic_KRH_le12A_of_OPHS_CG"]
     m_ord = [
         ("70-9 canMetM\n(AF-A0A1M3BK71)", len(mb["70-9_canMetM"]), C_CTRL),
@@ -649,19 +654,15 @@ def make_fig4(s):
     ax.bar(xm, vals_m, width=0.52, color=cols_m, edgecolor=C_INK, lw=0.7)
     for i, v in enumerate(vals_m):
         ax.text(i, v + 0.18, f"{v}", ha="center", va="bottom", fontsize=10.0, fontweight="bold", color=C_INK)
-    ax.text(0.03, 0.96,
-            "MetM2 structural synthesis (0.99 Å core RMSD vs canMetM):\n"
-            "• Adjacent MetO (ILPAVAGG): 6/6 canMetM vs 0/6 MetM2\n"
-            "• C-term MetO docking loop: 5.09 Å mean / 13.76 Å max shift\n"
-            "• 10/10 γ-pocket open (L136→V, F108→Y, S237→G, F241→S)\n"
-            "• Caveat: retains Y218 (lacks 9K3O's direct 1.96 Å Arg215)",
-            transform=ax.transAxes, ha="left", va="top", fontsize=9.0,
-            bbox=dict(boxstyle="round,pad=0.38", facecolor=PALETTE["indigo_wash"], edgecolor=C_ANOM, lw=0.8))
     ax.set_xticks(xm)
     ax.set_xticklabels([v[0] for v in m_ord], fontsize=9.0)
-    ax.set_ylim(0, 12.2)
+    ax.set_ylim(0, 8.6)
     ax.set_ylabel("Basic residues (K/R/H) ≤12 Å of OPHS Cγ", fontsize=9.8)
-    ax.set_title("MetM2 channel polarization, MetO loss & catalytic caveat", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("MetM2 channel polarization, MetO loss & catalytic caveat", fontsize=10.5, fontweight="bold", pad=32)
+    ax.text(0.0, 1.01,
+            "0.99 Å core RMSD vs canMetM; MetO (ILPAVAGG) 0/6 vs 6/6; loop shift 5.09 Å mean / 13.76 Å max\n"
+            "10/10 γ-pocket open (L136V, F108Y, S237G, F241S); caveat: retains Y218 (no 9K3O Arg215)",
+            transform=ax.transAxes, ha="left", va="bottom", fontsize=9.0, style="italic", color=C_SLATE)
 
     save_figure(fig, str(FIG_DIR / "fig4_leurs2_metm2_catalytic_geometry"))
 

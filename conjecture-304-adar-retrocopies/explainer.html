@@ -151,7 +151,7 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
   <div class="container">
     <div class="masthead-inner">
       <div class="masthead-kicker">Claude Conjectures Audit &middot; Genome Gazing #304 &middot; Interactive Supplement</div>
-      <h1 class="masthead-title">Inherited ADAR RNA edits in human retrocopies: catalytically ADAR1-dependent, concentrated in two-arm hairpins, with empirical support for both follow-ups</h1>
+      <h1 class="masthead-title">Inherited ADAR RNA edits in human retrocopies are catalytically ADAR1-dependent and concentrated in two-arm hairpins</h1>
       <div class="masthead-meta">
         <span>2026-12-22</span>
         <span class="meta-sep">&middot;</span>
@@ -374,11 +374,11 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
     </details>
     <details class="ed-qa">
       <summary>2. One-arm retrocopy hairpins &amp; gene concentration in humans</summary>
-      <div class="qa-body"><p>Without post-hoc subclassing, all 77 one-arm human retrocopy hairpins are statistically null in both polarized genomic substitutions (5.74% vs. 5.95% T&rarr;C) and parent mRNA RNA-seq editing (H9 <em>P</em> = 0.31; oocytes <em>P</em> = 0.60). Even across two-arm copies and primary RNA-seq datasets, removing the top 5&ndash;10 parent genes eliminates statistical significance. This does not weaken the mechanistic conclusion — the top two-arm copies pass every ADAR1 biochemical and catalytic-knock-in test — but it accurately bounds the phenomenon's footprint in the human genome.</p></div>
+      <div class="qa-body"><p>Without post-hoc subclassing, all 77 one-arm human retrocopy hairpins are statistically null in both polarized genomic substitutions (5.74% vs. 5.95% T&rarr;C) and parent mRNA RNA-seq editing (H9 <em>P</em> = 0.31; oocytes <em>P</em> = 0.60). Even across two-arm copies and primary RNA-seq datasets, removing the top 5&ndash;10 parent genes eliminates statistical significance. This does not weaken the mechanistic conclusion: the top two-arm copies pass every ADAR1 biochemical and catalytic-knock-in test, yet it accurately bounds the phenomenon's footprint in the human genome.</p></div>
     </details>
     <details class="ed-qa">
       <summary>3. Independent animal ADAR-loss power in nematodes</summary>
-      <div class="qa-body"><p>While free-living vs. parasitic flatworms (65.3&times; per Mb hairpin, including head-to-head <em>F. hepatica</em> vs. <em>S. mediterranea</em>) and plants (0 runs across 832 Mb) decisively link long <code>A&rarr;G</code> repeat runs to ADAR presence, all 5 ADAR+ and all 6 ADAR&minus; nematodes carry zero &ge;15 runs due to tiny young-hairpin repeat pools — confirming Anthropic's note that a second high-powered independent animal-loss contrast remains elusive in nematodes.</p></div>
+      <div class="qa-body"><p>While free-living vs. parasitic flatworms (65.3&times; per Mb hairpin, including head-to-head <em>F. hepatica</em> vs. <em>S. mediterranea</em>) and plants (0 runs across 832 Mb) decisively link long <code>A&rarr;G</code> repeat runs to ADAR presence, all 5 ADAR+ and all 6 ADAR&minus; nematodes carry zero &ge;15 runs due to tiny young-hairpin repeat pools, confirming Anthropic's note that a second high-powered independent animal-loss contrast remains elusive in nematodes.</p></div>
     </details>
     <div class="sub-block">
       <div class="sub-head">
@@ -417,7 +417,7 @@ const DEBRIEF = {
   p1: {
     did: ["Aligned 10,488 GRCh38/GENCODE v44 retrocopies to parent genes, polarized hairpin changes via 10&ndash;14 primates, and measured A&rarr;G vs T&rarr;C excess and 5&prime; motifs.", "Proposed Follow-up #2: could ADAR edits at CpA:CpG (A:C) mismatches restore methylated CpGs in retrocopies?"],
     found: ["Reported 11.4% A&rarr;G vs 2.4% T&rarr;C across 89 putative hairpin retrocopies (dense clusters in 21/87), small excess in unpaired Alus, and top 5 genes contributing 41&ndash;76%.", "<em>Caveat:</em> Two-arm excess loses significance without the top 10&ndash;14 genes; one-arm classes were defined post hoc."],
-    added: ["<strong>Independent 96-locus ViennaRNA + 21-primate census:</strong> Two-arm hairpins hit <strong>15.94% vs 3.62%</strong> (4.4&times;, <em>P</em>=8.6&times;10<sup>&minus;20</sup>, APOBEC3 flat, <code>A:C</code> 41.7% vs <code>U:G</code> 10.3%, <code>5&prime;-G</code> OR=0.23). One-arm = NULL (5.74% vs 5.95%); top 5 genes drive 54.1% of A&rarr;G.", "<strong>Follow-up #2 solved with real WGBS:</strong> Exposed ancestral CpG-deamination confounding in unclustered copies, then proved <strong>53.3% CpA:CpG restoration</strong> (OR=12.75, <em>P</em>=4.6&times;10<sup>&minus;5</sup>) in clustered hairpins — immediately hypermethylated at <strong>92.8% mean (8/8 &ge;70%)</strong> across 6 human tissues (Loyfer 2023)."]
+    added: ["<strong>Independent 96-locus ViennaRNA + 21-primate census:</strong> Two-arm hairpins hit <strong>15.94% vs 3.62%</strong> (4.4&times;, <em>P</em>=8.6&times;10<sup>&minus;20</sup>, APOBEC3 flat, <code>A:C</code> 41.7% vs <code>U:G</code> 10.3%, <code>5&prime;-G</code> OR=0.23). One-arm = NULL (5.74% vs 5.95%); top 5 genes drive 54.1% of A&rarr;G.", "<strong>Follow-up #2 solved with real WGBS:</strong> Exposed ancestral CpG-deamination confounding in unclustered copies, then proved <strong>53.3% CpA:CpG restoration</strong> (OR=12.75, <em>P</em>=4.6&times;10<sup>&minus;5</sup>) in clustered hairpins, immediately hypermethylated at <strong>92.8% mean (8/8 &ge;70%)</strong> across 6 human tissues (Loyfer 2023)."]
   },
   p2: {
     did: ["Measured parent mRNA RNA editing at changed vs context-matched sites in H9 ESCs (WT vs ADAR1-KD) and human eggs (<code>SRP317795</code>).", "Cited <code>PRJNA1197453</code> (Mendez-Dorantes 2024 v1: 3/235 RPE-1 LINE-1 retrocopies) and HAP1/HEK293T ADAR1 knockouts."],

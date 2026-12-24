@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Interactive Walkthrough — Conjecture #111: Common Hippo Heavy-Chain-Only IgG</title>
+<title>Interactive Walkthrough: Conjecture #111, Common Hippo Heavy-Chain-Only IgG</title>
 <style>
   :root {
     --paper: #ffffff;
@@ -315,18 +315,18 @@
     <div class="kicker">Independent Computational Audit · Claude Conjectures #111</div>
     <h1>Do Common Hippos Make Heavy-Chain-Only IgG Antibodies?</h1>
     <p class="subtitle">
-      A step-by-step, biology-first walkthrough of our stress test of Anthropic's hippo antibody conjecture —
+      A step-by-step, biology-first walkthrough of our stress test of Anthropic's hippo antibody conjecture,
       from why deleting <code>CH1</code> frees an antibody from light chains, to the four unexpected biological discoveries
-      we uncovered in primary genomes, <code>60.47M</code> raw RNA-seq read pairs, and crystal structures.
+      we uncovered in primary genomes, 60.47M raw RNA-seq read pairs, and crystal structures.
     </p>
     <div class="tldr-grid">
       <div class="tldr-card verm">
         <div class="tldr-num">7.0% / 7.8%</div>
-        <div class="tldr-lbl"><strong>Somatic neo-hinges</strong> on hinge-less <code>H1</code> (<code>96.4%</code> in-frame, <em>P</em> = 2.7×10⁻⁸⁰) — 5–9× above hinged IgG/IgM.</div>
+        <div class="tldr-lbl"><strong>Somatic neo-hinges</strong> on hinge-less <code>H1</code> (96.4% in-frame, <em>P</em> = 2.7×10⁻⁸⁰), 5–9× above hinged IgG/IgM.</div>
       </div>
       <div class="tldr-card">
         <div class="tldr-num">Cys232 + P329Q</div>
-        <div class="tldr-lbl"><strong>Not disulfide-free:</strong> exapted lower-hinge <code>Cys232</code> (<code>9.90 Å</code> in 1HZH) + unique Fc-silencing <code>P329Q</code> &amp; intact FcRn.</div>
+        <div class="tldr-lbl"><strong>Not disulfide-free:</strong> exapted lower-hinge <code>Cys232</code> (9.90 Å in 1HZH) + unique Fc-silencing <code>P329Q</code> &amp; intact FcRn.</div>
       </div>
       <div class="tldr-card indigo">
         <div class="tldr-num">2 CH1-less IgGs</div>
@@ -352,8 +352,8 @@
     </p>
     <p>
       To be fair to their work: Anthropic built a real four-pillar genomic and transcriptomic case, and they were candid about
-      where their evidence stopped short (a puzzling <code>79%</code> control discrepancy, germline-imputed ESMFold2 models that
-      went <code>2 vs 2</code> on light-chain docking, a brief footnote about a second CH1-less gene, and two open structural
+      where their evidence stopped short (a puzzling 79% control discrepancy, germline-imputed ESMFold2 models that
+      went 2 vs 2 on light-chain docking, a brief footnote about a second CH1-less gene, and two open structural
       hypotheses). Click through their four pillars below to see exactly what they did versus what our independent stress test
       found.
     </p>
@@ -386,31 +386,31 @@
           <tr>
             <td><strong>H1 ΔCH1 deletion</strong></td>
             <td class="wrap-cell">1,091-bp genomic deletion + <code>GT→AT</code> hinge loss + <code>A93</code> in 5/5 common hippos; 0 in pygmy hippos.</td>
-            <td class="wrap-cell">Verified on gap-free diploid VGP assembly (<code>0/4,000</code> bp Hap1/Hap2 diffs; <code>dN/dS = 0.17–0.30</code>).</td>
+            <td class="wrap-cell">Verified on gap-free diploid VGP assembly (0/4,000 bp Hap1/Hap2 diffs; <code>dN/dS = 0.17–0.30</code>).</td>
             <td><span class="pill teal">Confirmed</span></td>
           </tr>
           <tr>
             <td><strong>RNA expression &amp; 79% paradox</strong></td>
-            <td class="wrap-cell"><code>27%</code> at CH2 start (<code>3,571/13,324</code>), <code>309/310</code> <code>A93</code>-linked; flagged an unexplained <code>79%</code> <code>J→CH2 vs J→CH1</code> control.</td>
-            <td class="wrap-cell">Confirmed <code>21–36%</code> share (<code>318/320</code> <code>A93</code>-linked) &amp; <strong>solved 79% paradox</strong>: active <code>CH1</code> 5′ ends hit <code>71–73%</code> GC (HiSeq dropout) vs <code>63.3%</code> <code>H1 CH2</code>. Plus confirmed <code>H1_M1</code> BCR.</td>
+            <td class="wrap-cell">27% at CH2 start (3,571/13,324), 309/310 <code>A93</code>-linked; flagged an unexplained 79% <code>J→CH2 vs J→CH1</code> control.</td>
+            <td class="wrap-cell">Confirmed 21–36% share (318/320 <code>A93</code>-linked) &amp; <strong>solved 79% paradox</strong>: active <code>CH1</code> 5′ ends hit 71–73% GC (HiSeq dropout) vs 63.3% <code>H1 CH2</code>. Plus confirmed <code>H1_M1</code> BCR.</td>
             <td><span class="pill teal">Confirmed + Solved</span></td>
           </tr>
           <tr class="row-h1">
             <td><strong>Hinge-less neck &amp; Fab-arm exchange</strong></td>
             <td class="wrap-cell">Assumed hinge-less <code>H1</code> lacks inter-heavy-chain disulfides and asked if it undergoes IgG4-like Fab-arm exchange (Follow-up #2).</td>
-            <td class="wrap-cell"><strong>Major revision + Discovery #1 &amp; #2:</strong> <code>H1</code> inherits lower-hinge <code>Cys232</code> (<code>9.90 Å</code> in 1HZH), <code>R409</code> is hippo-wide (17/17), <code>H1</code> has unique Fc-silencing <code>P329Q</code>, and <strong><code>7.8%</code> of clones evolve somatic neo-hinges</strong> (<code>95.7%</code> in-frame)!</td>
+            <td class="wrap-cell"><strong>Major revision + Discovery #1 &amp; #2:</strong> <code>H1</code> inherits lower-hinge <code>Cys232</code> (9.90 Å in 1HZH), <code>R409</code> is hippo-wide (17/17), <code>H1</code> has unique Fc-silencing <code>P329Q</code>, and <strong>7.8% of clones evolve somatic neo-hinges</strong> (95.7% in-frame)!</td>
             <td><span class="pill verm">Revised + New Discovery</span></td>
           </tr>
           <tr class="row-h2">
             <td><strong>Second ΔCH1 IgG gene</strong></td>
             <td class="wrap-cell">Mentioned in one limitation sentence ("a second IgG gene lost this exon before the two species diverged"); uncharacterized.</td>
-            <td class="wrap-cell"><strong>Discovery #3 (<code>G1 / H2</code>):</strong> Intact ancestral ΔCH1 gene with <strong>4 tandem Cys-rich hinges (18 Cys)</strong>, <code>100.0%</code> CH2 identity with pygmy hippo, detected in all 5 WGS genomes (<code>1.0–1.9×</code> vs <code>TMEM121</code> in all 4 covered runs), and <strong>actively transcribed</strong> (<code>J→H3→H4→CH2</code>), lacking FcRn (<code>H435P</code>).</td>
+            <td class="wrap-cell"><strong>Discovery #3 (<code>G1 / H2</code>):</strong> Intact ancestral ΔCH1 gene with <strong>4 tandem Cys-rich hinges (18 Cys)</strong>, 100.0% CH2 identity with pygmy hippo, detected in all 5 WGS genomes (1.0–1.9× vs <code>TMEM121</code> in all 4 covered runs), and <strong>actively transcribed</strong> (<code>J→H3→H4→CH2</code>), lacking FcRn (<code>H435P</code>).</td>
             <td><span class="pill indigo">New Discovery</span></td>
           </tr>
           <tr>
             <td><strong>Light-chain ejection (FR2 &amp; 3D)</strong></td>
-            <td class="wrap-cell">Reported <code>17/29</code> <code>E/D44</code> &amp; <code>22/29</code> <code>C47</code> in V lineages; ESMFold2 docking on germline-filled VHs was <strong>inconclusive</strong> (<code>2 vs 2</code> on top 4 domains).</td>
-            <td class="wrap-cell"><strong>Discovery #4:</strong> Zero-hop physical pairs prove <code>73.7%</code> <code>E/D44</code> (incl. <strong>100% somatic <code>D44</code></strong> invisible to germline fill-ins) vs <code>0%</code> controls (<em>P</em> = 2.2×10⁻⁷), <code>16 aa</code> CDR3, and <code>PDB: 7EO0</code> explains the <code>2 vs 2</code> split: <code>Cys47</code> alone still binds VL!</td>
+            <td class="wrap-cell">Reported 17/29 <code>E/D44</code> &amp; 22/29 <code>C47</code> in V lineages; ESMFold2 docking on germline-filled VHs was <strong>inconclusive</strong> (2 vs 2 on top 4 domains).</td>
+            <td class="wrap-cell"><strong>Discovery #4:</strong> Zero-hop physical pairs prove 73.7% <code>E/D44</code> (incl. <strong>100% somatic <code>D44</code></strong> invisible to germline fill-ins) vs 0% controls (<em>P</em> = 2.2×10⁻⁷), 16 aa CDR3, and <code>PDB: 7EO0</code> explains the 2 vs 2 split: <code>Cys47</code> alone still binds VL!</td>
             <td><span class="pill verm">Upgraded + Explained</span></td>
           </tr>
         </tbody>
@@ -434,7 +434,7 @@
       (<code>G→A</code>) in the splice donor right after <code>CH1</code>: the cell skips <code>CH1</code> during mRNA
       splicing, BiP has nothing to grab, and the heavy chain secretes as a compact dimer ("nanobody" format).
       <strong>Common hippos</strong> independently achieved the same end by physically deleting the <code>CH1</code> exon
-      from the genome — in fact, hippopotamids did it <em>twice</em>.
+      from the genome. In fact, hippopotamids did it <em>twice</em>.
     </p>
 
     <div class="widget">
@@ -458,11 +458,11 @@
     <details class="qa">
       <summary>Quick sanity check: If deleting CH1 bypasses BiP, why don't you just get sticky, aggregated heavy chains?</summary>
       <div class="qa-body">
-        Great question — that is the <em>second</em> barrier! Even without <code>CH1</code>, the variable domain
+        Great question, and that is the <em>second</em> barrier. Even without <code>CH1</code>, the variable domain
         (<code>VH</code>) normally has a greasy hydrophobic patch on <strong>framework 2 (FR2, positions 37, 44, 45, 47)</strong>
         that buries against the light chain's <code>VL</code>. Exposed to water without <code>VL</code>, a conventional
         <code>VH</code> tends to clump or still weakly stick to stray light chains. That's why camelids evolved hydrophilic
-        germline FR2 residues (<code>F37-E44-R45-G47</code>) and long <code>CDR3</code> loops that fold back over FR2 —
+        germline FR2 residues (<code>F37-E44-R45-G47</code>) and long <code>CDR3</code> loops that fold back over FR2,
         and why checking whether hippo <code>H1</code> remodeled its own <code>FR2</code> and <code>CDR3</code> is the central
         functional test in Parts 5 and 6!
       </div>
@@ -472,10 +472,10 @@
   <!-- SECTION 2: TWO CH1-LESS GENES & INTERACTIVE EU-FC MATRIX -->
   <section id="sec2">
     <div class="sec-tag">Part 3 · Diploid Genomics &amp; Fc Structural Biology</div>
-    <h2>Two independent CH1-less genes — and why <code>H1</code> isn't "hinge-less &amp; disulfide-free"</h2>
+    <h2>Hippos encode two CH1-less IgGs, and <code>H1</code> retains lower-hinge <code>Cys232</code></h2>
     <p>
       We audited the gap-free diploid common hippo <code>IGH</code> locus (<code>GCF_030028045.1</code> primary
-      <code>733.7 kb</code> and <code>GCA_030028035.1</code> Hap2 <code>1.50 Mb</code> — literally <strong>0 assembly
+      733.7 kb and <code>GCA_030028035.1</code> Hap2 1.50 Mb, with <strong>0 assembly
       gaps</strong>), all 8 pygmy hippo Chr4 IgGs plus pygmy <code>G1 (H2)</code> on <code>CAXKWH010064426.1</code>,
       and Cetartiodactyla outgroups (dolphin, blue whale, camel, cattle, pig).
     </p>
@@ -485,9 +485,9 @@
       1. <strong><code>H1</code> has a built-in lower-hinge cysteine (<code>Cys232</code>):</strong> Anthropic's Follow-up #2
       asked whether hinge-less <code>H1</code> halves dynamically swap like human IgG4 because it lacks inter-heavy-chain
       hinge disulfides. In fact, hippo <code>CH2</code> exons (including <code>H1</code>) begin with
-      <code>A231-<strong>C232</strong>-E233-T234-P235-G236-G237-P238</code> — an ancestral Cetartiodactyla lower-hinge
-      cysteine (also in dolphin and pig, absent in camelids) sitting at <code>9.90 Å</code> <code>Cα–Cα</code> across a
-      highly flexible neck in <code>PDB: 1HZH</code> (B-factors <code>162–199 Å²</code>).<br>
+      <code>A231-<strong>C232</strong>-E233-T234-P235-G236-G237-P238</code>, an ancestral Cetartiodactyla lower-hinge
+      cysteine (also in dolphin and pig, absent in camelids) sitting at 9.90 Å <code>Cα–Cα</code> across a
+      highly flexible neck in <code>PDB: 1HZH</code> (B-factors 162–199 Å²).<br>
       2. <strong><code>H1</code> uniquely evolved Fc-silencing <code>P329Q</code> while keeping <code>FcRn</code> intact:</strong>
       Position <code>EU P329</code> is the conserved "proline sandwich" that engages activating Fcγ receptors and C1q
       complement (pharma literally engineers <code>P329G/A/Q</code> to make Fc-silent therapeutic antibodies!).
@@ -516,8 +516,8 @@
       <strong class="lead">Why did hippos evolve a <em>second</em> CH1-less gene (<code>H1</code>) when they already had ancestral <code>G1 (H2)</code>?</strong>
       Look at row <code>Com_G1_H2</code> in the table above! <code>G1 (H2)</code> deleted <code>CH1</code> (~2.2 kb)
       <em>before</em> common and pygmy hippos split ~6–8 Mya, quadruplicated its Cys-rich hinge
-      (<code>4</code> tandem exons, <code>189 bp</code>, <code>18</code> cysteines!), is <code>100.0%</code> identical
-      (<code>0/327</code> nt diffs vs <code>2/125</code> intron diffs) between common and pygmy hippos, and is actively
+      (4 tandem exons, 189 bp, 18 cysteines!), is 100.0% identical
+      (0/327 nt diffs vs 2/125 intron diffs) between common and pygmy hippos, and is actively
       spliced in-frame (<code>J → Hinge3 → Hinge4 → CH2</code> on read pair <code>SRR2183469.29634327</code>).
       <strong>The catch:</strong> <code>G1 (H2)</code> carries <code>H435P</code>, breaking neonatal FcRn recycling
       (short serum half-life) and <code>K322E</code>/<code>P329T</code>. When <code>G3 (H1)</code> later lost <code>CH1</code>
@@ -531,7 +531,7 @@
         <strong>Figure 1 (click to zoom).</strong> Gap-free common hippo <code>IGH</code> locus comparing conventional
         <code>G2/G4/G6</code> against both CH1-less genes (<code>G3/H1</code> and ancestral <code>G1/H2</code>) (<strong>a</strong>);
         EU-numbered Fc motif matrix across hippos and outgroups (<strong>b</strong>); and ray-traced <code>PDB: 1HZH</code>
-        Fc dimer mapping <code>EU P232</code> (<code>H1 Cys232</code>, <code>9.90 Å</code>), <code>EU P329</code> (<code>P329Q</code>),
+        Fc dimer mapping <code>EU P232</code> (<code>H1 Cys232</code>, 9.90 Å), <code>EU P329</code> (<code>P329Q</code>),
         and <code>EU K409</code> (<code>R409</code>) (<strong>c</strong>).
       </div>
     </div>
@@ -540,17 +540,17 @@
   <!-- SECTION 3: RNA-SEQ EXPRESSION, A93 LINKAGE & HISEQ GC DROPOUT -->
   <section id="sec3">
     <div class="sec-tag">Part 4 · Raw Paired-End RNA-seq Audit (60.47M Read Pairs)</div>
-    <h2>Proving <code>H1</code> is genuinely expressed — and solving Anthropic's 79% coverage anomaly</h2>
+    <h2>GC dropout at <code>CH1</code> explains the apparent 79% <code>H1</code> jump</h2>
     <p>
       Only one public hippo RNA-seq run (<code>SRR2183469</code>, adult female multi-tissue pool including spleen;
-      <code>60,470,753</code> <code>2×90 bp</code> HiSeq 2000 read pairs) contains B-cell transcripts (the other three runs
+      60,470,753 2×90 bp HiSeq 2000 read pairs) contains B-cell transcripts (the other three runs
       are cell cultures or skin). We streamed the entire raw dataset through compiled C k-mer extractors and strictly
-      deduplicated read pairs (<code>67,366</code> unique seed-matched IG pairs) to test three questions:
+      deduplicated read pairs (67,366 unique seed-matched IG pairs) to test three questions:
     </p>
 
     <div class="widget">
       <div class="widget-head">
-        <div class="widget-title">Why four markers gave H1 shares from 21% to 79% — and how GC% explains it</div>
+        <div class="widget-title">Why four markers gave H1 shares from 21% to 79% (and how GC% explains it)</div>
       </div>
       <div class="two-col">
         <div>
@@ -558,7 +558,7 @@
           <div id="shareBars"></div>
           <p style="font-size:0.86rem;color:var(--ink2);margin-top:0.7rem;">
             Notice how <code>J→CH2 vs J→CH1</code> jumps to <strong>78.5%</strong> (matching Anthropic's "79% anomaly"
-            in their Limitations). Why? Compare the GC content right at the <code>5′</code> 90-bp junction window!
+            in their Limitations). Why? Compare the GC content right at the 5′ 90-bp junction window!
           </p>
         </div>
         <div>
@@ -574,7 +574,7 @@
       </div>
       <div class="status-row">
         <div class="stat-chip"><b>A93 linkage (rules out exon skipping):</b> <code>J→CH2</code> = <b>318/320 (99.4%)</b> A93 vs <code>HNG→CH2</code> = <b>2/746 (0.27%)</b> (<em>P</em> = 7.0×10⁻²⁷²)</div>
-        <div class="stat-chip"><b>Membrane BCR confirmed:</b> <code>39</code> <code>CH3→M1</code> junctions + exact <code>H1_M1</code> pair (<b>0/180</b> mm to <code>G3_H1</code> vs <b>≥3/180</b> to all 8 paralogs)</div>
+        <div class="stat-chip"><b>Membrane BCR confirmed:</b> 39 <code>CH3→M1</code> junctions + exact <code>H1_M1</code> pair (<b>0/180</b> mm to <code>G3_H1</code> vs <b>≥3/180</b> to all 8 paralogs)</div>
       </div>
     </div>
   </section>
@@ -585,19 +585,19 @@
     <h2>Hinge-less <code>H1</code> B cells somatically evolve "neo-hinges" at the <code>J→CH2</code> neck</h2>
     <p>
       Here is our cleanest functional proof that <code>H1</code> is translated, folded, and selected as a live B-cell
-      receptor and antibody protein — not just a passively transcribed pseudogene. Because <code>H1</code> deleted
+      receptor and antibody protein, not just a passively transcribed pseudogene. Because <code>H1</code> deleted
       <code>CH1</code> <em>and</em> inactivated its hinge exon (<code>GT→AT</code>), the rigid <code>V</code> domain
       sits slammed straight onto the <code>CH2</code> domain with zero hinge spacer.
     </p>
     <p>
       When we inspected the <code>J→C</code> splice junction across all three isotypes (anchoring all three germline
       <code>IGHJ</code> genes at <code>WGxG</code> + 33 bp and removing unspliced <code>G9</code> intron reads),
-      <strong><code>7.03%</code> of <code>H1</code> pairs (<code>190/2,704</code>) and <code>7.83%</code> of
-      <code>CDR3</code>-collapsed <code>H1</code> clones (<code>44/562</code>, <code>39</code> distinct motifs)</strong>
-      had inserted <code>+3</code> to <code>+57 bp</code> (<code>1–19 aa</code>) of flexible <code>Gly/Ser/Pro/Thr</code>
-      sequence right between <code>VTVSS</code> and <code>CH2</code> — <strong><code>5.2–9.4×</code> more often</strong>
-      than hinged conventional IgG (<code>1.34%</code>) or IgM (<code>0.75%</code>), and <strong><code>96.4%</code>
-      in-frame</strong> (<code>190/197</code>, binomial <em>P</em> = <code>2.7×10⁻⁸⁰</code> vs neutral <code>1/3</code>).
+      <strong>7.03% of <code>H1</code> pairs (190/2,704) and 7.83% of
+      <code>CDR3</code>-collapsed <code>H1</code> clones (44/562, 39 distinct motifs)</strong>
+      had inserted +3 to +57 bp (1–19 aa) of flexible <code>Gly/Ser/Pro/Thr</code>
+      sequence right between <code>VTVSS</code> and <code>CH2</code>, <strong>5.2–9.4× more often</strong>
+      than hinged conventional IgG (1.34%) or IgM (0.75%), and <strong>96.4%
+      in-frame</strong> (190/197, binomial <em>P</em> = 2.7×10⁻⁸⁰ vs neutral 1/3).
     </p>
 
     <div class="widget">
@@ -625,10 +625,10 @@
       <img src="figures/fig2_repertoire_and_neohinge.png" alt="Figure 2: H1 share, somatic neo-hinges, and CDR3 lengthening" onclick="openLightbox(this.src)">
       <div class="fig-cap">
         <strong>Figure 2 (click to zoom).</strong> <code>H1</code> transcript share across four markers showing active
-        <code>CH1</code> GC dropout and <code>99.4%</code> <code>A93</code> linkage (<strong>a</strong>);
+        <code>CH1</code> GC dropout and 99.4% <code>A93</code> linkage (<strong>a</strong>);
         <code>WGxG</code>-anchored somatic neo-hinge insertions on pairs and clones (<strong>b</strong>);
-        and unique <code>CDR3</code> length doubling (<code>16 aa</code> vs <code>8 aa</code>, <em>P</em> = <code>1.4×10⁻¹¹</code>)
-        with <code>11×</code> <code>1-Cys</code> enrichment (<code>24.4%</code> vs <code>2.2%</code>) (<strong>c</strong>).
+        and unique <code>CDR3</code> length doubling (16 aa vs 8 aa, <em>P</em> = 1.4×10⁻¹¹)
+        with 11× <code>1-Cys</code> enrichment (24.4% vs 2.2%) (<strong>c</strong>).
       </div>
     </div>
 
@@ -638,13 +638,13 @@
         Two real bugs that made the final result cleaner and biologically sharper:<br>
         1. Our first regex matched inside a <em>second</em> germline <code>IGHJ</code> gene (<code>WGHGLRVFVST</code>:
         <code>GTCTCCGGG</code>), falsely labeling clean splices of <code>WGHGLRVFVST</code> on conventional IgG and IgM
-        as <code>14-bp</code> frameshifts (which had made conventional IgG look only <code>33%</code> in-frame). Switching
-        to a unified <code>WGxG</code> (+33 bp) anchor eliminated those false frameshifts AND uncovered <code>34</code>
+        as 14-bp frameshifts (which had made conventional IgG look only 33% in-frame). Switching
+        to a unified <code>WGxG</code> (+33 bp) anchor eliminated those false frameshifts AND uncovered 34
         more genuine <code>H1</code> tandem <code>VTVSS+intron+VTVSS</code> duplications that had been hiding in
         <code>J_CH2_CLEAN</code>.<br>
         2. Checking the actual germline <code>IGHJ</code> intron sequence (<code>GGTAAGACCGGCCCTTCCAG...</code>) showed
-        that bases <code>+15..+21</code> are <code>TCCAGG</code>, not a pre-existing cryptic <code>+21 bp</code> splice donor —
-        proving that <code>+EKTGPAS</code> / <code>+GETGPSVTASP</code> arise via <strong>somatic AID-mediated tandem
+        that bases +15..+21 are <code>TCCAGG</code>, not a pre-existing cryptic +21 bp splice donor.
+        This proves that <code>+EKTGPAS</code> / <code>+GETGPSVTASP</code> arise via <strong>somatic AID-mediated tandem
         duplication across the exon–intron boundary</strong> rather than simple cryptic donor activation.
       </div>
     </details>
@@ -656,18 +656,18 @@
     <h2>How hippo <code>H1</code> actually sheds light chains (and why <code>Cys47</code> alone isn't enough)</h2>
     <p>
       To function without a light chain, <code>H1</code>'s variable domain must avoid sticking to <code>VL</code> and
-      cover its exposed hydrophobic FR2 surface. Across 6 Cetartiodactyla genomes (<code>131</code> functional
-      germline <code>VH</code> genes), <code>Cys47</code> is an ancient rare allele (<code>1/9</code> in cattle,
-      <code>1/15</code> in pygmy hippo, <code>0</code> in dolphin, camel, and pig; pooled <code>2.6%</code>) that
-      exploded <strong>~20× specifically in common hippos</strong> to <code>20/53</code> (<code>37.7%</code>,
-      <em>P</em> = <code>1.2×10⁻⁷</code>; confirmed by uncollapsed WGS copy depth <code>18.1–33.7×</code> vs
-      <code>0.0×</code> in deep <code>38–54×</code> pygmy hippos).
+      cover its exposed hydrophobic FR2 surface. Across 6 Cetartiodactyla genomes (131 functional
+      germline <code>VH</code> genes), <code>Cys47</code> is an ancient rare allele (1/9 in cattle,
+      1/15 in pygmy hippo, 0 in dolphin, camel, and pig; pooled 2.6%) that
+      exploded <strong>~20× specifically in common hippos</strong> to 20/53 (37.7%,
+      <em>P</em> = 1.2×10⁻⁷; confirmed by uncollapsed WGS copy depth 18.1–33.7× vs
+      0.0× in deep 38–54× pygmy hippos).
     </p>
 
     <div class="callout indigo">
       <strong class="lead">Why we insisted on "zero-hop" single molecules for FR2:</strong>
-      In <code>SRR2183469</code>, the median cDNA fragment is <strong><code>198 bp</code></strong> (<code>90 bp</code>
-      Mate 1 + ~<code>18 bp</code> gap + <code>90 bp</code> Mate 2). Multi-hop sequence assembly across <code>FR3</code>
+      In <code>SRR2183469</code>, the median cDNA fragment is <strong>198 bp</strong> (90 bp
+      Mate 1 + ~18 bp gap + 90 bp Mate 2). Multi-hop sequence assembly across <code>FR3</code>
       risks jumping between different B-cell clones that share identical germline <code>DTAVYYC</code> bases.
       Instead, we required <strong>zero assembly hops</strong>: one physical read pair carrying a clone's unique
       <code>CDR3_5′</code> (or <code>J→C</code>) on one mate and <code>FR2</code> directly on its opposite mate.
@@ -688,7 +688,7 @@
       <div style="font-size:0.84rem;color:var(--ink2);margin-bottom:0.65rem;display:flex;gap:0.9rem;flex-wrap:wrap;align-items:center;">
         <span>Color key in FR2 motif:</span>
         <span><span class="aa-hl-e">E</span> Glu44 (germline or somatic)</span>
-        <span><span class="aa-hl-d">D</span> Asp44 (<b>100% somatic</b> — 0/53 germline!)</span>
+        <span><span class="aa-hl-d">D</span> Asp44 (<b>100% somatic</b>, 0/53 germline)</span>
         <span><span class="aa-hl-r">R</span> Arg45 (camelid KERE/KDRE!)</span>
         <span><span class="aa-hl-c">C</span> Cys47</span>
       </div>
@@ -702,17 +702,17 @@
       <strong class="lead">The Cattle Fab <code>PDB: 7EO0</code> Structural Twist:</strong>
       Anthropic used cattle Fab <code>PDB: 7EO0</code> as their structural reference for docking hippo V domains onto light
       chains. When we inspected <code>7EO0</code> atom-by-atom, we spotted something remarkable:
-      <strong><code>7EO0</code> already carries <code>H:Cys47</code> covalently disulfide-bonded (<code>2.04 Å</code>
-      <code>Sγ–Sγ</code>) to <code>CDR-H3</code> <code>H:Cys106</code> — while STILL pairing conventionally with a light
-      chain (<code>63</code> heavy-atom contacts <code>≤ 4.5 Å</code>)!</strong><br>
-      In <code>7EO0</code>, <code>H:Cys47</code> points its sulfur <em>into</em> <code>CDR-H3</code> (<code>6.56 Å</code> away
-      from <code>VL</code>), whereas <strong><code>H:Leu45</code> (<code>2.91 Å</code>) and <code>H:Met44</code>
-      (<code>3.79 Å</code>)</strong> pack directly against the conserved aromatic core <code>VL:Phe102</code>.
+      <strong><code>7EO0</code> already carries <code>H:Cys47</code> covalently disulfide-bonded (2.04 Å
+      <code>Sγ–Sγ</code>) to <code>CDR-H3</code> <code>H:Cys106</code>, while still pairing conventionally with a light
+      chain (63 heavy-atom contacts ≤ 4.5 Å)!</strong><br>
+      In <code>7EO0</code>, <code>H:Cys47</code> points its sulfur <em>into</em> <code>CDR-H3</code> (6.56 Å away
+      from <code>VL</code>), whereas <strong><code>H:Leu45</code> (2.91 Å) and <code>H:Met44</code>
+      (3.79 Å)</strong> pack directly against the conserved aromatic core <code>VL:Phe102</code>.
       <strong>Takeaway:</strong> <code>Cys47</code> is a pre-adaptation that tethers and stabilizes long <code>CDR3</code>
       loops, but it does <em>not</em> eject the light chain on its own. Light-chain dissociation is driven by <code>H1</code>'s
-      massive selection for charged <strong><code>Glu/Asp44</code></strong> (<code>73.7%</code> on <code>H1</code> vs
-      <code>0/23 = 0.0%</code> on Conv. IgG + IgM, <em>P</em> = <code>2.2×10⁻⁷</code>, including <code>5</code> <em>de novo</em>
-      somatic <code>Asp44</code> clones and somatic <code>KDRE</code> clone <code>CAKLRH</code>) — and explains why
+      massive selection for charged <strong><code>Glu/Asp44</code></strong> (73.7% on <code>H1</code> vs
+      0/23 = 0.0% on Conv. IgG + IgM, <em>P</em> = 2.2×10⁻⁷, including 5 <em>de novo</em>
+      somatic <code>Asp44</code> clones and somatic <code>KDRE</code> clone <code>CAKLRH</code>), which explains why
       Anthropic's ESMFold2 docking gave mixed scores whenever expressed somatic FR2 mutations were missing!
     </div>
 
@@ -722,8 +722,8 @@
         <strong>Figure 3 (click to zoom).</strong> 6-species germline <code>VH Cys47</code> expansion confirmed by
         uncollapsed 5-genome WGS depth (<strong>a</strong>); zero-hop single-molecule 3-isotype <code>FR2</code> remodeling
         and codon-aligned <code>FR2</code> vs <code>CDR2</code> SHM <code>R/S</code> selection (<code>H1</code> vs Conv. IgG
-        <code>FR2</code> <em>P</em> = <code>0.049</code>) (<strong>b</strong>); and ray-traced cattle Fab <code>PDB: 7EO0</code>
-        showing the <code>2.04 Å</code> <code>H:Cys47–H:Cys106</code> disulfide alongside intact <code>VL</code> pairing
+        <code>FR2</code> <em>P</em> = 0.049) (<strong>b</strong>); and ray-traced cattle Fab <code>PDB: 7EO0</code>
+        showing the 2.04 Å <code>H:Cys47–H:Cys106</code> disulfide alongside intact <code>VL</code> pairing
         (<strong>c</strong>).
       </div>
     </div>
@@ -739,7 +739,7 @@
     </p>
 
     <details class="qa" open>
-      <summary>Caveat 1 — Single-animal bulk RNA-seq (<code>SRR2183469</code>)</summary>
+      <summary>Caveat 1: Single-animal bulk RNA-seq (<code>SRR2183469</code>)</summary>
       <div class="qa-body">
         Anthropic's genomic audit spans 5 common hippos and 2+ pygmy hippos (and our uncollapsed Logan WGS scan directly assays 3 common + 2 pygmy hippos alongside the diploid reference), but <em>all</em> transcriptomic findings
         (expression share, somatic neo-hinges, <code>CDR3</code> lengthening, zero-hop <code>FR2</code> remodeling) come from
@@ -749,26 +749,26 @@
     </details>
 
     <details class="qa" open>
-      <summary>Caveat 2 — No direct serum protein assay (light-chain absence &amp; <code>Cys232</code> disulfide state)</summary>
+      <summary>Caveat 2: No direct serum protein assay (light-chain absence &amp; <code>Cys232</code> disulfide state)</summary>
       <div class="qa-body">
         RNA-seq proves <code>H1</code> B cells undergo germinal-center selection on folded protein (neo-hinges,
         <code>CDR2 R/S = 3.38</code>, somatic <code>Asp44</code>), but cannot measure circulating serum protein directly.
-        Especially for the <code>~26%</code> of <code>H1</code> clones that retain <code>Gly44</code>, weak non-covalent
+        Especially for the ~26% of <code>H1</code> clones that retain <code>Gly44</code>, weak non-covalent
         light-chain association cannot be ruled out without protein biochemistry.
         <strong>Decisive test:</strong> Protein A/G pulldown of hippo serum followed by non-reducing vs reducing SDS-PAGE
-        and LC-MS/MS — heavy-chain-only <code>H1</code> homodimers should migrate at ~<code>80–90 kDa</code> non-reduced
-        (vs ~<code>150 kDa</code> for conventional IgG), drop to ~<code>40–45 kDa</code> upon DTT reduction if
-        <code>Cys232–Cys232</code> is disulfide-bonded, and lack light-chain bands at <code>25 kDa</code>.
+        and LC-MS/MS: heavy-chain-only <code>H1</code> homodimers should migrate at ~80–90 kDa non-reduced
+        (vs ~150 kDa for conventional IgG), drop to ~40–45 kDa upon DTT reduction if
+        <code>Cys232–Cys232</code> is disulfide-bonded, and lack light-chain bands at 25 kDa.
       </div>
     </details>
 
     <details class="qa">
-      <summary>Caveat 3 — Short-read insert limit on full-length <code>Cys47 × 1-Cys CDR3</code> co-occurrence</summary>
+      <summary>Caveat 3: Short-read insert limit on full-length <code>Cys47 × 1-Cys CDR3</code> co-occurrence</summary>
       <div class="qa-body">
-        Because <code>H1</code>'s <code>16-aa</code> median <code>CDR3</code> pushes <code>FR2</code> ~<code>205 bp</code>
-        upstream of <code>J→CH2</code>, zero-hop <code>90-bp</code> pairs rarely span both <code>FR2</code> and the entire
+        Because <code>H1</code>'s 16-aa median <code>CDR3</code> pushes <code>FR2</code> ~205 bp
+        upstream of <code>J→CH2</code>, zero-hop 90-bp pairs rarely span both <code>FR2</code> and the entire
         <code>CDR3</code> through <code>WGQGT</code> simultaneously. <strong>Decisive test:</strong> Full-length PacBio HiFi
-        or Nanopore <code>IGH</code> Iso-Seq on hippo B cells to directly test the <code>2×2</code> co-occurrence of
+        or Nanopore <code>IGH</code> Iso-Seq on hippo B cells to directly test the 2×2 co-occurrence of
         <code>Cys47</code> with <code>1-Cys CDR3</code> loops and neo-hinges on individual full-length molecules.
       </div>
     </details>
@@ -778,9 +778,9 @@
       <div class="qa-body">
         Two fresh-context QC passes audited this work independently: <code>qc-c111-1</code> re-ran all 4 Python audit
         scripts (0 reproducibility diffs), checked all 42 zero-hop clones and 17 Fc genes line-by-line, verified primary
-        read pairs for <code>G1 (H2)</code> (<code>29634327</code>) and <code>H1_M1</code> (<code>369325</code>),
+        read pairs for <code>G1 (H2)</code> (29634327) and <code>H1_M1</code> (369325),
         visually inspected all 3 PNG figures, and ran a full leak scan including binary <code>.pse</code> sessions
-        (0 leaks) — integrating three critical fixes: (1) <code>WGxG</code>-anchored <code>IGHJ</code> junction parsing
+        (0 leaks), integrating three critical fixes: (1) <code>WGxG</code>-anchored <code>IGHJ</code> junction parsing
         (fixing germline <code>WGHGLRVFVST</code> and capturing 34 hidden <code>H1</code> exon–intron tandem
         duplications), (2) codon-level Needleman–Wunsch alignment (fixing 2-aa somatic <code>CDR2</code> indels in two
         <code>CONV_IgG</code> clones, making <code>H1</code> vs <code>CONV_IgG</code> <code>FR2 R/S</code> directly
@@ -834,72 +834,72 @@ const DEBRIEF = {
   genomics: {
     accent: "teal",
     did: [
-      "Scanned <code>1,136 Gb</code> of whole-genome reads across 5 common hippos (4 SRA BioProjects) plus 2 VGP reference assemblies (<code>GCF_030028045.1</code>, <code>GCA_030028035.1</code>).",
-      "Compared against <code>812 Gb</code> of pygmy hippo reads + 2 assemblies (<code>GCA_964059215.1</code>, <code>GCA_023065765.1</code>).",
-      "Used exact k-mer matching across 3 <code>H1</code> signatures: the <code>1,091-bp</code> <code>CH1</code> deletion breakpoint, the <code>GT→AT</code> hinge splice-donor loss, and <code>CH2</code> nucleotide <code>A93</code>."
+      "Scanned 1,136 Gb of whole-genome reads across 5 common hippos (4 SRA BioProjects) plus 2 VGP reference assemblies (<code>GCF_030028045.1</code>, <code>GCA_030028035.1</code>).",
+      "Compared against 812 Gb of pygmy hippo reads + 2 assemblies (<code>GCA_964059215.1</code>, <code>GCA_023065765.1</code>).",
+      "Used exact k-mer matching across 3 <code>H1</code> signatures: the 1,091-bp <code>CH1</code> deletion breakpoint, the <code>GT→AT</code> hinge splice-donor loss, and <code>CH2</code> nucleotide <code>A93</code>."
     ],
     found: [
-      "All 5 common hippos carried the exact deletion breakpoint (<code>195</code> reads), <code>GT→AT</code> hinge loss (<code>254</code> reads in 4 animals), and <code>A93</code> (<code>244</code> reads).",
-      "<strong>Zero</strong> pygmy hippo reads carried any of the three markers (vs <code>26</code> and <code>33</code> expected in two deeply sequenced controls).",
+      "All 5 common hippos carried the exact deletion breakpoint (195 reads), <code>GT→AT</code> hinge loss (254 reads in 4 animals), and <code>A93</code> (244 reads).",
+      "<strong>Zero</strong> pygmy hippo reads carried any of the three markers (vs 26 and 33 expected in two deeply sequenced controls).",
       "<em>Brief caveat:</em> Noted in one sentence that a second IgG gene lost <code>CH1</code> before the common/pygmy hippo split, without characterizing its structure or expression."
     ],
     added: [
       "Verified <strong>0 assembly gaps</strong> across the 733.7-kb common hippo IGH locus (and 1.50-Mb Hap2) and <strong>0/4,000 bp</strong> divergence between diploid Hap1 and Hap2 on <code>H1</code> (homozygous, fixed, <code>dN/dS = 0.17–0.30</code>).",
       "Mapped the complete <strong>17-gene EU-numbered Fc matrix</strong> across both species: uncovered exapted lower-hinge <strong><code>Cys232</code></strong>, <code>H1</code>-unique Fc-silencing <strong><code>P329Q</code></strong>, intact <strong><code>FcRn</code></strong>, and hippo-wide <code>R409</code>.",
-      "Fully characterized their 'second gene' (<code>G1 / H2</code>): 4 tandem Cys-rich hinges (<strong>18 Cys</strong>), <code>100.0%</code> (<code>0/327</code>) <code>CH2</code> identity with pygmy hippo, present in all 5 WGS genomes (<code>1.0–1.9×</code> vs <code>TMEM121</code> in all 4 covered runs), lacking FcRn (<code>H435P</code>)."
+      "Fully characterized their 'second gene' (<code>G1 / H2</code>): 4 tandem Cys-rich hinges (<strong>18 Cys</strong>), 100.0% (0/327) <code>CH2</code> identity with pygmy hippo, present in all 5 WGS genomes (1.0–1.9× vs <code>TMEM121</code> in all 4 covered runs), lacking FcRn (<code>H435P</code>)."
     ]
   },
   rnaseq: {
     accent: "verm",
     did: [
-      "Analyzed <code>SRR2183469</code> (paired <code>2×90 bp</code> HiSeq 2000 RNA-seq from pooled tissues of 1 adult female common hippo), plus skin/other runs and livestock/camel comparators.",
+      "Analyzed <code>SRR2183469</code> (paired 2×90 bp HiSeq 2000 RNA-seq from pooled tissues of 1 adult female common hippo), plus skin/other runs and livestock/camel comparators.",
       "Classified deduplicated read pairs at the <code>J→CH2</code> vs <code>Hinge→CH2</code> splice junctions and tested physical pairing with <code>CH2 A93</code>.",
-      "Grouped V lineages by initial CDR3 amino acids to tally <code>FR2</code> residues <code>44/47/103</code>, and ran an exploratory scan for in-frame junction insertions."
+      "Grouped V lineages by initial CDR3 amino acids to tally <code>FR2</code> residues 44/47/103, and ran an exploratory scan for in-frame junction insertions."
     ],
     found: [
-      "<code>3,571 / 13,324</code> (<code>27%</code>; <code>16–39%</code> across markers) of spliced <code>CH2</code> reads lacked both <code>CH1</code> and hinge, with <code>309/310</code> (<code>99.7%</code>) linked to <code>H1 A93</code> vs <code>4/772</code> (<code>0.5%</code>) for conventional IgG.",
-      "<code>17/29</code> (<code>59%</code>) <code>H1</code> lineages had <code>Glu/Asp44</code> (<code>0/26</code> conventional) and <code>22/29</code> (<code>76%</code>) had <code>Cys47</code> (<code>2/26</code> conventional).",
-      "<em>Unresolved paradox:</em> A control comparing <code>J→CH2</code> vs <code>J→CH1</code> gave <strong><code>79%</code></strong> instead of <code>~27%</code> ('largely reflecting uneven read coverage')."
+      "3,571 / 13,324 (27%; 16–39% across markers) of spliced <code>CH2</code> reads lacked both <code>CH1</code> and hinge, with 309/310 (99.7%) linked to <code>H1 A93</code> vs 4/772 (0.5%) for conventional IgG.",
+      "17/29 (59%) <code>H1</code> lineages had <code>Glu/Asp44</code> (0/26 conventional) and 22/29 (76%) had <code>Cys47</code> (2/26 conventional).",
+      "<em>Unresolved paradox:</em> A control comparing <code>J→CH2</code> vs <code>J→CH1</code> gave <strong>79%</strong> instead of ~27% ('largely reflecting uneven read coverage')."
     ],
     added: [
-      "<strong>Solved their 79% paradox:</strong> All 6 active hippo <code>CH1</code> 5′ ends are <code>71.1–73.3%</code> GC vs <code>63.3%</code> on <code>H1 CH2</code> — textbook HiSeq 2000 high-GC dropout!",
-      "<strong>Discovery #1 (Somatic Neo-Hinges):</strong> Quantified their exploratory insertion note across all 3 germline <code>IGHJ</code>s: <strong><code>7.8%</code> of <code>H1</code> clones (<code>95.7%</code> in-frame, <em>P</em> = 4.8×10⁻¹⁹)</strong> evolve flexible <code>J→CH2</code> peptide linkers via <code>VTVSS</code> and AID exon–intron tandem duplications.",
-      "Confirmed active transcription of <strong><code>G1 (H2)</code></strong> (<code>J→H3→H4→CH2</code>) and exact <strong><code>H1_M1</code></strong> membrane BCR splicing (<code>0/180</code> mm on read pair <code>369325</code>)."
+      "<strong>Solved their 79% paradox:</strong> All 6 active hippo <code>CH1</code> 5′ ends are 71.1–73.3% GC vs 63.3% on <code>H1 CH2</code>, matching classic HiSeq 2000 high-GC dropout.",
+      "<strong>Discovery #1 (Somatic Neo-Hinges):</strong> Quantified their exploratory insertion note across all 3 germline <code>IGHJ</code>s: <strong>7.8% of <code>H1</code> clones (95.7% in-frame, <em>P</em> = 4.8×10⁻¹⁹)</strong> evolve flexible <code>J→CH2</code> peptide linkers via <code>VTVSS</code> and AID exon–intron tandem duplications.",
+      "Confirmed active transcription of <strong><code>G1 (H2)</code></strong> (<code>J→H3→H4→CH2</code>) and exact <strong><code>H1_M1</code></strong> membrane BCR splicing (0/180 mm on read pair 369325)."
     ]
   },
   docking: {
     accent: "indigo",
     did: [
-      "Selected <code>23</code> <code>H1</code> V domains carrying a single CDR3 cysteine to test whether <code>H1</code> V domains can still dock with hippo light chains (<code>VL</code>).",
-      "Because <code>2×90 bp</code> RNA-seq reads didn't span full V domains, they <strong>filled in missing framework residues from germline V genes</strong>.",
-      "Predicted heavy+light complexes with <strong>ESMFold2</strong> (3 seeds, MSA-free) and scored the interface with <code>ipSAE</code> against <code>14</code> conventional hippo VHs (<code>0.43–0.91</code>) and camelid VHHs (<code>0.01–0.02</code>)."
+      "Selected 23 <code>H1</code> V domains carrying a single CDR3 cysteine to test whether <code>H1</code> V domains can still dock with hippo light chains (<code>VL</code>).",
+      "Because 2×90 bp RNA-seq reads didn't span full V domains, they <strong>filled in missing framework residues from germline V genes</strong>.",
+      "Predicted heavy+light complexes with <strong>ESMFold2</strong> (3 seeds, MSA-free) and scored the interface with <code>ipSAE</code> against 14 conventional hippo VHs (0.43–0.91) and camelid VHHs (0.01–0.02)."
     ],
     found: [
-      "<strong>Inconclusive result:</strong> Although the <code>23</code> germline-filled <code>H1</code> domains had a low median <code>ipSAE = 0.14</code>, the 4 most completely sequenced <code>H1</code> domains split evenly — <strong>2 docked poorly (<code>0.01, 0.38</code>) and 2 docked well (<code>0.58, 0.70</code>)</strong>.",
+      "<strong>Inconclusive result:</strong> Although the 23 germline-filled <code>H1</code> domains had a low median <code>ipSAE = 0.14</code>, the 4 most completely sequenced <code>H1</code> domains split evenly: <strong>2 docked poorly (0.01, 0.38) and 2 docked well (0.58, 0.70)</strong>.",
       "One of three conventional cattle positive controls also failed to dock (<code>ipSAE = 0.03</code>).",
       "<em>Candid conclusion:</em> 'The models therefore leave open whether expressed H1 chains pair with light chains.'"
     ],
     added: [
-      "<strong>Zero-hop single-molecule FR2 proof (<code>n = 42</code> clones):</strong> We did not re-dock Anthropic's 4 specific clones, instead bypassing germline fill-in directly on physical read pairs: <code>H1</code> carries <code>73.7%</code> (<code>14/19</code>) <code>E/D44</code> vs <code>0%</code> in Conv. IgG &amp; IgM (<em>P</em> = 2.2×10⁻⁷) — including <strong>5/19 clones with 100% somatic <code>Asp44</code></strong> (invisible in germline fill-ins) — while <code>5/19</code> (<code>26.3%</code>) retain conventional <code>Gly44</code>, consistent with a mixed docking split on a 4-clone sample.",
-      "<strong>Why ESMFold2 went 2 vs 2 (<code>PDB: 7EO0</code> twist):</strong> Direct crystal inspection of cattle Fab <code>7EO0</code> shows <code>H:Cys47–H:Cys106</code> (<code>2.04 Å</code>) <em>still pairs tightly with VL</em> (63 contacts; <code>Leu45↔Phe102 = 2.91 Å</code>). <code>Cys47</code> alone isn't enough — <code>FR2 44/45</code> hydrophilization + <code>16 aa</code> CDR3 drives VL ejection.",
-      "Confirmed relaxed/positive selection on <code>H1</code> <code>FR2</code> (<code>R/S = 1.00</code> vs <code>0.20</code> in Conv. IgG, <em>P</em> = 0.049)."
+      "<strong>Zero-hop single-molecule FR2 proof (n = 42 clones):</strong> We did not re-dock Anthropic's 4 specific clones, instead bypassing germline fill-in directly on physical read pairs: <code>H1</code> carries 73.7% (14/19) <code>E/D44</code> vs 0% in Conv. IgG &amp; IgM (<em>P</em> = 2.2×10⁻⁷), including <strong>5/19 clones with 100% somatic <code>Asp44</code></strong> (invisible in germline fill-ins), while 5/19 (26.3%) retain conventional <code>Gly44</code>, consistent with a mixed docking split on a 4-clone sample.",
+      "<strong>Why ESMFold2 went 2 vs 2 (<code>PDB: 7EO0</code> twist):</strong> Direct crystal inspection of cattle Fab <code>7EO0</code> shows <code>H:Cys47–H:Cys106</code> (2.04 Å) <em>still pairs tightly with VL</em> (63 contacts; <code>Leu45↔Phe102 = 2.91 Å</code>). <code>Cys47</code> alone isn't enough; <code>FR2 44/45</code> hydrophilization and a 16 aa CDR3 drive VL ejection.",
+      "Confirmed relaxed/positive selection on <code>H1</code> <code>FR2</code> (<code>R/S = 1.00</code> vs 0.20 in Conv. IgG, <em>P</em> = 0.049)."
     ]
   },
   phylo: {
     accent: "teal",
     did: [
-      "Searched <code>82</code> genome assemblies across <code>23</code> artiodactyl/cetacean families for <code>CH1</code> exons upstream of <code>CH2</code> (Smith–Waterman), plus <code>137</code> assemblies for <code>Glu44</code>/<code>Cys47</code> germline V genes.",
+      "Searched 82 genome assemblies across 23 artiodactyl/cetacean families for <code>CH1</code> exons upstream of <code>CH2</code> (Smith–Waterman), plus 137 assemblies for <code>Glu44</code>/<code>Cys47</code> germline V genes.",
       "Compared camelid <code>CH1</code> loss (splice-donor point mutation) vs hippo <code>H1</code> loss (full genomic deletion).",
       "Proposed <strong>two open follow-up questions</strong>: (1) does <code>Cys47</code> tether CDR3 via a disulfide? and (2) without a hinge, does <code>H1</code> swap halves like human IgG4 to become bispecific?"
     ],
     found: [
-      "<code>66/67</code> whale IgGs and <code>99/100</code> ruminant IgGs retain a <code>CH1</code>-like exon (the 2 misses were draft assemblies), ruling out shared inheritance with camelids.",
+      "66/67 whale IgGs and 99/100 ruminant IgGs retain a <code>CH1</code>-like exon (the 2 misses were draft assemblies), ruling out shared inheritance with camelids.",
       "Hippos and camelids lost <code>CH1</code> via completely different mutational mechanisms.",
       "Left both structural follow-ups (CDR3–Cys47 tethering and IgG4-like Fab-arm exchange) as open hypotheses."
     ],
     added: [
-      "<strong>Answered Follow-up #2 directly:</strong> <code>H1</code> is <em>not</em> a disulfide-free Fab-arm-exchanging IgG4 mimic — it retains ancestral lower-hinge <strong><code>Cys232</code></strong> (<code>9.90 Å</code> across the mobile <code>1HZH</code> neck), <code>R409</code> is shared by all 17 hippo IgGs, and <code>H1</code> instead achieves non-inflammatory blocking via <strong>unique <code>P329Q</code></strong>!",
-      "<strong>Quantified Follow-up #1:</strong> Common hippo germline <code>VH</code> expanded <code>Cys47</code> to <strong><code>37.7%</code> (<code>20/53</code>, 19/20 functional RSS)</strong> vs <code>2.6%</code> in 5 outgroups (<em>P</em> = 1.2×10⁻⁷), confirmed at <code>18–34×</code> uncollapsed WGS copy number (<code>0×</code> in pygmy hippo), with <strong><code>24.4%</code> of expressed <code>H1</code> CDR3s</strong> carrying a lone Cys (<code>11×</code> Conv. IgG)."
+      "<strong>Answered Follow-up #2 directly:</strong> <code>H1</code> is <em>not</em> a disulfide-free Fab-arm-exchanging IgG4 mimic; it retains ancestral lower-hinge <strong><code>Cys232</code></strong> (9.90 Å across the mobile <code>1HZH</code> neck), <code>R409</code> is shared by all 17 hippo IgGs, and <code>H1</code> instead achieves non-inflammatory blocking via <strong>unique <code>P329Q</code></strong>.",
+      "<strong>Quantified Follow-up #1:</strong> Common hippo germline <code>VH</code> expanded <code>Cys47</code> to <strong>37.7% (20/53, 19/20 functional RSS)</strong> vs 2.6% in 5 outgroups (<em>P</em> = 1.2×10⁻⁷), confirmed at 18–34× uncollapsed WGS copy number (0× in pygmy hippo), with <strong>24.4% of expressed <code>H1</code> CDR3s</strong> carrying a lone Cys (11× Conv. IgG)."
     ]
   }
 };
@@ -949,7 +949,7 @@ const ARCH = {
       ["ER checkpoint (BiP)", "Intact <code>CH1</code> holds heavy chain in ER until <code>VL–CL</code> light chain pairs."],
       ["Hinge & disulfides", "Canonical hinge exon + lower-hinge <code>Cys232</code> inside <code>CH2</code>."],
       ["Fc effector & half-life", "Intact <code>P329</code> (FcγR/C1q active) and intact <code>I253/H310/H435</code> (long FcRn half-life)."],
-      ["Variable domain", "Short <code>8 aa</code> median CDR3; strict purifying selection on <code>FR2</code> (<code>R/S = 0.20</code>)."]
+      ["Variable domain", "Short 8 aa median CDR3; strict purifying selection on <code>FR2</code> (<code>R/S = 0.20</code>)."]
     ]
   },
   camel: {
@@ -959,33 +959,33 @@ const ARCH = {
     summary: "Convergent reference (~40 Mya). The <code>CH1</code> exon is <em>still present in genomic DNA</em>, but a <code>G→A</code> splice-donor mutation forces mRNA splicing to skip <code>CH1</code> directly from <code>V–D–J</code> to a long Cys-rich hinge.",
     bullets: [
       ["How CH1 is lost", "<strong>Splice-donor point mutation</strong> (<code>G→A</code>); <code>CH1</code> remains a pseudo-exon in DNA."],
-      ["Hinge & disulfides", "Long Cys-rich hinge exon (<code>APELLGGP</code> in <code>CH2</code> — <strong>no</strong> <code>Cys232</code>)."],
+      ["Hinge & disulfides", "Long Cys-rich hinge exon (<code>APELLGGP</code> in <code>CH2</code>, with <strong>no</strong> <code>Cys232</code>)."],
       ["How VL is ejected", "Dedicated germline <code>VHH</code> genes encoding hydrophilic <strong>FERG</strong> (<code>F37-E44-R45-G47</code>)."],
       ["Fc effector & half-life", "Intact <code>P329</code> and intact <code>FcRn</code> (<code>H435</code>)."]
     ]
   },
   h1: {
-    color: "#c85228", wash: "#f9ece6", title: "Common Hippo H1 (G3 — Common-Hippo-Specific)",
+    color: "#c85228", wash: "#f9ece6", title: "Common Hippo H1 (G3, Common-Hippo-Specific)",
     hasCH1: false, ch1Skip: false, hasHinge: false, multiHinge: false, hasVL: false,
     hasCys232: true, q329: true, fcrn: true,
-    summary: "Homozygous (<code>0/4,000</code> Hap1/Hap2 diffs) <code>1,091-bp</code> genomic deletion of <code>CH1</code> + <code>GT→AT</code> (<code>ATAAT</code>) hinge-donor loss, so <code>V–D–J</code> splices directly to <code>CH2</code> (~25–35% of spleen IgG).",
+    summary: "Homozygous (0/4,000 Hap1/Hap2 diffs) 1,091-bp genomic deletion of <code>CH1</code> + <code>GT→AT</code> (<code>ATAAT</code>) hinge-donor loss, so <code>V–D–J</code> splices directly to <code>CH2</code> (~25–35% of spleen IgG).",
     bullets: [
       ["How CH1 is lost", "<strong>1,091-bp genomic deletion</strong> (absent in pygmy hippo) + hinge exon skipped."],
-      ["Compensatory neck", "Exapted lower-hinge <strong><code>Cys232</code></strong> (<code>9.90 Å</code>) + somatic <strong>neo-hinges</strong> in <code>7.8%</code> of clones!"],
+      ["Compensatory neck", "Exapted lower-hinge <strong><code>Cys232</code></strong> (9.90 Å) + somatic <strong>neo-hinges</strong> in 7.8% of clones!"],
       ["Fc remodeling", "Unique Fc-silencing <strong><code>P329Q</code> (<code>GLQAP</code>)</strong> + intact <strong><code>FcRn</code> (<code>H435</code>)</strong> + <code>M1</code> BCR spliced."],
-      ["Variable domain", "<code>20×</code> expanded germline <code>Cys47</code> + <code>74%</code> expressed <code>Glu/Asp44</code> (incl. somatic <code>D44</code>) + <code>16 aa</code> CDR3."]
+      ["Variable domain", "20× expanded germline <code>Cys47</code> + 74% expressed <code>Glu/Asp44</code> (incl. somatic <code>D44</code>) + 16 aa CDR3."]
     ]
   },
   h2: {
-    color: "#4c5b8c", wash: "#edf0f8", title: "Ancestral Hippo H2 (G1 — Common + Pygmy Hippo)",
+    color: "#4c5b8c", wash: "#edf0f8", title: "Ancestral Hippo H2 (G1, Common + Pygmy Hippo)",
     hasCH1: false, ch1Skip: false, hasHinge: true, multiHinge: true, hasVL: false,
     hasCys232: false, q329: false, fcrn: false,
-    summary: "An <em>older, independent</em> CH1-less IgG gene (<code>~2.2 kb</code> deletion) shared by both common and pygmy hippos (<code>0/327</code> <code>CH2</code> nt diffs across ~6–8 Mya!) with <strong>4 tandem Cys-rich hinges (18 Cys)</strong> — still expressed at ~0.3%.",
+    summary: "An <em>older, independent</em> CH1-less IgG gene (~2.2 kb deletion) shared by both common and pygmy hippos (0/327 <code>CH2</code> nt diffs across ~6–8 Mya) with <strong>4 tandem Cys-rich hinges (18 Cys)</strong>, still expressed at ~0.3%.",
     bullets: [
       ["How CH1 is lost", "<strong>~2.2 kb genomic deletion</strong> pre-dating the common/pygmy hippo split."],
-      ["Quadruplicated hinge", "<code>4</code> tandem exons (<code>60+33+42+54 bp</code>, <code>18 Cys</code>); productive <code>J→H3→H4→CH2</code> mRNA confirmed."],
+      ["Quadruplicated hinge", "4 tandem exons (60+33+42+54 bp, 18 Cys); productive <code>J→H3→H4→CH2</code> mRNA confirmed."],
       ["Why H1 displaced it", "Carries <strong><code>H435P</code></strong> (breaks FcRn serum recycling) + <code>P329T</code> &amp; <code>P232</code>."],
-      ["WGS copy number", "Detected in all 5 common &amp; pygmy hippo WGS genomes (<code>1.0–1.9×</code> <code>TMEM121</code> across all 4 covered runs)."]
+      ["WGS copy number", "Detected in all 5 common &amp; pygmy hippo WGS genomes (1.0–1.9× <code>TMEM121</code> across all 4 covered runs)."]
     ]
   }
 };
@@ -1171,10 +1171,10 @@ renderArch("conv");
 // WIDGET 2: Interactive EU-Numbered Fc Matrix
 // =========================================================================
 const FC_NOTES = {
-  pos232: `<strong class="lead">Lower-hinge EU 232 (<code>A231-C232-E233-T234-P235-G236-G237-P238</code>):</strong> Common hippo <code>H1</code> inherited a pre-existing <code>Cys232</code> at the very start of <code>CH2</code> (also present in hippo <code>G2/G4/G6/G7/G9</code>, dolphin <code>ACELPGGP</code>, and pig, but absent in camelids). In intact human IgG1 (<code>PDB: 1HZH</code>), <code>EU P232</code> sits <code>9.90 Å</code> <code>Cα–Cα</code> across a highly mobile neck (B-factors <code>162–199 Å²</code>), giving <code>H1</code> a built-in cysteine positioned for inter-heavy-chain bonding even without a hinge exon.`,
-  P329: `<strong class="lead">FcγR / C1q Proline Sandwich (EU 329):</strong> Virtually all functional mammalian IgGs conserve <code>Pro329</code> (<code>ALPAP</code> / <code>GLPAP</code>) to dock into Fcγ receptors and activate complement C1q. Among all 9 common hippo IgGs and all FcRn-intact hippo paralogs, <strong>only <code>H1</code></strong> mutated <code>P329 → Q329</code> (<code>GLQAP</code>, 2-bp substitution <code>CCA→CAG</code>) — the exact residue engineered in Fc-silent therapeutic antibodies! (A divergent non-FcRn pygmy paralog <code>Pyg_G6</code> independently carries <code>ALQVP</code>.)`,
-  H435: `<strong class="lead">Neonatal FcRn Recycling (EU I253 / H310 / H435):</strong> IgG antibodies achieve weeks-long serum half-life by binding FcRn at pH 6.0 via <code>I253</code>, <code>H310</code>, and <code>H435</code>. <code>H1</code> retains all three intact, whereas ancestral CH1-less <code>G1 (H2)</code> carries <code>H435P</code> (breaking FcRn binding) — explaining why <code>H1</code> eclipsed <code>G1 (H2)</code> in common hippos.`,
-  R409: `<strong class="lead">CH3 Dimer Interface (EU 409):</strong> Human IgG4 carries <code>R409</code> (instead of IgG1's <code>K409</code>), which weakens CH3 dimerization enough to allow Fab-arm exchange when hinge disulfides are reduced. Remarkably, <strong>all 17 common and pygmy hippo IgGs</strong> carry <code>R409</code> (unlike dolphin/camel <code>K409</code>), meaning <code>R409</code> is a hippo-wide ancestral trait — not an <code>H1</code>-specific Fab-arm-exchange adaptation.`
+  pos232: `<strong class="lead">Lower-hinge EU 232 (<code>A231-C232-E233-T234-P235-G236-G237-P238</code>):</strong> Common hippo <code>H1</code> inherited a pre-existing <code>Cys232</code> at the very start of <code>CH2</code> (also present in hippo <code>G2/G4/G6/G7/G9</code>, dolphin <code>ACELPGGP</code>, and pig, but absent in camelids). In intact human IgG1 (<code>PDB: 1HZH</code>), <code>EU P232</code> sits 9.90 Å <code>Cα–Cα</code> across a highly mobile neck (B-factors 162–199 Å²), giving <code>H1</code> a built-in cysteine positioned for inter-heavy-chain bonding even without a hinge exon.`,
+  P329: `<strong class="lead">FcγR / C1q Proline Sandwich (EU 329):</strong> Virtually all functional mammalian IgGs conserve <code>Pro329</code> (<code>ALPAP</code> / <code>GLPAP</code>) to dock into Fcγ receptors and activate complement C1q. Among all 9 common hippo IgGs and all FcRn-intact hippo paralogs, <strong>only <code>H1</code></strong> mutated <code>P329 → Q329</code> (<code>GLQAP</code>, 2-bp substitution <code>CCA→CAG</code>), the exact residue engineered in Fc-silent therapeutic antibodies. (A divergent non-FcRn pygmy paralog <code>Pyg_G6</code> independently carries <code>ALQVP</code>.)`,
+  H435: `<strong class="lead">Neonatal FcRn Recycling (EU I253 / H310 / H435):</strong> IgG antibodies achieve weeks-long serum half-life by binding FcRn at pH 6.0 via <code>I253</code>, <code>H310</code>, and <code>H435</code>. <code>H1</code> retains all three intact, whereas ancestral CH1-less <code>G1 (H2)</code> carries <code>H435P</code> (breaking FcRn binding), explaining why <code>H1</code> eclipsed <code>G1 (H2)</code> in common hippos.`,
+  R409: `<strong class="lead">CH3 Dimer Interface (EU 409):</strong> Human IgG4 carries <code>R409</code> (instead of IgG1's <code>K409</code>), which weakens CH3 dimerization enough to allow Fab-arm exchange when hinge disulfides are reduced. Remarkably, <strong>all 17 common and pygmy hippo IgGs</strong> carry <code>R409</code> (unlike dolphin/camel <code>K409</code>), meaning <code>R409</code> is a hippo-wide ancestral trait rather than an <code>H1</code>-specific Fab-arm-exchange adaptation.`
 };
 
 function renderFcTable(activeCol) {

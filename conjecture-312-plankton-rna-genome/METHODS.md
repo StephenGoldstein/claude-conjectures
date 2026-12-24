@@ -1,8 +1,8 @@
 # Online Methods: Computational Audit of Anthropic Claude Conjecture #312
 
-**Target Conjecture:** [Claude Conjectures — Genome Gazing #312](https://conjectures.claude.com/genome-gazing/312) (*"Hundreds of single-gene RNAs in plankton may form an RNA genome tenfold larger than any known"*, archived verbatim in [`data/conjecture_312_snapshot_2026-12-20.txt`](data/conjecture_312_snapshot_2026-12-20.txt)).  
+**Target Conjecture:** [Claude Conjectures: Genome Gazing #312](https://conjectures.claude.com/genome-gazing/312) (*"Hundreds of single-gene RNAs in plankton may form an RNA genome tenfold larger than any known"*, archived verbatim in [`data/conjecture_312_snapshot_2026-12-20.txt`](data/conjecture_312_snapshot_2026-12-20.txt)).  
 **Execution Date:** 2026-12-20 to 2026-12-21 (4-worker parallel swarm + coordinator synthesis + AlphaFold 3/Foldseek follow-up + 2 rounds of independent fresh-context QC).  
-**Reproducibility Policy:** Every reported metric, statistic, and figure panel is computed deterministically from public NCBI/ENA/Logan S3 datasets, RCSB PDB structures, and AlphaFold Server / Foldseek outputs via the `3` C programs (`1,912` LOC) and `8` portable Python scripts (`4,618` LOC) archived under `scripts/` (zero hardcoded machine paths; external caches resolved via `C312_CACHE` in `scripts/_paths.py`).
+**Reproducibility Policy:** Every reported metric, statistic, and figure panel is computed deterministically from public NCBI/ENA/Logan S3 datasets, RCSB PDB structures, and AlphaFold Server / Foldseek outputs via the `3` C programs (`1,912` LOC) and `8` portable Python scripts (`4,611` LOC) archived under `scripts/` (zero hardcoded machine paths; external caches resolved via `C312_CACHE` in `scripts/_paths.py`).
 
 ---
 
@@ -72,8 +72,8 @@
 | `ERR1719296_415312` | **Stn 81 ortholog `end_motif_trunc` (`0` DNA)** | `585 aa` (`6/6` oc) | `0.15` / `33.7` (`0`/`0`) | `AFDB50` weak (`0.956`, `0.0072`); `CATH` weak (`0.35`, `0.38`); `BFVD`: `0` | Unresolved low-confidence fold (shallow MSA; `23.3%` Arctic id, no `GDD`) |
 | `ERR1740121_603261` | **Strict 3-ocean motif (`0` DNA)** | `430 aa` (`3/6` oc) | `0.19` / `30.8` (`0`/`0`) | `AFDB50` weak (`0.817`, `1.53`); `BFVD`: `0` | Unresolved low-confidence fold (shallow MSA) |
 | `ERR1719296_824044` (`DxxxxD`) | Stn 67 `comp_shift` (`0` DNA, no motif) | `345 aa` (`5/6` oc incl. Arc) | `0.36` / `41.0` (`17`/`0`; core `54.7`) | `AFDB50` `3′→5′` exo (`0.999`, `0.022`, `q=134–262`) & `DRBM` (`0.992`, `0.0025`); `CATH 3.30.420.10` (`0.992`, `0.019`); `BFVD`: `0` | **Tentative, low-global-confidence** local-core hit to RNase H-like/`3′→5′` exonuclease (not an RdRp; `GFDPLGED` does not align to DEDD active site) |
-| `ERR1719296_97028` (`GDD`) | Stn 67 `comp_shift` (`0` DNA, no motif) | `292 aa` (`5/6` oc) | `0.76` / `78.4` (`211`/`153`) | `AFDB50` *Alexandrium catenella* (`1.0`, `1.58×10⁻¹²`, `56.5%` id) + NDP-sugar transferase (`5.03×10⁻⁹`); `CATH 3.90.550.10` (`1.0`, `9.4×10⁻⁵`); `BFVD`: `0` | High-confidence **GT-A glycosyltransferase** — likely *Alexandrium*-clade host `comp_shift` spillover |
-| `ERR1719296_223169` | **Stn 67 `comp_shift` (DIRECT DNA hit in `ERR599295`!)** | `516 aa` (`6/6` oc) | `0.41` / `58.3` (`207`/`127`) | `AFDB50` *Alexandrium andersonii* (`1.0`, `2.28×10⁻⁸`, `32.6%` id); `CATH 3.80.10.10` (`1.0`, `9.8×10⁻⁶`); `PDB: 7VTP` (`1.0`, `4.2×10⁻⁴`), `3TSR` (`1.0`, `0.011`); `BFVD`: `0` | High-confidence **LRR horseshoe solenoid** — confirmed DNA-positive *Alexandrium*-clade host mRNA spillover |
+| `ERR1719296_97028` (`GDD`) | Stn 67 `comp_shift` (`0` DNA, no motif) | `292 aa` (`5/6` oc) | `0.76` / `78.4` (`211`/`153`) | `AFDB50` *Alexandrium catenella* (`1.0`, `1.58×10⁻¹²`, `56.5%` id) + NDP-sugar transferase (`5.03×10⁻⁹`); `CATH 3.90.550.10` (`1.0`, `9.4×10⁻⁵`); `BFVD`: `0` | High-confidence **GT-A glycosyltransferase** (likely *Alexandrium*-clade host `comp_shift` spillover) |
+| `ERR1719296_223169` | **Stn 67 `comp_shift` (DIRECT DNA hit in `ERR599295`!)** | `516 aa` (`6/6` oc) | `0.41` / `58.3` (`207`/`127`) | `AFDB50` *Alexandrium andersonii* (`1.0`, `2.28×10⁻⁸`, `32.6%` id); `CATH 3.80.10.10` (`1.0`, `9.8×10⁻⁶`); `PDB: 7VTP` (`1.0`, `4.2×10⁻⁴`), `3TSR` (`1.0`, `0.011`); `BFVD`: `0` | High-confidence **LRR horseshoe solenoid** (confirmed DNA-positive *Alexandrium*-clade host mRNA spillover) |
 
 ---
 
@@ -81,15 +81,15 @@
 
 - **Figures (`scripts/make_figures.py`):** Figures 1–3 follow `style/figure_style.py` (`#ffffff` background, hairline `0.85 pt` axes, `#0a8a76` teal / `#c85228` vermilion / `#4c5b8c` indigo palette, IBM Plex Sans typography) and passed programmatic `verify_min_font(fig, min_pt=9.0)` validation plus manual visual inspection of every rendered 300-DPI PNG.
 - **Interactive Explainer (`explainer.html`):** Self-contained HTML/CSS/JS walkthrough embedding verified subsets of `results/*.json`, tested programmatically across all interactive states and zero-leak verified.
-- **Independent Fresh-Context QC — Round 1 (`qc-c312-1`) & Round 2 (`qc-c312-r2-sci`, `qc-c312-r2-pub`):**
+- **Independent Fresh-Context QC (Round 1 `qc-c312-1` and Round 2 `qc-c312-r2-sci`, `qc-c312-r2-pub`):**
   - **Round 1 (`qc-c312-1`, pre-AF3):** Independently audited cross-artifact numeric reconciliation across all `4` pillar JSONs, `README.md`, `METHODS.md`, `explainer.html`, and Figures 1–3, plus SVG font sizes (`≥ 9.0 pt`) and zero-leak checks. Fixed 3 critical + 5 moderate issues (separating `≥10 A in 12 bp` from `A6+`; aligning Stn 81 `4.9×` tandem-vs-BUSCO and `P = 8.4 × 10⁻⁵`/`0.0036` stats; removing hardcoded binary/environment hints; correcting the quoted post-poly(G) tail, Cape Cod Bay `2/172` total, explicit `0/62` [`1/68`] denominator, `.gitignore` `.cache/` coverage, and neutral `ERR6349682` labeling).
-  - **Round 2 (2-reviewer post-AF3 pass — `qc-c312-r2-sci` & `qc-c312-r2-pub`):** Caught and fixed critical AF3 tier/DNA-provenance distinctions (separating strict `end_motif_polyG` `AlkB` `1405350` from Stn 67 `comp_shift` host spillover `97028` and DNA-positive `223169`; tempering low-pTM `824044` [`pTM = 0.36`, core `pLDDT = 54.7`] to a tentative local-core hit and dropping the unsupported DEDD active-site alignment claim), updated Figure 3c labels + fixed the Figure 3d x-tick collision (`>= 9.0 pt` verified), aligned qualitative evidence ratings and `rating-low` styling across `explainer.html`, added `-lz`/`-lm` to the C build commands, and wired `CACHE_DIR` into `scripts/analyze_af3_foldseek.py`.
+  - **Round 2 (2-reviewer post-AF3 pass: `qc-c312-r2-sci` & `qc-c312-r2-pub`):** Caught and fixed critical AF3 tier/DNA-provenance distinctions (separating strict `end_motif_polyG` `AlkB` `1405350` from Stn 67 `comp_shift` host spillover `97028` and DNA-positive `223169`; tempering low-pTM `824044` [`pTM = 0.36`, core `pLDDT = 54.7`] to a tentative local-core hit and dropping the unsupported DEDD active-site alignment claim), updated Figure 3c labels + fixed the Figure 3d x-tick collision (`>= 9.0 pt` verified), aligned qualitative evidence ratings and `rating-low` styling across `explainer.html`, added `-lz`/`-lm` to the C build commands, and wired `CACHE_DIR` into `scripts/analyze_af3_foldseek.py`.
 
 ---
 
 ## 7. Code, Data Manifest, and Reproducibility
 
-All `3` C scanners (`1,912` LOC), `1` tiered cache-builder script (`126` LOC), `8` portable Python scripts (`4,618` LOC, zero hardcoded personal paths), `1` self-contained interactive walkthrough (`explainer.html`), `6` archived data files (`data/`), and `5` machine-readable results JSONs (`results/`) live under `conjecture-312-plankton-rna-genome/`.
+All `3` C scanners (`1,912` LOC), `1` tiered cache-builder script (`126` LOC), `8` portable Python scripts (`4,611` LOC, zero hardcoded personal paths), `1` self-contained interactive walkthrough (`explainer.html`), `6` archived data files (`data/`), and `5` machine-readable results JSONs (`results/`) live under `conjecture-312-plankton-rna-genome/`.
 
 | File | Type (LOC) | Role |
 |---|---:|---|
@@ -103,7 +103,7 @@ All `3` C scanners (`1,912` LOC), `1` tiered cache-builder script (`126` LOC), `
 | `scripts/audit_strand_coabundance.py` | Py (1,053) | Unbiased antisense distributions, SL asymmetry, stoichiometry, Cape Cod Bay & 53-run FLDS dsRNA audit |
 | `scripts/audit_rdrp_core.py` | Py (742) | 20-HMM viral/splipalmivirus RdRp screen, 5× AA-shuffled motif null, `3MMP`/Foldseek, `dN/dS`, & helper census |
 | `scripts/analyze_af3_foldseek.py` | Py (216) | Summarizes AlphaFold 3 Server `model_0.cif`/confidence metrics and 5-DB Foldseek JSON hits (`results/af3_foldseek_dark_core.json`) |
-| `scripts/make_figures.py` | Py (505) | Generates verified `≥ 9.0 pt` *Nature*-style Figures 1–3 (`PNG` 300 DPI + `SVG`) |
+| `scripts/make_figures.py` | Py (498) | Generates verified `≥ 9.0 pt` *Nature*-style Figures 1–3 (`PNG` 300 DPI + `SVG`) |
 | `scripts/extract_telemetry.py` | Py (187) | Reproducible extraction of coded swarm/session time, token/cache counts, tool calls, and LOC inventory |
 | `explainer.html` | HTML/JS | Self-contained interactive walkthrough embedding verified `results/*.json` data and Figures 1–3 |
 

@@ -30,9 +30,9 @@ def load_json(name):
 
 def make_fig1(seg, dna, strd):
     """Figure 1: Segment architecture, paralog-inflation test, and dinoflagellate DNA null control."""
-    fig = plt.figure(figsize=(13.6, 8.6))
+    fig = plt.figure(figsize=(13.6, 8.9))
     gs = fig.add_gridspec(2, 2, height_ratios=[1.0, 1.15], width_ratios=[1.05, 1.0],
-                          hspace=0.40, wspace=0.34)
+                          hspace=0.50, wspace=0.34)
 
     # --- Panel a: Segment terminal architecture & oligo-dT A6+ capture ---
     ax_a = fig.add_subplot(gs[0, 0])
@@ -47,20 +47,20 @@ def make_fig1(seg, dna, strd):
     y1 = 68
     ax_a.text(0, y1 + 14.5, "South Atlantic (Tara Stn 81 & Stn 67; 12-bp panhandle + poly(G))",
               fontsize=9.3, fontweight="bold", color=P["vermilion_dark"])
-    ax_a.add_patch(patches.FancyBboxPatch((0, y1 - 5), 16, 14, boxstyle="round,pad=0.4",
-                                          fc=P["teal_wash"], ec=P["teal"], lw=1.1))
+    ax_a.add_patch(patches.Rectangle((0, y1 - 5), 16, 14,
+                                     fc=P["teal_wash"], ec=P["teal"], lw=1.1))
     ax_a.text(8, y1 + 2, "5' end\nCTCAAG", ha="center", va="center", fontsize=9.0,
               fontweight="bold", color=P["teal_dark"])
-    ax_a.add_patch(patches.FancyBboxPatch((17.8, y1 - 5), 37.5, 14, boxstyle="round,pad=0.4",
-                                          fc=P["vermilion_wash"], ec=P["vermilion"], lw=1.1))
+    ax_a.add_patch(patches.Rectangle((17.8, y1 - 5), 37.5, 14,
+                                     fc=P["vermilion_wash"], ec=P["vermilion"], lw=1.1))
     ax_a.text(36.55, y1 + 2, "Single ORF (~1.3–1.9 kb)\n95% orphan (Stn 81)", ha="center", va="center",
               fontsize=9.0, fontweight="bold", color=P["vermilion_dark"])
-    ax_a.add_patch(patches.FancyBboxPatch((57.1, y1 - 5), 18.5, 14, boxstyle="round,pad=0.4",
-                                          fc=P["indigo_wash"], ec=P["indigo"], lw=1.1))
+    ax_a.add_patch(patches.Rectangle((57.1, y1 - 5), 18.5, 14,
+                                     fc=P["indigo_wash"], ec=P["indigo"], lw=1.1))
     ax_a.text(66.35, y1 + 2, "A-rich\n(74.5%)", ha="center", va="center",
               fontsize=9.0, fontweight="bold", color=P["indigo_dark"])
-    ax_a.add_patch(patches.FancyBboxPatch((77.4, y1 - 5), 22.0, 14, boxstyle="round,pad=0.4",
-                                          fc=P["vermilion"], ec=P["vermilion_dark"], lw=1.1))
+    ax_a.add_patch(patches.Rectangle((77.4, y1 - 5), 22.0, 14,
+                                     fc=P["vermilion"], ec=P["vermilion_dark"], lw=1.1))
     ax_a.text(88.4, y1 + 2, "CTTGAG\n+G₅ [A*]", ha="center", va="center",
               fontsize=9.0, fontweight="bold", color="#ffffff")
     ax_a.text(0, y1 - 12.5,
@@ -71,16 +71,16 @@ def make_fig1(seg, dna, strd):
     y2 = 30
     ax_a.text(0, y2 + 14.5, "Arctic (SRR39733258; ~90-nt 3' UTR + SL-rc panhandle)",
               fontsize=9.3, fontweight="bold", color=P["indigo_dark"])
-    ax_a.add_patch(patches.FancyBboxPatch((0, y2 - 5), 21, 14, boxstyle="round,pad=0.4",
-                                          fc=P["teal_wash"], ec=P["teal"], lw=1.1))
+    ax_a.add_patch(patches.Rectangle((0, y2 - 5), 21, 14,
+                                     fc=P["teal_wash"], ec=P["teal"], lw=1.1))
     ax_a.text(10.5, y2 + 2, "DinoSL\n+CTCAAG", ha="center", va="center",
               fontsize=9.0, fontweight="bold", color=P["teal_dark"])
-    ax_a.add_patch(patches.FancyBboxPatch((22.8, y2 - 5), 42.5, 14, boxstyle="round,pad=0.4",
-                                          fc=P["indigo_wash"], ec=P["indigo"], lw=1.1))
+    ax_a.add_patch(patches.Rectangle((22.8, y2 - 5), 42.5, 14,
+                                     fc=P["indigo_wash"], ec=P["indigo"], lw=1.1))
     ax_a.text(44.05, y2 + 2, "Single ORF (med. 1,490 nt)\n83% orphan (325 families)", ha="center", va="center",
               fontsize=9.0, fontweight="bold", color=P["indigo_dark"])
-    ax_a.add_patch(patches.FancyBboxPatch((67.1, y2 - 5), 32.3, 14, boxstyle="round,pad=0.4",
-                                          fc=P["indigo"], ec=P["indigo_dark"], lw=1.1))
+    ax_a.add_patch(patches.Rectangle((67.1, y2 - 5), 32.3, 14,
+                                     fc=P["indigo"], ec=P["indigo_dark"], lw=1.1))
     ax_a.text(83.25, y2 + 2, "90-nt 3' UTR +\nACAAGCTTGAGC", ha="center", va="center",
               fontsize=9.0, fontweight="bold", color="#ffffff")
     ax_a.text(0, y2 - 12.5,
@@ -134,7 +134,7 @@ def make_fig1(seg, dna, strd):
 
     # --- Panel c: Stn 67 & Stn 81 Same-Filter DNA Depletion vs Single-Copy Dinoflagellate Controls ---
     ax_c = fig.add_subplot(gs[1, 0])
-    fs.panel_label(ax_c, "c", x=-0.12, y=1.04)
+    fs.panel_label(ax_c, "c", x=-0.12, y=1.08)
 
     st67_u = dna["station_67"]["sample_pair1_5_20um"]["logan_u_100pct"]["summary_by_category"]
     st81_u = dna["station_81"]["sample_5_20um"]["logan_u_100pct"]["summary_by_category"]
@@ -157,14 +157,14 @@ def make_fig1(seg, dna, strd):
     ax_c.set_yticklabels([r[0] for r in rows_c], fontsize=9.0)
     ax_c.set_xlim(0, 96)
     ax_c.set_xlabel("Contigs matched in 100% same-filter DNA unitigs (%)")
-    ax_c.set_title("Tara Stn 67 DNA (ERR599295, 168.2M unitigs)", pad=8, fontweight="bold")
-    ax_c.text(32, 0.05, "12.7× DNA/RNA depletion\nvs single-copy BUSCO (P = 0.004)",
-              fontsize=9.0, color=P["vermilion_dark"], fontweight="bold",
-              bbox=dict(boxstyle="round,pad=0.3", fc=P["vermilion_wash"], ec=P["vermilion"], lw=0.8))
+    ax_c.set_title("Tara Stn 67 DNA (ERR599295, 168.2M unitigs)", pad=22, fontweight="bold", loc="left")
+    ax_c.text(0.0, 1.015, "Strict motif+hom: 12.7× DNA/RNA depletion vs single-copy BUSCO (P = 0.004)",
+              transform=ax_c.transAxes, fontsize=9.0, style="italic", color=P["slate"],
+              va="bottom", ha="left")
 
     # --- Panel d: Stn 81 Unitigs + Unpaired Arctic-vs-Stn201 Collapse ---
     ax_d = fig.add_subplot(gs[1, 1])
-    fs.panel_label(ax_d, "d", x=-0.12, y=1.04)
+    fs.panel_label(ax_d, "d", x=-0.12, y=1.08)
 
     arc_c = dna["arctic_vs_stn201"]["logan_c"]["summary_by_category"]
     rows_d = [
@@ -183,23 +183,23 @@ def make_fig1(seg, dna, strd):
         ax_d.text(val + 1.2, yp, f"{val:.1f}%", va="center", ha="left", fontsize=9.0, fontweight="bold")
     ax_d.axhline(2.5, color=P["ink3"], ls="--", lw=0.9)
     ax_d.text(58, 2.75, "Same-filter Stn 81 (269.6M u/)", ha="right", fontsize=9.0, color=P["ink2"], style="italic")
-    ax_d.text(58, 0.35, "Unpaired Arctic→Stn 201\n(P = 0.48 vs DinoSL, NS)", ha="right", va="center",
-              fontsize=9.0, color=P["indigo_dark"], fontweight="bold",
-              bbox=dict(boxstyle="round,pad=0.3", fc=P["indigo_wash"], ec=P["indigo"], lw=0.8))
     ax_d.set_yticks(y_pos_d)
     ax_d.set_yticklabels([r[0] for r in rows_d], fontsize=9.0)
     ax_d.set_xlim(0, 60)
     ax_d.set_xlabel("Contigs matched in DNA (%)")
-    ax_d.set_title("Stn 81 survival (0/54 non-rep) vs Arctic collapse", pad=8, fontweight="bold")
+    ax_d.set_title("Stn 81 survival (0/54 non-rep) vs Arctic collapse", pad=22, fontweight="bold", loc="left")
+    ax_d.text(0.0, 1.015, "Unpaired Arctic→Stn 201 collapses (P = 0.48 vs DinoSL, NS)",
+              transform=ax_d.transAxes, fontsize=9.0, style="italic", color=P["slate"],
+              va="bottom", ha="left")
 
     return fs.save_figure(fig, str(FIGURES_DIR / "fig1_segments_panhandle_and_dna_null"))
 
 
 def make_fig2(strd):
     """Figure 2: Unbiased antisense replication, SL 5'/3' asymmetry, stoichiometry, and marine dsRNA-seq."""
-    fig = plt.figure(figsize=(13.6, 8.5))
+    fig = plt.figure(figsize=(13.6, 8.9))
     gs = fig.add_gridspec(2, 2, height_ratios=[1.05, 1.0], width_ratios=[1.15, 1.0],
-                          hspace=0.42, wspace=0.32)
+                          hspace=0.52, wspace=0.32)
 
     arc = strd["strand_audit"]["arctic_SRR39733258"]["segments_all_unbiased"]
     host400 = strd["arctic_clean_controls_and_deep_forensics"]["orf_oriented_host400_controls"]
@@ -207,7 +207,7 @@ def make_fig2(strd):
 
     # --- Panel a: Unbiased Per-Segment Antisense Histogram (Arctic SRR39733258) ---
     ax_a = fig.add_subplot(gs[0, 0])
-    fs.panel_label(ax_a, "a", x=-0.10, y=1.04)
+    fs.panel_label(ax_a, "a", x=-0.10, y=1.08)
     hist = arc["per_target_ge_min"]["histogram"]
     bins = ["0%", "(0,2%]", "(2,5%]", "(5,10%]", "(10,20%]", "(20,35%]", "(35,50%]", ">50%"]
     seg_pcts = [100.0 * hist[b] / arc["n_targets_ge_min_frags"] for b in bins]
@@ -232,14 +232,12 @@ def make_fig2(strd):
     ax_a.set_ylim(0, 102)
     ax_a.set_xlabel("Per-segment antisense read fraction (%)")
     ax_a.set_ylabel("Fraction of transcripts (%)")
-    ax_a.set_title("Unbiased Arctic antisense distribution (SRR39733258)", pad=8, fontweight="bold")
-    ax_a.text(7.35, 68,
-              f"Unbiased pooled: {arc['pooled_antisense_pct']:.1f}%\n"
-              f"Bidir-filtered: {arc['bidirectional_filtered_ge5pct']['antisense_pct']:.1f}% (+0.14 pp vs n=196)\n"
-              f"89.3% of segments ≥5%\n"
-              f"MWU P = {mwu_p:.1e}",
-              ha="right", va="top", fontsize=9.0,
-              bbox=dict(boxstyle="round,pad=0.35", fc=P["vermilion_wash"], ec=P["vermilion"], lw=0.8))
+    ax_a.set_title("Unbiased Arctic antisense distribution (SRR39733258)", pad=22, fontweight="bold", loc="left")
+    ax_a.text(0.0, 1.015,
+              f"Pooled {arc['pooled_antisense_pct']:.1f}% (bidir-filtered {arc['bidirectional_filtered_ge5pct']['antisense_pct']:.1f}%, +0.14 pp); "
+              f"89.3% ≥5%; MWU P = {mwu_p:.1e}",
+              transform=ax_a.transAxes, fontsize=9.0, style="italic", color=P["slate"],
+              va="bottom", ha="left")
     ax_a.legend(loc="upper right", bbox_to_anchor=(1.0, 0.99), fontsize=9.0)
 
     # --- Panel b: Full-body 10-decile antisense profile + EXPORTS native strict confirmation ---
@@ -264,7 +262,7 @@ def make_fig2(strd):
 
     # --- Panel c: Spliced-leader 5'/3' strand asymmetry & stoichiometry ---
     ax_c = fig.add_subplot(gs[1, 0])
-    fs.panel_label(ax_c, "c", x=-0.10, y=1.04)
+    fs.panel_label(ax_c, "c", x=-0.10, y=1.08)
     sl = strd["arctic_clean_controls_and_deep_forensics"]["sl_5end_forensics"]
     cats_c = [
         "Host SL ctrl\nsense 5' (n=18)",
@@ -288,19 +286,17 @@ def make_fig2(strd):
     ax_c.set_xticklabels(cats_c, fontsize=9.0)
     ax_c.set_ylim(0, 100)
     ax_c.set_ylabel("Reads extending into dinoSL / poly(U) (%)")
-    ax_c.set_title("5'/3' read-end asymmetry supports SL cap-snatching", pad=8, fontweight="bold")
+    ax_c.set_title("5'/3' read-end asymmetry supports SL cap-snatching", pad=22, fontweight="bold", loc="left")
     sto = strd["stoichiometry_and_cross_library"]
-    ax_c.text(3.38, 92,
-              f"Unimodal stoichiometry:\n"
-              f"• Arctic both_ends (n=40): IQR = {sto['arctic_both_ends_n40']['iqr_fold']:.2f}×\n"
-              f"• Stn 81 poly(G) (n=54): IQR = {sto['st81_end_motif_polyG_n54']['iqr_fold']:.2f}×\n"
-              f"• Stn 67 shift IQR: 3.9× tighter than host",
-              ha="right", va="top", fontsize=9.0,
-              bbox=dict(boxstyle="round,pad=0.35", fc=P["teal_wash"], ec=P["teal"], lw=0.8))
+    ax_c.text(0.0, 1.015,
+              f"Stoichiometry IQR: Arctic {sto['arctic_both_ends_n40']['iqr_fold']:.2f}× · "
+              f"Stn 81 {sto['st81_end_motif_polyG_n54']['iqr_fold']:.2f}× · Stn 67 3.9× tighter than host",
+              transform=ax_c.transAxes, fontsize=9.0, style="italic", color=P["slate"],
+              va="bottom", ha="left")
 
     # --- Panel d: Marine dsRNA-seq (53 FLDS runs) depletion paradox ---
     ax_d = fig.add_subplot(gs[1, 1])
-    fs.panel_label(ax_d, "d", x=-0.12, y=1.04)
+    fs.panel_label(ax_d, "d", x=-0.12, y=1.08)
     import re as _re
     ds = strd["marine_dsrna_seq_audit"]["matched_host_control_comparison"]
     def _pct(s):
@@ -347,9 +343,9 @@ def make_fig2(strd):
 
 def make_fig3(rdrp):
     """Figure 3: Split-RdRp falsification, core RNA-metabolism toolkit + dN/dS, and helper-virus census."""
-    fig = plt.figure(figsize=(13.8, 8.6))
+    fig = plt.figure(figsize=(13.8, 9.0))
     gs = fig.add_gridspec(2, 2, height_ratios=[1.0, 1.1], width_ratios=[1.08, 1.0],
-                          hspace=0.44, wspace=0.34)
+                          hspace=0.52, wspace=0.34)
 
     # --- Panel a: Split-point mismatch schematic & PDB 3MMP palm triad ---
     ax_a = fig.add_subplot(gs[0, 0])
@@ -364,13 +360,13 @@ def make_fig3(rdrp):
     y1 = 68
     ax_a.text(0, y1 + 14.5, "Authentic fungal & marine Splipalmiviruses (splits at Motif B | C):",
               fontsize=9.2, fontweight="bold", color=P["teal_dark"])
-    ax_a.add_patch(patches.FancyBboxPatch((0, y1 - 5), 57, 14, boxstyle="round,pad=0.4",
-                                          fc=P["teal_wash"], ec=P["teal"], lw=1.2))
+    ax_a.add_patch(patches.Rectangle((0, y1 - 5), 57, 14,
+                                     fc=P["teal_wash"], ec=P["teal"], lw=1.2))
     ax_a.text(28.5, y1 + 2, "RNA1 (N-half): Motif F – A – B\n(DxxxxxD, 5-aa; MGDPTK)",
               ha="center", va="center", fontsize=9.0, fontweight="bold", color=P["teal_dark"])
     ax_a.text(60.5, y1 + 2, "||", ha="center", va="center", fontsize=12.0, fontweight="bold", color=P["ink"])
-    ax_a.add_patch(patches.FancyBboxPatch((64, y1 - 5), 35, 14, boxstyle="round,pad=0.4",
-                                          fc=P["teal"], ec=P["teal_dark"], lw=1.2))
+    ax_a.add_patch(patches.Rectangle((64, y1 - 5), 35, 14,
+                                     fc=P["teal"], ec=P["teal_dark"], lw=1.2))
     ax_a.text(81.5, y1 + 2, "RNA2 (C-half):\nC (VGDD) – D/E",
               ha="center", va="center", fontsize=9.0, fontweight="bold", color="#ffffff")
 
@@ -378,13 +374,13 @@ def make_fig3(rdrp):
     y2 = 34
     ax_a.text(0, y2 + 14.5, "Conjecture #312 proposed split (Motif A | B; 0/1,946 HMM hits):",
               fontsize=9.2, fontweight="bold", color=P["vermilion_dark"])
-    ax_a.add_patch(patches.FancyBboxPatch((0, y2 - 5), 42, 14, boxstyle="round,pad=0.4",
-                                          fc=P["vermilion_wash"], ec=P["vermilion"], lw=1.2))
+    ax_a.add_patch(patches.Rectangle((0, y2 - 5), 42, 14,
+                                     fc=P["vermilion_wash"], ec=P["vermilion"], lw=1.2))
     ax_a.text(21, y2 + 2, "Half 1: F – A\n(Arctic lacks D_A2!)",
               ha="center", va="center", fontsize=9.0, fontweight="bold", color=P["vermilion_dark"])
     ax_a.text(45.5, y2 + 2, "||", ha="center", va="center", fontsize=12.0, fontweight="bold", color=P["vermilion"])
-    ax_a.add_patch(patches.FancyBboxPatch((49, y2 - 5), 50, 14, boxstyle="round,pad=0.4",
-                                          fc=P["vermilion"], ec=P["vermilion_dark"], lw=1.2))
+    ax_a.add_patch(patches.Rectangle((49, y2 - 5), 50, 14,
+                                     fc=P["vermilion"], ec=P["vermilion_dark"], lw=1.2))
     ax_a.text(74, y2 + 2, "Half 2: B – C (GDD)\n[Foldseek E=6e-6 vs 3MMP 5e-95]",
               ha="center", va="center", fontsize=9.0, fontweight="bold", color="#ffffff")
 
@@ -425,7 +421,7 @@ def make_fig3(rdrp):
 
     # --- Panel c: Pan-oceanic core purifying selection (dN/dS) & RNA-metabolism toolkit ---
     ax_c = fig.add_subplot(gs[1, 0])
-    fs.panel_label(ax_c, "c", x=-0.12, y=1.04)
+    fs.panel_label(ax_c, "c", x=-0.12, y=1.08)
     dnds_raw = rdrp["killer_test_C_core_families_and_dN_dS"]["pan_oceanic_single_copy_dark_core_dN_dS"]
     core_rows = [
         ("415312 (6 oc; motif-backed, pTM 0.15)", dnds_raw["ERR1719296_415312"]["pairwise_dN_dS"]["ERR1740121_vs_ERR1719296"]["dN_dS"], P["indigo"]),
@@ -445,18 +441,15 @@ def make_fig3(rdrp):
     ax_c.set_yticklabels([r[0] for r in core_rows], fontsize=9.0)
     ax_c.set_xlim(0, 1.08)
     ax_c.set_xlabel("Cross-ocean Nei–Gojobori dN/dS (Stn 81 vs Stn 67 / Stn 132)")
-    ax_c.set_title("Conserved core dN/dS & AF3/Foldseek resolution", pad=8, fontweight="bold")
-    ax_c.text(0.97, 0.05,
-              "RNA-repair core (0 capsids; 0/6 AF3 RdRps):\n"
-              "• AlkB repair (AF3, 276 viral BFVD hits)\n"
-              "• KptA (E=2.6e-21), REXO4 (8/8), NPPF\n"
-              "• Viral_helicase1, DEAD, NUDIX, RRM, PPR",
-              ha="right", va="bottom", fontsize=9.0,
-              bbox=dict(boxstyle="round,pad=0.32", fc=P["teal_wash"], ec=P["teal"], lw=0.8))
+    ax_c.set_title("Conserved core dN/dS & AF3/Foldseek resolution", pad=22, fontweight="bold", loc="left")
+    ax_c.text(0.0, 1.015,
+              "RNA-repair core (0 capsids; 0/6 AF3 RdRps): AlkB, KptA, REXO4, NPPF, helicase, NUDIX",
+              transform=ax_c.transAxes, fontsize=9.0, style="italic", color=P["slate"],
+              va="bottom", ha="left")
 
     # --- Panel d: Co-occurring conventional helper virus RdRps & host cellular RdRPs (11 libraries) ---
     ax_d = fig.add_subplot(gs[1, 1])
-    fs.panel_label(ax_d, "d", x=-0.12, y=1.04)
+    fs.panel_label(ax_d, "d", x=-0.12, y=1.08)
     per_lib = rdrp["killer_test_A1_hmm_and_splipalmivirus_comparison"]["helper_virus_and_host_rdrp_census_11_libraries"]["per_library"]
     lib_order = [
         ("SRR39733258", "Arctic\nSRR39733258"),

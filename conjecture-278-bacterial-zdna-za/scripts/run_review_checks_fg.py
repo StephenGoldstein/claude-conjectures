@@ -65,7 +65,7 @@ from audit_followups import (
 # Resolve external cache cleanly without hardcoded personal paths
 def _resolve_ext_cache():
     for cand in (
-        os.environ.get("C278_CACHE_DIR"),
+        os.environ.get("C278_CACHE"),
         os.environ.get("C278_FOLLOWUPS_CACHE"),
         get_cache_dir(),
         os.path.join(os.sep, "tmp", "c278_cache"),

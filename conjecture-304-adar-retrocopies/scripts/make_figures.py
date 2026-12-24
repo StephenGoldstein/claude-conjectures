@@ -54,12 +54,12 @@ def load_all():
 # FIGURE 1: Human GRCh38 Retrocopy Hairpins, ADAR1 Signatures & Follow-up #2 CpG
 # =============================================================================
 def make_fig1(h):
-    fig = plt.figure(figsize=(14.0, 9.2))
-    gs = GridSpec(2, 2, figure=fig, hspace=0.42, wspace=0.30)
+    fig = plt.figure(figsize=(14.0, 9.6))
+    gs = GridSpec(2, 2, figure=fig, hspace=0.50, wspace=0.30)
 
     # Panel a: Substitution spectra across human retrocopy cohorts
     ax = fig.add_subplot(gs[0, 0])
-    panel_label(ax, "a", x=-0.12, y=1.05)
+    panel_label(ax, "a", x=-0.12, y=1.12)
     coh = h["cohorts_polarized_primary_symmetric_nonCpG_nonCpATpG"]
     keys = [
         ("hairpin_two_arm", "Two-arm\nhairpins\n(n=16)"),
@@ -93,12 +93,14 @@ def make_fig1(h):
     ax.set_xticklabels([lbl for _, lbl in keys], fontsize=9.0)
     ax.set_ylim(0, 20.5)
     ax.set_ylabel("Polarized substitution rate (%)", fontsize=10.0)
-    ax.set_title("Human GRCh38 retrocopy substitution spectrum", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("Human GRCh38 retrocopy substitution spectrum", fontsize=10.5, fontweight="bold", loc="left", pad=28)
+    ax.text(0.0, 1.015, "Polarized, symmetric non-CpG / non-CpA-TpG masking across 544 retrocopies",
+            transform=ax.transAxes, style="italic", color=C_SLATE, fontsize=9.0, va="bottom", ha="left")
     ax.legend(loc="upper right", ncol=2, fontsize=9.0)
 
     # Panel b: Leave-top-genes-out sensitivity (two-arm & all-hairpin)
     ax = fig.add_subplot(gs[0, 1])
-    panel_label(ax, "b", x=-0.12, y=1.05)
+    panel_label(ax, "b", x=-0.12, y=1.12)
     lt_two = h["leave_top_genes_out_two_arm"]
     lt_all = h["leave_top_genes_out_all_hairpin"]
     k2 = [0, 1, 2, 3, 5, 7]
@@ -117,17 +119,15 @@ def make_fig1(h):
                 fmt="s--", color=C_CTRL, lw=1.6, ms=5.5, capsize=3.5, label="All hairpins (gene 95% CI)")
     lt5 = lt_two["two_arm_leave_top_5_out"]["remaining"]
     lt5_all_drop = h["leave_top_genes_out_all_hairpin"]["leave_top_5_out"]
-    ax.text(4.8, 11.4,
-            f"Top 5 genes drive {lt5_all_drop['dropped_AG_share_pct']:.1f}% of\n"
-            f"all hairpin A→G ({lt5_all_drop['dropped_excess_share_pct']:.0f}% of excess);\n"
-            f"two-arm holds past top 3, loses sig.\n"
-            f"after top 5 (Wilcox. P={lt5['wilcoxon_copy']['p_two_sided']:.2f}, boot P={lt5['boot_gene_95ci']['p_boot_two_sided']:.3f})",
-            fontsize=9.0, color=C_INK, bbox=dict(boxstyle="round,pad=0.35", fc="#f9f4f1", ec=C_ADAR, lw=0.8))
+    ax.text(0.0, 1.015,
+            f"Top 5 genes drive {lt5_all_drop['dropped_AG_share_pct']:.1f}% of hairpin A→G ({lt5_all_drop['dropped_excess_share_pct']:.0f}% of excess);\n"
+            f"two-arm past top 5: Wilcox. P = {lt5['wilcoxon_copy']['p_two_sided']:.2f}, boot P = {lt5['boot_gene_95ci']['p_boot_two_sided']:.3f}",
+            transform=ax.transAxes, style="italic", color=C_SLATE, fontsize=9.0, va="bottom", ha="left")
     ax.set_xlabel("Top parent genes removed (ranked by hairpin A→G)", fontsize=9.8)
     ax.set_ylabel("Net A→G minus T→C excess (pp)", fontsize=10.0)
     ax.set_xlim(-0.5, 10.7)
     ax.set_ylim(-5.5, 19.5)
-    ax.set_title("Leave-top-genes-out robustness (Anthropic caveat)", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("Leave-top-genes-out robustness", fontsize=10.5, fontweight="bold", loc="left", pad=32)
     ax.legend(loc="lower left", fontsize=9.0)
 
     # Panel c: ADAR1 dsRNA pairing & 5' neighbor specificity (two-arm non-CpA)
@@ -201,8 +201,8 @@ def make_fig1(h):
 # FIGURE 2: Primary RNA-Seq Editing, ADAR1-KO / E912A-KI, Leave-Top-Out & RPE-1
 # =============================================================================
 def make_fig2(r):
-    fig = plt.figure(figsize=(14.0, 9.2))
-    gs = GridSpec(2, 2, figure=fig, hspace=0.44, wspace=0.30)
+    fig = plt.figure(figsize=(14.0, 9.6))
+    gs = GridSpec(2, 2, figure=fig, hspace=0.50, wspace=0.30)
     cond = r["primary_rnaseq_conditions_clean_noncpa"]
 
     # Panel a: Parent mRNA editing across WT vs ADAR1-KD / KO / E912A-KI
@@ -278,7 +278,7 @@ def make_fig2(r):
 
     # Panel c: Follow-up #2 germline/ESC RNA editing at CpA-opp-CpG sites
     ax = fig.add_subplot(gs[1, 0])
-    panel_label(ax, "c", x=-0.12, y=1.05)
+    panel_label(ax, "c", x=-0.12, y=1.12)
     f2 = r["followup2_cpg_restoring_editing"]
     f2_conds = [
         ("Oocytes\n(GV+MII)", "oocyte_pooled"),
@@ -306,12 +306,14 @@ def make_fig2(r):
     ax.set_xticklabels([lbl for lbl, _ in f2_conds], fontsize=9.0)
     ax.set_ylim(0, 29.5)
     ax.set_ylabel("Mean RNA editing rate (%)", fontsize=10.0)
-    ax.set_title("Follow-up #2: Active germline/ESC ADAR1 CpG editing", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("Follow-up #2: Active germline/ESC ADAR1 CpG editing", fontsize=10.5, fontweight="bold", loc="left", pad=28)
+    ax.text(0.0, 1.015, "Parent mRNA editing at CpA sites opposite intact CpG vs UpG controls",
+            transform=ax.transAxes, style="italic", color=C_SLATE, fontsize=9.0, va="bottom", ha="left")
     ax.legend(loc="upper right", fontsize=9.0)
 
     # Panel d: PRJNA1197453 de novo LINE-1 retrocopies (39 events, 0 clusters) + HPRC check
     ax = fig.add_subplot(gs[1, 1])
-    panel_label(ax, "d", x=-0.12, y=1.05)
+    panel_label(ax, "d", x=-0.12, y=1.12)
     pr = r["prjna1197453_denovo_retrocopies"]
     subs = [
         ("A→G\n(ADAR)", pr["denovo_A_to_G"], C_ADAR),
@@ -325,20 +327,15 @@ def make_fig2(r):
     ax.bar(xd, vd, width=0.60, color=[s[2] for s in subs], edgecolor=C_INK, lw=0.6)
     for i, v in enumerate(vd):
         ax.text(i, v + 0.4, str(v), ha="center", va="bottom", fontsize=9.5, fontweight="bold", color=C_INK)
-    ax.text(0.03, 0.94,
-            f"PRJNA1197453 (5 Revio HiFi clones, 12.7M reads):\n"
-            f"• {pr['n_denovo_retrocopies']} clone-private de novo L1 retrocopies (101.4 kb)\n"
-            f"• {pr['denovo_adar_clusters']}/{pr['n_denovo_retrocopies']} ADAR & {pr['denovo_apobec_clusters']}/{pr['n_denovo_retrocopies']} APOBEC3 clusters\n"
-            f"• Only {pr['denovo_with_parent_inv_alu']}/{pr['n_denovo_retrocopies']} from inverted-Alu parents (7.7%)\n"
-            f"• HPRC v2.1 / HGSVC3 (464 haps): 0/96 GRCh38\n"
-            f"  hairpin retrocopies presence/absence polymorphic",
-            transform=ax.transAxes, va="top", ha="left", fontsize=9.0,
-            bbox=dict(boxstyle="round,pad=0.38", fc="#f4f6fa", ec=C_MOD, lw=0.8))
+    ax.text(0.0, 1.015,
+            f"PRJNA1197453 (5 HiFi clones, 12.7M reads): {pr['n_denovo_retrocopies']} de novo L1s (101.4 kb), {pr['denovo_adar_clusters']}/{pr['n_denovo_retrocopies']} clusters\n"
+            f"{pr['denovo_with_parent_inv_alu']}/{pr['n_denovo_retrocopies']} (7.7%) inv.-Alu parents; HPRC/HGSVC3 (464 haps): 0/96 polymorphic",
+            transform=ax.transAxes, style="italic", color=C_SLATE, fontsize=9.0, va="bottom", ha="left")
     ax.set_xticks(xd)
     ax.set_xticklabels([s[0] for s in subs], fontsize=9.0)
-    ax.set_ylim(0, 29.0)
+    ax.set_ylim(0, 20.5)
     ax.set_ylabel("Single-nucleotide substitutions (count)", fontsize=10.0)
-    ax.set_title("De novo LINE-1 retrocopies & HPRC population audit", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("De novo LINE-1 retrocopies & HPRC population audit", fontsize=10.5, fontweight="bold", loc="left", pad=32)
 
     save_figure(fig, str(FIG / "fig2_rna_editing_and_adar1_ko"))
 
@@ -347,12 +344,12 @@ def make_fig2(r):
 # FIGURE 3: Rhesus ZNF669, 8 Mammal Pairs, Exact 35-nt ADAR1 Peak & Follow-up #1
 # =============================================================================
 def make_fig3(m):
-    fig = plt.figure(figsize=(14.0, 9.2))
-    gs = GridSpec(2, 2, figure=fig, hspace=0.42, wspace=0.30)
+    fig = plt.figure(figsize=(14.0, 9.8))
+    gs = GridSpec(2, 2, figure=fig, hspace=0.56, wspace=0.30)
 
     # Panel a: Rhesus ZNF669 natural experiment & phylogenetic independence controls
     ax = fig.add_subplot(gs[0, 0])
-    panel_label(ax, "a", x=-0.12, y=1.05)
+    panel_label(ax, "a", x=-0.12, y=1.12)
     znf = m["pillar3_rhesus_znf669"]
     ind = znf["phylogenetic_independence_tests"]
     r3 = znf["rna_5copies_vs_dna_cons_3arms"]
@@ -376,25 +373,20 @@ def make_fig3(m):
         ax.text(xa[i] - w / 2, va + 0.35, f"{va:.1f}%", ha="center", va="bottom",
                 fontsize=9.0, fontweight="bold" if i < 3 else "normal", color=C_ADAR if i < 3 else C_INK)
         ax.text(xa[i] + w / 2, vt + 0.35, f"{vt:.1f}%", ha="center", va="bottom", fontsize=9.0, color=C_CTRL)
-    ax.text(0.45, 0.94,
-            "5 unrelated flanks (distinct TSDs):\n"
-            "• RNA vs DNA: P = 3.2×10⁻²⁴\n"
-            "• Unique sites: 42 vs 10 (P = 9.1×10⁻⁶)\n"
-            "• Private singletons: 23 vs 8 (P = 0.011)\n"
-            "• 36/78 (46.2%) four-gamete pairs\n"
-            "  → recurrent independent editing",
-            transform=ax.transAxes, va="top", ha="left", fontsize=9.0,
-            bbox=dict(boxstyle="round,pad=0.35", fc="#f9f4f1", ec=C_ADAR, lw=0.8))
+    ax.text(0.0, 1.015,
+            "5 unrelated flanks (distinct TSDs); RNA vs DNA P = 3.2×10⁻²⁴; unique 42 vs 10 (P = 9.1×10⁻⁶)\n"
+            "Private singletons 23 vs 8 (P = 0.011); 36/78 (46.2%) four-gamete pairs",
+            transform=ax.transAxes, style="italic", color=C_SLATE, fontsize=9.0, va="bottom", ha="left")
     ax.set_xticks(xa)
     ax.set_xticklabels([g[0] for g in groups_a], fontsize=9.0)
-    ax.set_ylim(0, 17.5)
+    ax.set_ylim(0, 15.8)
     ax.set_ylabel("Polarized hairpin substitution rate (%)", fontsize=10.0)
-    ax.set_title("Rhesus ZNF669 natural experiment (RNA vs DNA)", fontsize=10.5, fontweight="bold", pad=8)
-    ax.legend(loc="upper left", fontsize=9.0)
+    ax.set_title("Rhesus ZNF669 natural experiment (RNA vs DNA)", fontsize=10.5, fontweight="bold", loc="left", pad=32)
+    ax.legend(loc="upper right", fontsize=9.0)
 
     # Panel b: Cross-mammal young RNA-vs-DNA hairpins across 6 mammalian orders
     ax = fig.add_subplot(gs[0, 1])
-    panel_label(ax, "b", x=-0.12, y=1.05)
+    panel_label(ax, "b", x=-0.12, y=1.12)
     pp = m["pillar3_cross_mammal_hairpins"]["per_pair"]
     order_pairs = [
         ("Rhesus_intra", "Rhesus intra"),
@@ -420,12 +412,14 @@ def make_fig3(m):
     ax.invert_yaxis()
     ax.set_xlim(0, max(ag_m) * 1.48)
     ax.set_xlabel("Polarized substitution rate in young RNA hairpins (%)", fontsize=9.8)
-    ax.set_title("Young RNA hairpins across 6 mammalian orders", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("Young RNA hairpins across 6 mammalian orders", fontsize=10.5, fontweight="bold", loc="left", pad=28)
+    ax.text(0.0, 1.015, "Pooled 0.73% A→G vs 0.46% T→C (P = 1.0×10⁻²⁰); 0/196 DNA control clusters",
+            transform=ax.transAxes, style="italic", color=C_SLATE, fontsize=9.0, va="bottom", ha="left")
     ax.legend(loc="upper right", fontsize=9.0)
 
     # Panel c: Exact 35-nt ADAR1 upstream structural-disruption spacing peak
     ax = fig.add_subplot(gs[1, 0])
-    panel_label(ax, "c", x=-0.12, y=1.05)
+    panel_label(ax, "c", x=-0.12, y=1.17)
     sp = m["pillar3_cross_mammal_hairpins"]["adar1_35nt_spacing"]
     bins = ["5-9", "10-14", "15-19", "20-24", "25-29", "30-34", "35-39", "40-44", "45-49", "50-54"]
     mids = [7, 12, 17, 22, 27, 32, 37, 42, 47, 52]
@@ -444,12 +438,14 @@ def make_fig3(m):
     ax.set_ylabel("Substitution rate (%)", fontsize=10.0)
     ax.set_xlim(4, 55)
     ax.set_ylim(0.05, 1.32)
-    ax.set_title("ADAR1 35-nt spacing peak across 2,846 RNA hairpins", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("ADAR1 35-nt spacing peak across 2,846 RNA hairpins", fontsize=10.5, fontweight="bold", loc="left", pad=32)
+    ax.text(0.0, 1.015, "5-nt bins across distance upstream of stem disruptions; DNA dup ctrl flat (P = 0.10)",
+            transform=ax.transAxes, style="italic", color=C_SLATE, fontsize=9.0, va="bottom", ha="left")
     ax.legend(loc="lower right", fontsize=9.0)
 
     # Panel d: Follow-up #1 — ADAR-seeded retrotransposon subfamilies & L1HS stop codons
     ax = fig.add_subplot(gs[1, 1])
-    panel_label(ax, "d", x=-0.12, y=1.05)
+    panel_label(ax, "d", x=-0.12, y=1.17)
     l1 = m["followup1_retrotransposon_subfamilies"]["human_l1hs_orf_audit"]
     stops = l1["premature_stops_by_mutation"]
     stop_items = [
@@ -469,21 +465,16 @@ def make_fig3(m):
     rat_og = [s["A_pct"] for s in m["followup1_retrotransposon_subfamilies"]["mammal_young_sines"]["Rat_B2_Rn"]["outgroup_polarization"]["sites"].values()]
     tot_stops = sum(stops.values())
     apob_pct = 100.0 * l1["apobec_GA_CT_premature_stops"] / tot_stops
-    ax.text(0.03, 0.95,
-            "Follow-up #1: Outgroup-verified ADAR subfamilies:\n"
-            "• Human AluYh7/9: 19 clust. / 24 AluYh7 (4 A→G, 0 T→C)\n"
-            f"• Horse ERE-1: 24 copies (4/4 A→G, 0/4 5′-G;\n"
-            f"  {min(horse_og):.1f}–{max(horse_og):.1f}% anc. A in E. przewalskii)\n"
-            f"• Rat B2_Rn: 10 copies (6/6 A→G, 5/6 non-G;\n"
-            f"  {min(rat_og):.1f}–{max(rat_og):.1f}% anc. A in R. rattus)\n"
+    ax.text(0.0, 1.015,
+            "Outgroup-verified: AluYh7/9 (19 clust./24 AluYh7; 4 A→G, 0 T→C)\n"
+            f"ERE-1 (24; 4/4 A→G, {min(horse_og):.1f}–{max(horse_og):.1f}% A); B2_Rn (10; 6/6 A→G, {min(rat_og):.1f}–{max(rat_og):.1f}% A)\n"
             f"L1HS ({l1['n_full_length_audited']} copies): 0 ADAR stops vs {apob_pct:.1f}% APOBEC3",
-            transform=ax.transAxes, va="top", ha="left", fontsize=9.0,
-            bbox=dict(boxstyle="round,pad=0.35", fc="#f4f6fa", ec=C_MOD, lw=0.8))
+            transform=ax.transAxes, style="italic", color=C_SLATE, fontsize=9.0, va="bottom", ha="left")
     ax.set_xticks(xd)
     ax.set_xticklabels([s[0] for s in stop_items], fontsize=9.0)
-    ax.set_ylim(0, 212)
+    ax.set_ylim(0, 122)
     ax.set_ylabel("Premature stop codons in 298 L1HS ORFs", fontsize=9.8)
-    ax.set_title("Follow-up #1: ADAR subfamilies & L1HS mobility preservation", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("Follow-up #1: ADAR subfamilies & L1HS stops", fontsize=10.5, fontweight="bold", loc="left", pad=45)
 
     save_figure(fig, str(FIG / "fig3_rhesus_mammals_and_subfamilies"))
 
@@ -492,13 +483,13 @@ def make_fig3(m):
 # FIGURE 4: Comparative ADAR-Loss Natural Experiment & Long-Read DNA Proof
 # =============================================================================
 def make_fig4(a, census):
-    fig = plt.figure(figsize=(14.0, 9.2))
-    gs = GridSpec(2, 2, figure=fig, hspace=0.42, wspace=0.30)
+    fig = plt.figure(figsize=(14.0, 9.8))
+    gs = GridSpec(2, 2, figure=fig, hspace=0.52, wspace=0.30)
     gs_map = a["group_summaries"]
 
     # Panel a: Hairpin-normalized >=15 A->G run rate across ADAR+ vs ADAR- clades
     ax = fig.add_subplot(gs[0, 0])
-    panel_label(ax, "a", x=-0.12, y=1.05)
+    panel_label(ax, "a", x=-0.12, y=1.12)
     clades = [
         ("Free-living flatworms\n(ADAR+, n=4)", gs_map["flatworm_free_all"]["ag_ge15"] / gs_map["flatworm_free_all"]["young_hairpin_5kb_mb"],
          gs_map["flatworm_free_all"]["ag_ge15"], gs_map["flatworm_free_all"]["ag_ge15_adar_motif"], C_ADAR),
@@ -527,11 +518,13 @@ def make_fig4(a, census):
     ax.invert_yaxis()
     ax.set_xlim(0, 56)
     ax.set_xlabel("≥15 A→G runs per Mb of young (≤5 kb) hairpins", fontsize=9.8)
-    ax.set_title("Hairpin-normalized ADAR-loss depletion (38.9×–65.3×)", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("Hairpin-normalized ADAR-loss depletion (38.9×–65.3×)", fontsize=10.5, fontweight="bold", loc="left", pad=32)
+    ax.text(0.0, 1.015, "43 genomes normalized per Mb of young (≤5 kb) hairpin repeats",
+            transform=ax.transAxes, style="italic", color=C_SLATE, fontsize=9.0, va="bottom", ha="left")
 
     # Panel b: Head-to-head flatworm hairpin confound falsification (F. hepatica vs S. mediterranea)
     ax = fig.add_subplot(gs[0, 1])
-    panel_label(ax, "b", x=-0.12, y=1.05)
+    panel_label(ax, "b", x=-0.12, y=1.12)
     sp_by = {row["species"]: row for row in census}
     fw_list = [
         ("S. mediterranea\n(ADAR+)", sp_by["Schmidtea mediterranea"], C_ADAR),
@@ -554,24 +547,20 @@ def make_fig4(a, census):
                 f"{float(r['young_hairpin_5kb_mb']):.2f}\nMb", ha="center", va="bottom", fontsize=9.0, color=C_SLATE)
         ax.text(xb[i] + w / 2, ag15[i] + 1.2, f"{ag15[i]}", ha="center", va="bottom",
                 fontsize=9.5, fontweight="bold", color=C_ADAR if ag15[i] > 0 else C_CTRL)
-    ax.text(0.49, 0.95,
-            "Head-to-head confound test:\n"
-            "ADAR− F. hepatica has 2× MORE\n"
-            "young hairpins (0.75 vs 0.37 Mb)\n"
-            "than ADAR+ S. mediterranea,\n"
-            "yet yields 0 vs 58 (≥15) runs!",
-            transform=ax.transAxes, va="top", ha="left", fontsize=9.0,
-            bbox=dict(boxstyle="round,pad=0.35", fc="#f9f4f1", ec=C_ADAR, lw=0.8))
+    ax.text(0.0, 1.015,
+            "ADAR− F. hepatica has 2× more young hairpins (0.75 vs 0.37 Mb)\n"
+            "than ADAR+ S. mediterranea, yet yields 0 vs 58 (≥15) runs",
+            transform=ax.transAxes, style="italic", color=C_SLATE, fontsize=9.0, va="bottom", ha="left")
     ax.set_xticks(xb)
     ax.set_xticklabels([x[0] for x in fw_list], fontsize=9.0)
-    ax.set_ylim(0, 92)
+    ax.set_ylim(0, 76)
     ax.set_ylabel("Count (≥15 runs) or scaled hairpin Mb", fontsize=9.8)
-    ax.set_title("Flatworm hairpin-content confound falsified", fontsize=10.5, fontweight="bold", pad=8)
-    ax.legend(loc="upper left", fontsize=9.0)
+    ax.set_title("Flatworm hairpin-content confound falsified", fontsize=10.5, fontweight="bold", loc="left", pad=32)
+    ax.legend(loc="upper right", fontsize=9.0)
 
     # Panel c: 5'-G depletion & hairpin-arm enrichment across clades
     ax = fig.add_subplot(gs[1, 0])
-    panel_label(ax, "c", x=-0.12, y=1.05)
+    panel_label(ax, "c", x=-0.12, y=1.12)
     bio = [
         ("ADAR+\nanimals", gs_map["adar_pos_animals"]["pooled_5pG_OR"], gs_map["adar_pos_animals"]["arm_vs_flank_OR"]),
         ("Free-living\nflatworms", gs_map["flatworm_free_all"]["pooled_5pG_OR"], gs_map["flatworm_free_all"]["arm_vs_flank_OR"]),
@@ -591,23 +580,19 @@ def make_fig4(a, census):
         else:
             ax.text(i, v5 + 0.03, f"OR={v5:.2f}", ha="center", va="bottom", fontsize=9.0,
                     fontweight="bold", color=C_INK)
-    ax.text(0.03, 0.94,
-            "ADAR biochemical signatures in ≥8 runs:\n"
-            f"• ADAR+ 5′-G depleted: OR = {gs_map['adar_pos_animals']['pooled_5pG_OR']:.2f} (P = 1.4×10⁻²⁰⁰)\n"
-            f"• ADAR− 5′-G null: OR = {gs_map['adar_neg_animals']['pooled_5pG_OR']:.2f} (P = 0.56)\n"
-            f"• Hairpin-arm restriction: M. lignano OR = 16.8,\n"
-            f"  non-planarians OR = {gs_map['flatworm_free_non_planarian']['arm_vs_flank_OR']:.1f}, ctenophores OR = {gs_map['ctenophores']['arm_vs_flank_OR']:.1f}",
-            transform=ax.transAxes, va="top", ha="left", fontsize=9.0,
-            bbox=dict(boxstyle="round,pad=0.35", fc="#f4f6fa", ec=C_MOD, lw=0.8))
+    ax.text(0.0, 1.015,
+            f"≥8 runs: ADAR+ 5′-G OR = {gs_map['adar_pos_animals']['pooled_5pG_OR']:.2f} (P = 1.4×10⁻²⁰⁰); ADAR− OR = {gs_map['adar_neg_animals']['pooled_5pG_OR']:.2f} (P = 0.56)\n"
+            f"Hairpin-arm OR: M. lignano 16.8, non-planarians {gs_map['flatworm_free_non_planarian']['arm_vs_flank_OR']:.1f}, ctenophores {gs_map['ctenophores']['arm_vs_flank_OR']:.1f}",
+            transform=ax.transAxes, style="italic", color=C_SLATE, fontsize=9.0, va="bottom", ha="left")
     ax.set_xticks(xc)
     ax.set_xticklabels([b[0] for b in bio], fontsize=9.0)
-    ax.set_ylim(0, 1.55)
+    ax.set_ylim(0, 1.18)
     ax.set_ylabel("5′-G odds ratio at mutated A's (<1 = ADAR)", fontsize=9.8)
-    ax.set_title("5′-G depletion & hairpin restriction confirm ADAR", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("5′-G depletion & hairpin restriction confirm ADAR", fontsize=10.5, fontweight="bold", loc="left", pad=32)
 
     # Panel d: Single-molecule long-read chromosomal DNA verification (80 loci)
     ax = fig.add_subplot(gs[1, 1])
-    panel_label(ax, "d", x=-0.12, y=1.05)
+    panel_label(ax, "d", x=-0.12, y=1.12)
     lr = a["longread_dna_verification"]["by_species"]
     lr_items = [
         ("S. mediterranea\n(HiFi CCS)", lr["Schmidtea mediterranea"], C_ADAR),
@@ -622,19 +607,15 @@ def make_fig4(a, census):
         ax.text(i, d["total_spanning_edited_reads"] + 10,
                 f"{d['total_spanning_edited_reads']}:0\n({d['loci_confirmed_ge3x']}/{d['loci_covered_ge3x']} ≥3×)",
                 ha="center", va="bottom", fontsize=9.0, fontweight="bold", color=C_INK)
-    ax.text(0.03, 0.94,
-            "80 loci (strict unique chromosomal flanks):\n"
-            "• 70/70 (≥3×) & 79/79 (≥1×) = 100% CONFIRMED\n"
-            "• 832 edited DNA reads vs 0 ancestral reads\n"
-            "• 37,880 / 38,135 (99.33%) site-level support\n"
-            "  → rules out polishing / RNA artifacts",
-            transform=ax.transAxes, va="top", ha="left", fontsize=9.0,
-            bbox=dict(boxstyle="round,pad=0.35", fc="#edf7f5", ec=C_CTRL, lw=0.8))
+    ax.text(0.0, 1.015,
+            "80 unique-flank loci: 70/70 (≥3×) & 79/79 (≥1×) confirmed\n"
+            "832 edited vs 0 ancestral reads; 37,880/38,135 (99.33%) site support",
+            transform=ax.transAxes, style="italic", color=C_SLATE, fontsize=9.0, va="bottom", ha="left")
     ax.set_xticks(xd)
     ax.set_xticklabels([it[0] for it in lr_items], fontsize=9.0)
-    ax.set_ylim(0, 790)
+    ax.set_ylim(0, 525)
     ax.set_ylabel("Spanning single-molecule edited reads (0 anc.)", fontsize=9.8)
-    ax.set_title("Long-read chromosomal DNA confirmation (80 loci)", fontsize=10.5, fontweight="bold", pad=8)
+    ax.set_title("Long-read chromosomal DNA confirmation (80 loci)", fontsize=10.5, fontweight="bold", loc="left", pad=32)
 
     save_figure(fig, str(FIG / "fig4_adar_loss_and_longreads"))
 
