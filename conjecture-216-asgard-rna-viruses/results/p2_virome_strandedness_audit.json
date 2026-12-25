@@ -1,0 +1,1014 @@
+{
+  "conjecture": 216,
+  "pillar": 2,
+  "title": "Viral identity, RdRp phylogeny, genome architecture (Follow-up #2), dsRNA strandedness, and Aarhus Bay DNA absence",
+  "viral_recovery": {
+    "pinned_logan_rna_runs_scanned": 19,
+    "total_contigs_scanned_seed_spacer": 48547849,
+    "contigs_ge1000nt_profile_scanned": 100908,
+    "orfs_ge150aa_profile_scanned": 220251,
+    "lineage_1_bonafide_contigs_e1e10": 56,
+    "lineage_1_complete_4orf_genomes": 15,
+    "lineage_1_runs_with_hits": {
+      "SRR11829260": 36,
+      "SRR7286715": 5,
+      "SRR26215706": 5,
+      "SRR26215707": 3,
+      "SRR31926144": 2,
+      "DRR851383": 2,
+      "SRR31926116": 1,
+      "SRR25689500": 1,
+      "SRR31926143": 1
+    },
+    "durnavirales_curated_contigs": 35,
+    "durnavirales_aarhus_monophyletic_clade_n": 6,
+    "durnavirales_aarhus_blast_group_n": 8,
+    "durnavirales_rdrp4_total_hits_e1e4": 314,
+    "durnavirales_rdrp4_orfs_ge300aa_e1e5": 267,
+    "durnavirales_runs_with_curated_hits": {
+      "SRR11829260": 17,
+      "SRR7286715": 5,
+      "SRR26215707": 5,
+      "SRR11829101": 4,
+      "SRR11828459": 2,
+      "DRR851383": 1,
+      "SRR26215706": 1
+    },
+    "rdrp_pfam_hits_lineage_1": "0 hits at E<=1e-2 across 13 Riboviria RdRp Pfam HMMs (PF00680, PF00978, PF00998, PF02123, PF07925, PF04196, PF04197, PF05919, PF00972, PF00946, PF08467, PF00602, PF12426)",
+    "lineage_1_rdrp_motifs_23seq_msa": {
+      "motif_C_col1471_global": "ILGDD (22/22 full-length L1 aligned to exact same col 1471 as Partitiviridae, Picobirnaviridae, Amalgaviridae, Curvulaviridae, Totiviridae, Leviviricetes, Picornavirales)",
+      "motif_B_col1395_global": "SGVGPTSD[F/W/V][D/T]M (variant SGx3Tx3D, aligned to canonical SGx3Tx3N/D)",
+      "motif_A_divergence": "Divergent upstream GDW/GEW/GDF motif; does not align cleanly to canonical Dx4[D/S] at global col 1200-1209, explaining Pfam HMM miss"
+    },
+    "p1_cross_check": {
+      "SRR31926116_17168": "Confirmed Lineage 1 (3,038 nt; partial ORF1 284aa + ORF2 129aa + ORF3 94aa + RdRp 524aa GDD); SRR31926144_523027 (1,171 nt) extends ORF1 882 nt upstream at 99.65% nt id",
+      "SRR11828459_406626_and_SRR11829260_1827604": "Lineage 1 fragments (100% id to each other over 177 nt; 73-76% aa id to L1 SRR11829260_250025)",
+      "SRR31926116_13842": "Non-RdRp/non-L1 604 aa ORF with N-term signal peptide + C-term TM anchor + WD-like repeats; hit by short GC-outlier Type I contig JAHLWS010000003.1 (per Pillar 1)",
+      "SRR26215707_699339": "Excluded: no RdRp/L1 hit; exact 155/155 bp match in Aarhus Bay DNA SRR26215680_1904362",
+      "SRR26215707_120968_and_SRR11829260_275032": "Excluded/flagged: exact 260/260 bp match in Aarhus Bay DNA SRR26215680_76514 (and partial match in SRR26215675_786810)"
+    },
+    "lineage_2_identity_caveat": "0/196 GTDB SOKP01 MAGs directly match Durnavirales (per Pillar 1). Our 6-member Aarhus Bay monophyletic clade (L2_cand_Aarhus6) is an independent novel Durnavirales candidate lineage; its identity with Anthropic's 661-contig unnamed Durnavirales family cannot be proven without Anthropic's unpublished spacer/contig list (and Pillar 3 finds bacterial AGGAG SD on these 6 contigs rather than Anthropic's 0.72 GGTGA)."
+  },
+  "phylogeny": {
+    "global_tree": {
+      "stats": {
+        "input_data": "102 sequences with 619 amino-acid sites",
+        "best_fit_model": "VT+F+R5",
+        "log_likelihood": "-90907.7199 (s.e. 1383.0300)",
+        "total_tree_length": 95.6005
+      },
+      "lineage_1": {
+        "label": "Lineage_1",
+        "n_tips": 13,
+        "monophyletic": true,
+        "mrca_tip_count": 13,
+        "mrca_support_shalrt_ufboot": "94/91",
+        "mrca_branch_length": 2.08967,
+        "parent_support_shalrt_ufboot": null,
+        "sister_tip_count": 0,
+        "sister_sample": [],
+        "tips": [
+          "L1_SRR11829260_23636",
+          "L1_SRR11829260_250025",
+          "L1_SRR31926116_17168",
+          "L1_SRR11829260_29615",
+          "L1_SRR25689500_22760",
+          "L1_SRR11829260_48333",
+          "L1_SRR7286715_941",
+          "L1_SRR26215706_105249",
+          "L1_SRR11829260_74734",
+          "L1_SRR11829260_46916",
+          "L1_SRR7286715_77941",
+          "L1_SRR26215707_122929",
+          "L1_SRR26215706_57778"
+        ]
+      },
+      "lineage_1_aarhus_subclade": {
+        "label": "L1_Aarhus",
+        "n_tips": 2,
+        "monophyletic": true,
+        "mrca_tip_count": 2,
+        "mrca_support_shalrt_ufboot": "99.8/100",
+        "mrca_branch_length": 0.6593,
+        "parent_support_shalrt_ufboot": "94/91",
+        "sister_tip_count": 11,
+        "sister_sample": [
+          "L1_SRR11829260_23636",
+          "L1_SRR11829260_250025",
+          "L1_SRR31926116_17168",
+          "L1_SRR11829260_29615",
+          "L1_SRR25689500_22760",
+          "L1_SRR11829260_48333",
+          "L1_SRR7286715_941",
+          "L1_SRR26215706_105249",
+          "L1_SRR11829260_74734",
+          "L1_SRR11829260_46916"
+        ],
+        "tips": [
+          "L1_SRR26215707_122929",
+          "L1_SRR26215706_57778"
+        ]
+      },
+      "bolduc_2012_putative_archaeal": {
+        "label": "Bolduc2012",
+        "n_tips": 2,
+        "monophyletic": true,
+        "mrca_tip_count": 2,
+        "mrca_support_shalrt_ufboot": "100/100",
+        "mrca_branch_length": 1.92558,
+        "parent_support_shalrt_ufboot": "30.2/8",
+        "sister_tip_count": 2,
+        "sister_sample": [
+          "Sobelivirales_out_YP_013016950",
+          "Sobelivirales_out_YP_013610230"
+        ],
+        "tips": [
+          "Bolduc2012_putArch|JQ756123",
+          "Bolduc2012_putArch|JQ756122"
+        ]
+      },
+      "nearest_non_l1_patristic_neighbors": [
+        {
+          "distance": 4.9491,
+          "taxon": "L2cand_AB_SRR11829101_63016"
+        },
+        {
+          "distance": 4.9852,
+          "taxon": "L2cand_AB_SRR26215707_101118"
+        },
+        {
+          "distance": 4.9853,
+          "taxon": "L2cand_AB_SRR26215707_345397"
+        },
+        {
+          "distance": 5.0004,
+          "taxon": "L2cand_AB_SRR26215707_164829"
+        },
+        {
+          "distance": 5.031,
+          "taxon": "L2cand_AB_SRR7286715_95695"
+        },
+        {
+          "distance": 5.0362,
+          "taxon": "Gammapartiti_YP_009665972"
+        }
+      ]
+    },
+    "durnavirales_tree": {
+      "stats": {
+        "input_data": "53 sequences with 574 amino-acid sites",
+        "best_fit_model": "VT+F+R5",
+        "log_likelihood": "-48996.7960 (s.e. 732.1194)",
+        "total_tree_length": 47.5204
+      },
+      "l2_cand_aarhus_6": {
+        "label": "L2cand_AB_6",
+        "n_tips": 6,
+        "monophyletic": true,
+        "mrca_tip_count": 6,
+        "mrca_support_shalrt_ufboot": "96/91",
+        "mrca_branch_length": 0.2436,
+        "parent_support_shalrt_ufboot": "84.5/41",
+        "sister_tip_count": 21,
+        "sister_sample": [
+          "Curvulaviridae_YFS29421",
+          "Curvulaviridae_YFS29423",
+          "Curvulaviridae_YFS29424",
+          "Curvulaviridae_XHA28141",
+          "Amalgaviridae_YP_009388304",
+          "Amalgaviridae_YP_009551562",
+          "Amalgaviridae_YP_009553030",
+          "Amalgaviridae_YP_010790416",
+          "Picobirnaviridae_YP_009351841",
+          "Picobirnaviridae_YP_009361996"
+        ],
+        "tips": [
+          "L2cand_AB_SRR26215707_345397",
+          "L2cand_AB_SRR26215707_164829",
+          "L2cand_AB_SRR26215707_101118",
+          "L2cand_AB_SRR26215707_168543",
+          "L2cand_AB_SRR26215707_40388",
+          "L2cand_AB_SRR26215706_185952"
+        ]
+      },
+      "sediment_picobirnaviridae_7": {
+        "label": "Sediment_Picobirna_7",
+        "n_tips": 7,
+        "monophyletic": true,
+        "mrca_tip_count": 7,
+        "mrca_support_shalrt_ufboot": "100/100",
+        "mrca_branch_length": 0.60195,
+        "parent_support_shalrt_ufboot": "100/100",
+        "sister_tip_count": 6,
+        "sister_sample": [
+          "Picobirnaviridae_YP_009351841",
+          "Picobirnaviridae_YP_009361996",
+          "Picobirnaviridae_YP_009551574",
+          "Picobirnaviridae_YP_009553306",
+          "Picobirnaviridae_YP_010839761",
+          "Durna_SRR7286715_17818"
+        ],
+        "tips": [
+          "Durna_SRR11829260_52307",
+          "Durna_SRR11829260_88274",
+          "Durna_SRR11829260_228382",
+          "Durna_SRR11829260_390894",
+          "Durna_SRR11829260_265794",
+          "Durna_SRR11829260_37769",
+          "Durna_SRR11829260_20868"
+        ]
+      },
+      "partitiviridae_with_sediment": {
+        "label": "Gammapartiti_sister",
+        "n_tips": 4,
+        "monophyletic": true,
+        "mrca_tip_count": 4,
+        "mrca_support_shalrt_ufboot": "91.1/78",
+        "mrca_branch_length": 0.19936,
+        "parent_support_shalrt_ufboot": "54.6/32",
+        "sister_tip_count": 1,
+        "sister_sample": [
+          "Cryspovirus_YP_009508065"
+        ],
+        "tips": [
+          "Gammapartiti_YP_009508238",
+          "Gammapartiti_YP_009665972",
+          "Partitiviridae_YP_009553311",
+          "L2cand_AB_SRR7286715_95695"
+        ]
+      },
+      "note_srr11829101_63016": "Places basal to Alphapartitivirus+Betapartitivirus (94.1/96), distinct from Aarhus 6-member clade"
+    }
+  },
+  "genome_architecture_followup2": {
+    "pfam_capsid_lysis_hmms_searched": 31,
+    "hmm_hits_e_le_1": 0,
+    "l1_complete_4orf_count": 15,
+    "l1_orf1_len_aa_range": [
+      523,
+      642
+    ],
+    "l1_orf1_tm_zero_count": 14,
+    "l1_orf1_sp_false_count": 14,
+    "l1_rdrp_tm_zero_count": 9,
+    "l1_rdrp_sp_false_count": 15,
+    "l1_rdrp_gdd_present_count": 15,
+    "l1_small_basic_orfs_kr_19_to_30pct": "All 15 complete 4-ORF L1 genomes encode 1-2 tightly overlapping 66-107 aa soluble basic linker ORFs (K+R 19.1-30.3%, TM=0 in 13/15)",
+    "l2_cand_aarhus6_architecture": "Monocistronic RdRp segments (1,218-1,589 nt, 405-524 aa, all GDD+, 0 signal peptides, 0/6 multi-pass TM, 0 capsid/lysis HMM hits); putative CP segment not linked",
+    "structural_prediction_note": "Sequence HMMs cannot exclude ultra-divergent capsid folds in L1 ORF1 (~523-647 aa); api.esmatlas.com returned HTTP 410 (retired), so de novo folding/Foldseek remains open",
+    "followup2_interpretation": "Absence of detectable holins, endolysins, Rz lysis proteins, phage lysozymes, signal peptides, and recognizable extracellular phage coat proteins is consistent with persistent intracellular dsRNA mycoviruses (Partitiviridae/Totiviridae/Narnaviridae) rather than lytic phages (Cystoviridae/Leviviricetes), though extreme divergence and unrecovered non-RdRp segments prevent definitive exclusion of a non-canonical virion/capsid."
+  },
+  "dsrna_strandedness": {
+    "statistical_unit": "R2 reads only (independent DNA fragments) to avoid R1/R2 mate pseudo-replication; R1 streamed separately for SRR11829260 to confirm exact mate concordance",
+    "pooled_rf_hk_mrna_control": {
+      "runs": [
+        "SRR11829260",
+        "SRR11829101",
+        "SRR7286715",
+        "SRR12659085"
+      ],
+      "sense_plus": 425,
+      "antisense_minus": 0,
+      "minus_pct": 0.0,
+      "wilson_ci95_pct": [
+        0.0,
+        0.896
+      ]
+    },
+    "r1_concordance_note": "SRR11829260 R1 (3,000,003 reads) matches R2 nearly 1:1 (HK mRNA: R1 0+/54- = 100% RF-sense; L1: R1 352+/334- = 48.7% vs R2 347+/373- = 51.8%; Durnavirales: R1 141+/108- = 43.4% vs R2 112+/148- = 56.9%)",
+    "ecoli_16s_artifact_note": "Residual E. coli 16S rRNA (NR_024570.1, verified 5'->3' + sense via 515F@505/1391@1381 and 0/1,603 antisense in SRR12659085) showed 33-69% apparent minus-strand in rRNA-depleted marsh/sediment runs (SRR11829260 63.2%, SRR11829101 68.7%, SRR7286715 33.3%), demonstrating that native housekeeping mRNAs (0/425 antisense across 4 RF-stranded runs) are the essential positive control for library strandedness.",
+    "runs": [
+      {
+        "run": "SRR11829260",
+        "bioproject": "PRJNA620315",
+        "library_orientation": "RF_stranded",
+        "r2_reads_processed": 3165353,
+        "classes": {
+          "CTRL_16S_Ecoli": {
+            "sense_plus_mq20": 382,
+            "antisense_minus_mq20": 655,
+            "total_mq20": 1037,
+            "minus_pct": 63.16,
+            "wilson_ci95_pct": [
+              60.18,
+              66.05
+            ],
+            "fisher_p_vs_run_hk_mrna": 3.814e-23,
+            "binom_p_vs_0.5": 1.97e-17
+          },
+          "CTRL_mRNA_POOLED": {
+            "sense_plus_mq20": 54,
+            "antisense_minus_mq20": 0,
+            "total_mq20": 54,
+            "minus_pct": 0.0,
+            "wilson_ci95_pct": [
+              0.0,
+              6.64
+            ],
+            "fisher_p_vs_run_hk_mrna": 1.0,
+            "binom_p_vs_0.5": 1.11e-16
+          },
+          "Durnavirales_curated": {
+            "sense_plus_mq20": 112,
+            "antisense_minus_mq20": 148,
+            "total_mq20": 260,
+            "minus_pct": 56.92,
+            "wilson_ci95_pct": [
+              50.85,
+              62.8
+            ],
+            "fisher_p_vs_run_hk_mrna": 8.87e-18,
+            "binom_p_vs_0.5": 0.02976
+          },
+          "L1": {
+            "sense_plus_mq20": 347,
+            "antisense_minus_mq20": 373,
+            "total_mq20": 720,
+            "minus_pct": 51.81,
+            "wilson_ci95_pct": [
+              48.16,
+              55.44
+            ],
+            "fisher_p_vs_run_hk_mrna": 6.062e-17,
+            "binom_p_vs_0.5": 0.3515
+          }
+        }
+      },
+      {
+        "run": "SRR11829101",
+        "bioproject": "PRJNA620308",
+        "library_orientation": "RF_stranded",
+        "r2_reads_processed": 4000004,
+        "classes": {
+          "CTRL_16S_Ecoli": {
+            "sense_plus_mq20": 580,
+            "antisense_minus_mq20": 1272,
+            "total_mq20": 1852,
+            "minus_pct": 68.68,
+            "wilson_ci95_pct": [
+              66.53,
+              70.75
+            ],
+            "fisher_p_vs_run_hk_mrna": 4.238e-55,
+            "binom_p_vs_0.5": 2.152e-59
+          },
+          "CTRL_mRNA_POOLED": {
+            "sense_plus_mq20": 114,
+            "antisense_minus_mq20": 0,
+            "total_mq20": 114,
+            "minus_pct": 0.0,
+            "wilson_ci95_pct": [
+              0.0,
+              3.26
+            ],
+            "fisher_p_vs_run_hk_mrna": 1.0,
+            "binom_p_vs_0.5": 9.63e-35
+          },
+          "Durnavirales_curated": {
+            "sense_plus_mq20": 15,
+            "antisense_minus_mq20": 13,
+            "total_mq20": 28,
+            "minus_pct": 46.43,
+            "wilson_ci95_pct": [
+              29.53,
+              64.19
+            ],
+            "fisher_p_vs_run_hk_mrna": 4.303e-11,
+            "binom_p_vs_0.5": 0.8506
+          },
+          "L2_cand_Aarhus_Gammapartiti": {
+            "sense_plus_mq20": 2,
+            "antisense_minus_mq20": 0,
+            "total_mq20": 2,
+            "minus_pct": 0.0,
+            "wilson_ci95_pct": [
+              0.0,
+              65.76
+            ],
+            "fisher_p_vs_run_hk_mrna": 1.0,
+            "binom_p_vs_0.5": 0.5
+          }
+        }
+      },
+      {
+        "run": "SRR7286715",
+        "bioproject": "PRJNA360036",
+        "library_orientation": "RF_stranded",
+        "r2_reads_processed": 3000000,
+        "classes": {
+          "CTRL_16S_Ecoli": {
+            "sense_plus_mq20": 18,
+            "antisense_minus_mq20": 9,
+            "total_mq20": 27,
+            "minus_pct": 33.33,
+            "wilson_ci95_pct": [
+              18.64,
+              52.18
+            ],
+            "fisher_p_vs_run_hk_mrna": 0.001763,
+            "binom_p_vs_0.5": 0.1221
+          },
+          "CTRL_mRNA_POOLED": {
+            "sense_plus_mq20": 26,
+            "antisense_minus_mq20": 0,
+            "total_mq20": 26,
+            "minus_pct": 0.0,
+            "wilson_ci95_pct": [
+              0.0,
+              12.87
+            ],
+            "fisher_p_vs_run_hk_mrna": 1.0,
+            "binom_p_vs_0.5": 2.98e-08
+          },
+          "Durnavirales_curated": {
+            "sense_plus_mq20": 33,
+            "antisense_minus_mq20": 39,
+            "total_mq20": 72,
+            "minus_pct": 54.17,
+            "wilson_ci95_pct": [
+              42.74,
+              65.17
+            ],
+            "fisher_p_vs_run_hk_mrna": 1.679e-07,
+            "binom_p_vs_0.5": 0.556
+          },
+          "L1": {
+            "sense_plus_mq20": 56,
+            "antisense_minus_mq20": 79,
+            "total_mq20": 135,
+            "minus_pct": 58.52,
+            "wilson_ci95_pct": [
+              50.08,
+              66.48
+            ],
+            "fisher_p_vs_run_hk_mrna": 3.112e-09,
+            "binom_p_vs_0.5": 0.05789
+          },
+          "L2_cand_Aarhus_Gammapartiti": {
+            "sense_plus_mq20": 0,
+            "antisense_minus_mq20": 4,
+            "total_mq20": 4,
+            "minus_pct": 100.0,
+            "wilson_ci95_pct": [
+              51.01,
+              100.0
+            ],
+            "fisher_p_vs_run_hk_mrna": 3.649e-05,
+            "binom_p_vs_0.5": 0.125
+          }
+        }
+      },
+      {
+        "run": "SRR12659085",
+        "bioproject": "PRJNA654962",
+        "library_orientation": "RF_stranded",
+        "r2_reads_processed": 3000005,
+        "classes": {
+          "CTRL_16S_Ecoli": {
+            "sense_plus_mq20": 1603,
+            "antisense_minus_mq20": 0,
+            "total_mq20": 1603,
+            "minus_pct": 0.0,
+            "wilson_ci95_pct": [
+              0.0,
+              0.24
+            ],
+            "fisher_p_vs_run_hk_mrna": 1.0,
+            "binom_p_vs_0.5": 0.0
+          },
+          "CTRL_mRNA_POOLED": {
+            "sense_plus_mq20": 231,
+            "antisense_minus_mq20": 0,
+            "total_mq20": 231,
+            "minus_pct": 0.0,
+            "wilson_ci95_pct": [
+              0.0,
+              1.64
+            ],
+            "fisher_p_vs_run_hk_mrna": 1.0,
+            "binom_p_vs_0.5": 5.796e-70
+          }
+        }
+      },
+      {
+        "run": "SRR26215707",
+        "bioproject": "PRJNA1021937",
+        "library_orientation": "unstranded",
+        "r2_reads_processed": 3000000,
+        "classes": {
+          "CTRL_16S_Ecoli": {
+            "sense_plus_mq20": 827,
+            "antisense_minus_mq20": 727,
+            "total_mq20": 1554,
+            "minus_pct": 46.78,
+            "wilson_ci95_pct": [
+              44.31,
+              49.27
+            ],
+            "fisher_p_vs_run_hk_mrna": 0.002253,
+            "binom_p_vs_0.5": 0.012
+          },
+          "CTRL_mRNA_POOLED": {
+            "sense_plus_mq20": 353,
+            "antisense_minus_mq20": 408,
+            "total_mq20": 761,
+            "minus_pct": 53.61,
+            "wilson_ci95_pct": [
+              50.06,
+              57.13
+            ],
+            "fisher_p_vs_run_hk_mrna": 1.0,
+            "binom_p_vs_0.5": 0.05022
+          },
+          "L1": {
+            "sense_plus_mq20": 49,
+            "antisense_minus_mq20": 46,
+            "total_mq20": 95,
+            "minus_pct": 48.42,
+            "wilson_ci95_pct": [
+              38.63,
+              58.33
+            ],
+            "fisher_p_vs_run_hk_mrna": 0.3833,
+            "binom_p_vs_0.5": 0.8376
+          },
+          "L2_cand_Aarhus_Gammapartiti": {
+            "sense_plus_mq20": 41,
+            "antisense_minus_mq20": 42,
+            "total_mq20": 83,
+            "minus_pct": 50.6,
+            "wilson_ci95_pct": [
+              40.06,
+              61.09
+            ],
+            "fisher_p_vs_run_hk_mrna": 0.6437,
+            "binom_p_vs_0.5": 1.0
+          }
+        }
+      }
+    ],
+    "comparison_to_snapshot": "Reproduces Anthropic's SRR11829260 dsRNA finding across both Lineage 1 (51.8% minus, 95% CI 48.2-55.4%; well-sampled contigs 35-65%) and Durnavirales (56.9%, 95% CI 50.8-62.8%), and independently replicates it in two further studies: PRJNA620308 SRR11829101 (Durnavirales 46.4%, 13/28 = 46.43%) and PRJNA360036 SRR7286715 (L1 58.5%, Durnavirales 54.2%). Anthropic's 6% minus-strand caveat for Lineage 2 in an unnamed other study was not reproduced here (SRR26215707 is unstranded; PRJEB54081/PRJNA716119 returned HTTP 403 on ENA)."
+  },
+  "aarhus_bay_dna_absence": {
+    "logan_dna_runs": [
+      {
+        "dna_run": "SRR26215675",
+        "sample": "Core1_30cmbs",
+        "total_logan_contigs": 9390569,
+        "contigs_ge500nt": 385277,
+        "nt_vir_l1_durna_hits": 0,
+        "nt_p1_excluded_target_hits": 2,
+        "nt_ctrl_sokp01_hits": 10,
+        "tblastn_vir_l1_durna_hits": 0,
+        "tblastn_p1_hits": 0,
+        "tblastn_ctrl_sokp01_hits": 50,
+        "tblastn_ctrl_ecoli_hk_hits": 17
+      },
+      {
+        "dna_run": "SRR26215680",
+        "sample": "Core3_30cmbs_paired_SRR26215707",
+        "total_logan_contigs": 9480098,
+        "contigs_ge500nt": 440445,
+        "nt_vir_l1_durna_hits": 0,
+        "nt_p1_excluded_target_hits": 2,
+        "nt_ctrl_sokp01_hits": 9,
+        "tblastn_vir_l1_durna_hits": 0,
+        "tblastn_p1_hits": 0,
+        "tblastn_ctrl_sokp01_hits": 55,
+        "tblastn_ctrl_ecoli_hk_hits": 16
+      },
+      {
+        "dna_run": "SRR26215685",
+        "sample": "Core3_05cmbs",
+        "total_logan_contigs": 8844478,
+        "contigs_ge500nt": 186666,
+        "nt_vir_l1_durna_hits": 0,
+        "nt_p1_excluded_target_hits": 0,
+        "nt_ctrl_sokp01_hits": 6,
+        "tblastn_vir_l1_durna_hits": 0,
+        "tblastn_p1_hits": 0,
+        "tblastn_ctrl_sokp01_hits": 27,
+        "tblastn_ctrl_ecoli_hk_hits": 16
+      }
+    ],
+    "total_dna_contigs_nt_searched": 27715145,
+    "total_dna_contigs_ge500nt_tblastn": 1012388,
+    "raw_dna_reads_check_srr26215680": {
+      "reads_processed": 2000000,
+      "viral_l1_l2_hits_mq20": 0,
+      "sokp01_chr_control_hits_mq20": 4
+    },
+    "p1_dna_present_excluded_targets": [
+      {
+        "dna_run": "SRR26215675",
+        "dna_contig": "SRR26215675_786810",
+        "dna_contig_len": 175,
+        "rna_target": "P1_SRR26215707_120968",
+        "nmatch": 78,
+        "alen": 101,
+        "pct_id": 77.23,
+        "mapq": 59
+      },
+      {
+        "dna_run": "SRR26215675",
+        "dna_contig": "SRR26215675_786810",
+        "dna_contig_len": 175,
+        "rna_target": "P1_SRR11829260_275032",
+        "nmatch": 74,
+        "alen": 121,
+        "pct_id": 61.16,
+        "mapq": 58
+      },
+      {
+        "dna_run": "SRR26215680",
+        "dna_contig": "SRR26215680_76514",
+        "dna_contig_len": 892,
+        "rna_target": "P1_SRR26215707_120968",
+        "nmatch": 260,
+        "alen": 260,
+        "pct_id": 100.0,
+        "mapq": 60
+      },
+      {
+        "dna_run": "SRR26215680",
+        "dna_contig": "SRR26215680_1904362",
+        "dna_contig_len": 162,
+        "rna_target": "P1_SRR26215707_699339",
+        "nmatch": 155,
+        "alen": 155,
+        "pct_id": 100.0,
+        "mapq": 60
+      }
+    ],
+    "interpretation": "0/56 Lineage 1 and 0/35 Durnavirales/L2-cand contigs appear in any of the 3 Aarhus Bay metagenome DNA assemblies (NT or tblastn E<=1e-5) or 2M raw SRR26215680 reads, while SOKP01 chromosomal markers hit robustly in every assay (6-10 NT, 27-55 tblastn, 4 raw reads) and two Pillar 1 non-RdRp spacer targets (SRR26215707_699339 and SRR26215707_120968) match DNA at 100.0% identity \u2014 confirming sensitivity and matching Anthropic's note that 2 of 32 targets occurred in DNA."
+  },
+  "exhaustive_durnavirales_19runs": {
+    "scope": "All unique contigs >=1,000 nt across the 19 pinned Logan RNA runs hitting RdRP_4 (PF02123, E<=1e-4) OR any other Riboviria RdRp HMM (RdRP_1/2/3/5/Birna_RdRp_palm, E<=1e-4) whose top BLASTP hit among 80 Riboviria RefSeq refs is Durnavirales (E<=1e-5); oriented + strand to the RdRp ORF and clustered by MMseqs2.",
+    "candidate_orfs_blasted_vs_refs": 1378,
+    "rdrp4_orfs_e1e3": 314,
+    "non_rdrp4_orfs_e1e4": 1064,
+    "total_unique_contigs": 621,
+    "in_rdrp4_e1e4_count": 314,
+    "durna_ref_e1e5_count": 379,
+    "overlap_breakdown": {
+      "rdrp4_and_durna_ref_e1e5": 72,
+      "rdrp4_only_other_or_weak_ref": 242,
+      "non_rdrp4_durna_ref_e1e5": 307
+    },
+    "total_durnavirales_family_contigs": 391,
+    "durnavirales_ref_weak_e1e5_to_e1e3_via_rdrp4": 12,
+    "other_rdrp4_contigs": 230,
+    "prior_curated_35_present": 35,
+    "counts_by_clade": {
+      "Picobirnaviridae": 188,
+      "RdRP4_other_Totiviridae": 69,
+      "RdRP4_other_Chrysoviridae": 66,
+      "Partitiviridae_Deltapartiti": 60,
+      "Amalgaviridae": 45,
+      "RdRP4_other_Sobelivirales_out": 33,
+      "Partitiviridae_Partitiviridae": 31,
+      "Partitiviridae_Gammapartiti": 31,
+      "RdRP4_other_NoRefHit": 24,
+      "RdRP4_other_Megabirnaviridae": 17,
+      "Partitiviridae_Cryspovirus": 16,
+      "RdRP4_other_Picornavirales_out": 13,
+      "Curvulaviridae": 9,
+      "L2_cand_Aarhus6": 6,
+      "Partitiviridae_Betapartiti": 3,
+      "RdRP4_other_Quadriviridae": 3,
+      "RdRP4_other_Reovirales": 3,
+      "Partitiviridae_Alphapartiti": 2,
+      "RdRP4_other_Potyviridae_out": 2
+    },
+    "counts_by_top_ref_family": {
+      "Picobirnaviridae": 188,
+      "Totiviridae": 69,
+      "Chrysoviridae": 66,
+      "Deltapartiti": 60,
+      "Amalgaviridae": 45,
+      "Gammapartiti": 37,
+      "Sobelivirales_out": 33,
+      "Partitiviridae": 31,
+      "NoRefHit": 24,
+      "Megabirnaviridae": 17,
+      "Cryspovirus": 16,
+      "Picornavirales_out": 13,
+      "Curvulaviridae": 9,
+      "Betapartiti": 3,
+      "Quadriviridae": 3,
+      "Reovirales": 3,
+      "Alphapartiti": 2,
+      "Potyviridae_out": 2
+    },
+    "mmseqs_clu20": {
+      "params": "--min-seq-id 0.20 -c 0.35 --cov-mode 1 -s 7.5",
+      "total_clusters": 40,
+      "non_singleton_clusters": 30,
+      "singleton_clusters": 10,
+      "top_20_clusters": [
+        {
+          "clu20_id": "C001",
+          "size": 165,
+          "prev35_count": 24,
+          "top_ref_fams": {
+            "Picobirnaviridae": 156,
+            "Amalgaviridae": 4,
+            "Deltapartiti": 2
+          },
+          "top_runs": {
+            "SRR11829260": 83,
+            "SRR11829101": 31,
+            "SRR7286715": 23
+          }
+        },
+        {
+          "clu20_id": "C002",
+          "size": 55,
+          "prev35_count": 0,
+          "top_ref_fams": {
+            "Totiviridae": 29,
+            "Chrysoviridae": 17,
+            "Megabirnaviridae": 7
+          },
+          "top_runs": {
+            "SRR11829260": 33,
+            "SRR11829101": 8,
+            "SRR11828459": 5
+          }
+        },
+        {
+          "clu20_id": "C003",
+          "size": 49,
+          "prev35_count": 9,
+          "top_ref_fams": {
+            "Deltapartiti": 20,
+            "Partitiviridae": 14,
+            "Gammapartiti": 10
+          },
+          "top_runs": {
+            "SRR11829260": 13,
+            "SRR11829101": 11,
+            "SRR7286715": 8
+          }
+        },
+        {
+          "clu20_id": "C004",
+          "size": 46,
+          "prev35_count": 0,
+          "top_ref_fams": {
+            "Chrysoviridae": 31,
+            "Totiviridae": 7,
+            "Partitiviridae": 3
+          },
+          "top_runs": {
+            "SRR11829260": 28,
+            "SRR7286715": 5,
+            "SRR11829101": 4
+          }
+        },
+        {
+          "clu20_id": "C005",
+          "size": 44,
+          "prev35_count": 0,
+          "top_ref_fams": {
+            "Totiviridae": 11,
+            "NoRefHit": 11,
+            "Chrysoviridae": 11
+          },
+          "top_runs": {
+            "SRR11829260": 23,
+            "SRR7286715": 8,
+            "SRR11829101": 4
+          }
+        },
+        {
+          "clu20_id": "C006",
+          "size": 41,
+          "prev35_count": 1,
+          "top_ref_fams": {
+            "Gammapartiti": 13,
+            "Deltapartiti": 11,
+            "Cryspovirus": 7
+          },
+          "top_runs": {
+            "SRR11829260": 9,
+            "SRR7286715": 8,
+            "SRR11829101": 7
+          }
+        },
+        {
+          "clu20_id": "C007",
+          "size": 38,
+          "prev35_count": 0,
+          "top_ref_fams": {
+            "Amalgaviridae": 18,
+            "Picornavirales_out": 9,
+            "Gammapartiti": 4
+          },
+          "top_runs": {
+            "SRR11829101": 13,
+            "SRR11829260": 5,
+            "ERR14949589": 4
+          }
+        },
+        {
+          "clu20_id": "C008",
+          "size": 24,
+          "prev35_count": 1,
+          "top_ref_fams": {
+            "Picobirnaviridae": 24
+          },
+          "top_runs": {
+            "SRR11829260": 10,
+            "SRR11829101": 5,
+            "SRR11828459": 4
+          }
+        },
+        {
+          "clu20_id": "C009",
+          "size": 18,
+          "prev35_count": 0,
+          "top_ref_fams": {
+            "Sobelivirales_out": 17,
+            "NoRefHit": 1
+          },
+          "top_runs": {
+            "SRR11829101": 6,
+            "SRR11829260": 4,
+            "SRR7004411": 3
+          }
+        },
+        {
+          "clu20_id": "C010",
+          "size": 13,
+          "prev35_count": 0,
+          "top_ref_fams": {
+            "Totiviridae": 4,
+            "Deltapartiti": 3,
+            "Picobirnaviridae": 2
+          },
+          "top_runs": {
+            "SRR11829260": 7,
+            "DRR851383": 3,
+            "SRR11829101": 2
+          }
+        },
+        {
+          "clu20_id": "C011",
+          "size": 12,
+          "prev35_count": 0,
+          "top_ref_fams": {
+            "Deltapartiti": 5,
+            "Amalgaviridae": 5,
+            "Curvulaviridae": 1
+          },
+          "top_runs": {
+            "SRR11829260": 5,
+            "SRR11828459": 3,
+            "SRR10482247": 2
+          }
+        },
+        {
+          "clu20_id": "C012",
+          "size": 12,
+          "prev35_count": 0,
+          "top_ref_fams": {
+            "Deltapartiti": 7,
+            "Curvulaviridae": 2,
+            "Partitiviridae": 2
+          },
+          "top_runs": {
+            "SRR11829260": 5,
+            "SRR11829101": 4,
+            "SRR10482247": 1
+          }
+        },
+        {
+          "clu20_id": "C013",
+          "size": 11,
+          "prev35_count": 0,
+          "top_ref_fams": {
+            "Deltapartiti": 3,
+            "Curvulaviridae": 3,
+            "Amalgaviridae": 3
+          },
+          "top_runs": {
+            "SRR11829260": 6,
+            "SRR11829101": 5
+          }
+        },
+        {
+          "clu20_id": "C014",
+          "size": 9,
+          "prev35_count": 0,
+          "top_ref_fams": {
+            "Totiviridae": 4,
+            "Megabirnaviridae": 4,
+            "Quadriviridae": 1
+          },
+          "top_runs": {
+            "SRR11829101": 6,
+            "SRR11829260": 2,
+            "SRR11828459": 1
+          }
+        },
+        {
+          "clu20_id": "C015",
+          "size": 9,
+          "prev35_count": 0,
+          "top_ref_fams": {
+            "Gammapartiti": 7,
+            "Cryspovirus": 1,
+            "Betapartiti": 1
+          },
+          "top_runs": {
+            "SRR7286715": 3,
+            "DRR851383": 2,
+            "SRR10482247": 1
+          }
+        },
+        {
+          "clu20_id": "C016",
+          "size": 8,
+          "prev35_count": 0,
+          "top_ref_fams": {
+            "Sobelivirales_out": 8
+          },
+          "top_runs": {
+            "SRR11829101": 8
+          }
+        },
+        {
+          "clu20_id": "C017",
+          "size": 8,
+          "prev35_count": 0,
+          "top_ref_fams": {
+            "Totiviridae": 7,
+            "NoRefHit": 1
+          },
+          "top_runs": {
+            "SRR11829260": 7,
+            "SRR11828459": 1
+          }
+        },
+        {
+          "clu20_id": "C018",
+          "size": 6,
+          "prev35_count": 0,
+          "top_ref_fams": {
+            "Amalgaviridae": 5,
+            "Deltapartiti": 1
+          },
+          "top_runs": {
+            "SRR7286715": 3,
+            "SRR11829260": 2,
+            "SRR26215707": 1
+          }
+        },
+        {
+          "clu20_id": "C019",
+          "size": 5,
+          "prev35_count": 0,
+          "top_ref_fams": {
+            "Cryspovirus": 2,
+            "Amalgaviridae": 2,
+            "Picornavirales_out": 1
+          },
+          "top_runs": {
+            "SRR10482247": 1,
+            "SRR11828459": 1,
+            "SRR31926116": 1
+          }
+        },
+        {
+          "clu20_id": "C020",
+          "size": 5,
+          "prev35_count": 0,
+          "top_ref_fams": {
+            "Totiviridae": 4,
+            "Chrysoviridae": 1
+          },
+          "top_runs": {
+            "SRR11829260": 5
+          }
+        }
+      ]
+    },
+    "mmseqs_clu30_total_clusters": 132,
+    "l2_cand_aarhus6_clu20_membership": {
+      "C003": 5,
+      "C006": 1
+    },
+    "clustering_note": "Use clade and clu20_id for family-level aggregation; clu30_id=C001 merged 6 L2_cand_Aarhus6 with 97 Picobirnaviridae via --cov-mode 1 fragment chaining on SRR11829101_292443.",
+    "clusters_tsv": "data/p2_all_durnavirales_clusters.tsv"
+  },
+  "outputs": {
+    "catalog_tsv": "data/p2_viral_rdrp_catalog.tsv",
+    "all_durnavirales_clusters_tsv": "data/p2_all_durnavirales_clusters.tsv",
+    "alignment_faa": "data/p2_rdrp_alignment.faa",
+    "treefile": "data/p2_rdrp_tree.treefile",
+    "strandedness_tsv": "data/p2_strandedness_counts.tsv",
+    "dna_absence_tsv": "data/p2_dna_absence_check.tsv",
+    "results_json": "results/p2_virome_strandedness_audit.json"
+  }
+}

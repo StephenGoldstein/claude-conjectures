@@ -1,0 +1,11 @@
+clade	n_genomes	n_genomes_with_crispr	pct_with_crispr	total_mb	n_arrays	n_spacers	n_unique_spacers	spacers_per_genome	spacers_per_mb	p2_strict_nt_hits	p2_strict_per_1k_sp	p2_strict_per_mb	p2_relaxed_nt_hits	p2_blastn_e1e5_hits	p2_blastn_e1e2_hits	p2_tblastx_e1e2_hits	p2_tblastx_e1e1_hits	p2_tblastx_e1e2_per_1k_sp	p1_strict_nt_hits	p1_blastn_e1e5_hits	p1_tblastx_e1e2_hits	p1_tblastx_e1e1_hits
+Bathyarchaeia	60	11	18.33	112.12	19	347	341	5.78	3.095	0	0.0	0.0	0	0	0	0	0	0.0	0	0	0	11
+Dehalococcoidia	60	18	30.0	136.67	62	694	663	11.57	5.078	0	0.0	0.0	0	0	0	0	3	0.0	0	0	0	8
+Desulfobacterota	60	32	53.33	211.6	64	1101	1090	18.35	5.203	0	0.0	0.0	1	0	9	0	7	0.0	0	0	2	22
+Heimdallarchaeia	83	38	45.78	280.25	159	2013	1962	24.25	7.183	0	0.0	0.0	2	0	38	0	19	0.0	0	0	3	78
+Kosmotogaceae	25	15	60.0	60.54	33	1365	1332	54.6	22.545	0	0.0	0.0	0	0	20	0	6	0.0	0	1	1	21
+Lokiarchaeia_nonSOKP01	26	19	73.08	111.47	49	456	445	17.54	4.091	0	0.0	0.0	0	0	10	0	4	0.0	0	0	0	18
+Methanomicrobia	60	32	53.33	128.2	82	2029	1994	33.82	15.827	0	0.0	0.0	0	0	16	1	12	0.493	0	0	1	37
+Odinarchaeia	7	4	57.14	10.45	6	195	193	27.86	18.661	0	0.0	0.0	0	0	3	0	2	0.0	0	0	1	7
+Thorarchaeia	87	30	34.48	254.84	92	1236	1228	14.21	4.85	0	0.0	0.0	0	0	19	0	11	0.0	0	0	1	30
+f__SOKP01	196	72	36.73	706.37	165	1554	1251	7.93	2.2	1	0.644	0.00142	3	1	24	2	18	1.287	6	8	16	93

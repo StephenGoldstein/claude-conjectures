@@ -1,0 +1,5 @@
+assay	dna_run	sample	total_logan_contigs	contigs_ge500nt	nt_vir_l1_durna_hits	nt_p1_excluded_target_hits	nt_ctrl_sokp01_hits	tblastn_vir_l1_durna_hits	tblastn_p1_hits	tblastn_ctrl_sokp01_hits	tblastn_ctrl_ecoli_hk_hits	raw_reads_checked	raw_vir_hits	raw_ctrl_hits
+logan_contigs_nt_and_tblastn	SRR26215675	Core1_30cmbs	9390569	385277	0	2	10	0	0	50	17	0		
+logan_contigs_nt_and_tblastn	SRR26215680	Core3_30cmbs_paired_SRR26215707	9480098	440445	0	2	9	0	0	55	16	0		
+logan_contigs_nt_and_tblastn	SRR26215685	Core3_05cmbs	8844478	186666	0	0	6	0	0	27	16	0		
+raw_dna_reads_2M_R1_minimap2_mq20	SRR26215680	Core3_30cmbs_paired_SRR26215707			0	0	4					2000000	0	4
