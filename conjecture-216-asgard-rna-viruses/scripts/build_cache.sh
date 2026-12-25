@@ -56,12 +56,12 @@ shared = Path(sys.argv[2])
 out_dir = shared / "sokp01_genomes"
 out_dir.mkdir(parents=True, exist_ok=True)
 
-for offset in (0, 100):
+for offset in range(0, len(accs), 100):
     batch = accs[offset:offset + 100]
     if not batch:
         continue
     report_path = shared / f"sokp01_reports_{offset}.jsonl"
-    missing = [a for a in batch if not list(out_dir.glob(f"{a}*.fna"))]
+    missing = [a for a in batch if not (out_dir / f"{a}.fna").exists()]
     if not missing and report_path.exists():
         continue
     url = "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/download"
@@ -77,7 +77,7 @@ for offset in (0, 100):
         if rep.exists():
             shutil.copy2(rep, report_path)
         for fna in data_root.glob("GC*/*.fna"):
-            shutil.copy2(fna, out_dir / fna.name)
+            shutil.copy2(fna, out_dir / f"{fna.parent.name}.fna")
 print(f"  f__SOKP01 FASTAs present: {len(list(out_dir.glob('*.fna')))}")
 PY
 
