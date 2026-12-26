@@ -3,6 +3,8 @@
 Audits of hypotheses from Anthropic's [Claude Conjectures](https://conjectures.claude.com/genome-gazing). Every audit re-evaluates claims from primary public sequencing, genomic, metatranscriptomic, and structural datasets, archiving reproducible scripts, publication-grade figures, detailed Methods, and session compute telemetry.
 
 > **How these audits are made & open feedback:** Planning, computational execution, code, figure drafting, and fresh-context QC passes are performed primarily by **Gemini** (via Antigravity CLI, with full model and compute telemetry archived in each audit's `METHODS.md`), with human steering and review. I am not a domain specialist in most of the fields covered here, so errors or blind spots are possible. Comments, critiques, and corrections from domain experts are warmly welcomed via [GitHub Issues](https://github.com/StephenGoldstein/claude-conjectures/issues) or pull requests.
+>
+> **Cross-conjecture rigor evaluation:** See [`RIGOR_EVAL.md`](RIGOR_EVAL.md) for a scored, evidence-anchored review of data transparency, controls, statistics, prior art, and wet-lab proof standards across all 10 audited conjectures (including the three patent-flagged entries #29, #31, and #43).
 
 ---
 
@@ -29,6 +31,7 @@ Audits of hypotheses from Anthropic's [Claude Conjectures](https://conjectures.c
 claude-conjectures/
 ├── LICENSE                         # MIT (code) + CC BY 4.0 (text and figures)
 ├── README.md                       # Master index and conventions (this file)
+├── RIGOR_EVAL.md                   # Scored cross-conjecture rigor evaluation across all 10 audits
 ├── scripts/
 │   └── verify_audit.py             # Repo-wide strict JSON, path, link, JS, and LOC verifier
 ├── style/
