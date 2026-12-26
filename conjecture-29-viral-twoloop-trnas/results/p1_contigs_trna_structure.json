@@ -1,0 +1,2999 @@
+{
+  "pillar": "p1_contigs_trna_structure",
+  "conjecture": "Anthropic Conjecture #29: Viral tRNAs with two anticodon-like loops may read 8-16 nucleotides as a single codon",
+  "snapshot_file": "data/conjecture_29_snapshot_2026-12-26.txt",
+  "outputs": {
+    "contigs_fa": "data/p1_contigs.fa",
+    "trna_candidates_fa": "data/p1_trna_candidates.fa",
+    "results_json": "results/p1_contigs_trna_structure.json"
+  },
+  "logan_s3_scan_7_runs": [
+    {
+      "run": "SRR35384741",
+      "s3_zst_bytes": 433393398,
+      "study": "PRJNA1316352",
+      "env": "Matano Lake 105m, Indonesia",
+      "library": "WGS METAGENOMIC",
+      "n_contigs": 4854455,
+      "total_bp": 1315741555,
+      "c_filter_elapsed_s": 28,
+      "c_filter_capped": true,
+      "c_filter_written": 409,
+      "key_recovery": "SRR35384741_214819 (10,930 bp, 8-nt CGGUGACG + t353)"
+    },
+    {
+      "run": "ERR3281027",
+      "s3_zst_bytes": 323590786,
+      "study": "PRJEB32173",
+      "env": "Wastewater-recharged groundwater",
+      "library": "WGS GENOMIC (mislabeled bacterium metagenome)",
+      "n_contigs": 4484367,
+      "total_bp": 953104941,
+      "c_filter_elapsed_s": 19,
+      "c_filter_capped": false,
+      "c_filter_written": 1785,
+      "key_recovery": "ERR3281027_59508 (4,117 bp, 9-nt UAACCCGUU + t328); ERR3281027_229645 (5,602 bp, RF00005 hmm=10..68)"
+    },
+    {
+      "run": "SRR16110263",
+      "s3_zst_bytes": 547847009,
+      "study": "PRJNA763045",
+      "env": "Aquifer below Tang-he Wastewater Reservoir (ATWR)",
+      "library": "WGS METAGENOMIC",
+      "n_contigs": 6845528,
+      "total_bp": 1508228373,
+      "c_filter_elapsed_s": 30,
+      "c_filter_capped": true,
+      "c_filter_written": 617,
+      "key_recovery": "0 assembled CAP/DEC/tRNA hits >=E=1e-10 (consistent with snapshot citing 3 linking read pairs, not a contig)"
+    },
+    {
+      "run": "SRR39021949",
+      "s3_zst_bytes": 463193114,
+      "study": "PRJNA1475440",
+      "env": "Riverbank filtration RBF97_2",
+      "library": "Filed as RNA-Seq; DESIGN_DESCRIPTION confirms viral genomic DNA (Maxwell RSC + NEXTflex Rapid DNA-Seq)",
+      "n_contigs": 7703443,
+      "total_bp": 1267977662,
+      "c_filter_elapsed_s": 28,
+      "c_filter_capped": false,
+      "c_filter_written": 2326,
+      "key_recovery": "SRR39021949_91198 (9,407 bp, 15-nt UAGCCCCCAUCGGUC + t390); cited ID SRR39021949_175216 is 264 bp glycosyltransferase in Logan (different assembly numbering from snapshot's 11.5-kb assembly)"
+    },
+    {
+      "run": "SRR29948366",
+      "s3_zst_bytes": 242168235,
+      "study": "PRJNA1137933",
+      "env": "Freshwater groundwater GW3_2",
+      "library": "Filed as RNA-Seq; DESIGN_DESCRIPTION confirms viral genomic DNA (Maxwell RSC + NEXTflex Rapid DNA-Seq)",
+      "n_contigs": 3845371,
+      "total_bp": 700911856,
+      "c_filter_elapsed_s": 15,
+      "c_filter_capped": false,
+      "c_filter_written": 1417,
+      "key_recovery": "SRR29948366_660856 (1,051 bp, 9-nt UAGCCCGUU + t299); graph neighbor SRR29948366_258081 (643 bp, CAP); uninterrupted sister SRR29948366_18817 (8,798 bp, no tRNA in CAP-DEC gap)"
+    },
+    {
+      "run": "ERR17500359",
+      "s3_zst_bytes": 10108793,
+      "study": "PRJEB112502",
+      "env": "Lake Esparron / Lake Pavin sediment, France",
+      "library": "WGA GENOMIC Desulfamplus sp. (disclosed by Anthropic)",
+      "n_contigs": 50511,
+      "total_bp": 33011883,
+      "c_filter_elapsed_s": 2,
+      "c_filter_capped": false,
+      "c_filter_written": 84,
+      "key_recovery": "ERR17500359_987 (5,715 bp, ka:f:9.60, 9-nt UAGCCCGUA + t175); distant homolog ERR17500359_531 (9,635 bp, ka:f:65.00, no insert)"
+    },
+    {
+      "run": "ERR17627338",
+      "s3_zst_bytes": 8770440613,
+      "study": "PRJEB114667",
+      "env": "MicroFlora Danica MFD15119, Denmark",
+      "library": "WGS METAGENOMIC OXFORD_NANOPORE PromethION (212 Gb)",
+      "n_contigs": 136103436,
+      "total_bp": 20958490383,
+      "c_filter_elapsed_s": 304,
+      "c_filter_capped": true,
+      "c_filter_written": 1819,
+      "key_recovery": "ERR17627338_1158117 (2,427 bp, DEC+MCP homolog, GC 38.4%); snapshot's 12-kb raw Nanopore read falls under P2 raw-read audit"
+    }
+  ],
+  "verified_insert_trna_loci": [
+    {
+      "contig_id": "SRR29948366_660856",
+      "run": "SRR29948366",
+      "status": "cited_exact_id",
+      "strand": "+",
+      "trna_coords": [
+        310,
+        397
+      ],
+      "insert_coords": [
+        539,
+        547
+      ],
+      "insert_dna": "TAGCCCGTT",
+      "target_gene": "DEC (decoration / capsid cement protein, ~141 aa)",
+      "replaced_codon_context": "ARVF [UAGCCCGUU] EGA (replaces Ala in SRR35384741 / Val in ERR3281027)",
+      "l1_1based": [
+        17,
+        21
+      ],
+      "l2_1based": [
+        47,
+        50
+      ],
+      "stop_in_insert": "UAG (in-frame)",
+      "ddg_l1_ens_kcal_mol": 0.69,
+      "p_open_l1_37c": 0.3278,
+      "ddg_l2_core_ens_kcal_mol": 0.97,
+      "p_open_l2_core_37c": 0.2071,
+      "ddg_l2_7nt_ens_kcal_mol": 2.3,
+      "p_open_l2_7nt_37c": 0.0241,
+      "insert_rna": "UAGCCCGUU",
+      "insert_len_nt": 9,
+      "edge_to_edge_gap_bp": 141,
+      "trna_len_nt": 88,
+      "loop1_seq": "GGCUA",
+      "insert_5p_target": "UAGCC",
+      "loop1_pairing": "|||||",
+      "loop1_wc_gu": "5+0/5",
+      "loop2_seq": "AACG",
+      "insert_3p_target": "CGUU",
+      "loop2_pairing": "||||",
+      "loop2_wc_gu": "4+0/4",
+      "genomics": {
+        "length_bp": 1051,
+        "gc_pct": 51.09,
+        "coding_density_pct": 59.94,
+        "n_orfs_ge_60aa": 2,
+        "n_shine_dalgarno_m20_m4": 0,
+        "n_archaeal_bre_tata_m60_m12": 0,
+        "n_bacterial_minus10_m60_m12": 0,
+        "n_bacterial_minus35_m60_m12": 0
+      }
+    },
+    {
+      "contig_id": "ERR3281027_59508",
+      "run": "ERR3281027",
+      "status": "cited_exact_id",
+      "strand": "-",
+      "trna_coords": [
+        2430,
+        2515
+      ],
+      "insert_coords": [
+        1277,
+        1285
+      ],
+      "insert_dna": "TAACCCGTT",
+      "target_gene": "MCP (289-aa split major capsid protein, N-term 154 aa + C-term 137 aa)",
+      "replaced_codon_context": "WDNATR [UAACCCGUU] NRIPHEDIAE (replaces Ala in T-R-A motif)",
+      "l1_1based": [
+        14,
+        18
+      ],
+      "l2_1based": [
+        44,
+        47
+      ],
+      "stop_in_insert": "UAA (in-frame)",
+      "ddg_l1_ens_kcal_mol": 0.06,
+      "p_open_l1_37c": 0.9075,
+      "ddg_l2_core_ens_kcal_mol": 0.98,
+      "p_open_l2_core_37c": 0.2053,
+      "ddg_l2_7nt_ens_kcal_mol": 2.4,
+      "p_open_l2_7nt_37c": 0.0203,
+      "insert_rna": "UAACCCGUU",
+      "insert_len_nt": 9,
+      "edge_to_edge_gap_bp": 1144,
+      "trna_len_nt": 86,
+      "loop1_seq": "GGUUA",
+      "insert_5p_target": "UAACC",
+      "loop1_pairing": "|||||",
+      "loop1_wc_gu": "5+0/5",
+      "loop2_seq": "AACG",
+      "insert_3p_target": "CGUU",
+      "loop2_pairing": "||||",
+      "loop2_wc_gu": "4+0/4",
+      "genomics": {
+        "length_bp": 4117,
+        "gc_pct": 52.08,
+        "coding_density_pct": 84.24,
+        "n_orfs_ge_60aa": 7,
+        "n_shine_dalgarno_m20_m4": 1,
+        "n_archaeal_bre_tata_m60_m12": 1,
+        "n_bacterial_minus10_m60_m12": 0,
+        "n_bacterial_minus35_m60_m12": 1
+      }
+    },
+    {
+      "contig_id": "ERR17500359_987",
+      "run": "ERR17500359",
+      "status": "recovered_WGA_Desulfamplus_library",
+      "strand": "+",
+      "trna_coords": [
+        2561,
+        2654
+      ],
+      "insert_coords": [
+        3793,
+        3801
+      ],
+      "insert_dna": "TAGCCCGTA",
+      "target_gene": "MCP (289-aa split major capsid protein)",
+      "replaced_codon_context": "WDNATRANRLP [UAGCCCGUA] EDIAEA (replaces His in P-H-E)",
+      "l1_1based": [
+        20,
+        24
+      ],
+      "l2_1based": [
+        49,
+        52
+      ],
+      "stop_in_insert": "UAG (in-frame)",
+      "ddg_l1_ens_kcal_mol": 0.69,
+      "p_open_l1_37c": 0.3244,
+      "ddg_l2_core_ens_kcal_mol": 0.58,
+      "p_open_l2_core_37c": 0.3891,
+      "ddg_l2_7nt_ens_kcal_mol": 3.22,
+      "p_open_l2_7nt_37c": 0.0054,
+      "insert_rna": "UAGCCCGUA",
+      "insert_len_nt": 9,
+      "edge_to_edge_gap_bp": 1138,
+      "trna_len_nt": 94,
+      "loop1_seq": "GGCUA",
+      "insert_5p_target": "UAGCC",
+      "loop1_pairing": "|||||",
+      "loop1_wc_gu": "5+0/5",
+      "loop2_seq": "UACG",
+      "insert_3p_target": "CGUA",
+      "loop2_pairing": "||||",
+      "loop2_wc_gu": "4+0/4",
+      "genomics": {
+        "length_bp": 5715,
+        "gc_pct": 45.84,
+        "coding_density_pct": 86.7,
+        "n_orfs_ge_60aa": 10,
+        "n_shine_dalgarno_m20_m4": 3,
+        "n_archaeal_bre_tata_m60_m12": 3,
+        "n_bacterial_minus10_m60_m12": 3,
+        "n_bacterial_minus35_m60_m12": 1
+      }
+    },
+    {
+      "contig_id": "SRR39021949_91198",
+      "run": "SRR39021949",
+      "status": "recovered_Logan_15nt_note_cited_ID_175216_is_264bp_glycosyltransferase",
+      "strand": "+",
+      "trna_coords": [
+        4251,
+        4344
+      ],
+      "insert_coords": [
+        5475,
+        5489
+      ],
+      "insert_dna": "TAGCCCCCATCGGTC",
+      "target_gene": "MCP (289-aa split major capsid protein)",
+      "replaced_codon_context": "WDNAT [UAGCCCCCAUCGGUC] ANRLPHEDIAE (replaces Arg in T-R-A)",
+      "l1_1based": [
+        21,
+        25
+      ],
+      "l2_1based": [
+        50,
+        54
+      ],
+      "stop_in_insert": "UAG (in-frame)",
+      "ddg_l1_ens_kcal_mol": 0.85,
+      "p_open_l1_37c": 0.2502,
+      "ddg_l2_core_ens_kcal_mol": 0.0,
+      "p_open_l2_core_37c": 0.9951,
+      "ddg_l2_7nt_ens_kcal_mol": 4.6,
+      "p_open_l2_7nt_37c": 0.0006,
+      "insert_rna": "UAGCCCCCAUCGGUC",
+      "insert_len_nt": 15,
+      "edge_to_edge_gap_bp": 1130,
+      "trna_len_nt": 94,
+      "loop1_seq": "GGCUA",
+      "insert_5p_target": "UAGCC",
+      "loop1_pairing": "|||||",
+      "loop1_wc_gu": "5+0/5",
+      "loop2_seq": "GACCG",
+      "insert_3p_target": "CGGUC",
+      "loop2_pairing": "|||||",
+      "loop2_wc_gu": "5+0/5",
+      "genomics": {
+        "length_bp": 9407,
+        "gc_pct": 42.7,
+        "coding_density_pct": 81.46,
+        "n_orfs_ge_60aa": 18,
+        "n_shine_dalgarno_m20_m4": 3,
+        "n_archaeal_bre_tata_m60_m12": 3,
+        "n_bacterial_minus10_m60_m12": 2,
+        "n_bacterial_minus35_m60_m12": 3
+      }
+    },
+    {
+      "contig_id": "SRR35384741_214819",
+      "run": "SRR35384741",
+      "status": "cited_exact_id",
+      "strand": "-",
+      "trna_coords": [
+        3245,
+        3342
+      ],
+      "insert_coords": [
+        2079,
+        2086
+      ],
+      "insert_dna": "CGGTGACG",
+      "target_gene": "MCP (289-aa split major capsid protein, +2 frameshift)",
+      "replaced_codon_context": "WDNATRAN [CGGUGACG] IPHEDIAE (8-nt Arg-start insert + UGA stop replacing Arg)",
+      "l1_1based": [
+        33,
+        35
+      ],
+      "l2_1based": [
+        58,
+        62
+      ],
+      "stop_in_insert": "UGA (at nt 4..6 inside 8-nt frameshift insert)",
+      "ddg_l1_ens_kcal_mol": 0.21,
+      "p_open_l1_37c": 0.7111,
+      "ddg_l2_core_ens_kcal_mol": 0.0,
+      "p_open_l2_core_37c": 0.9943,
+      "ddg_l2_7nt_ens_kcal_mol": null,
+      "p_open_l2_7nt_37c": null,
+      "insert_rna": "CGGUGACG",
+      "insert_len_nt": 8,
+      "edge_to_edge_gap_bp": 1158,
+      "trna_len_nt": 98,
+      "loop1_seq": "CCG",
+      "insert_5p_target": "CGG",
+      "loop1_pairing": "|||",
+      "loop1_wc_gu": "3+0/3",
+      "loop2_seq": "CGUCA",
+      "insert_3p_target": "UGACG",
+      "loop2_pairing": "|||||",
+      "loop2_wc_gu": "5+0/5",
+      "genomics": {
+        "length_bp": 10930,
+        "gc_pct": 50.88,
+        "coding_density_pct": 91.88,
+        "n_orfs_ge_60aa": 20,
+        "n_shine_dalgarno_m20_m4": 2,
+        "n_archaeal_bre_tata_m60_m12": 3,
+        "n_bacterial_minus10_m60_m12": 1,
+        "n_bacterial_minus35_m60_m12": 1
+      }
+    }
+  ],
+  "uninterrupted_sister_control": {
+    "contig_id": "SRR29948366_18817",
+    "genomics": {
+      "length_bp": 8798,
+      "gc_pct": 52.56,
+      "coding_density_pct": 88.32,
+      "n_orfs_ge_60aa": 11,
+      "n_shine_dalgarno_m20_m4": 3,
+      "n_archaeal_bre_tata_m60_m12": 3,
+      "n_bacterial_minus10_m60_m12": 1,
+      "n_bacterial_minus35_m60_m12": 1
+    },
+    "cap_dec_gap_bp": 440,
+    "mcp_junction": "WDNATRASRIPHEDIAE (uninterrupted single-codon Arg/Ala)",
+    "rf00005_hmm_hits_domE_le_5": 0,
+    "gap_contains_GGTTCG_or_GGTTCA_or_GGCTA": false
+  },
+  "portal_cap_pairwise_aa_identity_pct": {
+    "ERR3281027_59508": {
+      "ERR3281027_59508": 100.0,
+      "SRR35384741_214819": 48.9,
+      "ERR17500359_987": 49.4,
+      "SRR39021949_91198": 46.1,
+      "SRR29948366_18817": 47.8
+    },
+    "SRR35384741_214819": {
+      "ERR3281027_59508": 48.9,
+      "SRR35384741_214819": 100.0,
+      "ERR17500359_987": 54.9,
+      "SRR39021949_91198": 59.2,
+      "SRR29948366_18817": 53.4
+    },
+    "ERR17500359_987": {
+      "ERR3281027_59508": 49.4,
+      "SRR35384741_214819": 54.9,
+      "ERR17500359_987": 100.0,
+      "SRR39021949_91198": 57.5,
+      "SRR29948366_18817": 56.2
+    },
+    "SRR39021949_91198": {
+      "ERR3281027_59508": 46.1,
+      "SRR35384741_214819": 59.2,
+      "ERR17500359_987": 57.5,
+      "SRR39021949_91198": 100.0,
+      "SRR29948366_18817": 54.3
+    },
+    "SRR29948366_18817": {
+      "ERR3281027_59508": 47.8,
+      "SRR35384741_214819": 53.4,
+      "ERR17500359_987": 56.2,
+      "SRR39021949_91198": 54.3,
+      "SRR29948366_18817": 100.0
+    }
+  },
+  "trna_biophysical_and_rfam_analyses": [
+    {
+      "id": "SRR29948366_660856_tRNA",
+      "meta": {
+        "role": "cited_9nt",
+        "gene": "DEC",
+        "coords": "310..397",
+        "strand": "+",
+        "insert": "UAGCCCGUU",
+        "insert_coords": "539..547",
+        "dist_bp": "142"
+      },
+      "seq_rna": "AUGAGACCAGACAUUUGGCUAGAUGUCCGGCAAGCUCCUUUGGGUUAACGACCUGUUGGGGUUGCGGGUUCGACUCCCGCAAGGUCCA",
+      "vienna_version": "2.8.0",
+      "ss_mfe": ".((.((((.(((((((....)))))))......(((((..((((((...))))))..)))))((((((.......)))))).))))))",
+      "mfe_kcal_mol": -31.9,
+      "dG_ensemble_kcal_mol": -33.64,
+      "mfe_prob_boltzmann": 0.0592,
+      "ss_centroid": "..(.((((.(((((((....)))))))......(((((..((((((...))))))..)))))((((((.......)))))).))))).",
+      "centroid_dist": 3.65,
+      "ss_mea": "..(.((((.(((((((....)))))))......(((((..((((((...))))))..)))))((((((.......)))))).))))).",
+      "mea_score": 81.65,
+      "ensemble_defect_frac": 0.0734,
+      "ensemble_defect_nt": 6.46,
+      "shuffles_n": 100,
+      "shuf_mfe_mean": -26.86,
+      "shuf_mfe_sd": 3.36,
+      "mfe_zscore_dinuc": -1.499,
+      "mfe_empirical_p_dinuc": 0.10891,
+      "shuf_frac_ge3_hairpins": 0.27,
+      "rfam_rf00005_hmm": {
+        "hit": true,
+        "evalue": 0.00051,
+        "bitscore": 10.3,
+        "dom_evalue": 0.00072,
+        "dom_score": 9.9,
+        "hmm_from": 32,
+        "hmm_to": 70,
+        "ali_from": 46,
+        "ali_to": 87
+      },
+      "canonical_features": {
+        "length_nt": 88,
+        "gc_pct": 55.68,
+        "has_encoded_3p_CCA": true,
+        "acceptor_register": "encoded_CCA",
+        "discriminator_N73": "U",
+        "acceptor_7bp_wc_gu": 2,
+        "acceptor_7bp_in_mfe": 0,
+        "acceptor_pairs": [
+          "A1:G72",
+          "U2:G71",
+          "G3:A70",
+          "A4:A69",
+          "G5:C68",
+          "A6:G67",
+          "C7:C66"
+        ],
+        "G3_U70_AlaRS_canonical_pos": false,
+        "G3_U70_AlaRS_mfe": false,
+        "G18_G19_in_nt11_28": true,
+        "n_hairpins": 3,
+        "hairpins": [
+          {
+            "loop_start_1based": 17,
+            "loop_end_1based": 20,
+            "loop_len": 4,
+            "loop_seq": "GGCU",
+            "stem_start_1based": 10,
+            "stem_end_1based": 27,
+            "stem_len_nt": 18,
+            "stem_bp": 7,
+            "closing_pair": "U-A",
+            "mean_p_unpaired": 0.9941,
+            "min_p_unpaired": 0.9924,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          },
+          {
+            "loop_start_1based": 47,
+            "loop_end_1based": 49,
+            "loop_len": 3,
+            "loop_seq": "AAC",
+            "stem_start_1based": 34,
+            "stem_end_1based": 62,
+            "stem_len_nt": 29,
+            "stem_bp": 11,
+            "closing_pair": "U-G",
+            "mean_p_unpaired": 0.9976,
+            "min_p_unpaired": 0.9929,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          },
+          {
+            "loop_start_1based": 69,
+            "loop_end_1based": 75,
+            "loop_len": 7,
+            "loop_seq": "UUCGACU",
+            "stem_start_1based": 63,
+            "stem_end_1based": 81,
+            "stem_len_nt": 19,
+            "stem_bp": 6,
+            "closing_pair": "G-C",
+            "mean_p_unpaired": 0.9979,
+            "min_p_unpaired": 0.9969,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          }
+        ],
+        "t_arm": {
+          "found": true,
+          "t_loop_1based": "69..75",
+          "t_loop_seq": "UUCGACU",
+          "t_stem_5p": "GCGGG",
+          "t_stem_3p_rev": "CGCCC",
+          "t_stem_wc_gu": "5/5",
+          "G53_C61": true,
+          "U54_U55_C56_R57_A58": true,
+          "motif_score": 18,
+          "exact_GUUCRA_C": "GUUCGAC",
+          "exact_G_UUCRA_C": false
+        },
+        "loop1_has_CUA_UAG_anticodon": false,
+        "loop1_has_UUA_UAA_anticodon": false,
+        "has_GGCUA_motif_arms1_2": true,
+        "PylRS_G73_G1C72": false,
+        "ArgRS_C35_U36_or_G36_in_hp1": false,
+        "ArgRS_C35_U36_or_G36_in_hp2": false
+      },
+      "bhb_intron_test": {
+        "n_raw_bhb_like_motifs": 13,
+        "top_bhb_motifs": [
+          {
+            "splice_5p_1based": 48,
+            "splice_3p_1based": 65,
+            "intron_len": 18,
+            "H_4bp": "4/4 (CGAC:GUUG)",
+            "h_3bp": "3/3 (GGU:UUG)",
+            "bulges": "5'=UAA, 3'=CGG",
+            "excised_len": 70
+          },
+          {
+            "splice_5p_1based": 40,
+            "splice_3p_1based": 56,
+            "intron_len": 17,
+            "H_4bp": "4/4 (UGGG:GUCC)",
+            "h_3bp": "3/3 (CUC:GGG)",
+            "bulges": "5'=CUU, 3'=UUG",
+            "excised_len": 71
+          },
+          {
+            "splice_5p_1based": 49,
+            "splice_3p_1based": 64,
+            "intron_len": 16,
+            "H_4bp": "4/4 (GACC:UUGG)",
+            "h_3bp": "3/3 (GUU:UGG)",
+            "bulges": "5'=AAC, 3'=GCG",
+            "excised_len": 72
+          },
+          {
+            "splice_5p_1based": 27,
+            "splice_3p_1based": 65,
+            "intron_len": 39,
+            "H_4bp": "4/4 (CGGC:GUUG)",
+            "h_3bp": "3/3 (GAU:UUG)",
+            "bulges": "5'=GUC, 3'=CGG",
+            "excised_len": 49
+          },
+          {
+            "splice_5p_1based": 19,
+            "splice_3p_1based": 43,
+            "intron_len": 25,
+            "H_4bp": "4/4 (UAGA:GUUU)",
+            "h_3bp": "2/3 (UUU:AAU)",
+            "bulges": "5'=GGC, 3'=GGU",
+            "excised_len": 63
+          }
+        ],
+        "best_simulated_excision_rf00005": {
+          "tag": "exc_20_46",
+          "splice_5p_1based": 21,
+          "splice_3p_1based": 46,
+          "intron_len": 26,
+          "excised_len": 62,
+          "excised_seq": "AUGAGACCAGACAUUUGGCUAACGACCUGUUGGGGUUGCGGGUUCGACUCCCGCAAGGUCCA",
+          "excised_ss": "...((.((((....))))))...(((((((.(((((((......))))))).)).)))))..",
+          "excised_mfe": -20.8,
+          "dom_score": 13.8,
+          "dom_evalue": 0.0009,
+          "hmm_from": 23,
+          "hmm_to": 70,
+          "delta_dom_score": 3.9,
+          "excised_n_hairpins": 2
+        }
+      },
+      "permuted_split_test": {
+        "best_perm": {
+          "cut_1based": 11,
+          "dom_score": 9.9,
+          "dom_evalue": 0.0015,
+          "hmm_from": 32,
+          "hmm_to": 70
+        }
+      },
+      "insert_pairing": {
+        "hp1_vs_insert_5p_5nt": {
+          "pos_1based": 17,
+          "trna_5p3p": "GGCUA",
+          "insert_5p3p": "UAGCC",
+          "pairing": "|||||",
+          "n_wc": 5,
+          "n_gu": 0,
+          "n_total_paired": 5,
+          "in_pure_loop": false
+        },
+        "hp1_vs_insert_3p_5nt": {
+          "pos_1based": 13,
+          "trna_5p3p": "AUUUG",
+          "insert_5p3p": "CCGUU",
+          "pairing": "|.:.|",
+          "n_wc": 2,
+          "n_gu": 1,
+          "n_total_paired": 3,
+          "in_pure_loop": false
+        },
+        "hp1_vs_insert_3p_4nt": {
+          "pos_1based": 17,
+          "trna_5p3p": "GGCU",
+          "insert_5p3p": "CGUU",
+          "pairing": ".|::",
+          "n_wc": 1,
+          "n_gu": 2,
+          "n_total_paired": 3,
+          "in_pure_loop": true
+        },
+        "hp1_vs_insert_3p_6nt": {
+          "pos_1based": 13,
+          "trna_5p3p": "AUUUGG",
+          "insert_5p3p": "CCCGUU",
+          "pairing": "||.:.|",
+          "n_wc": 3,
+          "n_gu": 1,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp2_vs_insert_5p_5nt": {
+          "pos_1based": 43,
+          "trna_5p3p": "GGUUA",
+          "insert_5p3p": "UAGCC",
+          "pairing": "||:||",
+          "n_wc": 4,
+          "n_gu": 1,
+          "n_total_paired": 5,
+          "in_pure_loop": false
+        },
+        "hp2_vs_insert_3p_5nt": {
+          "pos_1based": 47,
+          "trna_5p3p": "AACGA",
+          "insert_5p3p": "CCGUU",
+          "pairing": ".||||",
+          "n_wc": 4,
+          "n_gu": 0,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp2_vs_insert_3p_4nt": {
+          "pos_1based": 47,
+          "trna_5p3p": "AACG",
+          "insert_5p3p": "CGUU",
+          "pairing": "||||",
+          "n_wc": 4,
+          "n_gu": 0,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp2_vs_insert_3p_6nt": {
+          "pos_1based": 47,
+          "trna_5p3p": "AACGAC",
+          "insert_5p3p": "CCCGUU",
+          "pairing": "..||||",
+          "n_wc": 4,
+          "n_gu": 0,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp3_vs_insert_5p_5nt": {
+          "pos_1based": 67,
+          "trna_5p3p": "GGUUC",
+          "insert_5p3p": "UAGCC",
+          "pairing": ".|:||",
+          "n_wc": 3,
+          "n_gu": 1,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp3_vs_insert_3p_5nt": {
+          "pos_1based": 72,
+          "trna_5p3p": "GACUC",
+          "insert_5p3p": "CCGUU",
+          "pairing": "..||:",
+          "n_wc": 2,
+          "n_gu": 1,
+          "n_total_paired": 3,
+          "in_pure_loop": false
+        },
+        "hp3_vs_insert_3p_4nt": {
+          "pos_1based": 72,
+          "trna_5p3p": "GACU",
+          "insert_5p3p": "CGUU",
+          "pairing": ".||:",
+          "n_wc": 2,
+          "n_gu": 1,
+          "n_total_paired": 3,
+          "in_pure_loop": true
+        },
+        "hp3_vs_insert_3p_6nt": {
+          "pos_1based": 67,
+          "trna_5p3p": "GGUUCG",
+          "insert_5p3p": "CCCGUU",
+          "pairing": "|..:::",
+          "n_wc": 1,
+          "n_gu": 3,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        }
+      }
+    },
+    {
+      "id": "ERR3281027_59508_tRNA",
+      "meta": {
+        "role": "cited_9nt",
+        "gene": "MCP",
+        "coords": "c(2430..2515)",
+        "strand": "-",
+        "insert": "UAACCCGUU",
+        "insert_coords": "c(1277..1285)",
+        "dist_bp": "1145"
+      },
+      "seq_rna": "GGACUCGGAAUCUGGUUAAAUUCCGGGCACGCCCCGCGGGGUUAACGACCCGGCGCGGGUUGCGGGUUCAACUCCCGCAAGGUCCA",
+      "vienna_version": "2.8.0",
+      "ss_mfe": "(((((((((((........)))))).....(((((((.(((((...))))).))).))))((((((.......)))))).))))).",
+      "mfe_kcal_mol": -43.2,
+      "dG_ensemble_kcal_mol": -44.1,
+      "mfe_prob_boltzmann": 0.234,
+      "ss_centroid": "(((((((((((........)))))).....(((((((.(((((...))))).))).))))((((((.......)))))).))))).",
+      "centroid_dist": 3.27,
+      "ss_mea": "(((((((((((........)))))).....(((((((.(((((...))))).))).))))((((((.......)))))).))))).",
+      "mea_score": 80.8,
+      "ensemble_defect_frac": 0.0605,
+      "ensemble_defect_nt": 5.2,
+      "shuffles_n": 100,
+      "shuf_mfe_mean": -33.07,
+      "shuf_mfe_sd": 3.23,
+      "mfe_zscore_dinuc": -3.142,
+      "mfe_empirical_p_dinuc": 0.0198,
+      "shuf_frac_ge3_hairpins": 0.29,
+      "rfam_rf00005_hmm": {
+        "hit": true,
+        "evalue": 0.00016,
+        "bitscore": 11.9,
+        "dom_evalue": 0.0013,
+        "dom_score": 9.1,
+        "hmm_from": 43,
+        "hmm_to": 70,
+        "ali_from": 54,
+        "ali_to": 85
+      },
+      "canonical_features": {
+        "length_nt": 86,
+        "gc_pct": 65.12,
+        "has_encoded_3p_CCA": true,
+        "acceptor_register": "no_CCA_tail_or_CC_paired",
+        "discriminator_N73": "A",
+        "acceptor_7bp_wc_gu": 5,
+        "acceptor_7bp_in_mfe": 5,
+        "acceptor_pairs": [
+          "G1:C72",
+          "G2:C71",
+          "A3:U70",
+          "C4:G69",
+          "U5:G68",
+          "C6:A67",
+          "G7:A66"
+        ],
+        "G3_U70_AlaRS_canonical_pos": false,
+        "G3_U70_AlaRS_mfe": false,
+        "G18_G19_in_nt11_28": true,
+        "n_hairpins": 3,
+        "hairpins": [
+          {
+            "loop_start_1based": 12,
+            "loop_end_1based": 19,
+            "loop_len": 8,
+            "loop_seq": "CUGGUUAA",
+            "stem_start_1based": 6,
+            "stem_end_1based": 25,
+            "stem_len_nt": 20,
+            "stem_bp": 6,
+            "closing_pair": "U-A",
+            "mean_p_unpaired": 0.952,
+            "min_p_unpaired": 0.858,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          },
+          {
+            "loop_start_1based": 44,
+            "loop_end_1based": 46,
+            "loop_len": 3,
+            "loop_seq": "AAC",
+            "stem_start_1based": 31,
+            "stem_end_1based": 60,
+            "stem_len_nt": 30,
+            "stem_bp": 12,
+            "closing_pair": "U-G",
+            "mean_p_unpaired": 1.0,
+            "min_p_unpaired": 1.0,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          },
+          {
+            "loop_start_1based": 67,
+            "loop_end_1based": 73,
+            "loop_len": 7,
+            "loop_seq": "UUCAACU",
+            "stem_start_1based": 61,
+            "stem_end_1based": 79,
+            "stem_len_nt": 19,
+            "stem_bp": 6,
+            "closing_pair": "G-C",
+            "mean_p_unpaired": 0.9996,
+            "min_p_unpaired": 0.9992,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          }
+        ],
+        "t_arm": {
+          "found": true,
+          "t_loop_1based": "67..73",
+          "t_loop_seq": "UUCAACU",
+          "t_stem_5p": "GCGGG",
+          "t_stem_3p_rev": "CGCCC",
+          "t_stem_wc_gu": "5/5",
+          "G53_C61": true,
+          "U54_U55_C56_R57_A58": true,
+          "motif_score": 18,
+          "exact_GUUCRA_C": "GUUCAAC",
+          "exact_G_UUCRA_C": false
+        },
+        "loop1_has_CUA_UAG_anticodon": false,
+        "loop1_has_UUA_UAA_anticodon": true,
+        "has_GGCUA_motif_arms1_2": false,
+        "PylRS_G73_G1C72": false,
+        "ArgRS_C35_U36_or_G36_in_hp1": true,
+        "ArgRS_C35_U36_or_G36_in_hp2": false
+      },
+      "bhb_intron_test": {
+        "n_raw_bhb_like_motifs": 11,
+        "top_bhb_motifs": [
+          {
+            "splice_5p_1based": 45,
+            "splice_3p_1based": 63,
+            "intron_len": 19,
+            "H_4bp": "4/4 (CGAC:GUUG)",
+            "h_3bp": "3/3 (GGU:UUG)",
+            "bulges": "5'=UAA, 3'=CGG",
+            "excised_len": 67
+          },
+          {
+            "splice_5p_1based": 46,
+            "splice_3p_1based": 62,
+            "intron_len": 17,
+            "H_4bp": "4/4 (GACC:UUGG)",
+            "h_3bp": "3/3 (GUU:UGG)",
+            "bulges": "5'=AAC, 3'=GCG",
+            "excised_len": 69
+          },
+          {
+            "splice_5p_1based": 34,
+            "splice_3p_1based": 58,
+            "intron_len": 25,
+            "H_4bp": "4/4 (CGCG:GCGC)",
+            "h_3bp": "2/3 (ACG:CGU)",
+            "bulges": "5'=CCC, 3'=GGU",
+            "excised_len": 61
+          },
+          {
+            "splice_5p_1based": 33,
+            "splice_3p_1based": 59,
+            "intron_len": 27,
+            "H_4bp": "4/4 (CCGC:GGCG)",
+            "h_3bp": "2/3 (CAC:GCG)",
+            "bulges": "5'=GCC, 3'=GUU",
+            "excised_len": 59
+          },
+          {
+            "splice_5p_1based": 38,
+            "splice_3p_1based": 52,
+            "intron_len": 15,
+            "H_4bp": "4/4 (GGGU:CCCA)",
+            "h_3bp": "2/3 (CCC:GCG)",
+            "bulges": "5'=GCG, 3'=GGC",
+            "excised_len": 71
+          }
+        ],
+        "best_simulated_excision_rf00005": {
+          "tag": "exc_20_34",
+          "splice_5p_1based": 21,
+          "splice_3p_1based": 34,
+          "intron_len": 14,
+          "excised_len": 72,
+          "excised_seq": "GGACUCGGAAUCUGGUUAAACGCGGGGUUAACGACCCGGCGCGGGUUGCGGGUUCAACUCCCGCAAGGUCCA",
+          "excised_ss": "(((((...((((((......(((.(((((...))))).)))))))))(((((.......)))))..))))).",
+          "excised_mfe": -29.8,
+          "dom_score": 14.2,
+          "dom_evalue": 0.00058,
+          "hmm_from": 16,
+          "hmm_to": 70,
+          "delta_dom_score": 5.1,
+          "excised_n_hairpins": 2
+        }
+      },
+      "permuted_split_test": {
+        "best_perm": {
+          "cut_1based": 11,
+          "dom_score": 9.1,
+          "dom_evalue": 0.0027,
+          "hmm_from": 43,
+          "hmm_to": 70
+        }
+      },
+      "insert_pairing": {
+        "hp1_vs_insert_5p_5nt": {
+          "pos_1based": 14,
+          "trna_5p3p": "GGUUA",
+          "insert_5p3p": "UAACC",
+          "pairing": "|||||",
+          "n_wc": 5,
+          "n_gu": 0,
+          "n_total_paired": 5,
+          "in_pure_loop": true
+        },
+        "hp1_vs_insert_3p_5nt": {
+          "pos_1based": 10,
+          "trna_5p3p": "AUCUG",
+          "insert_5p3p": "CCGUU",
+          "pairing": "|.|.|",
+          "n_wc": 3,
+          "n_gu": 0,
+          "n_total_paired": 3,
+          "in_pure_loop": false
+        },
+        "hp1_vs_insert_3p_4nt": {
+          "pos_1based": 9,
+          "trna_5p3p": "AAUC",
+          "insert_5p3p": "CGUU",
+          "pairing": ".:||",
+          "n_wc": 2,
+          "n_gu": 1,
+          "n_total_paired": 3,
+          "in_pure_loop": false
+        },
+        "hp1_vs_insert_3p_6nt": {
+          "pos_1based": 10,
+          "trna_5p3p": "AUCUGG",
+          "insert_5p3p": "CCCGUU",
+          "pairing": "||.|.|",
+          "n_wc": 4,
+          "n_gu": 0,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp2_vs_insert_5p_5nt": {
+          "pos_1based": 40,
+          "trna_5p3p": "GGUUA",
+          "insert_5p3p": "UAACC",
+          "pairing": "|||||",
+          "n_wc": 5,
+          "n_gu": 0,
+          "n_total_paired": 5,
+          "in_pure_loop": false
+        },
+        "hp2_vs_insert_3p_5nt": {
+          "pos_1based": 44,
+          "trna_5p3p": "AACGA",
+          "insert_5p3p": "CCGUU",
+          "pairing": ".||||",
+          "n_wc": 4,
+          "n_gu": 0,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp2_vs_insert_3p_4nt": {
+          "pos_1based": 44,
+          "trna_5p3p": "AACG",
+          "insert_5p3p": "CGUU",
+          "pairing": "||||",
+          "n_wc": 4,
+          "n_gu": 0,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp2_vs_insert_3p_6nt": {
+          "pos_1based": 44,
+          "trna_5p3p": "AACGAC",
+          "insert_5p3p": "CCCGUU",
+          "pairing": "..||||",
+          "n_wc": 4,
+          "n_gu": 0,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp3_vs_insert_5p_5nt": {
+          "pos_1based": 65,
+          "trna_5p3p": "GGUUC",
+          "insert_5p3p": "UAACC",
+          "pairing": ".||||",
+          "n_wc": 4,
+          "n_gu": 0,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp3_vs_insert_3p_5nt": {
+          "pos_1based": 70,
+          "trna_5p3p": "AACUC",
+          "insert_5p3p": "CCGUU",
+          "pairing": "..|||",
+          "n_wc": 3,
+          "n_gu": 0,
+          "n_total_paired": 3,
+          "in_pure_loop": false
+        },
+        "hp3_vs_insert_3p_4nt": {
+          "pos_1based": 70,
+          "trna_5p3p": "AACU",
+          "insert_5p3p": "CGUU",
+          "pairing": ".|||",
+          "n_wc": 3,
+          "n_gu": 0,
+          "n_total_paired": 3,
+          "in_pure_loop": true
+        },
+        "hp3_vs_insert_3p_6nt": {
+          "pos_1based": 70,
+          "trna_5p3p": "AACUCC",
+          "insert_5p3p": "CCCGUU",
+          "pairing": "...|||",
+          "n_wc": 3,
+          "n_gu": 0,
+          "n_total_paired": 3,
+          "in_pure_loop": false
+        }
+      }
+    },
+    {
+      "id": "ERR17500359_987_tRNA",
+      "meta": {
+        "role": "WGA_9nt",
+        "gene": "MCP",
+        "coords": "2561..2654",
+        "strand": "+",
+        "insert": "UAGCCCGUA",
+        "insert_coords": "3788..3796",
+        "dist_bp": "1134"
+      },
+      "seq_rna": "UGGAAGACUCGACCGAAUUGGCUAGUUUGGUCGGAUCAAUAGUGAGUUUACGACCUGCUAUUGCUGCGGGUUCGAUUCCCGCCACUCACCCUUA",
+      "vienna_version": "2.8.0",
+      "ss_mfe": ".....((.(((((((((((....))))))))))).))....((((((.........((....)).(((((.......))))).)))))).....",
+      "mfe_kcal_mol": -29.5,
+      "dG_ensemble_kcal_mol": -31.3,
+      "mfe_prob_boltzmann": 0.0537,
+      "ss_centroid": ".....((.(((((((((((....))))))))))).))....((((((......(((((.......))))).............)))))).....",
+      "centroid_dist": 14.65,
+      "ss_mea": ".....((.(((((((((((....))))))))))).))....((((((......(((((.......))))).............)))))).....",
+      "mea_score": 71.0,
+      "ensemble_defect_frac": 0.2637,
+      "ensemble_defect_nt": 24.79,
+      "shuffles_n": 100,
+      "shuf_mfe_mean": -22.98,
+      "shuf_mfe_sd": 3.24,
+      "mfe_zscore_dinuc": -2.012,
+      "mfe_empirical_p_dinuc": 0.06931,
+      "shuf_frac_ge3_hairpins": 0.36,
+      "rfam_rf00005_hmm": {
+        "hit": true,
+        "evalue": 0.0004,
+        "bitscore": 10.7,
+        "dom_evalue": 0.0005,
+        "dom_score": 10.4,
+        "hmm_from": 42,
+        "hmm_to": 66,
+        "ali_from": 58,
+        "ali_to": 85
+      },
+      "canonical_features": {
+        "length_nt": 94,
+        "gc_pct": 51.06,
+        "has_encoded_3p_CCA": false,
+        "acceptor_register": "no_CCA_tail_or_CC_paired",
+        "discriminator_N73": "A",
+        "acceptor_7bp_wc_gu": 2,
+        "acceptor_7bp_in_mfe": 0,
+        "acceptor_pairs": [
+          "U1:U72",
+          "G2:U71",
+          "G3:C70",
+          "A4:C69",
+          "A5:C68",
+          "G6:A67",
+          "A7:C66"
+        ],
+        "G3_U70_AlaRS_canonical_pos": false,
+        "G3_U70_AlaRS_mfe": false,
+        "G18_G19_in_nt11_28": true,
+        "n_hairpins": 3,
+        "hairpins": [
+          {
+            "loop_start_1based": 20,
+            "loop_end_1based": 23,
+            "loop_len": 4,
+            "loop_seq": "GGCU",
+            "stem_start_1based": 6,
+            "stem_end_1based": 37,
+            "stem_len_nt": 32,
+            "stem_bp": 13,
+            "closing_pair": "U-A",
+            "mean_p_unpaired": 0.9999,
+            "min_p_unpaired": 0.9999,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          },
+          {
+            "loop_start_1based": 59,
+            "loop_end_1based": 62,
+            "loop_len": 4,
+            "loop_seq": "UAUU",
+            "stem_start_1based": 57,
+            "stem_end_1based": 64,
+            "stem_len_nt": 8,
+            "stem_bp": 2,
+            "closing_pair": "C-G",
+            "mean_p_unpaired": 0.7238,
+            "min_p_unpaired": 0.7198,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          },
+          {
+            "loop_start_1based": 71,
+            "loop_end_1based": 77,
+            "loop_len": 7,
+            "loop_seq": "UUCGAUU",
+            "stem_start_1based": 66,
+            "stem_end_1based": 82,
+            "stem_len_nt": 17,
+            "stem_bp": 5,
+            "closing_pair": "G-C",
+            "mean_p_unpaired": 0.7856,
+            "min_p_unpaired": 0.6095,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          }
+        ],
+        "t_arm": {
+          "found": true,
+          "t_loop_1based": "71..77",
+          "t_loop_seq": "UUCGAUU",
+          "t_stem_5p": "GCGGG",
+          "t_stem_3p_rev": "CGCCC",
+          "t_stem_wc_gu": "5/5",
+          "G53_C61": true,
+          "U54_U55_C56_R57_A58": true,
+          "motif_score": 17,
+          "exact_GUUCRA_C": null,
+          "exact_G_UUCRA_C": false
+        },
+        "loop1_has_CUA_UAG_anticodon": false,
+        "loop1_has_UUA_UAA_anticodon": false,
+        "has_GGCUA_motif_arms1_2": true,
+        "PylRS_G73_G1C72": false,
+        "ArgRS_C35_U36_or_G36_in_hp1": false,
+        "ArgRS_C35_U36_or_G36_in_hp2": false
+      },
+      "bhb_intron_test": {
+        "n_raw_bhb_like_motifs": 19,
+        "top_bhb_motifs": [
+          {
+            "splice_5p_1based": 20,
+            "splice_3p_1based": 44,
+            "intron_len": 25,
+            "H_4bp": "4/4 (GCUA:UGAU)",
+            "h_3bp": "3/3 (GAA:UUU)",
+            "bulges": "5'=UUG, 3'=GAG",
+            "excised_len": 69
+          },
+          {
+            "splice_5p_1based": 40,
+            "splice_3p_1based": 66,
+            "intron_len": 27,
+            "H_4bp": "4/4 (AGUG:UCGU)",
+            "h_3bp": "3/3 (AUC:UGG)",
+            "bulges": "5'=AAU, 3'=GCG",
+            "excised_len": 67
+          },
+          {
+            "splice_5p_1based": 36,
+            "splice_3p_1based": 64,
+            "intron_len": 29,
+            "H_4bp": "4/4 (CAAU:GUUA)",
+            "h_3bp": "3/3 (UCG:GGC)",
+            "bulges": "5'=GAU, 3'=CUG",
+            "excised_len": 65
+          },
+          {
+            "splice_5p_1based": 39,
+            "splice_3p_1based": 67,
+            "intron_len": 29,
+            "H_4bp": "4/4 (UAGU:GUCG)",
+            "h_3bp": "3/3 (GAU:UUG)",
+            "bulges": "5'=CAA, 3'=CGG",
+            "excised_len": 65
+          },
+          {
+            "splice_5p_1based": 19,
+            "splice_3p_1based": 28,
+            "intron_len": 10,
+            "H_4bp": "4/4 (GGCU:UUGA)",
+            "h_3bp": "3/3 (CGA:GCU)",
+            "bulges": "5'=AUU, 3'=UGG",
+            "excised_len": 84
+          }
+        ],
+        "best_simulated_excision_rf00005": {
+          "tag": "exc_42_62",
+          "splice_5p_1based": 43,
+          "splice_3p_1based": 62,
+          "intron_len": 20,
+          "excised_len": 74,
+          "excised_seq": "UGGAAGACUCGACCGAAUUGGCUAGUUUGGUCGGAUCAAUAGGCUGCGGGUUCGAUUCCCGCCACUCACCCUUA",
+          "excised_ss": ".....((.(((((((((((....))))))))))).))....((..(((((.......)))))..))........",
+          "excised_mfe": -23.2,
+          "dom_score": 14.2,
+          "dom_evalue": 0.00085,
+          "hmm_from": 36,
+          "hmm_to": 67,
+          "delta_dom_score": 3.8,
+          "excised_n_hairpins": 2
+        }
+      },
+      "permuted_split_test": {
+        "best_perm": {
+          "cut_1based": 11,
+          "dom_score": 10.4,
+          "dom_evalue": 0.0012,
+          "hmm_from": 42,
+          "hmm_to": 66
+        }
+      },
+      "insert_pairing": {
+        "hp1_vs_insert_5p_5nt": {
+          "pos_1based": 20,
+          "trna_5p3p": "GGCUA",
+          "insert_5p3p": "UAGCC",
+          "pairing": "|||||",
+          "n_wc": 5,
+          "n_gu": 0,
+          "n_total_paired": 5,
+          "in_pure_loop": false
+        },
+        "hp1_vs_insert_3p_5nt": {
+          "pos_1based": 16,
+          "trna_5p3p": "AAUUG",
+          "insert_5p3p": "CCGUA",
+          "pairing": "|.:|.",
+          "n_wc": 2,
+          "n_gu": 1,
+          "n_total_paired": 3,
+          "in_pure_loop": false
+        },
+        "hp1_vs_insert_3p_4nt": {
+          "pos_1based": 18,
+          "trna_5p3p": "UUGG",
+          "insert_5p3p": "CGUA",
+          "pairing": "|..|",
+          "n_wc": 2,
+          "n_gu": 0,
+          "n_total_paired": 2,
+          "in_pure_loop": false
+        },
+        "hp1_vs_insert_3p_6nt": {
+          "pos_1based": 16,
+          "trna_5p3p": "AAUUGG",
+          "insert_5p3p": "CCCGUA",
+          "pairing": "||.:|.",
+          "n_wc": 3,
+          "n_gu": 1,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp2_vs_insert_5p_5nt": {
+          "pos_1based": 56,
+          "trna_5p3p": "UGCUA",
+          "insert_5p3p": "UAGCC",
+          "pairing": "||||.",
+          "n_wc": 4,
+          "n_gu": 0,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp2_vs_insert_3p_5nt": {
+          "pos_1based": 59,
+          "trna_5p3p": "UAUUG",
+          "insert_5p3p": "CCGUA",
+          "pairing": "|.:||",
+          "n_wc": 3,
+          "n_gu": 1,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp2_vs_insert_3p_4nt": {
+          "pos_1based": 56,
+          "trna_5p3p": "UGCU",
+          "insert_5p3p": "CGUA",
+          "pairing": ".|:|",
+          "n_wc": 2,
+          "n_gu": 1,
+          "n_total_paired": 3,
+          "in_pure_loop": false
+        },
+        "hp2_vs_insert_3p_6nt": {
+          "pos_1based": 59,
+          "trna_5p3p": "UAUUGC",
+          "insert_5p3p": "CCCGUA",
+          "pairing": ".|.:||",
+          "n_wc": 3,
+          "n_gu": 1,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp3_vs_insert_5p_5nt": {
+          "pos_1based": 69,
+          "trna_5p3p": "GGUUC",
+          "insert_5p3p": "UAGCC",
+          "pairing": ".|:||",
+          "n_wc": 3,
+          "n_gu": 1,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp3_vs_insert_3p_5nt": {
+          "pos_1based": 71,
+          "trna_5p3p": "UUCGA",
+          "insert_5p3p": "CCGUA",
+          "pairing": ".||.|",
+          "n_wc": 3,
+          "n_gu": 0,
+          "n_total_paired": 3,
+          "in_pure_loop": true
+        },
+        "hp3_vs_insert_3p_4nt": {
+          "pos_1based": 71,
+          "trna_5p3p": "UUCG",
+          "insert_5p3p": "CGUA",
+          "pairing": "||.|",
+          "n_wc": 3,
+          "n_gu": 0,
+          "n_total_paired": 3,
+          "in_pure_loop": true
+        },
+        "hp3_vs_insert_3p_6nt": {
+          "pos_1based": 71,
+          "trna_5p3p": "UUCGAU",
+          "insert_5p3p": "CCCGUA",
+          "pairing": "..||.|",
+          "n_wc": 3,
+          "n_gu": 0,
+          "n_total_paired": 3,
+          "in_pure_loop": true
+        }
+      }
+    },
+    {
+      "id": "SRR39021949_91198_tRNA",
+      "meta": {
+        "role": "Logan_15nt",
+        "gene": "MCP",
+        "coords": "4251..4344",
+        "strand": "+",
+        "insert": "UAGCCCCCAUCGGUC",
+        "insert_coords": "5475..5489",
+        "dist_bp": "1131"
+      },
+      "seq_rna": "UUGGAUGGGCGCUCUGAUUUGGCUAAAUUAGAGAGACUUCAAAAAGGUUGACCGCCUUUAGAAGAGCGGGUUCGAUUCCCGCCGCGCGUAUCAU",
+      "vienna_version": "2.8.0",
+      "ss_mfe": "...((((.((((((((((((....))))))))....((((..((((((.....)))))).)))).(((((.......))))).)))).))))..",
+      "mfe_kcal_mol": -33.7,
+      "dG_ensemble_kcal_mol": -34.4,
+      "mfe_prob_boltzmann": 0.3231,
+      "ss_centroid": "...((((.((((((((((((....))))))))....((((..((((((.....)))))).)))).(((((.......))))).)))).))))..",
+      "centroid_dist": 2.48,
+      "ss_mea": "...((((.((((((((((((....))))))))....((((..((((((.....)))))).)))).(((((.......))))).)))).))))..",
+      "mea_score": 90.22,
+      "ensemble_defect_frac": 0.0402,
+      "ensemble_defect_nt": 3.78,
+      "shuffles_n": 100,
+      "shuf_mfe_mean": -25.08,
+      "shuf_mfe_sd": 3.02,
+      "mfe_zscore_dinuc": -2.858,
+      "mfe_empirical_p_dinuc": 0.0099,
+      "shuf_frac_ge3_hairpins": 0.4,
+      "rfam_rf00005_hmm": {
+        "hit": true,
+        "evalue": 0.00064,
+        "bitscore": 10.0,
+        "dom_evalue": 0.0012,
+        "dom_score": 9.2,
+        "hmm_from": 41,
+        "hmm_to": 68,
+        "ali_from": 60,
+        "ali_to": 87
+      },
+      "canonical_features": {
+        "length_nt": 94,
+        "gc_pct": 50.0,
+        "has_encoded_3p_CCA": false,
+        "acceptor_register": "no_CCA_tail_or_CC_paired",
+        "discriminator_N73": "U",
+        "acceptor_7bp_wc_gu": 5,
+        "acceptor_7bp_in_mfe": 0,
+        "acceptor_pairs": [
+          "U1:A72",
+          "U2:C71",
+          "G3:U70",
+          "G4:A69",
+          "A5:U68",
+          "U6:G67",
+          "G7:C66"
+        ],
+        "G3_U70_AlaRS_canonical_pos": true,
+        "G3_U70_AlaRS_mfe": false,
+        "G18_G19_in_nt11_28": true,
+        "n_hairpins": 3,
+        "hairpins": [
+          {
+            "loop_start_1based": 21,
+            "loop_end_1based": 24,
+            "loop_len": 4,
+            "loop_seq": "GGCU",
+            "stem_start_1based": 13,
+            "stem_end_1based": 32,
+            "stem_len_nt": 20,
+            "stem_bp": 8,
+            "closing_pair": "U-A",
+            "mean_p_unpaired": 0.9997,
+            "min_p_unpaired": 0.9996,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          },
+          {
+            "loop_start_1based": 49,
+            "loop_end_1based": 53,
+            "loop_len": 5,
+            "loop_seq": "UGACC",
+            "stem_start_1based": 37,
+            "stem_end_1based": 64,
+            "stem_len_nt": 28,
+            "stem_bp": 10,
+            "closing_pair": "U-G",
+            "mean_p_unpaired": 0.9987,
+            "min_p_unpaired": 0.9966,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          },
+          {
+            "loop_start_1based": 71,
+            "loop_end_1based": 77,
+            "loop_len": 7,
+            "loop_seq": "UUCGAUU",
+            "stem_start_1based": 66,
+            "stem_end_1based": 82,
+            "stem_len_nt": 17,
+            "stem_bp": 5,
+            "closing_pair": "G-C",
+            "mean_p_unpaired": 0.9998,
+            "min_p_unpaired": 0.9995,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          }
+        ],
+        "t_arm": {
+          "found": true,
+          "t_loop_1based": "71..77",
+          "t_loop_seq": "UUCGAUU",
+          "t_stem_5p": "GCGGG",
+          "t_stem_3p_rev": "CGCCC",
+          "t_stem_wc_gu": "5/5",
+          "G53_C61": true,
+          "U54_U55_C56_R57_A58": true,
+          "motif_score": 17,
+          "exact_GUUCRA_C": null,
+          "exact_G_UUCRA_C": false
+        },
+        "loop1_has_CUA_UAG_anticodon": false,
+        "loop1_has_UUA_UAA_anticodon": false,
+        "has_GGCUA_motif_arms1_2": true,
+        "PylRS_G73_G1C72": false,
+        "ArgRS_C35_U36_or_G36_in_hp1": false,
+        "ArgRS_C35_U36_or_G36_in_hp2": false
+      },
+      "bhb_intron_test": {
+        "n_raw_bhb_like_motifs": 15,
+        "top_bhb_motifs": [
+          {
+            "splice_5p_1based": 27,
+            "splice_3p_1based": 62,
+            "intron_len": 36,
+            "H_4bp": "4/4 (UUAG:GAUU)",
+            "h_3bp": "3/3 (GCU:CGA)",
+            "bulges": "5'=AAA, 3'=AAG",
+            "excised_len": 58
+          },
+          {
+            "splice_5p_1based": 55,
+            "splice_3p_1based": 67,
+            "intron_len": 13,
+            "H_4bp": "4/4 (CUUU:GAGA)",
+            "h_3bp": "3/3 (GAC:UUG)",
+            "bulges": "5'=CGC, 3'=CGG",
+            "excised_len": 81
+          },
+          {
+            "splice_5p_1based": 23,
+            "splice_3p_1based": 61,
+            "intron_len": 39,
+            "H_4bp": "4/4 (UAAA:AUUU)",
+            "h_3bp": "3/3 (UUU:GAG)",
+            "bulges": "5'=GGC, 3'=GAA",
+            "excised_len": 55
+          },
+          {
+            "splice_5p_1based": 49,
+            "splice_3p_1based": 73,
+            "intron_len": 25,
+            "H_4bp": "4/4 (GACC:UUGG)",
+            "h_3bp": "2/3 (AAG:CUU)",
+            "bulges": "5'=GUU, 3'=CGA",
+            "excised_len": 69
+          },
+          {
+            "splice_5p_1based": 45,
+            "splice_3p_1based": 73,
+            "intron_len": 29,
+            "H_4bp": "4/4 (GGUU:UUGG)",
+            "h_3bp": "2/3 (CAA:CUU)",
+            "bulges": "5'=AAA, 3'=CGA",
+            "excised_len": 65
+          }
+        ],
+        "best_simulated_excision_rf00005": {
+          "tag": "exc_44_56",
+          "splice_5p_1based": 45,
+          "splice_3p_1based": 56,
+          "intron_len": 12,
+          "excised_len": 82,
+          "excised_seq": "UUGGAUGGGCGCUCUGAUUUGGCUAAAUUAGAGAGACUUCAAAAUUUAGAAGAGCGGGUUCGAUUCCCGCCGCGCGUAUCAU",
+          "excised_ss": "...((((.((((((((((((....))))))))....((((........)))).(((((.......))))).)))).))))..",
+          "excised_mfe": -28.6,
+          "dom_score": 15.2,
+          "dom_evalue": 0.00039,
+          "hmm_from": 29,
+          "hmm_to": 68,
+          "delta_dom_score": 6.0,
+          "excised_n_hairpins": 3
+        }
+      },
+      "permuted_split_test": {
+        "best_perm": {
+          "cut_1based": 11,
+          "dom_score": 9.2,
+          "dom_evalue": 0.0029,
+          "hmm_from": 41,
+          "hmm_to": 68
+        }
+      },
+      "insert_pairing": {
+        "hp1_vs_insert_5p_5nt": {
+          "pos_1based": 21,
+          "trna_5p3p": "GGCUA",
+          "insert_5p3p": "UAGCC",
+          "pairing": "|||||",
+          "n_wc": 5,
+          "n_gu": 0,
+          "n_total_paired": 5,
+          "in_pure_loop": false
+        },
+        "hp1_vs_insert_3p_5nt": {
+          "pos_1based": 21,
+          "trna_5p3p": "GGCUA",
+          "insert_5p3p": "CGGUC",
+          "pairing": ".:|:|",
+          "n_wc": 2,
+          "n_gu": 2,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp1_vs_insert_3p_4nt": {
+          "pos_1based": 21,
+          "trna_5p3p": "GGCU",
+          "insert_5p3p": "GGUC",
+          "pairing": ":|:|",
+          "n_wc": 2,
+          "n_gu": 2,
+          "n_total_paired": 4,
+          "in_pure_loop": true
+        },
+        "hp1_vs_insert_3p_6nt": {
+          "pos_1based": 21,
+          "trna_5p3p": "GGCUAA",
+          "insert_5p3p": "UCGGUC",
+          "pairing": "|.:|:|",
+          "n_wc": 3,
+          "n_gu": 2,
+          "n_total_paired": 5,
+          "in_pure_loop": false
+        },
+        "hp2_vs_insert_5p_5nt": {
+          "pos_1based": 46,
+          "trna_5p3p": "GGUUG",
+          "insert_5p3p": "UAGCC",
+          "pairing": ":|:||",
+          "n_wc": 3,
+          "n_gu": 2,
+          "n_total_paired": 5,
+          "in_pure_loop": false
+        },
+        "hp2_vs_insert_3p_5nt": {
+          "pos_1based": 50,
+          "trna_5p3p": "GACCG",
+          "insert_5p3p": "CGGUC",
+          "pairing": "|||||",
+          "n_wc": 5,
+          "n_gu": 0,
+          "n_total_paired": 5,
+          "in_pure_loop": false
+        },
+        "hp2_vs_insert_3p_4nt": {
+          "pos_1based": 50,
+          "trna_5p3p": "GACC",
+          "insert_5p3p": "GGUC",
+          "pairing": "||||",
+          "n_wc": 4,
+          "n_gu": 0,
+          "n_total_paired": 4,
+          "in_pure_loop": true
+        },
+        "hp2_vs_insert_3p_6nt": {
+          "pos_1based": 46,
+          "trna_5p3p": "GGUUGA",
+          "insert_5p3p": "UCGGUC",
+          "pairing": "||:::|",
+          "n_wc": 3,
+          "n_gu": 3,
+          "n_total_paired": 6,
+          "in_pure_loop": false
+        },
+        "hp3_vs_insert_5p_5nt": {
+          "pos_1based": 69,
+          "trna_5p3p": "GGUUC",
+          "insert_5p3p": "UAGCC",
+          "pairing": ".|:||",
+          "n_wc": 3,
+          "n_gu": 1,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp3_vs_insert_3p_5nt": {
+          "pos_1based": 70,
+          "trna_5p3p": "GUUCG",
+          "insert_5p3p": "CGGUC",
+          "pairing": "||:.|",
+          "n_wc": 3,
+          "n_gu": 1,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp3_vs_insert_3p_4nt": {
+          "pos_1based": 74,
+          "trna_5p3p": "GAUU",
+          "insert_5p3p": "GGUC",
+          "pairing": "::||",
+          "n_wc": 2,
+          "n_gu": 2,
+          "n_total_paired": 4,
+          "in_pure_loop": true
+        },
+        "hp3_vs_insert_3p_6nt": {
+          "pos_1based": 70,
+          "trna_5p3p": "GUUCGA",
+          "insert_5p3p": "UCGGUC",
+          "pairing": "|||:.|",
+          "n_wc": 4,
+          "n_gu": 1,
+          "n_total_paired": 5,
+          "in_pure_loop": false
+        }
+      }
+    },
+    {
+      "id": "SRR35384741_214819_tRNA",
+      "meta": {
+        "role": "cited_8nt",
+        "gene": "MCP",
+        "coords": "c(3245..3342)",
+        "strand": "-",
+        "insert": "CGGUGACG",
+        "insert_coords": "c(2081..2088)",
+        "dist_bp": "1157"
+      },
+      "seq_rna": "GUGCUUGUGGCACGGAACUGCCGCCAUGCACUCCGAAUGUGUGGGUUGUAUUUGCUUCGUCAGCGAUACUACACCGGGUUCGACUCCCGGCAAGCACA",
+      "vienna_version": "2.8.0",
+      "ss_mfe": "(((((((.((((......)))).(((((((.......)))))))((.(((((.(((.....)))))))).)).(((((.......)))))))))))).",
+      "mfe_kcal_mol": -37.3,
+      "dG_ensemble_kcal_mol": -39.23,
+      "mfe_prob_boltzmann": 0.0437,
+      "ss_centroid": "(((((((.((((......)))).(((((((.......)))))))((.((((.((((.....)))))))).)).(((((.......)))))))))))).",
+      "centroid_dist": 7.43,
+      "ss_mea": "(((((((.((((......)))).(((((((.......)))))))((.((((.((((.....)))))))).)).(((((.......)))))))))))).",
+      "mea_score": 87.37,
+      "ensemble_defect_frac": 0.1173,
+      "ensemble_defect_nt": 11.49,
+      "shuffles_n": 100,
+      "shuf_mfe_mean": -30.74,
+      "shuf_mfe_sd": 3.77,
+      "mfe_zscore_dinuc": -1.741,
+      "mfe_empirical_p_dinuc": 0.05941,
+      "shuf_frac_ge3_hairpins": 0.32,
+      "rfam_rf00005_hmm": {
+        "hit": true,
+        "evalue": 0.013,
+        "bitscore": 5.9,
+        "dom_evalue": 0.042,
+        "dom_score": 4.3,
+        "hmm_from": 48,
+        "hmm_to": 66,
+        "ali_from": 75,
+        "ali_to": 93
+      },
+      "canonical_features": {
+        "length_nt": 98,
+        "gc_pct": 57.14,
+        "has_encoded_3p_CCA": false,
+        "acceptor_register": "no_CCA_tail_or_CC_paired",
+        "discriminator_N73": "A",
+        "acceptor_7bp_wc_gu": 7,
+        "acceptor_7bp_in_mfe": 7,
+        "acceptor_pairs": [
+          "G1:C72",
+          "U2:A71",
+          "G3:C70",
+          "C4:G69",
+          "U5:A68",
+          "U6:A67",
+          "G7:C66"
+        ],
+        "G3_U70_AlaRS_canonical_pos": false,
+        "G3_U70_AlaRS_mfe": false,
+        "G18_G19_in_nt11_28": true,
+        "n_hairpins": 4,
+        "hairpins": [
+          {
+            "loop_start_1based": 13,
+            "loop_end_1based": 18,
+            "loop_len": 6,
+            "loop_seq": "CGGAAC",
+            "stem_start_1based": 9,
+            "stem_end_1based": 22,
+            "stem_len_nt": 14,
+            "stem_bp": 4,
+            "closing_pair": "A-U",
+            "mean_p_unpaired": 0.9841,
+            "min_p_unpaired": 0.9552,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          },
+          {
+            "loop_start_1based": 31,
+            "loop_end_1based": 37,
+            "loop_len": 7,
+            "loop_seq": "CUCCGAA",
+            "stem_start_1based": 24,
+            "stem_end_1based": 44,
+            "stem_len_nt": 21,
+            "stem_bp": 7,
+            "closing_pair": "A-U",
+            "mean_p_unpaired": 0.9484,
+            "min_p_unpaired": 0.7619,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          },
+          {
+            "loop_start_1based": 57,
+            "loop_end_1based": 61,
+            "loop_len": 5,
+            "loop_seq": "UCGUC",
+            "stem_start_1based": 45,
+            "stem_end_1based": 72,
+            "stem_len_nt": 28,
+            "stem_bp": 10,
+            "closing_pair": "U-A",
+            "mean_p_unpaired": 0.998,
+            "min_p_unpaired": 0.9958,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          },
+          {
+            "loop_start_1based": 79,
+            "loop_end_1based": 85,
+            "loop_len": 7,
+            "loop_seq": "UUCGACU",
+            "stem_start_1based": 74,
+            "stem_end_1based": 90,
+            "stem_len_nt": 17,
+            "stem_bp": 5,
+            "closing_pair": "G-C",
+            "mean_p_unpaired": 0.9996,
+            "min_p_unpaired": 0.9992,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          }
+        ],
+        "t_arm": {
+          "found": true,
+          "t_loop_1based": "79..85",
+          "t_loop_seq": "UUCGACU",
+          "t_stem_5p": "CCGGG",
+          "t_stem_3p_rev": "GGCCC",
+          "t_stem_wc_gu": "5/5",
+          "G53_C61": true,
+          "U54_U55_C56_R57_A58": true,
+          "motif_score": 18,
+          "exact_GUUCRA_C": "GUUCGAC",
+          "exact_G_UUCRA_C": false
+        },
+        "loop1_has_CUA_UAG_anticodon": false,
+        "loop1_has_UUA_UAA_anticodon": false,
+        "has_GGCUA_motif_arms1_2": false,
+        "PylRS_G73_G1C72": false,
+        "ArgRS_C35_U36_or_G36_in_hp1": false,
+        "ArgRS_C35_U36_or_G36_in_hp2": true
+      },
+      "bhb_intron_test": {
+        "n_raw_bhb_like_motifs": 16,
+        "top_bhb_motifs": [
+          {
+            "splice_5p_1based": 50,
+            "splice_3p_1based": 79,
+            "intron_len": 30,
+            "H_4bp": "4/4 (UUUG:GGGC)",
+            "h_3bp": "3/3 (GUU:CAG)",
+            "bulges": "5'=GUA, 3'=UUC",
+            "excised_len": 68
+          },
+          {
+            "splice_5p_1based": 31,
+            "splice_3p_1based": 46,
+            "intron_len": 16,
+            "H_4bp": "4/4 (UCCG:GGGU)",
+            "h_3bp": "3/3 (AUG:UAU)",
+            "bulges": "5'=CAC, 3'=UUG",
+            "excised_len": 82
+          },
+          {
+            "splice_5p_1based": 55,
+            "splice_3p_1based": 79,
+            "intron_len": 25,
+            "H_4bp": "4/4 (UUCG:GGGC)",
+            "h_3bp": "2/3 (AUU:CAG)",
+            "bulges": "5'=UGC, 3'=UUC",
+            "excised_len": 73
+          },
+          {
+            "splice_5p_1based": 33,
+            "splice_3p_1based": 55,
+            "intron_len": 23,
+            "H_4bp": "4/4 (CGAA:GUUU)",
+            "h_3bp": "2/3 (GCA:UGC)",
+            "bulges": "5'=CUC, 3'=CUU",
+            "excised_len": 75
+          },
+          {
+            "splice_5p_1based": 48,
+            "splice_3p_1based": 69,
+            "intron_len": 22,
+            "H_4bp": "4/4 (UAUU:AUAG)",
+            "h_3bp": "2/3 (GGG:CAC)",
+            "bulges": "5'=UUG, 3'=CUA",
+            "excised_len": 76
+          }
+        ],
+        "best_simulated_excision_rf00005": {
+          "tag": "exc_50_76",
+          "splice_5p_1based": 51,
+          "splice_3p_1based": 76,
+          "intron_len": 26,
+          "excised_len": 72,
+          "excised_seq": "GUGCUUGUGGCACGGAACUGCCGCCAUGCACUCCGAAUGUGUGGGUUGUAGGUUCGACUCCCGGCAAGCACA",
+          "excised_ss": "((((((((((..((((.((((.(((..((((.......)))).))).)))).))))....)).)))))))).",
+          "excised_mfe": -29.9,
+          "dom_score": 14.0,
+          "dom_evalue": 0.00099,
+          "hmm_from": 27,
+          "hmm_to": 67,
+          "delta_dom_score": 9.7,
+          "excised_n_hairpins": 1
+        }
+      },
+      "permuted_split_test": {
+        "best_perm": {
+          "cut_1based": 11,
+          "dom_score": 4.3,
+          "dom_evalue": 0.11,
+          "hmm_from": 48,
+          "hmm_to": 66
+        }
+      },
+      "insert_pairing": {
+        "hp1_vs_insert_5p_5nt": {
+          "pos_1based": 11,
+          "trna_5p3p": "CACGG",
+          "insert_5p3p": "CGGUG",
+          "pairing": "|.|||",
+          "n_wc": 4,
+          "n_gu": 0,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp1_vs_insert_3p_5nt": {
+          "pos_1based": 13,
+          "trna_5p3p": "CGGAA",
+          "insert_5p3p": "UGACG",
+          "pairing": "|..||",
+          "n_wc": 3,
+          "n_gu": 0,
+          "n_total_paired": 3,
+          "in_pure_loop": true
+        },
+        "hp1_vs_insert_3p_4nt": {
+          "pos_1based": 19,
+          "trna_5p3p": "UGCC",
+          "insert_5p3p": "GACG",
+          "pairing": "|.|:",
+          "n_wc": 2,
+          "n_gu": 1,
+          "n_total_paired": 3,
+          "in_pure_loop": false
+        },
+        "hp1_vs_insert_3p_6nt": {
+          "pos_1based": 13,
+          "trna_5p3p": "CGGAAC",
+          "insert_5p3p": "GUGACG",
+          "pairing": "||..||",
+          "n_wc": 4,
+          "n_gu": 0,
+          "n_total_paired": 4,
+          "in_pure_loop": true
+        },
+        "hp2_vs_insert_5p_5nt": {
+          "pos_1based": 31,
+          "trna_5p3p": "CUCCG",
+          "insert_5p3p": "CGGUG",
+          "pairing": "|||.|",
+          "n_wc": 4,
+          "n_gu": 0,
+          "n_total_paired": 4,
+          "in_pure_loop": true
+        },
+        "hp2_vs_insert_3p_5nt": {
+          "pos_1based": 31,
+          "trna_5p3p": "CUCCG",
+          "insert_5p3p": "UGACG",
+          "pairing": ":|..|",
+          "n_wc": 2,
+          "n_gu": 1,
+          "n_total_paired": 3,
+          "in_pure_loop": true
+        },
+        "hp2_vs_insert_3p_4nt": {
+          "pos_1based": 38,
+          "trna_5p3p": "UGUG",
+          "insert_5p3p": "GACG",
+          "pairing": ".||:",
+          "n_wc": 2,
+          "n_gu": 1,
+          "n_total_paired": 3,
+          "in_pure_loop": false
+        },
+        "hp2_vs_insert_3p_6nt": {
+          "pos_1based": 29,
+          "trna_5p3p": "CACUCC",
+          "insert_5p3p": "GUGACG",
+          "pairing": "|.:..|",
+          "n_wc": 2,
+          "n_gu": 1,
+          "n_total_paired": 3,
+          "in_pure_loop": false
+        },
+        "hp3_vs_insert_5p_5nt": {
+          "pos_1based": 61,
+          "trna_5p3p": "CAGCG",
+          "insert_5p3p": "CGGUG",
+          "pairing": "||.||",
+          "n_wc": 4,
+          "n_gu": 0,
+          "n_total_paired": 4,
+          "in_pure_loop": false
+        },
+        "hp3_vs_insert_3p_5nt": {
+          "pos_1based": 58,
+          "trna_5p3p": "CGUCA",
+          "insert_5p3p": "UGACG",
+          "pairing": "|||||",
+          "n_wc": 5,
+          "n_gu": 0,
+          "n_total_paired": 5,
+          "in_pure_loop": false
+        },
+        "hp3_vs_insert_3p_4nt": {
+          "pos_1based": 58,
+          "trna_5p3p": "CGUC",
+          "insert_5p3p": "GACG",
+          "pairing": "||||",
+          "n_wc": 4,
+          "n_gu": 0,
+          "n_total_paired": 4,
+          "in_pure_loop": true
+        },
+        "hp3_vs_insert_3p_6nt": {
+          "pos_1based": 58,
+          "trna_5p3p": "CGUCAG",
+          "insert_5p3p": "GUGACG",
+          "pairing": ".|||||",
+          "n_wc": 5,
+          "n_gu": 0,
+          "n_total_paired": 5,
+          "in_pure_loop": false
+        }
+      }
+    },
+    {
+      "id": "ctrl_RF00005_Ala_G3U70",
+      "meta": {
+        "role": "control",
+        "rfam_id": "AB003409.1/96-167"
+      },
+      "seq_rna": "GGGCCCAUAGCUCAGUGGUAGAGUGCCUCCUUUGCAAGGAGGAUGCCCUGGGUUCGAAUCCCAGUGGGUCCA",
+      "vienna_version": "2.8.0",
+      "ss_mfe": "(((((((((((((((.((((.....(((((((...))))))).))))))))))).........)))))))).",
+      "mfe_kcal_mol": -33.6,
+      "dG_ensemble_kcal_mol": -34.58,
+      "mfe_prob_boltzmann": 0.2055,
+      "ss_centroid": "(((((((((((((((.(((......(((((((...)))))))..)))))))))).........)))))))).",
+      "centroid_dist": 2.34,
+      "ss_mea": "(((((((((((((((.((((.....(((((((...))))))).))))))))))).........)))))))).",
+      "mea_score": 67.93,
+      "ensemble_defect_frac": 0.0565,
+      "ensemble_defect_nt": 4.07,
+      "shuffles_n": 100,
+      "shuf_mfe_mean": -24.34,
+      "shuf_mfe_sd": 3.33,
+      "mfe_zscore_dinuc": -2.783,
+      "mfe_empirical_p_dinuc": 0.0198,
+      "shuf_frac_ge3_hairpins": 0.12,
+      "rfam_rf00005_hmm": {
+        "hit": true,
+        "evalue": 3.5e-12,
+        "bitscore": 35.9,
+        "dom_evalue": 3.6e-12,
+        "dom_score": 35.8,
+        "hmm_from": 3,
+        "hmm_to": 69,
+        "ali_from": 3,
+        "ali_to": 70
+      },
+      "canonical_features": {
+        "length_nt": 72,
+        "gc_pct": 59.72,
+        "has_encoded_3p_CCA": true,
+        "acceptor_register": "no_CCA_tail_or_CC_paired",
+        "discriminator_N73": "A",
+        "acceptor_7bp_wc_gu": 7,
+        "acceptor_7bp_in_mfe": 7,
+        "acceptor_pairs": [
+          "G1:C72",
+          "G2:C71",
+          "G3:U70",
+          "C4:G69",
+          "C5:G68",
+          "C6:G67",
+          "A7:U66"
+        ],
+        "G3_U70_AlaRS_canonical_pos": true,
+        "G3_U70_AlaRS_mfe": true,
+        "G18_G19_in_nt11_28": true,
+        "n_hairpins": 1,
+        "hairpins": [
+          {
+            "loop_start_1based": 33,
+            "loop_end_1based": 35,
+            "loop_len": 3,
+            "loop_seq": "UGC",
+            "stem_start_1based": 26,
+            "stem_end_1based": 42,
+            "stem_len_nt": 17,
+            "stem_bp": 7,
+            "closing_pair": "U-A",
+            "mean_p_unpaired": 0.9994,
+            "min_p_unpaired": 0.9983,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          }
+        ],
+        "t_arm": {
+          "found": true,
+          "t_loop_1based": "53..59",
+          "t_loop_seq": "UUCGAAU",
+          "t_stem_5p": "CUGGG",
+          "t_stem_3p_rev": "GACCC",
+          "t_stem_wc_gu": "5/5",
+          "G53_C61": true,
+          "U54_U55_C56_R57_A58": true,
+          "motif_score": 17,
+          "exact_GUUCRA_C": null,
+          "exact_G_UUCRA_C": false
+        },
+        "loop1_has_CUA_UAG_anticodon": false,
+        "loop1_has_UUA_UAA_anticodon": false,
+        "has_GGCUA_motif_arms1_2": false,
+        "PylRS_G73_G1C72": false,
+        "ArgRS_C35_U36_or_G36_in_hp1": false,
+        "ArgRS_C35_U36_or_G36_in_hp2": false
+      },
+      "bhb_intron_test": {
+        "n_raw_bhb_like_motifs": 6,
+        "top_bhb_motifs": [
+          {
+            "splice_5p_1based": 27,
+            "splice_3p_1based": 44,
+            "intron_len": 18,
+            "H_4bp": "4/4 (UCCU:AGGA)",
+            "h_3bp": "2/3 (AGU:UCC)",
+            "bulges": "5'=GCC, 3'=UGC",
+            "excised_len": 54
+          },
+          {
+            "splice_5p_1based": 28,
+            "splice_3p_1based": 43,
+            "intron_len": 16,
+            "H_4bp": "4/4 (CCUU:GGAG)",
+            "h_3bp": "2/3 (GUG:CCC)",
+            "bulges": "5'=CCU, 3'=AUG",
+            "excised_len": 56
+          },
+          {
+            "splice_5p_1based": 20,
+            "splice_3p_1based": 56,
+            "intron_len": 37,
+            "H_4bp": "4/4 (GAGU:CUUG)",
+            "h_3bp": "2/3 (GUG:CCU)",
+            "bulges": "5'=GUA, 3'=GAA",
+            "excised_len": 35
+          },
+          {
+            "splice_5p_1based": 29,
+            "splice_3p_1based": 40,
+            "intron_len": 12,
+            "H_4bp": "4/4 (CUUU:GGAA)",
+            "h_3bp": "2/3 (UGC:GUA)",
+            "bulges": "5'=CUC, 3'=AGG",
+            "excised_len": 60
+          }
+        ],
+        "best_simulated_excision_rf00005": {
+          "tag": "exc_44_56",
+          "splice_5p_1based": 45,
+          "splice_3p_1based": 56,
+          "intron_len": 12,
+          "excised_len": 60,
+          "excised_seq": "GGGCCCAUAGCUCAGUGGUAGAGUGCCUCCUUUGCAAGGAGGAUAAUCCCAGUGGGUCCA",
+          "excised_ss": "((((((((.......(((..((...(((((((...)))))))....))))))))))))).",
+          "excised_mfe": -25.1,
+          "dom_score": 18.7,
+          "dom_evalue": 4.4e-06,
+          "hmm_from": 3,
+          "hmm_to": 47,
+          "delta_dom_score": -17.1,
+          "excised_n_hairpins": 1
+        }
+      },
+      "permuted_split_test": {
+        "best_perm": {
+          "cut_1based": 11,
+          "dom_score": 27.8,
+          "dom_evalue": 2.2e-09,
+          "hmm_from": 11,
+          "hmm_to": 69
+        }
+      },
+      "insert_pairing": null
+    },
+    {
+      "id": "ctrl_RF00005_TypeII_vararm",
+      "meta": {
+        "role": "control",
+        "rfam_id": "AB031211.1/7799-7884"
+      },
+      "seq_rna": "GCCGGGGUGGUGGAAUUGGCAGACACACAGGACUUAAAAUCCUGCGGUAGGUGACUACCGUGCCGGUUCAAGUCCGGCCCUCGGCA",
+      "vienna_version": "2.8.0",
+      "ss_mfe": "((((((((((..(((((((((......(((((.......)))))((((((....)))))))))))))))....)).)))).)))).",
+      "mfe_kcal_mol": -42.0,
+      "dG_ensemble_kcal_mol": -43.05,
+      "mfe_prob_boltzmann": 0.182,
+      "ss_centroid": "(((((((.((..(((((((((......(((((.......)))))((((((....)))))))))))))))....))..))).)))).",
+      "centroid_dist": 3.69,
+      "ss_mea": "((((((((((..(((((((((......(((((.......)))))((((((....)))))))))))))))....)).)))).)))).",
+      "mea_score": 80.62,
+      "ensemble_defect_frac": 0.0626,
+      "ensemble_defect_nt": 5.38,
+      "shuffles_n": 100,
+      "shuf_mfe_mean": -29.54,
+      "shuf_mfe_sd": 4.0,
+      "mfe_zscore_dinuc": -3.117,
+      "mfe_empirical_p_dinuc": 0.0099,
+      "shuf_frac_ge3_hairpins": 0.25,
+      "rfam_rf00005_hmm": {
+        "hit": true,
+        "evalue": 2.4e-07,
+        "bitscore": 20.8,
+        "dom_evalue": 2.8e-07,
+        "dom_score": 20.6,
+        "hmm_from": 3,
+        "hmm_to": 70,
+        "ali_from": 3,
+        "ali_to": 85
+      },
+      "canonical_features": {
+        "length_nt": 86,
+        "gc_pct": 60.47,
+        "has_encoded_3p_CCA": false,
+        "acceptor_register": "no_CCA_tail_or_CC_paired",
+        "discriminator_N73": "A",
+        "acceptor_7bp_wc_gu": 7,
+        "acceptor_7bp_in_mfe": 4,
+        "acceptor_pairs": [
+          "G1:C72",
+          "C2:G71",
+          "C3:G70",
+          "G4:C69",
+          "G5:U68",
+          "G6:C67",
+          "G7:C66"
+        ],
+        "G3_U70_AlaRS_canonical_pos": false,
+        "G3_U70_AlaRS_mfe": false,
+        "G18_G19_in_nt11_28": true,
+        "n_hairpins": 2,
+        "hairpins": [
+          {
+            "loop_start_1based": 33,
+            "loop_end_1based": 39,
+            "loop_len": 7,
+            "loop_seq": "CUUAAAA",
+            "stem_start_1based": 28,
+            "stem_end_1based": 44,
+            "stem_len_nt": 17,
+            "stem_bp": 5,
+            "closing_pair": "A-U",
+            "mean_p_unpaired": 0.9811,
+            "min_p_unpaired": 0.9359,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          },
+          {
+            "loop_start_1based": 51,
+            "loop_end_1based": 54,
+            "loop_len": 4,
+            "loop_seq": "GUGA",
+            "stem_start_1based": 45,
+            "stem_end_1based": 60,
+            "stem_len_nt": 16,
+            "stem_bp": 6,
+            "closing_pair": "G-C",
+            "mean_p_unpaired": 0.9998,
+            "min_p_unpaired": 0.9996,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          }
+        ],
+        "t_arm": {
+          "found": true,
+          "t_loop_1based": "67..73",
+          "t_loop_seq": "UUCAAGU",
+          "t_stem_5p": "GCCGG",
+          "t_stem_3p_rev": "CGGCC",
+          "t_stem_wc_gu": "5/5",
+          "G53_C61": true,
+          "U54_U55_C56_R57_A58": true,
+          "motif_score": 17,
+          "exact_GUUCRA_C": null,
+          "exact_G_UUCRA_C": false
+        },
+        "loop1_has_CUA_UAG_anticodon": false,
+        "loop1_has_UUA_UAA_anticodon": true,
+        "has_GGCUA_motif_arms1_2": false,
+        "PylRS_G73_G1C72": false,
+        "ArgRS_C35_U36_or_G36_in_hp1": true,
+        "ArgRS_C35_U36_or_G36_in_hp2": false
+      },
+      "bhb_intron_test": {
+        "n_raw_bhb_like_motifs": 4,
+        "top_bhb_motifs": [
+          {
+            "splice_5p_1based": 42,
+            "splice_3p_1based": 63,
+            "intron_len": 22,
+            "H_4bp": "4/4 (UGCG:GUGC)",
+            "h_3bp": "2/3 (AAA:UUG)",
+            "bulges": "5'=UCC, 3'=CCG",
+            "excised_len": 64
+          },
+          {
+            "splice_5p_1based": 43,
+            "splice_3p_1based": 62,
+            "intron_len": 20,
+            "H_4bp": "4/4 (GCGG:UGCC)",
+            "h_3bp": "2/3 (AAU:UGG)",
+            "bulges": "5'=CCU, 3'=GCC",
+            "excised_len": 66
+          },
+          {
+            "splice_5p_1based": 40,
+            "splice_3p_1based": 52,
+            "intron_len": 13,
+            "H_4bp": "4/4 (CCUG:GGAU)",
+            "h_3bp": "2/3 (UAA:AUC)",
+            "bulges": "5'=AAU, 3'=UGA",
+            "excised_len": 73
+          },
+          {
+            "splice_5p_1based": 56,
+            "splice_3p_1based": 68,
+            "intron_len": 13,
+            "H_4bp": "4/4 (ACCG:UGGC)",
+            "h_3bp": "2/3 (GUG:UGA)",
+            "bulges": "5'=ACU, 3'=UCA",
+            "excised_len": 73
+          }
+        ],
+        "best_simulated_excision_rf00005": {
+          "tag": "exc_48_60",
+          "splice_5p_1based": 49,
+          "splice_3p_1based": 60,
+          "intron_len": 12,
+          "excised_len": 74,
+          "excised_seq": "GCCGGGGUGGUGGAAUUGGCAGACACACAGGACUUAAAAUCCUGCGGUUGCCGGUUCAAGUCCGGCCCUCGGCA",
+          "excised_ss": "((((((((((..((((((((((.(.(.(((((.......))))).))))))))))))....)).)))).)))).",
+          "excised_mfe": -37.1,
+          "dom_score": 28.1,
+          "dom_evalue": 2.2e-08,
+          "hmm_from": 3,
+          "hmm_to": 70,
+          "delta_dom_score": 7.5,
+          "excised_n_hairpins": 1
+        }
+      },
+      "permuted_split_test": {
+        "best_perm": {
+          "cut_1based": 11,
+          "dom_score": 15.9,
+          "dom_evalue": 1.8e-05,
+          "hmm_from": 15,
+          "hmm_to": 70
+        }
+      },
+      "insert_pairing": null
+    },
+    {
+      "id": "ctrl_RF00005_Arg_CCG",
+      "meta": {
+        "role": "control",
+        "rfam_id": "AC099014.1/146549-146620"
+      },
+      "seq_rna": "GCCGUGAUCGUCUAGUGGUUAGGACCCCACGUUGUGGCCGUGGUAACCCAGGUUCGAAUCCUGGUCACGGCA",
+      "vienna_version": "2.8.0",
+      "ss_mfe": "(((((((....((((.((((.((((((((((.......))))).......))))).))))))))))))))).",
+      "mfe_kcal_mol": -29.4,
+      "dG_ensemble_kcal_mol": -30.48,
+      "mfe_prob_boltzmann": 0.1728,
+      "ss_centroid": "((((((((.....((.((((.((((((((((.......))))).......))))).)))))).)))))))).",
+      "centroid_dist": 7.77,
+      "ss_mea": "((((((((....(((.((((.((((((((((.......))))).......))))).))))))))))))))).",
+      "mea_score": 60.31,
+      "ensemble_defect_frac": 0.166,
+      "ensemble_defect_nt": 11.95,
+      "shuffles_n": 100,
+      "shuf_mfe_mean": -22.45,
+      "shuf_mfe_sd": 3.49,
+      "mfe_zscore_dinuc": -1.995,
+      "mfe_empirical_p_dinuc": 0.0495,
+      "shuf_frac_ge3_hairpins": 0.14,
+      "rfam_rf00005_hmm": {
+        "hit": true,
+        "evalue": 9.8e-08,
+        "bitscore": 22.0,
+        "dom_evalue": 9.9e-08,
+        "dom_score": 22.0,
+        "hmm_from": 4,
+        "hmm_to": 68,
+        "ali_from": 4,
+        "ali_to": 69
+      },
+      "canonical_features": {
+        "length_nt": 72,
+        "gc_pct": 59.72,
+        "has_encoded_3p_CCA": false,
+        "acceptor_register": "no_CCA_tail_or_CC_paired",
+        "discriminator_N73": "A",
+        "acceptor_7bp_wc_gu": 7,
+        "acceptor_7bp_in_mfe": 7,
+        "acceptor_pairs": [
+          "G1:C72",
+          "C2:G71",
+          "C3:G70",
+          "G4:C69",
+          "U5:A68",
+          "G6:C67",
+          "A7:U66"
+        ],
+        "G3_U70_AlaRS_canonical_pos": false,
+        "G3_U70_AlaRS_mfe": false,
+        "G18_G19_in_nt11_28": true,
+        "n_hairpins": 1,
+        "hairpins": [
+          {
+            "loop_start_1based": 32,
+            "loop_end_1based": 38,
+            "loop_len": 7,
+            "loop_seq": "UUGUGGC",
+            "stem_start_1based": 27,
+            "stem_end_1based": 43,
+            "stem_len_nt": 17,
+            "stem_bp": 5,
+            "closing_pair": "G-C",
+            "mean_p_unpaired": 0.8488,
+            "min_p_unpaired": 0.7402,
+            "centroid_unpaired_frac": 1.0,
+            "mea_unpaired_frac": 1.0
+          }
+        ],
+        "t_arm": {
+          "found": true,
+          "t_loop_1based": "53..59",
+          "t_loop_seq": "UUCGAAU",
+          "t_stem_5p": "CCAGG",
+          "t_stem_3p_rev": "GGUCC",
+          "t_stem_wc_gu": "5/5",
+          "G53_C61": true,
+          "U54_U55_C56_R57_A58": true,
+          "motif_score": 17,
+          "exact_GUUCRA_C": null,
+          "exact_G_UUCRA_C": false
+        },
+        "loop1_has_CUA_UAG_anticodon": false,
+        "loop1_has_UUA_UAA_anticodon": false,
+        "has_GGCUA_motif_arms1_2": false,
+        "PylRS_G73_G1C72": false,
+        "ArgRS_C35_U36_or_G36_in_hp1": false,
+        "ArgRS_C35_U36_or_G36_in_hp2": false
+      },
+      "bhb_intron_test": {
+        "n_raw_bhb_like_motifs": 9,
+        "top_bhb_motifs": [
+          {
+            "splice_5p_1based": 22,
+            "splice_3p_1based": 55,
+            "intron_len": 34,
+            "H_4bp": "4/4 (GACC:UUGG)",
+            "h_3bp": "3/3 (GGU:CUA)",
+            "bulges": "5'=UAG, 3'=CGA",
+            "excised_len": 38
+          },
+          {
+            "splice_5p_1based": 35,
+            "splice_3p_1based": 55,
+            "intron_len": 21,
+            "H_4bp": "4/4 (GGCC:UUGG)",
+            "h_3bp": "2/3 (CGU:CUA)",
+            "bulges": "5'=UGU, 3'=CGA",
+            "excised_len": 51
+          },
+          {
+            "splice_5p_1based": 26,
+            "splice_3p_1based": 44,
+            "intron_len": 19,
+            "H_4bp": "4/4 (CCAC:GGUG)",
+            "h_3bp": "2/3 (AGG:CCC)",
+            "bulges": "5'=ACC, 3'=UAA",
+            "excised_len": 53
+          },
+          {
+            "splice_5p_1based": 30,
+            "splice_3p_1based": 48,
+            "intron_len": 19,
+            "H_4bp": "4/4 (GUUG:CAAU)",
+            "h_3bp": "2/3 (CCC:UGG)",
+            "bulges": "5'=CAC, 3'=CCA",
+            "excised_len": 53
+          },
+          {
+            "splice_5p_1based": 31,
+            "splice_3p_1based": 47,
+            "intron_len": 17,
+            "H_4bp": "4/4 (UUGU:AAUG)",
+            "h_3bp": "2/3 (CCC:GGA)",
+            "bulges": "5'=ACG, 3'=CCC",
+            "excised_len": 55
+          }
+        ],
+        "best_simulated_excision_rf00005": {
+          "tag": "exc_20_32",
+          "splice_5p_1based": 21,
+          "splice_3p_1based": 32,
+          "intron_len": 12,
+          "excised_len": 60,
+          "excised_seq": "GCCGUGAUCGUCUAGUGGUUUGUGGCCGUGGUAACCCAGGUUCGAAUCCUGGUCACGGCA",
+          "excised_ss": "(((((((....((((.((((((.((((.(((....)))))))))))))))))))))))).",
+          "excised_mfe": -27.7,
+          "dom_score": 13.1,
+          "dom_evalue": 0.00027,
+          "hmm_from": 27,
+          "hmm_to": 68,
+          "delta_dom_score": -8.9,
+          "excised_n_hairpins": 1
+        }
+      },
+      "permuted_split_test": {
+        "best_perm": {
+          "cut_1based": 11,
+          "dom_score": 18.4,
+          "dom_evalue": 2.1e-06,
+          "hmm_from": 13,
+          "hmm_to": 68
+        }
+      },
+      "insert_pairing": null
+    }
+  ],
+  "trna_opening_ddg_calibration": {
+    "ctrl_RF00005_Ala_G3U70_7nt_anticodon": {
+      "region": "31..37 UUUGCAA",
+      "ddg_mfe": 2.1,
+      "ddg_ens": 2.34,
+      "p_open_37c": 0.0224
+    },
+    "ctrl_RF00005_Ala_G3U70_3nt_UGC": {
+      "region": "33..35 UGC",
+      "ddg_mfe": 0.0,
+      "ddg_ens": 0.0,
+      "p_open_37c": 0.9983
+    },
+    "key_takeaway": "ViennaRNA 2.8.0 nearest-neighbor MFE closes canonical tRNA-Ala's 7-nt anticodon loop with the exact same +2.34 kcal/mol penalty (P_open=0.022) as loop 2 of t299 (+2.30 kcal/mol, P_open=0.024) and t328 (+2.40 kcal/mol, P_open=0.020), because nearest-neighbor models omit U-turn stacking and anticodon modifications. Therefore, MFE loop closure of UUAACGA into a 3-nt AAC loop is NOT a valid refutation on its own."
+  },
+  "trna_covariation": {
+    "pairwise_identity_pct_vs_t299": {
+      "t299": 100,
+      "t328": 76,
+      "t175": 68,
+      "t390": 59,
+      "t353": 61
+    },
+    "mfe_basepair_covariation_from_t299": {
+      "t328": {
+        "identical": 21,
+        "hemi_consistent": 3,
+        "compensatory_double": 2,
+        "broken": 2,
+        "gapped": 2
+      },
+      "t175": {
+        "identical": 17,
+        "hemi_consistent": 1,
+        "compensatory_double": 4,
+        "broken": 8,
+        "gapped": 0
+      },
+      "t390": {
+        "identical": 12,
+        "hemi_consistent": 4,
+        "compensatory_double": 2,
+        "broken": 10,
+        "gapped": 2
+      }
+    },
+    "note": "Naive global sequence alignment inflates 'broken' counts at shifted stem/bulge registers in t175/t390; compensatory double + hemi-consistent substitutions (8 double + 8 hemi across 3 comparisons) support genuine purifying selection on conserved RNA helices."
+  },
+  "alternative_hypotheses": {
+    "type_ii_variable_arm": "Partially supported structurally: t353 (98 nt, 4 hairpins) has a classic D-arm + AC-arm(CUCCGAA) + 28-nt variable-like arm(UCGUCA) + T-arm(GUUCGAC) architecture. By contrast, t299/t328/t175/t390 (86-94 nt) have only 3 hairpins total (no separate D-arm) with loop 2 positioned immediately 5' of the T-arm where a Type II variable arm resides. Crucially, the canonical Type II control (AB031211.1) also gains +7.5 HMM bitscore when its variable arm is excised, proving linear RF00005 HMM delta cannot distinguish a variable arm from an intron.",
+    "archaeal_bhb_intron": "Weakly supported by HMM score alone, disfavored as the sole explanation: simulated excision of 14-26 nt boosts RF00005 bitscore by +3.8 to +9.7 across the 5 viral RNAs, but excised products only reach scores 13.8-14.2 (vs 20.6-35.8 for canonical tRNAs) and fold into only 1-2 hairpins (not cloverleaves), and the canonical Type II control yields +7.5. Moreover, exact loop-2 Watson-Crick covariation with the insert 3' end across independent viruses (AACG/CGUU, UACG/CGUA, GACCG/CGGUC) is unexplained by a discarded BHB intron unless intron sequence co-evolves with the insert.",
+    "permuted_or_split_trna": "Not supported: circular permutations across all 5 viral RNAs produce zero RF00005 HMM bitscore improvement over native linear order.",
+    "random_palindrome_or_misassembly": "Refuted for t299/t328/t175/t390: 55-76% nucleotide conservation across independent sites/biomes, 8 double-compensatory + 8 hemi-compensatory base-pair changes vs t299, significant dinucleotide-shuffled MFE in t328 (z=-3.142, p=0.0198) and t390 (z=-2.858, p=0.0099), identical canonical T-arm (G53:C61 + U54-U55-C56-R57-A58 + 5/5 stem), conserved CAP-tRNA-DEC-MCP operon synteny, and absence in uninterrupted sister SRR29948366_18817."
+  },
+  "host_taxonomy_and_orf_qblast_nr": {
+    "DEC328_c1961_2401": {
+      "status": "READY",
+      "rid": "JZZ9PJK8016",
+      "hits": [
+        {
+          "acc": "MIA7768922",
+          "def": "hypothetical protein [Methanosarcinaceae archaeon]",
+          "pct_id": 39.6,
+          "evalue": 2.57295e-19,
+          "bitscore": 90.1225
+        }
+      ]
+    },
+    "ORF328_c1286_1747": {
+      "status": "READY",
+      "rid": "JZZ9RD57016",
+      "hits": [
+        {
+          "acc": "MIB1182944",
+          "def": "phage major capsid protein [Nanobdellia archaeon]",
+          "pct_id": 43.3,
+          "evalue": 1.0876e-23,
+          "bitscore": 105.531
+        },
+        {
+          "acc": "MCK5609479",
+          "def": "hypothetical protein [Candidatus Pacearchaeota archaeon]",
+          "pct_id": 40.6,
+          "evalue": 1.67029e-21,
+          "bitscore": 99.7525
+        },
+        {
+          "acc": "MAF42680",
+          "def": "hypothetical protein [Parcubacteria group bacterium]",
+          "pct_id": 41.3,
+          "evalue": 2.66668e-21,
+          "bitscore": 98.9821
+        },
+        {
+          "acc": "MIA7768921",
+          "def": "phage major capsid protein [Methanosarcinaceae archaeon]",
+          "pct_id": 43.1,
+          "evalue": 3.2662e-21,
+          "bitscore": 98.2117
+        }
+      ]
+    },
+    "ORF353_c4926_6023": {
+      "status": "READY",
+      "rid": "JZZ9SVBB016",
+      "hits": []
+    },
+    "ORF353_c7094_7750": {
+      "status": "READY",
+      "rid": "JZZ9U38M016",
+      "hits": [
+        {
+          "acc": "MBU2549243",
+          "def": "hypothetical protein [Pseudomonadota bacterium]",
+          "pct_id": 48.0,
+          "evalue": 5.95137e-19,
+          "bitscore": 90.8929
+        },
+        {
+          "acc": "QMP82964",
+          "def": "MAG: hypothetical protein [Caudoviricetes sp.]",
+          "pct_id": 49.5,
+          "evalue": 1.61157e-18,
+          "bitscore": 96.2857
+        },
+        {
+          "acc": "MBU2552165",
+          "def": "hypothetical protein [Pseudomonadota bacterium]",
+          "pct_id": 51.0,
+          "evalue": 9.31988e-18,
+          "bitscore": 92.4337
+        },
+        {
+          "acc": "MFO0476585",
+          "def": "hypothetical protein [Alphaproteobacteria bacterium]",
+          "pct_id": 49.0,
+          "evalue": 4.92944e-17,
+          "bitscore": 92.4337
+        }
+      ]
+    },
+    "ORF353_c7917_9572": {
+      "status": "READY",
+      "rid": "JZZ9VZ6T016",
+      "hits": [
+        {
+          "acc": "MBI4015067",
+          "def": "hypothetical protein [Candidatus Aenigmatarchaeota archaeon]",
+          "pct_id": 33.1,
+          "evalue": 1.63446e-58,
+          "bitscore": 213.386
+        },
+        {
+          "acc": "MIA7768911",
+          "def": "terminase large subunit domain-containing protein [Methanosarcinaceae archaeon]",
+          "pct_id": 31.6,
+          "evalue": 1.82951e-57,
+          "bitscore": 211.075
+        },
+        {
+          "acc": "MFW6172573",
+          "def": "terminase large subunit domain-containing protein [Elusimicrobiota bacterium]",
+          "pct_id": 28.4,
+          "evalue": 7.49377e-36,
+          "bitscore": 151.369
+        },
+        {
+          "acc": "MAF42688",
+          "def": "hypothetical protein [Parcubacteria group bacterium]",
+          "pct_id": 32.3,
+          "evalue": 2.85923e-33,
+          "bitscore": 144.05
+        }
+      ]
+    },
+    "ORF353_c6001_6531": {
+      "status": "READY",
+      "rid": "JZZ9WKBJ016",
+      "hits": []
+    },
+    "ORF353_c1089_1664": {
+      "status": "READY",
+      "rid": "JZZ9Y3Z8016",
+      "hits": []
+    },
+    "ORF328_c872_1282": {
+      "status": "READY",
+      "rid": "JZZ9ZNHT016",
+      "hits": [
+        {
+          "acc": "MIA7768921",
+          "def": "phage major capsid protein [Methanosarcinaceae archaeon]",
+          "pct_id": 54.8,
+          "evalue": 1.2767e-48,
+          "bitscore": 167.933
+        },
+        {
+          "acc": "MAG40032",
+          "def": "hypothetical protein [Candidatus Pacearchaeota archaeon]",
+          "pct_id": 42.9,
+          "evalue": 1.66137e-24,
+          "bitscore": 106.686
+        },
+        {
+          "acc": "MHA1353747",
+          "def": "encapsulin [Candidatus Heimdallarchaeota archaeon]",
+          "pct_id": 39.3,
+          "evalue": 1.59955e-23,
+          "bitscore": 103.99
+        },
+        {
+          "acc": "MAF42680",
+          "def": "hypothetical protein [Parcubacteria group bacterium]",
+          "pct_id": 41.7,
+          "evalue": 2.81849e-21,
+          "bitscore": 98.2117
+        }
+      ]
+    },
+    "ORF328_c310_912": {
+      "status": "READY",
+      "rid": "JZZA1GV8016",
+      "hits": [
+        {
+          "acc": "MIA7768920",
+          "def": "hypothetical protein [Methanosarcinaceae archaeon]",
+          "pct_id": 31.9,
+          "evalue": 3.71007e-11,
+          "bitscore": 70.8626
+        }
+      ]
+    },
+    "DEC299_542_937": {
+      "status": "READY",
+      "rid": "JZZABS3W016",
+      "hits": [
+        {
+          "acc": "MIA7768922",
+          "def": "hypothetical protein [Methanosarcinaceae archaeon]",
+          "pct_id": 37.8,
+          "evalue": 4.1798e-15,
+          "bitscore": 78.5666
+        },
+        {
+          "acc": "MFW5895230",
+          "def": "capsid cement protein [archaeon]",
+          "pct_id": 34.6,
+          "evalue": 0.000160296,
+          "bitscore": 51.2174
+        }
+      ]
+    },
+    "ORF299_Nterm_2_292": {
+      "status": "READY",
+      "rid": "JZZAC8F2016",
+      "hits": []
+    },
+    "CAP353_c3740_4891": {
+      "status": "READY",
+      "rid": "JZZAEHAZ016",
+      "hits": [
+        {
+          "acc": "MIA7768924",
+          "def": "phage portal protein [Methanosarcinaceae archaeon]",
+          "pct_id": 34.5,
+          "evalue": 4.57602e-62,
+          "bitscore": 215.312
+        },
+        {
+          "acc": "MFW6172683",
+          "def": "phage portal protein [Elusimicrobiota bacterium]",
+          "pct_id": 26.6,
+          "evalue": 4.34402e-17,
+          "bitscore": 94.7449
+        },
+        {
+          "acc": "HEC65231",
+          "def": "hypothetical protein [bacterium]",
+          "pct_id": 25.1,
+          "evalue": 2.6371e-14,
+          "bitscore": 86.6557
+        },
+        {
+          "acc": "MDD5050992",
+          "def": "hypothetical protein [Minisyncoccota bacterium]",
+          "pct_id": 31.3,
+          "evalue": 1.5354e-12,
+          "bitscore": 79.7221
+        }
+      ]
+    },
+    "DEC353_c2750_3230": {
+      "status": "READY",
+      "rid": "JZZAF40A016",
+      "hits": []
+    },
+    "ORF390_2_262": {
+      "status": "READY",
+      "rid": "JZZAGDA0016",
+      "hits": [
+        {
+          "acc": "MIY7307209",
+          "def": "glycosyltransferase [Clostridium sp.]",
+          "pct_id": 44.4,
+          "evalue": 1.72091e-11,
+          "bitscore": 70.8626
+        },
+        {
+          "acc": "MEM4247196",
+          "def": "glycosyltransferase family 2 protein [Candidatus Woesearchaeota archaeon] >gb|MEM4254056.1| glycosyltrans",
+          "pct_id": 37.9,
+          "evalue": 3.16701e-09,
+          "bitscore": 63.929
+        },
+        {
+          "acc": "MBS6942210",
+          "def": "glycosyltransferase family 2 protein [Clostridiales bacterium]",
+          "pct_id": 48.0,
+          "evalue": 4.56705e-09,
+          "bitscore": 63.929
+        },
+        {
+          "acc": "WP_406788325",
+          "def": "glycosyltransferase [Clostridium neuense] >gb|MFL0251677.1| glycosyltransferase [Clostridium neuense]",
+          "pct_id": 41.9,
+          "evalue": 5.53732e-09,
+          "bitscore": 63.929
+        }
+      ]
+    },
+    "ERR175_ORF1_2_970": {
+      "status": "WAITING",
+      "rid": "K004YSEK016",
+      "hits": []
+    },
+    "ERR175_ORF5_4199_4795": {
+      "status": "WAITING",
+      "rid": "K004ZV2M016",
+      "hits": []
+    },
+    "CAP328_c2897_3997": {
+      "status": "READY",
+      "rid": "JZYG83RW016",
+      "hits": [
+        {
+          "acc": "MIA7768924.1",
+          "def": "phage portal protein [Methanosarcinaceae archaeon]",
+          "pct_id": 41.0,
+          "evalue": 6e-94,
+          "bitscore": 296.0
+        },
+        {
+          "acc": "MCK9371338.1",
+          "def": "phage portal protein [Candidatus Dojkabacteria bacterium]",
+          "pct_id": 27.0,
+          "evalue": 8e-25,
+          "bitscore": 116.0
+        },
+        {
+          "acc": "MAH51809.1",
+          "def": "hypothetical protein [Candidatus Pacearchaeota archaeon]",
+          "pct_id": 23.0,
+          "evalue": 2e-23,
+          "bitscore": 112.0
+        },
+        {
+          "acc": "MCH8904937.1",
+          "def": "phage portal protein [Bacteroidota bacterium]",
+          "pct_id": 26.0,
+          "evalue": 4e-20,
+          "bitscore": 103.0
+        },
+        {
+          "acc": "MFW6172488.1",
+          "def": "phage portal protein [Elusimicrobiota bacterium]",
+          "pct_id": 27.0,
+          "evalue": 5e-20,
+          "bitscore": 102.0
+        }
+      ]
+    }
+  },
+  "host_taxonomy_synthesis": {
+    "verdict": "Probable archaeal tailed viruses (Caudoviricetes-like), with bacterial cross-hits and WGA caveat",
+    "evidence_for_archaeal_virus": [
+      "CAP328 (portal, 367 aa): #1 Methanosarcinaceae archaeon (41%, E=6e-94); CAP353 (portal, 366 aa): #1 Methanosarcinaceae archaeon (34.5%, E=4.58e-62)",
+      "ORF328_c1286_1747 (MCP N-term, 154 aa): #1 Nanobdellia archaeon phage major capsid protein (43.3%, E=1.09e-23), #2 Pacearchaeota (40.6%, E=1.67e-21)",
+      "ORF328_c872_1282 (MCP C-term, 137 aa): #1 Methanosarcinaceae archaeon phage major capsid protein (54.8%, E=1.28e-48), #2 Pacearchaeota (42.9%), #3 Heimdallarchaeota encapsulin (39.3%)",
+      "DEC299 (decoration, 132 aa): #1 Methanosarcinaceae archaeon (37.8%, E=4.18e-15), #2 archaeon capsid cement protein (34.6%, E=1.6e-4); DEC328: #1 Methanosarcinaceae archaeon (39.6%, E=2.57e-19)",
+      "ORF353_c7917_9572 (TerL, 552 aa): #1 Candidatus Aenigmatarchaeota archaeon (33.1%, E=1.63e-58), #2 Methanosarcinaceae archaeon TerL (31.6%, E=1.83e-57)",
+      "ORF328_c310_912 (201 aa): #1 Methanosarcinaceae archaeon (31.9%, E=3.71e-11)",
+      "Low Shine-Dalgarno frequency (1/7 on ERR3281027_59508, 2/20 on SRR35384741_214819, 3/18 on SRR39021949_91198) consistent with archaeal/leaderless translation"
+    ],
+    "caveats": [
+      "Deeper hits for TerL, portal, and MCP span Bacteria (Elusimicrobiota, Parcubacteria, Dojkabacteria, Bacteroidota, Planctomycetota, Minisyncoccota); ORF353_c7094_7750 (218 aa) top-hits Pseudomonadota/Caudoviricetes/Alphaproteobacteria (48-51%, E=6e-19)",
+      "MAG-derived archaeal hits do not substitute for direct CRISPR spacer or host-genome integration linkage",
+      "ERR17500359 is a WGA Desulfamplus sp. (bacterium) sediment library (disclosed by Anthropic); ERR17500359_987 (ka:f:9.6, GC 45.8%) is a clear viral operon homolog (49-58% portal id to the other lineages) likely co-amplified from sediment",
+      "SRR39021949 and SRR29948366 are filed as RNA-Seq in SRA, but ENA/SRA DESIGN_DESCRIPTION explicitly documents viral genomic DNA extraction (Maxwell RSC + NEXTflex Rapid DNA-Seq), confirming Anthropic's disclosure"
+    ]
+  },
+  "key_weaknesses_vs_surviving_biology": {
+    "surviving_real_biology": [
+      "All 5 recovered insert-bearing viral contigs encode genuinely conserved, structured RNAs (t299/t328/t175/t390/t353) with canonical T-arms (5/5 stem, G53:C61, U54-U55-C56-R57-A58), strong base-pair covariation, and dinucleotide-shuffle significance in t328 (p=0.0198) and t390 (p=0.0099).",
+      "5/5 recovered RNAs show exact, co-varying Watson-Crick complementarity between loop 1 and the insert 5' end (5/5 in all four 9/15-nt lineages; 3/3 CGG/CCG in t353) AND between loop 2 and the insert 3' end (AACG/CGUU in 299 & 328, UACG/CGUA in 175, GACCG/CGGUC in 390, CGUCA/UGACG in 353).",
+      "4/4 complete viral operons share identical CAP-tRNA-DEC-MCP synteny, encode archaeal-virus-top-hitting morphogenesis genes (TerL, portal, MCP, capsid cement), and sit 1,130-1,158 bp upstream of their MCP inserts (141 bp for DEC in SRR29948366_660856), while uninterrupted sister SRR29948366_18817 lacks the tRNA entirely.",
+      "Every single recovered insert (8, 9, 9, 9, and 15 nt) contains an in-frame stop codon (UAG, UAA, or UGA) inside a single-codon-equivalent linker region (WDNAT-R-A-N-R-L-P-H-E-D-I or ARVF-A-E-G), and SRR35384741_214819's 8-nt CGGUGACG forces a +2 frameshift linking MCP N- and C-terminal halves."
+    ],
+    "key_weaknesses_and_limits": [
+      "No proof of single-amino-acid decoding: DNA/RNA sequence complementarity cannot distinguish single-codon boundary decoding from stop-codon readthrough, translational bypassing/hopping, or atypical RNA processing/trans-splicing (no proteomic or ribosome-profiling evidence).",
+      "Weak global tRNA homology: RF00005 HMM scores are only 4.3-10.4 bits (aligning exclusively to the 3' variable/T-arm region, hmm 32..70 / 48..66) versus 20.6-35.8 bits for canonical tRNAs; t299/t328/t175/t390 lack a canonical separate D-arm (3 hairpins only), and 3/5 lack genomically encoded 3'-CCA (while t299/t328's CC pairs into the acceptor stem).",
+      "Only 2/5 two-looped RNAs reach p < 0.05 on dinucleotide-shuffled MFE (t328 p=0.0198, t390 p=0.0099; t299 p=0.109, t175 p=0.069, t353 p=0.059), and t390's G3:U70 flag is an artifact of unpaired termini (acc_in_mfe=0/7).",
+      "Cited ID SRR39021949_175216 is a 264-bp unrelated glycosyltransferase unitig in Logan S3 (reflecting Anthropic's separate de novo assembly numbering); the real 15-nt virus in Logan is SRR39021949_91198 (9,407 bp vs snapshot's 11.5 kb).",
+      "Host identity rests on MAG BLASTp top hits (which cross into bacteria on deeper hits and ORF353_c7094_7750) without direct host-range linkage; ERR17500359 is a bacterial WGA sediment library.",
+      "Loop-2 excision produces an RF00005 HMM score gain (+3.8 to +9.7) indistinguishable from Type II variable-arm excision (+7.5), and SRR35384741_214819 / SRR16110263 / ERR17627338 C-filter runs hit the 6 MB safety cap (note SRR16110263 snapshot cites read pairs rather than contigs; ERR17627338 snapshot cites a raw Nanopore read)."
+    ]
+  }
+}

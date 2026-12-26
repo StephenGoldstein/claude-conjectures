@@ -1,0 +1,9 @@
+pdb_id	chain	label	type	n_ordered_nt_true	n_ins_coded_nt	anticodon	cca_3end_res	AC_to_3end_A	var_arm_n_nt	var_arm_apex_res	AC_to_var_apex_A	var_apex_to_3end_A	var_arm_internal_span_A	status_note
+1EHZ	A	Yeast tRNA-Phe (canonical, 1.93 A)	canonical	76	0	34-35-36(OAA)	76	73.45	5	47(U)	43.64	46.72	18.22	explicit
+4TRA	A	Yeast tRNA-Phe (canonical ref, 3.0 A)	canonical	76	0	34-35-36(OAA)	76	74.27	5	47(U)	44.68	46.26	18.26	explicit
+3RG5	A	Mouse tRNA-Sec (Type II, 2.0 A)	TypeII_Sec	86	17	34-35-36(UCA)	72	72.35	15	47L(G)	48.55	43.43	25.37	explicit
+3A3A	A	Human tRNA-Sec (Type II, 3.1 A)	TypeII_Sec	86	17	34-35-36(UCA)	72	69.06	15	47C(C)	44.55	56.14	19.83	explicit
+3ADD	C	M. jannaschii archaeal tRNA-Sec (Type II, 2.4 A)	TypeII_Sec_arch	88	19	DISORDERED_IN_CRYSTAL	76		17	47F(A)		67.86	29.48	missing_AC
+1WZ2	C	P. horikoshii archaeal tRNA-Leu (Type II, 3.21 A)	TypeII_Leu_arch	88	0	952-953-954(UAG)	988	66.96	16	974(C)	43.94	40.31	20.76	explicit
+2BTE	B	T. thermophilus tRNA-Leu (Type II, 2.9 A)	TypeII_Leu	78	7	DISORDERED_IN_CRYSTAL	76		9	47A(C)		58.53	24.05	missing_AC
+1SER	T	T. thermophilus tRNA-Ser (Type II, partial)	TypeII_Ser_partial	65	13	DISORDERED_IN_CRYSTAL	71		14	47D(G)		59.7	29.47	missing_AC

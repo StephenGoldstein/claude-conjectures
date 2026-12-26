@@ -1,0 +1,177 @@
+=== figures/ev-reads-chart.svg (35 text spans) ===
+a
+Reads confirm insert lengths on contigs
+b
+Reads link one insert to a tRNA gene
+8–11-nt insert
+Assembled contig
+Raw reads
+Whole insert
+Same-length variant
+Ordinary codon
+in sister viruses
+Any other length
+0
+0
+100
+200
+300
+400
+Read pairs at 99 sites (57 on contigs)
+tRNA gene region
+9-nt insert
+Viral DNA
+Linked reads
+Virus with insert
+n = 55 reads
+Sister without insert
+control, n = 35 reads
+0
+P = 0.01
+0
+5
+10
+15
+20
+Reads linked to tRNA gene region (%)
+=== figures/ev-loops-chart.svg (47 text spans) ===
+a
+Long inserts go with two
+anticodon-like tRNA loops
+seen
+proposed
+b
+Loop 2 usually matches
+the insert’s 3′ end
+5′
+3′
+3′ end
+9- or 15-nt insert
+2
+tRNA loop
+Predicted tRNA
+Viral lineages (count)
+1
+One loop
+0
+5
+10
+15
+1
+2
+Two loops
+0
+5
+10
+15
+5-nt inserts only
+control, n = 15
+0
+8-nt inserts
+n = 4
+0
+9- or 15-nt inserts
+n = 5
+0
+Linked tRNA genes
+n = 5 lineages, P = 0.03 vs shuffled
+Unlinked genes included
+9-nt inserts, last nucleotide ignored
+n = 7 ends, P ≈ 0.05 vs shuffled
+0
+50
+100
+Insert 3′ ends matched (%)
+=== figure.svg (62 text spans) ===
+a
+Two-looped tRNAs may read 8–16 nucleotides as one codon
+seen
+proposed
+Related viruses
+Probable archaeal virus
+Protein
+Capsid
+mRNA
+anticodon
+loop
+anticodon-like
+loop 1
+loop 2
+ordinary
+tRNA
+predicted
+tRNA
+5′
+3′
+Thr
+Ala
+5′
+3′
+Thr
+Ala
+U
+A
+G
+stop
+3-nt codon
+Thr
+Ala
+Arg
+15-nt insert
+Thr
+Ala
+?
+b
+Long inserts go with two-looped tRNAs
+9- or 15-nt inserts
+n = 5
+8-nt inserts
+n = 4
+Only 5-nt inserts
+control, n = 15
+0
+0
+50
+100
+Lineages with predicted two-looped tRNA (%)
+c
+DNA reads confirm the 15-nt insert
+Probable archaeal virus
+n = 483
+Related viruses (control)
+n = 1,012
+0
+0
+50
+100
+Sequences with insert (%)
+=== figures/ev-sites-chart.svg (27 text spans) ===
+Inserts recur where relatives nearly always have one codon
+Arg
+Arg
+Related viruses
+control
+8-nt insert
+n = 14 sites
+one codon (3 nt)
+replaces arginine
+other amino acid
+Ala
+Stop
+Related viruses
+control
+9-nt insert
+n = 45 sites
+one codon (3 nt)
+replaces alanine
+other amino acid
+≤3.4% of relatives have extra residues
+Capsid or decoration protein gene
+0
+25
+50
+75
+100
+Insert sites (%)
+
+=== REFERENCE LINKS (0) ===

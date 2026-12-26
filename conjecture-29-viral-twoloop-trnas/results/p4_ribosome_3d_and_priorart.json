@@ -1,0 +1,3277 @@
+{
+  "pillar": "p4_ribosome_3d_and_priorart",
+  "conjecture_id": 29,
+  "audit_date": "2026-12-26",
+  "snapshot_claim_audited": "Anthropic Conjecture #29 asserts: 'The tRNAs were fitted as rigid bodies to nine solved ribosome states' with zero PDB IDs, zero RMSDs, zero clash counts, and zero decoding-center clearances reported. It also cites Refs 12-16 (pocketknife tRNAs / chloroplast variable loops) and proposes Follow-up #1 (sequential double-stepping / tRNA mimicry analogized to T4 gp60 EF-G sliding and CrPV IRES).",
+  "cache_summary": {
+    "env_var": "C29_CACHE",
+    "pdb_cif_gz_total_MB": 51.09,
+    "n_pdb_structures": 20,
+    "cap_MB": 120
+  },
+  "archaeal_pdb_availability": {
+    "rcsb_search_hits_archaea_70S_30S_tRNA_mRNA": 24,
+    "intact_archaeal_70S_with_A_site_tRNA_and_mRNA_available": false,
+    "best_archaeal_structures_used": [
+      "7ZHG (2.25 A, Pyrococcus abyssi 30S + 17-nt mRNA + P-site Met-tRNAiMet)",
+      "9SRE (2.11 A, Pyrococcus abyssi 70S + E-site tRNA-Met + HibA)",
+      "8HTZ (2.4 A, E. coli 70S + archaeal Haloarcula marismortui A-site tRNA-Ile2 + P-site tRNA-Glu + 48-nt mRNA)",
+      "1WZ2 (3.21 A, Pyrococcus horikoshii archaeal Type II tRNA-Leu, 88/88 nt ordered)",
+      "3ADD (2.4 A, Methanocaldococcus jannaschii archaeal Type II tRNA-Sec, 88/92 nt ordered, AC disordered)"
+    ],
+    "eukaryotic_surrogate_used": "6Y0G (3.2 A, human 80S classical-PRE state with A/P tRNAs + 17 ordered mRNA nt)",
+    "additional_2026_archaeal_70S_noted": [
+      "9ZNF (2.03 A, 2026-01-28, Methanosarcina acetivorans 70S + SriA/SriB + E-site tRNA)",
+      "9ZNG (2.06 A, 2026-01-28, Methanosarcina acetivorans 70S + SriD)",
+      "9E71 (2.36 A, Pyrobaculum calidifontis 70S)"
+    ]
+  },
+  "pdb_inventory": [
+    {
+      "pdb_id": "7K00",
+      "category": "bacterial_70S",
+      "role": "E. coli 70S high-res A/P-tRNA + 28-nt mRNA",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 1.98,
+      "release_date": "2020-09-23",
+      "cif_gz_MB": 3.34,
+      "title": "Structure of the Bacterial Ribosome at 2 Angstrom Resolution"
+    },
+    {
+      "pdb_id": "4V6F",
+      "category": "bacterial_70S",
+      "role": "T. thermophilus 70S A/P/E-tRNA + 30-nt mRNA",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 3.1,
+      "release_date": "2014-07-09",
+      "cif_gz_MB": 7.8,
+      "title": "Elongation complex of the 70S ribosome with three tRNAs and mRNA."
+    },
+    {
+      "pdb_id": "8HTZ",
+      "category": "bacterial_70S_archaeal_tRNA",
+      "role": "E. coli 70S + H. marismortui tRNA-Ile2 + 48-nt mRNA",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 2.4,
+      "release_date": "2024-04-03",
+      "cif_gz_MB": 3.1,
+      "title": "E. coli 70S ribosome complexed with H. marismortui tRNA_Ile2 bearing agm2C34 in classical state"
+    },
+    {
+      "pdb_id": "7ZHG",
+      "category": "archaeal_30S",
+      "role": "P. abyssi archaeal 30S + 17-nt mRNA + Met-tRNAiMet",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 2.25,
+      "release_date": "2022-06-29",
+      "cif_gz_MB": 1.44,
+      "title": "High-resolution cryo-EM structure of Pyrococcus abyssi 30S ribosomal subunit bound to mRNA and initiator tRNA anticodon stem-loop"
+    },
+    {
+      "pdb_id": "9SRE",
+      "category": "archaeal_70S",
+      "role": "P. abyssi archaeal 70S + E-site tRNA-Met",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 2.11,
+      "release_date": "2026-07-22",
+      "cif_gz_MB": 4.97,
+      "title": "Cryo-EM structure of P. abyssi 70S ribosome in complex with hibernation factor HibA (PTC conformation with E-site tRNA)"
+    },
+    {
+      "pdb_id": "6Y0G",
+      "category": "eukaryotic_80S_surrogate",
+      "role": "Human 80S classical-PRE A/P/E-tRNA + 28-nt mRNA",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 3.2,
+      "release_date": "2020-04-15",
+      "cif_gz_MB": 4.67,
+      "title": "Structure of human ribosome in classical-PRE state"
+    },
+    {
+      "pdb_id": "4L47",
+      "category": "quadruplet_frameshift",
+      "role": "T. thermophilus 70S + SufA6 ASL on 4-nt CCC-U codon",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 3.22000098079,
+      "release_date": "2014-08-06",
+      "cif_gz_MB": 6.43,
+      "title": "Crystal Structure of Frameshift Suppressor tRNA SufA6 Bound to Codon CCC-U on the Ribosome"
+    },
+    {
+      "pdb_id": "2UXC",
+      "category": "quadruplet_frameshift",
+      "role": "T. thermophilus 30S + extended ASL on 4-nt UCGU",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.9,
+      "release_date": "2007-05-08",
+      "cif_gz_MB": 1.19,
+      "title": "Crystal structure of an extended tRNA anticodon stem loop in complex with its cognate mRNA UCGU in the context of the Thermus thermophilus 30S subunit."
+    },
+    {
+      "pdb_id": "5NP6",
+      "category": "bypass_gp60",
+      "role": "E. coli 70S prior to T4 gp60 50-nt bypassing",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 3.6,
+      "release_date": "2017-06-14",
+      "cif_gz_MB": 3.63,
+      "title": "70S structure prior to bypassing"
+    },
+    {
+      "pdb_id": "6D90",
+      "category": "mimic_CrPV_IRES",
+      "role": "Mammalian 80S + double-translocated CrPV IRES",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution_A": 3.2,
+      "release_date": "2018-06-06",
+      "cif_gz_MB": 5.56,
+      "title": "Mammalian 80S ribosome with a double translocated CrPV-IRES, P-site tRNA and eRF1."
+    },
+    {
+      "pdb_id": "4V84",
+      "category": "mimic_CrPV_IRES",
+      "role": "T. thermophilus 70S + CrPV IGR IRES domain 3",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 3.4,
+      "release_date": "2014-07-09",
+      "cif_gz_MB": 7.1,
+      "title": "Crystal structure of a complex containing domain 3 of CrPV IGR IRES RNA bound to the 70S ribosome."
+    },
+    {
+      "pdb_id": "1SER",
+      "category": "typeII_tRNA",
+      "role": "T. thermophilus tRNA-Ser (long variable arm, partial crystal coords)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.9,
+      "release_date": "1994-04-30",
+      "cif_gz_MB": 0.2,
+      "title": "THE 2.9 ANGSTROMS CRYSTAL STRUCTURE OF T. THERMOPHILUS SERYL-TRNA SYNTHETASE COMPLEXED WITH TRNA SER"
+    },
+    {
+      "pdb_id": "4ARC",
+      "category": "typeII_tRNA",
+      "role": "E. coli tRNA-Leu5 (long variable arm, AC loop disordered)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.0,
+      "release_date": "2012-06-13",
+      "cif_gz_MB": 0.22,
+      "title": "Ternary complex of E. coli leucyl-tRNA synthetase, tRNA(leu) and leucine in the editing conformation"
+    },
+    {
+      "pdb_id": "3A3A",
+      "category": "typeII_tRNA",
+      "role": "Human tRNA-Sec (extra-long variable arm, 90 nt)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 3.1,
+      "release_date": "2009-08-11",
+      "cif_gz_MB": 0.05,
+      "title": "Crystal structure of human selenocystine tRNA"
+    },
+    {
+      "pdb_id": "3RG5",
+      "category": "typeII_tRNA",
+      "role": "Mouse tRNA-Sec (2.0 A, long variable arm, 86 nt)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.0,
+      "release_date": "2011-06-08",
+      "cif_gz_MB": 0.1,
+      "title": "Crystal Structure of Mouse tRNA(Sec)"
+    },
+    {
+      "pdb_id": "3ADD",
+      "category": "typeII_tRNA",
+      "role": "Archaeal/euk? M. jannaschii tRNA-Sec (2.4 A, 92 nt)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.4,
+      "release_date": "2010-07-28",
+      "cif_gz_MB": 0.21,
+      "title": "Crystal structure of O-phosphoseryl-tRNA kinase complexed with selenocysteine tRNA and AMPPNP (crystal type 3)"
+    },
+    {
+      "pdb_id": "2BTE",
+      "category": "typeII_tRNA",
+      "role": "T. thermophilus tRNA-Leu (2.9 A, 83 nt)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 2.9,
+      "release_date": "2005-09-15",
+      "cif_gz_MB": 0.45,
+      "title": "Thermus thermophilus Leucyl-tRNA synthetase complexed with a tRNAleu transcript in the post-editing conformation and a post- transfer editing substrate analogue"
+    },
+    {
+      "pdb_id": "1WZ2",
+      "category": "typeII_tRNA",
+      "role": "P. horikoshii archaeal tRNA-Leu (3.21 A, 88 nt)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 3.21,
+      "release_date": "2005-09-06",
+      "cif_gz_MB": 0.48,
+      "title": "The crystal structure of Leucyl-tRNA synthetase and tRNA(leucine) complex"
+    },
+    {
+      "pdb_id": "1EHZ",
+      "category": "canonical_tRNA",
+      "role": "Yeast tRNA-Phe (canonical single-loop, 76 nt)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 1.93,
+      "release_date": "2000-10-02",
+      "cif_gz_MB": 0.06,
+      "title": "The crystal structure of yeast phenylalanine tRNA at 1.93 A resolution"
+    },
+    {
+      "pdb_id": "4TRA",
+      "category": "canonical_tRNA",
+      "role": "Yeast tRNA-Phe (classic reference, 76 nt)",
+      "method": "X-RAY DIFFRACTION",
+      "resolution_A": 3.0,
+      "release_date": "1987-11-06",
+      "cif_gz_MB": 0.06,
+      "title": "RESTRAINED REFINEMENT OF TWO CRYSTALLINE FORMS OF YEAST ASPARTIC ACID AND PHENYLALANINE TRANSFER RNA CRYSTALS"
+    }
+  ],
+  "mrna_backbone_geometry": {
+    "note": "Measured directly from ordered mmCIF coordinates (HETATM-aware). Tortuosity = Euclidean / contour.",
+    "key_windows": {
+      "1EHZ_A_form_helix_1EHZ_stem_3nt": {
+        "pdb_id": "1EHZ",
+        "state": "A_form_helix_1EHZ_stem",
+        "window_nt": 3,
+        "seq": "GCG",
+        "P_P_euclid_A": 10.37,
+        "P_P_contour_A": 10.86,
+        "P_P_mean_step_A": 5.43,
+        "C3_C3_euclid_A": 11.29,
+        "C3_C3_contour_A": 11.76,
+        "tortuosity": 0.959
+      },
+      "1EHZ_A_form_helix_1EHZ_stem_4nt": {
+        "pdb_id": "1EHZ",
+        "state": "A_form_helix_1EHZ_stem",
+        "window_nt": 4,
+        "seq": "GCGG",
+        "P_P_euclid_A": 14.84,
+        "P_P_contour_A": 16.88,
+        "P_P_mean_step_A": 5.63,
+        "C3_C3_euclid_A": 15.99,
+        "C3_C3_contour_A": 17.63,
+        "tortuosity": 0.907
+      },
+      "1EHZ_A_form_helix_1EHZ_stem_5nt": {
+        "pdb_id": "1EHZ",
+        "state": "A_form_helix_1EHZ_stem",
+        "window_nt": 5,
+        "seq": "GCGGA",
+        "P_P_euclid_A": 18.73,
+        "P_P_contour_A": 23.21,
+        "P_P_mean_step_A": 5.8,
+        "C3_C3_euclid_A": 19.57,
+        "C3_C3_contour_A": 23.44,
+        "tortuosity": 0.835
+      },
+      "7K00_Ecoli_70S_AP_from_A1_3nt": {
+        "pdb_id": "7K00",
+        "state": "Ecoli_70S_AP_from_A1",
+        "window_nt": 3,
+        "seq": "GUA",
+        "P_P_euclid_A": 9.92,
+        "P_P_contour_A": 10.64,
+        "P_P_mean_step_A": 5.32,
+        "C3_C3_euclid_A": 11.14,
+        "C3_C3_contour_A": 11.65,
+        "tortuosity": 0.957
+      },
+      "7K00_Ecoli_70S_AP_from_A1_4nt": {
+        "pdb_id": "7K00",
+        "state": "Ecoli_70S_AP_from_A1",
+        "window_nt": 4,
+        "seq": "GUAU",
+        "P_P_euclid_A": 14.36,
+        "P_P_contour_A": 16.51,
+        "P_P_mean_step_A": 5.5,
+        "C3_C3_euclid_A": 15.12,
+        "C3_C3_contour_A": 17.29,
+        "tortuosity": 0.875
+      },
+      "7K00_Ecoli_70S_AP_from_A1_5nt": {
+        "pdb_id": "7K00",
+        "state": "Ecoli_70S_AP_from_A1",
+        "window_nt": 5,
+        "seq": "GUAUA",
+        "P_P_euclid_A": 17.1,
+        "P_P_contour_A": 22.25,
+        "P_P_mean_step_A": 5.56,
+        "C3_C3_euclid_A": 18.31,
+        "C3_C3_contour_A": 23.2,
+        "tortuosity": 0.789
+      },
+      "7K00_Ecoli_70S_AP_from_P1_3nt": {
+        "pdb_id": "7K00",
+        "state": "Ecoli_70S_AP_from_P1",
+        "window_nt": 3,
+        "seq": "AUG",
+        "P_P_euclid_A": 11.45,
+        "P_P_contour_A": 11.8,
+        "P_P_mean_step_A": 5.9,
+        "C3_C3_euclid_A": 11.52,
+        "C3_C3_contour_A": 11.66,
+        "tortuosity": 0.988
+      },
+      "7K00_Ecoli_70S_AP_from_P1_4nt": {
+        "pdb_id": "7K00",
+        "state": "Ecoli_70S_AP_from_P1",
+        "window_nt": 4,
+        "seq": "AUGG",
+        "P_P_euclid_A": 17.39,
+        "P_P_contour_A": 18.71,
+        "P_P_mean_step_A": 6.24,
+        "C3_C3_euclid_A": 16.49,
+        "C3_C3_contour_A": 17.64,
+        "tortuosity": 0.935
+      },
+      "7K00_Ecoli_70S_AP_from_P1_5nt": {
+        "pdb_id": "7K00",
+        "state": "Ecoli_70S_AP_from_P1",
+        "window_nt": 5,
+        "seq": "AUGGU",
+        "P_P_euclid_A": 20.88,
+        "P_P_contour_A": 24.1,
+        "P_P_mean_step_A": 6.02,
+        "C3_C3_euclid_A": 21.59,
+        "C3_C3_contour_A": 23.53,
+        "tortuosity": 0.918
+      },
+      "7K00_Ecoli_70S_AP_from_P1_8nt": {
+        "pdb_id": "7K00",
+        "state": "Ecoli_70S_AP_from_P1",
+        "window_nt": 8,
+        "seq": "AUGGUAUA",
+        "P_P_euclid_A": 31.34,
+        "P_P_contour_A": 40.96,
+        "P_P_mean_step_A": 5.85,
+        "C3_C3_euclid_A": 28.84,
+        "C3_C3_contour_A": 40.83,
+        "tortuosity": 0.706
+      },
+      "7K00_Ecoli_70S_AP_from_P1_9nt": {
+        "pdb_id": "7K00",
+        "state": "Ecoli_70S_AP_from_P1",
+        "window_nt": 9,
+        "seq": "AUGGUAUAA",
+        "P_P_euclid_A": 32.36,
+        "P_P_contour_A": 47.19,
+        "P_P_mean_step_A": 5.9,
+        "C3_C3_euclid_A": 33.05,
+        "C3_C3_contour_A": 47.12,
+        "tortuosity": 0.701
+      },
+      "4V6F_Tth_70S_APE_from_A1_3nt": {
+        "pdb_id": "4V6F",
+        "state": "Tth_70S_APE_from_A1",
+        "window_nt": 3,
+        "seq": "UUU",
+        "P_P_euclid_A": 10.42,
+        "P_P_contour_A": 10.92,
+        "P_P_mean_step_A": 5.46,
+        "C3_C3_euclid_A": 11.03,
+        "C3_C3_contour_A": 11.71,
+        "tortuosity": 0.941
+      },
+      "4V6F_Tth_70S_APE_from_A1_4nt": {
+        "pdb_id": "4V6F",
+        "state": "Tth_70S_APE_from_A1",
+        "window_nt": 4,
+        "seq": "UUUU",
+        "P_P_euclid_A": 14.72,
+        "P_P_contour_A": 16.72,
+        "P_P_mean_step_A": 5.57,
+        "C3_C3_euclid_A": 15.33,
+        "C3_C3_contour_A": 17.51,
+        "tortuosity": 0.876
+      },
+      "4V6F_Tth_70S_APE_from_A1_5nt": {
+        "pdb_id": "4V6F",
+        "state": "Tth_70S_APE_from_A1",
+        "window_nt": 5,
+        "seq": "UUUUU",
+        "P_P_euclid_A": 18.5,
+        "P_P_contour_A": 23.34,
+        "P_P_mean_step_A": 5.83,
+        "C3_C3_euclid_A": 20.73,
+        "C3_C3_contour_A": 23.25,
+        "tortuosity": 0.892
+      },
+      "4V6F_Tth_70S_APE_from_A1_8nt": {
+        "pdb_id": "4V6F",
+        "state": "Tth_70S_APE_from_A1",
+        "window_nt": 8,
+        "seq": "UUUUUUUU",
+        "P_P_euclid_A": 32.48,
+        "P_P_contour_A": 43.31,
+        "P_P_mean_step_A": 6.19,
+        "C3_C3_euclid_A": 37.09,
+        "C3_C3_contour_A": 41.42,
+        "tortuosity": 0.895
+      },
+      "4V6F_Tth_70S_APE_from_A1_9nt": {
+        "pdb_id": "4V6F",
+        "state": "Tth_70S_APE_from_A1",
+        "window_nt": 9,
+        "seq": "UUUUUUUUU",
+        "P_P_euclid_A": 39.37,
+        "P_P_contour_A": 50.37,
+        "P_P_mean_step_A": 6.3,
+        "C3_C3_euclid_A": 43.47,
+        "C3_C3_contour_A": 47.96,
+        "tortuosity": 0.906
+      },
+      "4V6F_Tth_70S_APE_from_P1_3nt": {
+        "pdb_id": "4V6F",
+        "state": "Tth_70S_APE_from_P1",
+        "window_nt": 3,
+        "seq": "UUU",
+        "P_P_euclid_A": 11.71,
+        "P_P_contour_A": 12.08,
+        "P_P_mean_step_A": 6.04,
+        "C3_C3_euclid_A": 11.23,
+        "C3_C3_contour_A": 11.48,
+        "tortuosity": 0.979
+      },
+      "4V6F_Tth_70S_APE_from_P1_4nt": {
+        "pdb_id": "4V6F",
+        "state": "Tth_70S_APE_from_P1",
+        "window_nt": 4,
+        "seq": "UUUU",
+        "P_P_euclid_A": 17.17,
+        "P_P_contour_A": 18.61,
+        "P_P_mean_step_A": 6.2,
+        "C3_C3_euclid_A": 16.34,
+        "C3_C3_contour_A": 17.64,
+        "tortuosity": 0.926
+      },
+      "4V6F_Tth_70S_APE_from_P1_5nt": {
+        "pdb_id": "4V6F",
+        "state": "Tth_70S_APE_from_P1",
+        "window_nt": 5,
+        "seq": "UUUUU",
+        "P_P_euclid_A": 20.92,
+        "P_P_contour_A": 23.75,
+        "P_P_mean_step_A": 5.94,
+        "C3_C3_euclid_A": 22.05,
+        "C3_C3_contour_A": 24.07,
+        "tortuosity": 0.916
+      },
+      "4V6F_Tth_70S_APE_from_P1_8nt": {
+        "pdb_id": "4V6F",
+        "state": "Tth_70S_APE_from_P1",
+        "window_nt": 8,
+        "seq": "UUUUUUUU",
+        "P_P_euclid_A": 33.33,
+        "P_P_contour_A": 41.95,
+        "P_P_mean_step_A": 5.99,
+        "C3_C3_euclid_A": 33.44,
+        "C3_C3_contour_A": 40.88,
+        "tortuosity": 0.818
+      },
+      "4V6F_Tth_70S_APE_from_P1_9nt": {
+        "pdb_id": "4V6F",
+        "state": "Tth_70S_APE_from_P1",
+        "window_nt": 9,
+        "seq": "UUUUUUUUU",
+        "P_P_euclid_A": 38.1,
+        "P_P_contour_A": 48.06,
+        "P_P_mean_step_A": 6.01,
+        "C3_C3_euclid_A": 36.5,
+        "C3_C3_contour_A": 47.0,
+        "tortuosity": 0.777
+      },
+      "4V6F_Tth_70S_APE_from_E1_3nt": {
+        "pdb_id": "4V6F",
+        "state": "Tth_70S_APE_from_E1",
+        "window_nt": 3,
+        "seq": "UUU",
+        "P_P_euclid_A": 10.66,
+        "P_P_contour_A": 10.91,
+        "P_P_mean_step_A": 5.46,
+        "C3_C3_euclid_A": 11.33,
+        "C3_C3_contour_A": 11.9,
+        "tortuosity": 0.952
+      },
+      "4V6F_Tth_70S_APE_from_E1_4nt": {
+        "pdb_id": "4V6F",
+        "state": "Tth_70S_APE_from_E1",
+        "window_nt": 4,
+        "seq": "UUUU",
+        "P_P_euclid_A": 14.82,
+        "P_P_contour_A": 15.9,
+        "P_P_mean_step_A": 5.3,
+        "C3_C3_euclid_A": 16.21,
+        "C3_C3_contour_A": 18.48,
+        "tortuosity": 0.877
+      },
+      "4V6F_Tth_70S_APE_from_E1_5nt": {
+        "pdb_id": "4V6F",
+        "state": "Tth_70S_APE_from_E1",
+        "window_nt": 5,
+        "seq": "UUUUU",
+        "P_P_euclid_A": 20.27,
+        "P_P_contour_A": 21.87,
+        "P_P_mean_step_A": 5.47,
+        "C3_C3_euclid_A": 21.74,
+        "C3_C3_contour_A": 24.18,
+        "tortuosity": 0.899
+      },
+      "4V6F_Tth_70S_APE_from_E1_8nt": {
+        "pdb_id": "4V6F",
+        "state": "Tth_70S_APE_from_E1",
+        "window_nt": 8,
+        "seq": "UUUUUUUU",
+        "P_P_euclid_A": 35.34,
+        "P_P_contour_A": 39.65,
+        "P_P_mean_step_A": 5.66,
+        "C3_C3_euclid_A": 37.96,
+        "C3_C3_contour_A": 42.56,
+        "tortuosity": 0.892
+      },
+      "4V6F_Tth_70S_APE_from_E1_9nt": {
+        "pdb_id": "4V6F",
+        "state": "Tth_70S_APE_from_E1",
+        "window_nt": 9,
+        "seq": "UUUUUUUUU",
+        "P_P_euclid_A": 40.0,
+        "P_P_contour_A": 45.43,
+        "P_P_mean_step_A": 5.68,
+        "C3_C3_euclid_A": 41.16,
+        "C3_C3_contour_A": 47.83,
+        "tortuosity": 0.861
+      },
+      "4V6F_Tth_70S_APE_from_E1_15nt": {
+        "pdb_id": "4V6F",
+        "state": "Tth_70S_APE_from_E1",
+        "window_nt": 15,
+        "seq": "UUUUUUUUUUUUUUU",
+        "P_P_euclid_A": 60.43,
+        "P_P_contour_A": 84.88,
+        "P_P_mean_step_A": 6.06,
+        "C3_C3_euclid_A": 63.75,
+        "C3_C3_contour_A": 84.08,
+        "tortuosity": 0.758
+      },
+      "8HTZ_Ecoli_70S_archtRNA_from_A1_3nt": {
+        "pdb_id": "8HTZ",
+        "state": "Ecoli_70S_archtRNA_from_A1",
+        "window_nt": 3,
+        "seq": "AUA",
+        "P_P_euclid_A": 10.26,
+        "P_P_contour_A": 10.78,
+        "P_P_mean_step_A": 5.39,
+        "C3_C3_euclid_A": 10.93,
+        "C3_C3_contour_A": 11.42,
+        "tortuosity": 0.957
+      },
+      "8HTZ_Ecoli_70S_archtRNA_from_A1_4nt": {
+        "pdb_id": "8HTZ",
+        "state": "Ecoli_70S_archtRNA_from_A1",
+        "window_nt": 4,
+        "seq": "AUAU",
+        "P_P_euclid_A": 14.68,
+        "P_P_contour_A": 16.67,
+        "P_P_mean_step_A": 5.56,
+        "C3_C3_euclid_A": 15.17,
+        "C3_C3_contour_A": 17.68,
+        "tortuosity": 0.858
+      },
+      "8HTZ_Ecoli_70S_archtRNA_from_A1_5nt": {
+        "pdb_id": "8HTZ",
+        "state": "Ecoli_70S_archtRNA_from_A1",
+        "window_nt": 5,
+        "seq": "AUAUA",
+        "P_P_euclid_A": 17.57,
+        "P_P_contour_A": 22.73,
+        "P_P_mean_step_A": 5.68,
+        "C3_C3_euclid_A": 20.2,
+        "C3_C3_contour_A": 23.12,
+        "tortuosity": 0.874
+      },
+      "8HTZ_Ecoli_70S_archtRNA_from_P1_3nt": {
+        "pdb_id": "8HTZ",
+        "state": "Ecoli_70S_archtRNA_from_P1",
+        "window_nt": 3,
+        "seq": "GAG",
+        "P_P_euclid_A": 11.53,
+        "P_P_contour_A": 11.77,
+        "P_P_mean_step_A": 5.89,
+        "C3_C3_euclid_A": 11.43,
+        "C3_C3_contour_A": 11.63,
+        "tortuosity": 0.983
+      },
+      "8HTZ_Ecoli_70S_archtRNA_from_P1_4nt": {
+        "pdb_id": "8HTZ",
+        "state": "Ecoli_70S_archtRNA_from_P1",
+        "window_nt": 4,
+        "seq": "GAGA",
+        "P_P_euclid_A": 17.32,
+        "P_P_contour_A": 18.75,
+        "P_P_mean_step_A": 6.25,
+        "C3_C3_euclid_A": 16.51,
+        "C3_C3_contour_A": 17.6,
+        "tortuosity": 0.938
+      },
+      "8HTZ_Ecoli_70S_archtRNA_from_P1_5nt": {
+        "pdb_id": "8HTZ",
+        "state": "Ecoli_70S_archtRNA_from_P1",
+        "window_nt": 5,
+        "seq": "GAGAU",
+        "P_P_euclid_A": 21.09,
+        "P_P_contour_A": 24.36,
+        "P_P_mean_step_A": 6.09,
+        "C3_C3_euclid_A": 21.74,
+        "C3_C3_contour_A": 23.4,
+        "tortuosity": 0.929
+      },
+      "8HTZ_Ecoli_70S_archtRNA_from_P1_8nt": {
+        "pdb_id": "8HTZ",
+        "state": "Ecoli_70S_archtRNA_from_P1",
+        "window_nt": 8,
+        "seq": "GAGAUAUA",
+        "P_P_euclid_A": 31.99,
+        "P_P_contour_A": 41.48,
+        "P_P_mean_step_A": 5.93,
+        "C3_C3_euclid_A": 32.53,
+        "C3_C3_contour_A": 40.71,
+        "tortuosity": 0.799
+      },
+      "7ZHG_Pabyssi_30S_arch_from_P1_3nt": {
+        "pdb_id": "7ZHG",
+        "state": "Pabyssi_30S_arch_from_P1",
+        "window_nt": 3,
+        "seq": "AUG",
+        "P_P_euclid_A": 11.78,
+        "P_P_contour_A": 12.12,
+        "P_P_mean_step_A": 6.06,
+        "C3_C3_euclid_A": 11.78,
+        "C3_C3_contour_A": 11.89,
+        "tortuosity": 0.991
+      },
+      "4L47_Tth_70S_SufA6_4nt_from_A1_3nt": {
+        "pdb_id": "4L47",
+        "state": "Tth_70S_SufA6_4nt_from_A1",
+        "window_nt": 3,
+        "seq": "CCC",
+        "P_P_euclid_A": 9.21,
+        "P_P_contour_A": 9.67,
+        "P_P_mean_step_A": 4.84,
+        "C3_C3_euclid_A": 10.67,
+        "C3_C3_contour_A": 11.08,
+        "tortuosity": 0.963
+      },
+      "4L47_Tth_70S_SufA6_4nt_from_A1_4nt": {
+        "pdb_id": "4L47",
+        "state": "Tth_70S_SufA6_4nt_from_A1",
+        "window_nt": 4,
+        "seq": "CCCU",
+        "P_P_euclid_A": 15.07,
+        "P_P_contour_A": 16.61,
+        "P_P_mean_step_A": 5.54,
+        "C3_C3_euclid_A": 15.24,
+        "C3_C3_contour_A": 17.53,
+        "tortuosity": 0.87
+      },
+      "4L47_Tth_70S_SufA6_4nt_from_A1_5nt": {
+        "pdb_id": "4L47",
+        "state": "Tth_70S_SufA6_4nt_from_A1",
+        "window_nt": 5,
+        "seq": "CCCUA",
+        "P_P_euclid_A": 17.15,
+        "P_P_contour_A": 22.95,
+        "P_P_mean_step_A": 5.74,
+        "C3_C3_euclid_A": 19.63,
+        "C3_C3_contour_A": 23.83,
+        "tortuosity": 0.824
+      },
+      "4L47_Tth_70S_SufA6_4nt_from_P1_3nt": {
+        "pdb_id": "4L47",
+        "state": "Tth_70S_SufA6_4nt_from_P1",
+        "window_nt": 3,
+        "seq": "AUG",
+        "P_P_euclid_A": 11.63,
+        "P_P_contour_A": 12.08,
+        "P_P_mean_step_A": 6.04,
+        "C3_C3_euclid_A": 10.78,
+        "C3_C3_contour_A": 10.95,
+        "tortuosity": 0.984
+      },
+      "4L47_Tth_70S_SufA6_4nt_from_P1_4nt": {
+        "pdb_id": "4L47",
+        "state": "Tth_70S_SufA6_4nt_from_P1",
+        "window_nt": 4,
+        "seq": "AUGC",
+        "P_P_euclid_A": 16.69,
+        "P_P_contour_A": 18.08,
+        "P_P_mean_step_A": 6.03,
+        "C3_C3_euclid_A": 16.19,
+        "C3_C3_contour_A": 17.17,
+        "tortuosity": 0.943
+      },
+      "4L47_Tth_70S_SufA6_4nt_from_P1_5nt": {
+        "pdb_id": "4L47",
+        "state": "Tth_70S_SufA6_4nt_from_P1",
+        "window_nt": 5,
+        "seq": "AUGCC",
+        "P_P_euclid_A": 20.21,
+        "P_P_contour_A": 22.76,
+        "P_P_mean_step_A": 5.69,
+        "C3_C3_euclid_A": 20.51,
+        "C3_C3_contour_A": 22.37,
+        "tortuosity": 0.917
+      },
+      "4L47_Tth_70S_SufA6_4nt_from_P1_8nt": {
+        "pdb_id": "4L47",
+        "state": "Tth_70S_SufA6_4nt_from_P1",
+        "window_nt": 8,
+        "seq": "AUGCCCUA",
+        "P_P_euclid_A": 31.35,
+        "P_P_contour_A": 41.03,
+        "P_P_mean_step_A": 5.86,
+        "C3_C3_euclid_A": 30.02,
+        "C3_C3_contour_A": 41.0,
+        "tortuosity": 0.732
+      },
+      "5NP6_Ecoli_70S_T4_gp60_from_P1_3nt": {
+        "pdb_id": "5NP6",
+        "state": "Ecoli_70S_T4_gp60_from_P1",
+        "window_nt": 3,
+        "seq": "GGA",
+        "P_P_euclid_A": 12.5,
+        "P_P_contour_A": 12.8,
+        "P_P_mean_step_A": 6.4,
+        "C3_C3_euclid_A": 11.36,
+        "C3_C3_contour_A": 11.81,
+        "tortuosity": 0.962
+      },
+      "5NP6_Ecoli_70S_T4_gp60_from_P1_4nt": {
+        "pdb_id": "5NP6",
+        "state": "Ecoli_70S_T4_gp60_from_P1",
+        "window_nt": 4,
+        "seq": "GGAU",
+        "P_P_euclid_A": 16.09,
+        "P_P_contour_A": 16.98,
+        "P_P_mean_step_A": 5.66,
+        "C3_C3_euclid_A": 16.22,
+        "C3_C3_contour_A": 17.16,
+        "tortuosity": 0.945
+      },
+      "5NP6_Ecoli_70S_T4_gp60_from_P1_5nt": {
+        "pdb_id": "5NP6",
+        "state": "Ecoli_70S_T4_gp60_from_P1",
+        "window_nt": 5,
+        "seq": "GGAUA",
+        "P_P_euclid_A": 18.43,
+        "P_P_contour_A": 21.34,
+        "P_P_mean_step_A": 5.33,
+        "C3_C3_euclid_A": 15.81,
+        "C3_C3_contour_A": 21.32,
+        "tortuosity": 0.741
+      },
+      "5NP6_Ecoli_70S_T4_gp60_from_P1_8nt": {
+        "pdb_id": "5NP6",
+        "state": "Ecoli_70S_T4_gp60_from_P1",
+        "window_nt": 8,
+        "seq": "GGAUAGCC",
+        "P_P_euclid_A": 26.47,
+        "P_P_contour_A": 40.8,
+        "P_P_mean_step_A": 5.83,
+        "C3_C3_euclid_A": 27.99,
+        "C3_C3_contour_A": 39.11,
+        "tortuosity": 0.716
+      },
+      "5NP6_Ecoli_70S_T4_gp60_from_P1_9nt": {
+        "pdb_id": "5NP6",
+        "state": "Ecoli_70S_T4_gp60_from_P1",
+        "window_nt": 9,
+        "seq": "GGAUAGCCU",
+        "P_P_euclid_A": 32.06,
+        "P_P_contour_A": 46.95,
+        "P_P_mean_step_A": 5.87,
+        "C3_C3_euclid_A": 30.94,
+        "C3_C3_contour_A": 44.85,
+        "tortuosity": 0.69
+      },
+      "5NP6_Ecoli_70S_T4_gp60_from_P1_15nt": {
+        "pdb_id": "5NP6",
+        "state": "Ecoli_70S_T4_gp60_from_P1",
+        "window_nt": 15,
+        "seq": "GGAUAGCCUUCGGGC",
+        "P_P_euclid_A": 38.22,
+        "P_P_contour_A": 86.04,
+        "P_P_mean_step_A": 6.15,
+        "C3_C3_euclid_A": 31.55,
+        "C3_C3_contour_A": 80.28,
+        "tortuosity": 0.393
+      },
+      "5NP6_Ecoli_70S_T4_gp60_from_P1_16nt": {
+        "pdb_id": "5NP6",
+        "state": "Ecoli_70S_T4_gp60_from_P1",
+        "window_nt": 16,
+        "seq": "GGAUAGCCUUCGGGCU",
+        "P_P_euclid_A": 35.76,
+        "P_P_contour_A": 91.99,
+        "P_P_mean_step_A": 6.13,
+        "C3_C3_euclid_A": 28.34,
+        "C3_C3_contour_A": 85.63,
+        "tortuosity": 0.331
+      }
+    },
+    "analytical_benchmarks_A": {
+      "extended_ssRNA_P_P_per_nt_range": [
+        6.3,
+        7.0
+      ],
+      "extended_ssRNA_8nt_contour_A": [
+        44.1,
+        49.0
+      ],
+      "extended_ssRNA_9nt_contour_A": [
+        50.4,
+        56.0
+      ],
+      "extended_ssRNA_15nt_contour_A": [
+        88.2,
+        98.0
+      ],
+      "extended_ssRNA_16nt_contour_A": [
+        94.5,
+        105.0
+      ],
+      "A_form_helix_axial_rise_per_nt_A": [
+        2.8,
+        3.0
+      ],
+      "A_form_helix_8nt_rise_A": [
+        19.6,
+        21.0
+      ],
+      "A_form_helix_15nt_rise_A": [
+        39.2,
+        42.0
+      ]
+    }
+  },
+  "ribosome_complex_summaries": {
+    "7K00": {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "mrna_chain": "X",
+      "n_ordered_mrna_nt": 12,
+      "mrna_res_range": [
+        13,
+        24
+      ],
+      "mrna_seq": "AAAAUGGUAUAA",
+      "A_site": {
+        "chain": "Y",
+        "n_nt": 74,
+        "codon_resseqs": [
+          19,
+          20,
+          21
+        ],
+        "codon_seq": "GUA",
+        "anticodon_resseqs": [
+          34,
+          35,
+          36
+        ],
+        "anticodon_to_codon_mean_min_A": 2.74,
+        "anticodon_to_CCA_A": 81.67
+      },
+      "P_site": {
+        "chain": "Z",
+        "n_nt": 75,
+        "codon_resseqs": [
+          16,
+          17,
+          18
+        ],
+        "codon_seq": "AUG",
+        "anticodon_resseqs": [
+          34,
+          35,
+          36
+        ],
+        "anticodon_to_codon_mean_min_A": 2.76,
+        "anticodon_to_CCA_A": 78.65
+      },
+      "A_to_P_anticodon_dist_A": 21.94,
+      "A_to_P_CCA_dist_A": 9.52,
+      "full_ordered_mrna_C3_span_A": 45.06,
+      "P_to_A_codon_kink_deg": 37.6,
+      "P3_to_A1_P_step_A": 6.91
+    },
+    "4V6F": {
+      "pdb_id": "4V6F",
+      "label": "Tth_70S_APE",
+      "mrna_chain": "B1",
+      "n_ordered_mrna_nt": 30,
+      "mrna_res_range": [
+        28,
+        57
+      ],
+      "mrna_seq": "GGCAAGGAGGUUUUUUUUUUUUUUUUUUUU",
+      "A_site": {
+        "chain": "BB",
+        "n_nt": 76,
+        "codon_resseqs": [
+          49,
+          50,
+          51
+        ],
+        "codon_seq": "UUU",
+        "anticodon_resseqs": [
+          34,
+          35,
+          36
+        ],
+        "anticodon_to_codon_mean_min_A": 2.86,
+        "anticodon_to_CCA_A": 79.56
+      },
+      "P_site": {
+        "chain": "BC",
+        "n_nt": 76,
+        "codon_resseqs": [
+          46,
+          47,
+          48
+        ],
+        "codon_seq": "UUU",
+        "anticodon_resseqs": [
+          34,
+          35,
+          36
+        ],
+        "anticodon_to_codon_mean_min_A": 2.84,
+        "anticodon_to_CCA_A": 76.76
+      },
+      "E_site": {
+        "chain": "BD",
+        "n_nt": 76,
+        "codon_resseqs": [
+          43,
+          44,
+          45
+        ],
+        "codon_seq": "UUU",
+        "anticodon_resseqs": [
+          35,
+          36,
+          37
+        ],
+        "anticodon_to_codon_mean_min_A": 4.92,
+        "anticodon_to_CCA_A": 74.14
+      },
+      "A_to_P_anticodon_dist_A": 21.65,
+      "P_to_E_anticodon_dist_A": 21.21,
+      "A_to_P_CCA_dist_A": 9.1,
+      "full_ordered_mrna_C3_span_A": 64.69,
+      "P_to_A_codon_kink_deg": 38.7,
+      "P3_to_A1_P_step_A": 6.53
+    },
+    "8HTZ": {
+      "pdb_id": "8HTZ",
+      "label": "Ecoli_70S_archtRNA",
+      "mrna_chain": "W",
+      "n_ordered_mrna_nt": 11,
+      "mrna_res_range": [
+        25,
+        35
+      ],
+      "mrna_seq": "ACUGAGAUAUA",
+      "A_site": {
+        "chain": "X",
+        "n_nt": 76,
+        "codon_resseqs": [
+          31,
+          32,
+          33
+        ],
+        "codon_seq": "AUA",
+        "anticodon_resseqs": [
+          34,
+          35,
+          36
+        ],
+        "anticodon_to_codon_mean_min_A": 2.85,
+        "anticodon_to_CCA_A": 81.68
+      },
+      "P_site": {
+        "chain": "V",
+        "n_nt": 76,
+        "codon_resseqs": [
+          28,
+          29,
+          30
+        ],
+        "codon_seq": "GAG",
+        "anticodon_resseqs": [
+          35,
+          36,
+          37
+        ],
+        "anticodon_to_codon_mean_min_A": 2.79,
+        "anticodon_to_CCA_A": 77.34
+      },
+      "A_to_P_anticodon_dist_A": 22.28,
+      "A_to_P_CCA_dist_A": 9.95,
+      "full_ordered_mrna_C3_span_A": 45.9,
+      "P_to_A_codon_kink_deg": 33.8,
+      "P3_to_A1_P_step_A": 6.98
+    },
+    "7ZHG": {
+      "pdb_id": "7ZHG",
+      "label": "Pabyssi_30S_arch",
+      "mrna_chain": "5",
+      "n_ordered_mrna_nt": 17,
+      "mrna_res_range": [
+        4,
+        20
+      ],
+      "mrna_seq": "UGGAGGUGAUUUAAAUG",
+      "P_site": {
+        "chain": "4",
+        "n_nt": 19,
+        "codon_resseqs": [
+          18,
+          19,
+          20
+        ],
+        "codon_seq": "AUG",
+        "anticodon_resseqs": [
+          34,
+          35,
+          36
+        ],
+        "anticodon_to_codon_mean_min_A": 2.87,
+        "anticodon_to_CCA_A": null
+      },
+      "full_ordered_mrna_C3_span_A": 47.96
+    },
+    "6Y0G": {
+      "pdb_id": "6Y0G",
+      "label": "Human_80S_PRE",
+      "mrna_chain": "A4",
+      "n_ordered_mrna_nt": 17,
+      "mrna_res_range": [
+        42,
+        58
+      ],
+      "mrna_seq": "UUUUUUUUUUUUUUUUU",
+      "t1_site": {
+        "chain": "B4",
+        "n_nt": 76,
+        "codon_resseqs": [
+          46,
+          47,
+          48
+        ],
+        "codon_seq": "UUU",
+        "anticodon_resseqs": [
+          34,
+          35,
+          36
+        ],
+        "anticodon_to_codon_mean_min_A": 2.49,
+        "anticodon_to_CCA_A": 78.89
+      },
+      "t2_site": {
+        "chain": "D4",
+        "n_nt": 76,
+        "codon_resseqs": [
+          49,
+          50,
+          51
+        ],
+        "codon_seq": "UUU",
+        "anticodon_resseqs": [
+          34,
+          35,
+          36
+        ],
+        "anticodon_to_codon_mean_min_A": 2.71,
+        "anticodon_to_CCA_A": 81.9
+      },
+      "full_ordered_mrna_C3_span_A": 70.01
+    },
+    "4L47": {
+      "pdb_id": "4L47",
+      "label": "Tth_70S_SufA6_4nt",
+      "mrna_chain": "QX",
+      "n_ordered_mrna_nt": 8,
+      "mrna_res_range": [
+        1,
+        8
+      ],
+      "mrna_seq": "AUGCCCUA",
+      "A_site": {
+        "chain": "QY",
+        "n_nt": 13,
+        "codon_resseqs": [
+          4,
+          5,
+          6
+        ],
+        "codon_seq": "CCC",
+        "anticodon_resseqs": [
+          34,
+          35,
+          36
+        ],
+        "anticodon_to_codon_mean_min_A": 3.21,
+        "anticodon_to_CCA_A": null
+      },
+      "P_site": {
+        "chain": "QV",
+        "n_nt": 76,
+        "codon_resseqs": [
+          1,
+          2,
+          3
+        ],
+        "codon_seq": "AUG",
+        "anticodon_resseqs": [
+          34,
+          35,
+          36
+        ],
+        "anticodon_to_codon_mean_min_A": 2.67,
+        "anticodon_to_CCA_A": 78.45
+      },
+      "A_to_P_anticodon_dist_A": 21.69,
+      "full_ordered_mrna_C3_span_A": 30.02,
+      "P_to_A_codon_kink_deg": 43.8,
+      "P3_to_A1_P_step_A": 6.0
+    },
+    "5NP6": {
+      "pdb_id": "5NP6",
+      "label": "Ecoli_70S_T4_gp60",
+      "mrna_chain": "A",
+      "n_ordered_mrna_nt": 29,
+      "mrna_res_range": [
+        1,
+        29
+      ],
+      "mrna_seq": "GAUGGAUAGCCUUCGGGCUAUCUAUAGAA",
+      "P_site": {
+        "chain": "B",
+        "n_nt": 76,
+        "codon_resseqs": [
+          4,
+          5,
+          6
+        ],
+        "codon_seq": "GGA",
+        "anticodon_resseqs": [
+          34,
+          35,
+          36
+        ],
+        "anticodon_to_codon_mean_min_A": 2.6,
+        "anticodon_to_CCA_A": 79.15
+      },
+      "full_ordered_mrna_C3_span_A": 68.58,
+      "downstream_gp60_stemloop": {
+        "resseqs": [
+          7,
+          29
+        ],
+        "n_nt": 23,
+        "seq": "UAGCCUUCGGGCUAUCUAUAGAA",
+        "n_atoms": 487,
+        "pca_extent_min_A": 19.33,
+        "pca_extent_mid_A": 25.8,
+        "pca_extent_max_A": 70.46,
+        "max_pairwise_A": 70.57,
+        "approx_vdw_volume_A3": 5945.0
+      }
+    },
+    "6D90": {
+      "pdb_id": "6D90",
+      "label": "Mammalian_80S_double_translocated_CrPV_IRES",
+      "ires_chain": "4",
+      "ires_n_ordered_nt": 194,
+      "ires_dims": {
+        "n_atoms": 4105,
+        "pca_extent_min_A": 40.76,
+        "pca_extent_mid_A": 98.02,
+        "pca_extent_max_A": 148.96,
+        "max_pairwise_A": 162.28,
+        "approx_vdw_volume_A3": 49823.0
+      },
+      "ires_to_P_tRNA_min_dist_A": 2.95
+    },
+    "4V84": {
+      "pdb_id": "4V84",
+      "label": "Tth_70S_CrPV_IGR_IRES_domain3",
+      "ires_chain": "AV",
+      "ires_n_ordered_nt": 34,
+      "ires_dims": {
+        "n_atoms": 719,
+        "pca_extent_min_A": 23.11,
+        "pca_extent_mid_A": 27.49,
+        "pca_extent_max_A": 49.99,
+        "max_pairwise_A": 51.16,
+        "approx_vdw_volume_A3": 8778.0
+      }
+    }
+  },
+  "decoding_center_clearances_A": [
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "16S_G530",
+      "min_heavy_atom_A": 3.23
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "16S_A1492",
+      "min_heavy_atom_A": 2.7
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "16S_A1493",
+      "min_heavy_atom_A": 2.59
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "16S_C1054",
+      "min_heavy_atom_A": 6.14
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "16S_UR31498",
+      "min_heavy_atom_A": 9.61
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "16S_G1401",
+      "min_heavy_atom_A": 4.26
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "23S_H69_A1913",
+      "min_heavy_atom_A": 6.19
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "P_site_tRNA",
+      "min_heavy_atom_A": 9.1
+    },
+    {
+      "pdb_id": "4V6F",
+      "label": "Tth_70S_APE",
+      "target_mrna": "A_codon(49-51)",
+      "neighbor": "16S_G530",
+      "min_heavy_atom_A": 2.89
+    },
+    {
+      "pdb_id": "4V6F",
+      "label": "Tth_70S_APE",
+      "target_mrna": "A_codon(49-51)",
+      "neighbor": "16S_A1492",
+      "min_heavy_atom_A": 2.87
+    },
+    {
+      "pdb_id": "4V6F",
+      "label": "Tth_70S_APE",
+      "target_mrna": "A_codon(49-51)",
+      "neighbor": "16S_A1493",
+      "min_heavy_atom_A": 2.88
+    },
+    {
+      "pdb_id": "4V6F",
+      "label": "Tth_70S_APE",
+      "target_mrna": "A_codon(49-51)",
+      "neighbor": "16S_C1054",
+      "min_heavy_atom_A": 7.44
+    },
+    {
+      "pdb_id": "4V6F",
+      "label": "Tth_70S_APE",
+      "target_mrna": "A_codon(49-51)",
+      "neighbor": "16S_U1498",
+      "min_heavy_atom_A": 9.75
+    },
+    {
+      "pdb_id": "4V6F",
+      "label": "Tth_70S_APE",
+      "target_mrna": "A_codon(49-51)",
+      "neighbor": "16S_G1401",
+      "min_heavy_atom_A": 4.23
+    },
+    {
+      "pdb_id": "4V6F",
+      "label": "Tth_70S_APE",
+      "target_mrna": "A_codon(49-51)",
+      "neighbor": "23S_H69_A1913",
+      "min_heavy_atom_A": 6.06
+    },
+    {
+      "pdb_id": "4V6F",
+      "label": "Tth_70S_APE",
+      "target_mrna": "A_codon(49-51)",
+      "neighbor": "P_site_tRNA",
+      "min_heavy_atom_A": 7.07
+    },
+    {
+      "pdb_id": "8HTZ",
+      "label": "Ecoli_70S_archtRNA",
+      "target_mrna": "A_codon(31-33)",
+      "neighbor": "16S_G530",
+      "min_heavy_atom_A": 3.38
+    },
+    {
+      "pdb_id": "8HTZ",
+      "label": "Ecoli_70S_archtRNA",
+      "target_mrna": "A_codon(31-33)",
+      "neighbor": "16S_A1492",
+      "min_heavy_atom_A": 2.72
+    },
+    {
+      "pdb_id": "8HTZ",
+      "label": "Ecoli_70S_archtRNA",
+      "target_mrna": "A_codon(31-33)",
+      "neighbor": "16S_A1493",
+      "min_heavy_atom_A": 2.66
+    },
+    {
+      "pdb_id": "8HTZ",
+      "label": "Ecoli_70S_archtRNA",
+      "target_mrna": "A_codon(31-33)",
+      "neighbor": "16S_C1054",
+      "min_heavy_atom_A": 6.52
+    },
+    {
+      "pdb_id": "8HTZ",
+      "label": "Ecoli_70S_archtRNA",
+      "target_mrna": "A_codon(31-33)",
+      "neighbor": "16S_UR31498",
+      "min_heavy_atom_A": 9.49
+    },
+    {
+      "pdb_id": "8HTZ",
+      "label": "Ecoli_70S_archtRNA",
+      "target_mrna": "A_codon(31-33)",
+      "neighbor": "16S_G1401",
+      "min_heavy_atom_A": 3.6
+    },
+    {
+      "pdb_id": "8HTZ",
+      "label": "Ecoli_70S_archtRNA",
+      "target_mrna": "A_codon(31-33)",
+      "neighbor": "23S_H69_A1913",
+      "min_heavy_atom_A": 6.42
+    },
+    {
+      "pdb_id": "8HTZ",
+      "label": "Ecoli_70S_archtRNA",
+      "target_mrna": "A_codon(31-33)",
+      "neighbor": "P_site_tRNA",
+      "min_heavy_atom_A": 9.1
+    },
+    {
+      "pdb_id": "4L47",
+      "label": "Tth_70S_SufA6_4nt",
+      "target_mrna": "A_codon(4-6)",
+      "neighbor": "16S_G530",
+      "min_heavy_atom_A": 2.99
+    },
+    {
+      "pdb_id": "4L47",
+      "label": "Tth_70S_SufA6_4nt",
+      "target_mrna": "A_codon(4-6)",
+      "neighbor": "16S_A1492",
+      "min_heavy_atom_A": 3.01
+    },
+    {
+      "pdb_id": "4L47",
+      "label": "Tth_70S_SufA6_4nt",
+      "target_mrna": "A_codon(4-6)",
+      "neighbor": "16S_A1493",
+      "min_heavy_atom_A": 3.03
+    },
+    {
+      "pdb_id": "4L47",
+      "label": "Tth_70S_SufA6_4nt",
+      "target_mrna": "A_codon(4-6)",
+      "neighbor": "16S_C1054",
+      "min_heavy_atom_A": 8.03
+    },
+    {
+      "pdb_id": "4L47",
+      "label": "Tth_70S_SufA6_4nt",
+      "target_mrna": "A_codon(4-6)",
+      "neighbor": "16S_U1498",
+      "min_heavy_atom_A": 10.07
+    },
+    {
+      "pdb_id": "4L47",
+      "label": "Tth_70S_SufA6_4nt",
+      "target_mrna": "A_codon(4-6)",
+      "neighbor": "16S_G1401",
+      "min_heavy_atom_A": 3.47
+    },
+    {
+      "pdb_id": "4L47",
+      "label": "Tth_70S_SufA6_4nt",
+      "target_mrna": "A_codon(4-6)",
+      "neighbor": "23S_H69_A1913",
+      "min_heavy_atom_A": 6.48
+    },
+    {
+      "pdb_id": "4L47",
+      "label": "Tth_70S_SufA6_4nt",
+      "target_mrna": "A_codon(4-6)",
+      "neighbor": "P_site_tRNA",
+      "min_heavy_atom_A": 8.28
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "bL27(ch=v)",
+      "min_heavy_atom_A": 66.97
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "downstream_+4_to_+9(22-24)",
+      "neighbor": "bL27(ch=v)",
+      "min_heavy_atom_A": 78.37
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "uL16(ch=l)",
+      "min_heavy_atom_A": 62.15
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "downstream_+4_to_+9(22-24)",
+      "neighbor": "uL16(ch=l)",
+      "min_heavy_atom_A": 71.51
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "uS11(ch=K)",
+      "min_heavy_atom_A": 29.48
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "downstream_+4_to_+9(22-24)",
+      "neighbor": "uS11(ch=K)",
+      "min_heavy_atom_A": 35.14
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "uS12(ch=L)",
+      "min_heavy_atom_A": 3.11
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "downstream_+4_to_+9(22-24)",
+      "neighbor": "uS12(ch=L)",
+      "min_heavy_atom_A": 4.27
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "uS13(ch=M)",
+      "min_heavy_atom_A": 28.25
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "downstream_+4_to_+9(22-24)",
+      "neighbor": "uS13(ch=M)",
+      "min_heavy_atom_A": 32.8
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "uS19(ch=S)",
+      "min_heavy_atom_A": 31.15
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "downstream_+4_to_+9(22-24)",
+      "neighbor": "uS19(ch=S)",
+      "min_heavy_atom_A": 38.42
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "uS3(ch=C)",
+      "min_heavy_atom_A": 13.6
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "downstream_+4_to_+9(22-24)",
+      "neighbor": "uS3(ch=C)",
+      "min_heavy_atom_A": 2.91
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "uS4(ch=D)",
+      "min_heavy_atom_A": 27.09
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "downstream_+4_to_+9(22-24)",
+      "neighbor": "uS4(ch=D)",
+      "min_heavy_atom_A": 21.83
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "uS5(ch=E)",
+      "min_heavy_atom_A": 14.03
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "downstream_+4_to_+9(22-24)",
+      "neighbor": "uS5(ch=E)",
+      "min_heavy_atom_A": 4.25
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "A_codon(19-21)",
+      "neighbor": "uS7(ch=G)",
+      "min_heavy_atom_A": 32.07
+    },
+    {
+      "pdb_id": "7K00",
+      "label": "Ecoli_70S_AP",
+      "target_mrna": "downstream_+4_to_+9(22-24)",
+      "neighbor": "uS7(ch=G)",
+      "min_heavy_atom_A": 31.96
+    }
+  ],
+  "trna_intramolecular_landmarks_exact": {
+    "note": "Insertion-code-aware (auth_seq_id, pdbx_PDB_ins_code) measurements superseding non-ins-code pass.",
+    "structures": [
+      {
+        "pdb_id": "1EHZ",
+        "chain": "A",
+        "label": "Yeast tRNA-Phe (canonical, 1.93 A)",
+        "type": "canonical",
+        "n_ordered_nt_true": 76,
+        "n_ins_coded_nt": 0,
+        "anticodon": "34-35-36(OAA)",
+        "cca_3end_res": "76",
+        "AC_to_3end_A": 73.45,
+        "var_arm_n_nt": 5,
+        "var_arm_apex_res": "47(U)",
+        "AC_to_var_apex_A": 43.64,
+        "var_apex_to_3end_A": 46.72,
+        "var_arm_internal_span_A": 18.22,
+        "status_note": "explicit"
+      },
+      {
+        "pdb_id": "4TRA",
+        "chain": "A",
+        "label": "Yeast tRNA-Phe (canonical ref, 3.0 A)",
+        "type": "canonical",
+        "n_ordered_nt_true": 76,
+        "n_ins_coded_nt": 0,
+        "anticodon": "34-35-36(OAA)",
+        "cca_3end_res": "76",
+        "AC_to_3end_A": 74.27,
+        "var_arm_n_nt": 5,
+        "var_arm_apex_res": "47(U)",
+        "AC_to_var_apex_A": 44.68,
+        "var_apex_to_3end_A": 46.26,
+        "var_arm_internal_span_A": 18.26,
+        "status_note": "explicit"
+      },
+      {
+        "pdb_id": "3RG5",
+        "chain": "A",
+        "label": "Mouse tRNA-Sec (Type II, 2.0 A)",
+        "type": "TypeII_Sec",
+        "n_ordered_nt_true": 86,
+        "n_ins_coded_nt": 17,
+        "anticodon": "34-35-36(UCA)",
+        "cca_3end_res": "72",
+        "AC_to_3end_A": 72.35,
+        "var_arm_n_nt": 15,
+        "var_arm_apex_res": "47L(G)",
+        "AC_to_var_apex_A": 48.55,
+        "var_apex_to_3end_A": 43.43,
+        "var_arm_internal_span_A": 25.37,
+        "status_note": "explicit"
+      },
+      {
+        "pdb_id": "3A3A",
+        "chain": "A",
+        "label": "Human tRNA-Sec (Type II, 3.1 A)",
+        "type": "TypeII_Sec",
+        "n_ordered_nt_true": 86,
+        "n_ins_coded_nt": 17,
+        "anticodon": "34-35-36(UCA)",
+        "cca_3end_res": "72",
+        "AC_to_3end_A": 69.06,
+        "var_arm_n_nt": 15,
+        "var_arm_apex_res": "47C(C)",
+        "AC_to_var_apex_A": 44.55,
+        "var_apex_to_3end_A": 56.14,
+        "var_arm_internal_span_A": 19.83,
+        "status_note": "explicit"
+      },
+      {
+        "pdb_id": "3ADD",
+        "chain": "C",
+        "label": "M. jannaschii archaeal tRNA-Sec (Type II, 2.4 A)",
+        "type": "TypeII_Sec_arch",
+        "n_ordered_nt_true": 88,
+        "n_ins_coded_nt": 19,
+        "anticodon": "DISORDERED_IN_CRYSTAL",
+        "cca_3end_res": "76",
+        "AC_to_3end_A": null,
+        "var_arm_n_nt": 17,
+        "var_arm_apex_res": "47F(A)",
+        "AC_to_var_apex_A": null,
+        "var_apex_to_3end_A": 67.86,
+        "var_arm_internal_span_A": 29.48,
+        "status_note": "missing_AC"
+      },
+      {
+        "pdb_id": "1WZ2",
+        "chain": "C",
+        "label": "P. horikoshii archaeal tRNA-Leu (Type II, 3.21 A)",
+        "type": "TypeII_Leu_arch",
+        "n_ordered_nt_true": 88,
+        "n_ins_coded_nt": 0,
+        "anticodon": "952-953-954(UAG)",
+        "cca_3end_res": "988",
+        "AC_to_3end_A": 66.96,
+        "var_arm_n_nt": 16,
+        "var_arm_apex_res": "974(C)",
+        "AC_to_var_apex_A": 43.94,
+        "var_apex_to_3end_A": 40.31,
+        "var_arm_internal_span_A": 20.76,
+        "status_note": "explicit"
+      },
+      {
+        "pdb_id": "2BTE",
+        "chain": "B",
+        "label": "T. thermophilus tRNA-Leu (Type II, 2.9 A)",
+        "type": "TypeII_Leu",
+        "n_ordered_nt_true": 78,
+        "n_ins_coded_nt": 7,
+        "anticodon": "DISORDERED_IN_CRYSTAL",
+        "cca_3end_res": "76",
+        "AC_to_3end_A": null,
+        "var_arm_n_nt": 9,
+        "var_arm_apex_res": "47A(C)",
+        "AC_to_var_apex_A": null,
+        "var_apex_to_3end_A": 58.53,
+        "var_arm_internal_span_A": 24.05,
+        "status_note": "missing_AC"
+      },
+      {
+        "pdb_id": "1SER",
+        "chain": "T",
+        "label": "T. thermophilus tRNA-Ser (Type II, partial)",
+        "type": "TypeII_Ser_partial",
+        "n_ordered_nt_true": 65,
+        "n_ins_coded_nt": 13,
+        "anticodon": "DISORDERED_IN_CRYSTAL",
+        "cca_3end_res": "71",
+        "AC_to_3end_A": null,
+        "var_arm_n_nt": 14,
+        "var_arm_apex_res": "47D(G)",
+        "AC_to_var_apex_A": null,
+        "var_apex_to_3end_A": 59.7,
+        "var_arm_internal_span_A": 29.47,
+        "status_note": "missing_AC"
+      }
+    ],
+    "canonical_AC_to_CCA_range_A": [
+      73.45,
+      74.27
+    ],
+    "canonical_AC_to_varloop_47_range_A": [
+      43.64,
+      44.68
+    ],
+    "typeII_complete_AC_to_vararm_apex_range_A": [
+      43.94,
+      48.55
+    ],
+    "typeII_vararm_internal_span_range_A": [
+      19.83,
+      29.48
+    ],
+    "ribosome_bound_AC_to_CCA_range_A": [
+      76.76,
+      81.68
+    ]
+  },
+  "steric_envelope_and_clash_audit_7K00": {
+    "target_structure": "7K00 (1.98 A E. coli 70S, A-site codon GUA [19-21], P-site AUG [16-18], A-tRNA Val [Y], P-tRNA fMet [Z])",
+    "asl_motif_dimensions": {
+      "loop_7nt": {
+        "n_atoms": 146,
+        "pca_extent_min_A": 12.06,
+        "pca_extent_mid_A": 14.92,
+        "pca_extent_max_A": 20.6,
+        "max_pairwise_A": 21.26,
+        "approx_vdw_volume_A3": 1817.0
+      },
+      "mini_ASL_11nt": {
+        "n_atoms": 232,
+        "pca_extent_min_A": 15.35,
+        "pca_extent_mid_A": 20.17,
+        "pca_extent_max_A": 24.6,
+        "max_pairwise_A": 24.96,
+        "approx_vdw_volume_A3": 2863.0
+      },
+      "full_ASL_17nt": {
+        "n_atoms": 360,
+        "pca_extent_min_A": 20.34,
+        "pca_extent_mid_A": 21.03,
+        "pca_extent_max_A": 31.89,
+        "max_pairwise_A": 32.16,
+        "approx_vdw_volume_A3": 4421.0
+      }
+    },
+    "sanity_checks": [
+      {
+        "test_type": "sanity_native_7K00_A_tRNA",
+        "motif": "loop_7nt",
+        "offset_or_dist": "native_A_site",
+        "direction": "native",
+        "n_poses_tested": 1,
+        "n_lt_2_2": 0,
+        "n_lt_2_6": 1,
+        "n_lt_3_0": 4,
+        "min_dist_A": 2.39
+      },
+      {
+        "test_type": "sanity_native_7K00_A_tRNA",
+        "motif": "mini_ASL_11nt",
+        "offset_or_dist": "native_A_site",
+        "direction": "native",
+        "n_poses_tested": 1,
+        "n_lt_2_2": 0,
+        "n_lt_2_6": 1,
+        "n_lt_3_0": 4,
+        "min_dist_A": 2.39
+      },
+      {
+        "test_type": "sanity_native_7K00_A_tRNA",
+        "motif": "full_ASL_17nt",
+        "offset_or_dist": "native_A_site",
+        "direction": "native",
+        "n_poses_tested": 1,
+        "n_lt_2_2": 0,
+        "n_lt_2_6": 1,
+        "n_lt_3_0": 4,
+        "min_dist_A": 2.39
+      },
+      {
+        "test_type": "sanity_native_4L47_SufA6_4nt",
+        "motif": "SufA6_ASL_13nt_ordered",
+        "offset_or_dist": "native_4nt_CCCU",
+        "direction": "native",
+        "n_poses_tested": 1,
+        "n_lt_2_2": 1,
+        "n_lt_2_6": 2,
+        "n_lt_3_0": 5,
+        "min_dist_A": 2.04
+      }
+    ],
+    "mrna_channel_placements_best_of_48_rot": [
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "loop_7nt",
+        "offset_or_dist": "+4nt (10.5A)",
+        "direction": "7K00_mRNA_nt_22|d_ribo=4.0A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 24,
+        "n_lt_2_6": 43,
+        "n_lt_3_0": 56,
+        "min_dist_A": 0.77
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "mini_ASL_11nt",
+        "offset_or_dist": "+4nt (10.5A)",
+        "direction": "7K00_mRNA_nt_22|d_ribo=4.0A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 40,
+        "n_lt_2_6": 57,
+        "n_lt_3_0": 78,
+        "min_dist_A": 0.31
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "full_ASL_17nt",
+        "offset_or_dist": "+4nt (10.5A)",
+        "direction": "7K00_mRNA_nt_22|d_ribo=4.0A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 72,
+        "n_lt_2_6": 93,
+        "n_lt_3_0": 122,
+        "min_dist_A": 0.31
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "loop_7nt",
+        "offset_or_dist": "+5nt (13.7A)",
+        "direction": "7K00_mRNA_nt_23|d_ribo=3.8A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 22,
+        "n_lt_2_6": 36,
+        "n_lt_3_0": 57,
+        "min_dist_A": 1.0
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "mini_ASL_11nt",
+        "offset_or_dist": "+5nt (13.7A)",
+        "direction": "7K00_mRNA_nt_23|d_ribo=3.8A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 42,
+        "n_lt_2_6": 57,
+        "n_lt_3_0": 83,
+        "min_dist_A": 0.49
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "full_ASL_17nt",
+        "offset_or_dist": "+5nt (13.7A)",
+        "direction": "7K00_mRNA_nt_23|d_ribo=3.8A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 97,
+        "n_lt_2_6": 126,
+        "n_lt_3_0": 141,
+        "min_dist_A": 0.19
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "loop_7nt",
+        "offset_or_dist": "+6nt (14.1A)",
+        "direction": "7K00_mRNA_nt_24|d_ribo=4.3A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 10,
+        "n_lt_2_6": 21,
+        "n_lt_3_0": 32,
+        "min_dist_A": 0.48
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "mini_ASL_11nt",
+        "offset_or_dist": "+6nt (14.1A)",
+        "direction": "7K00_mRNA_nt_24|d_ribo=4.3A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 31,
+        "n_lt_2_6": 51,
+        "n_lt_3_0": 68,
+        "min_dist_A": 0.42
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "full_ASL_17nt",
+        "offset_or_dist": "+6nt (14.1A)",
+        "direction": "7K00_mRNA_nt_24|d_ribo=4.3A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 61,
+        "n_lt_2_6": 84,
+        "n_lt_3_0": 119,
+        "min_dist_A": 0.47
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "loop_7nt",
+        "offset_or_dist": "+8nt (23.5A)",
+        "direction": "extrapolated_+2nt_5.5A|d_ribo=4.3A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 46,
+        "n_lt_2_6": 56,
+        "n_lt_3_0": 73,
+        "min_dist_A": 0.29
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "mini_ASL_11nt",
+        "offset_or_dist": "+8nt (23.5A)",
+        "direction": "extrapolated_+2nt_5.5A|d_ribo=4.3A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 56,
+        "n_lt_2_6": 74,
+        "n_lt_3_0": 96,
+        "min_dist_A": 0.18
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "full_ASL_17nt",
+        "offset_or_dist": "+8nt (23.5A)",
+        "direction": "extrapolated_+2nt_5.5A|d_ribo=4.3A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 117,
+        "n_lt_2_6": 136,
+        "n_lt_3_0": 158,
+        "min_dist_A": 0.32
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "loop_7nt",
+        "offset_or_dist": "+9nt (28.7A)",
+        "direction": "extrapolated_+3nt_5.5A|d_ribo=2.6A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 55,
+        "n_lt_2_6": 76,
+        "n_lt_3_0": 86,
+        "min_dist_A": 0.3
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "mini_ASL_11nt",
+        "offset_or_dist": "+9nt (28.7A)",
+        "direction": "extrapolated_+3nt_5.5A|d_ribo=2.6A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 97,
+        "n_lt_2_6": 125,
+        "n_lt_3_0": 142,
+        "min_dist_A": 0.22
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "full_ASL_17nt",
+        "offset_or_dist": "+9nt (28.7A)",
+        "direction": "extrapolated_+3nt_5.5A|d_ribo=2.6A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 139,
+        "n_lt_2_6": 174,
+        "n_lt_3_0": 199,
+        "min_dist_A": 0.22
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "loop_7nt",
+        "offset_or_dist": "+11nt (39.3A)",
+        "direction": "extrapolated_+5nt_5.5A|d_ribo=0.7A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 102,
+        "n_lt_2_6": 117,
+        "n_lt_3_0": 125,
+        "min_dist_A": 0.31
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "mini_ASL_11nt",
+        "offset_or_dist": "+11nt (39.3A)",
+        "direction": "extrapolated_+5nt_5.5A|d_ribo=0.7A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 135,
+        "n_lt_2_6": 162,
+        "n_lt_3_0": 189,
+        "min_dist_A": 0.21
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "full_ASL_17nt",
+        "offset_or_dist": "+11nt (39.3A)",
+        "direction": "extrapolated_+5nt_5.5A|d_ribo=0.7A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 140,
+        "n_lt_2_6": 167,
+        "n_lt_3_0": 179,
+        "min_dist_A": 0.21
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "loop_7nt",
+        "offset_or_dist": "+12nt (44.6A)",
+        "direction": "extrapolated_+6nt_5.5A|d_ribo=1.5A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 86,
+        "n_lt_2_6": 99,
+        "n_lt_3_0": 110,
+        "min_dist_A": 0.13
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "mini_ASL_11nt",
+        "offset_or_dist": "+12nt (44.6A)",
+        "direction": "extrapolated_+6nt_5.5A|d_ribo=1.5A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 92,
+        "n_lt_2_6": 110,
+        "n_lt_3_0": 124,
+        "min_dist_A": 0.13
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "full_ASL_17nt",
+        "offset_or_dist": "+12nt (44.6A)",
+        "direction": "extrapolated_+6nt_5.5A|d_ribo=1.5A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 103,
+        "n_lt_2_6": 118,
+        "n_lt_3_0": 125,
+        "min_dist_A": 0.26
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "loop_7nt",
+        "offset_or_dist": "+15nt (60.9A)",
+        "direction": "extrapolated_+9nt_5.5A|d_ribo=8.6A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 0,
+        "n_lt_2_6": 0,
+        "n_lt_3_0": 0,
+        "min_dist_A": 3.24
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "mini_ASL_11nt",
+        "offset_or_dist": "+15nt (60.9A)",
+        "direction": "extrapolated_+9nt_5.5A|d_ribo=8.6A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 0,
+        "n_lt_2_6": 0,
+        "n_lt_3_0": 0,
+        "min_dist_A": 3.24
+      },
+      {
+        "test_type": "mrna_channel_placement",
+        "motif": "full_ASL_17nt",
+        "offset_or_dist": "+15nt (60.9A)",
+        "direction": "extrapolated_+9nt_5.5A|d_ribo=8.6A",
+        "n_poses_tested": 48,
+        "n_lt_2_2": 0,
+        "n_lt_2_6": 0,
+        "n_lt_3_0": 0,
+        "min_dist_A": 3.24
+      }
+    ],
+    "fibonacci_shell_60x12_summary": {
+      "loop_7nt": {
+        "12A": {
+          "radius_A": 12,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 0,
+          "frac_dirs_zero_clash_lt_2_2A": 0.0,
+          "n_dirs_zero_clash_lt_2_6A": 0,
+          "frac_dirs_zero_clash_lt_2_6A": 0.0,
+          "median_min_clashes_lt_2_2A": 50.0,
+          "global_best_pose": {
+            "n_lt_2_2": 10,
+            "n_lt_2_6": 19,
+            "n_lt_3_0": 31,
+            "min_dist_A": 0.93
+          },
+          "best_pose_nearest_neighbors": [
+            "Y:U33(6.4A)",
+            "A:A1196(6.5A)",
+            "Y:U33(6.8A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 85.78,
+          "best_pose_dist_to_P_AC_A": 13.26
+        },
+        "16A": {
+          "radius_A": 16,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 0,
+          "frac_dirs_zero_clash_lt_2_2A": 0.0,
+          "n_dirs_zero_clash_lt_2_6A": 0,
+          "frac_dirs_zero_clash_lt_2_6A": 0.0,
+          "median_min_clashes_lt_2_2A": 44.0,
+          "global_best_pose": {
+            "n_lt_2_2": 9,
+            "n_lt_2_6": 15,
+            "n_lt_3_0": 17,
+            "min_dist_A": 1.04
+          },
+          "best_pose_nearest_neighbors": [
+            "A:G517(4.4A)",
+            "A:C519(4.4A)",
+            "A:C519(5.2A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 77.44,
+          "best_pose_dist_to_P_AC_A": 35.92
+        },
+        "20A": {
+          "radius_A": 20,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 1,
+          "frac_dirs_zero_clash_lt_2_2A": 0.017,
+          "n_dirs_zero_clash_lt_2_6A": 1,
+          "frac_dirs_zero_clash_lt_2_6A": 0.017,
+          "median_min_clashes_lt_2_2A": 43.0,
+          "global_best_pose": {
+            "n_lt_2_2": 0,
+            "n_lt_2_6": 0,
+            "n_lt_3_0": 4,
+            "min_dist_A": 2.68
+          },
+          "best_pose_nearest_neighbors": [
+            "A:C519(5.9A)",
+            "A:G517(6.4A)",
+            "A:C519(7.1A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 76.87,
+          "best_pose_dist_to_P_AC_A": 39.66
+        },
+        "24A": {
+          "radius_A": 24,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 4,
+          "frac_dirs_zero_clash_lt_2_2A": 0.067,
+          "n_dirs_zero_clash_lt_2_6A": 4,
+          "frac_dirs_zero_clash_lt_2_6A": 0.067,
+          "median_min_clashes_lt_2_2A": 45.5,
+          "global_best_pose": {
+            "n_lt_2_2": 0,
+            "n_lt_2_6": 0,
+            "n_lt_3_0": 0,
+            "min_dist_A": 4.12
+          },
+          "best_pose_nearest_neighbors": [
+            "A:C1210(8.0A)",
+            "A:G515(8.1A)",
+            "A:C1209(9.2A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 88.8,
+          "best_pose_dist_to_P_AC_A": 44.48
+        },
+        "28A": {
+          "radius_A": 28,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 7,
+          "frac_dirs_zero_clash_lt_2_2A": 0.117,
+          "n_dirs_zero_clash_lt_2_6A": 5,
+          "frac_dirs_zero_clash_lt_2_6A": 0.083,
+          "median_min_clashes_lt_2_2A": 53.5,
+          "global_best_pose": {
+            "n_lt_2_2": 0,
+            "n_lt_2_6": 0,
+            "n_lt_3_0": 0,
+            "min_dist_A": 7.2
+          },
+          "best_pose_nearest_neighbors": [
+            "Y:C28(10.6A)",
+            "Y:G44(11.7A)",
+            "Y:C28(12.0A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 80.09,
+          "best_pose_dist_to_P_AC_A": 45.41
+        },
+        "32A": {
+          "radius_A": 32,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 9,
+          "frac_dirs_zero_clash_lt_2_2A": 0.15,
+          "n_dirs_zero_clash_lt_2_6A": 6,
+          "frac_dirs_zero_clash_lt_2_6A": 0.1,
+          "median_min_clashes_lt_2_2A": 52.5,
+          "global_best_pose": {
+            "n_lt_2_2": 0,
+            "n_lt_2_6": 0,
+            "n_lt_3_0": 0,
+            "min_dist_A": 8.55
+          },
+          "best_pose_nearest_neighbors": [
+            "L:LYS108(12.3A)",
+            "L:HIS72(12.3A)",
+            "L:LYS108(12.4A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 76.4,
+          "best_pose_dist_to_P_AC_A": 51.1
+        }
+      },
+      "mini_ASL_11nt": {
+        "12A": {
+          "radius_A": 12,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 0,
+          "frac_dirs_zero_clash_lt_2_2A": 0.0,
+          "n_dirs_zero_clash_lt_2_6A": 0,
+          "frac_dirs_zero_clash_lt_2_6A": 0.0,
+          "median_min_clashes_lt_2_2A": 68.5,
+          "global_best_pose": {
+            "n_lt_2_2": 20,
+            "n_lt_2_6": 33,
+            "n_lt_3_0": 39,
+            "min_dist_A": 0.97
+          },
+          "best_pose_nearest_neighbors": [
+            "Y:C30(4.2A)",
+            "Y:U29(4.6A)",
+            "Y:U29(5.2A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 79.8,
+          "best_pose_dist_to_P_AC_A": 31.09
+        },
+        "16A": {
+          "radius_A": 16,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 0,
+          "frac_dirs_zero_clash_lt_2_2A": 0.0,
+          "n_dirs_zero_clash_lt_2_6A": 0,
+          "frac_dirs_zero_clash_lt_2_6A": 0.0,
+          "median_min_clashes_lt_2_2A": 63.5,
+          "global_best_pose": {
+            "n_lt_2_2": 9,
+            "n_lt_2_6": 15,
+            "n_lt_3_0": 17,
+            "min_dist_A": 1.04
+          },
+          "best_pose_nearest_neighbors": [
+            "A:G517(4.4A)",
+            "A:C519(4.4A)",
+            "A:C519(5.2A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 77.44,
+          "best_pose_dist_to_P_AC_A": 35.92
+        },
+        "20A": {
+          "radius_A": 20,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 1,
+          "frac_dirs_zero_clash_lt_2_2A": 0.017,
+          "n_dirs_zero_clash_lt_2_6A": 1,
+          "frac_dirs_zero_clash_lt_2_6A": 0.017,
+          "median_min_clashes_lt_2_2A": 64.5,
+          "global_best_pose": {
+            "n_lt_2_2": 0,
+            "n_lt_2_6": 0,
+            "n_lt_3_0": 4,
+            "min_dist_A": 2.68
+          },
+          "best_pose_nearest_neighbors": [
+            "A:C519(5.9A)",
+            "A:G517(6.4A)",
+            "A:C519(7.1A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 76.87,
+          "best_pose_dist_to_P_AC_A": 39.66
+        },
+        "24A": {
+          "radius_A": 24,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 4,
+          "frac_dirs_zero_clash_lt_2_2A": 0.067,
+          "n_dirs_zero_clash_lt_2_6A": 4,
+          "frac_dirs_zero_clash_lt_2_6A": 0.067,
+          "median_min_clashes_lt_2_2A": 72.0,
+          "global_best_pose": {
+            "n_lt_2_2": 0,
+            "n_lt_2_6": 0,
+            "n_lt_3_0": 0,
+            "min_dist_A": 4.11
+          },
+          "best_pose_nearest_neighbors": [
+            "Y:C28(7.5A)",
+            "Y:U29(8.3A)",
+            "Y:C28(8.5A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 79.72,
+          "best_pose_dist_to_P_AC_A": 41.71
+        },
+        "28A": {
+          "radius_A": 28,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 7,
+          "frac_dirs_zero_clash_lt_2_2A": 0.117,
+          "n_dirs_zero_clash_lt_2_6A": 4,
+          "frac_dirs_zero_clash_lt_2_6A": 0.067,
+          "median_min_clashes_lt_2_2A": 80.0,
+          "global_best_pose": {
+            "n_lt_2_2": 0,
+            "n_lt_2_6": 0,
+            "n_lt_3_0": 0,
+            "min_dist_A": 7.2
+          },
+          "best_pose_nearest_neighbors": [
+            "Y:C28(10.6A)",
+            "Y:G44(11.7A)",
+            "Y:C28(12.0A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 80.09,
+          "best_pose_dist_to_P_AC_A": 45.41
+        },
+        "32A": {
+          "radius_A": 32,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 8,
+          "frac_dirs_zero_clash_lt_2_2A": 0.133,
+          "n_dirs_zero_clash_lt_2_6A": 6,
+          "frac_dirs_zero_clash_lt_2_6A": 0.1,
+          "median_min_clashes_lt_2_2A": 77.5,
+          "global_best_pose": {
+            "n_lt_2_2": 0,
+            "n_lt_2_6": 0,
+            "n_lt_3_0": 0,
+            "min_dist_A": 5.86
+          },
+          "best_pose_nearest_neighbors": [
+            "L:LYS108(12.3A)",
+            "L:HIS72(12.3A)",
+            "L:LYS108(12.4A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 76.4,
+          "best_pose_dist_to_P_AC_A": 51.1
+        }
+      },
+      "full_ASL_17nt": {
+        "12A": {
+          "radius_A": 12,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 0,
+          "frac_dirs_zero_clash_lt_2_2A": 0.0,
+          "n_dirs_zero_clash_lt_2_6A": 0,
+          "frac_dirs_zero_clash_lt_2_6A": 0.0,
+          "median_min_clashes_lt_2_2A": 108.0,
+          "global_best_pose": {
+            "n_lt_2_2": 20,
+            "n_lt_2_6": 33,
+            "n_lt_3_0": 39,
+            "min_dist_A": 0.97
+          },
+          "best_pose_nearest_neighbors": [
+            "Y:C30(4.2A)",
+            "Y:U29(4.6A)",
+            "Y:U29(5.2A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 79.8,
+          "best_pose_dist_to_P_AC_A": 31.09
+        },
+        "16A": {
+          "radius_A": 16,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 0,
+          "frac_dirs_zero_clash_lt_2_2A": 0.0,
+          "n_dirs_zero_clash_lt_2_6A": 0,
+          "frac_dirs_zero_clash_lt_2_6A": 0.0,
+          "median_min_clashes_lt_2_2A": 111.0,
+          "global_best_pose": {
+            "n_lt_2_2": 9,
+            "n_lt_2_6": 15,
+            "n_lt_3_0": 17,
+            "min_dist_A": 1.04
+          },
+          "best_pose_nearest_neighbors": [
+            "A:G517(4.4A)",
+            "A:C519(4.4A)",
+            "A:C519(5.2A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 77.44,
+          "best_pose_dist_to_P_AC_A": 35.92
+        },
+        "20A": {
+          "radius_A": 20,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 1,
+          "frac_dirs_zero_clash_lt_2_2A": 0.017,
+          "n_dirs_zero_clash_lt_2_6A": 1,
+          "frac_dirs_zero_clash_lt_2_6A": 0.017,
+          "median_min_clashes_lt_2_2A": 106.5,
+          "global_best_pose": {
+            "n_lt_2_2": 0,
+            "n_lt_2_6": 0,
+            "n_lt_3_0": 4,
+            "min_dist_A": 2.68
+          },
+          "best_pose_nearest_neighbors": [
+            "A:C519(5.9A)",
+            "A:G517(6.4A)",
+            "A:C519(7.1A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 76.87,
+          "best_pose_dist_to_P_AC_A": 39.66
+        },
+        "24A": {
+          "radius_A": 24,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 4,
+          "frac_dirs_zero_clash_lt_2_2A": 0.067,
+          "n_dirs_zero_clash_lt_2_6A": 4,
+          "frac_dirs_zero_clash_lt_2_6A": 0.067,
+          "median_min_clashes_lt_2_2A": 120.0,
+          "global_best_pose": {
+            "n_lt_2_2": 0,
+            "n_lt_2_6": 0,
+            "n_lt_3_0": 0,
+            "min_dist_A": 4.11
+          },
+          "best_pose_nearest_neighbors": [
+            "Y:C28(7.5A)",
+            "Y:U29(8.3A)",
+            "Y:C28(8.5A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 79.72,
+          "best_pose_dist_to_P_AC_A": 41.71
+        },
+        "28A": {
+          "radius_A": 28,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 7,
+          "frac_dirs_zero_clash_lt_2_2A": 0.117,
+          "n_dirs_zero_clash_lt_2_6A": 4,
+          "frac_dirs_zero_clash_lt_2_6A": 0.067,
+          "median_min_clashes_lt_2_2A": 120.5,
+          "global_best_pose": {
+            "n_lt_2_2": 0,
+            "n_lt_2_6": 0,
+            "n_lt_3_0": 0,
+            "min_dist_A": 7.2
+          },
+          "best_pose_nearest_neighbors": [
+            "Y:C28(10.6A)",
+            "Y:G44(11.7A)",
+            "Y:C28(12.0A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 80.09,
+          "best_pose_dist_to_P_AC_A": 45.41
+        },
+        "32A": {
+          "radius_A": 32,
+          "n_dirs": 60,
+          "n_dirs_zero_clash_lt_2_2A": 8,
+          "frac_dirs_zero_clash_lt_2_2A": 0.133,
+          "n_dirs_zero_clash_lt_2_6A": 6,
+          "frac_dirs_zero_clash_lt_2_6A": 0.1,
+          "median_min_clashes_lt_2_2A": 109.5,
+          "global_best_pose": {
+            "n_lt_2_2": 0,
+            "n_lt_2_6": 0,
+            "n_lt_3_0": 0,
+            "min_dist_A": 4.99
+          },
+          "best_pose_nearest_neighbors": [
+            "L:LYS108(12.3A)",
+            "L:HIS72(12.3A)",
+            "L:LYS108(12.4A)"
+          ],
+          "best_pose_dist_to_A_tRNA_CCA76_A": 76.4,
+          "best_pose_dist_to_P_AC_A": 51.1
+        }
+      }
+    },
+    "cavity_and_5nt_bulge_test": {
+      "grid_spacing_A": 1.0,
+      "clearance_threshold_A": 2.6,
+      "sphere_stats_around_7K00_A_codon": {
+        "R_8A": {
+          "sphere_volume_A3": 2109,
+          "free_vol_with_L1_clear_ge_2_6A_A3": 393,
+          "free_frac_with_L1_ge_2_6A": 0.186,
+          "free_vol_with_L1_clear_ge_3_0A_A3": 261,
+          "free_vol_without_L1_clear_ge_2_6A_A3": 466,
+          "free_frac_without_L1_ge_2_6A": 0.221
+        },
+        "R_12A": {
+          "sphere_volume_A3": 7153,
+          "free_vol_with_L1_clear_ge_2_6A_A3": 2582,
+          "free_frac_with_L1_ge_2_6A": 0.361,
+          "free_vol_with_L1_clear_ge_3_0A_A3": 2053,
+          "free_vol_without_L1_clear_ge_2_6A_A3": 3081,
+          "free_frac_without_L1_ge_2_6A": 0.431
+        },
+        "R_15A": {
+          "sphere_volume_A3": 14147,
+          "free_vol_with_L1_clear_ge_2_6A_A3": 5828,
+          "free_frac_with_L1_ge_2_6A": 0.412,
+          "free_vol_with_L1_clear_ge_3_0A_A3": 4719,
+          "free_vol_without_L1_clear_ge_2_6A_A3": 6978,
+          "free_frac_without_L1_ge_2_6A": 0.493
+        },
+        "R_18A": {
+          "sphere_volume_A3": 24405,
+          "free_vol_with_L1_clear_ge_2_6A_A3": 10226,
+          "free_frac_with_L1_ge_2_6A": 0.419,
+          "free_vol_with_L1_clear_ge_3_0A_A3": 8225,
+          "free_vol_without_L1_clear_ge_2_6A_A3": 12112,
+          "free_frac_without_L1_ge_2_6A": 0.496
+        }
+      },
+      "largest_contiguous_pockets_with_L1": [
+        {
+          "volume_A3": 10141,
+          "min_dist_to_A_codon_center_A": 2.24
+        },
+        {
+          "volume_A3": 31,
+          "min_dist_to_A_codon_center_A": 15.81
+        },
+        {
+          "volume_A3": 15,
+          "min_dist_to_A_codon_center_A": 7.0
+        },
+        {
+          "volume_A3": 13,
+          "min_dist_to_A_codon_center_A": 15.65
+        },
+        {
+          "volume_A3": 3,
+          "min_dist_to_A_codon_center_A": 17.89
+        }
+      ],
+      "rna_bulge_benchmarks": {
+        "real_5nt_loop_7K00_Y": {
+          "n_atoms": 104,
+          "pca_extent_min_A": 10.61,
+          "pca_extent_mid_A": 11.64,
+          "pca_extent_max_A": 18.78,
+          "max_pairwise_A": 19.02,
+          "approx_vdw_volume_A3": 1288.0
+        },
+        "real_6nt_loop_7K00_Y": {
+          "n_atoms": 126,
+          "pca_extent_min_A": 11.17,
+          "pca_extent_mid_A": 13.74,
+          "pca_extent_max_A": 21.0,
+          "max_pairwise_A": 21.26,
+          "approx_vdw_volume_A3": 1570.0
+        },
+        "real_gp60_stemloop_5NP6": {
+          "resseqs": [
+            7,
+            29
+          ],
+          "n_nt": 23,
+          "seq": "UAGCCUUCGGGCUAUCUAUAGAA",
+          "n_atoms": 487,
+          "pca_extent_min_A": 19.33,
+          "pca_extent_mid_A": 25.8,
+          "pca_extent_max_A": 70.46,
+          "max_pairwise_A": 70.57,
+          "approx_vdw_volume_A3": 5945.0
+        },
+        "bulge_5nt_docking_with_L1_in": {
+          "R_8A": {
+            "radius_from_A_codon_A": 8.0,
+            "n_dirs_free_lt_2_2A": 0,
+            "n_dirs_free_lt_2_6A": 0,
+            "best_pose": {
+              "n_lt_2_2": 18,
+              "n_lt_2_6": 24,
+              "n_lt_3_0": 38,
+              "min_dist_A": 0.73
+            }
+          },
+          "R_10A": {
+            "radius_from_A_codon_A": 10.0,
+            "n_dirs_free_lt_2_2A": 0,
+            "n_dirs_free_lt_2_6A": 0,
+            "best_pose": {
+              "n_lt_2_2": 9,
+              "n_lt_2_6": 14,
+              "n_lt_3_0": 29,
+              "min_dist_A": 1.14
+            }
+          },
+          "R_12A": {
+            "radius_from_A_codon_A": 12.0,
+            "n_dirs_free_lt_2_2A": 0,
+            "n_dirs_free_lt_2_6A": 0,
+            "best_pose": {
+              "n_lt_2_2": 5,
+              "n_lt_2_6": 10,
+              "n_lt_3_0": 18,
+              "min_dist_A": 1.73
+            }
+          },
+          "R_15A": {
+            "radius_from_A_codon_A": 15.0,
+            "n_dirs_free_lt_2_2A": 0,
+            "n_dirs_free_lt_2_6A": 0,
+            "best_pose": {
+              "n_lt_2_2": 5,
+              "n_lt_2_6": 9,
+              "n_lt_3_0": 17,
+              "min_dist_A": 1.45
+            }
+          }
+        }
+      }
+    }
+  },
+  "three_model_physical_assessment": {
+    "model_i_simultaneous_linear_reading": {
+      "verdict": "STERICALLY_INFEASIBLE_IN_CANONICAL_70S_A_SITE",
+      "evidence": [
+        "Canonical 3-nt A-site codon spans 9.21-10.42 A (P-P Euclid); 4-nt SufA6 CCC-U (4L47) spans 15.07 A; 5-nt spans 17.10-18.50 A.",
+        "8-nt spans 32.48 A Euclid / 43.31 A contour (4V6F A1-A8); 9-nt spans 39.37 A / 50.37 A contour; 15-nt spans 60.43 A / 84.88 A contour (4V6F E1-E15, spanning E+P+A+6 nt into entry tunnel).",
+        "Rigid-body placement of even a minimal 7-nt anticodon loop at +4 to +12 nt along the mRNA channel yields 10-102 severe (<2.2 A) heavy-atom clashes (full 17-nt ASL: 61-140 clashes <2.2 A), even minimized over 48 SO(3) rotations.",
+        "The extrapolated +15 nt point (60.9 A from Loop 1) gives 0 clashes solely because it exits the 70S ribosome entirely (8.6 A into bulk solvent outside the entry tunnel) and exceeds the AC-to-variable-arm reach of complete Type II tRNAs (43.94-48.55 A)."
+      ]
+    },
+    "model_ii_bulge_or_hairpin_extrusion": {
+      "verdict": "NO_RIGID_POCKET_NEAR_A_SITE_WITHOUT_MAJOR_30S_REMODELING",
+      "evidence": [
+        "Even when folding 15-16 nt into a real hairpin (T4 gp60 in 5NP6), P-P Euclid only shrinks to 38.22 A (15 nt, tortuosity 0.393) / 35.76 A (16 nt, tortuosity 0.331), and the 23-nt gp60 stem-loop (5,945 A^3; 19x26x70 A) occupies an EMPTY A-site (no A-site tRNA present).",
+        "With Loop 1 bound in 7K00, the R<=8 A sphere around the A-site codon has only 393 A^3 free (>=2.6 A clearance), vs 1,288 A^3 vdW volume for a real 5-nt RNA loop (1,570 A^3 for 6 nt).",
+        "Rigid-body docking of a 5-nt RNA bulge across 60x12 poses at R=8, 10, 12, and 15 A from the A-site codon center (with Loop 1 in) yields 0/60 clash-free directions at every radius (best poses still have 5-18 severe <2.2 A clashes).",
+        "Nuance: a continuous 10,141 A^3 open corridor extends from R=2.2 to 18 A toward the shoulder/intersubunit exterior (and 1/60 shell direction at 20 A, 4/60 at 24 A, 7/60 at 28 A is free for a 2nd ASL near A:C519/C1210/uS12), so large-scale ssRNA extrusion coupled to 30S latch opening cannot be ruled out strictly from static 70S snapshots — but requires substantial remodeling not evidenced by rigid-body fitting."
+      ]
+    },
+    "model_iii_followup1_sequential_double_stepping": {
+      "verdict": "GEOMETRICALLY_DISTINCT_FROM_KNOWN_MIMICS_AND_TYPE_II_ARMS",
+      "evidence": [
+        "Across all 4 independent 70S complexes (7K00, 4V6F, 8HTZ, 4L47), the A-site <-> P-site anticodon step is tightly invariant at 21.65-22.28 A (P-to-A codon kink 33.8-43.8 deg) and ribosome-bound AC->CCA-76 is 76.76-81.68 A.",
+        "In complete Type II tRNAs (3RG5, 3A3A, 1WZ2), the variable-arm apex sits 43.94-48.55 A from the anticodon and 40.31-56.14 A from the 3' end — roughly 2x the A->P step size — and points laterally out of the L-plane rather than sitting adjacent along the mRNA channel.",
+        "Known translocation mimics cited in Follow-up #1 (CrPV IRES 6D90: 194 nt, 162.3 A span; domain 3 4V84: 34 nt, 8,778 A^3, 51.2 A span; T4 gp60 5NP6: 23-nt stem-loop, 5,945 A^3) are large unacylated RNA domains that occupy the A-site *instead of* an incoming tRNA and vacate it before peptide-bond formation (Klimova 2019 also requires ~2 GTP/nt EF-G sliding + KKYK nascent-peptide stall).",
+        "Sequential double-stepping would require a single covalently linked aminoacyl-tRNA to translocate Loop 1 from A-site to P-site while delivering Loop 2 into the A-site at the exact ~22 A separation AND holding CCA-76 poised in the PTC (~77-82 A from whichever loop occupies the decoding site) — a geometry unachieved by rigid fitting of canonical/Type II tRNAs."
+      ]
+    }
+  },
+  "literature_audit": {
+    "n_references_total": 20,
+    "n_references_verified": 20,
+    "n_references_check": 0,
+    "references_verified": [
+      {
+        "ref_num": 1,
+        "status": "VERIFIED",
+        "author": "Atkins",
+        "year": 2016,
+        "journal": "Nucleic acids research",
+        "doi": "10.1093/nar/gkw530",
+        "pmid": "27436286",
+        "pmcid": "PMC5009743",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 375,
+        "cited_by_epmc": 335,
+        "cited_by_crossref": 151,
+        "title_overlap": 1.0,
+        "verified_title": "Ribosomal frameshifting and transcriptional slippage: From genetic steganography and cryptography to adventitious use."
+      },
+      {
+        "ref_num": 2,
+        "status": "VERIFIED",
+        "author": "Gornik",
+        "year": 2022,
+        "journal": "Molecular biology and evolution",
+        "doi": "10.1093/molbev/msac191",
+        "pmid": "36108082",
+        "pmcid": "PMC9550989",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 14,
+        "cited_by_epmc": 11,
+        "cited_by_crossref": 12,
+        "title_overlap": 1.0,
+        "verified_title": "Mitochondrial Genomes in Perkinsus Decode Conserved Frameshifts in All Genes."
+      },
+      {
+        "ref_num": 3,
+        "status": "VERIFIED",
+        "author": "Gaydukova",
+        "year": 2023,
+        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "doi": "10.1073/pnas.2221683120",
+        "pmid": "37216548",
+        "pmcid": "PMC10235951",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 16,
+        "cited_by_epmc": 15,
+        "cited_by_crossref": 17,
+        "title_overlap": 1.0,
+        "verified_title": "Nontriplet feature of genetic code in Euplotes ciliates is a result of neutral evolution."
+      },
+      {
+        "ref_num": 4,
+        "status": "VERIFIED",
+        "author": "Manning",
+        "year": 2022,
+        "journal": "bioRxiv (Cold Spring Harbor Laboratory)",
+        "doi": "10.1101/2022.08.31.505936",
+        "pmid": "",
+        "pmcid": "",
+        "type_cr": "posted-content",
+        "cited_by_openalex": 5,
+        "cited_by_epmc": 1,
+        "cited_by_crossref": 3,
+        "title_overlap": 1.0,
+        "verified_title": "An RNA sequence that reprograms ribosomes to bypass a 50 nucleotide coding gap is encoded by a mobile element whose sequence conservation illuminates its bypass mechanisms"
+      },
+      {
+        "ref_num": 5,
+        "status": "VERIFIED",
+        "author": "Lang",
+        "year": 2014,
+        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "doi": "10.1073/pnas.1322190111",
+        "pmid": "24711422",
+        "pmcid": "PMC4000857",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 71,
+        "cited_by_epmc": 59,
+        "cited_by_crossref": 63,
+        "title_overlap": 1.0,
+        "verified_title": "Massive programmed translational jumping in mitochondria."
+      },
+      {
+        "ref_num": 6,
+        "status": "VERIFIED",
+        "author": "Antonov",
+        "year": 2023,
+        "journal": "RNA biology",
+        "doi": "10.1080/15476286.2023.2270812",
+        "pmid": "37968863",
+        "pmcid": "PMC10732093",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 7,
+        "cited_by_epmc": 5,
+        "cited_by_crossref": 8,
+        "title_overlap": 1.0,
+        "verified_title": "Streptomyces rare codon UUA: from features associated with 2 adpA related locations to candidate phage regulatory translational bypassing."
+      },
+      {
+        "ref_num": 7,
+        "status": "VERIFIED",
+        "author": "Seligmann",
+        "year": 2016,
+        "journal": "Computational and structural biotechnology journal",
+        "doi": "10.1016/j.csbj.2016.09.004",
+        "pmid": "27830053",
+        "pmcid": "PMC5094600",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 22,
+        "cited_by_epmc": 13,
+        "cited_by_crossref": 21,
+        "title_overlap": 1.0,
+        "verified_title": "Unbiased Mitoproteome Analyses Confirm Non-canonical RNA, Expanded Codon Translations."
+      },
+      {
+        "ref_num": 8,
+        "status": "VERIFIED",
+        "author": "Seligmann",
+        "year": 2020,
+        "journal": "Bio Systems",
+        "doi": "10.1016/j.biosystems.2020.104180",
+        "pmid": "32534170",
+        "pmcid": "",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 3,
+        "cited_by_epmc": 1,
+        "cited_by_crossref": 3,
+        "title_overlap": 1.0,
+        "verified_title": "Natural pyrrolysine-biased translation of stop codons in mitochondrial peptides entirely coded by expanded codons."
+      },
+      {
+        "ref_num": 9,
+        "status": "VERIFIED",
+        "author": "Szabóová",
+        "year": 2018,
+        "journal": "FEMS yeast research",
+        "doi": "10.1093/femsyr/foy028",
+        "pmid": "29528462",
+        "pmcid": "",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 3,
+        "cited_by_epmc": 4,
+        "cited_by_crossref": 3,
+        "title_overlap": 1.0,
+        "verified_title": "The complete mitochondrial DNA sequence from Kazachstania sinensis reveals a general +1C frameshift mechanism in CTGY codons."
+      },
+      {
+        "ref_num": 10,
+        "status": "VERIFIED",
+        "author": "Anderson",
+        "year": 2002,
+        "journal": "Chemistry & biology",
+        "doi": "10.1016/s1074-5521(02)00094-7",
+        "pmid": "11880038",
+        "pmcid": "",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 100,
+        "cited_by_epmc": 60,
+        "cited_by_crossref": 81,
+        "title_overlap": 1.0,
+        "verified_title": "Exploring the limits of codon and anticodon size."
+      },
+      {
+        "ref_num": 11,
+        "status": "VERIFIED",
+        "author": "Mangkalaphiban",
+        "year": 2021,
+        "journal": "PLoS genetics",
+        "doi": "10.1371/journal.pgen.1009538",
+        "pmid": "33878104",
+        "pmcid": "PMC8087045",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 54,
+        "cited_by_epmc": 55,
+        "cited_by_crossref": 60,
+        "title_overlap": 1.0,
+        "verified_title": "Transcriptome-wide investigation of stop codon readthrough in Saccharomyces cerevisiae."
+      },
+      {
+        "ref_num": 12,
+        "status": "VERIFIED",
+        "author": "Seligmann",
+        "year": 2013,
+        "journal": "Bio Systems",
+        "doi": "10.1016/j.biosystems.2013.07.004",
+        "pmid": "23850532",
+        "pmcid": "",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 64,
+        "cited_by_epmc": 36,
+        "cited_by_crossref": 44,
+        "title_overlap": 1.0,
+        "verified_title": "Pocketknife tRNA hypothesis: anticodons in mammal mitochondrial tRNA side-arm loops translate proteins?"
+      },
+      {
+        "ref_num": 13,
+        "status": "VERIFIED",
+        "author": "Seligmann",
+        "year": 2014,
+        "journal": "Journal of theoretical biology",
+        "doi": "10.1016/j.jtbi.2013.08.030",
+        "pmid": "24012463",
+        "pmcid": "",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 49,
+        "cited_by_epmc": 41,
+        "cited_by_crossref": 49,
+        "title_overlap": 1.0,
+        "verified_title": "Putative anticodons in mitochondrial tRNA sidearm loops: Pocketknife tRNAs?"
+      },
+      {
+        "ref_num": 14,
+        "status": "VERIFIED",
+        "author": "Hirose",
+        "year": 2015,
+        "journal": "BMC genetics",
+        "doi": "10.1186/s12863-015-0245-5",
+        "pmid": "26168920",
+        "pmcid": "PMC4501094",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 31,
+        "cited_by_epmc": 19,
+        "cited_by_crossref": 26,
+        "title_overlap": 1.0,
+        "verified_title": "Precise mapping and dynamics of tRNA-derived fragments (tRFs) in the development of Triops cancriformis (tadpole shrimp)."
+      },
+      {
+        "ref_num": 15,
+        "status": "VERIFIED",
+        "author": "Mohanta",
+        "year": 2019,
+        "journal": "BMC plant biology",
+        "doi": "10.1186/s12870-018-1625-6",
+        "pmid": "30669974",
+        "pmcid": "PMC6341768",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 39,
+        "cited_by_epmc": 21,
+        "cited_by_crossref": 27,
+        "title_overlap": 1.0,
+        "verified_title": "Genomic and evolutionary aspects of chloroplast tRNA in monocot plants."
+      },
+      {
+        "ref_num": 16,
+        "status": "VERIFIED",
+        "author": "Zhong",
+        "year": 2021,
+        "journal": "Ecology and evolution",
+        "doi": "10.1002/ece3.7133",
+        "pmid": "33598131",
+        "pmcid": "PMC7863635",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 15,
+        "cited_by_epmc": 13,
+        "cited_by_crossref": 14,
+        "title_overlap": 1.0,
+        "verified_title": "Phylogeny and evolution of chloroplast tRNAs in Adoxaceae."
+      },
+      {
+        "ref_num": 17,
+        "status": "VERIFIED",
+        "author": "Klimova",
+        "year": 2019,
+        "journal": "Science advances",
+        "doi": "10.1126/sciadv.aaw9049",
+        "pmid": "31183409",
+        "pmcid": "PMC6551183",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 29,
+        "cited_by_epmc": 18,
+        "cited_by_crossref": 21,
+        "title_overlap": 1.0,
+        "verified_title": "EF-G-induced ribosome sliding along the noncoding mRNA."
+      },
+      {
+        "ref_num": 18,
+        "status": "VERIFIED",
+        "author": "Fernández",
+        "year": 2014,
+        "journal": "Cell",
+        "doi": "10.1016/j.cell.2014.04.015",
+        "pmid": "24792965",
+        "pmcid": "PMC4017093",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 277,
+        "cited_by_epmc": 220,
+        "cited_by_crossref": 266,
+        "title_overlap": 1.0,
+        "verified_title": "Initiation of translation by cricket paralysis virus IRES requires its translocation in the ribosome."
+      },
+      {
+        "ref_num": 19,
+        "status": "VERIFIED",
+        "author": "Stoddard",
+        "year": 2005,
+        "journal": "Quarterly reviews of biophysics",
+        "doi": "10.1017/s0033583505004063",
+        "pmid": "16336743",
+        "pmcid": "",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 530,
+        "cited_by_epmc": 332,
+        "cited_by_crossref": 410,
+        "title_overlap": 1.0,
+        "verified_title": "Homing endonuclease structure and function."
+      },
+      {
+        "ref_num": 20,
+        "status": "VERIFIED",
+        "author": "Bonocora",
+        "year": 2011,
+        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "doi": "10.1073/pnas.1107633108",
+        "pmid": "21930924",
+        "pmcid": "PMC3182709",
+        "type_cr": "journal-article",
+        "cited_by_openalex": 23,
+        "cited_by_epmc": 15,
+        "cited_by_crossref": 17,
+        "title_overlap": 1.0,
+        "verified_title": "A homing endonuclease and the 50-nt ribosomal bypass sequence of phage T4 constitute a mobile DNA cassette."
+      }
+    ],
+    "manning_atkins_2022_status": {
+      "still_preprint_only_as_of_2026_12_26": true,
+      "hits": [
+        {
+          "query_tag": "manning_atkins_pub_check",
+          "source": "PPR",
+          "id": "PPR539216",
+          "pmid": "",
+          "doi": "10.1101/2022.08.31.505936",
+          "pub_year": "2022",
+          "pub_date": "2022-09-02",
+          "journal": "bioRxiv",
+          "cited_by": 1,
+          "authors": "Manning G, Atkins JF.",
+          "title": "An RNA sequence that reprograms ribosomes to bypass a 50 nucleotide coding gap is encoded by a mobile element whose sequence conservation illuminates its bypass mechanisms",
+          "abstract_snippet": "<h4>Background</h4>  A remarkable sequence in phage T4 causes ribosomes to skip over a 50 nucleotide insert within a topoisomerase subunit gene, and resume correct synthesis of the protein at a high efficiency. Its mechanism has been extensively studied but it remained an isolated phenomenon whose origin and full function are still a mystery. <h4>Results</h4"
+        }
+      ]
+    },
+    "seligmann_and_chloroplast_citation_audit": {
+      "summary_by_ref": {
+        "ref07_seligmann2016": {
+          "ref_num": 7,
+          "oa_id": "W2528273143",
+          "oa_reported_cited_by": 22,
+          "fetched_citing_count": 22,
+          "self_citations": 20,
+          "independent_citations": 2,
+          "self_citation_frac": 0.909,
+          "top_independent_citing": [
+            "2019 (Expert Review of Proteomics): Mining for missed sORF-encoded peptides",
+            "2019 (theses.fr (ABES)): Exploration de mécanismes de transcription et de traduction non-canoniques"
+          ]
+        },
+        "ref08_seligmann_warthi2020": {
+          "ref_num": 8,
+          "oa_id": "W3034612532",
+          "oa_reported_cited_by": 3,
+          "fetched_citing_count": 3,
+          "self_citations": 1,
+          "independent_citations": 2,
+          "self_citation_frac": 0.333,
+          "top_independent_citing": [
+            "2023 (Molecular Biology and Evolution): Stop or Not: Genome-Wide Profiling of Reassigned Stop Codons in Ciliates",
+            "2021 (Biosystems): Genes on the circular code alphabet"
+          ]
+        },
+        "ref12_seligmann2013": {
+          "ref_num": 12,
+          "oa_id": "W2073284618",
+          "oa_reported_cited_by": 64,
+          "fetched_citing_count": 62,
+          "self_citations": 32,
+          "independent_citations": 30,
+          "self_citation_frac": 0.516,
+          "top_independent_citing": [
+            "2014 (Journal of Theoretical Biology): The ribosome as a missing link in the evolution of life",
+            "2016 (Journal of Theoretical Biology): The ribosome as a missing link in prebiotic evolution II: Ribosomes encode ribosomal proteins that bind to common regions of their own mRNAs and rRNAs",
+            "2019 (Expert Review of Proteomics): Mining for missed sORF-encoded peptides",
+            "2015 (Life): Evolutionary Limitation and Opportunities for Developing tRNA Synthetase Inhibitors with 5-Binding-Mode Classification",
+            "2015 (BMC Genetics): Precise mapping and dynamics of tRNA-derived fragments (tRFs) in the development of Triops cancriformis (tadpole shrimp)",
+            "2016 (Biomolecules): Trying on tRNA for Size: RNase P and the T-box Riboswitch as Molecular Rulers",
+            "2014 (Journal of Theoretical Biology): The split genes of Nanoarchaeum equitans have not originated in its lineage and have been merged in another Nanoarchaeota: A reply to Podar et al.",
+            "2014 (Journal of Theoretical Biology): RNA editing and modifications of RNAs might have favoured the evolution of the triplet genetic code from an ennuplet code",
+            "2022 (Russian Journal of Biotherapy): Natural hypothetic oligonucleotide modifiers, activity regulators and theoretical minimal RNA rings ordering processes of expression and modification of genes / genome",
+            "2024 (Высшая школа: научные исследования): ТЕМА ЛИЦА И ЛИЧНОСТИ В РОМАНЕ К. С. ЛЬЮИСА «ПОКА МЫ ЛИЦ НЕ ОБРЕЛИ»",
+            "2023 (Genetic Resources and Crop Evolution): Novel structures and evolution of tRNA genes: insight into the chloroplast tRNAs of family Sapindaceae",
+            "2024 (Высшая школа: научные исследования): МИФЫ И ФАКТЫ О ЗОЛОТОЙ ОРДЕ"
+          ]
+        },
+        "ref13_seligmann2014": {
+          "ref_num": 13,
+          "oa_id": "W1978758744",
+          "oa_reported_cited_by": 49,
+          "fetched_citing_count": 49,
+          "self_citations": 33,
+          "independent_citations": 16,
+          "self_citation_frac": 0.673,
+          "top_independent_citing": [
+            "2014 (Journal of Theoretical Biology): The ribosome as a missing link in the evolution of life",
+            "2016 (Journal of Theoretical Biology): The ribosome as a missing link in prebiotic evolution II: Ribosomes encode ribosomal proteins that bind to common regions of their own mRNAs and rRNAs",
+            "2019 (Expert Review of Proteomics): Mining for missed sORF-encoded peptides",
+            "2015 (Life): Evolutionary Limitation and Opportunities for Developing tRNA Synthetase Inhibitors with 5-Binding-Mode Classification",
+            "2015 (BMC Genetics): Precise mapping and dynamics of tRNA-derived fragments (tRFs) in the development of Triops cancriformis (tadpole shrimp)",
+            "2015 (Journal of Theoretical Biology): Dinucleotide circular codes and bijective transformations",
+            "2019 (Mathematical Biosciences): Mixed circular codes",
+            "2014 (Journal of Theoretical Biology): RNA editing and modifications of RNAs might have favoured the evolution of the triplet genetic code from an ennuplet code",
+            "2021 (Biosystems): Infinite combinatorics in mathematical biology",
+            "2020 (Bulletin of Mathematical Biology): Circular Tessera Codes in the Evolution of the Genetic Code",
+            "2019 (Biosystems): Linear codes and the mitochondrial genetic code",
+            "2024 (Biochemical Genetics): The Mitochondrial Genome of Melipona fasciculata (Apidae, Meliponini): Genome Organization and Comparative Analyses, Phylogenetic Implications and Divergence Time Estimations"
+          ]
+        },
+        "ref14_hirose2015": {
+          "ref_num": 14,
+          "oa_id": "W1896050447",
+          "oa_reported_cited_by": 31,
+          "fetched_citing_count": 30,
+          "self_citations": 0,
+          "independent_citations": 30,
+          "self_citation_frac": 0.0,
+          "top_independent_citing": [
+            "2015 (Life): tRNA-Derived Fragments (tRFs): Emerging New Roles for an Ancient RNA in the Regulation of Gene Expression",
+            "2017 (Scientific Reports): MINTmap: fast and exhaustive profiling of nuclear and mitochondrial tRNA fragments from short RNA-seq data",
+            "2016 (Bioinformatics): MINTbase: a framework for the interactive exploration of mitochondrial and nuclear tRNA fragments",
+            "2016 (Nucleic Acids Research): The nuclear and organellar tRNA-derived RNA fragment population in Arabidopsis thaliana is highly dynamic",
+            "2017 (Wiley Interdisciplinary Reviews - RNA): Discovery and function of transfer RNA ‐derived fragments and their role in disease",
+            "2020 (Frontiers in Pharmacology): tRNA-Derived Small RNAs and Their Potential Roles in Cardiac Hypertrophy",
+            "2015 (Current Opinion in Microbiology): Unifying view of stem–loop hairpin RNA as origin of current and ancient parasitic and non-parasitic RNAs, including in giant viruses",
+            "2016 (Computational Biology and Chemistry): Cryptic tRNAs in chaetognath mitochondrial genomes",
+            "2015 (Life): Evolutionary Limitation and Opportunities for Developing tRNA Synthetase Inhibitors with 5-Binding-Mode Classification",
+            "2017 (Frontiers in Genetics): Evolution of Nucleotide Punctuation Marks: From Structural to Linear Signals",
+            "2017 (BMC Genomics): Small RNA fragments derived from multiple RNA classes – the missing element of multi-omics characteristics of the hepatitis C virus cell culture model",
+            "2017 (Biosystems): Reviewing evidence for systematic transcriptional deletions, nucleotide exchanges, and expanded codons, and peptide clusters in human mitochondria"
+          ]
+        },
+        "ref15_mohanta2019": {
+          "ref_num": 15,
+          "oa_id": "W2911733667",
+          "oa_reported_cited_by": 39,
+          "fetched_citing_count": 39,
+          "self_citations": 2,
+          "independent_citations": 37,
+          "self_citation_frac": 0.051,
+          "top_independent_citing": [
+            "2023 (Nucleic Acids Research): The tRNA identity landscape for aminoacylation and beyond",
+            "2023 (The Plant Cell): The serine–glycine–one-carbon metabolic network orchestrates changes in nitrogen and sulfur metabolism and shapes plant development",
+            "2021 (Frontiers in Plant Science): The Complete Chloroplast Genome Sequences of Eight Fagopyrum Species: Insights Into Genome Evolution and Phylogenetic Relationships",
+            "2022 (Frontiers in Genetics): tRNA derived small RNAs—Small players with big roles",
+            "2020 (Genes & Genomics): Comprehensive genomic analyses with 115 plastomes from algae to seed plants: structure, gene contents, GC contents, and introns",
+            "2022 (Frontiers in Plant Science): Extensive reorganization of the chloroplast genome of Corydalis platycarpa: A comparative analysis of their organization and evolution with other Corydalis plastomes",
+            "2022 (Frontiers in Plant Science): Nucleotide Evolution, Domestication Selection, and Genetic Relationships of Chloroplast Genomes in the Economically Important Crop Genus Gossypium",
+            "2021 (Ecology and Evolution): Phylogeny and evolution of chloroplast tRNAs in Adoxaceae",
+            "2021 (BMC Genomics): Evolution and structural variations in chloroplast tRNAs in gymnosperms",
+            "2024 (Plant Biotechnology Journal): Metabolic engineering of the serine/glycine network as a means to improve the nitrogen content of crops",
+            "2021 (Planta): Evolutionary characteristics and phylogeny of cotton chloroplast tRNAs",
+            "2021 (Genes): Novel Structural Variation and Evolutionary Characteristics of Chloroplast tRNA in Gossypium Plants"
+          ]
+        },
+        "ref16_zhong2021": {
+          "ref_num": 16,
+          "oa_id": "W3118490631",
+          "oa_reported_cited_by": 15,
+          "fetched_citing_count": 15,
+          "self_citations": 6,
+          "independent_citations": 9,
+          "self_citation_frac": 0.4,
+          "top_independent_citing": [
+            "2025 (Planta): Plastome diversity and phylogenomic analysis of Satureja (Lamiaceae): uncovering evolutionary patterns and diagnostic markers",
+            "2022 (International Journal of Molecular Sciences): Plastomes of Bletilla (Orchidaceae) and Phylogenetic Implications",
+            "2022 (BMC Plant Biology): Plastome comparison and phylogenomics of Fagopyrum (Polygonaceae): insights into sequence differences between Fagopyrum and its related taxa",
+            "2022 (Planta): Plastome evolution of Aeonium and Monanthes (Crassulaceae): insights into the variation of plastomic tRNAs, and the patterns of codon usage and aversion",
+            "2022 (Plants): Structural Diversities and Phylogenetic Signals in Plastomes of the Early-Divergent Angiosperms: A Case Study in Saxifragales",
+            "2024 (Horticulturae): Novel Perspectives on Chloroplast tRNA Genomic and Structural Variations Imply the Evolution of Papilionoideae (Fabaceae)",
+            "2021 (Elsevier eBooks): Chloroplast evolution and genome manipulation",
+            "2025 (Genetica): Comparative plastomes and phylogenetic relationships of Breynia, Glochidion, Phyllanthus, Sauropus, and Synostemon from plastomes and ITS",
+            "2026 (Bulletin of Phylogenetic Nomenclature): Phylogenetic definitions for Dipsacales, Adoxaceae, and Caprifoliaceae"
+          ]
+        }
+      },
+      "ref12_non_biological_russian_conf_citations": 18,
+      "independent_wet_lab_validations_found": 0,
+      "hirose_2015_verbatim_caveat": "However, there is not yet any direct evidence that tRFs are involved in translation as adapter molecules that link the nucleotide sequences of mRNAs to the amino acid sequences of proteins.",
+      "mohanta_2019_status": "Purely computational chloroplast genome/RNAalifold prediction ('most probably mimics the anti-codon loop'); zero wet-lab translation validation.",
+      "zhong_2021_status": "Purely computational analysis of 185 cp tRNA genes in 5 Adoxaceae species; zero wet-lab translation validation.",
+      "seligmann_2016_method_note": "Random-cleavage reanalysis of tryptic human mitoproteome MS/MS spectra claiming tetra-/pentacodon and delRNA peptides; 20/22 (90.9%) OpenAlex citations are self-citations; no independent synthetic-peptide or orthogonal-protease replication found.",
+      "seligmann_warthi_2020_note": "3 OpenAlex citations in 6 years (1 self, 2 independent); zero replication of 3+k (k=1..12) expanded-codon claims."
+    },
+    "experimental_codon_length_ceiling": {
+      "ref10_anderson_2002": {
+        "doi": "10.1016/s1074-5521(02)00094-7",
+        "pmid": "11880038",
+        "oa_citations": 100,
+        "key_finding": "Combinatorial co-selection of 2-, 3-, 4-, 5-, and 6-base codons with suppressor tRNA(Ser) containing 6-10 nt *single* anticodon loops yielded ONLY 3-, 4-, and 5-base decoding (N-length codons preferred N+4-length single anticodon loops). Two-base and six-base codons failed (confirmed via Chem Biol 2002 preview, DOI 10.1016/s1074-5521(02)00107-2)."
+      },
+      "hohsaka_2001_5base": {
+        "doi": "10.1093/nar/29.17.3646",
+        "note": "In vitro E. coli translation with chemically aminoacylated single-loop UACCG tRNA reading 5-nt CGGUA."
+      },
+      "max_experimentally_proven_single_trna_codon_nt": 5,
+      "post_2002_6plus_nt_experimental_successes_found": 0
+    },
+    "bypassing_and_ires_mechanistic_prerequisites": {
+      "T4_gp60_50nt": "Requires matching takeoff/landing codons (GGA), in-frame stop, 50-nt hairpin stem-loop acting as A-site tRNA mimic, KKYK nascent-peptide stall, and EF-G hydrolysis of ~2 GTP/nt (Klimova 2019 DOI 10.1126/sciadv.aaw9049; Rodnina 2024 DOI 10.1093/nar/gkae396; Bonocora 2011 MobA cassette).",
+      "Magnusiomyces_81_byps": "Lang et al. 2014 (PNAS): 81 mitochondrial bypass elements; 3 verified by transcriptomics + proteomics; retain takeoff/landing repeat motifs.",
+      "Streptomyces_UUA": "Antonov et al. 2023 (RNA Biol): rare UUA codon lacking fully modified/acylated tRNA in vegetative growth.",
+      "CrPV_IRES": "Fernández et al. 2014 (Cell): PKI pseudoknot mimics a complete tRNA-mRNA interaction in the 40S A-site as a pretranslocation state and must be translocated BEFORE translation initiates; carries no amino acid to PTC."
+    },
+    "oa_fulltext_snippets": {
+      "seligmann2016": [
+        "[tryptic] ...cleaved by experimentally added digestion enzyme(s). Hence peptides resulting from spontaneous degradation and natural proteolysis usually remain undetected. Previous analyses of tryptic human proteome data (cleavage after K, R) detected non-canonical tryptic peptides translated according to tetra- and pentacodons (codons expanded by silent mono- and dinucleotides), and from transcripts systematically (a) deleting mono-, dinucleotides after t...",
+        "[pentacodon] ...olysis usually remain undetected. Previous analyses of tryptic human proteome data (cleavage after K, R) detected non-canonical tryptic peptides translated according to tetra- and pentacodons (codons expanded by silent mono- and dinucleotides), and from transcripts systematically (a) deleting mono-, dinucleotides after trinucleotides (delRNAs), (b) exchanging nucleotides according to 23 bijective transformations. Nine symmetric and fourteen asymm...",
+        "[tetracodon] ...rther coding potential. This is indicated by coevolution between predicted mitochondrial tRNAs with expanded anticodons and predicted coding sequences translated from stretches of tetracodons, codons expanded by a silent fourth nucleotide [56] , [57] , [82] , [83] . Presumably, regular tRNA translation of delRNAs produces the same peptides as regular RNAs translated by unusual tRNAs with expanded anticodons [84] , [85] , [86] , [87] , [88] , [89]...",
+        "[bias] ...search Network of Computational and Structural Biotechnology PMC5094600 PMC5094600.1 5094600 5094600 27830053 10.1016/j.csbj.2016.09.004 S2001-0370(16)30048-4 1 Research Article Unbiased Mitoproteome Analyses Confirm Non-canonical RNA, Expanded Codon Translations Seligmann Hervé hselig1@gmail.com Unité de Recherche sur les Maladies Infectieuses et Tropicales Émergentes, Faculté de Médecine, URMITE CNRS-IRD 198 UMER 6236, Université de la Mé...",
+        "[MS/MS] ...atrix Separations 2016 https://creativecommons.org/licenses/by/4.0/ This is an open access article under the CC BY license (http://creativecommons.org/licenses/by/4.0/). Proteomic MS/MS mass spectrometry detections are usually biased towards peptides cleaved by experimentally added digestion enzyme(s). Hence peptides resulting from spontaneous degradation and natural proteolysis usually remain undetected. Previous analyses of tryptic human p...",
+        "[false positive] ...non-canonical tryptic peptides despite assuming random cleavage. Unbiased analyses couldn't reconstruct experimental tryptic digestion if most detected non-canonical peptides were false positives. Detected non-tryptic non-canonical peptides map preferentially on corresponding, previously described non-canonical transcripts, as for tryptic non-canonical peptides. Hence unbiased analyses independently confirm previous trypsin-biased analyses that showe..."
+      ],
+      "hirose2015": [
+        "[pocketknife] ...rangement, and have since been maintained as a protective mechanism against the integration of mobile genetic elements [ 41 ]. In contrast, Seligmann proposed a unique theory, the pocketknife tRNA hypothesis, in which the sidearms that form the tRNA fragments corresponding to the tRNA halves function in translation [ 42 , 43 ]. However, there is not yet any direct evidence that tRFs are involved in translation as adapter molecules that link the nu...",
+        "[direct evidence] ...pocketknife tRNA hypothesis, in which the sidearms that form the tRNA fragments corresponding to the tRNA halves function in translation [ 42 , 43 ]. However, there is not yet any direct evidence that tRFs are involved in translation as adapter molecules that link the nucleotide sequences of mRNAs to the amino acid sequences of proteins. Further research is required to extend and consolidate this view. In our analysis, the T. cancriformis tRFs were de...",
+        "[adapter] ...ment © The Author(s) 2015 Background It is well known that transfer RNAs (tRNAs) are noncoding short RNAs of 70–100 nucleotides (nt) and are involved in the translation process as adapter molecules between the amino acids and the corresponding codons in the template mRNAs. In the last 10 years, several groups, including our own, have reported that particular tRNA genes, especially in the Archaea and primitive Eukaryota, are disrupted in unique...",
+        "[sidearm] ...as a protective mechanism against the integration of mobile genetic elements [ 41 ]. In contrast, Seligmann proposed a unique theory, the pocketknife tRNA hypothesis, in which the sidearms that form the tRNA fragments corresponding to the tRNA halves function in translation [ 42 , 43 ]. However, there is not yet any direct evidence that tRFs are involved in translation as adapter molecules that link the nucleotide sequences of mRNAs to the ami...",
+        "[Seligmann] ...ision during the process of genomic rearrangement, and have since been maintained as a protective mechanism against the integration of mobile genetic elements [ 41 ]. In contrast, Seligmann proposed a unique theory, the pocketknife tRNA hypothesis, in which the sidearms that form the tRNA fragments corresponding to the tRNA halves function in translation [ 42 , 43 ]. However, there is not yet any direct evidence that tRFs are involved in transla..."
+      ],
+      "mohanta2019": [
+        "[variable] ...ence of a clover leaf-like structure as proposed by Robert Holley [ 34 ]. This structure contains features such as an acceptor arm, D-arm, D-loop, anti-codon arm, anti-codon loop, variable arm, pseudouridine arm, and pseudouridine loop. The tRNAs are encoded within the nuclear genome and in the genome of sub-cellular organelles, including plastids and mitochondria. Over the years, detailed studies pertaining to the characterization of nuclear t...",
+        "[mimic] ...owing the presence of a seven nucleotides loop structure similar to the anti-codon loop. Proximal presence of loop-like structure in the variable loop region of tRNA most probably mimics the anti-codon loop. tRNA Ser of ( a ) O. nivara (id: 6152), ( b ) O. sativa (id: 3720), ( c ) S. bicolor (id: 20407), ( d ) S. officinarum , (id: 6593) and ( e ) T. aestivum (id: 5020) was found to contain a seven nucleotides loop structure in the variable...",
+        "[predicted] ...notated nucleotide sequences of the chloroplast tRNA genes in the six-monocot species were collected and used in the further sections of this study. The free energy calculation of predicted novel tRNAs were performed using the RNAalifold webserver with default parameters [ 64 ]. Analysis of chloroplast tRNA of monocot plants The collected genomic tRNA sequences of chloroplast tRNAs of monocot plants were subjected to further analysis using ARAGR..."
+      ],
+      "zhong2021": [],
+      "klimova2019": [
+        "[sliding] ...2850 sciadv Science Advances Sci Adv American Association for the Advancement of Science PMC6551183 6551183 6551183 31183409 10.1126/sciadv.aaw9049 EF-G–induced ribosome sliding along the noncoding mRNA Klimova M 1 * Senyushkina T 1 * Samatova E 1 * Peng B Z 1 Pearson M 1 Peske F 1 Rodnina M V 1 † 1 Max Planck Institute for Biophysical Chemistry, Department of Physical Biochemistry, 37077 Göttingen, Germany. * These authors contribut...",
+        "[stem-loop] ...what causes ribosomes to start sliding remains unclear. Here, we show that elongation factor G (EF-G) triggers ribosome take-off by a pseudotranslocation event using a small mRNA stem-loop as an A-site transfer RNA mimic and requires hydrolysis of about two molecules of guanosine 5′-triphosphate per nucleotide of the noncoding gap. Bypassing ribosomes adopt a hyper-rotated conformation, also observed with ribosomes stalled by the SecM sequence,...",
+        "[mimic] ...ing remains unclear. Here, we show that elongation factor G (EF-G) triggers ribosome take-off by a pseudotranslocation event using a small mRNA stem-loop as an A-site transfer RNA mimic and requires hydrolysis of about two molecules of guanosine 5′-triphosphate per nucleotide of the noncoding gap. Bypassing ribosomes adopt a hyper-rotated conformation, also observed with ribosomes stalled by the SecM sequence, suggesting common ribosome dyna...",
+        "[EF-G] ...2850 sciadv Science Advances Sci Adv American Association for the Advancement of Science PMC6551183 6551183 6551183 31183409 10.1126/sciadv.aaw9049 EF-G–induced ribosome sliding along the noncoding mRNA Klimova M 1 * Senyushkina T 1 * Samatova E 1 * Peng B Z 1 Pearson M 1 Peske F 1 Rodnina M V 1 † 1 Max Planck Institute for Biophysical Chemistry, Department of Physical Biochemistry, 37077 Göttingen, Germany....",
+        "[bypass] ...iginal work is properly cited. Translational translocase pushes hyper-rotated ribosomes to slide along the noncoding mRNA gap at the cost of GTP hydrolysis. Abstract Translational bypassing is a recoding event during which ribosomes slide over a noncoding region of the messenger RNA (mRNA) to synthesize one protein from two discontinuous reading frames. Structures in the mRNA orchestrate forward movement of the ribosome, but what causes ribos..."
+      ],
+      "bonocora2011": []
+    },
+    "novelty_check_2024_2026": {
+      "prior_reports_of_viral_twoloop_trnas_found": 0,
+      "europepmc_pocketknife_total_hits_all_time": 2,
+      "query_hit_counts": {
+        "twoloop_anticodon_all": 25,
+        "pocketknife_all": 2,
+        "long_codon_2024_2026": 25,
+        "archaeal_virus_trna_2023_2026": 25,
+        "giant_virus_trna_2023_2026": 25,
+        "metagenomic_trna_recoding_2024_2026": 25,
+        "preprints_twoloop_bypass_2024_2026": 25,
+        "translational_bypass_2024_2026": 17
+      },
+      "notable_adjacent_2024_2026_papers": [
+        {
+          "date": "2026-09-15",
+          "source": "bioRxiv",
+          "doi": "10.64898/2026.09.13.751334",
+          "title": "Ribosome profiling reveals translational dynamics between an archaeal virus and its host (HFTV1/Haloferax gibbonsii)"
+        },
+        {
+          "date": "2026-05-01",
+          "source": "CSH Perspect Biol",
+          "doi": "10.1101/cshperspect.a041946",
+          "title": "Mechanisms and Determinants of -1 Ribosome Frameshifting and Bypassing"
+        },
+        {
+          "date": "2024-06-01",
+          "source": "NAR",
+          "doi": "10.1093/nar/gkae396",
+          "title": "Kinetics of programmed and spontaneous ribosome sliding along the mRNA"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "ACS Synth Biol",
+          "doi": "10.1021/acssynbio.6c00273",
+          "title": "Establish and Enhance Quadruplet Codon Decoding in Saccharomyces cerevisiae"
+        },
+        {
+          "date": "2025-11-27",
+          "source": "Nat Commun",
+          "doi": "10.1038/s41467-025-65646-7",
+          "title": "Convergent evolution of viral-like Borg archaeal extrachromosomal elements and giant eukaryotic viruses"
+        },
+        {
+          "date": "2026-06-23",
+          "source": "Nat Commun",
+          "doi": "10.1038/s41467-026-74423-z",
+          "title": "Jumbo circular extrachromosomal elements of methane-oxidizing archaea with variably extensive metabolic and defense repertoires"
+        },
+        {
+          "date": "2026-07-30",
+          "source": "Microbiome",
+          "doi": "10.1186/s40168-026-02481-y",
+          "title": "Expansion of the Asgard archaeal virome and defensome provides insights into virus-host interactions"
+        }
+      ]
+    }
+  },
+  "figure_4_pymol_recommendation": {
+    "recommended": true,
+    "pymol_available": true,
+    "proposed_panels": [
+      "Panel A: 7K00 (1.98 A) decoding-center cutaway showing P-site tRNA-fMet (Z), A-site tRNA-Val Loop 1 (Y), mRNA codon (X:19-21), 16S G530/A1492/A1493/C1054, uS12/uS3/uS5, and overlaid clash-colored 2nd 7-nt loop at +5 nt (22 clashes <2.2 A) and +8 nt (46 clashes <2.2 A).",
+      "Panel B: Side-by-side scale comparison at identical magnification of 4L47 SufA6 4-nt CCC-U (15.1 A), 4V6F 15-nt linear mRNA (60.4 A), 5NP6 T4 gp60 23-nt stem-loop (5,945 A^3), and archaeal Type II tRNA-Leu 1WZ2 (AC->VarApex 43.9 A, AC->3' 67.0 A) vs A->P step bar (21.9 A).",
+      "Panel C: Quantitative bar/dot summary of Seligmann 2013/2014/2016/2020 self-citation fractions (51.6%, 67.3%, 90.9%, 33.3%) and zero independent wet-lab replications alongside Anderson 2002 5-nt hard ceiling."
+    ],
+    "note": "All required .cif.gz coordinates (7K00, 4L47, 4V6F, 5NP6, 1WZ2, 3RG5, 6D90) are already cached under C29_CACHE/p4_ribosome_3d_and_priorart/pdb/."
+  }
+}

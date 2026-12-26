@@ -1,0 +1,216 @@
+[
+  {
+    "run": "ERR17500359",
+    "source": "aws_sra_open_data_https_fastq_dump_stdout",
+    "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR17500359/ERR17500359",
+    "cmd": "fastq-dump -Z --disable-multithreading --split-spot -X 5000000 https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR17500359/ERR17500359",
+    "max_spots": 5000000,
+    "bytes_streamed_stdout": 4446626986,
+    "reads_scanned_mates": 10000000,
+    "stopped_at_time_cap": false,
+    "elapsed_s": 90.39,
+    "rc": 0,
+    "stderr": "Read 5000000 spots for https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR17500359/ERR17500359\nWritten 5000000 spots for https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR17500359/ERR17500359",
+    "targets": [
+      {
+        "name": "ERR17500359_987_cap_9nt",
+        "left_flank": "ACAGATTACCC",
+        "right_flank": "GAAGATATAG",
+        "expected_ins": "TAGCCCGTA",
+        "expected_len": 9,
+        "n_reads_spanning_both_flanks": 4,
+        "exact_expected": 4,
+        "same_len_variant": 0,
+        "clean_3nt_reads": 0,
+        "other_len": 0,
+        "left_only_hits": 5870,
+        "right_only_hits": 5985,
+        "insert_length_dist": {
+          "9": 4
+        },
+        "top_insert_seqs": {
+          "TAGCCCGTA": 4
+        },
+        "max_homopolymer_in_insert": 3
+      }
+    ]
+  },
+  {
+    "run": "SRR39021949",
+    "source": "aws_sra_open_data_https_fastq_dump_stdout",
+    "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39021949/SRR39021949",
+    "cmd": "fastq-dump -Z --disable-multithreading --split-spot -X 8000000 https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39021949/SRR39021949",
+    "max_spots": 8000000,
+    "bytes_streamed_stdout": 7146486412,
+    "reads_scanned_mates": 16000000,
+    "stopped_at_time_cap": false,
+    "elapsed_s": 183.63,
+    "rc": 0,
+    "stderr": "Read 8000000 spots for https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39021949/SRR39021949\nWritten 8000000 spots for https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39021949/SRR39021949",
+    "targets": [
+      {
+        "name": "SRR39021949_91198_cap_15nt",
+        "left_flank": "GATAACGCTACC",
+        "right_flank": "GCTAATAGACTC",
+        "expected_ins": "TAGCCCCCATCGGTC",
+        "expected_len": 15,
+        "n_reads_spanning_both_flanks": 15,
+        "exact_expected": 15,
+        "same_len_variant": 0,
+        "clean_3nt_reads": 0,
+        "other_len": 0,
+        "left_only_hits": 278,
+        "right_only_hits": 263,
+        "insert_length_dist": {
+          "15": 15
+        },
+        "top_insert_seqs": {
+          "TAGCCCCCATCGGTC": 15
+        },
+        "max_homopolymer_in_insert": 5
+      },
+      {
+        "name": "SRR39021949_463033_cap_6nt",
+        "left_flank": "CAAGGGCCAAT",
+        "right_flank": "CCATGACTGAA",
+        "expected_ins": "AGATTA",
+        "expected_len": 6,
+        "n_reads_spanning_both_flanks": 0,
+        "exact_expected": 0,
+        "same_len_variant": 0,
+        "clean_3nt_reads": 0,
+        "other_len": 0,
+        "left_only_hits": 1078,
+        "right_only_hits": 1068,
+        "insert_length_dist": {},
+        "top_insert_seqs": {},
+        "max_homopolymer_in_insert": 0
+      }
+    ]
+  },
+  {
+    "run": "SRR39021940",
+    "source": "aws_sra_open_data_https_fastq_dump_stdout",
+    "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39021940/SRR39021940",
+    "cmd": "fastq-dump -Z --disable-multithreading --split-spot -X 3000000 https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39021940/SRR39021940",
+    "max_spots": 3000000,
+    "bytes_streamed_stdout": 2677179376,
+    "reads_scanned_mates": 6000000,
+    "stopped_at_time_cap": false,
+    "elapsed_s": 62.23,
+    "rc": 0,
+    "stderr": "Read 3000000 spots for https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39021940/SRR39021940\nWritten 3000000 spots for https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR39021940/SRR39021940",
+    "targets": [
+      {
+        "name": "SRR39021940_outofsample_15nt_check",
+        "left_flank": "GATAACGCTACC",
+        "right_flank": "GCTAATAGACTC",
+        "expected_ins": "TAGCCCCCATCGGTC",
+        "expected_len": 15,
+        "n_reads_spanning_both_flanks": 0,
+        "exact_expected": 0,
+        "same_len_variant": 0,
+        "clean_3nt_reads": 0,
+        "other_len": 0,
+        "left_only_hits": 14,
+        "right_only_hits": 19,
+        "insert_length_dist": {},
+        "top_insert_seqs": {},
+        "max_homopolymer_in_insert": 0
+      }
+    ]
+  },
+  {
+    "run": "ERR3281027",
+    "source": "aws_sra_open_data_https_fastq_dump_stdout",
+    "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR3281027/ERR3281027",
+    "cmd": "fastq-dump -Z --disable-multithreading --split-spot -X 5000000 https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR3281027/ERR3281027",
+    "max_spots": 5000000,
+    "bytes_streamed_stdout": 4447358672,
+    "reads_scanned_mates": 10000000,
+    "stopped_at_time_cap": false,
+    "elapsed_s": 128.2,
+    "rc": 0,
+    "stderr": "Read 5000000 spots for https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR3281027/ERR3281027\nWritten 5000000 spots for https://sra-pub-run-odp.s3.amazonaws.com/sra/ERR3281027/ERR3281027",
+    "targets": [
+      {
+        "name": "ERR3281027_59508_cap_9nt",
+        "left_flank": "AACGCCACCCGG",
+        "right_flank": "AACAGGATACCC",
+        "expected_ins": "TAACCCGTT",
+        "expected_len": 9,
+        "n_reads_spanning_both_flanks": 1,
+        "exact_expected": 1,
+        "same_len_variant": 0,
+        "clean_3nt_reads": 0,
+        "other_len": 0,
+        "left_only_hits": 308,
+        "right_only_hits": 291,
+        "insert_length_dist": {
+          "9": 1
+        },
+        "top_insert_seqs": {
+          "TAACCCGTT": 1
+        },
+        "max_homopolymer_in_insert": 3
+      },
+      {
+        "name": "ERR3281027_788406_cap_5nt_TGACG",
+        "left_flank": "AGAGCCAACCGG",
+        "right_flank": "ATACCCCACGAA",
+        "expected_ins": "TGACG",
+        "expected_len": 5,
+        "n_reads_spanning_both_flanks": 1,
+        "exact_expected": 1,
+        "same_len_variant": 0,
+        "clean_3nt_reads": 0,
+        "other_len": 0,
+        "left_only_hits": 65,
+        "right_only_hits": 75,
+        "insert_length_dist": {
+          "5": 1
+        },
+        "top_insert_seqs": {
+          "TGACG": 1
+        },
+        "max_homopolymer_in_insert": 1
+      }
+    ]
+  },
+  {
+    "run": "SRR35384741",
+    "source": "aws_sra_open_data_https_fastq_dump_stdout",
+    "url": "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR35384741/SRR35384741",
+    "cmd": "fastq-dump -Z --disable-multithreading --split-spot -X 5000000 https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR35384741/SRR35384741",
+    "max_spots": 5000000,
+    "bytes_streamed_stdout": 4464955344,
+    "reads_scanned_mates": 10000000,
+    "stopped_at_time_cap": false,
+    "elapsed_s": 101.68,
+    "rc": 0,
+    "stderr": "Read 5000000 spots for https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR35384741/SRR35384741\nWritten 5000000 spots for https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR35384741/SRR35384741",
+    "targets": [
+      {
+        "name": "SRR35384741_214819_cap_8nt_CGGTGACG",
+        "left_flank": "GCGCCAACCGG",
+        "right_flank": "ATCCCGCATGA",
+        "expected_ins": "TGACG",
+        "expected_len": 5,
+        "n_reads_spanning_both_flanks": 1,
+        "exact_expected": 1,
+        "same_len_variant": 0,
+        "clean_3nt_reads": 0,
+        "other_len": 0,
+        "left_only_hits": 1625,
+        "right_only_hits": 1622,
+        "insert_length_dist": {
+          "5": 1
+        },
+        "top_insert_seqs": {
+          "TGACG": 1
+        },
+        "max_homopolymer_in_insert": 1
+      }
+    ]
+  }
+]

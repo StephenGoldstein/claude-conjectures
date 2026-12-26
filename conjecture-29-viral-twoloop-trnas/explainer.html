@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Viral two-looped tRNAs &middot; Audit of Conjecture #29</title>
+<style>
+:root {
+  --paper: #ffffff; --paper-tint: #f7f7f5; --ink: #111315; --ink-2: #22262b; --ink-3: #555c65;
+  --ink-faint: #767e88; --rule: #d8dce0; --rule-soft: #eaedf0; --rule-strong: #141619;
+  --teal: #0a8a76; --teal-dark: #065e50; --vermilion: #c85228; --vermilion-dark: #923614;
+  --indigo: #4c5b8c; --indigo-dark: #2f3b63; --ochre: #8a4b08;
+  --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --sans: "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --mono: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--paper); color: var(--ink-2); font-family: var(--sans); font-size: 14.5px; line-height: 1.62; -webkit-font-smoothing: antialiased; }
+a { color: var(--indigo-dark); text-decoration: underline; text-underline-offset: 2px; }
+code { font-family: var(--mono); font-size: 0.89em; color: var(--ink); }
+.container { max-width: 1140px; margin: 0 auto; padding: 0 36px; }
+@media (max-width: 760px) { .container { padding: 0 18px; } }
+.masthead { padding-top: 32px; }
+.masthead-inner { padding-bottom: 20px; border-bottom: 2px solid var(--rule-strong); }
+.masthead-kicker { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 10px; }
+.masthead-title { margin: 0; font-family: var(--serif); font-size: 25.5px; font-weight: 600; line-height: 1.24; color: var(--ink); }
+.masthead-meta { margin-top: 13px; display: flex; flex-wrap: wrap; gap: 5px 14px; font-size: 13px; color: var(--ink-3); }
+.sticky-nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.98); border-bottom: 1px solid var(--rule); }
+.nav-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.tab-strip { display: flex; gap: 18px; overflow-x: auto; }
+.tab-btn { appearance: none; background: none; border: none; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 12px 0 11px; font-size: 12.8px; font-weight: 500; color: var(--ink-3); cursor: pointer; white-space: nowrap; }
+.tab-btn.active { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
+.nav-links-ext { display: flex; gap: 12px; font-size: 12px; }
+.main-content { padding: 30px 0 72px; }
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+.sec-title { margin: 0; font-family: var(--serif); font-size: 22px; font-weight: 600; color: var(--ink); }
+.sec-sub { margin: 6px 0 20px; font-size: 14px; color: var(--ink-3); max-width: 900px; }
+.sub-block { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--rule); }
+.sub-title { margin: 0 0 12px; font-family: var(--serif); font-size: 17.5px; font-weight: 600; color: var(--ink); }
+.metrics-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px 20px; padding: 16px 0; margin: 22px 0 26px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+@media (max-width: 980px) { .metrics-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.metric-val { font-size: 19px; font-weight: 600; color: var(--ink); }
+.metric-lbl { margin-top: 4px; font-size: 10.2px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+.metric-sub { margin-top: 2px; font-family: var(--mono); font-size: 10.4px; color: var(--ink-faint); }
+.cols-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+@media (max-width: 880px) { .cols-2 { grid-template-columns: 1fr; } }
+.prose p { margin: 0 0 12px; }
+.prose ul { margin: 0; padding-left: 18px; }
+.prose li { margin-bottom: 7px; }
+.ed-note { border-left: 2.5px solid #9aa2ac; padding: 8px 0 8px 16px; margin: 14px 0; font-size: 13.8px; line-height: 1.58; }
+.ed-note-teal { border-left-color: var(--teal); }
+.ed-note-verm { border-left-color: var(--vermilion); }
+.tbl-scroll { overflow-x: auto; }
+table.booktabs { width: 100%; border-collapse: collapse; border-top: 1.5px solid var(--rule-strong); border-bottom: 1.5px solid var(--rule-strong); font-size: 12.8px; }
+table.booktabs th { text-align: left; padding: 9px 10px; background: var(--paper-tint); color: var(--ink-3); font-size: 10.6px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid var(--rule-strong); }
+table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
+.fig-box { margin: 18px 0 8px; }
+.fig-box img { width: 100%; height: auto; border: 1px solid var(--rule-soft); display: block; }
+.fig-cap { margin-top: 8px; font-size: 12.6px; color: var(--ink-3); }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="container">
+    <div class="masthead-inner">
+      <div class="masthead-kicker">Computational Stress Test &middot; Anthropic Claude Conjecture #29</div>
+      <h1 class="masthead-title">Viral two-looped tRNAs: real co-varying DNA biology, yet zero RNA proof, steep ribosome clashes, and brittle statistics</h1>
+      <div class="masthead-meta">
+        <span>Audited 2026-12-26</span><span>&middot;</span>
+        <span>Target: <a href="https://conjectures.claude.com/genome-gazing/29" target="_blank" rel="noopener">conjectures.claude.com/genome-gazing/29</a> (patent application disclosed)</span><span>&middot;</span>
+        <span>4-pillar primary-data audit</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="sticky-nav">
+  <div class="container">
+    <div class="nav-row">
+      <div class="tab-strip">
+        <button class="tab-btn active" data-tab="overview">1. Background &amp; Verdict</button>
+        <button class="tab-btn" data-tab="trna">2. Viral RNAs &amp; Covariation</button>
+        <button class="tab-btn" data-tab="inserts">3. Inserts, RNA &amp; Alternatives</button>
+        <button class="tab-btn" data-tab="stats">4. Statistics &amp; Follow-up #2</button>
+        <button class="tab-btn" data-tab="ribosome">5. 3D Ribosome &amp; Prior Art</button>
+      </div>
+      <div class="nav-links-ext">
+        <a href="README.md">README</a>
+        <a href="METHODS.md">METHODS</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="main-content">
+  <div class="container">
+    <section id="tab-overview" class="tab-panel active">
+      <h2 class="sec-title">What Anthropic claimed, and what survives primary-data testing</h2>
+      <p class="sec-sub">Standalone plain-English summary written so you never need to open Anthropic's website to understand the biology, the disclosed caveats, and our independent verdict.</p>
+      <div class="cols-2 prose">
+        <div>
+          <h3>The Biological Puzzle &amp; Conjecture</h3>
+          <p>Ribosomes normally read RNA three letters at a time, using a tRNA with one anticodon loop to add one amino acid per codon. In springs, aquifers, and lakes, Anthropic found probable archaeal viruses whose shell proteins carry extra stretches of 8 to 16 nucleotides exactly where close relatives have a single three-letter codon. Many begin with a stop codon and sit near a predicted tRNA-like gene with two anticodon-like loops: one matching the start of the insert and one matching the end.</p>
+          <p>Anthropic proposes that such two-looped tRNAs might read an entire 8 to 16 nt stretch as one amino acid. Two follow-ups ask whether the second loop mimics a separate tRNA so the ribosome steps twice for one amino acid (Follow-up #1), and whether the insert and tRNA spread together as a selfish mobile element via homing endonucleases (Follow-up #2). Anthropic openly discloses that two "RNA-Seq" runs are actually DNA viromes, one run is a whole-genome-amplified bacterium, 8 of 47 contigs were curated manually, end matching drops to <em>P</em> = 0.20 ignoring the last letter, 10- and 11-nt inserts fail co-occurrence, and pre-specified validation hit only 1 of 6 predictions.</p>
+        </div>
+        <div>
+          <h3>Plain-English Bottom Line</h3>
+          <div class="ed-note ed-note-teal">
+            <strong>What holds up:</strong> This is not a sequencing glitch. Every recovered insert appears verbatim in raw DNA reads (22/22), non-multiple-of-3 inserts truly shift frame, all five full-length viral RNAs form stable five-arm folds (4/5 at <em>P</em> &lt; 0.02 vs. 200 dinucleotide shuffles) whose two loops co-vary with both insert ends, and simple splicing, archaeal BHB motifs, and hairpin bypassing fail shuffled nulls.
+          </div>
+          <div class="ed-note ed-note-verm">
+            <strong>What blocks the main claim:</strong> Zero genuine RNA-sequencing runs exist in any cited study, so nobody knows if these inserts stay in mRNA or get translated. Inside a solved ribosome (<code>PDB: 7K00</code>), a second 7-nt loop collides severely with the decoding pocket (10 to 102 clashes from +4 to +12 nt). A built-in filter drops single-looped arginine tRNAs by construction, <em>P</em> = 0.03 collapses after just two tests, preset validation succeeded 1/6 times versus 9/9 retrospectively, and the cited "pocketknife tRNA" precedent is 52% to 91% self-cited with zero wet-lab proof.
+          </div>
+        </div>
+      </div>
+
+      <div class="metrics-strip">
+        <div>
+          <div class="metric-val">22/22</div>
+          <div class="metric-lbl">Raw DNA reads exact</div>
+          <div class="metric-sub">52M mates streamed</div>
+        </div>
+        <div>
+          <div class="metric-val">5/5</div>
+          <div class="metric-lbl">5-arm co-varying RNAs</div>
+          <div class="metric-sub">4/5 P &lt; 0.02 shuffled</div>
+        </div>
+        <div>
+          <div class="metric-val">0</div>
+          <div class="metric-lbl">Genuine RNA-seq runs</div>
+          <div class="metric-sub">all cited studies are DNA</div>
+        </div>
+        <div>
+          <div class="metric-val">10–102</div>
+          <div class="metric-lbl">Ribosome clashes</div>
+          <div class="metric-sub">PDB: 7K00, +4 to +12 nt</div>
+        </div>
+        <div>
+          <div class="metric-val">1/6</div>
+          <div class="metric-lbl">Preset validation</div>
+          <div class="metric-sub">vs. 9/9 discovery (P = 0.002)</div>
+        </div>
+        <div>
+          <div class="metric-val">52–91%</div>
+          <div class="metric-lbl">Precedent self-cites</div>
+          <div class="metric-sub">0 wet-lab replications</div>
+        </div>
+      </div>
+
+      <div class="sub-block tbl-scroll">
+        <h3 class="sub-title">At-a-Glance Audit Matrix</h3>
+        <table class="booktabs">
+          <thead><tr><th>Claim or Alternative</th><th>Verdict</th><th>Key Evidence</th></tr></thead>
+          <tbody>
+            <tr><td>Inserts are real DNA features (not misassembly)</td><td><strong>Confirmed</strong></td><td>22/22 raw reads exact; 15/15 on the 15-nt virus (despite a 5-nt <code>CCCCC</code> run); 0/10 strict-filter loci have homopolymers &ge;4 nt.</td></tr>
+            <tr><td>Two-looped RNAs form stable, co-varying folds</td><td><strong>Confirmed (with caveats)</strong></td><td>All 5 full-length RNAs fold into 5 arms with paired Watson-Crick covariation, yet Rfam tRNA model <code>RF00005</code> hits only the 3' half (variable/T-arm, 2.0–8.1 bits) and 3/5 lack encoded <code>3'-CCA</code>.</td></tr>
+            <tr><td>Simple splicing, BHB, or hairpin bypassing explains inserts</td><td><strong>Unsupported</strong></td><td>Strict BHB 0/8 long (vs. 16.9% shuffled), group I/II/hammerhead 0/8, flanking mRNA stem-loop <em>P</em> = 0.945, hop repeats 7/45 vs. 5.45/45 chance.</td></tr>
+            <tr><td>Inserts are expressed &amp; read as single codons in vivo</td><td><strong>Unproven</strong></td><td>0 genuine RNA-seq runs in any cited study; universal <code>+4 = C</code> context confounds loop-1 pairing with leaky termination.</td></tr>
+            <tr><td>Rigid simultaneous binding or short double-stepping in 70S</td><td><strong>Blocked by geometry</strong></td><td>0/60 clash-free shell directions at 12–16 Å; Type II variable arms are ~2&times; too far (43.9–48.6 Å) for the 21.7–22.3 Å A&harr;P step.</td></tr>
+            <tr><td>Statistics, validation &amp; Follow-up #2 mobility</td><td><strong>Fragile / ambiguous</strong></td><td>Filter excludes single-loop Arg tRNAs; <em>P</em> = 0.03 fails at <em>M</em> = 2 tests; 1/6 validation; homologous <code>HNH</code> homing endonuclease sits on an intact sister too.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="tab-trna" class="tab-panel">
+      <h2 class="sec-title">Viral RNAs form stable five-arm structures, yet barely resemble cellular tRNAs</h2>
+      <p class="sec-sub">Extending four of the five viral RNAs by 15 to 17 nt at their 5' ends (with <code>t175</code> also trimmed 4 nt at 3') restores intact outer acceptor stems and a fourth internal hairpin (D-arm position). Locus key: <code>t390</code> (<code>SRR39021949_91198</code>, 15 nt), <code>t175</code> (<code>ERR17500359_987</code>, 9 nt, WGA), <code>t328</code> (<code>ERR3281027_59508</code>, 9 nt), <code>t299</code> (<code>SRR29948366_660856</code>, 9 nt), <code>t353</code> (<code>SRR35384741_214819</code>, 8 nt).</p>
+      <div class="fig-box">
+        <img src="figures/fig1_trna_architecture_and_covariation.png" alt="Full-length viral RNA folding stability, RF00005 coverage, and co-varying loop matches" />
+        <div class="fig-cap">Figure 1. Full-length vs. initially trimmed folding <em>z</em>-scores (200 dinucleotide shuffles), Rfam <code>RF00005</code> alignment coverage (3' half variable/T-arm region only for viral RNAs), and exact Watson-Crick matches at both ends of all five recovered inserts.</div>
+      </div>
+      <div class="prose sub-block cols-2">
+        <div>
+          <h3 class="sub-title">What holds up strongly</h3>
+          <ul>
+            <li>All five cited insert-tRNA pairs were recovered verbatim from Logan S3 (plus uninterrupted sister <code>SRR29948366_18817</code>). The cited ID <code>SRR39021949_175216</code> reflects Anthropic's separate de novo assembly numbering; the matching 9.4-kb 15-nt virus in Logan is <code>SRR39021949_91198</code>.</li>
+            <li>Every full-length RNA forms 4 internal hairpins inside a 7 to 11 bp outer acceptor stem, with canonical 5-bp T-stems and 7-nt T-loops (<code>UUCGACU</code>/<code>UUCAACU</code>/<code>UUCGAUU</code>, preserving the <code>GGTTCG</code>/<code>GGTTCA</code> junction). Four of five pass <em>P</em> &lt; 0.02 against 200 dinucleotide shuffles (<em>z</em> = -2.72 to -4.25).</li>
+            <li>Both loops co-vary cleanly across lineages (<code>UAGCC</code>/<code>GGCUA</code> to <code>UAACC</code>/<code>GGUUA</code>; <code>CGUU</code>/<code>AACG</code> to <code>CGUA</code>/<code>UACG</code> to <code>CGGUC</code>/<code>GACCG</code>).</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sub-title">Important structural caveats</h3>
+          <ul>
+            <li>Even full-length, <code>RF00005</code> matches hit only the 3' half (variable/T-arm region, positions 31–70 to 48–66; 2.0 to 8.1 bits vs. 15.4 to 30.9 bits across positions 4–68 in controls).</li>
+            <li>Three RNAs (<code>t175</code>, <code>t390</code>, <code>t353</code>) lack encoded <code>3'-CCA</code>; <code>t299</code> and <code>t328</code> pair <code>CC</code> inside an 11-bp outer stem (leaving only <code>A</code> unpaired).</li>
+            <li>Core viral genes top-hit archaea (<code>Methanosarcinaceae</code>, <code>Nanobdellia</code>, <code>Aenigmatarchaeota</code>), consistent with archaeal viruses, though no CRISPR spacer proves the host and one gene on contig <code>SRR35384741_214819</code> (<code>t353</code>) top-hits <code>Pseudomonadota</code>.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-inserts" class="tab-panel">
+      <h2 class="sec-title">Real DNA inserts without RNA evidence, and strong clonal clustering</h2>
+      <p class="sec-sub">Streaming 159 million contigs and 52 million raw read mates confirms the DNA inserts while exposing zero genuine RNA-seq runs and heavy Lake Matano pseudoreplication.</p>
+      <div class="fig-box">
+        <img src="figures/fig2_inserts_alternatives_and_pseudoreplication.png" alt="Alternative mechanisms vs null, clonal clustering of 8-nt runs, and MCP vs DEC identity scatter" />
+        <div class="fig-cap">Figure 2. Observed vs. shuffled/random rates for splicing, BHB, and hop-repeat alternatives; geographic clustering across the 20 cited 8-nt runs; and capsid vs. decoration amino-acid identity highlighting non-independence and mosaicism between <code>t390</code> and <code>t175</code>.</div>
+      </div>
+      <div class="prose sub-block cols-2">
+        <div>
+          <h3 class="sub-title">Missing RNA &amp; subtle confounds</h3>
+          <ul>
+            <li>Zero genuine freshwater RNA-seq runs exist in any cited BioProject. NCBI design descriptions confirm <code>PRJNA1475440</code> and <code>PRJNA1137933</code> are DNA viromes, and <code>SRR8996944</code> (<code>RNA_V3</code>) is explicitly <code>V3_DNA</code>.</li>
+            <li>All 10 focal stop-bearing inserts carry <code>+4 = C</code> (vs. 0/3 three-letter stop controls), confounding loop-1 base pairing with a classic weak-termination, readthrough-permissive context.</li>
+            <li>Every recovered 8-nt arginine insert (<code>CGGUGACG</code>) decomposes minimally as an intact arginine codon (<code>CGG</code>) plus a 5-nt frameshift insert (<code>UGACG</code>).</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sub-title">Pseudoreplication &amp; non-independence</h3>
+          <ul>
+            <li>Half of the 20 cited 8-nt runs (10/20) come from Lake Matano, Indonesia (2014–2015), and all 9 recovered strict-filter assemblies carry a 100% identical 50-bp capsid junction; three more are Saudi groundwater PCR-amplified WGS runs.</li>
+            <li>Three run pairs between <code>PRJNA666620</code> and <code>PRJNA540674</code> have identical read and base counts with rewritten dates and instrument metadata (none are among the 5 named Manatee Springs runs; <code>SRR12852572</code> is unitigs-only on Logan S3).</li>
+            <li><code>t390</code> (15 nt) and <code>t175</code> (9 nt) share 86.4% capsid identity (same 75% cluster) versus 60.5% decoration identity.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-stats" class="tab-panel">
+      <h2 class="sec-title">Statistical fragility, pre-specified validation, and Follow-up #2</h2>
+      <p class="sec-sub">Exact recomputations test filter asymmetries, 3'-end tie structures, multiple-testing sensitivity, manual-curation exclusions, and flanking homing endonucleases.</p>
+      <div class="fig-box">
+        <img src="figures/fig3_stats_fragility_and_followup2.png" alt="Multiple-testing curve, discovery vs validation forest plot, and HNH synteny map" />
+        <div class="fig-cap">Figure 3. Šidák-adjusted <em>p</em>-values vs. effective test count <em>M</em>, exact 95% confidence intervals comparing discovery against 1/6 pre-specified validation ("If 3 manual fail: 3/6" drops 3 manual lineages and flips 3 of the remaining 6), and scaled synteny showing homologous opposite-strand <code>PF01844</code> <code>HNH</code> nucleases on two insert contigs and an uninterrupted sister.</div>
+      </div>
+      <div class="prose sub-block cols-2">
+        <div>
+          <h3 class="sub-title">Why the statistics are fragile</h3>
+          <ul>
+            <li>Anthropic's loop-count filter keeps stop-type first loops or, only if two-looped, arginine-type first loops, excluding single-looped arginine tRNAs by construction.</li>
+            <li>Recovered 3' ends (<code>CGUU</code>, <code>CGUU</code>, <code>CGUA</code>, <code>GGUC</code>) match the exact [2,2,1] to [4,1] tie pattern driving <em>P</em> = 0.03 to 0.20. Just two effective tests push <em>P</em> = 0.03 above 0.05; six tests push both <em>P</em> = 0.009 and <em>P</em> = 0.01 above 0.05.</li>
+            <li>Pre-specified validation succeeded only 1/6 times (16.7%, CI 0.4–64.1%) vs. 9/9 retrospective discovery (<em>P</em> = 0.0020). Fifteen of 22 datasets and code artifacts are unpinned publicly.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sub-title">Follow-up #1 &amp; Follow-up #2</h3>
+          <ul>
+            <li><strong>Follow-up #1 (double-stepping mimicry):</strong> 115 to 946 candidate 7–12 nt hairpins occur within &plusmn;5 kb of each insert, producing 11 to 172 random 5-nt wobble hits. Solved Type II variable arms sit 43.9–48.6 Å from the anticodon, roughly twice the 21.7–22.3 Å A&harr;P step.</li>
+            <li><strong>Follow-up #2 (homing endonuclease):</strong> Across 31 contigs (0/31 untruncated at &plusmn;10 kb), the sole HMM hits are three homologous <code>PF01844</code> <code>HNH</code> nucleases (34.7–53.7% AA identity) on <code>t390</code>, <code>t353</code>, and an uninterrupted sister (<code>ERR3281021_164686</code>). Presence on the intact sister prevents linking <code>HNH</code> specifically to insert spread.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-ribosome" class="tab-panel">
+      <h2 class="sec-title">3D ribosome geometry and precedent literature audit</h2>
+      <p class="sec-sub">Direct atomic clash testing inside solved bacterial, archaeal, and eukaryotic ribosomes paired with OpenAlex citation verification of all 20 cited references.</p>
+      <div class="fig-box">
+        <img src="figures/fig4_ribosome_sterics_and_priorart.png" alt="PyMOL 7K00 decoding pocket cutaway, steric clash counts, and Seligmann self-citation bars" />
+        <div class="fig-cap">Figure 4. PyMOL cutaway of the <code>PDB: 7K00</code> decoding pocket with hypothetical +5 nt and +8 nt second loops buried inside the 30S wall, heavy-atom clashes across +4 to +15 nt offsets, and OpenAlex self-citation fractions across cited precedent papers.</div>
+      </div>
+      <div class="prose sub-block cols-2">
+        <div>
+          <h3 class="sub-title">Three physical models tested in 3D</h3>
+          <ul>
+            <li><strong>Simultaneous linear reading:</strong> Infeasible inside canonical <code>PDB: 7K00</code>. Placing a 2nd 7-nt loop from +4 to +12 nt creates 10 to 102 severe clashes &lt;2.2 Å (0 clashes at +15 nt only because it sits 8.6 Å outside the ribosome).</li>
+            <li><strong>Middle 5–6 nt mRNA bulge extrusion:</strong> No rigid pocket inside <em>R</em> &le; 8 Å (393 Å&sup3; clear vs. 1,288 Å&sup3; for a 5-nt loop; 0/60 clash-free rigid directions at 8–15 Å). Fair nuance: a connected 10,141 Å&sup3; corridor opens outward toward the shoulder if the 30S latch remodels dramatically.</li>
+            <li><strong>Sequential double-stepping:</strong> Needs an invariant 21.7–22.3 Å separation while holding the CCA end at ~77–82 Å; known mimics (cricket paralysis virus IRES [<code>CrPV IRES</code>], phage T4 <code>gp60</code>) vacate the A-site before peptide-bond formation.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sub-title">Precedent literature status</h3>
+          <ul>
+            <li>All 20 cited references verify cleanly, with zero 2024–2026 papers or preprints describing viral two-looped tRNAs.</li>
+            <li>Seligmann's expanded-codon and "pocketknife tRNA" papers show 51.6% to 90.9% self-citations (18/30 "independent" cites of 2013 are unrelated 2024 Russian conference abstracts) and zero wet-lab replications. Hirose 2015 explicitly notes no direct evidence exists.</li>
+            <li>Anderson 2002 tested 2-, 3-, 4-, 5-, and 6-base codons with expanded single-loop tRNAs; only 3, 4, and 5 nt succeeded, while 6-base codons failed. Manning &amp; Atkins 2022 remains an unpublished bioRxiv preprint.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script>
+const btns = document.querySelectorAll('.tab-btn');
+const panels = document.querySelectorAll('.tab-panel');
+btns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    btns.forEach(b => b.classList.remove('active'));
+    panels.forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    const target = document.getElementById('tab-' + btn.dataset.tab);
+    if (target) target.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+test_type	motif	offset_or_dist	direction	n_poses_tested	n_lt_2_2	n_lt_2_6	n_lt_3_0	min_dist_A
+sanity_native_7K00_A_tRNA	loop_7nt	native_A_site	native	1	0	1	4	2.39
+sanity_native_7K00_A_tRNA	mini_ASL_11nt	native_A_site	native	1	0	1	4	2.39
+sanity_native_7K00_A_tRNA	full_ASL_17nt	native_A_site	native	1	0	1	4	2.39
+sanity_native_4L47_SufA6_4nt	SufA6_ASL_13nt_ordered	native_4nt_CCCU	native	1	1	2	5	2.04
+mrna_channel_placement	loop_7nt	+4nt (10.5A)	7K00_mRNA_nt_22|d_ribo=4.0A	48	24	43	56	0.77
+mrna_channel_placement	mini_ASL_11nt	+4nt (10.5A)	7K00_mRNA_nt_22|d_ribo=4.0A	48	40	57	78	0.31
+mrna_channel_placement	full_ASL_17nt	+4nt (10.5A)	7K00_mRNA_nt_22|d_ribo=4.0A	48	72	93	122	0.31
+mrna_channel_placement	loop_7nt	+5nt (13.7A)	7K00_mRNA_nt_23|d_ribo=3.8A	48	22	36	57	1.0
+mrna_channel_placement	mini_ASL_11nt	+5nt (13.7A)	7K00_mRNA_nt_23|d_ribo=3.8A	48	42	57	83	0.49
+mrna_channel_placement	full_ASL_17nt	+5nt (13.7A)	7K00_mRNA_nt_23|d_ribo=3.8A	48	97	126	141	0.19
+mrna_channel_placement	loop_7nt	+6nt (14.1A)	7K00_mRNA_nt_24|d_ribo=4.3A	48	10	21	32	0.48
+mrna_channel_placement	mini_ASL_11nt	+6nt (14.1A)	7K00_mRNA_nt_24|d_ribo=4.3A	48	31	51	68	0.42
+mrna_channel_placement	full_ASL_17nt	+6nt (14.1A)	7K00_mRNA_nt_24|d_ribo=4.3A	48	61	84	119	0.47
+mrna_channel_placement	loop_7nt	+8nt (23.5A)	extrapolated_+2nt_5.5A|d_ribo=4.3A	48	46	56	73	0.29
+mrna_channel_placement	mini_ASL_11nt	+8nt (23.5A)	extrapolated_+2nt_5.5A|d_ribo=4.3A	48	56	74	96	0.18
+mrna_channel_placement	full_ASL_17nt	+8nt (23.5A)	extrapolated_+2nt_5.5A|d_ribo=4.3A	48	117	136	158	0.32
+mrna_channel_placement	loop_7nt	+9nt (28.7A)	extrapolated_+3nt_5.5A|d_ribo=2.6A	48	55	76	86	0.3
+mrna_channel_placement	mini_ASL_11nt	+9nt (28.7A)	extrapolated_+3nt_5.5A|d_ribo=2.6A	48	97	125	142	0.22
+mrna_channel_placement	full_ASL_17nt	+9nt (28.7A)	extrapolated_+3nt_5.5A|d_ribo=2.6A	48	139	174	199	0.22
+mrna_channel_placement	loop_7nt	+11nt (39.3A)	extrapolated_+5nt_5.5A|d_ribo=0.7A	48	102	117	125	0.31
+mrna_channel_placement	mini_ASL_11nt	+11nt (39.3A)	extrapolated_+5nt_5.5A|d_ribo=0.7A	48	135	162	189	0.21
+mrna_channel_placement	full_ASL_17nt	+11nt (39.3A)	extrapolated_+5nt_5.5A|d_ribo=0.7A	48	140	167	179	0.21
+mrna_channel_placement	loop_7nt	+12nt (44.6A)	extrapolated_+6nt_5.5A|d_ribo=1.5A	48	86	99	110	0.13
+mrna_channel_placement	mini_ASL_11nt	+12nt (44.6A)	extrapolated_+6nt_5.5A|d_ribo=1.5A	48	92	110	124	0.13
+mrna_channel_placement	full_ASL_17nt	+12nt (44.6A)	extrapolated_+6nt_5.5A|d_ribo=1.5A	48	103	118	125	0.26
+mrna_channel_placement	loop_7nt	+15nt (60.9A)	extrapolated_+9nt_5.5A|d_ribo=8.6A	48	0	0	0	3.24
+mrna_channel_placement	mini_ASL_11nt	+15nt (60.9A)	extrapolated_+9nt_5.5A|d_ribo=8.6A	48	0	0	0	3.24
+mrna_channel_placement	full_ASL_17nt	+15nt (60.9A)	extrapolated_+9nt_5.5A|d_ribo=8.6A	48	0	0	0	3.24
+fibonacci_shell_best_of_60x12	loop_7nt	12A	free2.2=0/60,free2.6=0/60,dCCA=85.78A,nn=Y:U33(6.4A)	720	10	19	31	0.93
+fibonacci_shell_best_of_60x12	loop_7nt	16A	free2.2=0/60,free2.6=0/60,dCCA=77.44A,nn=A:G517(4.4A)	720	9	15	17	1.04
+fibonacci_shell_best_of_60x12	loop_7nt	20A	free2.2=1/60,free2.6=1/60,dCCA=76.87A,nn=A:C519(5.9A)	720	0	0	4	2.68
+fibonacci_shell_best_of_60x12	loop_7nt	24A	free2.2=4/60,free2.6=4/60,dCCA=88.8A,nn=A:C1210(8.0A)	720	0	0	0	4.12
+fibonacci_shell_best_of_60x12	loop_7nt	28A	free2.2=7/60,free2.6=5/60,dCCA=80.09A,nn=Y:C28(10.6A)	720	0	0	0	7.2
+fibonacci_shell_best_of_60x12	loop_7nt	32A	free2.2=9/60,free2.6=6/60,dCCA=76.4A,nn=L:LYS108(12.3A)	720	0	0	0	8.55
+fibonacci_shell_best_of_60x12	mini_ASL_11nt	12A	free2.2=0/60,free2.6=0/60,dCCA=79.8A,nn=Y:C30(4.2A)	720	20	33	39	0.97
+fibonacci_shell_best_of_60x12	mini_ASL_11nt	16A	free2.2=0/60,free2.6=0/60,dCCA=77.44A,nn=A:G517(4.4A)	720	9	15	17	1.04
+fibonacci_shell_best_of_60x12	mini_ASL_11nt	20A	free2.2=1/60,free2.6=1/60,dCCA=76.87A,nn=A:C519(5.9A)	720	0	0	4	2.68
+fibonacci_shell_best_of_60x12	mini_ASL_11nt	24A	free2.2=4/60,free2.6=4/60,dCCA=79.72A,nn=Y:C28(7.5A)	720	0	0	0	4.11
+fibonacci_shell_best_of_60x12	mini_ASL_11nt	28A	free2.2=7/60,free2.6=4/60,dCCA=80.09A,nn=Y:C28(10.6A)	720	0	0	0	7.2
+fibonacci_shell_best_of_60x12	mini_ASL_11nt	32A	free2.2=8/60,free2.6=6/60,dCCA=76.4A,nn=L:LYS108(12.3A)	720	0	0	0	5.86
+fibonacci_shell_best_of_60x12	full_ASL_17nt	12A	free2.2=0/60,free2.6=0/60,dCCA=79.8A,nn=Y:C30(4.2A)	720	20	33	39	0.97
+fibonacci_shell_best_of_60x12	full_ASL_17nt	16A	free2.2=0/60,free2.6=0/60,dCCA=77.44A,nn=A:G517(4.4A)	720	9	15	17	1.04
+fibonacci_shell_best_of_60x12	full_ASL_17nt	20A	free2.2=1/60,free2.6=1/60,dCCA=76.87A,nn=A:C519(5.9A)	720	0	0	4	2.68
+fibonacci_shell_best_of_60x12	full_ASL_17nt	24A	free2.2=4/60,free2.6=4/60,dCCA=79.72A,nn=Y:C28(7.5A)	720	0	0	0	4.11
+fibonacci_shell_best_of_60x12	full_ASL_17nt	28A	free2.2=7/60,free2.6=4/60,dCCA=80.09A,nn=Y:C28(10.6A)	720	0	0	0	7.2
+fibonacci_shell_best_of_60x12	full_ASL_17nt	32A	free2.2=8/60,free2.6=6/60,dCCA=76.4A,nn=L:LYS108(12.3A)	720	0	0	0	4.99

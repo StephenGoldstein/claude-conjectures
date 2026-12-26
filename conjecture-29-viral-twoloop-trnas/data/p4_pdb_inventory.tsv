@@ -1,0 +1,21 @@
+pdb_id	category	role	method	resolution_A	release_date	cif_gz_MB	title
+7K00	bacterial_70S	E. coli 70S high-res A/P-tRNA + 28-nt mRNA	ELECTRON MICROSCOPY	1.98	2020-09-23	3.34	Structure of the Bacterial Ribosome at 2 Angstrom Resolution
+4V6F	bacterial_70S	T. thermophilus 70S A/P/E-tRNA + 30-nt mRNA	X-RAY DIFFRACTION	3.1	2014-07-09	7.8	Elongation complex of the 70S ribosome with three tRNAs and mRNA.
+8HTZ	bacterial_70S_archaeal_tRNA	E. coli 70S + H. marismortui tRNA-Ile2 + 48-nt mRNA	ELECTRON MICROSCOPY	2.4	2024-04-03	3.1	E. coli 70S ribosome complexed with H. marismortui tRNA_Ile2 bearing agm2C34 in classical state
+7ZHG	archaeal_30S	P. abyssi archaeal 30S + 17-nt mRNA + Met-tRNAiMet	ELECTRON MICROSCOPY	2.25	2022-06-29	1.44	High-resolution cryo-EM structure of Pyrococcus abyssi 30S ribosomal subunit bound to mRNA and initiator tRNA anticodon stem-loop
+9SRE	archaeal_70S	P. abyssi archaeal 70S + E-site tRNA-Met	ELECTRON MICROSCOPY	2.11	2026-07-22	4.97	Cryo-EM structure of P. abyssi 70S ribosome in complex with hibernation factor HibA (PTC conformation with E-site tRNA)
+6Y0G	eukaryotic_80S_surrogate	Human 80S classical-PRE A/P/E-tRNA + 28-nt mRNA	ELECTRON MICROSCOPY	3.2	2020-04-15	4.67	Structure of human ribosome in classical-PRE state
+4L47	quadruplet_frameshift	T. thermophilus 70S + SufA6 ASL on 4-nt CCC-U codon	X-RAY DIFFRACTION	3.22000098079	2014-08-06	6.43	Crystal Structure of Frameshift Suppressor tRNA SufA6 Bound to Codon CCC-U on the Ribosome
+2UXC	quadruplet_frameshift	T. thermophilus 30S + extended ASL on 4-nt UCGU	X-RAY DIFFRACTION	2.9	2007-05-08	1.19	Crystal structure of an extended tRNA anticodon stem loop in complex with its cognate mRNA UCGU in the context of the Thermus thermophilus 30S subunit.
+5NP6	bypass_gp60	E. coli 70S prior to T4 gp60 50-nt bypassing	ELECTRON MICROSCOPY	3.6	2017-06-14	3.63	70S structure prior to bypassing
+6D90	mimic_CrPV_IRES	Mammalian 80S + double-translocated CrPV IRES	ELECTRON MICROSCOPY	3.2	2018-06-06	5.56	Mammalian 80S ribosome with a double translocated CrPV-IRES, P-site tRNA and eRF1.
+4V84	mimic_CrPV_IRES	T. thermophilus 70S + CrPV IGR IRES domain 3	X-RAY DIFFRACTION	3.4	2014-07-09	7.1	Crystal structure of a complex containing domain 3 of CrPV IGR IRES RNA bound to the 70S ribosome.
+1SER	typeII_tRNA	T. thermophilus tRNA-Ser (long variable arm, partial crystal coords)	X-RAY DIFFRACTION	2.9	1994-04-30	0.2	THE 2.9 ANGSTROMS CRYSTAL STRUCTURE OF T. THERMOPHILUS SERYL-TRNA SYNTHETASE COMPLEXED WITH TRNA SER
+4ARC	typeII_tRNA	E. coli tRNA-Leu5 (long variable arm, AC loop disordered)	X-RAY DIFFRACTION	2.0	2012-06-13	0.22	Ternary complex of E. coli leucyl-tRNA synthetase, tRNA(leu) and leucine in the editing conformation
+3A3A	typeII_tRNA	Human tRNA-Sec (extra-long variable arm, 90 nt)	X-RAY DIFFRACTION	3.1	2009-08-11	0.05	Crystal structure of human selenocystine tRNA
+3RG5	typeII_tRNA	Mouse tRNA-Sec (2.0 A, long variable arm, 86 nt)	X-RAY DIFFRACTION	2.0	2011-06-08	0.1	Crystal Structure of Mouse tRNA(Sec)
+3ADD	typeII_tRNA	Archaeal/euk? M. jannaschii tRNA-Sec (2.4 A, 92 nt)	X-RAY DIFFRACTION	2.4	2010-07-28	0.21	Crystal structure of O-phosphoseryl-tRNA kinase complexed with selenocysteine tRNA and AMPPNP (crystal type 3)
+2BTE	typeII_tRNA	T. thermophilus tRNA-Leu (2.9 A, 83 nt)	X-RAY DIFFRACTION	2.9	2005-09-15	0.45	Thermus thermophilus Leucyl-tRNA synthetase complexed with a tRNAleu transcript in the post-editing conformation and a post- transfer editing substrate analogue
+1WZ2	typeII_tRNA	P. horikoshii archaeal tRNA-Leu (3.21 A, 88 nt)	X-RAY DIFFRACTION	3.21	2005-09-06	0.48	The crystal structure of Leucyl-tRNA synthetase and tRNA(leucine) complex
+1EHZ	canonical_tRNA	Yeast tRNA-Phe (canonical single-loop, 76 nt)	X-RAY DIFFRACTION	1.93	2000-10-02	0.06	The crystal structure of yeast phenylalanine tRNA at 1.93 A resolution
+4TRA	canonical_tRNA	Yeast tRNA-Phe (classic reference, 76 nt)	X-RAY DIFFRACTION	3.0	1987-11-06	0.06	RESTRAINED REFINEMENT OF TWO CRYSTALLINE FORMS OF YEAST ASPARTIC ACID AND PHENYLALANINE TRANSFER RNA CRYSTALS
