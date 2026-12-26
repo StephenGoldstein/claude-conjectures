@@ -55,9 +55,9 @@ sub { vertical-align: -0.22em; }
 
 .sticky-nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.98); border-bottom: 1px solid var(--rule); }
 .nav-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
-.tab-strip { display: flex; align-items: center; gap: 18px; overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none; }
+.tab-strip { display: flex; align-items: center; gap: 16px; overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none; }
 .tab-strip::-webkit-scrollbar { display: none; }
-.tab-btn { appearance: none; background: none; border: none; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 12px 0 11px; font-family: var(--sans); font-size: 12.8px; font-weight: 500; color: var(--ink-3); cursor: pointer; white-space: nowrap; transition: color 0.12s ease, border-color 0.12s ease; }
+.tab-btn { appearance: none; background: none; border: none; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 12px 0 11px; font-family: var(--sans); font-size: 12.6px; font-weight: 500; color: var(--ink-3); cursor: pointer; white-space: nowrap; transition: color 0.12s ease, border-color 0.12s ease; }
 .tab-btn:hover { color: var(--ink); }
 .tab-btn.active { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
 .nav-links-ext { display: flex; gap: 12px; font-size: 12px; color: var(--ink-3); flex-shrink: 0; }
@@ -160,13 +160,15 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
   <div class="container">
     <div class="masthead-inner">
       <div class="masthead-kicker">Claude Conjectures Audit &middot; Genome Gazing #216 &middot; Interactive Supplement</div>
-      <h1 class="masthead-title">Asgard archaeal RNA viruses: Lineage 1 is a genuine dsRNA virus linked to SOKP01 by spacers and translation, while Lineage 2, ecology, and HrAgo1 RNAi fall short</h1>
+      <h1 class="masthead-title">Asgard archaeal RNA viruses: Lineage 1 is a bona fide marine and sediment dsRNA virus with SOKP01 spacer and translation links, yet infection, eukaryotic ancestry, Lineage 2, and HrAgo1 RNAi fall short</h1>
       <div class="masthead-meta">
-        <span>2026-12-25</span>
+        <span>2026-12-26</span>
         <span class="meta-sep">&middot;</span>
-        <span>Lineage 1 virus &amp; translation: <span class="conf-hi">Supported</span></span>
+        <span>Lineage 1 virus &amp; translation: <span class="conf-hi">Confirmed viral</span></span>
         <span class="meta-sep">&middot;</span>
-        <span>Productive infection &amp; Lineage 2: <span class="conf-mod">Unproven</span></span>
+        <span>Deep origin (36/36 AU): <span class="conf-low">Unidentifiable</span></span>
+        <span class="meta-sep">&middot;</span>
+        <span>Infection &amp; Lineage 2: <span class="conf-mod">Unproven</span></span>
         <span class="meta-sep">&middot;</span>
         <span>Follow-up #1 (HrAgo1): <span class="conf-low">Absent (0/196)</span></span>
         <span class="meta-sep">&middot;</span>
@@ -185,8 +187,9 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
         <button class="tab-btn" data-tab="tab-virome">3. Virome &amp; dsRNA</button>
         <button class="tab-btn" data-tab="tab-translation">4. Translation Signals</button>
         <button class="tab-btn" data-tab="tab-ecology">5. Ecology &amp; Follow-ups</button>
-        <button class="tab-btn" data-tab="tab-figures">6. Figures (1&ndash;4)</button>
-        <button class="tab-btn" data-tab="tab-caveats">7. Caveats &amp; Tests</button>
+        <button class="tab-btn" data-tab="tab-origin">6. Origin, FLDS &amp; AF3</button>
+        <button class="tab-btn" data-tab="tab-figures">7. Figures (1&ndash;5)</button>
+        <button class="tab-btn" data-tab="tab-caveats">8. Caveats &amp; Tests</button>
       </div>
       <div class="nav-links-ext">
         <a href="https://conjectures.claude.com/genome-gazing/216" target="_blank" rel="noopener">Original #216</a>
@@ -203,7 +206,7 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
     <div class="claim-box">
       <div class="claim-box-kicker">What Conjecture #216 Claims</div>
       <h2>Could two sediment RNA virus lineages infect Asgard archaea?</h2>
-      <p>No RNA virus has ever been isolated from an archaeon, including Asgard archaea (the closest known prokaryotic relatives of eukaryotes). Anthropic's Conjecture #216 proposes that an uncultured marine and marsh sediment family of Asgard archaea called <strong>SOKP01</strong> (GTDB family <code>f__SOKP01</code>, class Lokiarchaeia) hosts two lineages of double-stranded RNA (dsRNA) viruses: a novel segmented lineage (<strong>Lineage 1</strong>) and an unnamed family of <em>Durnavirales</em> (<strong>Lineage 2</strong>).</p>
+      <p>No RNA virus has ever been isolated from an archaeon, including Asgard archaea (the closest known prokaryotic relatives of eukaryotes). Anthropic's Conjecture #216 proposes that an uncultured marine and marsh sediment family of Asgard archaea called <strong>SOKP01</strong> (GTDB family SOKP01, class Lokiarchaeia) hosts two lineages of double-stranded RNA (dsRNA) viruses: a novel segmented lineage (<strong>Lineage 1</strong>) and an unnamed family of <em>Durnavirales</em> (<strong>Lineage 2</strong>). If true, early eukaryotes could have inherited RNA viruses from their archaeal ancestors rather than solely from bacteria.</p>
       <div class="claim-grid">
         <div>
           <h3>Anthropic's Four Core Lines of Evidence</h3>
@@ -227,28 +230,31 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
     <div class="metrics-strip">
       <div><div class="metric-val">51.8% / 58.5%</div><div class="metric-lbl">Lineage 1 Minus-Strand</div><div class="metric-sub">2 stranded studies vs. 0.0% in native mRNAs</div></div>
       <div><div class="metric-val">27 / 33 (81.8%)</div><div class="metric-lbl">Silent Codon-3 Bias</div><div class="metric-sub">10 dedup sites (P = 1.42e-8); 0/6,408 decoys</div></div>
-      <div><div class="metric-val">0 / 196</div><div class="metric-lbl">Fused RT-Cas1 in SOKP01</div><div class="metric-sub">Verified RT depleted (15.3% vs. 43.8%)</div></div>
-      <div><div class="metric-val">#1 of 82</div><div class="metric-lbl">Lineage 1 Codon Match</div><div class="metric-sub">SOKP01 ranks #1 (r = 0.955; GC3 r = 0.848)</div></div>
-      <div><div class="metric-val">rho = &minus;0.05</div><div class="metric-lbl">SOKP01 After Depth Control</div><div class="metric-sub">Lineage 1 tracks sediment depth (rho = 0.913)</div></div>
+      <div><div class="metric-val">36 / 36</div><div class="metric-lbl">AU Topologies Unrejected</div><div class="metric-sub">p-AU 0.106&ndash;0.773; 94.1% pairs saturated</div></div>
+      <div><div class="metric-val">0 Asgard 16S</div><div class="metric-lbl">Marine Sister Habitat</div><div class="metric-sub">PRJDB5090 0 m surface water (1.29M contigs)</div></div>
+      <div><div class="metric-val">pLDDT 74.9</div><div class="metric-lbl">ORF1 C2HC Zinc Finger</div><div class="metric-sub">Folded de novo (MSA 1); RdRps collapse (27&ndash;33)</div></div>
       <div><div class="metric-val">0 / 196</div><div class="metric-lbl">HrAgo1 Enzyme in SOKP01</div><div class="metric-sub">vs. 2/26 other Lokiarchaeia (P = 0.013)</div></div>
     </div>
 
     <div class="ed-note ed-note-indigo" style="margin-top:0;">
-      <p style="margin:0 0 8px;"><strong>Lineage 1 is the genuinely intriguing candidate:</strong> a novel dsRNA virus absent from sediment DNA, backed by a real SOKP01 chromosomal CRISPR spacer match (<code>GCA_019057865.1</code> 87.5-kb chromosome, 3/3 silent third-codon mismatches; 81.8% pos-3 bias across 10 dedup sites, <em>P</em> = 1.42 &times; 10<sup>&minus;8</sup>; 0/6,408 decoys; 0/9,436 competing hits across 9 other sediment clades), archaeal-leaning ribosome-binding motifs (dinucleotide <code>GGTGA</code> share 0.313&ndash;0.568, Thermotogota bacteria the only RBS overlap), and SOKP01 #1/82 on codon usage. Still, active archaeal infection remains unproven because only 1 confirmed Lineage 1 RdRp hit appears in clean GTDB MAGs (0 at &le; 2 mm), SOKP01 lacks fused <code>RT-Cas1</code> (only 2/196 unfused RT+<code>Cas1</code>, and RT/<code>Cas1</code> are depleted vs. other Lokiarchaeia), Aarhus Bay co-occurrence tracks sediment depth rather than SOKP01 (partial <em>&rho;</em> = &minus;0.050), and syntrophic neighbors can acquire spacers without being infected.</p>
+      <p style="margin:0 0 8px;"><strong>Lineage 1 is a bona fide marine and sediment dsRNA virus with intriguing SOKP01 host links, yet neither productive archaeal infection nor ancestral eukaryotic origin is established:</strong> calibrated viral RdRp profiles (11/11 ordered Motif B-before-C; 0 shuffled/ORF1/non-RT cellular hits), an invariant <code>D-x4-E</code> Motif A, and a physically purified marine dsRNA sister clade (<code>PRJDB5090</code>, recovered by fragmented and primer-ligated dsRNA sequencing, FLDS) exclude a cellular artifact, while a real 87.5-kb SOKP01 chromosomal CRISPR spacer (<code>GCA_019057865.1</code>, 3/3 silent third-codon mismatches; 81.8% pos-3 across 10 dedup sites, <em>P</em> = 1.42 &times; 10<sup>&minus;8</sup>), archaeal-leaning ribosome-binding motifs (dinucleotide <code>GGTGA</code> share 0.313&ndash;0.568), and SOKP01 #1/82 relative synonymous codon usage (RSCU) fit support a prokaryotic/archaeal link. Still, active archaeal infection remains unproven because SOKP01 lacks fused <code>RT-Cas1</code> (0/196; verified RT/<code>Cas1</code> depleted), Aarhus Bay co-occurrence tracks depth rather than SOKP01 (partial <em>&rho;</em> = &minus;0.050), syntrophic exposure cannot be excluded, and the marine FLDS sister clade lives in oxygenated 0 m surface water with 0 Asgard 16S hits. Moreover, sequence phylogenetics cannot place Lineage 1 relative to eukaryotic RNA viruses (36/36 approximately unbiased, AU, topology tests unrejected, <em>p</em>-AU = 0.106&ndash;0.773), and default AlphaFold 3 predictions fail global QC from multiple sequence alignment (MSA) starvation (low predicted local distance difference test, pLDDT, predicted template modeling score, pTM, and high predicted aligned error, PAE) while still folding a real C-terminal <code>C2HC</code> zinc finger in ORF1.</p>
       <p style="margin:0 0 8px;"><strong>Lineage 2 lacks reproducible archaeal host evidence in the published datasets:</strong> the sediment <em>Durnavirales</em> in these 19 runs are bona fide dsRNA viruses, yet there is no reproducible evidence here that their host is an archaeon rather than a bacterium (or eukaryote). Zero of 1,602 SOKP01 MAG spacers (and zero shattered Aarhus Bay DNA unitig spacers across 27.7M contigs, where 16/16 Lokiarchaeia CRISPR fragments break to 38&ndash;590 bp) hit any of the 621 <em>Durnavirales</em>/<code>RdRP_4</code> contigs; Anthropic's own Lineage 2 CRISPR case was only 3 spacers (2 flagged weaker) from unlisted donors; and across all 391 <em>Durnavirales</em> contigs (40 clusters) in the 19 listed runs, zero cohesive clades reproduce Anthropic's 0.72 archaeal <code>GGTGA</code> share under exact dinucleotide shuffling (0.119 pooled; 0.021 on RdRp first-ATG; 0.000 across all 203 non-picobirnavirus <em>Durnavirales</em>; 0.079&ndash;0.243 in 188 <em>Picobirnaviridae</em>), whereas Anthropic's reversed-string mirror control flips all 391 <em>Durnavirales</em> straight to <strong>1.000</strong>.</p>
       <p style="margin:0;"><strong>Follow-ups:</strong> Follow-up #1 (<code>HrAgo1</code> RNAi) fails in SOKP01 (0/196 vs. 2/26 other Lokiarchaeia, <em>P</em> = 0.0132), while Follow-up #2 (protrusion-mediated spread) remains genomically plausible (98&ndash;100% actin/ESCRT toolkit + 0/31 viral lysis HMMs) yet experimentally untested.</p>
     </div>
 
     <div class="sec-header">
       <h2 class="sec-title">Pillar-by-pillar debrief</h2>
-      <p class="sec-sub">Select a pillar to compare what Anthropic claimed and caveated against what we tested and what held up or broke.</p>
+      <p class="sec-sub">Select any of the seven pillars to compare what Anthropic claimed and caveated against what we tested and what held up or broke.</p>
     </div>
 
     <div class="ctl-row" id="debriefBtns">
       <button class="ctl-btn active" data-db="p1">Pillar 1: CRISPR &amp; RT</button>
       <button class="ctl-btn" data-db="p2">Pillar 2: Virome &amp; dsRNA</button>
-      <button class="ctl-btn" data-db="p3">Pillar 3: Translation Signals</button>
+      <button class="ctl-btn" data-db="p3">Pillar 3: Translation</button>
       <button class="ctl-btn" data-db="p4">Pillar 4: Ecology &amp; Follow-ups</button>
+      <button class="ctl-btn" data-db="p5">Pillar 5: Saturation &amp; AU</button>
+      <button class="ctl-btn" data-db="p6">Pillar 6: RdRp &amp; Marine FLDS</button>
+      <button class="ctl-btn" data-db="p7">Pillar 7: AlphaFold 3 &amp; ORF1</button>
     </div>
     <div id="debriefPanel"></div>
 
@@ -270,7 +276,7 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
             <tr class="row-tint">
               <td><strong>2. Viral phylogeny, dsRNA &amp; DNA absence</strong></td>
               <td>Novel segmented Lineage 1 + unnamed <em>Durnavirales</em> Lineage 2; 40&ndash;59% minus-strand in <code>SRR11829260</code> vs. 0.3% 16S; absent from 49 sediment DNA assemblies.</td>
-              <td>56 Lineage 1 contigs (15 complete 4-ORF, monophyletic 94/91, conserved <code>ILGDD</code> Motif C, 0/13 Pfam RdRp hits) + 35 curated <em>Durnavirales</em>. Independent R2 minus-strand hits 51.8% (<code>SRR11829260</code>) &amp; 58.5% (<code>SRR7286715</code>) vs. 0.0% native mRNA (0/425). Zero viral hits in 27.7M Aarhus Bay DNA contigs or 2M raw reads; 0/31 capsid/lysis HMM hits.</td>
+              <td>56 Lineage 1 contigs (15 complete 4-ORF, monophyletic 94/91, invariant <code>D-x4-E</code> Motif A &amp; <code>ILGDD</code> Motif C, 0/13 Pfam RdRp hits) + 35 curated <em>Durnavirales</em>. Independent R2 minus-strand hits 51.8% (<code>SRR11829260</code>) &amp; 58.5% (<code>SRR7286715</code>) vs. 0.0% native mRNA (0/425). Zero viral hits in 27.7M Aarhus Bay DNA contigs or 2M raw reads; 0/31 capsid/lysis HMM hits.</td>
               <td><span class="rating rating-high">Supported</span><span class="rating-sub">Confirmed novel dsRNA</span></td>
             </tr>
             <tr>
@@ -284,6 +290,24 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
               <td>Present in 165/168 virus+ libraries (caveated shared habitat); Lokiarchaeia dominates blind searches (caveated oversampling). F#1: <code>HrAgo1</code> RNAi; F#2: cytoplasmic bridges.</td>
               <td>Lineage 1 tracks Aarhus Bay depth (<em>&rho;</em> = 0.913); SOKP01 partial <em>&rho;</em> = &minus;0.050 (<em>P</em> = 0.87); virus-rich <code>SRR26215708</code> &amp; <code>DRR851383</code> have 0 SOKP01 contigs. Strict CRISPR hits stay SOKP01-only across 664 genomes despite 2.20 spacers/Mb. <strong>F#1 fails:</strong> 0/196 <code>HrAgo1</code> (<em>P</em> = 0.0132). <strong>F#2 open:</strong> 98&ndash;100% protrusion/ESCRT toolkit retained.</td>
               <td><span class="rating rating-low">F#1 Fails</span><span class="rating-sub">Ecology null; F#2 open</span></td>
+            </tr>
+            <tr>
+              <td><strong>5. <em>Orthornavirae</em> saturation &amp; AU topology tests</strong></td>
+              <td>Significance claim: early eukaryotes could have inherited RNA viruses from their Asgard archaeal ancestors.</td>
+              <td>Across 113 RdRps spanning all 5 phyla (+ 4 RT outgroups), L1 vs. phyla identity is 11.6&ndash;13.1%, 63.7% untrimmed (35.4% trimmed) fail chi-squared homogeneity, 94.1% of pairs exceed the 5.0 subs/site ceiling (L1 stem 2.12 subs/site, 88% multiple-hit saturation), and 4/5 ICTV phyla fail monophyly. Across 4 suites, <strong>36/36 constrained AU topologies cannot be rejected</strong> (<em>p</em>-AU = 0.106&ndash;0.773; <em>Cystoviridae</em> 0.237&ndash;0.464; basal-to-eukaryotes 0.149&ndash;0.365).</td>
+              <td><span class="rating rating-low">Unidentifiable</span><span class="rating-sub">Sequence trees saturated</span></td>
+            </tr>
+            <tr class="row-tint">
+              <td><strong>6. RdRp authenticity, Motif A &amp; marine FLDS clade</strong></td>
+              <td>Lineage 1 encodes a genuine viral RdRp missed by Pfam HMMs (needs ruling out a <em>Taraviricota</em>-style cellular artifact).</td>
+              <td>Hits 3 calibrated RdRp DBs (<code>palm_annot</code>, <code>RdRp-scan</code>, Olendraite 2023; 11/11 ordered B-before-C; 0 shuffled, 0 ORF1, 0 non-RT cellular hits; uncalibrated <code>NeoRdRp2</code> fails raw specificity); 0 non-repeat cellular hits in 29 completed EBI HMMER runs. 17/17-invariant <code>D-x4-E</code> Motif A (<code>A-B-C</code>, 28&ndash;38 aa spacing). All 17 match purified <code>C-A-B</code> marine FLDS dsRNA viruses (<code>GBH21712.1</code>/<code>GBH21828.1</code>, <code>PRJDB5090</code>) from oxygenated 0 m coastal water with <strong>0 Asgard 16S hits</strong> (1.29M contigs), &lt; 0.2 &mu;m virions, 0 <code>GGTGA</code>, and &minus;0.194 <code>MK-D1</code> RSCU.</td>
+              <td><span class="rating rating-high">Confirmed Viral</span><span class="rating-sub">Non-Asgard marine sister</span></td>
+            </tr>
+            <tr>
+              <td><strong>7. Direct AlphaFold 3 QC &amp; ORF1 folding</strong></td>
+              <td>Can direct 3D folding bypass sequence saturation for phylum placement or detect a hidden virion capsid fold in ORF1?</td>
+              <td>All 4 default AF3 Server models fail M&ouml;nttinen (2026) QC from MSA starvation (paired MSA 1&ndash;6, unpaired 1&ndash;8; mean pLDDT 27.4&ndash;33.0, 91.3&ndash;100.0% &lt; 50, pTM 0.15&ndash;0.22, triad RMSD 3.13&ndash;7.69 &Aring; vs. 0.63&ndash;1.27 &Aring; in controls, 0 Foldseek viral RdRp/capsid hits). <strong>Real ORF1 discovery:</strong> residues 566&ndash;586 fold de novo (MSA 1, pLDDT 74.9, max 81.8, PAE 2.51 &Aring;) into a tetrahedral <strong><code>C2HC</code> zinc finger</strong> (TM = 0.694, RMSD = 1.24 &Aring; to <code>AF-A0A957S1Q9-F1</code>; separate <code>bfvd_v3</code> hit <code>A0A4D6DSR8</code> prob 0.949; <code>H594</code> 18.3 &Aring; away).</td>
+              <td><span class="rating rating-mod">MSA-Limited</span><span class="rating-sub">ORF1 C2HC ZnF resolved</span></td>
             </tr>
           </tbody>
         </table>
@@ -345,7 +369,7 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
       </div>
       <div>
         <h3>What held up vs. what broke</h3>
-        <p><strong>Held up strongly:</strong> 56 Lineage 1 contigs (15 complete 4-ORF genomes) form a novel Riboviria clade with conserved <code>ILGDD</code> Motif C. Near-50:50 minus-strand reads replicate across three studies (51.8% &amp; 58.5% for Lineage 1 vs. 0.0% in 425 native mRNAs), with 0/91 viral contigs in Aarhus Bay DNA and 0/31 capsid/lysis HMM hits. Residual <em>E. coli</em> 16S rRNA proved unreliable as a strandedness control in depleted libraries.</p>
+        <p><strong>Held up strongly:</strong> 56 Lineage 1 contigs (15 complete 4-ORF genomes) form a novel Riboviria clade with an invariant <code>D-x4-E</code> Motif A in canonical <code>A-B-C</code> order (Tab 6) and conserved <code>ILGDD</code> Motif C. Near-50:50 minus-strand reads replicate across three studies (51.8% &amp; 58.5% for Lineage 1 vs. 0.0% in 425 native mRNAs), with 0/91 viral contigs in Aarhus Bay DNA and 0/31 capsid/lysis HMM hits. Residual <em>E. coli</em> 16S rRNA proved unreliable as a strandedness control in depleted libraries.</p>
       </div>
     </div>
     <div class="fig-frame">
@@ -421,7 +445,7 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
       <div>
         <h3>Follow-up #2: Cytoplasmic Bridges &amp; Protrusions</h3>
         <p>Across all 196 SOKP01 MAGs, the <em>Ca. Lokiarchaeum ossiferum</em> cytoskeleton and ESCRT toolkit is nearly universal: Lokiactin (196/196, 100.0%), Asgard-divergent profilin (195/196, 99.5%), gelsolin (192/196, 98.0%), ESCRT-III/Snf7 (194/196, 99.0%), and Vps4 (196/196, 100.0%).</p>
-        <p>Combined with 0/31 detectable capsid or lysis HMM hits in Lineage 1, persistent non-lytic intracellular transmission is genomically plausible, yet genomics alone cannot test whether SOKP01 protrusions form continuous cytoplasmic bridges or actually traffic dsRNA viruses.</p>
+        <p>Combined with 0/31 detectable capsid or lysis HMM hits in Lineage 1 (and an MSA-starved N-terminal 544-aa ORF1 core in AlphaFold 3, Tab 6), persistent non-lytic intracellular transmission remains genomically plausible, yet genomics alone cannot test whether SOKP01 protrusions form continuous cytoplasmic bridges that traffic viral RNA.</p>
       </div>
     </div>
     <div class="sub-block">
@@ -433,21 +457,92 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
     </div>
   </section>
 
+  <section class="tab-panel" id="tab-origin">
+    <div class="sec-header">
+      <h2 class="sec-title">Pillars 5&ndash;7. Deep viral origin, RdRp authenticity, marine FLDS sisters, and AlphaFold 3</h2>
+      <p class="sec-sub">Directly testing whether eukaryotes could have inherited RNA viruses from Asgard archaea, ruling out a cellular RdRp artifact, profiling Lineage 1's purified marine dsRNA sister clade, and auditing direct AlphaFold 3 structures.</p>
+    </div>
+
+    <div class="trio-strip">
+      <div>
+        <h3>Pillar 5: Saturation &amp; AU Tests</h3>
+        <p>Across 113 RdRps spanning all 5 <em>Orthornavirae</em> phyla (+ 4 RT outgroups), L1 vs. phyla identity is 11.6&ndash;13.1%, 94.1% of pairs exceed Wolf et al. (2019)'s 5.0 subs/site ceiling, 63.7% untrimmed (35.4% trimmed) fail chi-squared homogeneity, and 4/5 ICTV phyla fail monophyly. Across 4 suites, <strong>36/36 constrained AU topologies cannot be rejected</strong> (<em>p</em>-AU = 0.106&ndash;0.773).</p>
+      </div>
+      <div>
+        <h3>Pillar 6: RdRp &amp; Marine FLDS Clade</h3>
+        <p>Calibrated RdRp HMMs (<code>palm_annot</code>, <code>RdRp-scan</code>, Olendraite 2023; 11/11 ordered B-before-C; 0 shuffled/ORF1/non-RT cellular hits) and 29 completed EBI HMMER runs rule out a cellular artifact. All 17 L1 RdRps carry an invariant <code>D-x4-E</code> Motif A (<code>A-B-C</code>) and match purified <code>C-A-B</code> marine FLDS dsRNA viruses (<code>GBH21712.1</code>/<code>GBH21828.1</code>, <code>PRJDB5090</code>) from oxygenated 0 m coastal water with <strong>0 Asgard 16S hits</strong> (1.29M contigs), &lt; 0.2 &mu;m extracellular virions, 0 <code>GGTGA</code>, and &minus;0.194 <code>MK-D1</code> RSCU.</p>
+      </div>
+      <div>
+        <h3>Pillar 7: AlphaFold 3 &amp; ORF1 ZnF</h3>
+        <p>All 4 default AlphaFold 3 Server models fail M&ouml;nttinen (2026) QC from MSA starvation (paired MSA 1&ndash;6, unpaired 1&ndash;8; pLDDT 27.4&ndash;33.0, 91.3&ndash;100.0% &lt; 50, triad RMSD 3.13&ndash;7.69 &Aring; vs. 0.63&ndash;1.27 &Aring; in controls, 0 Foldseek viral RdRp/capsid hits). Even at MSA 1, AF3 folds ORF1 residues 566&ndash;586 into a confident tetrahedral <strong><code>C2HC</code> zinc finger</strong> (pLDDT 74.9, max 81.8, PAE 2.51 &Aring;; TM 0.694, RMSD 1.24 &Aring; to <code>AF-A0A957S1Q9-F1</code>; separate <code>bfvd_v3</code> hit <code>A0A4D6DSR8</code> prob 0.949; <code>H594</code> 18.3 &Aring; away).</p>
+      </div>
+    </div>
+
+    <div class="fig-frame">
+      <img src="figures/fig5_saturation_flds_and_af3.png" alt="Figure 5: Orthornavirae AU topology unidentifiability, RdRp authenticity and marine FLDS clade, and AlphaFold 3 QC and ORF1 C2HC zinc finger" />
+      <div class="fig-cap"><strong>Figure 5.</strong> Five-phylum <em>Orthornavirae</em> constrained IQ-TREE 3 AU topology tests across 9 placements and 4 suites (<em>p</em>-AU = 0.106&ndash;0.773, 36/36 unrejected above 0.05; 94.1% of pairs &ge; 5.0 subs/site; 35.4% chi-squared fail) (<strong>a</strong>); calibrated RdRp pHMM hit rates (<code>palm_annot</code>, <code>RdRp-scan</code>, Olendraite 2023; 11/11 ordered B-before-C, 0 shuffled/ORF1/non-RT cellular hits) vs. uncalibrated <code>NeoRdRp2</code> (top) and GC3-controlled partial RSCU comparing Lineage 1 vs. coastal marine FLDS sister <code>BDQA01000270.1</code> (0 m seawater, 0 Asgard 16S in 1.29M contigs, &lt; 0.2 &mu;m virions, &minus;0.194 vs. Asgard <code>MK-D1</code>) (bottom) (<strong>b</strong>); per-residue AlphaFold 3 C-alpha pLDDT profiles showing MSA-starvation collapse across 3 Lineage 1 RdRps (paired MSA 1&ndash;6, unpaired 1&ndash;8; means 27.4&ndash;33.0) and ORF1 1&ndash;544 (27.5) vs. de novo folding of the C-terminal <code>C2HC</code> zinc finger (566&ndash;586, mean 74.9, max 81.8 at MSA 1) (<strong>c</strong>); and 3D superposition RMSD comparing 4-atom catalytic triad Kabsch RMSD of positive controls (0.63&ndash;1.27 &Aring;) and Foldseek TM-align validation of the ORF1 <code>C2HC</code> zinc finger to <code>AF-A0A957S1Q9-F1</code> (1.24 &Aring;, TM = 0.694; separate <code>bfvd_v3</code> viral hit <code>A0A4D6DSR8</code> prob 0.949) against unconverged Lineage 1 RdRp triads (3.13&ndash;7.69 &Aring;) (<strong>d</strong>).</div>
+    </div>
+
+    <div class="sub-block">
+      <div class="sub-head">
+        <h3 class="sub-title">Pillar 5. Constrained IQ-TREE 3 AU topology tests (36 / 36 unrejected)</h3>
+        <span class="sub-note">Switch suite below; all 9 topologies exceed the <em>p</em>-AU = 0.05 rejection cutoff in every suite</span>
+      </div>
+      <div class="ctl-row" id="auSuiteBtns">
+        <button class="ctl-btn active" data-suite="trim50_qpfam">50% Trim &middot; Q.PFAM+F+R6</button>
+        <button class="ctl-btn" data-suite="trim50_lg">50% Trim &middot; LG+F+R6</button>
+        <button class="ctl-btn" data-suite="trim70_qpfam">70% Trim &middot; Q.PFAM+F+R5</button>
+        <button class="ctl-btn" data-suite="rt_qpfam">RT-Rooted &middot; Q.PFAM+F+R6</button>
+      </div>
+      <div id="auBars"></div>
+    </div>
+
+    <div class="sub-block">
+      <div class="sub-head">
+        <h3 class="sub-title">Pillars 6 &amp; 7. Marine FLDS sister clade caveat and AlphaFold 3 structural summary</h3>
+        <span class="sub-note">PDB circular-permutation bias explained; default AF3 MSA-starvation vs. ORF1 C2HC zinc finger</span>
+      </div>
+      <div class="cols-2 prose">
+        <div>
+          <h3>Why Foldseek hits Birnaviridae VP1 on GBH21712.1 (and why that does not assign phylum)</h3>
+          <p>All 17 Lineage 1 RdRps match physically purified coastal marine dsRNA viruses <code>GBH21712.1</code> and <code>GBH21828.1</code> (Urayama et al. 2018, <code>PRJDB5090</code>; HMM <em>E</em> = 6.7 &times; 10<sup>&minus;25</sup>) that share the 4-ORF layout but carry a circularly permuted <code>C-A-B</code> palm. Precomputed AlphaFold DB model <code>AF-A0A2V0RJW6-F1</code> (catalytic palm pLDDT 82.0) hits <em>Birnaviridae</em> VP1 crystal structures in Foldseek (<code>3zed_A</code> prob = 0.990, core TM = 0.422 &lt; 0.50).</p>
+          <p>Because <em>Birnaviridae</em> VP1 represents virtually the only <code>C-A-B</code> RdRp crystal structure in <code>PDB100</code>, sequential Foldseek is structurally biased toward <em>Birnaviridae</em> on <code>C-A-B</code> queries. Combined with TM &lt; 0.50, this bridge confirms a genuine viral right-hand RRM RdRp fold without fixing Lineage 1's ICTV phylum.</p>
+        </div>
+        <div>
+          <h3>Direct AlphaFold 3 QC across all four Lineage 1 models</h3>
+          <div class="tbl-scroll">
+            <table class="booktabs">
+              <thead><tr><th>Model (Target)</th><th>MSA</th><th>Mean pLDDT</th><th>&lt; 50</th><th>pTM</th><th>Triad RMSD / Result</th></tr></thead>
+              <tbody>
+                <tr><td><code>SRR25689500_22760</code> RdRp</td><td>1 / 2</td><td>29.7</td><td>98.6%</td><td>0.22</td><td>4.65&ndash;4.97 &Aring; (FAIL)</td></tr>
+                <tr class="row-tint"><td><code>SRR31926116_17168</code> RdRp</td><td>1 / 1</td><td>27.4</td><td>100.0%</td><td>0.19</td><td>3.13&ndash;3.85 &Aring; (FAIL)</td></tr>
+                <tr><td><code>SRR11829260_46916</code> RdRp</td><td>6 / 8</td><td>33.0</td><td>94.3%</td><td>0.22</td><td>6.84&ndash;7.69 &Aring; (FAIL)</td></tr>
+                <tr class="row-tint"><td><code>SRR25689500_22760</code> ORF1 (1&ndash;544)</td><td>1 / 1</td><td>27.5</td><td>98.2%</td><td>0.15</td><td>0 capsid hits (FAIL)</td></tr>
+                <tr><td><strong><code>SRR25689500_22760</code> ORF1 (566&ndash;586)</strong></td><td>1 / 1</td><td><strong>74.9</strong></td><td><strong>0.0%</strong></td><td>&ndash;</td><td><strong>C2HC ZnF (TM 0.694, 1.24 &Aring;)</strong></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="tab-panel" id="tab-figures">
     <div class="sec-header">
-      <h2 class="sec-title">Publication Figures (1&ndash;4)</h2>
+      <h2 class="sec-title">Publication Figures (1&ndash;5)</h2>
       <p class="sec-sub">Click any figure to open high-resolution zoom. Pure white background, zero floating text boxes, vector SVGs and 300-DPI PNGs under <code>figures/</code>.</p>
     </div>
     <div class="fig-frame"><img src="figures/fig1_crispr_spacers_and_rt.png" alt="Figure 1" /><div class="fig-cap"><strong>Figure 1.</strong> Spacer-hit attrition and zero decoys (a), codon-position mismatch enrichment (b), verified RT/Cas prevalence (c), and donor contig validation (d).</div></div>
     <div class="fig-frame"><img src="figures/fig2_virome_phylogeny_and_dsrna.png" alt="Figure 2" /><div class="fig-cap"><strong>Figure 2.</strong> Polycistronic Lineage 1 vs. monocistronic <em>Durnavirales</em> architecture (a), RdRp divergence (b), 4-study R2 dsRNA strandedness (c), and Aarhus Bay DNA absence (d).</div></div>
     <div class="fig-frame"><img src="figures/fig3_translation_rbs_and_codons.png" alt="Figure 3" /><div class="fig-cap"><strong>Figure 3.</strong> 16S rRNA tail position-11 split (a), exact dinucleotide-null RBS benchmark (b), mirrored-frame null artifact (c), and GC3-controlled codon-usage host rankings (d).</div></div>
     <div class="fig-frame"><img src="figures/fig4_habitat_controls_and_followups.png" alt="Figure 4" /><div class="fig-cap"><strong>Figure 4.</strong> Aarhus Bay depth profiles (a), 19-run viral load vs. SOKP01 (b), competing-host CRISPR specificity (c), and Follow-ups #1 and #2 (d).</div></div>
+    <div class="fig-frame"><img src="figures/fig5_saturation_flds_and_af3.png" alt="Figure 5" /><div class="fig-cap"><strong>Figure 5.</strong> Five-phylum <em>Orthornavirae</em> AU topology tests (36/36 unrejected) (a), calibrated RdRp pHMMs vs. <code>NeoRdRp2</code> and marine FLDS sister <code>BDQA01000270.1</code> GC3-controlled RSCU (b), per-residue AlphaFold 3 pLDDT profiles showing MSA starvation vs. ORF1 <code>C2HC</code> zinc finger (c), and 3D catalytic triad vs. Foldseek zinc-finger RMSD validation (d).</div></div>
   </section>
 
   <section class="tab-panel" id="tab-caveats">
     <div class="sec-header">
       <h2 class="sec-title">Remaining open caveats and decisive tests</h2>
-      <p class="sec-sub">Concrete datasets and bench experiments needed to settle productive archaeal infection, Lineage 2 identity, and both follow-ups.</p>
+      <p class="sec-sub">Concrete datasets and bench experiments needed to settle productive archaeal infection, Lineage 2 identity, deep structural placement, and both follow-ups.</p>
     </div>
     <details class="ed-qa" open>
       <summary>1. Productive SOKP01 infection vs. syntrophic exposure</summary>
@@ -462,8 +557,8 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
       <div class="qa-body">Heterologous expression of the co-directional <code>RT-Cas2-Cas1-Cas4</code> operon from SOKP01 genome <code>GCA_016930515.1</code> can directly test whether unfused SOKP01 reverse transcriptases acquire CRISPR spacers from RNA in trans.</div>
     </details>
     <details class="ed-qa">
-      <summary>4. De novo 3D structural folding of Lineage 1 ORF1</summary>
-      <div class="qa-body">Because <code>api.esmatlas.com</code> is retired and sequence HMMs find 0/31 capsid or lysis hits, AlphaFold 3 or ColabFold modeling plus Foldseek structural search of Lineage 1's 523&ndash;642 aa ORF1 will settle whether Lineage 1 is capsidless or carries an ultra-divergent dsRNA virion shell.</div>
+      <summary>4. Custom-MSA 3D structural folding of Lineage 1 RdRp and ORF1 (residues 1&ndash;544)</summary>
+      <div class="qa-body">Default AlphaFold 3 Server runs collapsed across all three Lineage 1 RdRps and ORF1 residues 1&ndash;544 due to MSA starvation (paired MSA depth 1&ndash;6, unpaired 1&ndash;8; pLDDT 27.4&ndash;33.0), while successfully resolving ORF1's C-terminal <code>C2HC</code> zinc finger (residues 566&ndash;586, pLDDT 74.9). Custom-MSA AlphaFold 3 or ColabFold modeling pooling all 17+ Lineage 1 homologs with MGnify30, RVMT, and Serratus relatives is needed to test linear <code>A-B-C</code> phylum placement without PDB circular-permutation bias and determine whether ORF1 residues 1&ndash;544 encode an ultra-divergent dsRNA virion shell.</div>
     </details>
     <details class="ed-qa">
       <summary>5. Cryo-ET of SOKP01 protrusions (Follow-up #2)</summary>
@@ -506,7 +601,7 @@ const DEBRIEF = {
       "Mapped 3&ndash;4M independent R2 reads per run across 5 raw SRA libraries against native housekeeping mRNAs, and searched 27.7M Aarhus Bay DNA contigs + 2M raw DNA reads."
     ],
     outcome: [
-      "<strong>Held up strongly:</strong> 56 Lineage 1 contigs (15 complete 4-ORF genomes) form a deeply divergent monophyletic clade (94/91, conserved <code>ILGDD</code> Motif C, 0/13 Pfam RdRp hits).",
+      "<strong>Held up strongly:</strong> 56 Lineage 1 contigs (15 complete 4-ORF genomes) form a deeply divergent monophyletic clade (94/91, invariant <code>D-x4-E</code> Motif A &amp; <code>ILGDD</code> Motif C, 0/13 Pfam RdRp hits).",
       "<strong>Replicated across 3 studies:</strong> Minus-strand reads hit 51.8% (<code>SRR11829260</code>) &amp; 58.5% (<code>SRR7286715</code>) for Lineage 1 and 46.4&ndash;56.9% for <em>Durnavirales</em> vs. 0.0% in 425 native mRNAs; 0/91 viral contigs appear in Aarhus Bay DNA."
     ]
   },
@@ -534,6 +629,42 @@ const DEBRIEF = {
     outcome: [
       "<strong>Ecology broke; spacer specificity held:</strong> Lineage 1 tracks depth (<em>&rho;</em> = 0.913), SOKP01 partial correlation vanishes (<em>&rho;</em> = &minus;0.050, <em>P</em> = 0.87), and virus-rich <code>SRR26215708</code> &amp; <code>DRR851383</code> have 0 SOKP01 contigs. Yet SOKP01 has the lowest spacer density (2.20/Mb) while supplying every strict viral hit.",
       "<strong>Follow-up #1 broke; #2 stays open:</strong> 0/196 SOKP01 encode <code>HrAgo1</code> (vs. 2/26 other Lokiarchaeia, <em>P</em> = 0.0132), whereas 98&ndash;100% retain Lokiactin, profilin, gelsolin, ESCRT-III, and Vps4."
+    ]
+  },
+  p5: {
+    claim: [
+      "Anthropic's evolutionary significance premise: finding an RNA virus in Asgard archaea would suggest early eukaryotes could have inherited RNA viruses from their archaeal ancestors."
+    ],
+    tested: [
+      "Built a balanced 113-taxon RdRp panel across all 5 ICTV <em>Orthornavirae</em> phyla (+ 4 RT outgroups), ran Holmes &amp; Duch&ecirc;ne (2019) / Wolf et al. (2019) saturation and chi-squared compositional homogeneity diagnostics, and ran 36 constrained IQ-TREE 3 AU topology tests across 4 model, trimming, and rooting suites."
+    ],
+    outcome: [
+      "<strong>Completely unidentifiable from sequence trees:</strong> L1 vs. phyla identity is 11.6&ndash;13.1%, 63.7% untrimmed (35.4% trimmed) fail chi-squared homogeneity, 94.1% of pairs exceed the 5.0 subs/site ceiling (L1 stem 2.12 subs/site, 88% multiple-hit saturation), and 4/5 ICTV phyla fail monophyly.",
+      "<strong>36 of 36 constrained AU topologies cannot be rejected</strong> (<em>p</em>-AU = 0.106&ndash;0.773), including bacterial <em>Cystoviridae</em> (0.237&ndash;0.464) and basal-to-eukaryotes (0.149&ndash;0.365), and changing matrix or trim flips the top clade."
+    ]
+  },
+  p6: {
+    claim: [
+      "Lineage 1 encodes a genuine viral RdRp missed by standard Pfam profiles (requiring exclusion of an Edgar 2023 <em>Taraviricota</em>-style cellular false positive)."
+    ],
+    tested: [
+      "Benchmarked 17 Lineage 1 RdRps plus ORF1, shuffled, reversed, and cellular controls across 4 specialized RdRp pHMM DBs, completed 29 EBI HMMER searches (245M UniProt + 89.5M RefProt + 20.9M MGnify30 + PDB), and audited Urayama et al. (2018) <code>PRJDB5090</code> (1.29M coastal surface-water contigs)."
+    ],
+    outcome: [
+      "<strong>Confirmed bona fide viral RdRp:</strong> Hits 3 calibrated DBs (<code>palm_annot</code>, <code>RdRp-scan</code>, Olendraite 2023; 11/11 ordered B-before-C; 0 shuffled/ORF1/non-RT cellular hits; uncalibrated <code>NeoRdRp2</code> fails raw specificity), carries a 17/17-invariant <code>D-x4-E</code> Motif A (<code>A-B-C</code>), and has 0 non-repeat cellular matches.",
+      "<strong>Non-Asgard marine FLDS sister clade:</strong> All 17 match purified <code>C-A-B</code> marine dsRNA viruses <code>GBH21712.1</code>/<code>GBH21828.1</code> (AFDB palm pLDDT 82.0 hits <em>Birnaviridae</em> VP1 at TM = 0.422 with PDB <code>C-A-B</code> bias caveat) from oxygenated 0 m surface water with 0 Asgard 16S hits, &lt; 0.2 &mu;m extracellular virions, 0 <code>GGTGA</code>, and &minus;0.194 <code>MK-D1</code> RSCU."
+    ]
+  },
+  p7: {
+    claim: [
+      "Direct 3D structure prediction could bypass RdRp sequence saturation for phylum placement and test whether Lineage 1's 523&ndash;642 aa ORF1 encodes an ultra-divergent virion capsid."
+    ],
+    tested: [
+      "Audited 4 default AlphaFold 3 Server predictions (3 Lineage 1 RdRps + 1 ORF1, 5 seeds each) under M&ouml;nttinen et al. (2026) QC, computed 4-atom catalytic triad Kabsch RMSDs against 3 controls, and ran 320 Foldseek searches across <code>pdb100</code>, <code>bfvd_v3</code>, and <code>afdb50</code>."
+    ],
+    outcome: [
+      "<strong>All 4 models fail global QC from MSA starvation:</strong> paired MSA depth 1&ndash;6 (unpaired 1&ndash;8), mean pLDDT 27.4&ndash;33.0, 91.3&ndash;100.0% &lt; 50, pTM 0.15&ndash;0.22, catalytic triads unconverged (3.13&ndash;7.69 &Aring; vs. 0.63&ndash;1.27 &Aring; in controls), and 0 Foldseek viral RdRp or capsid hits; custom metagenomic MSAs are required.",
+      "<strong>Real de novo ORF1 discovery:</strong> Even at MSA 1, AF3 folds ORF1 residues 566&ndash;586 (<code>CPFCGKENIDSRGYKNHVDAC</code>, pLDDT 74.9, max 81.8, PAE 2.51 &Aring;) into a tetrahedral <strong><code>C2HC</code> zinc finger</strong> (TM 0.694, RMSD 1.24 &Aring; to <code>AF-A0A957S1Q9-F1</code>; separate <code>bfvd_v3</code> viral hit <code>A0A4D6DSR8</code> prob 0.949; <code>H594</code> 18.3 &Aring; away), correcting Pillar 6's sequence-level <code>C2H2</code> label."
     ]
   }
 };
@@ -585,6 +716,68 @@ const CRISPR_CLADES = [
 document.getElementById("crisprBars").innerHTML = CRISPR_CLADES.map(([lbl, v, col]) =>
   `<div class="bar-row"><div>${lbl}</div><div class="bar-track"><div class="bar-fill" style="width:${(v / 24.0 * 100).toFixed(1)}%;background:${col};"></div></div><div class="mono">${v.toFixed(2)} sp/Mb</div></div>`
 ).join("");
+
+const AU_SUITES = {
+  trim50_qpfam: [
+    ["T0 Unconstrained ML", 0.762, "var(--indigo)"],
+    ["T5 Sister to Kitrinoviricota", 0.513, "var(--teal)"],
+    ["T4 Sister to Lenarviricota", 0.506, "var(--teal)"],
+    ["T6 Sister to Negarnaviricota", 0.452, "var(--teal)"],
+    ["T3 Sister to Duplornaviricota", 0.272, "var(--teal)"],
+    ["T7 Sister to Cystoviridae (phage)", 0.237, "var(--ochre)"],
+    ["T1 Sister to Durnavirales", 0.206, "var(--teal)"],
+    ["T8 Basal to eukaryotic phyla", 0.187, "var(--vermilion)"],
+    ["T2 Sister to Pisuviricota", 0.142, "var(--teal)"]
+  ],
+  trim50_lg: [
+    ["T0 Unconstrained ML", 0.692, "var(--indigo)"],
+    ["T5 Sister to Kitrinoviricota", 0.580, "var(--teal)"],
+    ["T6 Sister to Negarnaviricota", 0.508, "var(--teal)"],
+    ["T4 Sister to Lenarviricota", 0.357, "var(--teal)"],
+    ["T7 Sister to Cystoviridae (phage)", 0.357, "var(--ochre)"],
+    ["T3 Sister to Duplornaviricota", 0.282, "var(--teal)"],
+    ["T8 Basal to eukaryotic phyla", 0.274, "var(--vermilion)"],
+    ["T1 Sister to Durnavirales", 0.272, "var(--teal)"],
+    ["T2 Sister to Pisuviricota", 0.234, "var(--teal)"]
+  ],
+  trim70_qpfam: [
+    ["T0 Unconstrained ML", 0.737, "var(--indigo)"],
+    ["T4 Sister to Lenarviricota", 0.525, "var(--teal)"],
+    ["T5 Sister to Kitrinoviricota", 0.466, "var(--teal)"],
+    ["T6 Sister to Negarnaviricota", 0.415, "var(--teal)"],
+    ["T7 Sister to Cystoviridae (phage)", 0.368, "var(--ochre)"],
+    ["T2 Sister to Pisuviricota", 0.360, "var(--teal)"],
+    ["T1 Sister to Durnavirales", 0.301, "var(--teal)"],
+    ["T3 Sister to Duplornaviricota", 0.151, "var(--teal)"],
+    ["T8 Basal to eukaryotic phyla", 0.149, "var(--vermilion)"]
+  ],
+  rt_qpfam: [
+    ["T0 Unconstrained ML (RT panel)", 0.773, "var(--indigo)"],
+    ["T6 Sister to Negarnaviricota", 0.485, "var(--teal)"],
+    ["T7 Sister to Cystoviridae (phage)", 0.464, "var(--ochre)"],
+    ["T8 Basal to all Orthornavirae", 0.365, "var(--vermilion)"],
+    ["T5 Sister to Kitrinoviricota", 0.361, "var(--teal)"],
+    ["T1 Sister to Durnavirales", 0.312, "var(--teal)"],
+    ["T2 Sister to Pisuviricota", 0.296, "var(--teal)"],
+    ["T4 Sister to Lenarviricota", 0.128, "var(--teal)"],
+    ["T3 Sister to Duplornaviricota", 0.106, "var(--teal)"]
+  ]
+};
+
+function renderAuSuite(key) {
+  const rows = AU_SUITES[key];
+  document.getElementById("auBars").innerHTML = rows.map(([lbl, p, col]) =>
+    `<div class="bar-row"><div>${lbl}</div><div class="bar-track"><div class="bar-fill" style="width:${(p * 100).toFixed(1)}%;background:${col};"></div></div><div class="mono">p-AU = ${p.toFixed(3)} (NS)</div></div>`
+  ).join("");
+}
+renderAuSuite("trim50_qpfam");
+document.getElementById("auSuiteBtns").addEventListener("click", (e) => {
+  const btn = e.target.closest(".ctl-btn");
+  if (!btn) return;
+  document.querySelectorAll("#auSuiteBtns .ctl-btn").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+  renderAuSuite(btn.dataset.suite);
+});
 
 document.getElementById("tabStrip").addEventListener("click", (e) => {
   const btn = e.target.closest(".tab-btn");

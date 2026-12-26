@@ -1,0 +1,6458 @@
+{
+  "conjecture": 216,
+  "pillar": 5,
+  "title": "Holmes & Duchene (2019) substitution-saturation and 5-phylum Orthornavirae constrained AU topology tests on Lineage 1 RdRp",
+  "references": {
+    "holmes_duchene_2019": "mBio 10(2):e00289-19 (RdRp cross-phylum mean pairwise identity ~7.7%, random ceiling ~5%)",
+    "wolf_et_al_2019": "mBio 10(2):e00542-19 (median RT-to-RdRp saturation distance ~5.0 subs/site)",
+    "monttinen_et_al_2026": "Mol Biol Evol 43(4):msag088 (sequence trees saturate across Orthornavirae; structure-based alignments needed)"
+  },
+  "panel_summary": {
+    "n_lineage_1_rdrps": 13,
+    "n_orthornavirae_refseq_rdrps": 100,
+    "n_main_panel_total": 113,
+    "n_rt_outgroups_sensitivity": 4,
+    "n_rt_panel_total": 117,
+    "phylum_counts": {
+      "Lenarviricota": 19,
+      "Pisuviricota": 26,
+      "Kitrinoviricota": 18,
+      "Duplornaviricota": 19,
+      "Negarnaviricota": 18
+    },
+    "family_counts": {
+      "Lenarviricota:Fiersviridae": 2,
+      "Lenarviricota:Leviviricetes": 4,
+      "Lenarviricota:Narnaviridae": 5,
+      "Lenarviricota:Mitoviridae": 4,
+      "Lenarviricota:Botourmiaviridae": 4,
+      "Pisuviricota:Partitiviridae": 6,
+      "Pisuviricota:Picobirnaviridae": 3,
+      "Pisuviricota:Amalgaviridae": 2,
+      "Pisuviricota:Curvulaviridae": 3,
+      "Pisuviricota:Picornaviridae": 3,
+      "Pisuviricota:Coronaviridae": 3,
+      "Pisuviricota:Potyviridae": 3,
+      "Pisuviricota:Caliciviridae": 3,
+      "Kitrinoviricota:Flaviviridae": 4,
+      "Kitrinoviricota:Togaviridae": 3,
+      "Kitrinoviricota:Virgaviridae": 4,
+      "Kitrinoviricota:Tombusviridae": 4,
+      "Kitrinoviricota:Hepeviridae": 3,
+      "Duplornaviricota:Cystoviridae": 5,
+      "Duplornaviricota:Totiviridae": 5,
+      "Duplornaviricota:Reovirales": 5,
+      "Duplornaviricota:Chrysoviridae": 4,
+      "Negarnaviricota:Orthomyxoviridae": 4,
+      "Negarnaviricota:Rhabdoviridae": 4,
+      "Negarnaviricota:Filoviridae": 3,
+      "Negarnaviricota:Paramyxoviridae": 3,
+      "Negarnaviricota:Peribunyaviridae": 2,
+      "Negarnaviricota:Arenaviridae": 2
+    },
+    "n_refseq_polyprotein_or_l_trimmed": 46,
+    "n_rt_trimmed": 4,
+    "refseq_trimming_details": [
+      {
+        "short_id": "Len_Levi_Qbeta_NP_046752",
+        "accession": "NP_046752.1",
+        "phylum": "Lenarviricota",
+        "family": "Fiersviridae",
+        "subclade": "Leviviricetes",
+        "organism": "Escherichia phage Qbeta",
+        "full_len_aa": 586,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 586,
+        "trimmed_len_aa": 586,
+        "best_pfam": null,
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Len_Levi_MS2_YP_009640127",
+        "accession": "YP_009640127.1",
+        "phylum": "Lenarviricota",
+        "family": "Fiersviridae",
+        "subclade": "Leviviricetes",
+        "organism": "Escherichia phage MS2",
+        "full_len_aa": 545,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 545,
+        "trimmed_len_aa": 545,
+        "best_pfam": null,
+        "catalytic_triads_found": [
+          "GDD",
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Len_Levi_Gulm1_YP_013613608",
+        "accession": "YP_013613608.1",
+        "phylum": "Lenarviricota",
+        "family": "Leviviricetes",
+        "subclade": "Leviviricetes",
+        "organism": "Gulmivirus nemorisadaptatum",
+        "full_len_aa": 637,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 637,
+        "trimmed_len_aa": 637,
+        "best_pfam": null,
+        "catalytic_triads_found": [
+          "ADD",
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Len_Levi_Gulm2_YP_013613605",
+        "accession": "YP_013613605.1",
+        "phylum": "Lenarviricota",
+        "family": "Leviviricetes",
+        "subclade": "Leviviricetes",
+        "organism": "Gulmivirus nemorishabitans",
+        "full_len_aa": 635,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 635,
+        "trimmed_len_aa": 635,
+        "best_pfam": null,
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Len_Levi_Gulm3_YP_013613602",
+        "accession": "YP_013613602.1",
+        "phylum": "Lenarviricota",
+        "family": "Leviviricetes",
+        "subclade": "Leviviricetes",
+        "organism": "Gulmivirus nemorisvicinum",
+        "full_len_aa": 652,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 652,
+        "trimmed_len_aa": 652,
+        "best_pfam": null,
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Len_Levi_Hamp1_YP_013613599",
+        "accession": "YP_013613599.1",
+        "phylum": "Lenarviricota",
+        "family": "Leviviricetes",
+        "subclade": "Leviviricetes",
+        "organism": "Hampduvirus faecicola",
+        "full_len_aa": 642,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 642,
+        "trimmed_len_aa": 642,
+        "best_pfam": "PF05919:Mitovir_RNA_pol(E=2.5e-03)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Len_Narna_Sc20S_NP_660178",
+        "accession": "NP_660178.1",
+        "phylum": "Lenarviricota",
+        "family": "Narnaviridae",
+        "subclade": "Euk_Lenar",
+        "organism": "Saccharomyces 20S RNA narnavirus",
+        "full_len_aa": 829,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 829,
+        "trimmed_len_aa": 829,
+        "best_pfam": null,
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Len_Narna_Lept_YP_009553325",
+        "accession": "YP_009553325.1",
+        "phylum": "Lenarviricota",
+        "family": "Narnaviridae",
+        "subclade": "Euk_Lenar",
+        "organism": "Leptomonas seymouri Narna-like virus 1",
+        "full_len_aa": 932,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 932,
+        "trimmed_len_aa": 932,
+        "best_pfam": null,
+        "catalytic_triads_found": [
+          "GDD",
+          "YDD"
+        ]
+      },
+      {
+        "short_id": "Len_Narna_Blec1_YP_009553634",
+        "accession": "YP_009553634.1",
+        "phylum": "Lenarviricota",
+        "family": "Narnaviridae",
+        "subclade": "Euk_Lenar",
+        "organism": "Blechomonas luni narnavirus 1",
+        "full_len_aa": 794,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 794,
+        "trimmed_len_aa": 794,
+        "best_pfam": null,
+        "catalytic_triads_found": [
+          "GDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Len_Narna_Blec2_YP_009552755",
+        "accession": "YP_009552755.1",
+        "phylum": "Lenarviricota",
+        "family": "Narnaviridae",
+        "subclade": "Euk_Lenar",
+        "organism": "Blechomonas wendygibsoni narnavirus 1",
+        "full_len_aa": 863,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 863,
+        "trimmed_len_aa": 863,
+        "best_pfam": null,
+        "catalytic_triads_found": [
+          "GDD",
+          "GDN",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Len_Narna_Diat_YP_009552796",
+        "accession": "YP_009552796.1",
+        "phylum": "Lenarviricota",
+        "family": "Narnaviridae",
+        "subclade": "Euk_Lenar",
+        "organism": "Diatom colony associated ssRNA virus 2",
+        "full_len_aa": 1147,
+        "trimmed": true,
+        "trim_start": 219,
+        "trim_end": 963,
+        "trimmed_len_aa": 745,
+        "best_pfam": "PF05919:Mitovir_RNA_pol(E=1.5e-26)",
+        "catalytic_triads_found": [
+          "GDD",
+          "IDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Len_Mito_BdMV_YP_010800717",
+        "accession": "YP_010800717.1",
+        "phylum": "Lenarviricota",
+        "family": "Mitoviridae",
+        "subclade": "Euk_Lenar",
+        "organism": "Botryosphaeria dothidea mitovirus 1",
+        "full_len_aa": 727,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 727,
+        "trimmed_len_aa": 727,
+        "best_pfam": "PF05919:Mitovir_RNA_pol(E=4.9e-98)",
+        "catalytic_triads_found": [
+          "GDD",
+          "IDD"
+        ]
+      },
+      {
+        "short_id": "Len_Mito_FaMV_YP_010800715",
+        "accession": "YP_010800715.1",
+        "phylum": "Lenarviricota",
+        "family": "Mitoviridae",
+        "subclade": "Euk_Lenar",
+        "organism": "Fusarium andiyazi mitovirus 1",
+        "full_len_aa": 724,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 724,
+        "trimmed_len_aa": 724,
+        "best_pfam": "PF05919:Mitovir_RNA_pol(E=9.3e-120)",
+        "catalytic_triads_found": [
+          "GDD",
+          "YDD"
+        ]
+      },
+      {
+        "short_id": "Len_Mito_FvMV_YP_010800714",
+        "accession": "YP_010800714.1",
+        "phylum": "Lenarviricota",
+        "family": "Mitoviridae",
+        "subclade": "Euk_Lenar",
+        "organism": "Fusarium verticillioides mitovirus 1",
+        "full_len_aa": 727,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 727,
+        "trimmed_len_aa": 727,
+        "best_pfam": "PF05919:Mitovir_RNA_pol(E=3.0e-123)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Len_Mito_DrMV_YP_010800592",
+        "accession": "YP_010800592.1",
+        "phylum": "Lenarviricota",
+        "family": "Mitoviridae",
+        "subclade": "Euk_Lenar",
+        "organism": "Diaporthe rudis mitovirus 1",
+        "full_len_aa": 701,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 701,
+        "trimmed_len_aa": 701,
+        "best_pfam": "PF05919:Mitovir_RNA_pol(E=1.5e-148)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Len_Botour_EnOL_YP_010805673",
+        "accession": "YP_010805673.1",
+        "phylum": "Lenarviricota",
+        "family": "Botourmiaviridae",
+        "subclade": "Euk_Lenar",
+        "organism": "Erysiphe necator associated ourmia-like virus 21",
+        "full_len_aa": 693,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 693,
+        "trimmed_len_aa": 693,
+        "best_pfam": "PF05919:Mitovir_RNA_pol(E=5.5e-08)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Len_Botour_Bc19_YP_010805643",
+        "accession": "YP_010805643.1",
+        "phylum": "Lenarviricota",
+        "family": "Botourmiaviridae",
+        "subclade": "Euk_Lenar",
+        "organism": "Botrytis cinerea botoulivirus 19",
+        "full_len_aa": 694,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 694,
+        "trimmed_len_aa": 694,
+        "best_pfam": "PF05919:Mitovir_RNA_pol(E=5.4e-08)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Len_Botour_Bc18_YP_010805642",
+        "accession": "YP_010805642.1",
+        "phylum": "Lenarviricota",
+        "family": "Botourmiaviridae",
+        "subclade": "Euk_Lenar",
+        "organism": "Botrytis cinerea botoulivirus 18",
+        "full_len_aa": 661,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 661,
+        "trimmed_len_aa": 661,
+        "best_pfam": "PF05919:Mitovir_RNA_pol(E=3.9e-06)",
+        "catalytic_triads_found": [
+          "GDD",
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Len_Botour_HoOL_YP_010805279",
+        "accession": "YP_010805279.1",
+        "phylum": "Lenarviricota",
+        "family": "Botourmiaviridae",
+        "subclade": "Euk_Lenar",
+        "organism": "Heterobasidion ourmia-like virus 1",
+        "full_len_aa": 641,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 641,
+        "trimmed_len_aa": 641,
+        "best_pfam": null,
+        "catalytic_triads_found": [
+          "GDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Durna_AlphaP_YP_009665969",
+        "accession": "YP_009665969.1",
+        "phylum": "Pisuviricota",
+        "family": "Partitiviridae",
+        "subclade": "Durnavirales",
+        "organism": "Helicobasidium mompa dsRNA mycovirus",
+        "full_len_aa": 598,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 598,
+        "trimmed_len_aa": 598,
+        "best_pfam": "PF00680:RdRP_1(E=1.7e-11)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Durna_AlphaP_YP_009508058",
+        "accession": "YP_009508058.1",
+        "phylum": "Pisuviricota",
+        "family": "Partitiviridae",
+        "subclade": "Durnavirales",
+        "organism": "Heterobasidion partitivirus 3",
+        "full_len_aa": 585,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 585,
+        "trimmed_len_aa": 585,
+        "best_pfam": "PF00680:RdRP_1(E=2.7e-09)",
+        "catalytic_triads_found": [
+          "GDD",
+          "IDD",
+          "YDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Durna_BetaP_YP_009665970",
+        "accession": "YP_009665970.1",
+        "phylum": "Pisuviricota",
+        "family": "Partitiviridae",
+        "subclade": "Durnavirales",
+        "organism": "Heterobasidion annosum P-type partitivirus",
+        "full_len_aa": 734,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 734,
+        "trimmed_len_aa": 734,
+        "best_pfam": "PF00680:RdRP_1(E=1.2e-08)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Durna_GammaP_YP_009665972",
+        "accession": "YP_009665972.1",
+        "phylum": "Pisuviricota",
+        "family": "Partitiviridae",
+        "subclade": "Durnavirales",
+        "organism": "Aspergillus ochraceous virus",
+        "full_len_aa": 539,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 539,
+        "trimmed_len_aa": 539,
+        "best_pfam": "PF00680:RdRP_1(E=6.7e-90)",
+        "catalytic_triads_found": [
+          "GDD",
+          "MDD",
+          "YDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Durna_DeltaP_YP_009665971",
+        "accession": "YP_009665971.1",
+        "phylum": "Pisuviricota",
+        "family": "Partitiviridae",
+        "subclade": "Durnavirales",
+        "organism": "Beet cryptic virus 3",
+        "full_len_aa": 478,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 478,
+        "trimmed_len_aa": 478,
+        "best_pfam": "PF00680:RdRP_1(E=2.0e-31)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Durna_Cryspo_YP_009508065",
+        "accession": "YP_009508065.1",
+        "phylum": "Pisuviricota",
+        "family": "Partitiviridae",
+        "subclade": "Durnavirales",
+        "organism": "Cryptosporidium parvum virus 1",
+        "full_len_aa": 523,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 523,
+        "trimmed_len_aa": 523,
+        "best_pfam": "PF00680:RdRP_1(E=1.4e-29)",
+        "catalytic_triads_found": [
+          "GDD",
+          "IDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Durna_PicoB1_YP_009351841",
+        "accession": "YP_009351841.1",
+        "phylum": "Pisuviricota",
+        "family": "Picobirnaviridae",
+        "subclade": "Durnavirales",
+        "organism": "Otarine picobirnavirus",
+        "full_len_aa": 532,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 532,
+        "trimmed_len_aa": 532,
+        "best_pfam": "PF00680:RdRP_1(E=4.9e-17)",
+        "catalytic_triads_found": [
+          "GDD",
+          "IDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Durna_PicoB2_YP_009361996",
+        "accession": "YP_009361996.1",
+        "phylum": "Pisuviricota",
+        "family": "Picobirnaviridae",
+        "subclade": "Durnavirales",
+        "organism": "Picobirnavirus green monkey/KNA/2015",
+        "full_len_aa": 538,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 538,
+        "trimmed_len_aa": 538,
+        "best_pfam": "PF00680:RdRP_1(E=2.9e-17)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Durna_PicoB3_YP_009551574",
+        "accession": "YP_009551574.1",
+        "phylum": "Pisuviricota",
+        "family": "Picobirnaviridae",
+        "subclade": "Durnavirales",
+        "organism": "Chicken picobirnavirus",
+        "full_len_aa": 532,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 532,
+        "trimmed_len_aa": 532,
+        "best_pfam": "PF00680:RdRP_1(E=6.7e-16)",
+        "catalytic_triads_found": [
+          "GDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Durna_Amalg1_YP_009388304",
+        "accession": "YP_009388304.1",
+        "phylum": "Pisuviricota",
+        "family": "Amalgaviridae",
+        "subclade": "Durnavirales",
+        "organism": "Spinach amalgavirus 1",
+        "full_len_aa": 1053,
+        "trimmed": true,
+        "trim_start": 452,
+        "trim_end": 870,
+        "trimmed_len_aa": 419,
+        "best_pfam": "PF00680:RdRP_1(E=9.5e-09)",
+        "catalytic_triads_found": [
+          "GDD",
+          "IDD",
+          "YDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Durna_Amalg2_YP_010790416",
+        "accession": "YP_010790416.1",
+        "phylum": "Pisuviricota",
+        "family": "Amalgaviridae",
+        "subclade": "Durnavirales",
+        "organism": "Zygosaccharomyces bailii virus Z",
+        "full_len_aa": 1012,
+        "trimmed": true,
+        "trim_start": 275,
+        "trim_end": 839,
+        "trimmed_len_aa": 565,
+        "best_pfam": "PF00680:RdRP_1(E=3.7e-29)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Durna_Curvu1_YP_010840165",
+        "accession": "YP_010840165.1",
+        "phylum": "Pisuviricota",
+        "family": "Curvulaviridae",
+        "subclade": "Durnavirales",
+        "organism": "Lactarius rufus RNA virus 1",
+        "full_len_aa": 680,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 680,
+        "trimmed_len_aa": 680,
+        "best_pfam": "PF00680:RdRP_1(E=4.9e-17)",
+        "catalytic_triads_found": [
+          "GDD",
+          "HDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Durna_Curvu2_YP_010840156",
+        "accession": "YP_010840156.1",
+        "phylum": "Pisuviricota",
+        "family": "Curvulaviridae",
+        "subclade": "Durnavirales",
+        "organism": "Heterobasidion RNA virus 6",
+        "full_len_aa": 606,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 606,
+        "trimmed_len_aa": 606,
+        "best_pfam": "PF00680:RdRP_1(E=7.7e-13)",
+        "catalytic_triads_found": [
+          "GDD",
+          "GDN",
+          "IDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Durna_Curvu3_YP_009273017",
+        "accession": "YP_009273017.1",
+        "phylum": "Pisuviricota",
+        "family": "Curvulaviridae",
+        "subclade": "Durnavirales",
+        "organism": "Sclerotium hydrophilum virus 1",
+        "full_len_aa": 624,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 624,
+        "trimmed_len_aa": 624,
+        "best_pfam": "PF00680:RdRP_1(E=6.0e-15)",
+        "catalytic_triads_found": [
+          "GDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Picor_Polio_NP_740478",
+        "accession": "NP_740478.2",
+        "phylum": "Pisuviricota",
+        "family": "Picornaviridae",
+        "subclade": "NonDurna_Pisu",
+        "organism": "Enterovirus C",
+        "full_len_aa": 461,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 461,
+        "trimmed_len_aa": 461,
+        "best_pfam": "PF00680:RdRP_1(E=2.7e-61)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Picor_EMCV_NP_740411",
+        "accession": "NP_740411.1",
+        "phylum": "Pisuviricota",
+        "family": "Picornaviridae",
+        "subclade": "NonDurna_Pisu",
+        "organism": "Encephalomyocarditis virus",
+        "full_len_aa": 460,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 460,
+        "trimmed_len_aa": 460,
+        "best_pfam": "PF00680:RdRP_1(E=7.2e-124)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Picor_HAV_NP_740559",
+        "accession": "NP_740559.1",
+        "phylum": "Pisuviricota",
+        "family": "Picornaviridae",
+        "subclade": "NonDurna_Pisu",
+        "organism": "Hepatovirus A",
+        "full_len_aa": 489,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 489,
+        "trimmed_len_aa": 489,
+        "best_pfam": "PF00680:RdRP_1(E=3.4e-136)",
+        "catalytic_triads_found": [
+          "GDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Coron_SC2_YP_009725307",
+        "accession": "YP_009725307.1",
+        "phylum": "Pisuviricota",
+        "family": "Coronaviridae",
+        "subclade": "NonDurna_Pisu",
+        "organism": "Severe acute respiratory syndrome coronavirus 2",
+        "full_len_aa": 932,
+        "trimmed": true,
+        "trim_start": 340,
+        "trim_end": 917,
+        "trimmed_len_aa": 578,
+        "best_pfam": "PF00680:RdRP_1(E=1.2e-17)",
+        "catalytic_triads_found": [
+          "GDD",
+          "SDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Coron_MHV_YP_009915683",
+        "accession": "YP_009915683.1",
+        "phylum": "Pisuviricota",
+        "family": "Coronaviridae",
+        "subclade": "NonDurna_Pisu",
+        "organism": "Murine hepatitis virus",
+        "full_len_aa": 928,
+        "trimmed": true,
+        "trim_start": 327,
+        "trim_end": 912,
+        "trimmed_len_aa": 586,
+        "best_pfam": "PF00680:RdRP_1(E=5.8e-23)",
+        "catalytic_triads_found": [
+          "SDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Coron_MERS_YP_009944302",
+        "accession": "YP_009944302.1",
+        "phylum": "Pisuviricota",
+        "family": "Coronaviridae",
+        "subclade": "NonDurna_Pisu",
+        "organism": "Betacoronavirus England 1",
+        "full_len_aa": 933,
+        "trimmed": true,
+        "trim_start": 344,
+        "trim_end": 933,
+        "trimmed_len_aa": 590,
+        "best_pfam": "PF00680:RdRP_1(E=2.4e-19)",
+        "catalytic_triads_found": [
+          "GDD",
+          "GDN",
+          "SDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Poty_TEV_NP_734205",
+        "accession": "NP_734205.1",
+        "phylum": "Pisuviricota",
+        "family": "Potyviridae",
+        "subclade": "NonDurna_Pisu",
+        "organism": "Tobacco etch virus",
+        "full_len_aa": 512,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 512,
+        "trimmed_len_aa": 512,
+        "best_pfam": "PF00680:RdRP_1(E=3.1e-91)",
+        "catalytic_triads_found": [
+          "GDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Poty_PVY_NP_734249",
+        "accession": "NP_734249.1",
+        "phylum": "Pisuviricota",
+        "family": "Potyviridae",
+        "subclade": "NonDurna_Pisu",
+        "organism": "Potato virus Y",
+        "full_len_aa": 521,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 521,
+        "trimmed_len_aa": 521,
+        "best_pfam": "PF00680:RdRP_1(E=3.7e-132)",
+        "catalytic_triads_found": [
+          "GDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Poty_AshMV_YP_010809067",
+        "accession": "YP_010809067.1",
+        "phylum": "Pisuviricota",
+        "family": "Potyviridae",
+        "subclade": "NonDurna_Pisu",
+        "organism": "Ashitaba mosaic virus",
+        "full_len_aa": 515,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 515,
+        "trimmed_len_aa": 515,
+        "best_pfam": "PF00680:RdRP_1(E=7.4e-100)",
+        "catalytic_triads_found": [
+          "GDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Calic_NoroGI_YP_009700102",
+        "accession": "YP_009700102.2",
+        "phylum": "Pisuviricota",
+        "family": "Caliciviridae",
+        "subclade": "NonDurna_Pisu",
+        "organism": "Norovirus GI",
+        "full_len_aa": 1799,
+        "trimmed": true,
+        "trim_start": 1189,
+        "trim_end": 1799,
+        "trimmed_len_aa": 611,
+        "best_pfam": "PF00680:RdRP_1(E=2.2e-110)",
+        "catalytic_triads_found": [
+          "GDD",
+          "HDD",
+          "NDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Calic_Cowd_NP_051035",
+        "accession": "NP_051035.1",
+        "phylum": "Pisuviricota",
+        "family": "Caliciviridae",
+        "subclade": "NonDurna_Pisu",
+        "organism": "Cowden I virus",
+        "full_len_aa": 2254,
+        "trimmed": true,
+        "trim_start": 1099,
+        "trim_end": 1797,
+        "trimmed_len_aa": 699,
+        "best_pfam": "PF00680:RdRP_1(E=3.4e-89)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Pis_Calic_ChikC_YP_010790303",
+        "accession": "YP_010790303.1",
+        "phylum": "Pisuviricota",
+        "family": "Caliciviridae",
+        "subclade": "NonDurna_Pisu",
+        "organism": "Calicivirus chicken/V0021/Bayern/2004",
+        "full_len_aa": 2311,
+        "trimmed": true,
+        "trim_start": 1116,
+        "trim_end": 1817,
+        "trimmed_len_aa": 702,
+        "best_pfam": "PF00680:RdRP_1(E=3.0e-76)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Kit_Flavi_YFV_NP_776009",
+        "accession": "NP_776009.1",
+        "phylum": "Kitrinoviricota",
+        "family": "Flaviviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Yellow fever virus",
+        "full_len_aa": 905,
+        "trimmed": true,
+        "trim_start": 172,
+        "trim_end": 784,
+        "trimmed_len_aa": 613,
+        "best_pfam": "PF00972:Flavi_NS5(E=2.5e-283)",
+        "catalytic_triads_found": [
+          "ADD",
+          "GDD",
+          "IDD"
+        ]
+      },
+      {
+        "short_id": "Kit_Flavi_DENV2_NP_739590",
+        "accession": "NP_739590.2",
+        "phylum": "Kitrinoviricota",
+        "family": "Flaviviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "dengue virus type 2",
+        "full_len_aa": 900,
+        "trimmed": true,
+        "trim_start": 171,
+        "trim_end": 780,
+        "trimmed_len_aa": 610,
+        "best_pfam": "PF00972:Flavi_NS5(E=3.9e-257)",
+        "catalytic_triads_found": [
+          "ADD",
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Kit_Flavi_HCV_YP_009506357",
+        "accession": "YP_009506357.1",
+        "phylum": "Kitrinoviricota",
+        "family": "Flaviviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Hepatitis C virus (isolate H77)",
+        "full_len_aa": 3011,
+        "trimmed": true,
+        "trim_start": 2343,
+        "trim_end": 3011,
+        "trimmed_len_aa": 669,
+        "best_pfam": "PF00998:RdRP_3(E=6.9e-167)",
+        "catalytic_triads_found": [
+          "GDD",
+          "GDN"
+        ]
+      },
+      {
+        "short_id": "Kit_Flavi_BVDV_NP_040937",
+        "accession": "NP_040937.1",
+        "phylum": "Kitrinoviricota",
+        "family": "Flaviviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Bovine viral diarrhea virus 1",
+        "full_len_aa": 3988,
+        "trimmed": true,
+        "trim_start": 3391,
+        "trim_end": 3964,
+        "trimmed_len_aa": 574,
+        "best_pfam": "PF00998:RdRP_3(E=3.5e-23)",
+        "catalytic_triads_found": [
+          "GDD",
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Kit_Toga_SINV_NP_740669",
+        "accession": "NP_740669.1",
+        "phylum": "Kitrinoviricota",
+        "family": "Togaviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Sindbis virus",
+        "full_len_aa": 616,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 616,
+        "trimmed_len_aa": 616,
+        "best_pfam": "PF00978:RdRP_2(E=1.9e-130)",
+        "catalytic_triads_found": [
+          "ADD",
+          "GDD",
+          "QDD"
+        ]
+      },
+      {
+        "short_id": "Kit_Toga_CHIKV_NP_690588",
+        "accession": "NP_690588.1",
+        "phylum": "Kitrinoviricota",
+        "family": "Togaviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Chikungunya virus",
+        "full_len_aa": 2474,
+        "trimmed": true,
+        "trim_start": 1884,
+        "trim_end": 2474,
+        "trimmed_len_aa": 591,
+        "best_pfam": "PF00978:RdRP_2(E=1.4e-127)",
+        "catalytic_triads_found": [
+          "GDD",
+          "QDD"
+        ]
+      },
+      {
+        "short_id": "Kit_Toga_Rub_YP_010809075",
+        "accession": "YP_010809075.1",
+        "phylum": "Kitrinoviricota",
+        "family": "Togaviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Rubella virus",
+        "full_len_aa": 815,
+        "trimmed": true,
+        "trim_start": 374,
+        "trim_end": 815,
+        "trimmed_len_aa": 442,
+        "best_pfam": "PF00978:RdRP_2(E=3.8e-23)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Kit_Virga_TMV_NP_597746",
+        "accession": "NP_597746.1",
+        "phylum": "Kitrinoviricota",
+        "family": "Virgaviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Tobacco mosaic virus",
+        "full_len_aa": 1616,
+        "trimmed": true,
+        "trim_start": 1038,
+        "trim_end": 1616,
+        "trimmed_len_aa": 579,
+        "best_pfam": "PF00978:RdRP_2(E=8.3e-159)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Kit_Virga_TSAMV_YP_009254747",
+        "accession": "YP_009254747.1",
+        "phylum": "Kitrinoviricota",
+        "family": "Virgaviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Tropical soda apple mosaic virus",
+        "full_len_aa": 1612,
+        "trimmed": true,
+        "trim_start": 1039,
+        "trim_end": 1612,
+        "trimmed_len_aa": 574,
+        "best_pfam": "PF00978:RdRP_2(E=1.2e-156)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Kit_Virga_CPSBV_YP_009220366",
+        "accession": "YP_009220366.1",
+        "phylum": "Kitrinoviricota",
+        "family": "Virgaviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Colombian potato soil-borne virus",
+        "full_len_aa": 1850,
+        "trimmed": true,
+        "trim_start": 1264,
+        "trim_end": 1850,
+        "trimmed_len_aa": 587,
+        "best_pfam": "PF00978:RdRP_2(E=3.5e-153)",
+        "catalytic_triads_found": [
+          "GDD",
+          "GDN"
+        ]
+      },
+      {
+        "short_id": "Kit_Virga_DrakA_YP_009665974",
+        "accession": "YP_009665974.1",
+        "phylum": "Kitrinoviricota",
+        "family": "Virgaviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Drakaea virus A",
+        "full_len_aa": 1496,
+        "trimmed": true,
+        "trim_start": 957,
+        "trim_end": 1496,
+        "trimmed_len_aa": 540,
+        "best_pfam": "PF00978:RdRP_2(E=3.2e-147)",
+        "catalytic_triads_found": [
+          "GDD",
+          "YDD"
+        ]
+      },
+      {
+        "short_id": "Kit_Tombus_TBSV_NP_062897",
+        "accession": "NP_062897.1",
+        "phylum": "Kitrinoviricota",
+        "family": "Tombusviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Tomato bushy stunt virus",
+        "full_len_aa": 818,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 818,
+        "trimmed_len_aa": 818,
+        "best_pfam": "PF00998:RdRP_3(E=1.3e-166)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Kit_Tombus_TCV_NP_620720",
+        "accession": "NP_620720.3",
+        "phylum": "Kitrinoviricota",
+        "family": "Tombusviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Turnip crinkle virus",
+        "full_len_aa": 775,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 775,
+        "trimmed_len_aa": 775,
+        "best_pfam": "PF00998:RdRP_3(E=6.5e-211)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Kit_Tombus_CarMV_YP_009032645",
+        "accession": "YP_009032645.1",
+        "phylum": "Kitrinoviricota",
+        "family": "Tombusviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Carnation mottle virus",
+        "full_len_aa": 763,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 763,
+        "trimmed_len_aa": 763,
+        "best_pfam": "PF00998:RdRP_3(E=6.5e-189)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Kit_Tombus_EldAV_YP_010797628",
+        "accession": "YP_010797628.1",
+        "phylum": "Kitrinoviricota",
+        "family": "Tombusviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Elderberry aureusvirus 1",
+        "full_len_aa": 759,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 759,
+        "trimmed_len_aa": 759,
+        "best_pfam": "PF00998:RdRP_3(E=4.4e-175)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Kit_Hepe_HEV_YP_010799225",
+        "accession": "YP_010799225.1",
+        "phylum": "Kitrinoviricota",
+        "family": "Hepeviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Paslahepevirus balayani",
+        "full_len_aa": 1517,
+        "trimmed": true,
+        "trim_start": 1025,
+        "trim_end": 1517,
+        "trimmed_len_aa": 493,
+        "best_pfam": "PF00978:RdRP_2(E=2.8e-22)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Kit_Hepe_Roca_YP_010799312",
+        "accession": "YP_010799312.1",
+        "phylum": "Kitrinoviricota",
+        "family": "Hepeviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Rocahepevirus ratti",
+        "full_len_aa": 1621,
+        "trimmed": true,
+        "trim_start": 1129,
+        "trim_end": 1621,
+        "trimmed_len_aa": 493,
+        "best_pfam": "PF00978:RdRP_2(E=1.8e-33)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Kit_Hepe_AvHEV_YP_009001465",
+        "accession": "YP_009001465.1",
+        "phylum": "Kitrinoviricota",
+        "family": "Hepeviridae",
+        "subclade": "Kitrinoviricota",
+        "organism": "Avian hepatitis E virus",
+        "full_len_aa": 1531,
+        "trimmed": true,
+        "trim_start": 1052,
+        "trim_end": 1531,
+        "trimmed_len_aa": 480,
+        "best_pfam": "PF00978:RdRP_2(E=2.2e-23)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Cysto_phi6_NP_620346",
+        "accession": "NP_620346.1",
+        "phylum": "Duplornaviricota",
+        "family": "Cystoviridae",
+        "subclade": "Cystoviridae",
+        "organism": "Pseudomonas phage phi6",
+        "full_len_aa": 665,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 665,
+        "trimmed_len_aa": 665,
+        "best_pfam": "PF00680:RdRP_1(E=4.7e-95)",
+        "catalytic_triads_found": [
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Cysto_phi8_NP_524561",
+        "accession": "NP_524561.1",
+        "phylum": "Duplornaviricota",
+        "family": "Cystoviridae",
+        "subclade": "Cystoviridae",
+        "organism": "Pseudomonas phage phi8",
+        "full_len_aa": 636,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 636,
+        "trimmed_len_aa": 636,
+        "best_pfam": null,
+        "catalytic_triads_found": [
+          "GDD",
+          "MDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Cysto_phi12_NP_690823",
+        "accession": "NP_690823.1",
+        "phylum": "Duplornaviricota",
+        "family": "Cystoviridae",
+        "subclade": "Cystoviridae",
+        "organism": "Pseudomonas phage phi12",
+        "full_len_aa": 659,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 659,
+        "trimmed_len_aa": 659,
+        "best_pfam": "PF00680:RdRP_1(E=1.1e-05)",
+        "catalytic_triads_found": [
+          "GDD",
+          "VDD",
+          "YDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Cysto_phi13_NP_690817",
+        "accession": "NP_690817.1",
+        "phylum": "Duplornaviricota",
+        "family": "Cystoviridae",
+        "subclade": "Cystoviridae",
+        "organism": "Pseudomonas phage phi13",
+        "full_len_aa": 713,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 713,
+        "trimmed_len_aa": 713,
+        "best_pfam": "PF00680:RdRP_1(E=1.5e-21)",
+        "catalytic_triads_found": [
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Cysto_phi2954_YP_002600763",
+        "accession": "YP_002600763.2",
+        "phylum": "Duplornaviricota",
+        "family": "Cystoviridae",
+        "subclade": "Cystoviridae",
+        "organism": "Pseudomonas phage phi2954",
+        "full_len_aa": 653,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 653,
+        "trimmed_len_aa": 653,
+        "best_pfam": "PF00680:RdRP_1(E=1.7e-06)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Toti_ScVLA_NP_620495",
+        "accession": "NP_620495.1",
+        "phylum": "Duplornaviricota",
+        "family": "Totiviridae",
+        "subclade": "Euk_Duplo",
+        "organism": "Saccharomyces cerevisiae virus L-A",
+        "full_len_aa": 731,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 731,
+        "trimmed_len_aa": 731,
+        "best_pfam": "PF02123:RdRP_4(E=8.2e-125)",
+        "catalytic_triads_found": [
+          "GDD",
+          "IDD",
+          "YDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Toti_ToCam_YP_013029273",
+        "accession": "YP_013029273.1",
+        "phylum": "Duplornaviricota",
+        "family": "Totiviridae",
+        "subclade": "Euk_Duplo",
+        "organism": "Tea-oil camellia-associated totivirus 1",
+        "full_len_aa": 855,
+        "trimmed": true,
+        "trim_start": 89,
+        "trim_end": 721,
+        "trimmed_len_aa": 633,
+        "best_pfam": "PF02123:RdRP_4(E=3.2e-82)",
+        "catalytic_triads_found": [
+          "GDD",
+          "GDN"
+        ]
+      },
+      {
+        "short_id": "Dup_Toti_ChTV_YP_013029271",
+        "accession": "YP_013029271.1",
+        "phylum": "Duplornaviricota",
+        "family": "Totiviridae",
+        "subclade": "Euk_Duplo",
+        "organism": "Conidiobolus heterosporus totivirus 1",
+        "full_len_aa": 831,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 831,
+        "trimmed_len_aa": 831,
+        "best_pfam": "PF02123:RdRP_4(E=8.5e-72)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Toti_PvTV_YP_013609990",
+        "accession": "YP_013609990.1",
+        "phylum": "Duplornaviricota",
+        "family": "Totiviridae",
+        "subclade": "Euk_Duplo",
+        "organism": "Plasmopara viticola lesion associated toti 3",
+        "full_len_aa": 835,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 835,
+        "trimmed_len_aa": 835,
+        "best_pfam": "PF02123:RdRP_4(E=2.0e-72)",
+        "catalytic_triads_found": [
+          "GDD",
+          "NDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Toti_MsMV_YP_013025465",
+        "accession": "YP_013025465.1",
+        "phylum": "Duplornaviricota",
+        "family": "Totiviridae",
+        "subclade": "Euk_Duplo",
+        "organism": "Malassezia sympodialis mycovirus",
+        "full_len_aa": 779,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 779,
+        "trimmed_len_aa": 779,
+        "best_pfam": "PF02123:RdRP_4(E=2.0e-69)",
+        "catalytic_triads_found": [
+          "ADD",
+          "GDD",
+          "NDD",
+          "YDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Reo_MRV3_YP_010839451",
+        "accession": "YP_010839451.1",
+        "phylum": "Duplornaviricota",
+        "family": "Reovirales",
+        "subclade": "Euk_Duplo",
+        "organism": "Mammalian orthoreovirus 3 Dearing",
+        "full_len_aa": 1267,
+        "trimmed": true,
+        "trim_start": 299,
+        "trim_end": 959,
+        "trimmed_len_aa": 661,
+        "best_pfam": "PF07925:RdRP_5(E=4.0e-298)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Reo_RotaA_YP_002302227",
+        "accession": "YP_002302227.1",
+        "phylum": "Duplornaviricota",
+        "family": "Reovirales",
+        "subclade": "Euk_Duplo",
+        "organism": "Rotavirus A",
+        "full_len_aa": 1088,
+        "trimmed": true,
+        "trim_start": 20,
+        "trim_end": 828,
+        "trimmed_len_aa": 809,
+        "best_pfam": "PF02123:RdRP_4(E=1.0e-112)",
+        "catalytic_triads_found": [
+          "GDD",
+          "HDD",
+          "MDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Reo_RotaL_YP_013607744",
+        "accession": "YP_013607744.1",
+        "phylum": "Duplornaviricota",
+        "family": "Reovirales",
+        "subclade": "Euk_Duplo",
+        "organism": "Rotavirus L",
+        "full_len_aa": 1168,
+        "trimmed": true,
+        "trim_start": 86,
+        "trim_end": 892,
+        "trimmed_len_aa": 807,
+        "best_pfam": "PF02123:RdRP_4(E=3.5e-44)",
+        "catalytic_triads_found": [
+          "GDD",
+          "SDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Reo_RotaK_YP_013607590",
+        "accession": "YP_013607590.1",
+        "phylum": "Duplornaviricota",
+        "family": "Reovirales",
+        "subclade": "Euk_Duplo",
+        "organism": "Rotavirus K",
+        "full_len_aa": 1086,
+        "trimmed": true,
+        "trim_start": 32,
+        "trim_end": 826,
+        "trimmed_len_aa": 795,
+        "best_pfam": "PF02123:RdRP_4(E=4.0e-65)",
+        "catalytic_triads_found": [
+          "GDD",
+          "IDD",
+          "MDD",
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Reo_RotaI_YP_009130674",
+        "accession": "YP_009130674.1",
+        "phylum": "Duplornaviricota",
+        "family": "Reovirales",
+        "subclade": "Euk_Duplo",
+        "organism": "Rotavirus I",
+        "full_len_aa": 1162,
+        "trimmed": true,
+        "trim_start": 239,
+        "trim_end": 886,
+        "trimmed_len_aa": 648,
+        "best_pfam": "PF02123:RdRP_4(E=1.6e-42)",
+        "catalytic_triads_found": [
+          "GDD",
+          "MDD",
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Chry_BdCV_YP_010839423",
+        "accession": "YP_010839423.1",
+        "phylum": "Duplornaviricota",
+        "family": "Chrysoviridae",
+        "subclade": "Euk_Duplo",
+        "organism": "Botryosphaeria dothidea chrysovirus 1",
+        "full_len_aa": 1116,
+        "trimmed": true,
+        "trim_start": 257,
+        "trim_end": 957,
+        "trimmed_len_aa": 701,
+        "best_pfam": "PF02123:RdRP_4(E=1.2e-60)",
+        "catalytic_triads_found": [
+          "GDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Chry_SalV_YP_010840145",
+        "accession": "YP_010840145.1",
+        "phylum": "Duplornaviricota",
+        "family": "Chrysoviridae",
+        "subclade": "Euk_Duplo",
+        "organism": "Salado virus",
+        "full_len_aa": 1120,
+        "trimmed": true,
+        "trim_start": 277,
+        "trim_end": 922,
+        "trimmed_len_aa": 646,
+        "best_pfam": "PF02123:RdRP_4(E=2.6e-45)",
+        "catalytic_triads_found": [
+          "GDD",
+          "SDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Chry_CcCV_YP_010088084",
+        "accession": "YP_010088084.1",
+        "phylum": "Duplornaviricota",
+        "family": "Chrysoviridae",
+        "subclade": "Euk_Duplo",
+        "organism": "Chrysothrix chrysovirus 1",
+        "full_len_aa": 1089,
+        "trimmed": true,
+        "trim_start": 224,
+        "trim_end": 884,
+        "trimmed_len_aa": 661,
+        "best_pfam": "PF02123:RdRP_4(E=5.1e-75)",
+        "catalytic_triads_found": [
+          "GDD",
+          "HDD",
+          "NDD"
+        ]
+      },
+      {
+        "short_id": "Dup_Chry_NpCV_YP_010088052",
+        "accession": "YP_010088052.1",
+        "phylum": "Duplornaviricota",
+        "family": "Chrysoviridae",
+        "subclade": "Euk_Duplo",
+        "organism": "Neofusicoccum parvum chrysovirus 1",
+        "full_len_aa": 1116,
+        "trimmed": true,
+        "trim_start": 249,
+        "trim_end": 950,
+        "trimmed_len_aa": 702,
+        "best_pfam": "PF02123:RdRP_4(E=4.3e-34)",
+        "catalytic_triads_found": [
+          "ADD",
+          "GDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Neg_Ortho_FluA_YP_009118628",
+        "accession": "YP_009118628.1",
+        "phylum": "Negarnaviricota",
+        "family": "Orthomyxoviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Influenza A virus (A/California/07/2009(H1N1))",
+        "full_len_aa": 757,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 757,
+        "trimmed_len_aa": 757,
+        "best_pfam": "PF00602:Flu_PB1(E=0.0e+00)",
+        "catalytic_triads_found": [
+          "GDN",
+          "MDD",
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Neg_Ortho_FluB_NP_056657",
+        "accession": "NP_056657.1",
+        "phylum": "Negarnaviricota",
+        "family": "Orthomyxoviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Influenza B virus (B/Lee/1940)",
+        "full_len_aa": 752,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 752,
+        "trimmed_len_aa": 752,
+        "best_pfam": "PF00602:Flu_PB1(E=0.0e+00)",
+        "catalytic_triads_found": [
+          "GDN",
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Neg_Ortho_Thogo_YP_145794",
+        "accession": "YP_145794.1",
+        "phylum": "Negarnaviricota",
+        "family": "Orthomyxoviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Thogotovirus thogotoense",
+        "full_len_aa": 710,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 710,
+        "trimmed_len_aa": 710,
+        "best_pfam": "PF00602:Flu_PB1(E=2.6e-303)",
+        "catalytic_triads_found": [
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Neg_Ortho_ISAV_YP_145804",
+        "accession": "YP_145804.1",
+        "phylum": "Negarnaviricota",
+        "family": "Orthomyxoviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Isavirus salaris",
+        "full_len_aa": 708,
+        "trimmed": false,
+        "trim_start": 1,
+        "trim_end": 708,
+        "trimmed_len_aa": 708,
+        "best_pfam": "PF00602:Flu_PB1(E=9.7e-44)",
+        "catalytic_triads_found": [
+          "GDN",
+          "MDD",
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Neg_Rhab_VSV_NP_041716",
+        "accession": "NP_041716.1",
+        "phylum": "Negarnaviricota",
+        "family": "Rhabdoviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Vesicular stomatitis Indiana virus",
+        "full_len_aa": 2109,
+        "trimmed": true,
+        "trim_start": 8,
+        "trim_end": 1100,
+        "trimmed_len_aa": 1093,
+        "best_pfam": "PF00946:Mononeg_RNA_pol(E=2.3e-314)",
+        "catalytic_triads_found": [
+          "ADD",
+          "GDN",
+          "NDD",
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Neg_Rhab_RABV_NP_056797",
+        "accession": "NP_056797.1",
+        "phylum": "Negarnaviricota",
+        "family": "Rhabdoviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Lyssavirus rabies",
+        "full_len_aa": 2142,
+        "trimmed": true,
+        "trim_start": 5,
+        "trim_end": 1114,
+        "trimmed_len_aa": 1110,
+        "best_pfam": "PF00946:Mononeg_RNA_pol(E=0.0e+00)",
+        "catalytic_triads_found": [
+          "GDN",
+          "SDD",
+          "YDD"
+        ]
+      },
+      {
+        "short_id": "Neg_Rhab_IHNV_NP_042681",
+        "accession": "NP_042681.1",
+        "phylum": "Negarnaviricota",
+        "family": "Rhabdoviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Infectious hematopoietic necrosis virus",
+        "full_len_aa": 1986,
+        "trimmed": true,
+        "trim_start": 1,
+        "trim_end": 1097,
+        "trimmed_len_aa": 1097,
+        "best_pfam": "PF00946:Mononeg_RNA_pol(E=5.6e-267)",
+        "catalytic_triads_found": [
+          "GDN",
+          "SDD",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Neg_Rhab_SYNV_NP_042286",
+        "accession": "NP_042286.1",
+        "phylum": "Negarnaviricota",
+        "family": "Rhabdoviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Sonchus yellow net nucleorhabdovirus",
+        "full_len_aa": 2116,
+        "trimmed": true,
+        "trim_start": 167,
+        "trim_end": 1164,
+        "trimmed_len_aa": 998,
+        "best_pfam": "PF00946:Mononeg_RNA_pol(E=2.5e-126)",
+        "catalytic_triads_found": [
+          "GDN",
+          "IDD",
+          "YDD"
+        ]
+      },
+      {
+        "short_id": "Neg_Filo_EBOV_NP_066251",
+        "accession": "NP_066251.1",
+        "phylum": "Negarnaviricota",
+        "family": "Filoviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Zaire ebolavirus",
+        "full_len_aa": 2212,
+        "trimmed": true,
+        "trim_start": 1,
+        "trim_end": 1119,
+        "trimmed_len_aa": 1119,
+        "best_pfam": "PF00946:Mononeg_RNA_pol(E=0.0e+00)",
+        "catalytic_triads_found": [
+          "GDN",
+          "HDD",
+          "MDD",
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Neg_Filo_MARV_YP_001531159",
+        "accession": "YP_001531159.2",
+        "phylum": "Negarnaviricota",
+        "family": "Filoviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Marburg virus - Musoke, Kenya, 1980",
+        "full_len_aa": 2331,
+        "trimmed": true,
+        "trim_start": 1,
+        "trim_end": 1122,
+        "trimmed_len_aa": 1122,
+        "best_pfam": "PF00946:Mononeg_RNA_pol(E=0.0e+00)",
+        "catalytic_triads_found": [
+          "GDN",
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "Neg_Filo_LLOV_YP_004928143",
+        "accession": "YP_004928143.1",
+        "phylum": "Negarnaviricota",
+        "family": "Filoviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Cuevavirus lloviuense",
+        "full_len_aa": 2196,
+        "trimmed": true,
+        "trim_start": 1,
+        "trim_end": 1116,
+        "trimmed_len_aa": 1116,
+        "best_pfam": "PF00946:Mononeg_RNA_pol(E=3.2e-289)",
+        "catalytic_triads_found": [
+          "GDN"
+        ]
+      },
+      {
+        "short_id": "Neg_Param_MeV_NP_056924",
+        "accession": "NP_056924.1",
+        "phylum": "Negarnaviricota",
+        "family": "Paramyxoviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Measles morbillivirus",
+        "full_len_aa": 2183,
+        "trimmed": true,
+        "trim_start": 1,
+        "trim_end": 1148,
+        "trimmed_len_aa": 1148,
+        "best_pfam": "PF00946:Mononeg_RNA_pol(E=0.0e+00)",
+        "catalytic_triads_found": [
+          "GDN",
+          "HDD"
+        ]
+      },
+      {
+        "short_id": "Neg_Param_NiV_NP_112028",
+        "accession": "NP_112028.1",
+        "phylum": "Negarnaviricota",
+        "family": "Paramyxoviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Henipavirus nipahense",
+        "full_len_aa": 2244,
+        "trimmed": true,
+        "trim_start": 1,
+        "trim_end": 1207,
+        "trimmed_len_aa": 1207,
+        "best_pfam": "PF00946:Mononeg_RNA_pol(E=0.0e+00)",
+        "catalytic_triads_found": [
+          "GDN",
+          "IDD",
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Neg_Param_SeV_NP_056879",
+        "accession": "NP_056879.1",
+        "phylum": "Negarnaviricota",
+        "family": "Paramyxoviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Respirovirus muris",
+        "full_len_aa": 2228,
+        "trimmed": true,
+        "trim_start": 1,
+        "trim_end": 1148,
+        "trimmed_len_aa": 1148,
+        "best_pfam": "PF00946:Mononeg_RNA_pol(E=0.0e+00)",
+        "catalytic_triads_found": [
+          "GDN"
+        ]
+      },
+      {
+        "short_id": "Neg_Perib_LACV_NP_671968",
+        "accession": "NP_671968.1",
+        "phylum": "Negarnaviricota",
+        "family": "Peribunyaviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "La Crosse virus",
+        "full_len_aa": 2263,
+        "trimmed": true,
+        "trim_start": 566,
+        "trim_end": 1383,
+        "trimmed_len_aa": 818,
+        "best_pfam": "PF04196:Bunya_RdRp(E=4.1e-308)",
+        "catalytic_triads_found": [
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Neg_Perib_NORV_YP_010839645",
+        "accession": "YP_010839645.1",
+        "phylum": "Negarnaviricota",
+        "family": "Peribunyaviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Northway virus",
+        "full_len_aa": 2238,
+        "trimmed": true,
+        "trim_start": 517,
+        "trim_end": 1410,
+        "trimmed_len_aa": 894,
+        "best_pfam": "PF04196:Bunya_RdRp(E=2.2e-281)",
+        "catalytic_triads_found": [
+          "HDD",
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Neg_Arena_LASV_NP_694872",
+        "accession": "NP_694872.1",
+        "phylum": "Negarnaviricota",
+        "family": "Arenaviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Mammarenavirus lassaense",
+        "full_len_aa": 2218,
+        "trimmed": true,
+        "trim_start": 683,
+        "trim_end": 1642,
+        "trimmed_len_aa": 960,
+        "best_pfam": "PF06317:Arena_RNA_pol(E=0.0e+00)",
+        "catalytic_triads_found": [
+          "SDD"
+        ]
+      },
+      {
+        "short_id": "Neg_Arena_LCMV_NP_694845",
+        "accession": "NP_694845.1",
+        "phylum": "Negarnaviricota",
+        "family": "Arenaviridae",
+        "subclade": "Negarnaviricota",
+        "organism": "Mammarenavirus choriomeningitidis",
+        "full_len_aa": 2210,
+        "trimmed": true,
+        "trim_start": 674,
+        "trim_end": 1632,
+        "trimmed_len_aa": 959,
+        "best_pfam": "PF06317:Arena_RNA_pol(E=0.0e+00)",
+        "catalytic_triads_found": [
+          "GDD",
+          "NDD",
+          "SDD"
+        ]
+      }
+    ],
+    "rt_outgroup_details": [
+      {
+        "short_id": "RT_G2I_LtrA_WP_011835237",
+        "accession": "WP_011835237.1",
+        "phylum": "RT_Outgroup",
+        "family": "GroupII_Intron",
+        "subclade": "RT_Outgroup",
+        "organism": "Bacillota",
+        "full_len_aa": 599,
+        "trimmed": true,
+        "trim_start": 9,
+        "trim_end": 441,
+        "trimmed_len_aa": 433,
+        "best_pfam": "PF00078:RVT_1(E=3.4e-27)",
+        "catalytic_triads_found": [
+          "ADD"
+        ]
+      },
+      {
+        "short_id": "RT_HIV1_NP_705927",
+        "accession": "NP_705927.1",
+        "phylum": "RT_Outgroup",
+        "family": "Retroviridae",
+        "subclade": "RT_Outgroup",
+        "organism": "Human immunodeficiency virus 1",
+        "full_len_aa": 560,
+        "trimmed": true,
+        "trim_start": 1,
+        "trim_end": 314,
+        "trimmed_len_aa": 314,
+        "best_pfam": "PF00078:RVT_1(E=7.0e-47)",
+        "catalytic_triads_found": [
+          "MDD"
+        ]
+      },
+      {
+        "short_id": "RT_TERT_Hs_NP_937983",
+        "accession": "NP_937983.2",
+        "phylum": "RT_Outgroup",
+        "family": "Telomerase",
+        "subclade": "RT_Outgroup",
+        "organism": "Homo sapiens",
+        "full_len_aa": 1132,
+        "trimmed": true,
+        "trim_start": 574,
+        "trim_end": 998,
+        "trimmed_len_aa": 425,
+        "best_pfam": "PF00078:RVT_1(E=8.6e-10)",
+        "catalytic_triads_found": [
+          "VDD"
+        ]
+      },
+      {
+        "short_id": "RT_Retron_Bact_WP_065762841",
+        "accession": "WP_065762841.1",
+        "phylum": "RT_Outgroup",
+        "family": "Retron",
+        "subclade": "RT_Outgroup",
+        "organism": "Bacteroides",
+        "full_len_aa": 370,
+        "trimmed": true,
+        "trim_start": 24,
+        "trim_end": 370,
+        "trimmed_len_aa": 347,
+        "best_pfam": "PF00078:RVT_1(E=7.2e-24)",
+        "catalytic_triads_found": [
+          "ADD"
+        ]
+      }
+    ],
+    "pfam_hmms_used": [
+      "PF00680",
+      "PF00978",
+      "PF00998",
+      "PF02123",
+      "PF07925",
+      "PF05919",
+      "PF00972",
+      "PF00946",
+      "PF04196",
+      "PF00602",
+      "PF06317",
+      "PF04197",
+      "PF05183",
+      "PF12426",
+      "PF00078",
+      "PF07727"
+    ],
+    "mafft_primary_command": "mafft --ep 0 --genafpair --maxiterate 1000 --thread 4",
+    "iqtree_au_constrained_search_flags": "trim50_free_bestfit T1-T4 default (-nstop 100), T5-T8 (-ninit 20 -ntop 10 -nstop 40); trim50_free_secondary, trim70_free_bestfit, rt_trim50_free_bestfit (-ninit 10 -ntop 5 -nstop 20); all AU tests evaluated with iqtree3 -z -n 0 -zb 10000 -au",
+    "tracked_alignment": "data/p5_5phylum_rdrp_alignment.faa (E-INS-i, >=50% column occupancy)",
+    "tracked_au_table": "data/p5_au_topology_tests.tsv"
+  },
+  "alignment_diagnostics": {
+    "einsi_untrimmed": {
+      "n_seq": 113,
+      "n_col": 2937,
+      "columns_with_ge1_gap": 2882,
+      "pct_columns_with_ge1_gap": 98.13,
+      "mean_gap_frac_per_col": 0.7724,
+      "median_gap_frac_per_col": 0.9027,
+      "columns_ge50_occ": 487,
+      "pct_columns_ge50_occ": 16.58,
+      "columns_ge70_occ": 320,
+      "pct_columns_ge70_occ": 10.9,
+      "columns_ge90_occ": 173,
+      "pct_columns_ge90_occ": 5.89,
+      "columns_100_occ_no_gaps": 55,
+      "pct_columns_100_occ": 1.87,
+      "columns_invariant_1aa": 308,
+      "columns_ge15_aa": 461,
+      "pct_columns_ge15_aa": 15.7,
+      "columns_all_20_aa": 12,
+      "pct_columns_all_20_aa": 0.41,
+      "mean_shannon_entropy_bits": 2.1859,
+      "median_shannon_entropy_bits": 2.3219,
+      "max_possible_entropy_bits": 4.3219,
+      "empirical_random_id_sum_fi2": 0.05761,
+      "uniform_random_id": 0.05,
+      "holmes_duchene_2019_mean_id": 0.077,
+      "pairwise_id_all_shared_nongap": {
+        "n": 6328,
+        "mean": 0.13775,
+        "median": 0.12805,
+        "std": 0.05953,
+        "min": 0.06478,
+        "q25": 0.11563,
+        "q75": 0.14188,
+        "max": 0.99756
+      },
+      "pairwise_id_all_total_cols": {
+        "n": 6328,
+        "mean": 0.01836,
+        "median": 0.01668,
+        "std": 0.01301,
+        "min": 0.00545,
+        "q25": 0.01396,
+        "q75": 0.01907,
+        "max": 0.25162
+      },
+      "pct_pairs_le_5pct_uniform": 0.0,
+      "pct_pairs_le_7_7pct_hd2019": 0.03,
+      "pct_pairs_le_empirical_rand": 0.0,
+      "pairwise_id_within_l1": {
+        "n": 78,
+        "mean": 0.46805,
+        "median": 0.44374,
+        "std": 0.09243,
+        "min": 0.36494,
+        "q25": 0.41301,
+        "q75": 0.49258,
+        "max": 0.99756
+      },
+      "pairwise_id_between_5phyla_refs": {
+        "n": 3977,
+        "mean": 0.12686,
+        "median": 0.12634,
+        "std": 0.0171,
+        "min": 0.07798,
+        "q25": 0.11517,
+        "q75": 0.13772,
+        "max": 0.18584
+      },
+      "between_phyla_mean_id_matrix": {
+        "Lenarviricota": {
+          "Pisuviricota": 0.13565,
+          "Kitrinoviricota": 0.12454,
+          "Duplornaviricota": 0.1225,
+          "Negarnaviricota": 0.1227
+        },
+        "Pisuviricota": {
+          "Lenarviricota": 0.13565,
+          "Kitrinoviricota": 0.13583,
+          "Duplornaviricota": 0.13348,
+          "Negarnaviricota": 0.12435
+        },
+        "Kitrinoviricota": {
+          "Lenarviricota": 0.12454,
+          "Pisuviricota": 0.13583,
+          "Duplornaviricota": 0.12634,
+          "Negarnaviricota": 0.1202
+        },
+        "Duplornaviricota": {
+          "Lenarviricota": 0.1225,
+          "Pisuviricota": 0.13348,
+          "Kitrinoviricota": 0.12634,
+          "Negarnaviricota": 0.11368
+        },
+        "Negarnaviricota": {
+          "Lenarviricota": 0.1227,
+          "Pisuviricota": 0.12435,
+          "Kitrinoviricota": 0.1202,
+          "Duplornaviricota": 0.11368
+        }
+      },
+      "pairwise_id_within_group": {
+        "Lineage_1": {
+          "n": 78,
+          "mean": 0.46805,
+          "median": 0.44374,
+          "std": 0.09243,
+          "min": 0.36494,
+          "q25": 0.41301,
+          "q75": 0.49258,
+          "max": 0.99756
+        },
+        "Lenarviricota": {
+          "n": 171,
+          "mean": 0.18045,
+          "median": 0.15591,
+          "std": 0.08752,
+          "min": 0.11663,
+          "q25": 0.14055,
+          "q75": 0.17568,
+          "max": 0.76991
+        },
+        "Pisuviricota": {
+          "n": 325,
+          "mean": 0.17623,
+          "median": 0.15562,
+          "std": 0.09369,
+          "min": 0.10706,
+          "q25": 0.14115,
+          "q75": 0.17413,
+          "max": 0.75652
+        },
+        "Kitrinoviricota": {
+          "n": 153,
+          "mean": 0.18635,
+          "median": 0.15169,
+          "std": 0.11566,
+          "min": 0.10302,
+          "q25": 0.1374,
+          "q75": 0.1738,
+          "max": 0.80977
+        },
+        "Duplornaviricota": {
+          "n": 171,
+          "mean": 0.1588,
+          "median": 0.12731,
+          "std": 0.08974,
+          "min": 0.08994,
+          "q25": 0.11494,
+          "q75": 0.15697,
+          "max": 0.65895
+        },
+        "Negarnaviricota": {
+          "n": 153,
+          "mean": 0.17618,
+          "median": 0.13941,
+          "std": 0.1113,
+          "min": 0.0828,
+          "q25": 0.11521,
+          "q75": 0.19137,
+          "max": 0.67758
+        }
+      },
+      "pairwise_id_l1_vs_group": {
+        "Lenarviricota": {
+          "shared_nongap": {
+            "n": 247,
+            "mean": 0.1148,
+            "median": 0.11618,
+            "std": 0.01676,
+            "min": 0.07576,
+            "q25": 0.10212,
+            "q75": 0.12602,
+            "max": 0.15734
+          },
+          "all_cols": {
+            "n": 247,
+            "mean": 0.01056,
+            "median": 0.01055,
+            "std": 0.00161,
+            "min": 0.00681,
+            "q25": 0.00953,
+            "q75": 0.01175,
+            "max": 0.01532
+          }
+        },
+        "Pisuviricota": {
+          "shared_nongap": {
+            "n": 338,
+            "mean": 0.12744,
+            "median": 0.1243,
+            "std": 0.01823,
+            "min": 0.08333,
+            "q25": 0.11511,
+            "q75": 0.13718,
+            "max": 0.19915
+          },
+          "all_cols": {
+            "n": 338,
+            "mean": 0.01174,
+            "median": 0.01158,
+            "std": 0.00165,
+            "min": 0.00783,
+            "q25": 0.01055,
+            "q75": 0.01294,
+            "max": 0.01702
+          }
+        },
+        "Kitrinoviricota": {
+          "shared_nongap": {
+            "n": 234,
+            "mean": 0.12084,
+            "median": 0.11833,
+            "std": 0.02056,
+            "min": 0.07778,
+            "q25": 0.10594,
+            "q75": 0.13408,
+            "max": 0.17844
+          },
+          "all_cols": {
+            "n": 234,
+            "mean": 0.011,
+            "median": 0.0109,
+            "std": 0.00202,
+            "min": 0.00715,
+            "q25": 0.00953,
+            "q75": 0.01192,
+            "max": 0.01736
+          }
+        },
+        "Duplornaviricota": {
+          "shared_nongap": {
+            "n": 247,
+            "mean": 0.12578,
+            "median": 0.12342,
+            "std": 0.01556,
+            "min": 0.0931,
+            "q25": 0.11538,
+            "q75": 0.13547,
+            "max": 0.17176
+          },
+          "all_cols": {
+            "n": 247,
+            "mean": 0.01279,
+            "median": 0.0126,
+            "std": 0.00141,
+            "min": 0.00919,
+            "q25": 0.01192,
+            "q75": 0.01396,
+            "max": 0.01771
+          }
+        },
+        "Negarnaviricota": {
+          "shared_nongap": {
+            "n": 234,
+            "mean": 0.12444,
+            "median": 0.12587,
+            "std": 0.01861,
+            "min": 0.06478,
+            "q25": 0.11198,
+            "q75": 0.1368,
+            "max": 0.16609
+          },
+          "all_cols": {
+            "n": 234,
+            "mean": 0.01278,
+            "median": 0.01294,
+            "std": 0.0023,
+            "min": 0.00545,
+            "q25": 0.01158,
+            "q75": 0.0143,
+            "max": 0.01771
+          }
+        }
+      },
+      "pairwise_id_l1_vs_subclade": {
+        "Durnavirales": {
+          "n": 182,
+          "mean": 0.12525,
+          "median": 0.12411,
+          "std": 0.01612,
+          "min": 0.08333,
+          "q25": 0.11514,
+          "q75": 0.13553,
+          "max": 0.16418
+        },
+        "NonDurna_Pisu": {
+          "n": 156,
+          "mean": 0.12999,
+          "median": 0.12544,
+          "std": 0.02017,
+          "min": 0.09187,
+          "q25": 0.11491,
+          "q75": 0.13942,
+          "max": 0.19915
+        },
+        "Cystoviridae": {
+          "n": 65,
+          "mean": 0.13504,
+          "median": 0.13653,
+          "std": 0.01628,
+          "min": 0.10409,
+          "q25": 0.12364,
+          "q75": 0.14915,
+          "max": 0.17176
+        },
+        "Euk_Duplo": {
+          "n": 182,
+          "mean": 0.12248,
+          "median": 0.12102,
+          "std": 0.01391,
+          "min": 0.0931,
+          "q25": 0.11429,
+          "q75": 0.13081,
+          "max": 0.16733
+        },
+        "Leviviricetes": {
+          "n": 78,
+          "mean": 0.11679,
+          "median": 0.11719,
+          "std": 0.01532,
+          "min": 0.08961,
+          "q25": 0.10448,
+          "q75": 0.12768,
+          "max": 0.14801
+        },
+        "Euk_Lenar": {
+          "n": 169,
+          "mean": 0.11388,
+          "median": 0.1147,
+          "std": 0.01736,
+          "min": 0.07576,
+          "q25": 0.10072,
+          "q75": 0.12411,
+          "max": 0.15734
+        }
+      },
+      "motif_alignment": {
+        "n_seq": 113,
+        "n_col": 2937,
+        "motif_C_best_col_1idx": 2084,
+        "motif_C_exact_hits": 101,
+        "motif_C_exact_pct": 89.38,
+        "motif_C_hits_by_group": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 6
+        },
+        "group_totals": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18
+        },
+        "motif_C_l1_triples": {
+          "GDD": 13
+        },
+        "motif_C_within_5cols_hits": 101,
+        "motif_C_within_5cols_by_group": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 6
+        },
+        "motif_B_SG_best_col_1idx": 1919,
+        "motif_B_SG_hits": 77,
+        "motif_B_SG_by_group": {
+          "Lineage_1": 13,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 18,
+          "Negarnaviricota": 2
+        },
+        "motif_A_D_best_col_1idx": 1884,
+        "motif_A_D_hits": 33,
+        "motif_A_D_by_group": {
+          "Lenarviricota": 12,
+          "Pisuviricota": 11,
+          "Kitrinoviricota": 4,
+          "Duplornaviricota": 5,
+          "Negarnaviricota": 1
+        },
+        "top_motif_C_col_triples": {
+          "GDD": 90,
+          "SDD": 11,
+          "GDS": 2,
+          "GNP": 1,
+          "GER": 1,
+          "GDY": 1,
+          "EDP": 1,
+          "MDD": 1,
+          "KEE": 1,
+          "QGD": 1
+        }
+      }
+    },
+    "einsi_trim50": {
+      "n_seq": 113,
+      "n_col": 487,
+      "columns_with_ge1_gap": 432,
+      "pct_columns_with_ge1_gap": 88.71,
+      "mean_gap_frac_per_col": 0.2032,
+      "median_gap_frac_per_col": 0.177,
+      "columns_ge50_occ": 487,
+      "pct_columns_ge50_occ": 100.0,
+      "columns_ge70_occ": 320,
+      "pct_columns_ge70_occ": 65.71,
+      "columns_ge90_occ": 173,
+      "pct_columns_ge90_occ": 35.52,
+      "columns_100_occ_no_gaps": 55,
+      "pct_columns_100_occ": 11.29,
+      "columns_invariant_1aa": 1,
+      "columns_ge15_aa": 360,
+      "pct_columns_ge15_aa": 73.92,
+      "columns_all_20_aa": 11,
+      "pct_columns_all_20_aa": 2.26,
+      "mean_shannon_entropy_bits": 3.3764,
+      "median_shannon_entropy_bits": 3.5939,
+      "max_possible_entropy_bits": 4.3219,
+      "empirical_random_id_sum_fi2": 0.05784,
+      "uniform_random_id": 0.05,
+      "holmes_duchene_2019_mean_id": 0.077,
+      "pairwise_id_all_shared_nongap": {
+        "n": 6328,
+        "mean": 0.14251,
+        "median": 0.13235,
+        "std": 0.06274,
+        "min": 0.0678,
+        "q25": 0.11915,
+        "q75": 0.14691,
+        "max": 0.99682
+      },
+      "pairwise_id_all_total_cols": {
+        "n": 6328,
+        "mean": 0.09474,
+        "median": 0.0883,
+        "std": 0.04768,
+        "min": 0.03285,
+        "q25": 0.07598,
+        "q75": 0.10062,
+        "max": 0.65914
+      },
+      "pct_pairs_le_5pct_uniform": 0.0,
+      "pct_pairs_le_7_7pct_hd2019": 0.03,
+      "pct_pairs_le_empirical_rand": 0.0,
+      "pairwise_id_within_l1": {
+        "n": 78,
+        "mean": 0.48895,
+        "median": 0.46179,
+        "std": 0.09067,
+        "min": 0.38947,
+        "q25": 0.4294,
+        "q75": 0.51744,
+        "max": 0.99682
+      },
+      "pairwise_id_between_5phyla_refs": {
+        "n": 3977,
+        "mean": 0.13155,
+        "median": 0.1311,
+        "std": 0.01787,
+        "min": 0.0807,
+        "q25": 0.1194,
+        "q75": 0.14286,
+        "max": 0.19459
+      },
+      "between_phyla_mean_id_matrix": {
+        "Lenarviricota": {
+          "Pisuviricota": 0.14093,
+          "Kitrinoviricota": 0.12809,
+          "Duplornaviricota": 0.12785,
+          "Negarnaviricota": 0.12829
+        },
+        "Pisuviricota": {
+          "Lenarviricota": 0.14093,
+          "Kitrinoviricota": 0.13852,
+          "Duplornaviricota": 0.13933,
+          "Negarnaviricota": 0.12728
+        },
+        "Kitrinoviricota": {
+          "Lenarviricota": 0.12809,
+          "Pisuviricota": 0.13852,
+          "Duplornaviricota": 0.13164,
+          "Negarnaviricota": 0.124
+        },
+        "Duplornaviricota": {
+          "Lenarviricota": 0.12785,
+          "Pisuviricota": 0.13933,
+          "Kitrinoviricota": 0.13164,
+          "Negarnaviricota": 0.1207
+        },
+        "Negarnaviricota": {
+          "Lenarviricota": 0.12829,
+          "Pisuviricota": 0.12728,
+          "Kitrinoviricota": 0.124,
+          "Duplornaviricota": 0.1207
+        }
+      },
+      "pairwise_id_within_group": {
+        "Lineage_1": {
+          "n": 78,
+          "mean": 0.48895,
+          "median": 0.46179,
+          "std": 0.09067,
+          "min": 0.38947,
+          "q25": 0.4294,
+          "q75": 0.51744,
+          "max": 0.99682
+        },
+        "Lenarviricota": {
+          "n": 171,
+          "mean": 0.19747,
+          "median": 0.16761,
+          "std": 0.09597,
+          "min": 0.11672,
+          "q25": 0.15217,
+          "q75": 0.19373,
+          "max": 0.78974
+        },
+        "Pisuviricota": {
+          "n": 325,
+          "mean": 0.18085,
+          "median": 0.15934,
+          "std": 0.09727,
+          "min": 0.1137,
+          "q25": 0.14489,
+          "q75": 0.17757,
+          "max": 0.81266
+        },
+        "Kitrinoviricota": {
+          "n": 153,
+          "mean": 0.19295,
+          "median": 0.15493,
+          "std": 0.11973,
+          "min": 0.10574,
+          "q25": 0.14157,
+          "q75": 0.176,
+          "max": 0.81481
+        },
+        "Duplornaviricota": {
+          "n": 171,
+          "mean": 0.17026,
+          "median": 0.13736,
+          "std": 0.09566,
+          "min": 0.08906,
+          "q25": 0.12216,
+          "q75": 0.17477,
+          "max": 0.70292
+        },
+        "Negarnaviricota": {
+          "n": 153,
+          "mean": 0.17874,
+          "median": 0.14373,
+          "std": 0.12021,
+          "min": 0.08031,
+          "q25": 0.11966,
+          "q75": 0.17765,
+          "max": 0.72368
+        }
+      },
+      "pairwise_id_l1_vs_group": {
+        "Lenarviricota": {
+          "shared_nongap": {
+            "n": 247,
+            "mean": 0.11633,
+            "median": 0.116,
+            "std": 0.01708,
+            "min": 0.07782,
+            "q25": 0.10345,
+            "q75": 0.128,
+            "max": 0.16604
+          },
+          "all_cols": {
+            "n": 247,
+            "mean": 0.06129,
+            "median": 0.0616,
+            "std": 0.00908,
+            "min": 0.04107,
+            "q25": 0.05441,
+            "q75": 0.06776,
+            "max": 0.09035
+          }
+        },
+        "Pisuviricota": {
+          "shared_nongap": {
+            "n": 338,
+            "mean": 0.12926,
+            "median": 0.12698,
+            "std": 0.01836,
+            "min": 0.08759,
+            "q25": 0.1169,
+            "q75": 0.13939,
+            "max": 0.19742
+          },
+          "all_cols": {
+            "n": 338,
+            "mean": 0.06837,
+            "median": 0.06776,
+            "std": 0.00973,
+            "min": 0.04517,
+            "q25": 0.0616,
+            "q75": 0.07392,
+            "max": 0.09856
+          }
+        },
+        "Kitrinoviricota": {
+          "shared_nongap": {
+            "n": 234,
+            "mean": 0.12161,
+            "median": 0.12142,
+            "std": 0.02073,
+            "min": 0.076,
+            "q25": 0.10634,
+            "q75": 0.13439,
+            "max": 0.17736
+          },
+          "all_cols": {
+            "n": 234,
+            "mean": 0.06323,
+            "median": 0.0616,
+            "std": 0.01194,
+            "min": 0.03901,
+            "q25": 0.05544,
+            "q75": 0.06776,
+            "max": 0.09856
+          }
+        },
+        "Duplornaviricota": {
+          "shared_nongap": {
+            "n": 247,
+            "mean": 0.13095,
+            "median": 0.12996,
+            "std": 0.01565,
+            "min": 0.09328,
+            "q25": 0.11978,
+            "q75": 0.1418,
+            "max": 0.17409
+          },
+          "all_cols": {
+            "n": 247,
+            "mean": 0.07184,
+            "median": 0.07187,
+            "std": 0.0083,
+            "min": 0.05133,
+            "q25": 0.06571,
+            "q75": 0.07803,
+            "max": 0.09856
+          }
+        },
+        "Negarnaviricota": {
+          "shared_nongap": {
+            "n": 234,
+            "mean": 0.12279,
+            "median": 0.12311,
+            "std": 0.01885,
+            "min": 0.0678,
+            "q25": 0.10957,
+            "q75": 0.1378,
+            "max": 0.17623
+          },
+          "all_cols": {
+            "n": 234,
+            "mean": 0.06597,
+            "median": 0.06776,
+            "std": 0.01074,
+            "min": 0.03285,
+            "q25": 0.05801,
+            "q75": 0.07392,
+            "max": 0.0883
+          }
+        }
+      },
+      "pairwise_id_l1_vs_subclade": {
+        "Durnavirales": {
+          "n": 182,
+          "mean": 0.12792,
+          "median": 0.1277,
+          "std": 0.01666,
+          "min": 0.08759,
+          "q25": 0.11697,
+          "q75": 0.13899,
+          "max": 0.172
+        },
+        "NonDurna_Pisu": {
+          "n": 156,
+          "mean": 0.13083,
+          "median": 0.12698,
+          "std": 0.0201,
+          "min": 0.0947,
+          "q25": 0.11685,
+          "q75": 0.14061,
+          "max": 0.19742
+        },
+        "Cystoviridae": {
+          "n": 65,
+          "mean": 0.13936,
+          "median": 0.14229,
+          "std": 0.01763,
+          "min": 0.10484,
+          "q25": 0.12648,
+          "q75": 0.15326,
+          "max": 0.17409
+        },
+        "Euk_Duplo": {
+          "n": 182,
+          "mean": 0.12794,
+          "median": 0.12853,
+          "std": 0.01373,
+          "min": 0.09328,
+          "q25": 0.11836,
+          "q75": 0.13696,
+          "max": 0.17155
+        },
+        "Leviviricetes": {
+          "n": 78,
+          "mean": 0.11819,
+          "median": 0.11811,
+          "std": 0.01516,
+          "min": 0.09195,
+          "q25": 0.1064,
+          "q75": 0.12847,
+          "max": 0.15094
+        },
+        "Euk_Lenar": {
+          "n": 169,
+          "mean": 0.11547,
+          "median": 0.11489,
+          "std": 0.01788,
+          "min": 0.07782,
+          "q25": 0.1015,
+          "q75": 0.12766,
+          "max": 0.16604
+        }
+      },
+      "motif_alignment": {
+        "n_seq": 113,
+        "n_col": 487,
+        "motif_C_best_col_1idx": 333,
+        "motif_C_exact_hits": 101,
+        "motif_C_exact_pct": 89.38,
+        "motif_C_hits_by_group": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 6
+        },
+        "group_totals": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18
+        },
+        "motif_C_l1_triples": {
+          "GDD": 13
+        },
+        "motif_C_within_5cols_hits": 101,
+        "motif_C_within_5cols_by_group": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 6
+        },
+        "motif_B_SG_best_col_1idx": 297,
+        "motif_B_SG_hits": 77,
+        "motif_B_SG_by_group": {
+          "Lineage_1": 13,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 18,
+          "Negarnaviricota": 2
+        },
+        "motif_A_D_best_col_1idx": 234,
+        "motif_A_D_hits": 100,
+        "motif_A_D_by_group": {
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18
+        },
+        "top_motif_C_col_triples": {
+          "GDD": 90,
+          "SDD": 11,
+          "GDS": 2,
+          "GNP": 1,
+          "GER": 1,
+          "GDY": 1,
+          "EDP": 1,
+          "MDD": 1,
+          "KEE": 1,
+          "QGD": 1
+        }
+      }
+    },
+    "einsi_trim70": {
+      "n_seq": 113,
+      "n_col": 320,
+      "columns_with_ge1_gap": 265,
+      "pct_columns_with_ge1_gap": 82.81,
+      "mean_gap_frac_per_col": 0.1009,
+      "median_gap_frac_per_col": 0.0796,
+      "columns_ge50_occ": 320,
+      "pct_columns_ge50_occ": 100.0,
+      "columns_ge70_occ": 320,
+      "pct_columns_ge70_occ": 100.0,
+      "columns_ge90_occ": 173,
+      "pct_columns_ge90_occ": 54.06,
+      "columns_100_occ_no_gaps": 55,
+      "pct_columns_100_occ": 17.19,
+      "columns_invariant_1aa": 0,
+      "columns_ge15_aa": 231,
+      "pct_columns_ge15_aa": 72.19,
+      "columns_all_20_aa": 10,
+      "pct_columns_all_20_aa": 3.12,
+      "mean_shannon_entropy_bits": 3.3329,
+      "median_shannon_entropy_bits": 3.5588,
+      "max_possible_entropy_bits": 4.3219,
+      "empirical_random_id_sum_fi2": 0.05832,
+      "uniform_random_id": 0.05,
+      "holmes_duchene_2019_mean_id": 0.077,
+      "pairwise_id_all_shared_nongap": {
+        "n": 6328,
+        "mean": 0.14778,
+        "median": 0.13655,
+        "std": 0.06619,
+        "min": 0.06787,
+        "q25": 0.12287,
+        "q75": 0.15305,
+        "max": 0.99588
+      },
+      "pairwise_id_all_total_cols": {
+        "n": 6328,
+        "mean": 0.12093,
+        "median": 0.1125,
+        "std": 0.05753,
+        "min": 0.04688,
+        "q25": 0.09688,
+        "q75": 0.12812,
+        "max": 0.81563
+      },
+      "pct_pairs_le_5pct_uniform": 0.0,
+      "pct_pairs_le_7_7pct_hd2019": 0.13,
+      "pct_pairs_le_empirical_rand": 0.0,
+      "pairwise_id_within_l1": {
+        "n": 78,
+        "mean": 0.50783,
+        "median": 0.48326,
+        "std": 0.08843,
+        "min": 0.41597,
+        "q25": 0.44538,
+        "q75": 0.53278,
+        "max": 0.99588
+      },
+      "pairwise_id_between_5phyla_refs": {
+        "n": 3977,
+        "mean": 0.13594,
+        "median": 0.13495,
+        "std": 0.01949,
+        "min": 0.07778,
+        "q25": 0.12268,
+        "q75": 0.1487,
+        "max": 0.21074
+      },
+      "between_phyla_mean_id_matrix": {
+        "Lenarviricota": {
+          "Pisuviricota": 0.14537,
+          "Kitrinoviricota": 0.13108,
+          "Duplornaviricota": 0.13099,
+          "Negarnaviricota": 0.13207
+        },
+        "Pisuviricota": {
+          "Lenarviricota": 0.14537,
+          "Kitrinoviricota": 0.14443,
+          "Duplornaviricota": 0.14456,
+          "Negarnaviricota": 0.13176
+        },
+        "Kitrinoviricota": {
+          "Lenarviricota": 0.13108,
+          "Pisuviricota": 0.14443,
+          "Duplornaviricota": 0.1376,
+          "Negarnaviricota": 0.12796
+        },
+        "Duplornaviricota": {
+          "Lenarviricota": 0.13099,
+          "Pisuviricota": 0.14456,
+          "Kitrinoviricota": 0.1376,
+          "Negarnaviricota": 0.12385
+        },
+        "Negarnaviricota": {
+          "Lenarviricota": 0.13207,
+          "Pisuviricota": 0.13176,
+          "Kitrinoviricota": 0.12796,
+          "Duplornaviricota": 0.12385
+        }
+      },
+      "pairwise_id_within_group": {
+        "Lineage_1": {
+          "n": 78,
+          "mean": 0.50783,
+          "median": 0.48326,
+          "std": 0.08843,
+          "min": 0.41597,
+          "q25": 0.44538,
+          "q75": 0.53278,
+          "max": 0.99588
+        },
+        "Lenarviricota": {
+          "n": 171,
+          "mean": 0.21056,
+          "median": 0.18045,
+          "std": 0.09776,
+          "min": 0.12355,
+          "q25": 0.16304,
+          "q75": 0.21063,
+          "max": 0.82796
+        },
+        "Pisuviricota": {
+          "n": 325,
+          "mean": 0.19015,
+          "median": 0.16724,
+          "std": 0.10184,
+          "min": 0.12121,
+          "q25": 0.15088,
+          "q75": 0.1903,
+          "max": 0.83923
+        },
+        "Kitrinoviricota": {
+          "n": 153,
+          "mean": 0.20224,
+          "median": 0.16239,
+          "std": 0.1232,
+          "min": 0.12222,
+          "q25": 0.14938,
+          "q75": 0.18412,
+          "max": 0.83026
+        },
+        "Duplornaviricota": {
+          "n": 171,
+          "mean": 0.17882,
+          "median": 0.14344,
+          "std": 0.10357,
+          "min": 0.08594,
+          "q25": 0.12693,
+          "q75": 0.17912,
+          "max": 0.73239
+        },
+        "Negarnaviricota": {
+          "n": 153,
+          "mean": 0.18978,
+          "median": 0.15017,
+          "std": 0.1304,
+          "min": 0.08527,
+          "q25": 0.12687,
+          "q75": 0.19192,
+          "max": 0.77303
+        }
+      },
+      "pairwise_id_l1_vs_group": {
+        "Lenarviricota": {
+          "shared_nongap": {
+            "n": 247,
+            "mean": 0.11595,
+            "median": 0.11607,
+            "std": 0.01945,
+            "min": 0.06787,
+            "q25": 0.10213,
+            "q75": 0.12858,
+            "max": 0.1704
+          },
+          "all_cols": {
+            "n": 247,
+            "mean": 0.08001,
+            "median": 0.07812,
+            "std": 0.01349,
+            "min": 0.04688,
+            "q25": 0.07187,
+            "q75": 0.0875,
+            "max": 0.11875
+          }
+        },
+        "Pisuviricota": {
+          "shared_nongap": {
+            "n": 338,
+            "mean": 0.13373,
+            "median": 0.1309,
+            "std": 0.02095,
+            "min": 0.08584,
+            "q25": 0.11932,
+            "q75": 0.14644,
+            "max": 0.21256
+          },
+          "all_cols": {
+            "n": 338,
+            "mean": 0.09313,
+            "median": 0.09375,
+            "std": 0.01391,
+            "min": 0.0625,
+            "q25": 0.08438,
+            "q75": 0.1,
+            "max": 0.14062
+          }
+        },
+        "Kitrinoviricota": {
+          "shared_nongap": {
+            "n": 234,
+            "mean": 0.12654,
+            "median": 0.12698,
+            "std": 0.02296,
+            "min": 0.07018,
+            "q25": 0.10954,
+            "q75": 0.14334,
+            "max": 0.18468
+          },
+          "all_cols": {
+            "n": 234,
+            "mean": 0.08663,
+            "median": 0.0875,
+            "std": 0.01645,
+            "min": 0.05,
+            "q25": 0.075,
+            "q75": 0.1,
+            "max": 0.13125
+          }
+        },
+        "Duplornaviricota": {
+          "shared_nongap": {
+            "n": 247,
+            "mean": 0.13503,
+            "median": 0.13488,
+            "std": 0.01648,
+            "min": 0.09787,
+            "q25": 0.12445,
+            "q75": 0.14458,
+            "max": 0.18468
+          },
+          "all_cols": {
+            "n": 247,
+            "mean": 0.09527,
+            "median": 0.09375,
+            "std": 0.01162,
+            "min": 0.07187,
+            "q25": 0.0875,
+            "q75": 0.10312,
+            "max": 0.13437
+          }
+        },
+        "Negarnaviricota": {
+          "shared_nongap": {
+            "n": 234,
+            "mean": 0.12697,
+            "median": 0.12844,
+            "std": 0.02065,
+            "min": 0.07389,
+            "q25": 0.11281,
+            "q75": 0.14155,
+            "max": 0.17431
+          },
+          "all_cols": {
+            "n": 234,
+            "mean": 0.08794,
+            "median": 0.09062,
+            "std": 0.01509,
+            "min": 0.04688,
+            "q25": 0.075,
+            "q75": 0.1,
+            "max": 0.11875
+          }
+        }
+      },
+      "pairwise_id_l1_vs_subclade": {
+        "Durnavirales": {
+          "n": 182,
+          "mean": 0.13179,
+          "median": 0.13043,
+          "std": 0.01931,
+          "min": 0.08584,
+          "q25": 0.11799,
+          "q75": 0.14486,
+          "max": 0.18593
+        },
+        "NonDurna_Pisu": {
+          "n": 156,
+          "mean": 0.136,
+          "median": 0.13147,
+          "std": 0.02256,
+          "min": 0.09735,
+          "q25": 0.1219,
+          "q75": 0.14906,
+          "max": 0.21256
+        },
+        "Cystoviridae": {
+          "n": 65,
+          "mean": 0.14394,
+          "median": 0.14085,
+          "std": 0.01887,
+          "min": 0.109,
+          "q25": 0.13208,
+          "q75": 0.15668,
+          "max": 0.18468
+        },
+        "Euk_Duplo": {
+          "n": 182,
+          "mean": 0.13184,
+          "median": 0.13099,
+          "std": 0.01429,
+          "min": 0.09787,
+          "q25": 0.12288,
+          "q75": 0.14286,
+          "max": 0.16908
+        },
+        "Leviviricetes": {
+          "n": 78,
+          "mean": 0.11522,
+          "median": 0.11442,
+          "std": 0.01915,
+          "min": 0.08182,
+          "q25": 0.10046,
+          "q75": 0.13041,
+          "max": 0.15122
+        },
+        "Euk_Lenar": {
+          "n": 169,
+          "mean": 0.11629,
+          "median": 0.11607,
+          "std": 0.01964,
+          "min": 0.06787,
+          "q25": 0.10268,
+          "q75": 0.12821,
+          "max": 0.1704
+        }
+      },
+      "motif_alignment": {
+        "n_seq": 113,
+        "n_col": 320,
+        "motif_C_best_col_1idx": 234,
+        "motif_C_exact_hits": 101,
+        "motif_C_exact_pct": 89.38,
+        "motif_C_hits_by_group": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 6
+        },
+        "group_totals": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18
+        },
+        "motif_C_l1_triples": {
+          "GDD": 13
+        },
+        "motif_C_within_5cols_hits": 101,
+        "motif_C_within_5cols_by_group": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 6
+        },
+        "motif_B_SG_best_col_1idx": 202,
+        "motif_B_SG_hits": 77,
+        "motif_B_SG_by_group": {
+          "Lineage_1": 13,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 18,
+          "Negarnaviricota": 2
+        },
+        "motif_A_D_best_col_1idx": 146,
+        "motif_A_D_hits": 100,
+        "motif_A_D_by_group": {
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18
+        },
+        "top_motif_C_col_triples": {
+          "GDD": 90,
+          "SDD": 11,
+          "GDS": 2,
+          "GNP": 1,
+          "GER": 1,
+          "GDY": 1,
+          "EDP": 1,
+          "MDD": 1,
+          "KEE": 1,
+          "QGD": 1
+        }
+      }
+    },
+    "linsi_untrimmed_sensitivity": {
+      "n_col": 2945,
+      "pct_columns_with_ge1_gap": 98.47,
+      "columns_ge50_occ": 448,
+      "columns_ge70_occ": 317,
+      "pairwise_id_all_shared_nongap": {
+        "n": 6328,
+        "mean": 0.13156,
+        "median": 0.12113,
+        "std": 0.06049,
+        "min": 0.05538,
+        "q25": 0.1084,
+        "q75": 0.13601,
+        "max": 0.99756
+      },
+      "pairwise_id_l1_vs_group": {
+        "Lenarviricota": {
+          "n": 247,
+          "mean": 0.11265,
+          "median": 0.11203,
+          "std": 0.01674,
+          "min": 0.07113,
+          "q25": 0.10036,
+          "q75": 0.12222,
+          "max": 0.17063
+        },
+        "Pisuviricota": {
+          "n": 338,
+          "mean": 0.12246,
+          "median": 0.12196,
+          "std": 0.01694,
+          "min": 0.07968,
+          "q25": 0.11111,
+          "q75": 0.13146,
+          "max": 0.18455
+        },
+        "Kitrinoviricota": {
+          "n": 234,
+          "mean": 0.11536,
+          "median": 0.11376,
+          "std": 0.01715,
+          "min": 0.07246,
+          "q25": 0.10353,
+          "q75": 0.12489,
+          "max": 0.16604
+        },
+        "Duplornaviricota": {
+          "n": 247,
+          "mean": 0.11598,
+          "median": 0.11524,
+          "std": 0.01734,
+          "min": 0.07336,
+          "q25": 0.1028,
+          "q75": 0.12742,
+          "max": 0.16602
+        },
+        "Negarnaviricota": {
+          "n": 234,
+          "mean": 0.104,
+          "median": 0.10482,
+          "std": 0.01701,
+          "min": 0.05538,
+          "q25": 0.09241,
+          "q75": 0.11616,
+          "max": 0.13993
+        }
+      },
+      "motif_alignment": {
+        "n_seq": 113,
+        "n_col": 2945,
+        "motif_C_best_col_1idx": 1891,
+        "motif_C_exact_hits": 113,
+        "motif_C_exact_pct": 100.0,
+        "motif_C_hits_by_group": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18
+        },
+        "group_totals": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18
+        },
+        "motif_C_l1_triples": {
+          "GDD": 13
+        },
+        "motif_C_within_5cols_hits": 113,
+        "motif_C_within_5cols_by_group": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18
+        },
+        "motif_B_SG_best_col_1idx": 1777,
+        "motif_B_SG_hits": 77,
+        "motif_B_SG_by_group": {
+          "Lineage_1": 13,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 18,
+          "Negarnaviricota": 2
+        },
+        "motif_A_D_best_col_1idx": 1570,
+        "motif_A_D_hits": 100,
+        "motif_A_D_by_group": {
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18
+        },
+        "top_motif_C_col_triples": {
+          "GDD": 90,
+          "SDD": 13,
+          "GDN": 10
+        }
+      }
+    },
+    "auto_untrimmed_sensitivity": {
+      "n_col": 3014,
+      "pct_columns_with_ge1_gap": 99.1,
+      "columns_ge50_occ": 474,
+      "columns_ge70_occ": 242,
+      "pairwise_id_all_shared_nongap": {
+        "n": 6328,
+        "mean": 0.1334,
+        "median": 0.12291,
+        "std": 0.06216,
+        "min": 0.06202,
+        "q25": 0.10802,
+        "q75": 0.14062,
+        "max": 0.99756
+      },
+      "pairwise_id_l1_vs_group": {
+        "Lenarviricota": {
+          "n": 247,
+          "mean": 0.12075,
+          "median": 0.12162,
+          "std": 0.02009,
+          "min": 0.0742,
+          "q25": 0.10697,
+          "q75": 0.13364,
+          "max": 0.18905
+        },
+        "Pisuviricota": {
+          "n": 338,
+          "mean": 0.13736,
+          "median": 0.13454,
+          "std": 0.02228,
+          "min": 0.08678,
+          "q25": 0.12048,
+          "q75": 0.15312,
+          "max": 0.20763
+        },
+        "Kitrinoviricota": {
+          "n": 234,
+          "mean": 0.13327,
+          "median": 0.13147,
+          "std": 0.01677,
+          "min": 0.09402,
+          "q25": 0.12121,
+          "q75": 0.14453,
+          "max": 0.18254
+        },
+        "Duplornaviricota": {
+          "n": 247,
+          "mean": 0.12009,
+          "median": 0.12054,
+          "std": 0.01666,
+          "min": 0.07589,
+          "q25": 0.11048,
+          "q75": 0.13024,
+          "max": 0.15814
+        },
+        "Negarnaviricota": {
+          "n": 234,
+          "mean": 0.10725,
+          "median": 0.1065,
+          "std": 0.01951,
+          "min": 0.06618,
+          "q25": 0.09355,
+          "q75": 0.12013,
+          "max": 0.16129
+        }
+      },
+      "motif_alignment": {
+        "n_seq": 113,
+        "n_col": 3014,
+        "motif_C_best_col_1idx": 1990,
+        "motif_C_exact_hits": 113,
+        "motif_C_exact_pct": 100.0,
+        "motif_C_hits_by_group": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18
+        },
+        "group_totals": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18
+        },
+        "motif_C_l1_triples": {
+          "GDD": 13
+        },
+        "motif_C_within_5cols_hits": 113,
+        "motif_C_within_5cols_by_group": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18
+        },
+        "motif_B_SG_best_col_1idx": 1856,
+        "motif_B_SG_hits": 76,
+        "motif_B_SG_by_group": {
+          "Lineage_1": 13,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 18,
+          "Negarnaviricota": 1
+        },
+        "motif_A_D_best_col_1idx": 1577,
+        "motif_A_D_hits": 100,
+        "motif_A_D_by_group": {
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18
+        },
+        "top_motif_C_col_triples": {
+          "GDD": 90,
+          "SDD": 13,
+          "GDN": 10
+        }
+      }
+    },
+    "rt_einsi_untrimmed": {
+      "n_seq": 117,
+      "n_col": 2824,
+      "columns_with_ge1_gap": 2769,
+      "pct_columns_with_ge1_gap": 98.05,
+      "mean_gap_frac_per_col": 0.7668,
+      "median_gap_frac_per_col": 0.8974,
+      "columns_ge50_occ": 471,
+      "pct_columns_ge50_occ": 16.68,
+      "columns_ge70_occ": 308,
+      "pct_columns_ge70_occ": 10.91,
+      "columns_ge90_occ": 164,
+      "pct_columns_ge90_occ": 5.81,
+      "columns_100_occ_no_gaps": 55,
+      "pct_columns_100_occ": 1.95,
+      "columns_invariant_1aa": 285,
+      "columns_ge15_aa": 492,
+      "pct_columns_ge15_aa": 17.42,
+      "columns_all_20_aa": 18,
+      "pct_columns_all_20_aa": 0.64,
+      "mean_shannon_entropy_bits": 2.2485,
+      "median_shannon_entropy_bits": 2.4152,
+      "max_possible_entropy_bits": 4.3219,
+      "empirical_random_id_sum_fi2": 0.05764,
+      "uniform_random_id": 0.05,
+      "holmes_duchene_2019_mean_id": 0.077,
+      "pairwise_id_all_shared_nongap": {
+        "n": 6786,
+        "mean": 0.13631,
+        "median": 0.12672,
+        "std": 0.05791,
+        "min": 0.06667,
+        "q25": 0.11425,
+        "q75": 0.1418,
+        "max": 0.99756
+      },
+      "pairwise_id_all_total_cols": {
+        "n": 6786,
+        "mean": 0.01831,
+        "median": 0.01664,
+        "std": 0.01334,
+        "min": 0.00567,
+        "q25": 0.01346,
+        "q75": 0.01948,
+        "max": 0.26133
+      },
+      "pct_pairs_le_5pct_uniform": 0.0,
+      "pct_pairs_le_7_7pct_hd2019": 0.18,
+      "pct_pairs_le_empirical_rand": 0.0,
+      "pairwise_id_within_l1": {
+        "n": 78,
+        "mean": 0.46665,
+        "median": 0.44374,
+        "std": 0.09394,
+        "min": 0.36338,
+        "q25": 0.40888,
+        "q75": 0.49322,
+        "max": 0.99756
+      },
+      "pairwise_id_between_5phyla_refs": {
+        "n": 3977,
+        "mean": 0.12486,
+        "median": 0.12417,
+        "std": 0.01756,
+        "min": 0.06667,
+        "q25": 0.11304,
+        "q75": 0.13636,
+        "max": 0.18495
+      },
+      "between_phyla_mean_id_matrix": {
+        "Lenarviricota": {
+          "Pisuviricota": 0.1342,
+          "Kitrinoviricota": 0.12332,
+          "Duplornaviricota": 0.1189,
+          "Negarnaviricota": 0.12228
+        },
+        "Pisuviricota": {
+          "Lenarviricota": 0.1342,
+          "Kitrinoviricota": 0.13569,
+          "Duplornaviricota": 0.13376,
+          "Negarnaviricota": 0.12064
+        },
+        "Kitrinoviricota": {
+          "Lenarviricota": 0.12332,
+          "Pisuviricota": 0.13569,
+          "Duplornaviricota": 0.12452,
+          "Negarnaviricota": 0.11301
+        },
+        "Duplornaviricota": {
+          "Lenarviricota": 0.1189,
+          "Pisuviricota": 0.13376,
+          "Kitrinoviricota": 0.12452,
+          "Negarnaviricota": 0.11151
+        },
+        "Negarnaviricota": {
+          "Lenarviricota": 0.12228,
+          "Pisuviricota": 0.12064,
+          "Kitrinoviricota": 0.11301,
+          "Duplornaviricota": 0.11151
+        }
+      },
+      "pairwise_id_within_group": {
+        "Lineage_1": {
+          "n": 78,
+          "mean": 0.46665,
+          "median": 0.44374,
+          "std": 0.09394,
+          "min": 0.36338,
+          "q25": 0.40888,
+          "q75": 0.49322,
+          "max": 0.99756
+        },
+        "Lenarviricota": {
+          "n": 171,
+          "mean": 0.18305,
+          "median": 0.1561,
+          "std": 0.08712,
+          "min": 0.10917,
+          "q25": 0.14398,
+          "q75": 0.1831,
+          "max": 0.77244
+        },
+        "Pisuviricota": {
+          "n": 325,
+          "mean": 0.17925,
+          "median": 0.15974,
+          "std": 0.09239,
+          "min": 0.1084,
+          "q25": 0.14478,
+          "q75": 0.17702,
+          "max": 0.75652
+        },
+        "Kitrinoviricota": {
+          "n": 153,
+          "mean": 0.19089,
+          "median": 0.15537,
+          "std": 0.11222,
+          "min": 0.1138,
+          "q25": 0.14201,
+          "q75": 0.17493,
+          "max": 0.80977
+        },
+        "Duplornaviricota": {
+          "n": 171,
+          "mean": 0.15993,
+          "median": 0.12887,
+          "std": 0.08808,
+          "min": 0.08625,
+          "q25": 0.11809,
+          "q75": 0.15171,
+          "max": 0.66049
+        },
+        "Negarnaviricota": {
+          "n": 153,
+          "mean": 0.17074,
+          "median": 0.12448,
+          "std": 0.1128,
+          "min": 0.09256,
+          "q25": 0.11227,
+          "q75": 0.18757,
+          "max": 0.67506
+        },
+        "RT_Outgroup": {
+          "n": 6,
+          "mean": 0.16536,
+          "median": 0.16865,
+          "std": 0.01693,
+          "min": 0.1417,
+          "q25": 0.15443,
+          "q75": 0.17365,
+          "max": 0.18817
+        }
+      },
+      "pairwise_id_l1_vs_group": {
+        "Lenarviricota": {
+          "shared_nongap": {
+            "n": 247,
+            "mean": 0.11999,
+            "median": 0.12075,
+            "std": 0.01766,
+            "min": 0.0678,
+            "q25": 0.1089,
+            "q75": 0.12996,
+            "max": 0.17308
+          },
+          "all_cols": {
+            "n": 247,
+            "mean": 0.01136,
+            "median": 0.01133,
+            "std": 0.00203,
+            "min": 0.00567,
+            "q25": 0.00992,
+            "q75": 0.01275,
+            "max": 0.017
+          }
+        },
+        "Pisuviricota": {
+          "shared_nongap": {
+            "n": 338,
+            "mean": 0.13275,
+            "median": 0.13281,
+            "std": 0.01722,
+            "min": 0.09122,
+            "q25": 0.12127,
+            "q75": 0.14376,
+            "max": 0.19247
+          },
+          "all_cols": {
+            "n": 338,
+            "mean": 0.012,
+            "median": 0.01204,
+            "std": 0.00181,
+            "min": 0.00708,
+            "q25": 0.01062,
+            "q75": 0.0131,
+            "max": 0.01735
+          }
+        },
+        "Kitrinoviricota": {
+          "shared_nongap": {
+            "n": 234,
+            "mean": 0.11479,
+            "median": 0.11434,
+            "std": 0.01713,
+            "min": 0.07224,
+            "q25": 0.10302,
+            "q75": 0.12535,
+            "max": 0.15702
+          },
+          "all_cols": {
+            "n": 234,
+            "mean": 0.01058,
+            "median": 0.01062,
+            "std": 0.00147,
+            "min": 0.00673,
+            "q25": 0.00956,
+            "q75": 0.01169,
+            "max": 0.01452
+          }
+        },
+        "Duplornaviricota": {
+          "shared_nongap": {
+            "n": 247,
+            "mean": 0.12256,
+            "median": 0.12111,
+            "std": 0.0148,
+            "min": 0.0855,
+            "q25": 0.11285,
+            "q75": 0.13245,
+            "max": 0.16
+          },
+          "all_cols": {
+            "n": 247,
+            "mean": 0.01218,
+            "median": 0.01204,
+            "std": 0.00168,
+            "min": 0.00814,
+            "q25": 0.01098,
+            "q75": 0.01328,
+            "max": 0.017
+          }
+        },
+        "Negarnaviricota": {
+          "shared_nongap": {
+            "n": 234,
+            "mean": 0.11636,
+            "median": 0.1161,
+            "std": 0.01722,
+            "min": 0.07666,
+            "q25": 0.10439,
+            "q75": 0.12702,
+            "max": 0.15748
+          },
+          "all_cols": {
+            "n": 234,
+            "mean": 0.01229,
+            "median": 0.01239,
+            "std": 0.00207,
+            "min": 0.00744,
+            "q25": 0.01062,
+            "q75": 0.01372,
+            "max": 0.01735
+          }
+        },
+        "RT_Outgroup": {
+          "shared_nongap": {
+            "n": 52,
+            "mean": 0.13696,
+            "median": 0.14043,
+            "std": 0.01565,
+            "min": 0.11066,
+            "q25": 0.12389,
+            "q75": 0.14917,
+            "max": 0.1716
+          },
+          "all_cols": {
+            "n": 52,
+            "mean": 0.00939,
+            "median": 0.00956,
+            "std": 0.0011,
+            "min": 0.00708,
+            "q25": 0.0085,
+            "q75": 0.01,
+            "max": 0.01169
+          }
+        }
+      },
+      "pairwise_id_l1_vs_subclade": {
+        "Durnavirales": {
+          "n": 182,
+          "mean": 0.13281,
+          "median": 0.13534,
+          "std": 0.01763,
+          "min": 0.09122,
+          "q25": 0.12053,
+          "q75": 0.14463,
+          "max": 0.17314
+        },
+        "NonDurna_Pisu": {
+          "n": 156,
+          "mean": 0.13267,
+          "median": 0.13064,
+          "std": 0.0168,
+          "min": 0.09174,
+          "q25": 0.12226,
+          "q75": 0.14216,
+          "max": 0.19247
+        },
+        "Cystoviridae": {
+          "n": 65,
+          "mean": 0.12836,
+          "median": 0.12945,
+          "std": 0.01638,
+          "min": 0.0855,
+          "q25": 0.11838,
+          "q75": 0.14079,
+          "max": 0.16
+        },
+        "Euk_Duplo": {
+          "n": 182,
+          "mean": 0.12049,
+          "median": 0.11923,
+          "std": 0.01365,
+          "min": 0.08852,
+          "q25": 0.11132,
+          "q75": 0.13013,
+          "max": 0.15769
+        },
+        "Leviviricetes": {
+          "n": 78,
+          "mean": 0.12499,
+          "median": 0.12313,
+          "std": 0.01147,
+          "min": 0.10117,
+          "q25": 0.11725,
+          "q75": 0.13277,
+          "max": 0.15476
+        },
+        "Euk_Lenar": {
+          "n": 169,
+          "mean": 0.11769,
+          "median": 0.11585,
+          "std": 0.01948,
+          "min": 0.0678,
+          "q25": 0.10577,
+          "q75": 0.12853,
+          "max": 0.17308
+        }
+      },
+      "motif_alignment": {
+        "n_seq": 117,
+        "n_col": 2824,
+        "motif_C_best_col_1idx": 1773,
+        "motif_C_exact_hits": 115,
+        "motif_C_exact_pct": 98.29,
+        "motif_C_hits_by_group": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18,
+          "RT_Outgroup": 2
+        },
+        "group_totals": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18,
+          "RT_Outgroup": 4
+        },
+        "motif_C_l1_triples": {
+          "GDD": 13
+        },
+        "motif_C_within_5cols_hits": 115,
+        "motif_C_within_5cols_by_group": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18,
+          "RT_Outgroup": 2
+        },
+        "motif_B_SG_best_col_1idx": 1645,
+        "motif_B_SG_hits": 75,
+        "motif_B_SG_by_group": {
+          "Lineage_1": 13,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 18
+        },
+        "motif_A_D_best_col_1idx": 1453,
+        "motif_A_D_hits": 103,
+        "motif_A_D_by_group": {
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18,
+          "RT_Outgroup": 3
+        },
+        "top_motif_C_col_triples": {
+          "GDD": 90,
+          "SDD": 13,
+          "GDN": 10,
+          "ADD": 2,
+          "MDD": 1,
+          "VDD": 1
+        }
+      }
+    },
+    "rt_einsi_trim50": {
+      "n_seq": 117,
+      "n_col": 471,
+      "columns_with_ge1_gap": 416,
+      "pct_columns_with_ge1_gap": 88.32,
+      "mean_gap_frac_per_col": 0.2139,
+      "median_gap_frac_per_col": 0.2222,
+      "columns_ge50_occ": 471,
+      "pct_columns_ge50_occ": 100.0,
+      "columns_ge70_occ": 308,
+      "pct_columns_ge70_occ": 65.39,
+      "columns_ge90_occ": 164,
+      "pct_columns_ge90_occ": 34.82,
+      "columns_100_occ_no_gaps": 55,
+      "pct_columns_100_occ": 11.68,
+      "columns_invariant_1aa": 1,
+      "columns_ge15_aa": 350,
+      "pct_columns_ge15_aa": 74.31,
+      "columns_all_20_aa": 17,
+      "pct_columns_all_20_aa": 3.61,
+      "mean_shannon_entropy_bits": 3.4018,
+      "median_shannon_entropy_bits": 3.6368,
+      "max_possible_entropy_bits": 4.3219,
+      "empirical_random_id_sum_fi2": 0.05779,
+      "uniform_random_id": 0.05,
+      "holmes_duchene_2019_mean_id": 0.077,
+      "pairwise_id_all_shared_nongap": {
+        "n": 6786,
+        "mean": 0.14183,
+        "median": 0.13165,
+        "std": 0.06167,
+        "min": 0.06158,
+        "q25": 0.11818,
+        "q75": 0.14731,
+        "max": 0.99642
+      },
+      "pairwise_id_all_total_cols": {
+        "n": 6786,
+        "mean": 0.09176,
+        "median": 0.08493,
+        "std": 0.04668,
+        "min": 0.03185,
+        "q25": 0.07219,
+        "q75": 0.09979,
+        "max": 0.67091
+      },
+      "pct_pairs_le_5pct_uniform": 0.0,
+      "pct_pairs_le_7_7pct_hd2019": 0.21,
+      "pct_pairs_le_empirical_rand": 0.0,
+      "pairwise_id_within_l1": {
+        "n": 78,
+        "mean": 0.49696,
+        "median": 0.47178,
+        "std": 0.09124,
+        "min": 0.40502,
+        "q25": 0.44043,
+        "q75": 0.53305,
+        "max": 0.99642
+      },
+      "pairwise_id_between_5phyla_refs": {
+        "n": 3977,
+        "mean": 0.13024,
+        "median": 0.12983,
+        "std": 0.01913,
+        "min": 0.06158,
+        "q25": 0.11728,
+        "q75": 0.14234,
+        "max": 0.20152
+      },
+      "between_phyla_mean_id_matrix": {
+        "Lenarviricota": {
+          "Pisuviricota": 0.1403,
+          "Kitrinoviricota": 0.12595,
+          "Duplornaviricota": 0.1242,
+          "Negarnaviricota": 0.12831
+        },
+        "Pisuviricota": {
+          "Lenarviricota": 0.1403,
+          "Kitrinoviricota": 0.14159,
+          "Duplornaviricota": 0.14196,
+          "Negarnaviricota": 0.12502
+        },
+        "Kitrinoviricota": {
+          "Lenarviricota": 0.12595,
+          "Pisuviricota": 0.14159,
+          "Duplornaviricota": 0.13067,
+          "Negarnaviricota": 0.1162
+        },
+        "Duplornaviricota": {
+          "Lenarviricota": 0.1242,
+          "Pisuviricota": 0.14196,
+          "Kitrinoviricota": 0.13067,
+          "Negarnaviricota": 0.11584
+        },
+        "Negarnaviricota": {
+          "Lenarviricota": 0.12831,
+          "Pisuviricota": 0.12502,
+          "Kitrinoviricota": 0.1162,
+          "Duplornaviricota": 0.11584
+        }
+      },
+      "pairwise_id_within_group": {
+        "Lineage_1": {
+          "n": 78,
+          "mean": 0.49696,
+          "median": 0.47178,
+          "std": 0.09124,
+          "min": 0.40502,
+          "q25": 0.44043,
+          "q75": 0.53305,
+          "max": 0.99642
+        },
+        "Lenarviricota": {
+          "n": 171,
+          "mean": 0.19534,
+          "median": 0.16667,
+          "std": 0.09068,
+          "min": 0.1117,
+          "q25": 0.15143,
+          "q75": 0.1979,
+          "max": 0.79798
+        },
+        "Pisuviricota": {
+          "n": 325,
+          "mean": 0.18829,
+          "median": 0.16817,
+          "std": 0.09639,
+          "min": 0.1082,
+          "q25": 0.15242,
+          "q75": 0.1875,
+          "max": 0.79883
+        },
+        "Kitrinoviricota": {
+          "n": 153,
+          "mean": 0.19874,
+          "median": 0.16159,
+          "std": 0.11912,
+          "min": 0.10656,
+          "q25": 0.14754,
+          "q75": 0.18121,
+          "max": 0.83516
+        },
+        "Duplornaviricota": {
+          "n": 171,
+          "mean": 0.16948,
+          "median": 0.13506,
+          "std": 0.09511,
+          "min": 0.09091,
+          "q25": 0.12255,
+          "q75": 0.16322,
+          "max": 0.68622
+        },
+        "Negarnaviricota": {
+          "n": 153,
+          "mean": 0.17926,
+          "median": 0.13429,
+          "std": 0.11856,
+          "min": 0.09137,
+          "q25": 0.11598,
+          "q75": 0.20725,
+          "max": 0.72358
+        },
+        "RT_Outgroup": {
+          "n": 6,
+          "mean": 0.16863,
+          "median": 0.1756,
+          "std": 0.01729,
+          "min": 0.14458,
+          "q25": 0.15563,
+          "q75": 0.18151,
+          "max": 0.18354
+        }
+      },
+      "pairwise_id_l1_vs_group": {
+        "Lenarviricota": {
+          "shared_nongap": {
+            "n": 247,
+            "mean": 0.12179,
+            "median": 0.12261,
+            "std": 0.01826,
+            "min": 0.06751,
+            "q25": 0.11013,
+            "q75": 0.13262,
+            "max": 0.17427
+          },
+          "all_cols": {
+            "n": 247,
+            "mean": 0.06234,
+            "median": 0.06369,
+            "std": 0.01049,
+            "min": 0.03185,
+            "q25": 0.0552,
+            "q75": 0.06794,
+            "max": 0.08917
+          }
+        },
+        "Pisuviricota": {
+          "shared_nongap": {
+            "n": 338,
+            "mean": 0.1366,
+            "median": 0.13645,
+            "std": 0.01684,
+            "min": 0.09579,
+            "q25": 0.1255,
+            "q75": 0.14601,
+            "max": 0.19651
+          },
+          "all_cols": {
+            "n": 338,
+            "mean": 0.06785,
+            "median": 0.06794,
+            "std": 0.00984,
+            "min": 0.04246,
+            "q25": 0.06157,
+            "q75": 0.07378,
+            "max": 0.09979
+          }
+        },
+        "Kitrinoviricota": {
+          "shared_nongap": {
+            "n": 234,
+            "mean": 0.11631,
+            "median": 0.11633,
+            "std": 0.01754,
+            "min": 0.07347,
+            "q25": 0.10595,
+            "q75": 0.12681,
+            "max": 0.16204
+          },
+          "all_cols": {
+            "n": 234,
+            "mean": 0.05842,
+            "median": 0.05945,
+            "std": 0.00734,
+            "min": 0.03822,
+            "q25": 0.0552,
+            "q75": 0.06369,
+            "max": 0.07431
+          }
+        },
+        "Duplornaviricota": {
+          "shared_nongap": {
+            "n": 247,
+            "mean": 0.12834,
+            "median": 0.12664,
+            "std": 0.01641,
+            "min": 0.09167,
+            "q25": 0.11776,
+            "q75": 0.13944,
+            "max": 0.17269
+          },
+          "all_cols": {
+            "n": 247,
+            "mean": 0.06811,
+            "median": 0.06582,
+            "std": 0.01035,
+            "min": 0.04671,
+            "q25": 0.05945,
+            "q75": 0.07431,
+            "max": 0.09766
+          }
+        },
+        "Negarnaviricota": {
+          "shared_nongap": {
+            "n": 234,
+            "mean": 0.11832,
+            "median": 0.11775,
+            "std": 0.01765,
+            "min": 0.07252,
+            "q25": 0.10599,
+            "q75": 0.12903,
+            "max": 0.16154
+          },
+          "all_cols": {
+            "n": 234,
+            "mean": 0.06501,
+            "median": 0.06582,
+            "std": 0.01003,
+            "min": 0.04034,
+            "q25": 0.05732,
+            "q75": 0.07006,
+            "max": 0.09342
+          }
+        },
+        "RT_Outgroup": {
+          "shared_nongap": {
+            "n": 52,
+            "mean": 0.13655,
+            "median": 0.13647,
+            "std": 0.01532,
+            "min": 0.11159,
+            "q25": 0.12584,
+            "q75": 0.14731,
+            "max": 0.17178
+          },
+          "all_cols": {
+            "n": 52,
+            "mean": 0.05345,
+            "median": 0.05308,
+            "std": 0.00565,
+            "min": 0.04246,
+            "q25": 0.04883,
+            "q75": 0.05732,
+            "max": 0.06582
+          }
+        }
+      },
+      "pairwise_id_l1_vs_subclade": {
+        "Durnavirales": {
+          "n": 182,
+          "mean": 0.13501,
+          "median": 0.13658,
+          "std": 0.01632,
+          "min": 0.09579,
+          "q25": 0.12401,
+          "q75": 0.14437,
+          "max": 0.17826
+        },
+        "NonDurna_Pisu": {
+          "n": 156,
+          "mean": 0.13845,
+          "median": 0.13645,
+          "std": 0.01729,
+          "min": 0.09756,
+          "q25": 0.12655,
+          "q75": 0.14796,
+          "max": 0.19651
+        },
+        "Cystoviridae": {
+          "n": 65,
+          "mean": 0.13774,
+          "median": 0.13944,
+          "std": 0.01674,
+          "min": 0.09167,
+          "q25": 0.12847,
+          "q75": 0.14859,
+          "max": 0.17269
+        },
+        "Euk_Duplo": {
+          "n": 182,
+          "mean": 0.12498,
+          "median": 0.125,
+          "std": 0.01496,
+          "min": 0.09225,
+          "q25": 0.11382,
+          "q75": 0.13382,
+          "max": 0.1681
+        },
+        "Leviviricetes": {
+          "n": 78,
+          "mean": 0.12654,
+          "median": 0.12474,
+          "std": 0.0123,
+          "min": 0.10163,
+          "q25": 0.11809,
+          "q75": 0.1355,
+          "max": 0.16244
+        },
+        "Euk_Lenar": {
+          "n": 169,
+          "mean": 0.1196,
+          "median": 0.12075,
+          "std": 0.02009,
+          "min": 0.06751,
+          "q25": 0.10672,
+          "q75": 0.132,
+          "max": 0.17427
+        }
+      },
+      "motif_alignment": {
+        "n_seq": 117,
+        "n_col": 471,
+        "motif_C_best_col_1idx": 330,
+        "motif_C_exact_hits": 115,
+        "motif_C_exact_pct": 98.29,
+        "motif_C_hits_by_group": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18,
+          "RT_Outgroup": 2
+        },
+        "group_totals": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18,
+          "RT_Outgroup": 4
+        },
+        "motif_C_l1_triples": {
+          "GDD": 13
+        },
+        "motif_C_within_5cols_hits": 115,
+        "motif_C_within_5cols_by_group": {
+          "Lineage_1": 13,
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18,
+          "RT_Outgroup": 2
+        },
+        "motif_B_SG_best_col_1idx": 298,
+        "motif_B_SG_hits": 75,
+        "motif_B_SG_by_group": {
+          "Lineage_1": 13,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 18
+        },
+        "motif_A_D_best_col_1idx": 242,
+        "motif_A_D_hits": 103,
+        "motif_A_D_by_group": {
+          "Lenarviricota": 19,
+          "Pisuviricota": 26,
+          "Kitrinoviricota": 18,
+          "Duplornaviricota": 19,
+          "Negarnaviricota": 18,
+          "RT_Outgroup": 3
+        },
+        "top_motif_C_col_triples": {
+          "GDD": 90,
+          "SDD": 13,
+          "GDN": 10,
+          "ADD": 2,
+          "MDD": 1,
+          "VDD": 1
+        }
+      }
+    }
+  },
+  "compositional_homogeneity_chi2": {
+    "einsi_untrimmed": {
+      "n_taxa": 113,
+      "n_failed_p_lt_005": 72,
+      "pct_failed_p_lt_005": 63.72,
+      "by_group": {
+        "Duplornaviricota": {
+          "n": 19,
+          "failed": 11,
+          "pct_failed": 57.89
+        },
+        "Kitrinoviricota": {
+          "n": 18,
+          "failed": 12,
+          "pct_failed": 66.67
+        },
+        "Lenarviricota": {
+          "n": 19,
+          "failed": 16,
+          "pct_failed": 84.21
+        },
+        "Lineage_1": {
+          "n": 13,
+          "failed": 3,
+          "pct_failed": 23.08
+        },
+        "Negarnaviricota": {
+          "n": 18,
+          "failed": 16,
+          "pct_failed": 88.89
+        },
+        "Pisuviricota": {
+          "n": 26,
+          "failed": 14,
+          "pct_failed": 53.85
+        }
+      },
+      "l1_failed_count": 3,
+      "l1_total": 13,
+      "l1_taxa_results": [
+        {
+          "taxon": "L1_SRR31926116_17168",
+          "group": "Lineage_1",
+          "gap_pct": 86.14,
+          "status": "failed",
+          "p_value": 0.0004,
+          "failed_p_lt_005": true
+        },
+        {
+          "taxon": "L1_SRR7286715_77941",
+          "group": "Lineage_1",
+          "gap_pct": 86.79,
+          "status": "failed",
+          "p_value": 0.0092,
+          "failed_p_lt_005": true
+        },
+        {
+          "taxon": "L1_SRR11829260_23636",
+          "group": "Lineage_1",
+          "gap_pct": 86.72,
+          "status": "failed",
+          "p_value": 0.0346,
+          "failed_p_lt_005": true
+        },
+        {
+          "taxon": "L1_SRR11829260_46916",
+          "group": "Lineage_1",
+          "gap_pct": 86.62,
+          "status": "passed",
+          "p_value": 0.0506,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR7286715_941",
+          "group": "Lineage_1",
+          "gap_pct": 86.93,
+          "status": "passed",
+          "p_value": 0.0694,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_29615",
+          "group": "Lineage_1",
+          "gap_pct": 86.11,
+          "status": "passed",
+          "p_value": 0.081,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_74734",
+          "group": "Lineage_1",
+          "gap_pct": 86.69,
+          "status": "passed",
+          "p_value": 0.0814,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_48333",
+          "group": "Lineage_1",
+          "gap_pct": 86.48,
+          "status": "passed",
+          "p_value": 0.0926,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_250025",
+          "group": "Lineage_1",
+          "gap_pct": 86.38,
+          "status": "passed",
+          "p_value": 0.1367,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR25689500_22760",
+          "group": "Lineage_1",
+          "gap_pct": 86.14,
+          "status": "passed",
+          "p_value": 0.2164,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR26215706_57778",
+          "group": "Lineage_1",
+          "gap_pct": 86.07,
+          "status": "passed",
+          "p_value": 0.2244,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR26215707_122929",
+          "group": "Lineage_1",
+          "gap_pct": 86.07,
+          "status": "passed",
+          "p_value": 0.2773,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR26215706_105249",
+          "group": "Lineage_1",
+          "gap_pct": 86.52,
+          "status": "passed",
+          "p_value": 0.7147,
+          "failed_p_lt_005": false
+        }
+      ]
+    },
+    "einsi_trim50": {
+      "n_taxa": 113,
+      "n_failed_p_lt_005": 40,
+      "pct_failed_p_lt_005": 35.4,
+      "by_group": {
+        "Duplornaviricota": {
+          "n": 19,
+          "failed": 4,
+          "pct_failed": 21.05
+        },
+        "Kitrinoviricota": {
+          "n": 18,
+          "failed": 6,
+          "pct_failed": 33.33
+        },
+        "Lenarviricota": {
+          "n": 19,
+          "failed": 8,
+          "pct_failed": 42.11
+        },
+        "Lineage_1": {
+          "n": 13,
+          "failed": 3,
+          "pct_failed": 23.08
+        },
+        "Negarnaviricota": {
+          "n": 18,
+          "failed": 11,
+          "pct_failed": 61.11
+        },
+        "Pisuviricota": {
+          "n": 26,
+          "failed": 8,
+          "pct_failed": 30.77
+        }
+      },
+      "l1_failed_count": 3,
+      "l1_total": 13,
+      "l1_taxa_results": [
+        {
+          "taxon": "L1_SRR31926116_17168",
+          "group": "Lineage_1",
+          "gap_pct": 35.93,
+          "status": "failed",
+          "p_value": 0.0001,
+          "failed_p_lt_005": true
+        },
+        {
+          "taxon": "L1_SRR7286715_941",
+          "group": "Lineage_1",
+          "gap_pct": 38.19,
+          "status": "failed",
+          "p_value": 0.0101,
+          "failed_p_lt_005": true
+        },
+        {
+          "taxon": "L1_SRR7286715_77941",
+          "group": "Lineage_1",
+          "gap_pct": 37.78,
+          "status": "failed",
+          "p_value": 0.0336,
+          "failed_p_lt_005": true
+        },
+        {
+          "taxon": "L1_SRR11829260_29615",
+          "group": "Lineage_1",
+          "gap_pct": 36.34,
+          "status": "passed",
+          "p_value": 0.0555,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_48333",
+          "group": "Lineage_1",
+          "gap_pct": 36.96,
+          "status": "passed",
+          "p_value": 0.0607,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_46916",
+          "group": "Lineage_1",
+          "gap_pct": 37.99,
+          "status": "passed",
+          "p_value": 0.0764,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_250025",
+          "group": "Lineage_1",
+          "gap_pct": 35.93,
+          "status": "passed",
+          "p_value": 0.0906,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR26215706_57778",
+          "group": "Lineage_1",
+          "gap_pct": 35.52,
+          "status": "passed",
+          "p_value": 0.1206,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR25689500_22760",
+          "group": "Lineage_1",
+          "gap_pct": 36.34,
+          "status": "passed",
+          "p_value": 0.1467,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR26215707_122929",
+          "group": "Lineage_1",
+          "gap_pct": 35.52,
+          "status": "passed",
+          "p_value": 0.1517,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_23636",
+          "group": "Lineage_1",
+          "gap_pct": 39.01,
+          "status": "passed",
+          "p_value": 0.1622,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_74734",
+          "group": "Lineage_1",
+          "gap_pct": 37.78,
+          "status": "passed",
+          "p_value": 0.3686,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR26215706_105249",
+          "group": "Lineage_1",
+          "gap_pct": 37.17,
+          "status": "passed",
+          "p_value": 0.4532,
+          "failed_p_lt_005": false
+        }
+      ]
+    },
+    "einsi_trim70": {
+      "n_taxa": 113,
+      "n_failed_p_lt_005": 27,
+      "pct_failed_p_lt_005": 23.89,
+      "by_group": {
+        "Duplornaviricota": {
+          "n": 19,
+          "failed": 1,
+          "pct_failed": 5.26
+        },
+        "Kitrinoviricota": {
+          "n": 18,
+          "failed": 5,
+          "pct_failed": 27.78
+        },
+        "Lenarviricota": {
+          "n": 19,
+          "failed": 6,
+          "pct_failed": 31.58
+        },
+        "Lineage_1": {
+          "n": 13,
+          "failed": 3,
+          "pct_failed": 23.08
+        },
+        "Negarnaviricota": {
+          "n": 18,
+          "failed": 7,
+          "pct_failed": 38.89
+        },
+        "Pisuviricota": {
+          "n": 26,
+          "failed": 5,
+          "pct_failed": 19.23
+        }
+      },
+      "l1_failed_count": 3,
+      "l1_total": 13,
+      "l1_taxa_results": [
+        {
+          "taxon": "L1_SRR7286715_941",
+          "group": "Lineage_1",
+          "gap_pct": 25.0,
+          "status": "failed",
+          "p_value": 0.0161,
+          "failed_p_lt_005": true
+        },
+        {
+          "taxon": "L1_SRR7286715_77941",
+          "group": "Lineage_1",
+          "gap_pct": 24.69,
+          "status": "failed",
+          "p_value": 0.024,
+          "failed_p_lt_005": true
+        },
+        {
+          "taxon": "L1_SRR11829260_29615",
+          "group": "Lineage_1",
+          "gap_pct": 24.69,
+          "status": "failed",
+          "p_value": 0.0317,
+          "failed_p_lt_005": true
+        },
+        {
+          "taxon": "L1_SRR11829260_46916",
+          "group": "Lineage_1",
+          "gap_pct": 24.69,
+          "status": "passed",
+          "p_value": 0.0716,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_74734",
+          "group": "Lineage_1",
+          "gap_pct": 24.69,
+          "status": "passed",
+          "p_value": 0.0754,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR31926116_17168",
+          "group": "Lineage_1",
+          "gap_pct": 24.38,
+          "status": "passed",
+          "p_value": 0.1022,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_48333",
+          "group": "Lineage_1",
+          "gap_pct": 25.0,
+          "status": "passed",
+          "p_value": 0.1278,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_23636",
+          "group": "Lineage_1",
+          "gap_pct": 27.19,
+          "status": "passed",
+          "p_value": 0.1811,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR26215706_57778",
+          "group": "Lineage_1",
+          "gap_pct": 24.06,
+          "status": "passed",
+          "p_value": 0.1853,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR26215707_122929",
+          "group": "Lineage_1",
+          "gap_pct": 24.06,
+          "status": "passed",
+          "p_value": 0.2238,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR25689500_22760",
+          "group": "Lineage_1",
+          "gap_pct": 24.69,
+          "status": "passed",
+          "p_value": 0.3072,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_250025",
+          "group": "Lineage_1",
+          "gap_pct": 24.38,
+          "status": "passed",
+          "p_value": 0.4247,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR26215706_105249",
+          "group": "Lineage_1",
+          "gap_pct": 24.69,
+          "status": "passed",
+          "p_value": 0.5137,
+          "failed_p_lt_005": false
+        }
+      ]
+    },
+    "rt_einsi_trim50": {
+      "n_taxa": 117,
+      "n_failed_p_lt_005": 40,
+      "pct_failed_p_lt_005": 34.19,
+      "by_group": {
+        "Duplornaviricota": {
+          "n": 19,
+          "failed": 4,
+          "pct_failed": 21.05
+        },
+        "Kitrinoviricota": {
+          "n": 18,
+          "failed": 5,
+          "pct_failed": 27.78
+        },
+        "Lenarviricota": {
+          "n": 19,
+          "failed": 9,
+          "pct_failed": 47.37
+        },
+        "Lineage_1": {
+          "n": 13,
+          "failed": 2,
+          "pct_failed": 15.38
+        },
+        "Negarnaviricota": {
+          "n": 18,
+          "failed": 11,
+          "pct_failed": 61.11
+        },
+        "Pisuviricota": {
+          "n": 26,
+          "failed": 7,
+          "pct_failed": 26.92
+        },
+        "RT_Outgroup": {
+          "n": 4,
+          "failed": 2,
+          "pct_failed": 50.0
+        }
+      },
+      "l1_failed_count": 2,
+      "l1_total": 13,
+      "l1_taxa_results": [
+        {
+          "taxon": "L1_SRR31926116_17168",
+          "group": "Lineage_1",
+          "gap_pct": 36.09,
+          "status": "failed",
+          "p_value": 0.006,
+          "failed_p_lt_005": true
+        },
+        {
+          "taxon": "L1_SRR7286715_941",
+          "group": "Lineage_1",
+          "gap_pct": 40.76,
+          "status": "failed",
+          "p_value": 0.0174,
+          "failed_p_lt_005": true
+        },
+        {
+          "taxon": "L1_SRR11829260_48333",
+          "group": "Lineage_1",
+          "gap_pct": 38.22,
+          "status": "passed",
+          "p_value": 0.1187,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR26215706_57778",
+          "group": "Lineage_1",
+          "gap_pct": 40.76,
+          "status": "passed",
+          "p_value": 0.178,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_23636",
+          "group": "Lineage_1",
+          "gap_pct": 40.13,
+          "status": "passed",
+          "p_value": 0.1818,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_29615",
+          "group": "Lineage_1",
+          "gap_pct": 35.46,
+          "status": "passed",
+          "p_value": 0.1956,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_74734",
+          "group": "Lineage_1",
+          "gap_pct": 39.92,
+          "status": "passed",
+          "p_value": 0.2083,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR26215707_122929",
+          "group": "Lineage_1",
+          "gap_pct": 40.76,
+          "status": "passed",
+          "p_value": 0.2156,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR7286715_77941",
+          "group": "Lineage_1",
+          "gap_pct": 39.92,
+          "status": "passed",
+          "p_value": 0.2227,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_46916",
+          "group": "Lineage_1",
+          "gap_pct": 39.07,
+          "status": "passed",
+          "p_value": 0.2276,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR11829260_250025",
+          "group": "Lineage_1",
+          "gap_pct": 37.15,
+          "status": "passed",
+          "p_value": 0.3772,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR26215706_105249",
+          "group": "Lineage_1",
+          "gap_pct": 38.43,
+          "status": "passed",
+          "p_value": 0.8762,
+          "failed_p_lt_005": false
+        },
+        {
+          "taxon": "L1_SRR25689500_22760",
+          "group": "Lineage_1",
+          "gap_pct": 36.73,
+          "status": "passed",
+          "p_value": 0.9125,
+          "failed_p_lt_005": false
+        }
+      ]
+    }
+  },
+  "ml_trees_and_saturation": {
+    "trim50": {
+      "stats": {
+        "input_data": "113 sequences with 487 amino-acid sites",
+        "best_fit_model": "Q.PFAM+F+R6",
+        "log_likelihood": -93292.3141,
+        "total_tree_length": 148.7732,
+        "sum_internal_branch_lengths": 71.2387
+      },
+      "diagnostics": {
+        "n_tips": 113,
+        "all_pairs_patristic": {
+          "n": 6328,
+          "mean": 6.36086,
+          "median": 6.50878,
+          "std": 1.13343,
+          "min": 0.00333,
+          "q25": 5.98097,
+          "q75": 7.00323,
+          "max": 8.75963
+        },
+        "pct_all_pairs_ge_2_0": 97.82,
+        "pct_all_pairs_ge_3_0": 97.36,
+        "pct_all_pairs_ge_5_0_wolf": 94.09,
+        "saturation_curve_patristic_vs_pdist": {
+          "spearman_rho": 0.4326,
+          "spearman_p": 4.815891414114297e-287,
+          "median_patristic_over_pdist": 7.4863,
+          "q75_patristic_over_pdist": 8.0404,
+          "max_patristic_over_pdist": 9.9972,
+          "mean_pdist": 0.85749,
+          "mean_patristic": 6.36086
+        },
+        "terminal_branch_lengths_all": {
+          "n": 113,
+          "mean": 0.68615,
+          "median": 0.43985,
+          "std": 0.5859,
+          "min": 0.0,
+          "q25": 0.28019,
+          "q75": 0.89438,
+          "max": 2.53179
+        },
+        "terminal_branch_lengths_l1": {
+          "n": 13,
+          "mean": 0.29013,
+          "median": 0.28286,
+          "std": 0.18348,
+          "min": 0.0,
+          "q25": 0.21737,
+          "q75": 0.35354,
+          "max": 0.68408
+        },
+        "monophyly": {
+          "Lineage_1": {
+            "label": "Lineage_1",
+            "n_tips": 13,
+            "monophyletic_unrooted": true,
+            "root_inside_clade": true,
+            "stem_branch_length": 2.1217,
+            "stem_poisson_p_ge1_sub": 0.88017,
+            "stem_poisson_p_ge2_subs": 0.62593,
+            "support_shalrt_ufboot": "100/100"
+          },
+          "Lenarviricota": {
+            "label": "Lenarviricota",
+            "n_tips": 19,
+            "monophyletic_unrooted": true,
+            "root_inside_clade": false,
+            "stem_branch_length": 0.31769,
+            "stem_poisson_p_ge1_sub": 0.27217,
+            "stem_poisson_p_ge2_subs": 0.04095,
+            "support_shalrt_ufboot": "96.4/100"
+          },
+          "Pisuviricota": {
+            "label": "Pisuviricota",
+            "n_tips": 26,
+            "monophyletic_unrooted": false,
+            "smallest_bipartition_size_containing_all": 54
+          },
+          "Kitrinoviricota": {
+            "label": "Kitrinoviricota",
+            "n_tips": 18,
+            "monophyletic_unrooted": false,
+            "smallest_bipartition_size_containing_all": 78
+          },
+          "Duplornaviricota": {
+            "label": "Duplornaviricota",
+            "n_tips": 19,
+            "monophyletic_unrooted": false,
+            "smallest_bipartition_size_containing_all": 78
+          },
+          "Negarnaviricota": {
+            "label": "Negarnaviricota",
+            "n_tips": 18,
+            "monophyletic_unrooted": false,
+            "smallest_bipartition_size_containing_all": 59
+          },
+          "Durnavirales": {
+            "label": "Durnavirales",
+            "n_tips": 14,
+            "monophyletic_unrooted": false,
+            "smallest_bipartition_size_containing_all": 54
+          },
+          "Cystoviridae": {
+            "label": "Cystoviridae",
+            "n_tips": 5,
+            "monophyletic_unrooted": true,
+            "root_inside_clade": false,
+            "stem_branch_length": 0.75033,
+            "stem_poisson_p_ge1_sub": 0.52779,
+            "stem_poisson_p_ge2_subs": 0.17348,
+            "support_shalrt_ufboot": "97.3/99"
+          },
+          "Leviviricetes": {
+            "label": "Leviviricetes",
+            "n_tips": 6,
+            "monophyletic_unrooted": true,
+            "root_inside_clade": false,
+            "stem_branch_length": 1.12717,
+            "stem_poisson_p_ge1_sub": 0.67605,
+            "stem_poisson_p_ge2_subs": 0.31091,
+            "support_shalrt_ufboot": "99.9/100"
+          }
+        },
+        "l1_to_phylum_patristic": {
+          "Lenarviricota": {
+            "nearest_distance": 6.41632,
+            "nearest_l1_tip": "L1_SRR11829260_29615",
+            "nearest_target_tip": "Len_Narna_Lept_YP_009553325",
+            "median_distance": 7.17606,
+            "mean_distance": 7.20119,
+            "max_distance": 7.9991,
+            "ratio_nearest_to_wolf_5_0": 1.2833,
+            "ratio_median_to_wolf_5_0": 1.4352,
+            "pct_pairs_ge_wolf_5_0": 100.0
+          },
+          "Pisuviricota": {
+            "nearest_distance": 5.97369,
+            "nearest_l1_tip": "L1_SRR11829260_29615",
+            "nearest_target_tip": "Pis_Picor_Polio_NP_740478",
+            "median_distance": 6.96184,
+            "mean_distance": 6.99341,
+            "max_distance": 7.90594,
+            "ratio_nearest_to_wolf_5_0": 1.1947,
+            "ratio_median_to_wolf_5_0": 1.3924,
+            "pct_pairs_ge_wolf_5_0": 100.0
+          },
+          "Kitrinoviricota": {
+            "nearest_distance": 5.69446,
+            "nearest_l1_tip": "L1_SRR11829260_29615",
+            "nearest_target_tip": "Kit_Flavi_BVDV_NP_040937",
+            "median_distance": 7.61691,
+            "mean_distance": 7.53478,
+            "max_distance": 8.75963,
+            "ratio_nearest_to_wolf_5_0": 1.1389,
+            "ratio_median_to_wolf_5_0": 1.5234,
+            "pct_pairs_ge_wolf_5_0": 100.0
+          },
+          "Duplornaviricota": {
+            "nearest_distance": 4.78127,
+            "nearest_l1_tip": "L1_SRR11829260_29615",
+            "nearest_target_tip": "Dup_Reo_MRV3_YP_010839451",
+            "median_distance": 7.49697,
+            "mean_distance": 7.15094,
+            "max_distance": 8.67449,
+            "ratio_nearest_to_wolf_5_0": 0.9563,
+            "ratio_median_to_wolf_5_0": 1.4994,
+            "pct_pairs_ge_wolf_5_0": 99.6
+          },
+          "Negarnaviricota": {
+            "nearest_distance": 6.04641,
+            "nearest_l1_tip": "L1_SRR11829260_29615",
+            "nearest_target_tip": "Neg_Arena_LASV_NP_694872",
+            "median_distance": 7.09859,
+            "mean_distance": 7.11728,
+            "max_distance": 8.41046,
+            "ratio_nearest_to_wolf_5_0": 1.2093,
+            "ratio_median_to_wolf_5_0": 1.4197,
+            "pct_pairs_ge_wolf_5_0": 100.0
+          }
+        },
+        "l1_to_subclade_patristic": {
+          "Durnavirales": {
+            "nearest_distance": 6.08254,
+            "nearest_target_tip": "Pis_Durna_GammaP_YP_009665972",
+            "median_distance": 7.13609,
+            "mean_distance": 7.08515
+          },
+          "NonDurna_Pisu": {
+            "nearest_distance": 5.97369,
+            "nearest_target_tip": "Pis_Picor_Polio_NP_740478",
+            "median_distance": 6.90243,
+            "mean_distance": 6.88638
+          },
+          "Cystoviridae": {
+            "nearest_distance": 7.1326,
+            "nearest_target_tip": "Dup_Cysto_phi8_NP_524561",
+            "median_distance": 7.6116,
+            "mean_distance": 7.6595
+          },
+          "Euk_Duplo": {
+            "nearest_distance": 4.78127,
+            "nearest_target_tip": "Dup_Reo_MRV3_YP_010839451",
+            "median_distance": 7.34192,
+            "mean_distance": 6.96931
+          },
+          "Leviviricetes": {
+            "nearest_distance": 6.5773,
+            "nearest_target_tip": "Len_Levi_Gulm1_YP_013613608",
+            "median_distance": 7.13497,
+            "mean_distance": 7.16664
+          },
+          "Euk_Lenar": {
+            "nearest_distance": 6.41632,
+            "nearest_target_tip": "Len_Narna_Lept_YP_009553325",
+            "median_distance": 7.19197,
+            "mean_distance": 7.21713
+          }
+        },
+        "nearest_10_non_l1_neighbors": [
+          {
+            "distance": 4.78127,
+            "taxon": "Dup_Reo_MRV3_YP_010839451",
+            "phylum": "Duplornaviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 5.229,
+            "taxon": "Dup_Reo_RotaA_YP_002302227",
+            "phylum": "Duplornaviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 5.36156,
+            "taxon": "Dup_Reo_RotaK_YP_013607590",
+            "phylum": "Duplornaviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 5.37098,
+            "taxon": "Dup_Reo_RotaI_YP_009130674",
+            "phylum": "Duplornaviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 5.44011,
+            "taxon": "Dup_Reo_RotaL_YP_013607744",
+            "phylum": "Duplornaviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 5.69446,
+            "taxon": "Kit_Flavi_BVDV_NP_040937",
+            "phylum": "Kitrinoviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 5.97369,
+            "taxon": "Pis_Picor_Polio_NP_740478",
+            "phylum": "Pisuviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 6.01899,
+            "taxon": "Kit_Flavi_HCV_YP_009506357",
+            "phylum": "Kitrinoviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 6.04641,
+            "taxon": "Neg_Arena_LASV_NP_694872",
+            "phylum": "Negarnaviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 6.0492,
+            "taxon": "Neg_Perib_NORV_YP_010839645",
+            "phylum": "Negarnaviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          }
+        ],
+        "empirical_rt_to_known_rdrp_patristic": null
+      }
+    },
+    "trim70": {
+      "stats": {
+        "input_data": "113 sequences with 320 amino-acid sites",
+        "best_fit_model": "Q.PFAM+F+R5",
+        "log_likelihood": -66621.1375,
+        "total_tree_length": 131.0637,
+        "sum_internal_branch_lengths": 64.1386
+      },
+      "diagnostics": {
+        "n_tips": 113,
+        "all_pairs_patristic": {
+          "n": 6328,
+          "mean": 5.77282,
+          "median": 5.96069,
+          "std": 1.0611,
+          "min": 0.00425,
+          "q25": 5.42087,
+          "q75": 6.3966,
+          "max": 8.09981
+        },
+        "pct_all_pairs_ge_2_0": 97.6,
+        "pct_all_pairs_ge_3_0": 96.95,
+        "pct_all_pairs_ge_5_0_wolf": 86.39,
+        "saturation_curve_patristic_vs_pdist": {
+          "spearman_rho": 0.3978,
+          "spearman_p": 5.011389207540165e-239,
+          "median_patristic_over_pdist": 6.8849,
+          "q75_patristic_over_pdist": 7.3764,
+          "max_patristic_over_pdist": 9.2961,
+          "mean_pdist": 0.85222,
+          "mean_patristic": 5.77282
+        },
+        "terminal_branch_lengths_all": {
+          "n": 113,
+          "mean": 0.59226,
+          "median": 0.41352,
+          "std": 0.50517,
+          "min": 0.0,
+          "q25": 0.23983,
+          "q75": 0.84643,
+          "max": 2.19434
+        },
+        "terminal_branch_lengths_l1": {
+          "n": 13,
+          "mean": 0.2649,
+          "median": 0.25945,
+          "std": 0.16768,
+          "min": 0.0,
+          "q25": 0.21779,
+          "q75": 0.31104,
+          "max": 0.5978
+        },
+        "monophyly": {
+          "Lineage_1": {
+            "label": "Lineage_1",
+            "n_tips": 13,
+            "monophyletic_unrooted": true,
+            "root_inside_clade": true,
+            "stem_branch_length": 1.87416,
+            "stem_poisson_p_ge1_sub": 0.84652,
+            "stem_poisson_p_ge2_subs": 0.55886,
+            "support_shalrt_ufboot": "100/100"
+          },
+          "Lenarviricota": {
+            "label": "Lenarviricota",
+            "n_tips": 19,
+            "monophyletic_unrooted": true,
+            "root_inside_clade": false,
+            "stem_branch_length": 0.33115,
+            "stem_poisson_p_ge1_sub": 0.2819,
+            "stem_poisson_p_ge2_subs": 0.0441,
+            "support_shalrt_ufboot": "94.8/100"
+          },
+          "Pisuviricota": {
+            "label": "Pisuviricota",
+            "n_tips": 26,
+            "monophyletic_unrooted": false,
+            "smallest_bipartition_size_containing_all": 40
+          },
+          "Kitrinoviricota": {
+            "label": "Kitrinoviricota",
+            "n_tips": 18,
+            "monophyletic_unrooted": false,
+            "smallest_bipartition_size_containing_all": 71
+          },
+          "Duplornaviricota": {
+            "label": "Duplornaviricota",
+            "n_tips": 19,
+            "monophyletic_unrooted": false,
+            "smallest_bipartition_size_containing_all": 88
+          },
+          "Negarnaviricota": {
+            "label": "Negarnaviricota",
+            "n_tips": 18,
+            "monophyletic_unrooted": false,
+            "smallest_bipartition_size_containing_all": 73
+          },
+          "Durnavirales": {
+            "label": "Durnavirales",
+            "n_tips": 14,
+            "monophyletic_unrooted": false,
+            "smallest_bipartition_size_containing_all": 40
+          },
+          "Cystoviridae": {
+            "label": "Cystoviridae",
+            "n_tips": 5,
+            "monophyletic_unrooted": true,
+            "root_inside_clade": false,
+            "stem_branch_length": 0.5314,
+            "stem_poisson_p_ge1_sub": 0.41222,
+            "stem_poisson_p_ge2_subs": 0.09987,
+            "support_shalrt_ufboot": "93.6/99"
+          },
+          "Leviviricetes": {
+            "label": "Leviviricetes",
+            "n_tips": 6,
+            "monophyletic_unrooted": true,
+            "root_inside_clade": false,
+            "stem_branch_length": 0.98648,
+            "stem_poisson_p_ge1_sub": 0.62711,
+            "stem_poisson_p_ge2_subs": 0.25927,
+            "support_shalrt_ufboot": "99.7/100"
+          }
+        },
+        "l1_to_phylum_patristic": {
+          "Lenarviricota": {
+            "nearest_distance": 5.71929,
+            "nearest_l1_tip": "L1_SRR11829260_29615",
+            "nearest_target_tip": "Len_Narna_Lept_YP_009553325",
+            "median_distance": 6.42416,
+            "mean_distance": 6.43678,
+            "max_distance": 7.14459,
+            "ratio_nearest_to_wolf_5_0": 1.1439,
+            "ratio_median_to_wolf_5_0": 1.2848,
+            "pct_pairs_ge_wolf_5_0": 100.0
+          },
+          "Pisuviricota": {
+            "nearest_distance": 5.17378,
+            "nearest_l1_tip": "L1_SRR11829260_29615",
+            "nearest_target_tip": "Pis_Picor_HAV_NP_740559",
+            "median_distance": 6.37414,
+            "mean_distance": 6.34414,
+            "max_distance": 7.31271,
+            "ratio_nearest_to_wolf_5_0": 1.0348,
+            "ratio_median_to_wolf_5_0": 1.2748,
+            "pct_pairs_ge_wolf_5_0": 100.0
+          },
+          "Kitrinoviricota": {
+            "nearest_distance": 4.58209,
+            "nearest_l1_tip": "L1_SRR11829260_29615",
+            "nearest_target_tip": "Kit_Flavi_BVDV_NP_040937",
+            "median_distance": 6.39304,
+            "mean_distance": 6.36787,
+            "max_distance": 7.45993,
+            "ratio_nearest_to_wolf_5_0": 0.9164,
+            "ratio_median_to_wolf_5_0": 1.2786,
+            "pct_pairs_ge_wolf_5_0": 96.58
+          },
+          "Duplornaviricota": {
+            "nearest_distance": 4.56429,
+            "nearest_l1_tip": "L1_SRR11829260_29615",
+            "nearest_target_tip": "Dup_Reo_MRV3_YP_010839451",
+            "median_distance": 6.73902,
+            "mean_distance": 6.64024,
+            "max_distance": 7.92068,
+            "ratio_nearest_to_wolf_5_0": 0.9129,
+            "ratio_median_to_wolf_5_0": 1.3478,
+            "pct_pairs_ge_wolf_5_0": 96.36
+          },
+          "Negarnaviricota": {
+            "nearest_distance": 5.34766,
+            "nearest_l1_tip": "L1_SRR11829260_29615",
+            "nearest_target_tip": "Neg_Perib_NORV_YP_010839645",
+            "median_distance": 6.34051,
+            "mean_distance": 6.3553,
+            "max_distance": 7.30581,
+            "ratio_nearest_to_wolf_5_0": 1.0695,
+            "ratio_median_to_wolf_5_0": 1.2681,
+            "pct_pairs_ge_wolf_5_0": 100.0
+          }
+        },
+        "l1_to_subclade_patristic": {
+          "Durnavirales": {
+            "nearest_distance": 5.38679,
+            "nearest_target_tip": "Pis_Durna_GammaP_YP_009665972",
+            "median_distance": 6.49271,
+            "mean_distance": 6.5097
+          },
+          "NonDurna_Pisu": {
+            "nearest_distance": 5.17378,
+            "nearest_target_tip": "Pis_Picor_HAV_NP_740559",
+            "median_distance": 6.28831,
+            "mean_distance": 6.151
+          },
+          "Cystoviridae": {
+            "nearest_distance": 6.20518,
+            "nearest_target_tip": "Dup_Cysto_phi8_NP_524561",
+            "median_distance": 6.75777,
+            "mean_distance": 6.77968
+          },
+          "Euk_Duplo": {
+            "nearest_distance": 4.56429,
+            "nearest_target_tip": "Dup_Reo_MRV3_YP_010839451",
+            "median_distance": 6.71304,
+            "mean_distance": 6.59044
+          },
+          "Leviviricetes": {
+            "nearest_distance": 5.72527,
+            "nearest_target_tip": "Len_Levi_Gulm1_YP_013613608",
+            "median_distance": 6.25251,
+            "mean_distance": 6.30344
+          },
+          "Euk_Lenar": {
+            "nearest_distance": 5.71929,
+            "nearest_target_tip": "Len_Narna_Lept_YP_009553325",
+            "median_distance": 6.48681,
+            "mean_distance": 6.49831
+          }
+        },
+        "nearest_10_non_l1_neighbors": [
+          {
+            "distance": 4.56429,
+            "taxon": "Dup_Reo_MRV3_YP_010839451",
+            "phylum": "Duplornaviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 4.58209,
+            "taxon": "Kit_Flavi_BVDV_NP_040937",
+            "phylum": "Kitrinoviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 4.92692,
+            "taxon": "Kit_Flavi_HCV_YP_009506357",
+            "phylum": "Kitrinoviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 5.17378,
+            "taxon": "Pis_Picor_HAV_NP_740559",
+            "phylum": "Pisuviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 5.2072,
+            "taxon": "Pis_Picor_Polio_NP_740478",
+            "phylum": "Pisuviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 5.34766,
+            "taxon": "Neg_Perib_NORV_YP_010839645",
+            "phylum": "Negarnaviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 5.37231,
+            "taxon": "Neg_Perib_LACV_NP_671968",
+            "phylum": "Negarnaviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 5.38679,
+            "taxon": "Pis_Durna_GammaP_YP_009665972",
+            "phylum": "Pisuviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 5.42035,
+            "taxon": "Neg_Arena_LASV_NP_694872",
+            "phylum": "Negarnaviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          },
+          {
+            "distance": 5.43448,
+            "taxon": "Pis_Picor_EMCV_NP_740411",
+            "phylum": "Pisuviricota",
+            "l1_tip": "L1_SRR11829260_29615"
+          }
+        ],
+        "empirical_rt_to_known_rdrp_patristic": null
+      }
+    },
+    "rt_trim50": {
+      "stats": {
+        "input_data": "117 sequences with 471 amino-acid sites",
+        "best_fit_model": "Q.PFAM+F+R6",
+        "log_likelihood": -92911.4681,
+        "total_tree_length": 163.3619,
+        "sum_internal_branch_lengths": 72.012
+      },
+      "diagnostics": {
+        "n_tips": 117,
+        "all_pairs_patristic": {
+          "n": 6786,
+          "mean": 6.54448,
+          "median": 6.74493,
+          "std": 1.11623,
+          "min": 0.00379,
+          "q25": 6.27575,
+          "q75": 7.1501,
+          "max": 8.97222
+        },
+        "pct_all_pairs_ge_2_0": 97.94,
+        "pct_all_pairs_ge_3_0": 97.48,
+        "pct_all_pairs_ge_5_0_wolf": 94.3,
+        "saturation_curve_patristic_vs_pdist": {
+          "spearman_rho": 0.4385,
+          "spearman_p": 0.0,
+          "median_patristic_over_pdist": 7.7307,
+          "q75_patristic_over_pdist": 8.1863,
+          "max_patristic_over_pdist": 10.2689,
+          "mean_pdist": 0.85817,
+          "mean_patristic": 6.54448
+        },
+        "terminal_branch_lengths_all": {
+          "n": 117,
+          "mean": 0.78077,
+          "median": 0.49564,
+          "std": 0.72871,
+          "min": 0.00144,
+          "q25": 0.29474,
+          "q75": 1.10409,
+          "max": 3.5883
+        },
+        "terminal_branch_lengths_l1": {
+          "n": 13,
+          "mean": 0.28821,
+          "median": 0.27732,
+          "std": 0.18963,
+          "min": 0.00144,
+          "q25": 0.21235,
+          "q75": 0.32728,
+          "max": 0.66187
+        },
+        "monophyly": {
+          "Lineage_1": {
+            "label": "Lineage_1",
+            "n_tips": 13,
+            "monophyletic_unrooted": true,
+            "root_inside_clade": true,
+            "stem_branch_length": 2.33572,
+            "stem_poisson_p_ge1_sub": 0.90326,
+            "stem_poisson_p_ge2_subs": 0.6773,
+            "support_shalrt_ufboot": "100/100"
+          },
+          "Lenarviricota": {
+            "label": "Lenarviricota",
+            "n_tips": 19,
+            "monophyletic_unrooted": true,
+            "root_inside_clade": false,
+            "stem_branch_length": 0.12233,
+            "stem_poisson_p_ge1_sub": 0.11515,
+            "stem_poisson_p_ge2_subs": 0.0069,
+            "support_shalrt_ufboot": "82.5/93"
+          },
+          "Pisuviricota": {
+            "label": "Pisuviricota",
+            "n_tips": 26,
+            "monophyletic_unrooted": false,
+            "smallest_bipartition_size_containing_all": 31
+          },
+          "Kitrinoviricota": {
+            "label": "Kitrinoviricota",
+            "n_tips": 18,
+            "monophyletic_unrooted": true,
+            "root_inside_clade": false,
+            "stem_branch_length": 0.19902,
+            "stem_poisson_p_ge1_sub": 0.18047,
+            "stem_poisson_p_ge2_subs": 0.01736,
+            "support_shalrt_ufboot": "78.5/88"
+          },
+          "Duplornaviricota": {
+            "label": "Duplornaviricota",
+            "n_tips": 19,
+            "monophyletic_unrooted": false,
+            "smallest_bipartition_size_containing_all": 63
+          },
+          "Negarnaviricota": {
+            "label": "Negarnaviricota",
+            "n_tips": 18,
+            "monophyletic_unrooted": false,
+            "smallest_bipartition_size_containing_all": 54
+          },
+          "Durnavirales": {
+            "label": "Durnavirales",
+            "n_tips": 14,
+            "monophyletic_unrooted": false,
+            "smallest_bipartition_size_containing_all": 28
+          },
+          "Cystoviridae": {
+            "label": "Cystoviridae",
+            "n_tips": 5,
+            "monophyletic_unrooted": true,
+            "root_inside_clade": false,
+            "stem_branch_length": 0.58138,
+            "stem_poisson_p_ge1_sub": 0.44088,
+            "stem_poisson_p_ge2_subs": 0.11581,
+            "support_shalrt_ufboot": "92.1/89"
+          },
+          "Leviviricetes": {
+            "label": "Leviviricetes",
+            "n_tips": 6,
+            "monophyletic_unrooted": true,
+            "root_inside_clade": false,
+            "stem_branch_length": 1.22109,
+            "stem_poisson_p_ge1_sub": 0.70509,
+            "stem_poisson_p_ge2_subs": 0.34498,
+            "support_shalrt_ufboot": "100/100"
+          },
+          "RT_Outgroup": {
+            "label": "RT_Outgroup",
+            "n_tips": 4,
+            "monophyletic_unrooted": true,
+            "root_inside_clade": false,
+            "stem_branch_length": 0.24556,
+            "stem_poisson_p_ge1_sub": 0.21773,
+            "stem_poisson_p_ge2_subs": 0.02564,
+            "support_shalrt_ufboot": "87.7/89"
+          }
+        },
+        "l1_to_phylum_patristic": {
+          "Lenarviricota": {
+            "nearest_distance": 6.24999,
+            "nearest_l1_tip": "L1_SRR26215707_122929",
+            "nearest_target_tip": "Len_Narna_Lept_YP_009553325",
+            "median_distance": 6.96211,
+            "mean_distance": 6.95348,
+            "max_distance": 7.55109,
+            "ratio_nearest_to_wolf_5_0": 1.25,
+            "ratio_median_to_wolf_5_0": 1.3924,
+            "pct_pairs_ge_wolf_5_0": 100.0
+          },
+          "Pisuviricota": {
+            "nearest_distance": 5.92236,
+            "nearest_l1_tip": "L1_SRR26215707_122929",
+            "nearest_target_tip": "Pis_Calic_NoroGI_YP_009700102",
+            "median_distance": 7.01422,
+            "mean_distance": 6.97941,
+            "max_distance": 7.87296,
+            "ratio_nearest_to_wolf_5_0": 1.1845,
+            "ratio_median_to_wolf_5_0": 1.4028,
+            "pct_pairs_ge_wolf_5_0": 100.0
+          },
+          "Kitrinoviricota": {
+            "nearest_distance": 6.3185,
+            "nearest_l1_tip": "L1_SRR26215707_122929",
+            "nearest_target_tip": "Kit_Flavi_BVDV_NP_040937",
+            "median_distance": 7.16038,
+            "mean_distance": 7.15777,
+            "max_distance": 7.79586,
+            "ratio_nearest_to_wolf_5_0": 1.2637,
+            "ratio_median_to_wolf_5_0": 1.4321,
+            "pct_pairs_ge_wolf_5_0": 100.0
+          },
+          "Duplornaviricota": {
+            "nearest_distance": 6.41828,
+            "nearest_l1_tip": "L1_SRR26215707_122929",
+            "nearest_target_tip": "Dup_Reo_MRV3_YP_010839451",
+            "median_distance": 7.18801,
+            "mean_distance": 7.30753,
+            "max_distance": 8.38752,
+            "ratio_nearest_to_wolf_5_0": 1.2837,
+            "ratio_median_to_wolf_5_0": 1.4376,
+            "pct_pairs_ge_wolf_5_0": 100.0
+          },
+          "Negarnaviricota": {
+            "nearest_distance": 5.72261,
+            "nearest_l1_tip": "L1_SRR26215707_122929",
+            "nearest_target_tip": "Neg_Rhab_RABV_NP_056797",
+            "median_distance": 6.59034,
+            "mean_distance": 6.55863,
+            "max_distance": 7.42347,
+            "ratio_nearest_to_wolf_5_0": 1.1445,
+            "ratio_median_to_wolf_5_0": 1.3181,
+            "pct_pairs_ge_wolf_5_0": 100.0
+          },
+          "RT_Outgroup": {
+            "nearest_distance": 6.90537,
+            "nearest_l1_tip": "L1_SRR26215707_122929",
+            "nearest_target_tip": "RT_G2I_LtrA_WP_011835237",
+            "median_distance": 7.37082,
+            "mean_distance": 7.45794,
+            "max_distance": 8.23219,
+            "ratio_nearest_to_wolf_5_0": 1.3811,
+            "ratio_median_to_wolf_5_0": 1.4742,
+            "pct_pairs_ge_wolf_5_0": 100.0
+          }
+        },
+        "l1_to_subclade_patristic": {
+          "Durnavirales": {
+            "nearest_distance": 6.47124,
+            "nearest_target_tip": "Pis_Durna_DeltaP_YP_009665971",
+            "median_distance": 7.08137,
+            "mean_distance": 7.09178
+          },
+          "NonDurna_Pisu": {
+            "nearest_distance": 5.92236,
+            "nearest_target_tip": "Pis_Calic_NoroGI_YP_009700102",
+            "median_distance": 6.86503,
+            "mean_distance": 6.84831
+          },
+          "Cystoviridae": {
+            "nearest_distance": 7.42947,
+            "nearest_target_tip": "Dup_Cysto_phi8_NP_524561",
+            "median_distance": 7.8471,
+            "mean_distance": 7.87731
+          },
+          "Euk_Duplo": {
+            "nearest_distance": 6.41828,
+            "nearest_target_tip": "Dup_Reo_MRV3_YP_010839451",
+            "median_distance": 7.03038,
+            "mean_distance": 7.10404
+          },
+          "Leviviricetes": {
+            "nearest_distance": 6.49886,
+            "nearest_target_tip": "Len_Levi_MS2_YP_009640127",
+            "median_distance": 7.27619,
+            "mean_distance": 7.18797
+          },
+          "Euk_Lenar": {
+            "nearest_distance": 6.24999,
+            "nearest_target_tip": "Len_Narna_Lept_YP_009553325",
+            "median_distance": 6.82704,
+            "mean_distance": 6.84525
+          }
+        },
+        "nearest_10_non_l1_neighbors": [
+          {
+            "distance": 5.72261,
+            "taxon": "Neg_Rhab_RABV_NP_056797",
+            "phylum": "Negarnaviricota",
+            "l1_tip": "L1_SRR26215707_122929"
+          },
+          {
+            "distance": 5.7493,
+            "taxon": "Neg_Rhab_SYNV_NP_042286",
+            "phylum": "Negarnaviricota",
+            "l1_tip": "L1_SRR26215707_122929"
+          },
+          {
+            "distance": 5.92105,
+            "taxon": "Neg_Filo_LLOV_YP_004928143",
+            "phylum": "Negarnaviricota",
+            "l1_tip": "L1_SRR26215707_122929"
+          },
+          {
+            "distance": 5.92236,
+            "taxon": "Pis_Calic_NoroGI_YP_009700102",
+            "phylum": "Pisuviricota",
+            "l1_tip": "L1_SRR26215707_122929"
+          },
+          {
+            "distance": 5.93307,
+            "taxon": "Pis_Picor_HAV_NP_740559",
+            "phylum": "Pisuviricota",
+            "l1_tip": "L1_SRR26215707_122929"
+          },
+          {
+            "distance": 5.94278,
+            "taxon": "Neg_Filo_EBOV_NP_066251",
+            "phylum": "Negarnaviricota",
+            "l1_tip": "L1_SRR26215707_122929"
+          },
+          {
+            "distance": 5.9589,
+            "taxon": "Neg_Rhab_IHNV_NP_042681",
+            "phylum": "Negarnaviricota",
+            "l1_tip": "L1_SRR26215707_122929"
+          },
+          {
+            "distance": 5.95893,
+            "taxon": "Neg_Filo_MARV_YP_001531159",
+            "phylum": "Negarnaviricota",
+            "l1_tip": "L1_SRR26215707_122929"
+          },
+          {
+            "distance": 6.00496,
+            "taxon": "Pis_Calic_ChikC_YP_010790303",
+            "phylum": "Pisuviricota",
+            "l1_tip": "L1_SRR26215707_122929"
+          },
+          {
+            "distance": 6.12005,
+            "taxon": "Pis_Calic_Cowd_NP_051035",
+            "phylum": "Pisuviricota",
+            "l1_tip": "L1_SRR26215707_122929"
+          }
+        ],
+        "empirical_rt_to_known_rdrp_patristic": {
+          "n": 400,
+          "mean": 7.1539,
+          "median": 7.10949,
+          "std": 0.59475,
+          "min": 5.81162,
+          "q25": 6.75634,
+          "q75": 7.58601,
+          "max": 8.97222
+        }
+      }
+    }
+  },
+  "au_topology_tests": {
+    "trim50_free_bestfit": {
+      "suite": "trim50_free_bestfit",
+      "model": "Q.PFAM+F+R6",
+      "alignment_sites": 487,
+      "n_taxa": 113,
+      "rell_replicates": 10000,
+      "n_not_rejected_p_ge_005": 9,
+      "not_rejected_topologies": [
+        "T0_unconstrained",
+        "T1_sister_Durnavirales",
+        "T2_sister_Pisuviricota",
+        "T3_sister_Duplornaviricota",
+        "T4_sister_Lenarviricota",
+        "T5_sister_Kitrinoviricota",
+        "T6_sister_Negarnaviricota",
+        "T7_sister_Cystoviridae",
+        "T8_basal_euk_phyla_Levroot"
+      ],
+      "rows": [
+        {
+          "tree_rank_idx": 1,
+          "topology_id": "T0_unconstrained",
+          "description": "Unconstrained ML tree",
+          "logL": -93294.7636,
+          "deltaL": 0.0,
+          "bp_RELL": 0.383,
+          "p_KH": 0.693,
+          "p_SH": 1.0,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.379,
+          "p_AU": 0.762,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 2,
+          "topology_id": "T1_sister_Durnavirales",
+          "description": "Monophyletic L1 sister to Durnavirales",
+          "logL": -93309.8112,
+          "deltaL": 15.048,
+          "bp_RELL": 0.0438,
+          "p_KH": 0.208,
+          "p_SH": 0.531,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0437,
+          "p_AU": 0.206,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 3,
+          "topology_id": "T2_sister_Pisuviricota",
+          "description": "Monophyletic L1 sister to all Pisuviricota",
+          "logL": -93306.4857,
+          "deltaL": 11.722,
+          "bp_RELL": 0.0153,
+          "p_KH": 0.117,
+          "p_SH": 0.618,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0164,
+          "p_AU": 0.142,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 4,
+          "topology_id": "T3_sister_Duplornaviricota",
+          "description": "Monophyletic L1 sister to Duplornaviricota",
+          "logL": -93307.6273,
+          "deltaL": 12.864,
+          "bp_RELL": 0.0663,
+          "p_KH": 0.23,
+          "p_SH": 0.577,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0659,
+          "p_AU": 0.272,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 5,
+          "topology_id": "T4_sister_Lenarviricota",
+          "description": "Monophyletic L1 sister to Lenarviricota",
+          "logL": -93303.2641,
+          "deltaL": 8.5005,
+          "bp_RELL": 0.115,
+          "p_KH": 0.341,
+          "p_SH": 0.744,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.116,
+          "p_AU": 0.506,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 6,
+          "topology_id": "T5_sister_Kitrinoviricota",
+          "description": "Monophyletic L1 sister to Kitrinoviricota",
+          "logL": -93300.935,
+          "deltaL": 6.1714,
+          "bp_RELL": 0.0814,
+          "p_KH": 0.307,
+          "p_SH": 0.842,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0829,
+          "p_AU": 0.513,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 7,
+          "topology_id": "T6_sister_Negarnaviricota",
+          "description": "Monophyletic L1 sister to Negarnaviricota",
+          "logL": -93303.2742,
+          "deltaL": 8.5105,
+          "bp_RELL": 0.204,
+          "p_KH": 0.36,
+          "p_SH": 0.651,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.202,
+          "p_AU": 0.452,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 8,
+          "topology_id": "T7_sister_Cystoviridae",
+          "description": "Monophyletic L1 sister to Cystoviridae (bacterial dsRNA phage control)",
+          "logL": -93304.7021,
+          "deltaL": 9.9385,
+          "bp_RELL": 0.0496,
+          "p_KH": 0.149,
+          "p_SH": 0.655,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0514,
+          "p_AU": 0.237,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 9,
+          "topology_id": "T8_basal_euk_phyla_Levroot",
+          "description": "Monophyletic L1 basal to all eukaryotic phyla (splitting bacterial Leviviricetes)",
+          "logL": -93312.5391,
+          "deltaL": 17.776,
+          "bp_RELL": 0.0419,
+          "p_KH": 0.205,
+          "p_SH": 0.442,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0424,
+          "p_AU": 0.187,
+          "rejected_au_p_lt_005": false
+        }
+      ]
+    },
+    "trim50_free_secondary": {
+      "suite": "trim50_free_secondary",
+      "model": "LG+F+R6",
+      "alignment_sites": 487,
+      "n_taxa": 113,
+      "rell_replicates": 10000,
+      "n_not_rejected_p_ge_005": 9,
+      "not_rejected_topologies": [
+        "T0_unconstrained",
+        "T1_sister_Durnavirales",
+        "T2_sister_Pisuviricota",
+        "T3_sister_Duplornaviricota",
+        "T4_sister_Lenarviricota",
+        "T5_sister_Kitrinoviricota",
+        "T6_sister_Negarnaviricota",
+        "T7_sister_Cystoviridae",
+        "T8_basal_euk_phyla_Levroot"
+      ],
+      "rows": [
+        {
+          "tree_rank_idx": 1,
+          "topology_id": "T0_unconstrained",
+          "description": "Unconstrained ML tree",
+          "logL": -93378.7727,
+          "deltaL": 0.0,
+          "bp_RELL": 0.278,
+          "p_KH": 0.59,
+          "p_SH": 1.0,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.278,
+          "p_AU": 0.692,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 2,
+          "topology_id": "T1_sister_Durnavirales",
+          "description": "Monophyletic L1 sister to Durnavirales",
+          "logL": -93390.2986,
+          "deltaL": 11.526,
+          "bp_RELL": 0.0388,
+          "p_KH": 0.212,
+          "p_SH": 0.634,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0389,
+          "p_AU": 0.272,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 3,
+          "topology_id": "T2_sister_Pisuviricota",
+          "description": "Monophyletic L1 sister to all Pisuviricota",
+          "logL": -93390.309,
+          "deltaL": 11.536,
+          "bp_RELL": 0.0251,
+          "p_KH": 0.243,
+          "p_SH": 0.672,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0251,
+          "p_AU": 0.234,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 4,
+          "topology_id": "T3_sister_Duplornaviricota",
+          "description": "Monophyletic L1 sister to Duplornaviricota",
+          "logL": -93389.2319,
+          "deltaL": 10.459,
+          "bp_RELL": 0.0439,
+          "p_KH": 0.286,
+          "p_SH": 0.675,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.045,
+          "p_AU": 0.282,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 5,
+          "topology_id": "T4_sister_Lenarviricota",
+          "description": "Monophyletic L1 sister to Lenarviricota",
+          "logL": -93386.916,
+          "deltaL": 8.1433,
+          "bp_RELL": 0.0862,
+          "p_KH": 0.283,
+          "p_SH": 0.728,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.087,
+          "p_AU": 0.357,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 6,
+          "topology_id": "T5_sister_Kitrinoviricota",
+          "description": "Monophyletic L1 sister to Kitrinoviricota",
+          "logL": -93384.2275,
+          "deltaL": 5.4549,
+          "bp_RELL": 0.153,
+          "p_KH": 0.386,
+          "p_SH": 0.811,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.152,
+          "p_AU": 0.58,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 7,
+          "topology_id": "T6_sister_Negarnaviricota",
+          "description": "Monophyletic L1 sister to Negarnaviricota",
+          "logL": -93383.0925,
+          "deltaL": 4.3198,
+          "bp_RELL": 0.222,
+          "p_KH": 0.41,
+          "p_SH": 0.759,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.22,
+          "p_AU": 0.508,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 8,
+          "topology_id": "T7_sister_Cystoviridae",
+          "description": "Monophyletic L1 sister to Cystoviridae (bacterial dsRNA phage control)",
+          "logL": -93385.6534,
+          "deltaL": 6.8807,
+          "bp_RELL": 0.0682,
+          "p_KH": 0.25,
+          "p_SH": 0.767,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0687,
+          "p_AU": 0.357,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 9,
+          "topology_id": "T8_basal_euk_phyla_Levroot",
+          "description": "Monophyletic L1 basal to all eukaryotic phyla (splitting bacterial Leviviricetes)",
+          "logL": -93392.327,
+          "deltaL": 13.554,
+          "bp_RELL": 0.0847,
+          "p_KH": 0.272,
+          "p_SH": 0.527,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0851,
+          "p_AU": 0.274,
+          "rejected_au_p_lt_005": false
+        }
+      ]
+    },
+    "trim70_free_bestfit": {
+      "suite": "trim70_free_bestfit",
+      "model": "Q.PFAM+F+R5",
+      "alignment_sites": 320,
+      "n_taxa": 113,
+      "rell_replicates": 10000,
+      "n_not_rejected_p_ge_005": 9,
+      "not_rejected_topologies": [
+        "T0_unconstrained",
+        "T1_sister_Durnavirales",
+        "T2_sister_Pisuviricota",
+        "T3_sister_Duplornaviricota",
+        "T4_sister_Lenarviricota",
+        "T5_sister_Kitrinoviricota",
+        "T6_sister_Negarnaviricota",
+        "T7_sister_Cystoviridae",
+        "T8_basal_euk_phyla_Levroot"
+      ],
+      "rows": [
+        {
+          "tree_rank_idx": 1,
+          "topology_id": "T0_unconstrained",
+          "description": "Unconstrained ML tree",
+          "logL": -66622.5195,
+          "deltaL": 0.0,
+          "bp_RELL": 0.287,
+          "p_KH": 0.675,
+          "p_SH": 1.0,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.286,
+          "p_AU": 0.737,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 2,
+          "topology_id": "T1_sister_Durnavirales",
+          "description": "Monophyletic L1 sister to Durnavirales",
+          "logL": -66634.3535,
+          "deltaL": 11.834,
+          "bp_RELL": 0.0859,
+          "p_KH": 0.228,
+          "p_SH": 0.624,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0868,
+          "p_AU": 0.301,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 3,
+          "topology_id": "T2_sister_Pisuviricota",
+          "description": "Monophyletic L1 sister to all Pisuviricota",
+          "logL": -66633.252,
+          "deltaL": 10.733,
+          "bp_RELL": 0.0855,
+          "p_KH": 0.272,
+          "p_SH": 0.665,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0857,
+          "p_AU": 0.36,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 4,
+          "topology_id": "T3_sister_Duplornaviricota",
+          "description": "Monophyletic L1 sister to Duplornaviricota",
+          "logL": -66635.746,
+          "deltaL": 13.227,
+          "bp_RELL": 0.0104,
+          "p_KH": 0.177,
+          "p_SH": 0.638,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0111,
+          "p_AU": 0.151,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 5,
+          "topology_id": "T4_sister_Lenarviricota",
+          "description": "Monophyletic L1 sister to Lenarviricota",
+          "logL": -66628.3335,
+          "deltaL": 5.814,
+          "bp_RELL": 0.0744,
+          "p_KH": 0.325,
+          "p_SH": 0.874,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0764,
+          "p_AU": 0.525,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 6,
+          "topology_id": "T5_sister_Kitrinoviricota",
+          "description": "Monophyletic L1 sister to Kitrinoviricota",
+          "logL": -66628.8377,
+          "deltaL": 6.3183,
+          "bp_RELL": 0.193,
+          "p_KH": 0.351,
+          "p_SH": 0.73,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.192,
+          "p_AU": 0.466,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 7,
+          "topology_id": "T6_sister_Negarnaviricota",
+          "description": "Monophyletic L1 sister to Negarnaviricota",
+          "logL": -66632.4178,
+          "deltaL": 9.8983,
+          "bp_RELL": 0.152,
+          "p_KH": 0.32,
+          "p_SH": 0.652,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.151,
+          "p_AU": 0.415,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 8,
+          "topology_id": "T7_sister_Cystoviridae",
+          "description": "Monophyletic L1 sister to Cystoviridae (bacterial dsRNA phage control)",
+          "logL": -66634.2866,
+          "deltaL": 11.767,
+          "bp_RELL": 0.0961,
+          "p_KH": 0.272,
+          "p_SH": 0.622,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0953,
+          "p_AU": 0.368,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 9,
+          "topology_id": "T8_basal_euk_phyla_Levroot",
+          "description": "Monophyletic L1 basal to all eukaryotic phyla (splitting bacterial Leviviricetes)",
+          "logL": -66641.0916,
+          "deltaL": 18.572,
+          "bp_RELL": 0.0153,
+          "p_KH": 0.141,
+          "p_SH": 0.457,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0157,
+          "p_AU": 0.149,
+          "rejected_au_p_lt_005": false
+        }
+      ]
+    },
+    "rt_trim50_free_bestfit": {
+      "suite": "rt_trim50_free_bestfit",
+      "model": "Q.PFAM+F+R6",
+      "alignment_sites": 471,
+      "n_taxa": 117,
+      "rell_replicates": 10000,
+      "n_not_rejected_p_ge_005": 9,
+      "not_rejected_topologies": [
+        "T0_unconstrained",
+        "T1_sister_Durnavirales",
+        "T2_sister_Pisuviricota",
+        "T3_sister_Duplornaviricota",
+        "T4_sister_Lenarviricota",
+        "T5_sister_Kitrinoviricota",
+        "T6_sister_Negarnaviricota",
+        "T7_sister_Cystoviridae",
+        "T8_basal_to_Orthornavirae_RTroot"
+      ],
+      "rows": [
+        {
+          "tree_rank_idx": 1,
+          "topology_id": "T0_unconstrained",
+          "description": "Unconstrained ML tree",
+          "logL": -92912.6876,
+          "deltaL": 0.0,
+          "bp_RELL": 0.376,
+          "p_KH": 0.643,
+          "p_SH": 1.0,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.373,
+          "p_AU": 0.773,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 2,
+          "topology_id": "T1_sister_Durnavirales",
+          "description": "Monophyletic L1 sister to Durnavirales",
+          "logL": -92923.8531,
+          "deltaL": 11.166,
+          "bp_RELL": 0.0681,
+          "p_KH": 0.25,
+          "p_SH": 0.61,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0677,
+          "p_AU": 0.312,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 3,
+          "topology_id": "T2_sister_Pisuviricota",
+          "description": "Monophyletic L1 sister to all Pisuviricota",
+          "logL": -92924.2421,
+          "deltaL": 11.555,
+          "bp_RELL": 0.0631,
+          "p_KH": 0.174,
+          "p_SH": 0.551,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0651,
+          "p_AU": 0.296,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 4,
+          "topology_id": "T3_sister_Duplornaviricota",
+          "description": "Monophyletic L1 sister to Duplornaviricota",
+          "logL": -92931.0735,
+          "deltaL": 18.386,
+          "bp_RELL": 0.0194,
+          "p_KH": 0.092,
+          "p_SH": 0.367,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0198,
+          "p_AU": 0.106,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 5,
+          "topology_id": "T4_sister_Lenarviricota",
+          "description": "Monophyletic L1 sister to Lenarviricota",
+          "logL": -92931.2225,
+          "deltaL": 18.535,
+          "bp_RELL": 0.0252,
+          "p_KH": 0.115,
+          "p_SH": 0.378,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0262,
+          "p_AU": 0.128,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 6,
+          "topology_id": "T5_sister_Kitrinoviricota",
+          "description": "Monophyletic L1 sister to Kitrinoviricota",
+          "logL": -92920.1694,
+          "deltaL": 7.4818,
+          "bp_RELL": 0.0649,
+          "p_KH": 0.272,
+          "p_SH": 0.747,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0644,
+          "p_AU": 0.361,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 7,
+          "topology_id": "T6_sister_Negarnaviricota",
+          "description": "Monophyletic L1 sister to Negarnaviricota",
+          "logL": -92918.5728,
+          "deltaL": 5.8852,
+          "bp_RELL": 0.139,
+          "p_KH": 0.356,
+          "p_SH": 0.765,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.139,
+          "p_AU": 0.485,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 8,
+          "topology_id": "T7_sister_Cystoviridae",
+          "description": "Monophyletic L1 sister to Cystoviridae (bacterial dsRNA phage control)",
+          "logL": -92919.0531,
+          "deltaL": 6.3655,
+          "bp_RELL": 0.153,
+          "p_KH": 0.353,
+          "p_SH": 0.736,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.153,
+          "p_AU": 0.464,
+          "rejected_au_p_lt_005": false
+        },
+        {
+          "tree_rank_idx": 9,
+          "topology_id": "T8_basal_to_Orthornavirae_RTroot",
+          "description": "Monophyletic L1 basal/sister to all 5 Orthornavirae phyla (RT-outgroup rooted)",
+          "logL": -92921.2798,
+          "deltaL": 8.5922,
+          "bp_RELL": 0.0912,
+          "p_KH": 0.299,
+          "p_SH": 0.673,
+          "p_WKH": null,
+          "p_WSH": null,
+          "c_ELW": 0.0914,
+          "p_AU": 0.365,
+          "rejected_au_p_lt_005": false
+        }
+      ]
+    }
+  },
+  "pillar6_cross_reference": {
+    "linear_vs_permuted_palm_note": "Per Pillar 6 (results/p6_rdrp_authenticity_audit.json), Lineage 1 carries a canonical linear A-B-C palm with a 17/17-invariant D-x4-E Motif A (DV[R/S/A]GME in L1a; DGSNWE in L1b), SGx3T Motif B, and [I/V/M]LGDD Motif C, and hits circularly permuted C-A-B marine FLDS dsRNA viruses (GBH21712.1 / GBH21828.1) whose AFDB palm model (AF-A0A2V0RJW6-F1) matches Birnaviridae VP1 X-ray structures in Foldseek pdb100 (3zed_A prob=0.990, TM=0.4217 <0.50 caveat). Because circularly permuted C-A-B polymerases break linear A-B-C column homology, Birnaviridae and GBH21712.1/GBH21828.1 are intentionally excluded from this linear 5-phylum Orthornavirae sequence MSA."
+  },
+  "key_findings": {
+    "trim50_mean_pairwise_id_all": 0.14251,
+    "trim50_median_pairwise_id_all": 0.13235,
+    "trim50_pct_pairs_le_7_7pct_hd2019": 0.03,
+    "trim50_pct_pairs_le_5pct_random": 0.0,
+    "trim50_chi2_pct_failed": 35.4,
+    "trim50_l1_chi2_failed": "3/13",
+    "trim50_l1_monophyly": {
+      "label": "Lineage_1",
+      "n_tips": 13,
+      "monophyletic_unrooted": true,
+      "root_inside_clade": true,
+      "stem_branch_length": 2.1217,
+      "stem_poisson_p_ge1_sub": 0.88017,
+      "stem_poisson_p_ge2_subs": 0.62593,
+      "support_shalrt_ufboot": "100/100"
+    },
+    "trim50_l1_nearest_patristic_by_phylum": {
+      "Lenarviricota": 6.41632,
+      "Pisuviricota": 5.97369,
+      "Kitrinoviricota": 5.69446,
+      "Duplornaviricota": 4.78127,
+      "Negarnaviricota": 6.04641
+    },
+    "trim50_free_bestfit_not_rejected": [
+      "T0_unconstrained",
+      "T1_sister_Durnavirales",
+      "T2_sister_Pisuviricota",
+      "T3_sister_Duplornaviricota",
+      "T4_sister_Lenarviricota",
+      "T5_sister_Kitrinoviricota",
+      "T6_sister_Negarnaviricota",
+      "T7_sister_Cystoviridae",
+      "T8_basal_euk_phyla_Levroot"
+    ],
+    "trim50_free_secondary_not_rejected": [
+      "T0_unconstrained",
+      "T1_sister_Durnavirales",
+      "T2_sister_Pisuviricota",
+      "T3_sister_Duplornaviricota",
+      "T4_sister_Lenarviricota",
+      "T5_sister_Kitrinoviricota",
+      "T6_sister_Negarnaviricota",
+      "T7_sister_Cystoviridae",
+      "T8_basal_euk_phyla_Levroot"
+    ],
+    "trim70_free_bestfit_not_rejected": [
+      "T0_unconstrained",
+      "T1_sister_Durnavirales",
+      "T2_sister_Pisuviricota",
+      "T3_sister_Duplornaviricota",
+      "T4_sister_Lenarviricota",
+      "T5_sister_Kitrinoviricota",
+      "T6_sister_Negarnaviricota",
+      "T7_sister_Cystoviridae",
+      "T8_basal_euk_phyla_Levroot"
+    ],
+    "rt_trim50_free_bestfit_not_rejected": [
+      "T0_unconstrained",
+      "T1_sister_Durnavirales",
+      "T2_sister_Pisuviricota",
+      "T3_sister_Duplornaviricota",
+      "T4_sister_Lenarviricota",
+      "T5_sister_Kitrinoviricota",
+      "T6_sister_Negarnaviricota",
+      "T7_sister_Cystoviridae",
+      "T8_basal_to_Orthornavirae_RTroot"
+    ],
+    "ictv_phyla_monophyletic_unconstrained_trim50": {
+      "Lenarviricota": true,
+      "Pisuviricota": false,
+      "Kitrinoviricota": false,
+      "Duplornaviricota": false,
+      "Negarnaviricota": false
+    }
+  }
+}

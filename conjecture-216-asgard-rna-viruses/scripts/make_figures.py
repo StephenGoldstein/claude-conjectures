@@ -9,6 +9,7 @@ Outputs under figures/:
   2. fig2_virome_phylogeny_and_dsrna.{png,svg}
   3. fig3_translation_rbs_and_codons.{png,svg}
   4. fig4_habitat_controls_and_followups.{png,svg}
+  5. fig5_saturation_flds_and_af3.{png,svg}
 """
 from __future__ import annotations
 
@@ -54,6 +55,33 @@ def load_json(name: str) -> dict:
 def load_tsv(name: str) -> list[dict[str, str]]:
     with (DATA_DIR / name).open("r", encoding="utf-8", newline="") as fh:
         return list(csv.DictReader(fh, delimiter="\t"))
+
+
+def read_cif_ca_plddt(cif_path: Path) -> tuple[np.ndarray, np.ndarray]:
+    """Extract 1-based residue indices and per-residue C-alpha pLDDT from an AF3 mmCIF."""
+    res_nums: list[int] = []
+    plddts: list[float] = []
+    in_atom = False
+    cols: list[str] = []
+    idx_atom = idx_seq = idx_b = -1
+    for line in cif_path.read_text(encoding="utf-8").splitlines():
+        if line.startswith("_atom_site."):
+            in_atom = True
+            cols.append(line.strip())
+            continue
+        if in_atom:
+            if idx_atom < 0 and cols:
+                idx_atom = cols.index("_atom_site.label_atom_id")
+                idx_seq = cols.index("_atom_site.label_seq_id")
+                idx_b = cols.index("_atom_site.B_iso_or_equiv")
+            if line.startswith(("ATOM ", "HETATM ")):
+                parts = line.split()
+                if parts[idx_atom] == "CA":
+                    res_nums.append(int(parts[idx_seq]))
+                    plddts.append(float(parts[idx_b]))
+            elif line.startswith(("#", "loop_")):
+                in_atom = False
+    return np.array(res_nums, dtype=int), np.array(plddts, dtype=float)
 
 
 def style_axes(ax, grid_axis: str = "x") -> None:
@@ -1446,18 +1474,457 @@ def make_fig4(p4: dict) -> tuple[str, str]:
     return save_figure(fig, str(FIGURES_DIR / "fig4_habitat_controls_and_followups"), dpi=300, min_pt=9.0)
 
 
+# =============================================================================
+# FIGURE 5: Orthornavirae saturation, pHMM/FLDS sister clade, and AF3 QC
+# =============================================================================
+def make_fig5(p5: dict, p6: dict, p7: dict) -> tuple[str, str]:
+    fig = plt.figure(figsize=(14.0, 9.7))
+    gs = fig.add_gridspec(2, 2, left=0.18, right=0.98, top=0.90, bottom=0.07, hspace=0.46, wspace=0.50)
+    ax_a = fig.add_subplot(gs[0, 0])
+    gs_b = gs[0, 1].subgridspec(2, 1, height_ratios=[1.22, 1.12], hspace=0.72)
+    ax_b_top = fig.add_subplot(gs_b[0])
+    ax_b_bot = fig.add_subplot(gs_b[1])
+    ax_c = fig.add_subplot(gs[1, 0])
+    ax_d = fig.add_subplot(gs[1, 1])
+
+    # --- Panel (a): 5-phylum Orthornavirae AU topology unidentifiability (Pillar 5) ---
+    ax = ax_a
+    au_rows = load_tsv("p5_au_topology_tests.tsv")
+    n_au_total = len(au_rows)
+    n_au_not_rej = sum(1 for r in au_rows if r["rejected_au_p_lt_005"] == "False")
+    p_au_all = [float(r["p_AU"]) for r in au_rows]
+
+    topo_specs = [
+        ("T0_unconstrained", "Unconstrained ML (T0)"),
+        ("T1_sister_Durnavirales", "Sister to Durnavirales"),
+        ("T2_sister_Pisuviricota", "Sister to Pisuviricota"),
+        ("T3_sister_Duplornaviricota", "Sister to Duplornaviricota"),
+        ("T4_sister_Lenarviricota", "Sister to Lenarviricota"),
+        ("T5_sister_Kitrinoviricota", "Sister to Kitrinoviricota"),
+        ("T6_sister_Negarnaviricota", "Sister to Negarnaviricota"),
+        ("T7_sister_Cystoviridae", "Sister to Cystoviridae (phage)"),
+        ("T8_basal", "Basal to euk. / Orthornavirae"),
+    ]
+    suite_specs = [
+        ("trim50_free_bestfit", "trim50 Q.PFAM", PALETTE["vermilion"], "o", -0.21),
+        ("trim50_free_secondary", "trim50 LG", PALETTE["indigo"], "s", -0.07),
+        ("trim70_free_bestfit", "trim70 Q.PFAM", PALETTE["teal"], "^", 0.07),
+        ("rt_trim50_free_bestfit", "RT-rooted Q.PFAM", PALETTE["charcoal"], "D", 0.21),
+    ]
+
+    p_map: dict[tuple[str, str], float] = {}
+    for r in au_rows:
+        tid = r["topology_id"]
+        if tid.startswith("T8_"):
+            tid = "T8_basal"
+        p_map[(r["suite"], tid)] = float(r["p_AU"])
+
+    y_a = np.arange(len(topo_specs))[::-1]
+    ax.axvspan(0.0, 0.05, color=PALETTE["vermilion_wash"], zorder=0)
+    ax.axvline(0.05, color=PALETTE["vermilion_dark"], linestyle="--", linewidth=1.2, zorder=1)
+    ax.text(
+        0.072,
+        7.85,
+        "p-AU = 0.05\n(reject)",
+        fontsize=9.0,
+        color=PALETTE["vermilion_dark"],
+        ha="left",
+        va="center",
+        path_effects=HALO,
+    )
+
+    for yi, (tid, _) in zip(y_a, topo_specs):
+        vals = [p_map[(sk, tid)] for sk, _, _, _, _ in suite_specs]
+        ax.plot([min(vals), max(vals)], [yi, yi], color=PALETTE["gray_mid"], linewidth=1.8, zorder=2)
+
+    for sk, slbl, scol, smk, dy in suite_specs:
+        xs = [p_map[(sk, tid)] for tid, _ in topo_specs]
+        ax.scatter(
+            xs,
+            y_a + dy,
+            s=42,
+            marker=smk,
+            facecolor=scol,
+            edgecolor=PALETTE["ink"],
+            linewidth=0.55,
+            label=slbl,
+            zorder=4,
+        )
+
+    ax.set_yticks(y_a)
+    ax.set_yticklabels([lbl for _, lbl in topo_specs], fontsize=9.0)
+    ax.set_xlim(0.0, 0.86)
+    ax.set_xticks([0.0, 0.2, 0.4, 0.6, 0.8])
+    ax.set_ylim(-0.65, len(topo_specs) - 0.35)
+    ax.set_xlabel("Approximately Unbiased (AU) topology test p-value")
+    ax.legend(loc="lower right", frameon=False, fontsize=9.0, handletextpad=0.35, labelspacing=0.32)
+    style_axes(ax, grid_axis="x")
+
+    sat_pct = p5["ml_trees_and_saturation"]["trim50"]["diagnostics"]["pct_all_pairs_ge_5_0_wolf"]
+    chi2_fail = p5["key_findings"]["trim50_chi2_pct_failed"]
+    set_panel_header(
+        ax,
+        "a",
+        "Five-phylum Orthornavirae AU topology tests",
+        f"{n_au_not_rej}/{n_au_total} not rejected ({min(p_au_all):.3f}-{max(p_au_all):.3f}); {sat_pct:.1f}% >= 5 subs/site, {chi2_fail:.1f}% chi2 fail",
+        label_x=-0.36,
+    )
+
+    # --- Panel (b) top: Specialized RdRp pHMM specificity (Pillar 6) ---
+    ax = ax_b_top
+    p6_rows = load_tsv("p6_rdrp_authenticity_summary.tsv")
+    ord_bc = p6["specialized_rdrp_phmms"]["ordered_motif_BC_verification"]
+    n_l1_bc_pass = sum(
+        1 for db_k in ("palm_annot_motifs", "rdrp_scan", "olendraite77")
+        for rec in ord_bc[db_k]
+        if rec["target"].startswith("L1_RDRP_") or rec["query"].startswith("L1_RDRP_")
+        if rec["ordered_B_before_C"]
+    )
+    n_l1_bc_tot = sum(
+        1 for db_k in ("palm_annot_motifs", "rdrp_scan", "olendraite77")
+        for rec in ord_bc[db_k]
+        if rec["target"].startswith("L1_RDRP_") or rec["query"].startswith("L1_RDRP_")
+    )
+
+    def group_rates(grp_name: str, exclude_hiv_rt: bool = False) -> tuple[int, int, int, int]:
+        sub = [r for r in p6_rows if r["group"] == grp_name]
+        if exclude_hiv_rt:
+            sub = [r for r in sub if "HIV1_RT" not in r["seq_id"]]
+        n = len(sub)
+        cal = sum(
+            1 for r in sub
+            if any(r[c] not in ("", "none") for c in ("palm_annot_palm_hit", "palm_annot_motifs_hit", "rdrp_scan_hit", "olendraite77_hit"))
+        )
+        neo_raw = sum(1 for r in sub if r["neordrp2_hit"] not in ("", "none"))
+        neo_bonf = sum(
+            1 for r in sub
+            if r["neordrp2_E_bonf"] not in ("", "none") and float(r["neordrp2_E_bonf"]) <= 1e-2
+        )
+        return n, cal, neo_raw, neo_bonf
+
+    cls_specs = [
+        ("Pos. RdRp ctrl (22)", "POS_CTRL", False),
+        ("Lineage 1 RdRp (17)", "L1_RdRp", False),
+        ("Lineage 1 ORF1 (12)", "L1_ORF1", False),
+        ("Cellular pol. (7)", "CTRL_CELL", True),
+        ("Shuffled decoys (17)", "NEG_SHUF", False),
+    ]
+    y_bt = np.arange(len(cls_specs))[::-1]
+    h_bt = 0.36
+    cal_pcts, neo_pcts, bt_notes = [], [], []
+    for lbl, gkey, excl in cls_specs:
+        n, cal, neo_raw, neo_bonf = group_rates(gkey, exclude_hiv_rt=excl)
+        cal_pcts.append(100.0 * cal / n)
+        neo_pcts.append(100.0 * neo_raw / n)
+        if gkey == "L1_RdRp":
+            bt_notes.append(f"{cal}/{n} ({n_l1_bc_pass}/{n_l1_bc_tot} B->C) | {neo_raw}/{n} ({neo_bonf}/{n} E_eff)")
+        elif gkey == "POS_CTRL":
+            bt_notes.append(f"{cal}/{n} | {neo_raw}/{n}")
+        else:
+            bt_notes.append(f"{cal}/{n} | {neo_raw}/{n} raw")
+
+    ax.barh(
+        y_bt + h_bt / 2,
+        cal_pcts,
+        height=h_bt,
+        color=PALETTE["teal"],
+        edgecolor=PALETTE["ink"],
+        linewidth=0.55,
+        label="Calibrated pHMMs (ordered B->C)",
+    )
+    ax.barh(
+        y_bt - h_bt / 2,
+        neo_pcts,
+        height=h_bt,
+        color=PALETTE["vermilion_light"],
+        edgecolor=PALETTE["ink"],
+        linewidth=0.55,
+        label="NeoRdRp2 raw (uncalibrated)",
+    )
+    for yi, cp, npct, note in zip(y_bt, cal_pcts, neo_pcts, bt_notes):
+        ax.text(
+            max(cp, npct) + 2.2,
+            yi,
+            note,
+            va="center",
+            ha="left",
+            fontsize=9.0,
+            color=PALETTE["vermilion_dark"] if "B->C" in note else PALETTE["ink2"],
+            fontweight="bold" if "B->C" in note else "normal",
+        )
+    ax.set_yticks(y_bt)
+    ax.set_yticklabels([c[0] for c in cls_specs], fontsize=9.0)
+    ax.set_xlim(0, 152)
+    ax.set_xticks([0, 25, 50, 75, 100])
+    ax.set_xlabel("Sequences hit at E <= 0.01 (%)", fontsize=9.2)
+    ax.legend(loc="lower right", frameon=False, fontsize=9.0, handlelength=1.1)
+    style_axes(ax, grid_axis="x")
+    panel_label(ax, "b", x=-0.34, y=1.18)
+    ax.set_title("Calibrated RdRp pHMMs and marine FLDS sister clade", loc="left", fontsize=11.0, fontweight="bold", color=PALETTE["ink"], pad=19)
+    ax.text(
+        0.0,
+        1.04,
+        "0/17 shuffled, 0/12 ORF1, 0/7 cellular hits; 17/17 L1 match PRJDB5090 sister",
+        transform=ax.transAxes,
+        fontsize=9.0,
+        color=PALETTE["ink2"],
+        va="bottom",
+        ha="left",
+    )
+
+    # --- Panel (b) bottom: PRJDB5090 surface-seawater sister BDQA01000270 vs Lineage 1 RSCU ---
+    ax = ax_b_bot
+    prj = p6["prjdb5090_habitat_and_bdqa_translation_followup"]
+    corr_map = prj["bdqa_vs_l1_rscu_and_composition"]["correlations_raw_and_gc3_partial"]
+    ref_specs = [
+        ("Arch_Prometheo_MKD1_GCF_008000775", "Asgard MK-D1"),
+        ("Bact_SAR11_Pelagibacter_GCF_000012345", "SAR11 (marine bact.)"),
+        ("Arch_Nitrosopumilus_GCF_000018465", "MGI Nitrosopumilus"),
+        ("Euk_Thalassiosira_pseudo_GCF_000149405", "Diatom T. pseudonana"),
+    ]
+    l1_keys = ["L1a_SRR25689500_22760", "L1a_SRR11829260_46916", "L1b_SRR11829260_104685", "L1b_DRR851383_184289"]
+
+    def get_partial_r(qkey: str, refkey: str) -> float:
+        for row in corr_map[qkey]:
+            if row["ref"] == refkey:
+                return float(row["partial_rscu_gc3_r"])
+        raise KeyError((qkey, refkey))
+
+    y_bb = np.arange(len(ref_specs))[::-1]
+    ax.axvline(0.0, ymax=0.78, color=PALETTE["charcoal"], linestyle="--", linewidth=1.0, zorder=1)
+    for yi, (rkey, _) in zip(y_bb, ref_specs):
+        l1_vals = [get_partial_r(lk, rkey) for lk in l1_keys]
+        bdqa_val = get_partial_r("BDQA01000270_Jam_full_11", rkey)
+        ax.plot([min(l1_vals), max(l1_vals)], [yi, yi], color=PALETTE["vermilion_light"], linewidth=3.2, solid_capstyle="round", zorder=2)
+        ax.scatter(
+            l1_vals,
+            [yi] * len(l1_vals),
+            s=40,
+            marker="o",
+            facecolor=PALETTE["vermilion"],
+            edgecolor=PALETTE["ink"],
+            linewidth=0.55,
+            zorder=4,
+            label="Lineage 1 (4 genomes)" if yi == y_bb[0] else None,
+        )
+        ax.scatter(
+            [bdqa_val],
+            [yi],
+            s=66,
+            marker="D",
+            facecolor=PALETTE["teal_dark"],
+            edgecolor=PALETTE["ink"],
+            linewidth=0.75,
+            zorder=5,
+            label="BDQA01000270 (0 m FLDS)" if yi == y_bb[0] else None,
+        )
+        if rkey == "Arch_Prometheo_MKD1_GCF_008000775":
+            ax.text(
+                bdqa_val - 0.03,
+                yi,
+                f"{bdqa_val:+.3f}",
+                va="center",
+                ha="right",
+                fontsize=9.0,
+                fontweight="bold",
+                color=PALETTE["teal_dark"],
+            )
+
+    jam_asg = prj["jam_rrna_and_fraction_audit"]["asgard_16s_hits_all_5_jam_runs"]
+    jam_m = prj["jam_rrna_and_fraction_audit"]["total_jam_contigs_scanned"] / 1e6
+    ax.set_yticks(y_bb)
+    ax.set_yticklabels([lbl for _, lbl in ref_specs], fontsize=9.0)
+    ax.set_xlim(-0.42, 0.88)
+    ax.set_ylim(-0.55, 4.35)
+    ax.set_xlabel("GC3-controlled partial RSCU r (viral vs host)", fontsize=9.2)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.50, 1.03), ncol=2, frameon=False, fontsize=9.0, columnspacing=1.0, handletextpad=0.25)
+    style_axes(ax, grid_axis="x")
+    ax.text(
+        0.0,
+        1.04,
+        f"PRJDB5090 0 m: {jam_asg} Asgard 16S ({jam_m:.2f}M contigs), <0.2 um filtrate, 0 GGTGA",
+        transform=ax.transAxes,
+        fontsize=9.0,
+        color=PALETTE["ink2"],
+        va="bottom",
+        ha="left",
+    )
+
+    # --- Panel (c): Per-residue AF3 pLDDT profiles read directly from data/af3_models/*.cif (Pillar 7) ---
+    ax = ax_c
+    af3_dir = DATA_DIR / "af3_models"
+    qc = p7["af3_models_qc_monttinen_2026"]
+
+    trace_specs = [
+        ("l1_22760_rdrp", "fold_l1_22760_rdrp_model_0.cif", "L1 22760 RdRp", PALETTE["indigo"], 1.25, 0.85, 3),
+        ("l1_17168_rdrp", "fold_l1_17168_rdrp_model_0.cif", "L1 17168 RdRp", PALETTE["teal"], 1.25, 0.85, 3),
+        ("l1_46916_rdrp", "fold_l1_46916_rdrp_model_0.cif", "L1 46916 RdRp", PALETTE["slate"], 1.25, 0.82, 2),
+        ("l1_22760_orf1", "fold_l1_22760_orf1_model_0.cif", "L1 22760 ORF1", PALETTE["vermilion"], 1.85, 0.98, 5),
+    ]
+
+    ax.axvspan(566, 586, ymax=0.84, color=PALETTE["vermilion_wash"], zorder=0)
+    ax.axhline(50.0, color=PALETTE["charcoal"], linestyle=":", linewidth=1.1, zorder=1)
+    ax.axhline(70.0, color=PALETTE["teal_dark"], linestyle="--", linewidth=1.1, zorder=1)
+    ax.text(312.0, 51.8, "pLDDT = 50 (unfolded)", fontsize=9.0, color=PALETTE["charcoal"], va="bottom", ha="left", path_effects=HALO)
+    ax.text(8.0, 71.8, "pLDDT = 70 (Monttinen 2026)", fontsize=9.0, color=PALETTE["teal_dark"], va="bottom", ha="left", path_effects=HALO)
+
+    orf1_peak_x, orf1_peak_y = 576, 81.8
+    for key, fname, lbl, col, lw, alp, zord in trace_specs:
+        res_x, plddt_y = read_cif_ca_plddt(af3_dir / fname)
+        mean_v = float(np.mean(plddt_y))
+        if key == "l1_22760_orf1":
+            nt_mean = qc[key]["domain_plddt"]["nterm_low_plddt"]["mean_plddt"]
+            leg_lbl = f"{lbl} (1-544: {nt_mean:.1f})"
+            peak_idx = int(np.argmax(plddt_y))
+            orf1_peak_x = int(res_x[peak_idx])
+            orf1_peak_y = float(plddt_y[peak_idx])
+        else:
+            leg_lbl = f"{lbl} (mean {mean_v:.1f})"
+        ax.plot(res_x, plddt_y, color=col, linewidth=lw, alpha=alp, label=leg_lbl, zorder=zord)
+
+    znf_stats = qc["l1_22760_orf1"]["domain_plddt"]["c2hc_motif_566_586"]
+    ax.annotate(
+        f"De novo C2HC ZnF (566-586)\nmean {znf_stats['mean_plddt']:.1f}, max {znf_stats['max_plddt']:.1f}",
+        xy=(orf1_peak_x, orf1_peak_y),
+        xytext=(312, 83.5),
+        ha="left",
+        va="center",
+        fontsize=9.0,
+        fontweight="bold",
+        color=PALETTE["vermilion_dark"],
+        arrowprops=dict(arrowstyle="-|>", color=PALETTE["vermilion_dark"], lw=1.0, shrinkB=4),
+        zorder=6,
+    )
+    ax.text(
+        295,
+        8.5,
+        "MSA-starved collapse (paired MSA 1-6, unpaired 1-8; 91-100% < 50)",
+        ha="center",
+        va="center",
+        fontsize=9.0,
+        color=PALETTE["ink2"],
+        path_effects=HALO,
+    )
+
+    ax.set_xlim(1, 612)
+    ax.set_ylim(0, 114)
+    ax.set_yticks([0, 20, 40, 60, 80, 100])
+    ax.set_xticks([1, 100, 200, 300, 400, 500, 600])
+    ax.set_xlabel("Residue position (aa)")
+    ax.set_ylabel("AlphaFold 3 per-residue pLDDT")
+    ax.legend(loc="upper left", bbox_to_anchor=(0.0, 1.02), ncol=2, frameon=False, fontsize=9.0, columnspacing=0.9, handlelength=1.4)
+    style_axes(ax, grid_axis="both")
+    set_panel_header(
+        ax,
+        "c",
+        "Per-residue AlphaFold 3 confidence (pLDDT)",
+        "4 default AF3 Server models (pTM 0.15-0.22); only ORF1 C2HC ZnF folds de novo",
+        label_x=-0.36,
+    )
+
+    # --- Panel (d): 3D catalytic triad RMSD & ORF1 C2HC zinc finger validation (Pillar 7) ---
+    ax = ax_d
+    rmsd_d = p7["catalytic_geometry_and_positive_controls"]["active_site_4atom_triad_kabsch_rmsd_A"]
+    znf_tm = p7["foldseek_searches"]["per_query_results"]["l1_22760_orf1_znf_557_599"]["modes"]["tmalign"]["afdb50"]["top5"][0]
+    znf_bfvd = p7["foldseek_searches"]["per_query_results"]["l1_22760_orf1_znf_557_599"]["modes"]["3diaa"]["bfvd_v3"]["top5"][0]
+
+    l1_17168_vals = [
+        rmsd_d["l1_17168_rdrp__vs__PDB_1RA6_A_Poliovirus_3Dpol"],
+        rmsd_d["l1_17168_rdrp__vs__AF_A0A2V0RJW6_F1"],
+        rmsd_d["l1_17168_rdrp__vs__PDB_3ZED_A_IPNV_VP1"],
+    ]
+    l1_22760_vals = [
+        rmsd_d["l1_22760_rdrp__vs__PDB_3ZED_A_IPNV_VP1"],
+        rmsd_d["l1_22760_rdrp__vs__PDB_1RA6_A_Poliovirus_3Dpol"],
+        rmsd_d["l1_22760_rdrp__vs__AF_A0A2V0RJW6_F1"],
+    ]
+    l1_46916_vals = [
+        rmsd_d["l1_46916_rdrp__vs__PDB_1RA6_A_Poliovirus_3Dpol"],
+        rmsd_d["l1_46916_rdrp__vs__AF_A0A2V0RJW6_F1"],
+        rmsd_d["l1_46916_rdrp__vs__PDB_3ZED_A_IPNV_VP1"],
+    ]
+
+    ctrl_pairs = [
+        ("FLDS sister vs 3ZED\n(birnavirus VP1)", rmsd_d["AF_A0A2V0RJW6_F1__vs__PDB_3ZED_A_IPNV_VP1"], PALETTE["teal"]),
+        ("FLDS sister vs 1RA6\n(poliovirus RdRp)", rmsd_d["AF_A0A2V0RJW6_F1__vs__PDB_1RA6_A_Poliovirus_3Dpol"], PALETTE["teal"]),
+        ("3ZED (VP1) vs 1RA6\n(poliovirus RdRp)", rmsd_d["PDB_3ZED_A_IPNV_VP1__vs__PDB_1RA6_A_Poliovirus_3Dpol"], PALETTE["teal"]),
+    ]
+    znf_row = (
+        "ORF1 C2HC ZnF vs\nAF-A0A957S1Q9",
+        float(znf_tm["rmsd_ali_A"]),
+        PALETTE["indigo"],
+        f"{znf_tm['rmsd_ali_A']:.2f} A (TM {znf_tm['foldseek_eval_or_tm']:.3f}); BFVD {znf_bfvd['prob']:.3f}",
+    )
+    l1_rows = [
+        ("L1 17168 RdRp\nvs 3 controls", l1_17168_vals, PALETTE["vermilion"]),
+        ("L1 22760 RdRp\nvs 3 controls", l1_22760_vals, PALETTE["vermilion"]),
+        ("L1 46916 RdRp\nvs 3 controls", l1_46916_vals, PALETTE["vermilion"]),
+    ]
+
+    y_ctrl = np.array([7.7, 6.65, 5.6])
+    y_znf = 4.1
+    y_l1 = np.array([2.55, 1.5, 0.45])
+
+    ax.axvline(1.5, color=PALETTE["charcoal"], linestyle="--", linewidth=1.05, zorder=1)
+    ax.axhline(4.88, color=PALETTE["rule"], linestyle="--", linewidth=0.85, zorder=1)
+    ax.axhline(3.32, color=PALETTE["rule"], linestyle="--", linewidth=0.85, zorder=1)
+
+    for yi, (lbl, val, col) in zip(y_ctrl, ctrl_pairs):
+        ax.barh(yi, val, height=0.60, color=col, edgecolor=PALETTE["ink"], linewidth=0.6, zorder=3)
+        ax.text(val + 0.18, yi, f"{val:.2f} A", va="center", ha="left", fontsize=9.0, color=PALETTE["teal_dark"], fontweight="bold", path_effects=HALO)
+
+    ax.barh(y_znf, znf_row[1], height=0.60, color=znf_row[2], edgecolor=PALETTE["ink"], linewidth=0.6, zorder=3)
+    ax.text(znf_row[1] + 0.18, y_znf, znf_row[3], va="center", ha="left", fontsize=9.0, color=PALETTE["indigo_dark"], fontweight="bold", path_effects=HALO)
+
+    for yi, (lbl, vals, col) in zip(y_l1, l1_rows):
+        med = float(np.median(vals))
+        lo, hi = min(vals), max(vals)
+        ax.barh(yi, med, height=0.60, color=col, edgecolor=PALETTE["ink"], linewidth=0.6, alpha=0.88, zorder=3)
+        ax.plot([lo, hi], [yi, yi], color=PALETTE["ink"], linewidth=1.6, zorder=4)
+        ax.scatter(vals, [yi] * len(vals), s=28, facecolor=PALETTE["paper"], edgecolor=PALETTE["ink"], linewidth=0.85, zorder=5)
+        ax.text(hi + 0.18, yi, f"{lo:.2f}-{hi:.2f} A", va="center", ha="left", fontsize=9.0, color=PALETTE["vermilion_dark"], fontweight="bold")
+
+    ax.text(1.62, 8.22, "1.5 A", fontsize=9.0, color=PALETTE["charcoal"], ha="left", va="center", path_effects=HALO)
+    ax.text(9.85, 8.22, "Positive controls (4-atom triad)", fontsize=9.0, color=PALETTE["teal_dark"], ha="right", va="center", style="italic")
+    ax.text(9.85, 4.72, "Foldseek TM-align (37 aa C-alpha)", fontsize=9.0, color=PALETTE["indigo_dark"], ha="right", va="top", style="italic")
+    ax.text(9.85, 3.18, "MSA-starved AF3 L1 RdRps (triad)", fontsize=9.0, color=PALETTE["vermilion_dark"], ha="right", va="top", style="italic")
+
+    all_y = list(y_ctrl) + [y_znf] + list(y_l1)
+    all_lbl = [c[0] for c in ctrl_pairs] + [znf_row[0]] + [r[0] for r in l1_rows]
+    ax.set_yticks(all_y)
+    ax.set_yticklabels(all_lbl, fontsize=9.0)
+    ax.set_xlim(0, 10.1)
+    ax.set_xticks([0, 2, 4, 6, 8, 10])
+    ax.set_ylim(-0.20, 8.58)
+    ax.set_xlabel("3D superposition RMSD (A)")
+    style_axes(ax, grid_axis="x")
+    set_panel_header(
+        ax,
+        "d",
+        "Catalytic triad collapse vs ORF1 ZnF validation",
+        "Controls 0.63-1.27 A and ORF1 ZnF 1.24 A vs collapsed L1 RdRps 3.13-7.69 A",
+        label_x=-0.34,
+    )
+
+    return save_figure(fig, str(FIGURES_DIR / "fig5_saturation_flds_and_af3"), dpi=300, min_pt=9.0)
+
+
 def main() -> int:
     apply_style()
     p1 = load_json("p1_crispr_sokp01_audit.json")
     p2 = load_json("p2_virome_strandedness_audit.json")
     p3 = load_json("p3_translation_host_signals_audit.json")
     p4 = load_json("p4_ecology_controls_followups_audit.json")
+    p5 = load_json("p5_orthornavirae_saturation_audit.json")
+    p6 = load_json("p6_rdrp_authenticity_audit.json")
+    p7 = load_json("p7_af3_structure_audit.json")
 
     outputs = [
         make_fig1(p1),
         make_fig2(p1, p2),
         make_fig3(p3),
         make_fig4(p4),
+        make_fig5(p5, p6, p7),
     ]
     for png, svg in outputs:
         print(f"Wrote {png} and {svg}")

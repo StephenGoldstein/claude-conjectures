@@ -1,0 +1,5573 @@
+{
+  "conjecture": 216,
+  "pillar": 6,
+  "title": "RdRp authenticity, specialized viral RdRp pHMMs, cellular/non-viral exclusion, and remote structural homology (Edgar 2023 / Karapliafis 2026 / Monttinen 2026)",
+  "recovered_lineage1_genomes": {
+    "complete_4orf_genomes_n": 10,
+    "l1a_core_rdrps_n": 15,
+    "l1b_sister_rdrps_n": 2,
+    "total_l1_rdrps_n": 17,
+    "complete_orf1_n": 10,
+    "partial_orf1_n": 2,
+    "orf1_c2h2_strict_count": 1,
+    "orf1_cxxc_x12_h_like_count": 3,
+    "orf1_c2h2_zn_fingers": [
+      {
+        "contig_id": "SRR11829260_46916",
+        "subclade": "L1a",
+        "len_aa": 612,
+        "complete_orf1": true,
+        "c2h2_strict": [],
+        "cxxc_x12_h_like": [
+          "CIPCQRLFATRAAYMSHLSRSRVHQKSGV"
+        ]
+      },
+      {
+        "contig_id": "SRR11829260_74734",
+        "subclade": "L1a",
+        "len_aa": 598,
+        "complete_orf1": true,
+        "c2h2_strict": [],
+        "cxxc_x12_h_like": [
+          "CPICDKTFSRMQDLKAHFTKEAKAGDSAH"
+        ]
+      },
+      {
+        "contig_id": "SRR25689500_22760",
+        "subclade": "L1a",
+        "len_aa": 605,
+        "complete_orf1": true,
+        "c2h2_strict": [
+          "CPFCGKENIDSRGYKNHVDAC"
+        ],
+        "cxxc_x12_h_like": [
+          "CPFCGKENIDSRGYKNHVDACRAKKIKEH"
+        ]
+      }
+    ],
+    "l1_genomes": [
+      {
+        "contig_id": "DRR851383_184289",
+        "run": "DRR851383",
+        "subclade": "L1b",
+        "contig_type": "complete4ORF",
+        "len_nt": 3979,
+        "gc_pct": 36.99,
+        "orig_orient": "-",
+        "orf1_aa": 557,
+        "rdrp_aa": 526,
+        "linker_count": 0,
+        "extra_orf_aa": 233
+      },
+      {
+        "contig_id": "SRR11829260_104685",
+        "run": "SRR11829260",
+        "subclade": "L1b",
+        "contig_type": "complete4ORF",
+        "len_nt": 3658,
+        "gc_pct": 44.61,
+        "orig_orient": "+",
+        "orf1_aa": 523,
+        "rdrp_aa": 539,
+        "linker_count": 2,
+        "extra_orf_aa": null
+      },
+      {
+        "contig_id": "SRR11829260_147036",
+        "run": "SRR11829260",
+        "subclade": "L1a",
+        "contig_type": "complete4ORF",
+        "len_nt": 3702,
+        "gc_pct": 41.41,
+        "orig_orient": "+",
+        "orf1_aa": 637,
+        "rdrp_aa": 528,
+        "linker_count": 1,
+        "extra_orf_aa": null
+      },
+      {
+        "contig_id": "SRR11829260_23636",
+        "run": "SRR11829260",
+        "subclade": "L1a",
+        "contig_type": "partial_RdRp",
+        "len_nt": 2307,
+        "gc_pct": 35.67,
+        "orig_orient": "+",
+        "orf1_aa": null,
+        "rdrp_aa": 529,
+        "linker_count": 1,
+        "extra_orf_aa": null
+      },
+      {
+        "contig_id": "SRR11829260_250025",
+        "run": "SRR11829260",
+        "subclade": "L1a",
+        "contig_type": "partial_RdRp",
+        "len_nt": 2527,
+        "gc_pct": 33.28,
+        "orig_orient": "-",
+        "orf1_aa": null,
+        "rdrp_aa": 516,
+        "linker_count": 1,
+        "extra_orf_aa": null
+      },
+      {
+        "contig_id": "SRR11829260_29615",
+        "run": "SRR11829260",
+        "subclade": "L1a",
+        "contig_type": "complete4ORF",
+        "len_nt": 3673,
+        "gc_pct": 38.2,
+        "orig_orient": "+",
+        "orf1_aa": 615,
+        "rdrp_aa": 531,
+        "linker_count": 1,
+        "extra_orf_aa": null
+      },
+      {
+        "contig_id": "SRR11829260_46916",
+        "run": "SRR11829260",
+        "subclade": "L1a",
+        "contig_type": "complete4ORF",
+        "len_nt": 3861,
+        "gc_pct": 33.59,
+        "orig_orient": "+",
+        "orf1_aa": 612,
+        "rdrp_aa": 510,
+        "linker_count": 2,
+        "extra_orf_aa": null
+      },
+      {
+        "contig_id": "SRR11829260_48333",
+        "run": "SRR11829260",
+        "subclade": "L1a",
+        "contig_type": "partial_RdRp",
+        "len_nt": 2236,
+        "gc_pct": 33.59,
+        "orig_orient": "+",
+        "orf1_aa": null,
+        "rdrp_aa": 513,
+        "linker_count": 1,
+        "extra_orf_aa": null
+      },
+      {
+        "contig_id": "SRR11829260_74734",
+        "run": "SRR11829260",
+        "subclade": "L1a",
+        "contig_type": "complete4ORF",
+        "len_nt": 3657,
+        "gc_pct": 35.33,
+        "orig_orient": "-",
+        "orf1_aa": 598,
+        "rdrp_aa": 502,
+        "linker_count": 2,
+        "extra_orf_aa": null
+      },
+      {
+        "contig_id": "SRR11829260_84543",
+        "run": "SRR11829260",
+        "subclade": "L1a",
+        "contig_type": "complete4ORF",
+        "len_nt": 3747,
+        "gc_pct": 40.22,
+        "orig_orient": "-",
+        "orf1_aa": 629,
+        "rdrp_aa": 521,
+        "linker_count": 1,
+        "extra_orf_aa": null
+      },
+      {
+        "contig_id": "SRR25689500_22760",
+        "run": "SRR25689500",
+        "subclade": "L1a",
+        "contig_type": "complete4ORF",
+        "len_nt": 3724,
+        "gc_pct": 41.33,
+        "orig_orient": "+",
+        "orf1_aa": 605,
+        "rdrp_aa": 524,
+        "linker_count": 2,
+        "extra_orf_aa": null
+      },
+      {
+        "contig_id": "SRR26215706_105249",
+        "run": "SRR26215706",
+        "subclade": "L1a",
+        "contig_type": "partial_RdRp",
+        "len_nt": 1899,
+        "gc_pct": 38.18,
+        "orig_orient": "+",
+        "orf1_aa": null,
+        "rdrp_aa": 511,
+        "linker_count": 0,
+        "extra_orf_aa": null
+      },
+      {
+        "contig_id": "SRR26215706_57778",
+        "run": "SRR26215706",
+        "subclade": "L1a",
+        "contig_type": "complete4ORF",
+        "len_nt": 4162,
+        "gc_pct": 36.5,
+        "orig_orient": "-",
+        "orf1_aa": 642,
+        "rdrp_aa": 563,
+        "linker_count": 1,
+        "extra_orf_aa": null
+      },
+      {
+        "contig_id": "SRR26215707_122929",
+        "run": "SRR26215707",
+        "subclade": "L1a",
+        "contig_type": "complete4ORF",
+        "len_nt": 3977,
+        "gc_pct": 36.41,
+        "orig_orient": "-",
+        "orf1_aa": 603,
+        "rdrp_aa": 563,
+        "linker_count": 1,
+        "extra_orf_aa": null
+      },
+      {
+        "contig_id": "SRR31926116_17168",
+        "run": "SRR31926116",
+        "subclade": "L1a",
+        "contig_type": "partial_RdRp",
+        "len_nt": 3038,
+        "gc_pct": 33.02,
+        "orig_orient": "-",
+        "orf1_aa": 284,
+        "rdrp_aa": 524,
+        "linker_count": 2,
+        "extra_orf_aa": null
+      },
+      {
+        "contig_id": "SRR31926144_523027",
+        "run": "SRR31926144",
+        "subclade": "L1a",
+        "contig_type": "ORF1_only",
+        "len_nt": 1171,
+        "gc_pct": 33.39,
+        "orig_orient": "+",
+        "orf1_aa": 390,
+        "rdrp_aa": null,
+        "linker_count": 0,
+        "extra_orf_aa": null
+      }
+    ],
+    "l1b_to_l1a_pairwise_blastp": [
+      {
+        "query": "DRR851383_184289",
+        "target": "SRR11829260_104685",
+        "pident": 34.302,
+        "aln_len": 516,
+        "evalue": 9.77e-100,
+        "bitscore": 303.0
+      },
+      {
+        "query": "DRR851383_184289",
+        "target": "SRR25689500_22760",
+        "pident": 26.214,
+        "aln_len": 206,
+        "evalue": 4.62e-13,
+        "bitscore": 61.2
+      },
+      {
+        "query": "DRR851383_184289",
+        "target": "SRR26215706_57778",
+        "pident": 25.847,
+        "aln_len": 236,
+        "evalue": 1.5e-12,
+        "bitscore": 59.7
+      },
+      {
+        "query": "DRR851383_184289",
+        "target": "SRR31926116_17168",
+        "pident": 26.36,
+        "aln_len": 239,
+        "evalue": 1.36e-11,
+        "bitscore": 56.6
+      },
+      {
+        "query": "DRR851383_184289",
+        "target": "SRR11829260_46916",
+        "pident": 21.445,
+        "aln_len": 443,
+        "evalue": 9.26e-10,
+        "bitscore": 50.8
+      },
+      {
+        "query": "SRR11829260_104685",
+        "target": "DRR851383_184289",
+        "pident": 34.302,
+        "aln_len": 516,
+        "evalue": 1e-99,
+        "bitscore": 303.0
+      },
+      {
+        "query": "SRR11829260_104685",
+        "target": "SRR26215706_57778",
+        "pident": 24.269,
+        "aln_len": 342,
+        "evalue": 3.47e-16,
+        "bitscore": 71.2
+      },
+      {
+        "query": "SRR11829260_104685",
+        "target": "SRR25689500_22760",
+        "pident": 23.615,
+        "aln_len": 343,
+        "evalue": 6.83e-15,
+        "bitscore": 67.0
+      },
+      {
+        "query": "SRR11829260_104685",
+        "target": "SRR31926116_17168",
+        "pident": 25.786,
+        "aln_len": 318,
+        "evalue": 4e-14,
+        "bitscore": 64.7
+      },
+      {
+        "query": "SRR11829260_104685",
+        "target": "SRR11829260_46916",
+        "pident": 24.929,
+        "aln_len": 353,
+        "evalue": 3.1e-11,
+        "bitscore": 55.5
+      }
+    ],
+    "drr851383_184289_extra_ploop_orf": {
+      "len_nt": 3979,
+      "orf1_121_1731_gc_pct": 37.31,
+      "rdrp_1740_3302_gc_pct": 36.28,
+      "extra_ploop_3292_3978_gc_pct": 37.12,
+      "rdrp_extra_overlap_nt": 11,
+      "extra_motif": "GPSGSGKST (Walker A P-loop NTPase)"
+    }
+  },
+  "specialized_rdrp_phmms": {
+    "databases_tested": [
+      "Edgar palm_annot (palm 81, rdrp_plus 43, rdrp_minus 2, motifs 36 HMMs)",
+      "RdRp-scan (68 CLUSTALO HMMs)",
+      "Olendraite et al. 2023 (77 curated family-level eukaryotic RNA virus RdRp HMMs)",
+      "NeoRdRp2 v2.1 (19,394 HMMs; raw per-model E-values flagged as anti-conservative without multiple-testing correction)"
+    ],
+    "hit_matrix_seq_e_le_1e2": {
+      "palm": {
+        "n_models": 81,
+        "L1_RdRp_17": 4,
+        "L1_ORF1_12": 0,
+        "L1_EXTRA_ORF_1": 0,
+        "POS_CTRL_22": 21,
+        "NEG_SHUF_17": 0,
+        "NEG_REV_17": 0,
+        "CTRL_CELL_8": 1
+      },
+      "rdrp_plus": {
+        "n_models": 43,
+        "L1_RdRp_17": 0,
+        "L1_ORF1_12": 0,
+        "L1_EXTRA_ORF_1": 0,
+        "POS_CTRL_22": 21,
+        "NEG_SHUF_17": 0,
+        "NEG_REV_17": 0,
+        "CTRL_CELL_8": 0
+      },
+      "rdrp_minus": {
+        "n_models": 2,
+        "L1_RdRp_17": 0,
+        "L1_ORF1_12": 0,
+        "L1_EXTRA_ORF_1": 0,
+        "POS_CTRL_22": 1,
+        "NEG_SHUF_17": 0,
+        "NEG_REV_17": 0,
+        "CTRL_CELL_8": 1
+      },
+      "motifs": {
+        "n_models": 36,
+        "L1_RdRp_17": 4,
+        "L1_ORF1_12": 0,
+        "L1_EXTRA_ORF_1": 0,
+        "POS_CTRL_22": 21,
+        "NEG_SHUF_17": 0,
+        "NEG_REV_17": 0,
+        "CTRL_CELL_8": 1
+      },
+      "olendraite77": {
+        "n_models": 77,
+        "L1_RdRp_17": 1,
+        "L1_ORF1_12": 0,
+        "L1_EXTRA_ORF_1": 0,
+        "POS_CTRL_22": 20,
+        "NEG_SHUF_17": 0,
+        "NEG_REV_17": 1,
+        "CTRL_CELL_8": 0
+      },
+      "rdrp_scan": {
+        "n_models": 68,
+        "L1_RdRp_17": 1,
+        "L1_ORF1_12": 0,
+        "L1_EXTRA_ORF_1": 0,
+        "POS_CTRL_22": 21,
+        "NEG_SHUF_17": 0,
+        "NEG_REV_17": 0,
+        "CTRL_CELL_8": 0
+      },
+      "neordrp2": {
+        "n_models": 19394,
+        "L1_RdRp_17": 9,
+        "L1_ORF1_12": 2,
+        "L1_EXTRA_ORF_1": 1,
+        "POS_CTRL_22": 21,
+        "NEG_SHUF_17": 4,
+        "NEG_REV_17": 5,
+        "CTRL_CELL_8": 3,
+        "bonferroni_Eeff_le_1e2_L1_RdRp_17": 0,
+        "bonferroni_Eeff_le_1e2_NEG_SHUF_17": 0,
+        "bonferroni_Eeff_le_1e2_CTRL_CELL_8": 0
+      }
+    },
+    "ordered_motif_BC_verification": {
+      "palm_annot_motifs": [
+        {
+          "query": "PH12",
+          "target": "L1_RDRP_ALN|SRR7286715_941",
+          "has_SGx3T_motif_B": true,
+          "has_GDD_motif_C": true,
+          "ordered_B_before_C": true
+        },
+        {
+          "query": "PH16",
+          "target": "L1_RDRP_FULL|DRR851383_184289",
+          "has_SGx3T_motif_B": true,
+          "has_GDD_motif_C": true,
+          "ordered_B_before_C": true
+        },
+        {
+          "query": "PH2",
+          "target": "L1_RDRP_FULL|SRR11829260_104685",
+          "has_SGx3T_motif_B": true,
+          "has_GDD_motif_C": true,
+          "ordered_B_before_C": true
+        },
+        {
+          "query": "PH30",
+          "target": "L1_RDRP_ALN|SRR7286715_941",
+          "has_SGx3T_motif_B": true,
+          "has_GDD_motif_C": true,
+          "ordered_B_before_C": true
+        },
+        {
+          "query": "PH30",
+          "target": "L1_RDRP_FULL|SRR11829260_104685",
+          "has_SGx3T_motif_B": true,
+          "has_GDD_motif_C": true,
+          "ordered_B_before_C": true
+        },
+        {
+          "query": "PH30",
+          "target": "L1_RDRP_ALN|SRR7286715_77941",
+          "has_SGx3T_motif_B": true,
+          "has_GDD_motif_C": true,
+          "ordered_B_before_C": true
+        },
+        {
+          "query": "PH5",
+          "target": "L1_RDRP_FULL|SRR11829260_104685",
+          "has_SGx3T_motif_B": true,
+          "has_GDD_motif_C": true,
+          "ordered_B_before_C": true
+        }
+      ],
+      "rdrp_scan": [
+        {
+          "query": "L1_RDRP_FULL|SRR11829260_104685",
+          "target": "Kitrinoviricota.ALL_RdRp_Palmdb_0.4.fasta",
+          "has_SGx3T_motif_B": true,
+          "has_GDD_motif_C": true,
+          "ordered_B_before_C": true
+        },
+        {
+          "query": "L1_RDRP_FULL|SRR11829260_104685",
+          "target": "Pisuviricota.ALL_RdRp_Palmdb_0.4.fasta",
+          "has_SGx3T_motif_B": true,
+          "has_GDD_motif_C": true,
+          "ordered_B_before_C": true
+        }
+      ],
+      "olendraite77": [
+        {
+          "query": "Caliciviridae.aln",
+          "target": "L1_RDRP_FULL|SRR11829260_104685",
+          "has_SGx3T_motif_B": true,
+          "has_GDD_motif_C": true,
+          "ordered_B_before_C": true
+        },
+        {
+          "query": "Picornaviridae.aln",
+          "target": "L1_RDRP_FULL|SRR11829260_104685",
+          "has_SGx3T_motif_B": true,
+          "has_GDD_motif_C": true,
+          "ordered_B_before_C": true
+        },
+        {
+          "query": "Spinareovirinae_1.aln",
+          "target": "NEG_REV|SRR7286715_77941",
+          "has_SGx3T_motif_B": false,
+          "has_GDD_motif_C": true,
+          "ordered_B_before_C": false
+        }
+      ],
+      "neg_rev_false_positive_note": "NEG_REV|SRR7286715_77941 hits Olendraite77 Spinareovirinae_1.aln (E=1.1e-5) solely on palindromic reversed GDD without Motif B or A, demonstrating why Karapliafis (2026) / Edgar (2023) ordered-motif inspection is mandatory."
+    },
+    "l1_17_rdrp_hmm_vs_twins_and_controls": {
+      "GBH21828.1": {
+        "hmm": "l1_17_full.aln",
+        "seq_evalue": 6.7e-25,
+        "seq_score": 80.5,
+        "c_evalue": 8.9e-24,
+        "i_evalue": 5.3e-23,
+        "dom_score": 74.2,
+        "ali_from": 108,
+        "ali_to": 375
+      },
+      "GBH21712.1": {
+        "hmm": "l1_17_full.aln",
+        "seq_evalue": 1.8e-23,
+        "seq_score": 75.7,
+        "c_evalue": 6.9e-22,
+        "i_evalue": 4.1e-21,
+        "dom_score": 68.0,
+        "ali_from": 113,
+        "ali_to": 383
+      },
+      "pos_ctrl_hits_e_le_1": 0,
+      "cell_ctrl_hits_e_le_1": 0
+    },
+    "l1all_orf1_hmm_vs_GBH21711_and_controls": {
+      "GBH21711.1": null,
+      "cell_ctrl_hits_e_le_10": 0
+    }
+  },
+  "palmprint_motif_geometry": {
+    "key_revision_vs_p2": "Full-length 17-seq MSA (15 L1a + 2 L1b) anchored against GBH21712.1/GBH21828.1 and Birnaviridae VP1 crystal structure 3zed_A reveals that bona fide Lineage 1 Motif A is a 17/17 (100%) invariant D-x4-E motif (DV[R/S/A]GME in L1a; DGSNWE in L1b) located 28-38 aa upstream of Motif B on full-length proteins (L1a 37-38 aa; L1b 28 aa; the two Pillar-2-trimmed SRR7286715 alignments show d_AB=23 due to a 15-aa internal alignment column trim in p2_rdrp_alignment.faa) \u2014 NOT the upstream GDW/GEW/GDF site (~100-138 aa before B) noted in trimmed Pillar 2 alignments. The D-x4-E Motif A explains why all 13 standard Pfam Dx4[D/N/S] HMMs returned 0 hits.",
+    "l1a_d_AB_range": [
+      37,
+      38
+    ],
+    "l1a_p2_trimmed_d_AB_range": [
+      23
+    ],
+    "l1b_d_AB_range": [
+      28
+    ],
+    "l1a_d_BC_range": [
+      32
+    ],
+    "l1b_d_BC_range": [
+      34,
+      35
+    ],
+    "l1_motifs": [
+      {
+        "contig_id": "SRR7286715_77941",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RAR",
+        "pos_F": 174,
+        "motif_A": "DVAGME",
+        "pos_A": 243,
+        "motif_B": "SGVGPTSDYD",
+        "pos_B": 266,
+        "motif_C": "ILGDD",
+        "pos_C": 298,
+        "d_FA": 69,
+        "d_AB": 23,
+        "d_BC": 32,
+        "d_AC": 55,
+        "upstream_GDW_motif": "GDW",
+        "upstream_GDW_to_B": 103
+      },
+      {
+        "contig_id": "SRR7286715_941",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RQI",
+        "pos_F": 187,
+        "motif_A": "DVAGME",
+        "pos_A": 239,
+        "motif_B": "SGVGPTSDWD",
+        "pos_B": 262,
+        "motif_C": "VLGDD",
+        "pos_C": 294,
+        "d_FA": 52,
+        "d_AB": 23,
+        "d_BC": 32,
+        "d_AC": 55,
+        "upstream_GDW_motif": "GDF",
+        "upstream_GDW_to_B": 102
+      },
+      {
+        "contig_id": "DRR851383_184289",
+        "subclade": "L1b",
+        "palm_order": "A-B-C",
+        "motif_F": "RQV",
+        "pos_F": 262,
+        "motif_A": "DGSNWE",
+        "pos_A": 329,
+        "motif_B": "SGTANTSRDG",
+        "pos_B": 357,
+        "motif_C": "SMGDD",
+        "pos_C": 392,
+        "d_FA": 67,
+        "d_AB": 28,
+        "d_BC": 35,
+        "d_AC": 63,
+        "upstream_GDW_motif": "",
+        "upstream_GDW_to_B": null
+      },
+      {
+        "contig_id": "SRR11829260_104685",
+        "subclade": "L1b",
+        "palm_order": "A-B-C",
+        "motif_F": "RAR",
+        "pos_F": 240,
+        "motif_A": "DGSNWE",
+        "pos_A": 328,
+        "motif_B": "SGIAMTTNLN",
+        "pos_B": 356,
+        "motif_C": "ILGDD",
+        "pos_C": 390,
+        "d_FA": 88,
+        "d_AB": 28,
+        "d_BC": 34,
+        "d_AC": 62,
+        "upstream_GDW_motif": "GDW",
+        "upstream_GDW_to_B": 136
+      },
+      {
+        "contig_id": "SRR11829260_147036",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RAR",
+        "pos_F": 233,
+        "motif_A": "DVAGME",
+        "pos_A": 320,
+        "motif_B": "SGVGPTSDWD",
+        "pos_B": 358,
+        "motif_C": "ILGDD",
+        "pos_C": 390,
+        "d_FA": 87,
+        "d_AB": 38,
+        "d_BC": 32,
+        "d_AC": 70,
+        "upstream_GDW_motif": "GDW",
+        "upstream_GDW_to_B": 139
+      },
+      {
+        "contig_id": "SRR11829260_23636",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RQR",
+        "pos_F": 256,
+        "motif_A": "DVRGME",
+        "pos_A": 344,
+        "motif_B": "SGVGATSDFD",
+        "pos_B": 382,
+        "motif_C": "ILGDD",
+        "pos_C": 414,
+        "d_FA": 88,
+        "d_AB": 38,
+        "d_BC": 32,
+        "d_AC": 70,
+        "upstream_GDW_motif": "",
+        "upstream_GDW_to_B": null
+      },
+      {
+        "contig_id": "SRR11829260_250025",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RAR",
+        "pos_F": 260,
+        "motif_A": "DVRGME",
+        "pos_A": 329,
+        "motif_B": "SGVGPTSDFD",
+        "pos_B": 366,
+        "motif_C": "ILGDD",
+        "pos_C": 398,
+        "d_FA": 69,
+        "d_AB": 37,
+        "d_BC": 32,
+        "d_AC": 69,
+        "upstream_GDW_motif": "GDW",
+        "upstream_GDW_to_B": 139
+      },
+      {
+        "contig_id": "SRR11829260_29615",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RSR",
+        "pos_F": 258,
+        "motif_A": "DVAGME",
+        "pos_A": 345,
+        "motif_B": "SGVGPTSDWT",
+        "pos_B": 383,
+        "motif_C": "ILGDD",
+        "pos_C": 415,
+        "d_FA": 87,
+        "d_AB": 38,
+        "d_BC": 32,
+        "d_AC": 70,
+        "upstream_GDW_motif": "GDW",
+        "upstream_GDW_to_B": 139
+      },
+      {
+        "contig_id": "SRR11829260_46916",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RAR",
+        "pos_F": 235,
+        "motif_A": "DVAGME",
+        "pos_A": 323,
+        "motif_B": "SGVGPTSDWD",
+        "pos_B": 361,
+        "motif_C": "ILGDD",
+        "pos_C": 393,
+        "d_FA": 88,
+        "d_AB": 38,
+        "d_BC": 32,
+        "d_AC": 70,
+        "upstream_GDW_motif": "GEW",
+        "upstream_GDW_to_B": 140
+      },
+      {
+        "contig_id": "SRR11829260_48333",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RAR",
+        "pos_F": 239,
+        "motif_A": "DVSGME",
+        "pos_A": 327,
+        "motif_B": "SGVGPTSDYD",
+        "pos_B": 365,
+        "motif_C": "ILGDD",
+        "pos_C": 397,
+        "d_FA": 88,
+        "d_AB": 38,
+        "d_BC": 32,
+        "d_AC": 70,
+        "upstream_GDW_motif": "GDW",
+        "upstream_GDW_to_B": 140
+      },
+      {
+        "contig_id": "SRR11829260_74734",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RAR",
+        "pos_F": 227,
+        "motif_A": "DVAGME",
+        "pos_A": 315,
+        "motif_B": "SGVGPTSDWD",
+        "pos_B": 353,
+        "motif_C": "ILGDD",
+        "pos_C": 385,
+        "d_FA": 88,
+        "d_AB": 38,
+        "d_BC": 32,
+        "d_AC": 70,
+        "upstream_GDW_motif": "GNW",
+        "upstream_GDW_to_B": 140
+      },
+      {
+        "contig_id": "SRR11829260_84543",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RAR",
+        "pos_F": 226,
+        "motif_A": "DVSGME",
+        "pos_A": 313,
+        "motif_B": "SGVGPTSDWD",
+        "pos_B": 351,
+        "motif_C": "ILGDD",
+        "pos_C": 383,
+        "d_FA": 87,
+        "d_AB": 38,
+        "d_BC": 32,
+        "d_AC": 70,
+        "upstream_GDW_motif": "GDW",
+        "upstream_GDW_to_B": 139
+      },
+      {
+        "contig_id": "SRR25689500_22760",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RAR",
+        "pos_F": 269,
+        "motif_A": "DVSGME",
+        "pos_A": 338,
+        "motif_B": "SGVSPTSDWD",
+        "pos_B": 376,
+        "motif_C": "ILGDD",
+        "pos_C": 408,
+        "d_FA": 69,
+        "d_AB": 38,
+        "d_BC": 32,
+        "d_AC": 70,
+        "upstream_GDW_motif": "GDW",
+        "upstream_GDW_to_B": 139
+      },
+      {
+        "contig_id": "SRR26215706_105249",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RAR",
+        "pos_F": 237,
+        "motif_A": "DVSGME",
+        "pos_A": 325,
+        "motif_B": "SGVAPTSDWD",
+        "pos_B": 363,
+        "motif_C": "ILGDD",
+        "pos_C": 395,
+        "d_FA": 88,
+        "d_AB": 38,
+        "d_BC": 32,
+        "d_AC": 70,
+        "upstream_GDW_motif": "GDW",
+        "upstream_GDW_to_B": 140
+      },
+      {
+        "contig_id": "SRR26215706_57778",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RSR",
+        "pos_F": 233,
+        "motif_A": "DVRGME",
+        "pos_A": 321,
+        "motif_B": "SGVFPTSDVT",
+        "pos_B": 359,
+        "motif_C": "ILGDD",
+        "pos_C": 391,
+        "d_FA": 88,
+        "d_AB": 38,
+        "d_BC": 32,
+        "d_AC": 70,
+        "upstream_GDW_motif": "GDW",
+        "upstream_GDW_to_B": 140
+      },
+      {
+        "contig_id": "SRR26215707_122929",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RSR",
+        "pos_F": 233,
+        "motif_A": "DVRGME",
+        "pos_A": 321,
+        "motif_B": "SGVFPTSDVT",
+        "pos_B": 359,
+        "motif_C": "ILGDD",
+        "pos_C": 391,
+        "d_FA": 88,
+        "d_AB": 38,
+        "d_BC": 32,
+        "d_AC": 70,
+        "upstream_GDW_motif": "GDW",
+        "upstream_GDW_to_B": 140
+      },
+      {
+        "contig_id": "SRR31926116_17168",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RQR",
+        "pos_F": 247,
+        "motif_A": "DVRGME",
+        "pos_A": 335,
+        "motif_B": "SGVGPTSDFD",
+        "pos_B": 372,
+        "motif_C": "ILGDD",
+        "pos_C": 404,
+        "d_FA": 88,
+        "d_AB": 37,
+        "d_BC": 32,
+        "d_AC": 69,
+        "upstream_GDW_motif": "GDW",
+        "upstream_GDW_to_B": 139
+      }
+    ],
+    "urayama2018_permuted_twins_motifs": [
+      {
+        "taxon": "GBH21712.1_BDQA01000270",
+        "palm_order": "C-A-B",
+        "motif_F": "RTRIV",
+        "pos_F": 249,
+        "motif_A": "DGVNWE",
+        "pos_A": 334,
+        "motif_B": "SGVFDTSLDD",
+        "pos_B": 365,
+        "motif_C": "CLGDD",
+        "pos_C": 319,
+        "d_FC": 70,
+        "d_CA": 15,
+        "d_AB": 31,
+        "d_FA": null,
+        "d_BC": null,
+        "d_AC": null
+      },
+      {
+        "taxon": "GBH21828.1_BDQA01000370",
+        "palm_order": "C-A-B",
+        "motif_F": "RTRIV",
+        "pos_F": 244,
+        "motif_A": "DGVNWE",
+        "pos_A": 329,
+        "motif_B": "SGVYDTSLDD",
+        "pos_B": 360,
+        "motif_C": "MLGDD",
+        "pos_C": 314,
+        "d_FC": 70,
+        "d_CA": 15,
+        "d_AB": 31,
+        "d_FA": null,
+        "d_BC": null,
+        "d_AC": null
+      }
+    ],
+    "canonical_5phylum_and_birna_spacings": [
+      {
+        "taxon": "Picornavirales_out_NP_740547",
+        "palm_order": "A-B-C",
+        "motif_F": "KDELR",
+        "pos_F": 140,
+        "motif_A": "DYSGYD",
+        "pos_A": 212,
+        "motif_B": "GMPSG",
+        "pos_B": 262,
+        "motif_C": "YGDD",
+        "pos_C": 300,
+        "d_FA": 72,
+        "d_AB": 50,
+        "d_BC": 38,
+        "d_AC": 88
+      },
+      {
+        "taxon": "Potyviridae_out_YP_010809067",
+        "palm_order": "A-B-C",
+        "motif_F": "KTRSF",
+        "pos_F": 151,
+        "motif_A": "DADGSQ",
+        "pos_A": 211,
+        "motif_B": "GNNSG",
+        "pos_B": 275,
+        "motif_C": "NGDD",
+        "pos_C": 316,
+        "d_FA": 60,
+        "d_AB": 64,
+        "d_BC": 41,
+        "d_AC": 105
+      },
+      {
+        "taxon": "Partitiviridae_NP_620659",
+        "palm_order": "A-B-C",
+        "motif_F": "KVRPV",
+        "pos_F": 66,
+        "motif_A": "DWSGYD",
+        "pos_A": 127,
+        "motif_B": "AGVPS",
+        "pos_B": 193,
+        "motif_C": "MGDD",
+        "pos_C": 233,
+        "d_FA": 61,
+        "d_AB": 66,
+        "d_BC": 40,
+        "d_AC": 106
+      },
+      {
+        "taxon": "Picobirnaviridae_YP_009553306",
+        "palm_order": "A-B-C",
+        "motif_F": "KQRVV",
+        "pos_F": 175,
+        "motif_A": "DFTKFD",
+        "pos_A": 237,
+        "motif_B": "GMGSG",
+        "pos_B": 298,
+        "motif_C": "LGDD",
+        "pos_C": 334,
+        "d_FA": 62,
+        "d_AB": 61,
+        "d_BC": 36,
+        "d_AC": 97
+      },
+      {
+        "taxon": "Totiviridae_YP_013029273",
+        "palm_order": "A-B-C",
+        "motif_F": "KQRAI",
+        "pos_F": 154,
+        "motif_A": "DFDDFN",
+        "pos_A": 212,
+        "motif_B": "LLSGW",
+        "pos_B": 276,
+        "motif_C": "NGDD",
+        "pos_C": 309,
+        "d_FA": 58,
+        "d_AB": 64,
+        "d_BC": 33,
+        "d_AC": 97
+      },
+      {
+        "taxon": "Reovirales_YP_013607744",
+        "palm_order": "A-B-C",
+        "motif_F": "QTRGI",
+        "pos_F": 218,
+        "motif_A": "DVSQWD",
+        "pos_A": 271,
+        "motif_B": "VASGE",
+        "pos_B": 335,
+        "motif_C": "DGDD",
+        "pos_C": 375,
+        "d_FA": 53,
+        "d_AB": 64,
+        "d_BC": 40,
+        "d_AC": 104
+      },
+      {
+        "taxon": "Chrysoviridae_YP_010839423",
+        "palm_order": "A-B-C",
+        "motif_F": "KSRAL",
+        "pos_F": 180,
+        "motif_A": "DYANFN",
+        "pos_A": 223,
+        "motif_B": "LLSGW",
+        "pos_B": 286,
+        "motif_C": "GGDD",
+        "pos_C": 322,
+        "d_FA": 43,
+        "d_AB": 63,
+        "d_BC": 36,
+        "d_AC": 99
+      },
+      {
+        "taxon": "Cystoviridae_YP_009618381",
+        "palm_order": "A-B-C",
+        "motif_F": "LRTAM",
+        "pos_F": 176,
+        "motif_A": "DVSDHD",
+        "pos_A": 220,
+        "motif_B": "GLPSG",
+        "pos_B": 278,
+        "motif_C": "KSDD",
+        "pos_C": 320,
+        "d_FA": 44,
+        "d_AB": 58,
+        "d_BC": 42,
+        "d_AC": 100
+      },
+      {
+        "taxon": "Leviviricetes_YP_013613608",
+        "palm_order": "A-B-C",
+        "motif_F": "KGRLI",
+        "pos_F": 183,
+        "motif_A": "DLKSAS",
+        "pos_A": 242,
+        "motif_B": "TTQGS",
+        "pos_B": 294,
+        "motif_C": "FGDD",
+        "pos_C": 329,
+        "d_FA": 59,
+        "d_AB": 52,
+        "d_BC": 35,
+        "d_AC": 87
+      },
+      {
+        "taxon": "Narnaviridae_YP_009553325",
+        "palm_order": "A-B-C",
+        "motif_F": "KVRWI",
+        "pos_F": 209,
+        "motif_A": "DYSSAT",
+        "pos_A": 259,
+        "motif_B": "GVFMG",
+        "pos_B": 316,
+        "motif_C": "PGDD",
+        "pos_C": 358,
+        "d_FA": 50,
+        "d_AB": 57,
+        "d_BC": 42,
+        "d_AC": 99
+      },
+      {
+        "taxon": "Sobelivirales_out_YP_013610230",
+        "palm_order": "A-B-C",
+        "motif_F": "RLISS",
+        "pos_F": 175,
+        "motif_A": "DISGFD",
+        "pos_A": 231,
+        "motif_B": "MKSGS",
+        "pos_B": 293,
+        "motif_C": "MGDD",
+        "pos_C": 318,
+        "d_FA": 56,
+        "d_AB": 62,
+        "d_BC": 25,
+        "d_AC": 87
+      },
+      {
+        "taxon": "Birnaviridae_out_YP_010839746",
+        "palm_order": "C-A-B",
+        "motif_F": "KTRNI",
+        "pos_F": 204,
+        "motif_A": "DLTKGE",
+        "pos_A": 266,
+        "motif_B": "GQGSG",
+        "pos_B": 326,
+        "motif_C": "",
+        "pos_C": null,
+        "d_FA": null,
+        "d_AB": 60,
+        "d_BC": null,
+        "d_AC": null
+      },
+      {
+        "taxon": "Bolduc2012_putArch|JQ756122",
+        "palm_order": "A-B-C",
+        "motif_F": "KARLV",
+        "pos_F": 61,
+        "motif_A": "DDVSNW",
+        "pos_A": 115,
+        "motif_B": "IGSGE",
+        "pos_B": 169,
+        "motif_C": "TGDD",
+        "pos_C": 211,
+        "d_FA": 54,
+        "d_AB": 54,
+        "d_BC": 42,
+        "d_AC": 96
+      }
+    ]
+  },
+  "cellular_exclusion_and_viral_homologs": {
+    "ebi_hmmer_v1_searches_completed": 29,
+    "ebi_hmmer_v1_results": [
+      {
+        "query": "L1_RDRP_FULL|SRR31926116_17168",
+        "db": "uniprot",
+        "job_id": "31ee4721-0800-4d1a-b2d5-3aaa448e7a32",
+        "nseqs": 245001337,
+        "nhits": 4,
+        "top": [
+          {
+            "acc": "A0A553QEH9",
+            "evalue": 0.07864041261887753,
+            "score": 25.370849609375,
+            "kingdom": "Eukaryota",
+            "species": "Danionella translucida",
+            "desc": "non-specific serine/threonine protein kinase"
+          },
+          {
+            "acc": "A0A553MTB1",
+            "evalue": 0.12457359582941374,
+            "score": 24.711645126342773,
+            "kingdom": "Eukaryota",
+            "species": "Danionella translucida",
+            "desc": "non-specific serine/threonine protein kinase"
+          },
+          {
+            "acc": "A0A553MTA9",
+            "evalue": 0.1465353519937355,
+            "score": 24.478965759277344,
+            "kingdom": "Eukaryota",
+            "species": "Danionella translucida",
+            "desc": "non-specific serine/threonine protein kinase"
+          },
+          {
+            "acc": "A0A553MTB2",
+            "evalue": 0.19653883603995595,
+            "score": 24.05824089050293,
+            "kingdom": "Eukaryota",
+            "species": "Danionella translucida",
+            "desc": "non-specific serine/threonine protein kinase"
+          }
+        ]
+      },
+      {
+        "query": "L1_RDRP_FULL|SRR31926116_17168",
+        "db": "mgnify30_c5_fl",
+        "job_id": "df10f79e-5fc3-4f10-b6cb-68f889d41e2a",
+        "nseqs": 20911652,
+        "nhits": 0,
+        "top": []
+      },
+      {
+        "query": "L1_RDRP_FULL|SRR31926116_17168",
+        "db": "pdb",
+        "job_id": "89569fdb-deb6-4357-8214-8716eeaa5320",
+        "nseqs": 170694,
+        "nhits": 27,
+        "top": [
+          {
+            "acc": "5h3n_A",
+            "evalue": 0.01520529772257547,
+            "score": 17.308820724487305,
+            "kingdom": "Metazoa",
+            "species": "Homo sapiens",
+            "desc": "Gelsolin"
+          },
+          {
+            "acc": "5zz0_G",
+            "evalue": 0.015231691046918986,
+            "score": 17.30633544921875,
+            "kingdom": "Metazoa",
+            "species": "Homo sapiens",
+            "desc": "Gelsolin"
+          },
+          {
+            "acc": "1p8z_G",
+            "evalue": 0.016080646210849238,
+            "score": 17.22861099243164,
+            "kingdom": "Metazoa",
+            "species": "Homo sapiens",
+            "desc": "Gelsolin precursor, plasma"
+          },
+          {
+            "acc": "1rgi_G",
+            "evalue": 0.06575648787047833,
+            "score": 15.210430145263672,
+            "kingdom": "Metazoa",
+            "species": "Equus caballus",
+            "desc": "Gelsolin"
+          },
+          {
+            "acc": "3ffk_D",
+            "evalue": 0.10899128051748556,
+            "score": 14.486311912536621,
+            "kingdom": "Metazoa",
+            "species": "Homo sapiens",
+            "desc": "plasma gelsolin"
+          }
+        ]
+      },
+      {
+        "query": "L1_RDRP_FULL|SRR25689500_22760",
+        "db": "mgnify30_c5_fl",
+        "job_id": "b86d94b7-acd6-4d3d-8f59-7922f29f5d21",
+        "nseqs": 20911652,
+        "nhits": 3,
+        "top": [
+          {
+            "acc": "MGYP007677450631",
+            "evalue": 0.000574601254549779,
+            "score": 29.034029006958008,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          },
+          {
+            "acc": "MGYP010190429577",
+            "evalue": 0.003641940241219009,
+            "score": 26.387590408325195,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          },
+          {
+            "acc": "MGYP008639963208",
+            "evalue": 0.982393179715493,
+            "score": 18.365598678588867,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          }
+        ]
+      },
+      {
+        "query": "L1_RDRP_FULL|SRR25689500_22760",
+        "db": "pdb",
+        "job_id": "e32f2796-b82b-4858-b6b0-c4a0405c44bc",
+        "nseqs": 170694,
+        "nhits": 0,
+        "top": []
+      },
+      {
+        "query": "L1_RDRP_FULL|SRR11829260_104685",
+        "db": "refprot",
+        "job_id": "823b1f40-3b52-42cf-9f2f-574165a1eb32",
+        "nseqs": 89460830,
+        "nhits": 8,
+        "top": [
+          {
+            "acc": "A0A811K8E7",
+            "evalue": 0.00021854638682520885,
+            "score": 32.12907409667969,
+            "kingdom": "Eukaryota",
+            "species": "Bursaphelenchus okinawaensis",
+            "desc": "Uncharacterized protein"
+          },
+          {
+            "acc": "A0A811K9I4",
+            "evalue": 0.0002779416621626056,
+            "score": 31.784433364868164,
+            "kingdom": "Eukaryota",
+            "species": "Bursaphelenchus okinawaensis",
+            "desc": "Uncharacterized protein"
+          },
+          {
+            "acc": "A0A811KBS0",
+            "evalue": 0.003311678173858798,
+            "score": 28.232418060302734,
+            "kingdom": "Eukaryota",
+            "species": "Bursaphelenchus okinawaensis",
+            "desc": "Uncharacterized protein"
+          },
+          {
+            "acc": "A0A811KCR5",
+            "evalue": 0.0035836630966715284,
+            "score": 28.1192684173584,
+            "kingdom": "Eukaryota",
+            "species": "Bursaphelenchus okinawaensis",
+            "desc": "Uncharacterized protein"
+          },
+          {
+            "acc": "A0A811KB22",
+            "evalue": 0.0037250576445114853,
+            "score": 28.06379508972168,
+            "kingdom": "Eukaryota",
+            "species": "Bursaphelenchus okinawaensis",
+            "desc": "Uncharacterized protein"
+          }
+        ]
+      },
+      {
+        "query": "L1_RDRP_FULL|SRR11829260_104685",
+        "db": "uniprot",
+        "job_id": "1cbb5b33-50df-4ff9-9024-6535cdf15bde",
+        "nseqs": 245001337,
+        "nhits": 13,
+        "top": [
+          {
+            "acc": "A0A2V0RJW6",
+            "evalue": 1.2592033600388207e-09,
+            "score": 50.86788558959961,
+            "kingdom": "",
+            "species": "viral metagenome",
+            "desc": "Capsid protein"
+          },
+          {
+            "acc": "A0A3G4VJU5",
+            "evalue": 2.6252113237945115e-07,
+            "score": 43.2130126953125,
+            "kingdom": "Bacteria",
+            "species": "Vibrio mediterranei",
+            "desc": "Uncharacterized protein"
+          },
+          {
+            "acc": "A0A2V0RH22",
+            "evalue": 3.1720871144663134e-06,
+            "score": 39.640907287597656,
+            "kingdom": "",
+            "species": "viral metagenome",
+            "desc": "Capsid protein"
+          },
+          {
+            "acc": "A0A811K8E7",
+            "evalue": 0.0005985206818301971,
+            "score": 32.12907409667969,
+            "kingdom": "Eukaryota",
+            "species": "Bursaphelenchus okinawaensis",
+            "desc": "Uncharacterized protein"
+          },
+          {
+            "acc": "A0A811K9I4",
+            "evalue": 0.0007611831774625909,
+            "score": 31.784433364868164,
+            "kingdom": "Eukaryota",
+            "species": "Bursaphelenchus okinawaensis",
+            "desc": "Uncharacterized protein"
+          }
+        ]
+      },
+      {
+        "query": "L1_RDRP_FULL|SRR11829260_104685",
+        "db": "mgnify30_c5_fl",
+        "job_id": "5c99eae9-8d8f-4ad9-af5c-ff39e793c0a8",
+        "nseqs": 20911652,
+        "nhits": 11,
+        "top": [
+          {
+            "acc": "MGYP007677450631",
+            "evalue": 8.943650417511562e-13,
+            "score": 57.732975006103516,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          },
+          {
+            "acc": "MGYP010265390765",
+            "evalue": 1.1831620951955542e-05,
+            "score": 34.225948333740234,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          },
+          {
+            "acc": "MGYP007640506802",
+            "evalue": 0.0005674070004946382,
+            "score": 28.677730560302734,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          },
+          {
+            "acc": "MGYP003684354101",
+            "evalue": 0.004355246547719315,
+            "score": 25.7560977935791,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          },
+          {
+            "acc": "MGYP009683515382",
+            "evalue": 0.01656502634506653,
+            "score": 23.841018676757812,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          }
+        ]
+      },
+      {
+        "query": "L1_RDRP_FULL|SRR11829260_104685",
+        "db": "pdb",
+        "job_id": "6ead0291-c1f0-46e8-a26b-2c34e04aa64f",
+        "nseqs": 170694,
+        "nhits": 0,
+        "top": []
+      },
+      {
+        "query": "L1_RDRP_FULL|DRR851383_184289",
+        "db": "refprot",
+        "job_id": "2b6086ec-cd04-4cf9-8f5b-8808e7e7b62f",
+        "nseqs": 89460830,
+        "nhits": 0,
+        "top": []
+      },
+      {
+        "query": "L1_RDRP_FULL|DRR851383_184289",
+        "db": "uniprot",
+        "job_id": "07464657-4558-42a4-9477-0cff5f4d4a22",
+        "nseqs": 245001337,
+        "nhits": 4,
+        "top": [
+          {
+            "acc": "A0A2V0RJW6",
+            "evalue": 0.001374352173241454,
+            "score": 30.86972999572754,
+            "kingdom": "",
+            "species": "viral metagenome",
+            "desc": "Capsid protein"
+          },
+          {
+            "acc": "A0A2V0RH22",
+            "evalue": 0.002904089124144087,
+            "score": 29.797515869140625,
+            "kingdom": "",
+            "species": "viral metagenome",
+            "desc": "Capsid protein"
+          },
+          {
+            "acc": "A0AAV4FQD6",
+            "evalue": 0.3198823390850392,
+            "score": 23.058950424194336,
+            "kingdom": "Eukaryota",
+            "species": "Elysia marginata",
+            "desc": "Collagen alpha-1(XII) chain"
+          },
+          {
+            "acc": "A0A7V8W4K6",
+            "evalue": 0.7141198177640411,
+            "score": 21.907968521118164,
+            "kingdom": "Bacteria",
+            "species": "Chitinophagaceae bacterium",
+            "desc": "Conjugal transfer protein TraI (Fragment)"
+          }
+        ]
+      },
+      {
+        "query": "L1_RDRP_FULL|DRR851383_184289",
+        "db": "mgnify30_c5_fl",
+        "job_id": "1d4d0c34-76bd-41cb-b423-e508e52b3cbc",
+        "nseqs": 20911652,
+        "nhits": 4,
+        "top": [
+          {
+            "acc": "MGYP007640506802",
+            "evalue": 1.8261712465639823e-05,
+            "score": 33.535404205322266,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          },
+          {
+            "acc": "MGYP007677450631",
+            "evalue": 8.725373192988955e-05,
+            "score": 31.293893814086914,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          },
+          {
+            "acc": "MGYP000712040091",
+            "evalue": 0.025929232301188865,
+            "score": 23.132938385009766,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          },
+          {
+            "acc": "MGYP002344736557",
+            "evalue": 0.722124154035103,
+            "score": 18.36500358581543,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          }
+        ]
+      },
+      {
+        "query": "L1_RDRP_FULL|DRR851383_184289",
+        "db": "pdb",
+        "job_id": "45d16e14-4c5e-4958-a828-027deecb843c",
+        "nseqs": 170694,
+        "nhits": 16,
+        "top": [
+          {
+            "acc": "5h4d_H",
+            "evalue": 0.059464067779243415,
+            "score": 15.052406311035156,
+            "kingdom": "Metazoa",
+            "species": "Homo sapiens",
+            "desc": "NAD-dependent protein deacetylase sirtuin-3, mitochondrial"
+          },
+          {
+            "acc": "4fvt_A",
+            "evalue": 0.060617547366838526,
+            "score": 15.024871826171875,
+            "kingdom": "Metazoa",
+            "species": "Homo sapiens",
+            "desc": "NAD-dependent protein deacetylase sirtuin-3, mitochondrial"
+          },
+          {
+            "acc": "5ytk_A",
+            "evalue": 0.06065281172354561,
+            "score": 15.024038314819336,
+            "kingdom": "Metazoa",
+            "species": "Homo sapiens",
+            "desc": "NAD-dependent protein deacetylase sirtuin-3, mitochondrial"
+          },
+          {
+            "acc": "6iso_K",
+            "evalue": 0.06104788506545018,
+            "score": 15.01473331451416,
+            "kingdom": "Metazoa",
+            "species": "Homo sapiens",
+            "desc": "NAD-dependent protein deacetylase sirtuin-3, mitochondrial"
+          },
+          {
+            "acc": "4bn5_L",
+            "evalue": 0.06355604811356715,
+            "score": 14.95702838897705,
+            "kingdom": "Metazoa",
+            "species": "Homo sapiens",
+            "desc": "NAD-DEPENDENT PROTEIN DEACETYLASE SIRTUIN-3, MITOCHONDRIAL"
+          }
+        ]
+      },
+      {
+        "query": "L1_ORF1|SRR25689500_22760",
+        "db": "refprot",
+        "job_id": "b07137c8-02b6-4174-9b1c-2621bdf24218",
+        "nseqs": 89460830,
+        "nhits": 2,
+        "top": [
+          {
+            "acc": "A0A9Q1CNG6",
+            "evalue": 0.02844874317609335,
+            "score": 24.88273811340332,
+            "kingdom": "Eukaryota",
+            "species": "Holothuria leucospilota",
+            "desc": "Histone-lysine N-methyltransferase set-1"
+          },
+          {
+            "acc": "A0A830CRF8",
+            "evalue": 0.33216551310449405,
+            "score": 21.3577823638916,
+            "kingdom": "Eukaryota",
+            "species": "Phtheirospermum japonicum",
+            "desc": "Protein dehydration-induced 19 homolog 3"
+          }
+        ]
+      },
+      {
+        "query": "L1_ORF1|SRR25689500_22760",
+        "db": "uniprot",
+        "job_id": "4f2d2c12-2787-4dbf-96e0-b64cddf33c58",
+        "nseqs": 245001337,
+        "nhits": 3,
+        "top": [
+          {
+            "acc": "A0A9Q1CNG6",
+            "evalue": 0.07791097080266858,
+            "score": 24.88273811340332,
+            "kingdom": "Eukaryota",
+            "species": "Holothuria leucospilota",
+            "desc": "Histone-lysine N-methyltransferase set-1"
+          },
+          {
+            "acc": "A0AAT9GSP3",
+            "evalue": 0.28331608386317325,
+            "score": 23.03099822998047,
+            "kingdom": "Archaea",
+            "species": "Sulfurisphaera javensis",
+            "desc": "Hydrogenase maturation factor HypA"
+          },
+          {
+            "acc": "A0A830CRF8",
+            "evalue": 0.9096829843395379,
+            "score": 21.3577823638916,
+            "kingdom": "Eukaryota",
+            "species": "Phtheirospermum japonicum",
+            "desc": "Protein dehydration-induced 19 homolog 3"
+          }
+        ]
+      },
+      {
+        "query": "L1_ORF1|SRR25689500_22760",
+        "db": "mgnify30_c5_fl",
+        "job_id": "1efcb656-2bde-4081-ab00-be21b97c77d1",
+        "nseqs": 20911652,
+        "nhits": 2,
+        "top": [
+          {
+            "acc": "MGYP007390815041",
+            "evalue": 0.15390907288137715,
+            "score": 20.376367568969727,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          },
+          {
+            "acc": "MGYP003462063582",
+            "evalue": 0.4188318254749646,
+            "score": 18.9404296875,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          }
+        ]
+      },
+      {
+        "query": "L1_ORF1|SRR25689500_22760",
+        "db": "pdb",
+        "job_id": "693a1613-5c07-454c-8951-b73db63e3219",
+        "nseqs": 170694,
+        "nhits": 0,
+        "top": []
+      },
+      {
+        "query": "L1_ORF1|SRR11829260_46916",
+        "db": "refprot",
+        "job_id": "b74762b3-02c1-483a-bdf8-2f08e175b8d2",
+        "nseqs": 89460830,
+        "nhits": 20,
+        "top": [
+          {
+            "acc": "A0A2K5KEH9",
+            "evalue": 4.04810357964514e-11,
+            "score": 54.08589553833008,
+            "kingdom": "Eukaryota",
+            "species": "Colobus angolensis",
+            "desc": "PDZ domain-containing protein"
+          },
+          {
+            "acc": "A0A7R8UH44",
+            "evalue": 0.001734245781455718,
+            "score": 28.881269454956055,
+            "kingdom": "Eukaryota",
+            "species": "Hermetia illucens",
+            "desc": "C2H2-type domain-containing protein"
+          },
+          {
+            "acc": "A0A7R8UGJ5",
+            "evalue": 0.0025234230928990156,
+            "score": 28.343351364135742,
+            "kingdom": "Eukaryota",
+            "species": "Hermetia illucens",
+            "desc": "C2H2-type domain-containing protein"
+          },
+          {
+            "acc": "A0A7R8UH46",
+            "evalue": 0.0027190853792751126,
+            "score": 28.23624038696289,
+            "kingdom": "Eukaryota",
+            "species": "Hermetia illucens",
+            "desc": "C2H2-type domain-containing protein"
+          },
+          {
+            "acc": "A0A7R8UI58",
+            "evalue": 0.0034967876065168423,
+            "score": 27.87544822692871,
+            "kingdom": "Eukaryota",
+            "species": "Hermetia illucens",
+            "desc": "C2H2-type domain-containing protein"
+          }
+        ]
+      },
+      {
+        "query": "L1_ORF1|SRR11829260_46916",
+        "db": "pdb",
+        "job_id": "3fba0a4b-28c7-45fb-9eec-81756f2dd56f",
+        "nseqs": 170694,
+        "nhits": 0,
+        "top": []
+      },
+      {
+        "query": "L1_ORF1|SRR11829260_104685",
+        "db": "refprot",
+        "job_id": "8ea0087d-f2de-4ba3-a278-781ced46c4c4",
+        "nseqs": 89460830,
+        "nhits": 5,
+        "top": [
+          {
+            "acc": "A0A8I4A4J5",
+            "evalue": 0.053002750354502574,
+            "score": 24.32328987121582,
+            "kingdom": "Eukaryota",
+            "species": "Callithrix jacchus",
+            "desc": "Isoform of A0A5F4W435, Uncharacterized protein"
+          },
+          {
+            "acc": "A0A5F4W435",
+            "evalue": 0.23391612254231198,
+            "score": 22.196529388427734,
+            "kingdom": "Eukaryota",
+            "species": "Callithrix jacchus",
+            "desc": "Uncharacterized protein"
+          },
+          {
+            "acc": "A0A8I3WG94",
+            "evalue": 0.24332977034604686,
+            "score": 22.1400089263916,
+            "kingdom": "Eukaryota",
+            "species": "Callithrix jacchus",
+            "desc": "Isoform of A0A5F4W435, Uncharacterized protein"
+          },
+          {
+            "acc": "A0A8I3WEZ6",
+            "evalue": 0.35148677944842743,
+            "score": 21.613189697265625,
+            "kingdom": "Eukaryota",
+            "species": "Callithrix jacchus",
+            "desc": "Isoform of A0A5F4W435, Uncharacterized protein"
+          },
+          {
+            "acc": "A0A8I3WIQ0",
+            "evalue": 0.6711376383863502,
+            "score": 20.686626434326172,
+            "kingdom": "Eukaryota",
+            "species": "Callithrix jacchus",
+            "desc": "Isoform of A0A5F4W435, Uncharacterized protein"
+          }
+        ]
+      },
+      {
+        "query": "L1_ORF1|SRR11829260_104685",
+        "db": "uniprot",
+        "job_id": "6645bc50-c0cf-4826-a762-2a86a257edd6",
+        "nseqs": 245001337,
+        "nhits": 4,
+        "top": [
+          {
+            "acc": "A0A8I4A4J5",
+            "evalue": 0.14515564746638673,
+            "score": 24.32328987121582,
+            "kingdom": "Eukaryota",
+            "species": "Callithrix jacchus",
+            "desc": "Uncharacterized protein"
+          },
+          {
+            "acc": "A0A5F4W435",
+            "evalue": 0.6406129114688771,
+            "score": 22.196529388427734,
+            "kingdom": "Eukaryota",
+            "species": "Callithrix jacchus",
+            "desc": "Uncharacterized protein"
+          },
+          {
+            "acc": "A0A8I3WG94",
+            "evalue": 0.6663935385652517,
+            "score": 22.1400089263916,
+            "kingdom": "Eukaryota",
+            "species": "Callithrix jacchus",
+            "desc": "Uncharacterized protein"
+          },
+          {
+            "acc": "A0A8I3WEZ6",
+            "evalue": 0.962597048369536,
+            "score": 21.613189697265625,
+            "kingdom": "Eukaryota",
+            "species": "Callithrix jacchus",
+            "desc": "Uncharacterized protein"
+          }
+        ]
+      },
+      {
+        "query": "L1_ORF1|SRR11829260_104685",
+        "db": "mgnify30_c5_fl",
+        "job_id": "e683ad23-b386-41be-9c64-ed747c43bfba",
+        "nseqs": 20911652,
+        "nhits": 3,
+        "top": [
+          {
+            "acc": "MGYP008964181984",
+            "evalue": 0.00036798639833344706,
+            "score": 29.360864639282227,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          },
+          {
+            "acc": "MGYP010559230753",
+            "evalue": 0.1227604887136652,
+            "score": 21.037946701049805,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          },
+          {
+            "acc": "MGYP002472605238",
+            "evalue": 0.1500105635305999,
+            "score": 20.75076675415039,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          }
+        ]
+      },
+      {
+        "query": "L1_ORF1|SRR11829260_104685",
+        "db": "pdb",
+        "job_id": "f9623399-26a8-4ae9-b037-5e1c7bca6726",
+        "nseqs": 170694,
+        "nhits": 2,
+        "top": [
+          {
+            "acc": "1a1s_A",
+            "evalue": 0.1987376034972447,
+            "score": 13.459951400756836,
+            "kingdom": "Methanobacteriati",
+            "species": "Pyrococcus furiosus",
+            "desc": "ORNITHINE CARBAMOYLTRANSFERASE"
+          },
+          {
+            "acc": "1pvv_A",
+            "evalue": 0.20003363791563258,
+            "score": 13.450639724731445,
+            "kingdom": "Methanobacteriati",
+            "species": "Pyrococcus furiosus",
+            "desc": "Ornithine carbamoyltransferase"
+          }
+        ]
+      },
+      {
+        "query": "L1_ORF1|DRR851383_184289",
+        "db": "refprot",
+        "job_id": "cc6011b1-27d5-462f-bbb3-89947ef68afa",
+        "nseqs": 89460830,
+        "nhits": 0,
+        "top": []
+      },
+      {
+        "query": "L1_ORF1|DRR851383_184289",
+        "db": "uniprot",
+        "job_id": "d79dfde0-fe88-4786-a304-84ea4bc2a029",
+        "nseqs": 245001337,
+        "nhits": 7,
+        "top": [
+          {
+            "acc": "A0A7R8WLR7",
+            "evalue": 4.299905699645664e-08,
+            "score": 45.56464767456055,
+            "kingdom": "Eukaryota",
+            "species": "Cyprideis torosa",
+            "desc": "Uncharacterized protein"
+          },
+          {
+            "acc": "A0A7R8ZIU6",
+            "evalue": 8.936201774803002e-06,
+            "score": 37.915775299072266,
+            "kingdom": "Eukaryota",
+            "species": "Cyprideis torosa",
+            "desc": "Uncharacterized protein"
+          },
+          {
+            "acc": "A0A7R8WP07",
+            "evalue": 0.008953791478769475,
+            "score": 28.012332916259766,
+            "kingdom": "Eukaryota",
+            "species": "Cyprideis torosa",
+            "desc": "Uncharacterized protein"
+          },
+          {
+            "acc": "A0A2D7IM02",
+            "evalue": 0.02723555662136399,
+            "score": 26.417905807495117,
+            "kingdom": "Bacteria",
+            "species": "Fidelibacterota bacterium",
+            "desc": "Fibronectin type-III domain-containing protein"
+          },
+          {
+            "acc": "A0A7R8WL57",
+            "evalue": 0.06848059617000118,
+            "score": 25.096399307250977,
+            "kingdom": "Eukaryota",
+            "species": "Cyprideis torosa",
+            "desc": "Uncharacterized protein"
+          }
+        ]
+      },
+      {
+        "query": "L1_ORF1|DRR851383_184289",
+        "db": "mgnify30_c5_fl",
+        "job_id": "4339eba0-ab68-42ba-b63d-6c16b70b88ed",
+        "nseqs": 20911652,
+        "nhits": 2,
+        "top": [
+          {
+            "acc": "MGYP001369916898",
+            "evalue": 0.458527240898564,
+            "score": 18.84389877319336,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          },
+          {
+            "acc": "MGYP001402322449",
+            "evalue": 0.8143584241949177,
+            "score": 18.020660400390625,
+            "kingdom": "",
+            "species": "",
+            "desc": ""
+          }
+        ]
+      },
+      {
+        "query": "L1_ORF1|DRR851383_184289",
+        "db": "pdb",
+        "job_id": "0a00a479-af2f-4446-8143-3b5776c16035",
+        "nseqs": 170694,
+        "nhits": 0,
+        "top": []
+      },
+      {
+        "query": "L1_EXTRA_ORF|DRR851383_184289",
+        "db": "refprot",
+        "job_id": "2b710dfa-587e-43c5-8c84-ad455f743d6f",
+        "nseqs": 89460830,
+        "nhits": 50,
+        "top": [
+          {
+            "acc": "A0AA36JSV9",
+            "evalue": 5.6587161441397905e-34,
+            "score": 129.8324432373047,
+            "kingdom": "Eukaryota",
+            "species": "Effrenium voratum",
+            "desc": "Isoform of A0AA36JSS1, guanylate kinase"
+          },
+          {
+            "acc": "A0AA36JSS1",
+            "evalue": 6.4704265476208585e-34,
+            "score": 129.6419219970703,
+            "kingdom": "Eukaryota",
+            "species": "Effrenium voratum",
+            "desc": "guanylate kinase"
+          },
+          {
+            "acc": "A0AA36JTI8",
+            "evalue": 3.2971800159268777e-31,
+            "score": 120.78199005126953,
+            "kingdom": "Eukaryota",
+            "species": "Effrenium voratum",
+            "desc": "Isoform of A0AA36JSS1, guanylate kinase"
+          },
+          {
+            "acc": "A0AA36JST6",
+            "evalue": 9.88748090392953e-28,
+            "score": 109.40293884277344,
+            "kingdom": "Eukaryota",
+            "species": "Effrenium voratum",
+            "desc": "Isoform of A0AA36JSS1, guanylate kinase"
+          },
+          {
+            "acc": "A0AA36JTM4",
+            "evalue": 3.550959276569076e-24,
+            "score": 97.767578125,
+            "kingdom": "Eukaryota",
+            "species": "Effrenium voratum",
+            "desc": "Isoform of A0AA36JSS1, guanylate kinase"
+          }
+        ]
+      },
+      {
+        "query": "L1_EXTRA_ORF|DRR851383_184289",
+        "db": "swissprot",
+        "job_id": "c7cb9be3-a7cb-4f4f-a949-8f73de87359e",
+        "nseqs": 503053,
+        "nhits": 50,
+        "top": [
+          {
+            "acc": "Q5L0R8",
+            "evalue": 0.003102358070887031,
+            "score": 21.868797302246094,
+            "kingdom": "Bacteria",
+            "species": "Geobacillus kaustophilus",
+            "desc": "Small ribosomal subunit biogenesis GTPase RsgA"
+          },
+          {
+            "acc": "O25961",
+            "evalue": 0.0474353555790679,
+            "score": 17.992557525634766,
+            "kingdom": "Bacteria",
+            "species": "Helicobacter pylori",
+            "desc": "tRNA dimethylallyltransferase"
+          },
+          {
+            "acc": "Q8CXQ5",
+            "evalue": 0.059002597984561915,
+            "score": 17.682405471801758,
+            "kingdom": "Bacteria",
+            "species": "Malacoplasma penetrans",
+            "desc": "tRNA dimethylallyltransferase"
+          },
+          {
+            "acc": "Q9ZJJ7",
+            "evalue": 0.08402978489067063,
+            "score": 17.179840087890625,
+            "kingdom": "Bacteria",
+            "species": "Helicobacter pylori",
+            "desc": "tRNA dimethylallyltransferase"
+          },
+          {
+            "acc": "A4IM52",
+            "evalue": 0.1151279910181112,
+            "score": 16.732303619384766,
+            "kingdom": "Bacteria",
+            "species": "Geobacillus thermodenitrificans",
+            "desc": "Small ribosomal subunit biogenesis GTPase RsgA"
+          }
+        ]
+      }
+    ],
+    "l1_vs_GBH21712_21828_blastp_n_hits": 17,
+    "l1_vs_GBH21712_21828_blastp": {
+      "DRR851383_184289": {
+        "target": "GBH21712.1",
+        "pident": 22.556,
+        "aln_len": 399,
+        "q_range": "106-470",
+        "t_range": "104-452",
+        "evalue": 2.94e-13,
+        "bitscore": 58.9
+      },
+      "SRR11829260_104685": {
+        "target": "GBH21712.1",
+        "pident": 24.7,
+        "aln_len": 417,
+        "q_range": "12-389",
+        "t_range": "3-399",
+        "evalue": 3.7e-19,
+        "bitscore": 77.4
+      },
+      "SRR11829260_147036": {
+        "target": "GBH21828.1",
+        "pident": 24.672,
+        "aln_len": 381,
+        "q_range": "124-473",
+        "t_range": "113-458",
+        "evalue": 4.83e-13,
+        "bitscore": 58.2
+      },
+      "SRR11829260_23636": {
+        "target": "GBH21828.1",
+        "pident": 25.316,
+        "aln_len": 158,
+        "q_range": "192-340",
+        "t_range": "165-309",
+        "evalue": 3.75e-06,
+        "bitscore": 36.2
+      },
+      "SRR11829260_250025": {
+        "target": "GBH21828.1",
+        "pident": 25.49,
+        "aln_len": 153,
+        "q_range": "178-325",
+        "t_range": "165-309",
+        "evalue": 4.01e-09,
+        "bitscore": 45.8
+      },
+      "SRR11829260_29615": {
+        "target": "GBH21828.1",
+        "pident": 25.974,
+        "aln_len": 154,
+        "q_range": "195-341",
+        "t_range": "165-309",
+        "evalue": 8.1e-08,
+        "bitscore": 41.6
+      },
+      "SRR11829260_46916": {
+        "target": "GBH21828.1",
+        "pident": 26.087,
+        "aln_len": 230,
+        "q_range": "104-319",
+        "t_range": "96-309",
+        "evalue": 2.03e-12,
+        "bitscore": 56.2
+      },
+      "SRR11829260_48333": {
+        "target": "GBH21828.1",
+        "pident": 24.658,
+        "aln_len": 146,
+        "q_range": "178-318",
+        "t_range": "167-304",
+        "evalue": 3.7e-06,
+        "bitscore": 36.2
+      },
+      "SRR11829260_74734": {
+        "target": "GBH21828.1",
+        "pident": 24.118,
+        "aln_len": 170,
+        "q_range": "155-311",
+        "t_range": "156-309",
+        "evalue": 6.82e-07,
+        "bitscore": 38.5
+      },
+      "SRR11829260_84543": {
+        "target": "GBH21828.1",
+        "pident": 25.574,
+        "aln_len": 305,
+        "q_range": "150-432",
+        "t_range": "152-429",
+        "evalue": 9.72e-10,
+        "bitscore": 47.8
+      },
+      "SRR25689500_22760": {
+        "target": "GBH21712.1",
+        "pident": 29.139,
+        "aln_len": 151,
+        "q_range": "180-321",
+        "t_range": "161-301",
+        "evalue": 4.1e-08,
+        "bitscore": 42.4
+      },
+      "SRR26215706_105249": {
+        "target": "GBH21828.1",
+        "pident": 27.815,
+        "aln_len": 151,
+        "q_range": "166-308",
+        "t_range": "156-296",
+        "evalue": 1.67e-08,
+        "bitscore": 43.5
+      },
+      "SRR26215706_57778": {
+        "target": "GBH21712.1",
+        "pident": 22.338,
+        "aln_len": 479,
+        "q_range": "22-466",
+        "t_range": "30-460",
+        "evalue": 5.59e-12,
+        "bitscore": 55.1
+      },
+      "SRR26215707_122929": {
+        "target": "GBH21712.1",
+        "pident": 22.338,
+        "aln_len": 479,
+        "q_range": "22-466",
+        "t_range": "30-460",
+        "evalue": 1.85e-11,
+        "bitscore": 53.5
+      },
+      "SRR31926116_17168": {
+        "target": "GBH21828.1",
+        "pident": 23.602,
+        "aln_len": 161,
+        "q_range": "184-331",
+        "t_range": "165-309",
+        "evalue": 2.67e-07,
+        "bitscore": 40.0
+      },
+      "SRR7286715_77941": {
+        "target": "GBH21828.1",
+        "pident": 27.374,
+        "aln_len": 179,
+        "q_range": "108-261",
+        "t_range": "144-317",
+        "evalue": 3.33e-10,
+        "bitscore": 48.5
+      },
+      "SRR7286715_941": {
+        "target": "GBH21828.1",
+        "pident": 24.286,
+        "aln_len": 140,
+        "q_range": "126-244",
+        "t_range": "168-307",
+        "evalue": 0.009,
+        "bitscore": 24.6
+      }
+    },
+    "urayama2018_flds_dsrna_twins": {
+      "citation": "Urayama et al. (2018) Molecular Ecology Resources; BioProject PRJDB5090 (Pacific Ocean coastal marine microbial FLDS purified dsRNA sequencing)",
+      "BDQA01000270_1_Jam_full_11": {
+        "len_nt": 4085,
+        "gc_pct": 51.02,
+        "orfs_ge65aa_4orf_match": [
+          {
+            "nt_start": 3,
+            "nt_end": 2279,
+            "len_aa": 759,
+            "kr_pct": 10.1,
+            "seq_head": "DKYHWGKSPSPPPGGSCKPNEVIS"
+          },
+          {
+            "nt_start": 2053,
+            "nt_end": 2301,
+            "len_aa": 83,
+            "kr_pct": 22.9,
+            "seq_head": "PTTPANPRNWLSNCSKVKVVKRSR"
+          },
+          {
+            "nt_start": 2270,
+            "nt_end": 2500,
+            "len_aa": 77,
+            "kr_pct": 18.2,
+            "seq_head": "EGGLMFVNKRTNAKAAELRAYDSE"
+          },
+          {
+            "nt_start": 2500,
+            "nt_end": 4014,
+            "len_aa": 505,
+            "kr_pct": 11.3,
+            "seq_head": "VMPIAAPKQKDSSELSPDRLAQVL"
+          }
+        ],
+        "ncbi_cdd_annotation": "CDD:469580 cl00015 (nucleotidyl transferase superfamily, residues 163..>222)",
+        "palm_order": "C-A-B (circularly permuted: CLGDD -> DGVNWE -> SGVFDT)"
+      },
+      "BDQA01000370_1_Jam_full_201": {
+        "len_nt": 1590,
+        "gc_pct": 48.3,
+        "palm_order": "C-A-B (circularly permuted: MLGDD -> DGVNWE -> SGVYDT)"
+      }
+    },
+    "repeat_inflation_and_artifact_decomposition": {
+      "A0A3G4VJU5_Vibrio_mediterranei_vs_104685": "Disordered tandem-repeat false positive (AFDB mean pLDDT 38.11, 80.5% <50; 0 BFVD hits; 7 identical 25-aa repeats matching only N-term residues 2-26 of SRR11829260_104685).",
+      "A0A811K8E7_Bursaphelenchus_okinawaensis_vs_104685": "Spurious single-patch beta-sheet/C-rich mimicry against Thaumatin/PR-5 (Foldseek pdb100 3x3s_A E=2.07e-7, prob=1.0; matches two tandem copies over only 62 aa of 104685, 0/16 other L1 RdRps hit).",
+      "A0A7R8WLR7_Cyprideis_torosa_vs_184289_ORF1": "Tandem ankyrin-repeat array (Foldseek pdb100 4rlv_A AnkB E=5.60e-45, prob=1.0; 14 repeat alignments at 21-26% id over only N-term residues 6-126 of DRR851383_184289 ORF1).",
+      "A0A2K5KEH9_Colobus_angolensis_vs_46916_ORF1": "4,912-aa tandem-repeat PDZ protein; phmmer summed weak repeat scores (single-segment local BLASTP E=0.004-0.043).",
+      "A0A7R8UH44_Hermetia_illucens_vs_46916_ORF1": "Array of C2H2 zinc fingers matching C-terminal CxxC-x12-H motifs in 3/10 complete L1 ORF1s: 1 strict canonical C2H2 (SRR25689500_22760: CPFCGKENIDSRGYKNHVDAC) and 2 C2H2-like (SRR11829260_46916: CIPCQRLFATRAAYMSHLSRSRVH [H-x6-H]; SRR11829260_74734: CPICDKTFSRMQDLKAHFTKEAKAGDSAH [H-x11-H]).",
+      "A0AA36JSV9_Effrenium_voratum_vs_184289_EXTRA_ORF": "2,432-aa 11-repeat poly-guanylate-kinase; phmmer summed 11 copies to E=5.7e-34 while single-copy BLASTP hits only Walker A P-loop residues 9-66 (E=9.2e-5; Swiss-Prot top hit RsgA GTPase E=3.1e-3). Uniform contig GC% (ORF1 37.31%, RdRp 36.28%, EXTRA 37.12%) and 11-nt RdRp-stop overlap indicate a genuine viral P-loop NTPase accessory ORF (or unverified 3'-end extension absent from L1a and 104685).",
+      "mgnify30_hits": "MGYP007677450631 hits both L1b (104685, E=8.9e-13; 184289, E=8.7e-5) and core L1a (25689500_22760, E=5.7e-4); MGYP007640506802 hits both L1b members (184289, E=1.8e-5; 104685, E=5.7e-4), indicating additional uncharacterized metagenomic relatives in MGnify30 (2026_07)."
+    }
+  },
+  "structural_homology_and_foldseek": {
+    "de_novo_folding_endpoint_status": {
+      "api.esmatlas.com": "HTTP 410 Gone (retired)",
+      "forge.evolutionaryscale.ai": "HTTP 410 Gone (retired)",
+      "router.huggingface.co_esmfold_v1": "HTTP 401 Unauthorized (token required)",
+      "api-inference.huggingface.co": "DNS failure",
+      "api.colabfold.com": "connection timeout",
+      "app.tamarind.bio": "HTTP 404 Not Found",
+      "ncbi_cdd_bwrpsb_cgi": "reCAPTCHA-gated (skipped per policy)",
+      "ebi_iprscan5": "HTTP 400 temporary IP rate-limit block after 29 completed (31 submitted) EBI HMMER v1 phmmer jobs",
+      "ncbi_blast_nr": "queued with RTOE=21,867 s (Status=WAITING across all checks; superseded by 29 completed of 31 submitted EBI HMMER v1 searches)",
+      "local_folding_hardware": "8 GB RAM Apple Silicon cannot run ESMFold/Boltz-2 locally"
+    },
+    "twostep_structural_bridge": "Because direct de novo folding of L1 proteins was unavailable, Foldseek was executed on precomputed AlphaFoldDB models of L1's closest sequence/HMM relatives (GBH21712.1 = AF-A0A2V0RJW6-F1 and GBH21828.1 = AF-A0A2V0RH22-F1), plus cellular hit controls (A0A3G4VJU5, A0A7R8WLR7, A0A811K8E7).",
+    "afdb_plddt_qc_monttinen_2026": {
+      "A0A2V0RJW6_GBH21712": {
+        "full_1_504": {
+          "n_res": 504,
+          "mean_plddt": 65.79,
+          "pct_lt50": 37.5,
+          "pct_lt70": 49.2,
+          "pct_ge80": 42.9
+        },
+        "nterm_1_160": {
+          "n_res": 160,
+          "mean_plddt": 60.29,
+          "pct_lt50": 50.0,
+          "pct_lt70": 60.0,
+          "pct_ge80": 34.4
+        },
+        "fingers_161_242": {
+          "n_res": 82,
+          "mean_plddt": 77.9,
+          "pct_lt50": 13.4,
+          "pct_lt70": 26.8,
+          "pct_ge80": 61.0
+        },
+        "palm_CAB_243_402": {
+          "n_res": 160,
+          "mean_plddt": 82.01,
+          "pct_lt50": 0.6,
+          "pct_lt70": 17.5,
+          "pct_ge80": 69.4
+        },
+        "core_161_402": {
+          "n_res": 242,
+          "mean_plddt": 80.62,
+          "pct_lt50": 5.0,
+          "pct_lt70": 20.7,
+          "pct_ge80": 66.5
+        },
+        "cterm_403_504": {
+          "n_res": 102,
+          "mean_plddt": 39.22,
+          "pct_lt50": 95.1,
+          "pct_lt70": 100.0,
+          "pct_ge80": 0.0
+        }
+      },
+      "A0A2V0RH22_GBH21828": {
+        "full_1_499": {
+          "n_res": 499,
+          "mean_plddt": 57.0,
+          "pct_lt50": 48.3,
+          "pct_lt70": 66.5,
+          "pct_ge80": 23.8
+        },
+        "palm_CAB_241_400": {
+          "n_res": 160,
+          "mean_plddt": 69.46,
+          "pct_lt50": 23.8,
+          "pct_lt70": 42.5,
+          "pct_ge80": 42.5
+        }
+      },
+      "A0A3G4VJU5_Vibrio_repeat_ctrl": {
+        "n_res": 945,
+        "mean_plddt": 38.11,
+        "pct_lt50": 80.5,
+        "pct_lt70": 94.5,
+        "pct_ge80": 3.1
+      },
+      "A0A7R8WLR7_Cyprideis_ANK_ctrl": {
+        "n_res": 1009,
+        "mean_plddt": 89.08,
+        "pct_lt50": 4.2,
+        "pct_lt70": 10.3,
+        "pct_ge80": 85.4
+      },
+      "A0A811K8E7_Bursaphelenchus_PR5_ctrl": {
+        "n_res": 298,
+        "mean_plddt": 88.44,
+        "pct_lt50": 7.7,
+        "pct_lt70": 12.4,
+        "pct_ge80": 84.2
+      }
+    },
+    "foldseek_3diaa_afdb_hits": {
+      "A0A2V0RJW6": {
+        "afdb50": [
+          {
+            "target": "AF-A0A2V0RH22-F1-model_v6 Capsid protein",
+            "prob": 1,
+            "evalue": 9.465e-61,
+            "score": 2112,
+            "seqId": 72.2,
+            "alnLength": 500,
+            "qStartPos": 6,
+            "qEndPos": 503,
+            "tStartPos": 1,
+            "tEndPos": 499,
+            "tLen": 499,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "viral metagenome",
+            "description": "AF-A0A2V0RH22-F1-model_v6 Capsid protein"
+          },
+          {
+            "target": "AF-A0A177AYH8-F1-model_v6 RNA-dependent RNA polymerase alsuviricetes domain-containing protein (Fragment)",
+            "prob": 0.923,
+            "evalue": 0.04825,
+            "score": 69,
+            "seqId": 8.1,
+            "alnLength": 282,
+            "qStartPos": 141,
+            "qEndPos": 383,
+            "tStartPos": 10,
+            "tEndPos": 255,
+            "tLen": 359,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Intoshia linei",
+            "description": "AF-A0A177AYH8-F1-model_v6 RNA-dependent RNA polymerase alsuviricetes domain-containing protein (Fragment)"
+          },
+          {
+            "target": "AF-A0A202DPW6-F1-model_v6 Uncharacterized protein (Fragment)",
+            "prob": 0.692,
+            "evalue": 4.258,
+            "score": 57,
+            "seqId": 18.7,
+            "alnLength": 48,
+            "qStartPos": 45,
+            "qEndPos": 92,
+            "tStartPos": 94,
+            "tEndPos": 138,
+            "tLen": 157,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "bacterium F11",
+            "description": "AF-A0A202DPW6-F1-model_v6 Uncharacterized protein (Fragment)"
+          },
+          {
+            "target": "AF-A0AAW8N8R2-F1-model_v6 Glycosyltransferase involved in cell wall biosynthesis",
+            "prob": 0.663,
+            "evalue": 6.429,
+            "score": 56,
+            "seqId": 22.9,
+            "alnLength": 48,
+            "qStartPos": 287,
+            "qEndPos": 332,
+            "tStartPos": 191,
+            "tEndPos": 236,
+            "tLen": 355,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Pseudarthrobacter oxydans",
+            "description": "AF-A0AAW8N8R2-F1-model_v6 Glycosyltransferase involved in cell wall biosynthesis"
+          },
+          {
+            "target": "AF-A0A1Q6YW20-F1-model_v6 Uncharacterized protein",
+            "prob": 0.632,
+            "evalue": 7.504,
+            "score": 55,
+            "seqId": 21,
+            "alnLength": 38,
+            "qStartPos": 52,
+            "qEndPos": 89,
+            "tStartPos": 22,
+            "tEndPos": 59,
+            "tLen": 126,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Candidatus Rokubacteria bacterium 13_2_20CM_2_64_8",
+            "description": "AF-A0A1Q6YW20-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "target": "AF-A0A927KY46-F1-model_v6 Uncharacterized protein",
+            "prob": 0.505,
+            "evalue": 1.175,
+            "score": 51,
+            "seqId": 15.1,
+            "alnLength": 66,
+            "qStartPos": 41,
+            "qEndPos": 93,
+            "tStartPos": 108,
+            "tEndPos": 170,
+            "tLen": 209,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Agrobacterium sp. AGB01",
+            "description": "AF-A0A927KY46-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "target": "AF-A0A0L6JMC1-F1-model_v6 PCRF domain protein",
+            "prob": 0.473,
+            "evalue": 7.504,
+            "score": 50,
+            "seqId": 25,
+            "alnLength": 36,
+            "qStartPos": 52,
+            "qEndPos": 87,
+            "tStartPos": 223,
+            "tEndPos": 254,
+            "tLen": 352,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Pseudobacteroides cellulosolvens ATCC 35603 = DSM 2933",
+            "description": "AF-A0A0L6JMC1-F1-model_v6 PCRF domain protein"
+          },
+          {
+            "target": "AF-A0A9D6TS26-F1-model_v6 Uncharacterized protein",
+            "prob": 0.442,
+            "evalue": 7.504,
+            "score": 49,
+            "seqId": 20.6,
+            "alnLength": 58,
+            "qStartPos": 50,
+            "qEndPos": 93,
+            "tStartPos": 22,
+            "tEndPos": 79,
+            "tLen": 129,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Candidatus Rokuibacteriota bacterium",
+            "description": "AF-A0A9D6TS26-F1-model_v6 Uncharacterized protein"
+          }
+        ],
+        "bfvd_v3": [
+          {
+            "target": "A0A860PI23 VP1",
+            "prob": 0.984,
+            "evalue": 0.003664,
+            "score": 80,
+            "seqId": 13,
+            "alnLength": 315,
+            "qStartPos": 248,
+            "qEndPos": 504,
+            "tStartPos": 400,
+            "tEndPos": 676,
+            "tLen": 677,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Chicken proventricular necrosis virus",
+            "description": "A0A860PI23 VP1"
+          },
+          {
+            "target": "Q82732 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)",
+            "prob": 0.984,
+            "evalue": 0.02593,
+            "score": 80,
+            "seqId": 16.3,
+            "alnLength": 208,
+            "qStartPos": 249,
+            "qEndPos": 409,
+            "tStartPos": 317,
+            "tEndPos": 512,
+            "tLen": 845,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious pancreatic necrosis virus",
+            "description": "Q82732 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)"
+          },
+          {
+            "target": "H9N9Z3 VP1",
+            "prob": 0.981,
+            "evalue": 0.008794,
+            "score": 79,
+            "seqId": 10.5,
+            "alnLength": 246,
+            "qStartPos": 194,
+            "qEndPos": 390,
+            "tStartPos": 75,
+            "tEndPos": 289,
+            "tLen": 334,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious bursal disease virus",
+            "description": "H9N9Z3 VP1"
+          },
+          {
+            "target": "A0A1B2AQB8 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)",
+            "prob": 0.978,
+            "evalue": 0.03355,
+            "score": 78,
+            "seqId": 16.4,
+            "alnLength": 207,
+            "qStartPos": 250,
+            "qEndPos": 409,
+            "tStartPos": 318,
+            "tEndPos": 512,
+            "tLen": 845,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious pancreatic necrosis virus",
+            "description": "A0A1B2AQB8 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)"
+          },
+          {
+            "target": "A0A1B2AQD8 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)",
+            "prob": 0.975,
+            "evalue": 0.03532,
+            "score": 77,
+            "seqId": 16.4,
+            "alnLength": 207,
+            "qStartPos": 250,
+            "qEndPos": 409,
+            "tStartPos": 318,
+            "tEndPos": 512,
+            "tLen": 845,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious pancreatic necrosis virus",
+            "description": "A0A1B2AQD8 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)"
+          },
+          {
+            "target": "Q5U7X4 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)",
+            "prob": 0.975,
+            "evalue": 0.03355,
+            "score": 77,
+            "seqId": 16.4,
+            "alnLength": 207,
+            "qStartPos": 250,
+            "qEndPos": 409,
+            "tStartPos": 318,
+            "tEndPos": 512,
+            "tLen": 845,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious pancreatic necrosis virus",
+            "description": "Q5U7X4 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)"
+          },
+          {
+            "target": "Q8BAD2 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)",
+            "prob": 0.971,
+            "evalue": 0.04122,
+            "score": 76,
+            "seqId": 16.4,
+            "alnLength": 207,
+            "qStartPos": 250,
+            "qEndPos": 409,
+            "tStartPos": 318,
+            "tEndPos": 512,
+            "tLen": 845,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious pancreatic necrosis virus",
+            "description": "Q8BAD2 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)"
+          },
+          {
+            "target": "A0A5B8AE70 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)",
+            "prob": 0.967,
+            "evalue": 0.03915,
+            "score": 75,
+            "seqId": 13.7,
+            "alnLength": 211,
+            "qStartPos": 250,
+            "qEndPos": 409,
+            "tStartPos": 318,
+            "tEndPos": 510,
+            "tLen": 844,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious pancreatic necrosis virus",
+            "description": "A0A5B8AE70 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)"
+          }
+        ],
+        "cath50": [
+          {
+            "target": "af_Q9CAA6_1_302_2.130.10.10",
+            "prob": 0.179,
+            "evalue": 3.569,
+            "score": 38,
+            "seqId": 23.3,
+            "alnLength": 30,
+            "qStartPos": 64,
+            "qEndPos": 93,
+            "tStartPos": 237,
+            "tEndPos": 266,
+            "tLen": 302,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Arabidopsis thaliana",
+            "description": "af_Q9CAA6_1_302_2.130.10.10"
+          },
+          {
+            "target": "af_Q5ADP5_25_231_3.90.79.10",
+            "prob": 0.126,
+            "evalue": 1.412,
+            "score": 34,
+            "seqId": 12.7,
+            "alnLength": 47,
+            "qStartPos": 47,
+            "qEndPos": 92,
+            "tStartPos": 9,
+            "tEndPos": 54,
+            "tLen": 207,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Candida albicans",
+            "description": "af_Q5ADP5_25_231_3.90.79.10"
+          },
+          {
+            "target": "af_A0A1D6MR41_1626_1717_3.30.310.10",
+            "prob": 0.106,
+            "evalue": 0.8886,
+            "score": 32,
+            "seqId": 14.2,
+            "alnLength": 70,
+            "qStartPos": 28,
+            "qEndPos": 93,
+            "tStartPos": 1,
+            "tEndPos": 69,
+            "tLen": 92,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Propioniferax innocua",
+            "description": "af_A0A1D6MR41_1626_1717_3.30.310.10"
+          },
+          {
+            "target": "af_Q4DTT7_374_484_2.30.29.30",
+            "prob": 0.106,
+            "evalue": 5.673,
+            "score": 32,
+            "seqId": 24,
+            "alnLength": 25,
+            "qStartPos": 64,
+            "qEndPos": 88,
+            "tStartPos": 52,
+            "tEndPos": 76,
+            "tLen": 111,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Trypanosoma cruzi",
+            "description": "af_Q4DTT7_374_484_2.30.29.30"
+          },
+          {
+            "target": "af_B1WC10_225_380_2.130.10.10",
+            "prob": 0.09,
+            "evalue": 9.494,
+            "score": 30,
+            "seqId": 8.5,
+            "alnLength": 35,
+            "qStartPos": 53,
+            "qEndPos": 87,
+            "tStartPos": 32,
+            "tEndPos": 65,
+            "tLen": 156,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Rattus norvegicus",
+            "description": "af_B1WC10_225_380_2.130.10.10"
+          },
+          {
+            "target": "af_A0A1D6E3C1_444_645_3.40.50.1820",
+            "prob": 0.09,
+            "evalue": 6.621,
+            "score": 30,
+            "seqId": 3.7,
+            "alnLength": 27,
+            "qStartPos": 62,
+            "qEndPos": 88,
+            "tStartPos": 6,
+            "tEndPos": 32,
+            "tLen": 202,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Propioniferax innocua",
+            "description": "af_A0A1D6E3C1_444_645_3.40.50.1820"
+          },
+          {
+            "target": "af_P24555_408_681_3.40.50.1820",
+            "prob": 0.09,
+            "evalue": 5.388,
+            "score": 30,
+            "seqId": 12.5,
+            "alnLength": 32,
+            "qStartPos": 57,
+            "qEndPos": 88,
+            "tStartPos": 1,
+            "tEndPos": 30,
+            "tLen": 274,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Escherichia coli",
+            "description": "af_P24555_408_681_3.40.50.1820"
+          },
+          {
+            "target": "5uw6B01",
+            "prob": 0.09,
+            "evalue": 1.566,
+            "score": 30,
+            "seqId": 11.4,
+            "alnLength": 70,
+            "qStartPos": 19,
+            "qEndPos": 88,
+            "tStartPos": 55,
+            "tEndPos": 110,
+            "tLen": 368,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Gypsophila vaccaria",
+            "description": "5uw6B01"
+          }
+        ],
+        "pdb100": [
+          {
+            "target": "3zed-assembly3.cif.gz_A X-ray structure of the birnavirus VP1-VP3 complex",
+            "prob": 0.99,
+            "evalue": 0.005597,
+            "score": 83,
+            "seqId": 14.9,
+            "alnLength": 227,
+            "qStartPos": 243,
+            "qEndPos": 402,
+            "tStartPos": 281,
+            "tEndPos": 492,
+            "tLen": 765,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious pancreatic necrosis virus",
+            "description": "3zed-assembly3.cif.gz_A X-ray structure of the birnavirus VP1-VP3 complex"
+          },
+          {
+            "target": "2yi8-assembly5.cif.gz_E Structure of the RNA polymerase VP1 from Infectious Pancreatic Necrosis Virus",
+            "prob": 0.988,
+            "evalue": 0.004326,
+            "score": 82,
+            "seqId": 14.5,
+            "alnLength": 303,
+            "qStartPos": 179,
+            "qEndPos": 402,
+            "tStartPos": 223,
+            "tEndPos": 497,
+            "tLen": 771,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious pancreatic necrosis virus",
+            "description": "2yi8-assembly5.cif.gz_E Structure of the RNA polymerase VP1 from Infectious Pancreatic Necrosis Virus"
+          },
+          {
+            "target": "3zed-assembly1.cif.gz_B X-ray structure of the birnavirus VP1-VP3 complex",
+            "prob": 0.967,
+            "evalue": 0.00845,
+            "score": 75,
+            "seqId": 14.5,
+            "alnLength": 227,
+            "qStartPos": 243,
+            "qEndPos": 402,
+            "tStartPos": 281,
+            "tEndPos": 492,
+            "tLen": 766,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious pancreatic necrosis virus",
+            "description": "3zed-assembly1.cif.gz_B X-ray structure of the birnavirus VP1-VP3 complex"
+          },
+          {
+            "target": "2yib-assembly4.cif.gz_D Structure of the RNA polymerase VP1 from Infectious Pancreatic Necrosis Virus",
+            "prob": 0.961,
+            "evalue": 0.006204,
+            "score": 74,
+            "seqId": 13.5,
+            "alnLength": 222,
+            "qStartPos": 251,
+            "qEndPos": 402,
+            "tStartPos": 296,
+            "tEndPos": 509,
+            "tLen": 761,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious pancreatic necrosis virus",
+            "description": "2yib-assembly4.cif.gz_D Structure of the RNA polymerase VP1 from Infectious Pancreatic Necrosis Virus"
+          },
+          {
+            "target": "2qj1-assembly1.cif.gz_A Crystal structure of infectious bursal disease virus VP1 polymerase incubated with an oligopeptide mimicking the VP3 C-terminus",
+            "prob": 0.747,
+            "evalue": 0.0165,
+            "score": 59,
+            "seqId": 11.7,
+            "alnLength": 545,
+            "qStartPos": 3,
+            "qEndPos": 402,
+            "tStartPos": 11,
+            "tEndPos": 497,
+            "tLen": 767,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious bursal disease virus",
+            "description": "2qj1-assembly1.cif.gz_A Crystal structure of infectious bursal disease virus VP1 polymerase incubated with an oligopeptide mimicking the VP3 C-terminus"
+          },
+          {
+            "target": "2r72-assembly1.cif.gz_A Crystal structure of infectious bursal disease virus VP1 polymerase, incubated with Mg2+ ion.",
+            "prob": 0.692,
+            "evalue": 0.01738,
+            "score": 57,
+            "seqId": 10,
+            "alnLength": 548,
+            "qStartPos": 1,
+            "qEndPos": 409,
+            "tStartPos": 8,
+            "tEndPos": 490,
+            "tLen": 765,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious bursal disease virus",
+            "description": "2r72-assembly1.cif.gz_A Crystal structure of infectious bursal disease virus VP1 polymerase, incubated with Mg2+ ion."
+          },
+          {
+            "target": "5uw5-assembly1.cif.gz_A PCY1 H695A Variant in Complex with Follower Peptide",
+            "prob": 0.106,
+            "evalue": 6.827,
+            "score": 32,
+            "seqId": 7.6,
+            "alnLength": 26,
+            "qStartPos": 63,
+            "qEndPos": 88,
+            "tStartPos": 414,
+            "tEndPos": 439,
+            "tLen": 696,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Gypsophila vaccaria",
+            "description": "5uw5-assembly1.cif.gz_A PCY1 H695A Variant in Complex with Follower Peptide"
+          },
+          {
+            "target": "5o3u-assembly2.cif.gz_B Structural characterization of the fast and promiscuous macrocyclase from plant - PCY1-S562A bound to Presegetalin F1",
+            "prob": 0.106,
+            "evalue": 6.827,
+            "score": 32,
+            "seqId": 7.6,
+            "alnLength": 26,
+            "qStartPos": 63,
+            "qEndPos": 88,
+            "tStartPos": 420,
+            "tEndPos": 445,
+            "tLen": 703,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Gypsophila vaccaria",
+            "description": "5o3u-assembly2.cif.gz_B Structural characterization of the fast and promiscuous macrocyclase from plant - PCY1-S562A bound to Presegetalin F1"
+          }
+        ]
+      },
+      "A0A2V0RH22": {
+        "afdb50": [
+          {
+            "target": "AF-A0A2V0RH22-F1-model_v6 Capsid protein",
+            "prob": 1,
+            "evalue": 6.632e-93,
+            "score": 4203,
+            "seqId": 100,
+            "alnLength": 499,
+            "qStartPos": 1,
+            "qEndPos": 499,
+            "tStartPos": 1,
+            "tEndPos": 499,
+            "tLen": 499,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "viral metagenome",
+            "description": "AF-A0A2V0RH22-F1-model_v6 Capsid protein"
+          },
+          {
+            "target": "AF-A0A177AYH8-F1-model_v6 RNA-dependent RNA polymerase alsuviricetes domain-containing protein (Fragment)",
+            "prob": 0.967,
+            "evalue": 0.008064,
+            "score": 75,
+            "seqId": 8.7,
+            "alnLength": 298,
+            "qStartPos": 136,
+            "qEndPos": 390,
+            "tStartPos": 10,
+            "tEndPos": 264,
+            "tLen": 359,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Intoshia linei",
+            "description": "AF-A0A177AYH8-F1-model_v6 RNA-dependent RNA polymerase alsuviricetes domain-containing protein (Fragment)"
+          },
+          {
+            "target": "AF-A0A438HBI4-F1-model_v6 Transposon TX1 uncharacterized 149 kDa protein",
+            "prob": 0.537,
+            "evalue": 1.046,
+            "score": 52,
+            "seqId": 8.5,
+            "alnLength": 163,
+            "qStartPos": 150,
+            "qEndPos": 306,
+            "tStartPos": 200,
+            "tEndPos": 340,
+            "tLen": 711,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Vitis vinifera",
+            "description": "AF-A0A438HBI4-F1-model_v6 Transposon TX1 uncharacterized 149 kDa protein"
+          },
+          {
+            "target": "AF-A0A392THL3-F1-model_v6 Uncharacterized protein",
+            "prob": 0.382,
+            "evalue": 9.919,
+            "score": 47,
+            "seqId": 13.9,
+            "alnLength": 43,
+            "qStartPos": 285,
+            "qEndPos": 327,
+            "tStartPos": 12,
+            "tEndPos": 50,
+            "tLen": 53,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Trifolium medium",
+            "description": "AF-A0A392THL3-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "target": "AF-A0A1I7D525-F1-model_v6 Uncharacterized protein",
+            "prob": 0.326,
+            "evalue": 3.306,
+            "score": 45,
+            "seqId": 27.2,
+            "alnLength": 44,
+            "qStartPos": 45,
+            "qEndPos": 87,
+            "tStartPos": 4,
+            "tEndPos": 47,
+            "tLen": 89,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Sedimentitalea nanhaiensis",
+            "description": "AF-A0A1I7D525-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "target": "AF-A0A7W1C0G9-F1-model_v6 Reverse transcriptase domain-containing protein (Fragment)",
+            "prob": 0.301,
+            "evalue": 0.3486,
+            "score": 44,
+            "seqId": 10.3,
+            "alnLength": 309,
+            "qStartPos": 12,
+            "qEndPos": 304,
+            "tStartPos": 351,
+            "tEndPos": 582,
+            "tLen": 1111,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Pyrinomonadaceae bacterium",
+            "description": "AF-A0A7W1C0G9-F1-model_v6 Reverse transcriptase domain-containing protein (Fragment)"
+          },
+          {
+            "target": "AF-A0A8H8QYN1-F1-model_v6 Reverse transcriptase domain-containing protein",
+            "prob": 0.277,
+            "evalue": 2.826,
+            "score": 43,
+            "seqId": 12.5,
+            "alnLength": 207,
+            "qStartPos": 81,
+            "qEndPos": 282,
+            "tStartPos": 165,
+            "tEndPos": 343,
+            "tLen": 620,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Lachnellula hyalina",
+            "description": "AF-A0A8H8QYN1-F1-model_v6 Reverse transcriptase domain-containing protein"
+          },
+          {
+            "target": "AF-A0A8J5N436-F1-model_v6 Protein kinase domain-containing protein",
+            "prob": 0.233,
+            "evalue": 2.978,
+            "score": 41,
+            "seqId": 15.8,
+            "alnLength": 101,
+            "qStartPos": 1,
+            "qEndPos": 98,
+            "tStartPos": 41,
+            "tEndPos": 118,
+            "tLen": 210,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Homarus americanus",
+            "description": "AF-A0A8J5N436-F1-model_v6 Protein kinase domain-containing protein"
+          }
+        ],
+        "bfvd_v3": [
+          {
+            "target": "A0A7L9CQE6 RNA-dependent RNA polymerase",
+            "prob": 0.984,
+            "evalue": 0.002201,
+            "score": 80,
+            "seqId": 12.5,
+            "alnLength": 310,
+            "qStartPos": 137,
+            "qEndPos": 394,
+            "tStartPos": 65,
+            "tEndPos": 329,
+            "tLen": 443,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Negelike-virus whitefly2",
+            "description": "A0A7L9CQE6 RNA-dependent RNA polymerase"
+          },
+          {
+            "target": "A0A860PI23 VP1",
+            "prob": 0.949,
+            "evalue": 0.01693,
+            "score": 72,
+            "seqId": 14.6,
+            "alnLength": 212,
+            "qStartPos": 223,
+            "qEndPos": 405,
+            "tStartPos": 387,
+            "tEndPos": 574,
+            "tLen": 677,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Chicken proventricular necrosis virus",
+            "description": "A0A860PI23 VP1"
+          },
+          {
+            "target": "A0A1L3KK25 RdRp catalytic domain-containing protein",
+            "prob": 0.933,
+            "evalue": 0.004123,
+            "score": 70,
+            "seqId": 10.7,
+            "alnLength": 327,
+            "qStartPos": 136,
+            "qEndPos": 397,
+            "tStartPos": 309,
+            "tEndPos": 593,
+            "tLen": 709,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Hubei negev-like virus 1",
+            "description": "A0A1L3KK25 RdRp catalytic domain-containing protein"
+          },
+          {
+            "target": "H9N9Z3 VP1",
+            "prob": 0.872,
+            "evalue": 0.01057,
+            "score": 65,
+            "seqId": 9.6,
+            "alnLength": 413,
+            "qStartPos": 50,
+            "qEndPos": 396,
+            "tStartPos": 4,
+            "tEndPos": 311,
+            "tLen": 334,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious bursal disease virus",
+            "description": "H9N9Z3 VP1"
+          },
+          {
+            "target": "A0A7L9CQ98 RNA-dependent RNA polymerase",
+            "prob": 0.872,
+            "evalue": 0.01607,
+            "score": 65,
+            "seqId": 11.3,
+            "alnLength": 282,
+            "qStartPos": 143,
+            "qEndPos": 378,
+            "tStartPos": 69,
+            "tEndPos": 311,
+            "tLen": 443,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Negelike-virus whitefly1",
+            "description": "A0A7L9CQ98 RNA-dependent RNA polymerase"
+          },
+          {
+            "target": "A0A5B8AEA8 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)",
+            "prob": 0.817,
+            "evalue": 0.1783,
+            "score": 62,
+            "seqId": 13.2,
+            "alnLength": 219,
+            "qStartPos": 245,
+            "qEndPos": 396,
+            "tStartPos": 318,
+            "tEndPos": 518,
+            "tLen": 844,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious pancreatic necrosis virus",
+            "description": "A0A5B8AEA8 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)"
+          },
+          {
+            "target": "A0A4P8PJ90 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)",
+            "prob": 0.817,
+            "evalue": 0.03172,
+            "score": 62,
+            "seqId": 11.4,
+            "alnLength": 297,
+            "qStartPos": 166,
+            "qEndPos": 396,
+            "tStartPos": 270,
+            "tEndPos": 518,
+            "tLen": 856,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Lates calcarifer birnavirus",
+            "description": "A0A4P8PJ90 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)"
+          },
+          {
+            "target": "A0A5B8AE70 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)",
+            "prob": 0.772,
+            "evalue": 0.1979,
+            "score": 60,
+            "seqId": 13.6,
+            "alnLength": 219,
+            "qStartPos": 245,
+            "qEndPos": 396,
+            "tStartPos": 318,
+            "tEndPos": 518,
+            "tLen": 844,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious pancreatic necrosis virus",
+            "description": "A0A5B8AE70 RNA-directed RNA polymerase (EC 2.7.7.48) (Protein VP1)"
+          }
+        ],
+        "pdb100": [
+          {
+            "target": "2r72-assembly1.cif.gz_A Crystal structure of infectious bursal disease virus VP1 polymerase, incubated with Mg2+ ion.",
+            "prob": 0.569,
+            "evalue": 0.03437,
+            "score": 53,
+            "seqId": 10.9,
+            "alnLength": 301,
+            "qStartPos": 162,
+            "qEndPos": 396,
+            "tStartPos": 247,
+            "tEndPos": 496,
+            "tLen": 765,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious bursal disease virus",
+            "description": "2r72-assembly1.cif.gz_A Crystal structure of infectious bursal disease virus VP1 polymerase, incubated with Mg2+ ion."
+          },
+          {
+            "target": "2pgg-assembly1.cif.gz_A Crystal Structure of a Birnavirus (IBDV) RNA-dependent RNA Polymerase VP1",
+            "prob": 0.537,
+            "evalue": 0.07149,
+            "score": 52,
+            "seqId": 13.4,
+            "alnLength": 231,
+            "qStartPos": 231,
+            "qEndPos": 396,
+            "tStartPos": 288,
+            "tEndPos": 501,
+            "tLen": 765,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious bursal disease virus",
+            "description": "2pgg-assembly1.cif.gz_A Crystal Structure of a Birnavirus (IBDV) RNA-dependent RNA Polymerase VP1"
+          },
+          {
+            "target": "3zed-assembly1.cif.gz_B X-ray structure of the birnavirus VP1-VP3 complex",
+            "prob": 0.537,
+            "evalue": 0.2381,
+            "score": 52,
+            "seqId": 14.4,
+            "alnLength": 222,
+            "qStartPos": 244,
+            "qEndPos": 396,
+            "tStartPos": 291,
+            "tEndPos": 492,
+            "tLen": 766,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious pancreatic necrosis virus",
+            "description": "3zed-assembly1.cif.gz_B X-ray structure of the birnavirus VP1-VP3 complex"
+          },
+          {
+            "target": "2yi8-assembly5.cif.gz_E Structure of the RNA polymerase VP1 from Infectious Pancreatic Necrosis Virus",
+            "prob": 0.411,
+            "evalue": 0.1651,
+            "score": 48,
+            "seqId": 12.7,
+            "alnLength": 219,
+            "qStartPos": 244,
+            "qEndPos": 396,
+            "tStartPos": 296,
+            "tEndPos": 497,
+            "tLen": 771,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious pancreatic necrosis virus",
+            "description": "2yi8-assembly5.cif.gz_E Structure of the RNA polymerase VP1 from Infectious Pancreatic Necrosis Virus"
+          },
+          {
+            "target": "2r70-assembly1.cif.gz_A Crystal structure of infectious bursal disease virus VP1 polymerase, cocrystallized with an oligopeptide mimicking the VP3 C-terminus.",
+            "prob": 0.382,
+            "evalue": 0.06784,
+            "score": 47,
+            "seqId": 10.8,
+            "alnLength": 304,
+            "qStartPos": 162,
+            "qEndPos": 396,
+            "tStartPos": 240,
+            "tEndPos": 489,
+            "tLen": 752,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious bursal disease virus",
+            "description": "2r70-assembly1.cif.gz_A Crystal structure of infectious bursal disease virus VP1 polymerase, cocrystallized with an oligopeptide mimicking the VP3 C-terminus."
+          },
+          {
+            "target": "3zed-assembly3.cif.gz_A X-ray structure of the birnavirus VP1-VP3 complex",
+            "prob": 0.382,
+            "evalue": 0.1833,
+            "score": 47,
+            "seqId": 12.7,
+            "alnLength": 219,
+            "qStartPos": 244,
+            "qEndPos": 396,
+            "tStartPos": 291,
+            "tEndPos": 492,
+            "tLen": 765,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Infectious pancreatic necrosis virus",
+            "description": "3zed-assembly3.cif.gz_A X-ray structure of the birnavirus VP1-VP3 complex"
+          },
+          {
+            "target": "2xhv-assembly2.cif.gz_B HCV-J4 NS5B Polymerase Point Mutant Orthorhombic Crystal Form",
+            "prob": 0.15,
+            "evalue": 0.7143,
+            "score": 36,
+            "seqId": 8.4,
+            "alnLength": 177,
+            "qStartPos": 137,
+            "qEndPos": 301,
+            "tStartPos": 58,
+            "tEndPos": 209,
+            "tLen": 563,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Hepacivirus hominis",
+            "description": "2xhv-assembly2.cif.gz_B HCV-J4 NS5B Polymerase Point Mutant Orthorhombic Crystal Form"
+          },
+          {
+            "target": "2r78-assembly1.cif.gz_A Crystal structure of a domain of the sensory box sensor histidine kinase/response regulator from Geobacter sulfurreducens",
+            "prob": 0.116,
+            "evalue": 3.257,
+            "score": 33,
+            "seqId": 20.5,
+            "alnLength": 34,
+            "qStartPos": 55,
+            "qEndPos": 88,
+            "tStartPos": 75,
+            "tEndPos": 106,
+            "tLen": 114,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Geobacter sulfurreducens PCA",
+            "description": "2r78-assembly1.cif.gz_A Crystal structure of a domain of the sensory box sensor histidine kinase/response regulator from Geobacter sulfurreducens"
+          }
+        ]
+      },
+      "A0A7R8WLR7": {
+        "afdb50": [
+          {
+            "target": "AF-A0AAD9LU52-F1-model_v6 Ankyrin-1",
+            "prob": 1,
+            "evalue": 2.36e-53,
+            "score": 2206,
+            "seqId": 26.9,
+            "alnLength": 1166,
+            "qStartPos": 13,
+            "qEndPos": 970,
+            "tStartPos": 29,
+            "tEndPos": 1193,
+            "tLen": 1201,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Phytophthora citrophthora",
+            "description": "AF-A0AAD9LU52-F1-model_v6 Ankyrin-1"
+          },
+          {
+            "target": "AF-A0AAV1HGZ8-F1-model_v6 Serine/threonine-protein phosphatase 6 regulatory ankyrin repeat subunit A isoform X2",
+            "prob": 1,
+            "evalue": 6.683e-53,
+            "score": 2205,
+            "seqId": 29.1,
+            "alnLength": 1029,
+            "qStartPos": 1,
+            "qEndPos": 1009,
+            "tStartPos": 42,
+            "tEndPos": 1051,
+            "tLen": 1093,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Xyrichtys novacula",
+            "description": "AF-A0AAV1HGZ8-F1-model_v6 Serine/threonine-protein phosphatase 6 regulatory ankyrin repeat subunit A isoform X2"
+          },
+          {
+            "target": "AF-A0A7R9BZ60-F1-model_v6 Uncharacterized protein",
+            "prob": 1,
+            "evalue": 8.396e-34,
+            "score": 2081,
+            "seqId": 44.4,
+            "alnLength": 500,
+            "qStartPos": 485,
+            "qEndPos": 976,
+            "tStartPos": 10,
+            "tEndPos": 508,
+            "tLen": 508,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Notodromas monacha",
+            "description": "AF-A0A7R9BZ60-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "target": "AF-A0ABD0KYD5-F1-model_v6 Uncharacterized protein",
+            "prob": 1,
+            "evalue": 1.065e-43,
+            "score": 1831,
+            "seqId": 31,
+            "alnLength": 806,
+            "qStartPos": 81,
+            "qEndPos": 875,
+            "tStartPos": 11,
+            "tEndPos": 800,
+            "tLen": 809,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Batillaria attramentaria",
+            "description": "AF-A0ABD0KYD5-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "target": "AF-A0A1Z5L3G2-F1-model_v6 Alpha-latrotoxin (Fragment)",
+            "prob": 1,
+            "evalue": 2.336e-41,
+            "score": 1788,
+            "seqId": 28.4,
+            "alnLength": 853,
+            "qStartPos": 11,
+            "qEndPos": 824,
+            "tStartPos": 8,
+            "tEndPos": 827,
+            "tLen": 828,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Ornithodoros moubata",
+            "description": "AF-A0A1Z5L3G2-F1-model_v6 Alpha-latrotoxin (Fragment)"
+          },
+          {
+            "target": "AF-A0A913HX41-F1-model_v6 ANK_REP_REGION domain-containing protein",
+            "prob": 1,
+            "evalue": 1.991e-46,
+            "score": 1726,
+            "seqId": 30.4,
+            "alnLength": 1007,
+            "qStartPos": 48,
+            "qEndPos": 1009,
+            "tStartPos": 36,
+            "tEndPos": 935,
+            "tLen": 1792,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Strongyloides stercoralis",
+            "description": "AF-A0A913HX41-F1-model_v6 ANK_REP_REGION domain-containing protein"
+          },
+          {
+            "target": "AF-A0A5N4A8Z1-F1-model_v6 Uncharacterized protein",
+            "prob": 1,
+            "evalue": 1.086e-51,
+            "score": 1715,
+            "seqId": 26.9,
+            "alnLength": 961,
+            "qStartPos": 10,
+            "qEndPos": 970,
+            "tStartPos": 291,
+            "tEndPos": 1237,
+            "tLen": 1240,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Photinus pyralis",
+            "description": "AF-A0A5N4A8Z1-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "target": "AF-A0A3D8S806-F1-model_v6 Uncharacterized protein",
+            "prob": 1,
+            "evalue": 4.319e-32,
+            "score": 1666,
+            "seqId": 41,
+            "alnLength": 521,
+            "qStartPos": 450,
+            "qEndPos": 969,
+            "tStartPos": 16,
+            "tEndPos": 522,
+            "tLen": 523,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Coleophoma cylindrospora",
+            "description": "AF-A0A3D8S806-F1-model_v6 Uncharacterized protein"
+          }
+        ],
+        "bfvd_v3": [
+          {
+            "target": "A0A1B2LRP2 Ankyrin repeat family protein",
+            "prob": 1,
+            "evalue": 7.971e-43,
+            "score": 1609,
+            "seqId": 26.4,
+            "alnLength": 997,
+            "qStartPos": 6,
+            "qEndPos": 988,
+            "tStartPos": 26,
+            "tEndPos": 856,
+            "tLen": 866,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Wolbachia phage WO",
+            "description": "A0A1B2LRP2 Ankyrin repeat family protein"
+          },
+          {
+            "target": "G8ECF2 Ankyrin repeat-containing protein",
+            "prob": 1,
+            "evalue": 1.745e-24,
+            "score": 1178,
+            "seqId": 20.1,
+            "alnLength": 726,
+            "qStartPos": 375,
+            "qEndPos": 979,
+            "tStartPos": 26,
+            "tEndPos": 737,
+            "tLen": 808,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Acanthamoeba castellanii mamavirus",
+            "description": "G8ECF2 Ankyrin repeat-containing protein"
+          },
+          {
+            "target": "J3IZJ2 Ankyrin containing protein",
+            "prob": 1,
+            "evalue": 1.745e-24,
+            "score": 1178,
+            "seqId": 20.1,
+            "alnLength": 726,
+            "qStartPos": 375,
+            "qEndPos": 979,
+            "tStartPos": 26,
+            "tEndPos": 737,
+            "tLen": 808,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Acanthamoeba polyphaga lentillevirus",
+            "description": "J3IZJ2 Ankyrin containing protein"
+          },
+          {
+            "target": "E9P605 Ankyrin repeat protein",
+            "prob": 1,
+            "evalue": 7.242e-36,
+            "score": 1178,
+            "seqId": 23.5,
+            "alnLength": 1065,
+            "qStartPos": 15,
+            "qEndPos": 994,
+            "tStartPos": 11,
+            "tEndPos": 946,
+            "tLen": 946,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Wolbachia endosymbiont wVitA of Nasonia vitripennis phage WOVitA1",
+            "description": "E9P605 Ankyrin repeat protein"
+          },
+          {
+            "target": "V5L5T9 Ankyrin repeat-containing protein",
+            "prob": 1,
+            "evalue": 1.811e-24,
+            "score": 1167,
+            "seqId": 20.1,
+            "alnLength": 735,
+            "qStartPos": 366,
+            "qEndPos": 979,
+            "tStartPos": 17,
+            "tEndPos": 737,
+            "tLen": 808,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Hirudovirus strain Sangsue",
+            "description": "V5L5T9 Ankyrin repeat-containing protein"
+          },
+          {
+            "target": "A0A8A5IYZ8 Ankyrin repeat-containing protein",
+            "prob": 1,
+            "evalue": 2.349e-24,
+            "score": 1165,
+            "seqId": 20.1,
+            "alnLength": 734,
+            "qStartPos": 366,
+            "qEndPos": 979,
+            "tStartPos": 17,
+            "tEndPos": 737,
+            "tLen": 808,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Mimivirus sp. 'reunion'",
+            "description": "A0A8A5IYZ8 Ankyrin repeat-containing protein"
+          },
+          {
+            "target": "A0A1B2LRP7 Ankyrin repeat with PRANC domain protein",
+            "prob": 1,
+            "evalue": 2.209e-35,
+            "score": 1158,
+            "seqId": 25,
+            "alnLength": 996,
+            "qStartPos": 48,
+            "qEndPos": 988,
+            "tStartPos": 11,
+            "tEndPos": 936,
+            "tLen": 946,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Wolbachia phage WO",
+            "description": "A0A1B2LRP7 Ankyrin repeat with PRANC domain protein"
+          },
+          {
+            "target": "E9P653 Ankyrin repeat protein",
+            "prob": 1,
+            "evalue": 2.209e-35,
+            "score": 1158,
+            "seqId": 25,
+            "alnLength": 996,
+            "qStartPos": 48,
+            "qEndPos": 988,
+            "tStartPos": 11,
+            "tEndPos": 936,
+            "tLen": 946,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Wolbachia endosymbiont wVitB of Nasonia vitripennis phage WOVitB",
+            "description": "E9P653 Ankyrin repeat protein"
+          }
+        ],
+        "cath50": [
+          {
+            "target": "5y4fA00",
+            "prob": 1,
+            "evalue": 1.013e-22,
+            "score": 1351,
+            "seqId": 38.5,
+            "alnLength": 384,
+            "qStartPos": 488,
+            "qEndPos": 871,
+            "tStartPos": 3,
+            "tEndPos": 385,
+            "tLen": 415,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Homo sapiens",
+            "description": "5y4fA00"
+          },
+          {
+            "target": "5y4eA00",
+            "prob": 1,
+            "evalue": 1.035e-12,
+            "score": 805,
+            "seqId": 39.4,
+            "alnLength": 223,
+            "qStartPos": 551,
+            "qEndPos": 773,
+            "tStartPos": 11,
+            "tEndPos": 233,
+            "tLen": 234,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Homo sapiens",
+            "description": "5y4eA00"
+          },
+          {
+            "target": "af_Q9W0T5_64_438_1.25.40.20",
+            "prob": 1,
+            "evalue": 1.864e-15,
+            "score": 802,
+            "seqId": 28.5,
+            "alnLength": 361,
+            "qStartPos": 529,
+            "qEndPos": 875,
+            "tStartPos": 14,
+            "tEndPos": 364,
+            "tLen": 375,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Drosophila melanogaster",
+            "description": "af_Q9W0T5_64_438_1.25.40.20"
+          },
+          {
+            "target": "af_A0A1D6EHA9_38_479_1.25.40.20",
+            "prob": 1,
+            "evalue": 1.291e-13,
+            "score": 725,
+            "seqId": 23,
+            "alnLength": 417,
+            "qStartPos": 488,
+            "qEndPos": 842,
+            "tStartPos": 10,
+            "tEndPos": 421,
+            "tLen": 442,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Propioniferax innocua",
+            "description": "af_A0A1D6EHA9_38_479_1.25.40.20"
+          },
+          {
+            "target": "af_A0A679L8N8_42_484_1.25.40.20",
+            "prob": 1,
+            "evalue": 1.796e-15,
+            "score": 691,
+            "seqId": 19.7,
+            "alnLength": 502,
+            "qStartPos": 523,
+            "qEndPos": 1000,
+            "tStartPos": 5,
+            "tEndPos": 443,
+            "tLen": 443,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Caenorhabditis elegans",
+            "description": "af_A0A679L8N8_42_484_1.25.40.20"
+          },
+          {
+            "target": "af_A0A0N7KSJ1_4_397_1.25.40.20",
+            "prob": 1,
+            "evalue": 2.255e-13,
+            "score": 675,
+            "seqId": 23.4,
+            "alnLength": 379,
+            "qStartPos": 456,
+            "qEndPos": 809,
+            "tStartPos": 2,
+            "tEndPos": 361,
+            "tLen": 394,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Oryza sativa",
+            "description": "af_A0A0N7KSJ1_4_397_1.25.40.20"
+          },
+          {
+            "target": "4o60B00",
+            "prob": 1,
+            "evalue": 2.938e-11,
+            "score": 664,
+            "seqId": 38.5,
+            "alnLength": 223,
+            "qStartPos": 754,
+            "qEndPos": 976,
+            "tStartPos": 6,
+            "tEndPos": 227,
+            "tLen": 228,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "unclassified",
+            "description": "4o60B00"
+          },
+          {
+            "target": "4uucA00",
+            "prob": 1,
+            "evalue": 2.538e-10,
+            "score": 633,
+            "seqId": 31.3,
+            "alnLength": 223,
+            "qStartPos": 13,
+            "qEndPos": 234,
+            "tStartPos": 2,
+            "tEndPos": 219,
+            "tLen": 221,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Homo sapiens",
+            "description": "4uucA00"
+          }
+        ],
+        "pdb100": [
+          {
+            "target": "4rlv-assembly1.cif.gz_A Crystal Structure of AnkB 24 Ankyrin Repeats in Complex with AnkR Autoinhibition Segment",
+            "prob": 1,
+            "evalue": 5.596e-45,
+            "score": 1864,
+            "seqId": 35.6,
+            "alnLength": 799,
+            "qStartPos": 81,
+            "qEndPos": 871,
+            "tStartPos": 57,
+            "tEndPos": 837,
+            "tLen": 838,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Mus musculus",
+            "description": "4rlv-assembly1.cif.gz_A Crystal Structure of AnkB 24 Ankyrin Repeats in Complex with AnkR Autoinhibition Segment"
+          },
+          {
+            "target": "8cs9-assembly1.cif.gz_A Composite reconstruction of Class 1 of the erythrocyte ankyrin-1 complex",
+            "prob": 1,
+            "evalue": 7.534e-45,
+            "score": 1796,
+            "seqId": 31.4,
+            "alnLength": 864,
+            "qStartPos": 12,
+            "qEndPos": 875,
+            "tStartPos": 3,
+            "tEndPos": 782,
+            "tLen": 796,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Homo sapiens",
+            "description": "8cs9-assembly1.cif.gz_A Composite reconstruction of Class 1 of the erythrocyte ankyrin-1 complex"
+          },
+          {
+            "target": "5y4d-assembly1.cif.gz_A Crystal Structure of AnkB Ankyrin Repeats in Complex with AnkR/AnkB Chimeric Autoinhibition Segment",
+            "prob": 1,
+            "evalue": 1.196e-37,
+            "score": 1603,
+            "seqId": 34.3,
+            "alnLength": 708,
+            "qStartPos": 79,
+            "qEndPos": 769,
+            "tStartPos": 46,
+            "tEndPos": 694,
+            "tLen": 695,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Mus musculus",
+            "description": "5y4d-assembly1.cif.gz_A Crystal Structure of AnkB Ankyrin Repeats in Complex with AnkR/AnkB Chimeric Autoinhibition Segment"
+          },
+          {
+            "target": "6mol-assembly1.cif.gz_A Monoextended DARPin M_R12 complex with EpoR",
+            "prob": 1,
+            "evalue": 3.089e-28,
+            "score": 1521,
+            "seqId": 37.8,
+            "alnLength": 483,
+            "qStartPos": 490,
+            "qEndPos": 972,
+            "tStartPos": 6,
+            "tEndPos": 450,
+            "tLen": 452,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "synthetic construct",
+            "description": "6mol-assembly1.cif.gz_A Monoextended DARPin M_R12 complex with EpoR"
+          },
+          {
+            "target": "5vkq-assembly1.cif.gz_A Structure of a mechanotransduction ion channel Drosophila NOMPC in nanodisc",
+            "prob": 1,
+            "evalue": 3.506e-38,
+            "score": 1444,
+            "seqId": 26.6,
+            "alnLength": 1019,
+            "qStartPos": 10,
+            "qEndPos": 968,
+            "tStartPos": 6,
+            "tEndPos": 1006,
+            "tLen": 1499,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Drosophila melanogaster",
+            "description": "5vkq-assembly1.cif.gz_A Structure of a mechanotransduction ion channel Drosophila NOMPC in nanodisc"
+          },
+          {
+            "target": "5y4f-assembly2.cif.gz_B Crystal Structure of AnkB Ankyrin Repeats R13-24 in complex with autoinhibition segment AI-c",
+            "prob": 1,
+            "evalue": 4.531e-23,
+            "score": 1354,
+            "seqId": 37.9,
+            "alnLength": 393,
+            "qStartPos": 488,
+            "qEndPos": 880,
+            "tStartPos": 3,
+            "tEndPos": 394,
+            "tLen": 413,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Homo sapiens",
+            "description": "5y4f-assembly2.cif.gz_B Crystal Structure of AnkB Ankyrin Repeats R13-24 in complex with autoinhibition segment AI-c"
+          },
+          {
+            "target": "5y4f-assembly1.cif.gz_A Crystal Structure of AnkB Ankyrin Repeats R13-24 in complex with autoinhibition segment AI-c",
+            "prob": 1,
+            "evalue": 1.283e-22,
+            "score": 1351,
+            "seqId": 38.5,
+            "alnLength": 384,
+            "qStartPos": 488,
+            "qEndPos": 871,
+            "tStartPos": 3,
+            "tEndPos": 385,
+            "tLen": 415,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Homo sapiens",
+            "description": "5y4f-assembly1.cif.gz_A Crystal Structure of AnkB Ankyrin Repeats R13-24 in complex with autoinhibition segment AI-c"
+          },
+          {
+            "target": "7tw6-assembly1.cif.gz_G Cryo-EM structure of human ankyrin complex (B4P1A1) from red blood cell",
+            "prob": 1,
+            "evalue": 1.17e-30,
+            "score": 1320,
+            "seqId": 36.2,
+            "alnLength": 627,
+            "qStartPos": 246,
+            "qEndPos": 872,
+            "tStartPos": 4,
+            "tEndPos": 616,
+            "tLen": 635,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Homo sapiens",
+            "description": "7tw6-assembly1.cif.gz_G Cryo-EM structure of human ankyrin complex (B4P1A1) from red blood cell"
+          }
+        ]
+      },
+      "A0A811K8E7": {
+        "bfvd_v3": [
+          {
+            "target": "A0A481YYU5 Uncharacterized protein",
+            "prob": 1,
+            "evalue": 6.539e-06,
+            "score": 226,
+            "seqId": 19.1,
+            "alnLength": 204,
+            "qStartPos": 146,
+            "qEndPos": 288,
+            "tStartPos": 80,
+            "tEndPos": 281,
+            "tLen": 289,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Marseillevirus LCMAC202",
+            "description": "A0A481YYU5 Uncharacterized protein"
+          },
+          {
+            "target": "A0A481YRY5 Uncharacterized protein",
+            "prob": 1,
+            "evalue": 1.11e-05,
+            "score": 222,
+            "seqId": 14.4,
+            "alnLength": 194,
+            "qStartPos": 155,
+            "qEndPos": 288,
+            "tStartPos": 67,
+            "tEndPos": 260,
+            "tLen": 269,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Iridovirus LCIVAC01",
+            "description": "A0A481YRY5 Uncharacterized protein"
+          },
+          {
+            "target": "A0A481Z8M6 Uncharacterized protein",
+            "prob": 1,
+            "evalue": 0.0005299,
+            "score": 167,
+            "seqId": 8.7,
+            "alnLength": 218,
+            "qStartPos": 148,
+            "qEndPos": 288,
+            "tStartPos": 54,
+            "tEndPos": 267,
+            "tLen": 279,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Pithovirus LCPAC304",
+            "description": "A0A481Z8M6 Uncharacterized protein"
+          },
+          {
+            "target": "A0A3G5AEJ5 Pathogenesis-related protein 5-like",
+            "prob": 1,
+            "evalue": 0.0006549,
+            "score": 151,
+            "seqId": 10.1,
+            "alnLength": 216,
+            "qStartPos": 19,
+            "qEndPos": 144,
+            "tStartPos": 63,
+            "tEndPos": 277,
+            "tLen": 277,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Satyrvirus sp.",
+            "description": "A0A3G5AEJ5 Pathogenesis-related protein 5-like"
+          },
+          {
+            "target": "B5LW99 Putative thaumatin/PR5-like protein",
+            "prob": 1,
+            "evalue": 0.0002525,
+            "score": 147,
+            "seqId": 18,
+            "alnLength": 155,
+            "qStartPos": 151,
+            "qEndPos": 254,
+            "tStartPos": 20,
+            "tEndPos": 172,
+            "tLen": 372,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Feldmannia species virus",
+            "description": "B5LW99 Putative thaumatin/PR5-like protein"
+          },
+          {
+            "target": "A0A6N1NDM3 Uncharacterized protein",
+            "prob": 1,
+            "evalue": 0.0001082,
+            "score": 140,
+            "seqId": 14.9,
+            "alnLength": 194,
+            "qStartPos": 133,
+            "qEndPos": 276,
+            "tStartPos": 209,
+            "tEndPos": 393,
+            "tLen": 505,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Tupanvirus deep ocean",
+            "description": "A0A6N1NDM3 Uncharacterized protein"
+          },
+          {
+            "target": "A0A6N1NQK4 Thaumatin domain-containing protein",
+            "prob": 1,
+            "evalue": 5.157e-05,
+            "score": 138,
+            "seqId": 15.8,
+            "alnLength": 196,
+            "qStartPos": 133,
+            "qEndPos": 276,
+            "tStartPos": 202,
+            "tEndPos": 386,
+            "tLen": 498,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Tupanvirus soda lake",
+            "description": "A0A6N1NQK4 Thaumatin domain-containing protein"
+          },
+          {
+            "target": "A0A6G8MXQ0 Transmembrane protein",
+            "prob": 1,
+            "evalue": 0.0003658,
+            "score": 131,
+            "seqId": 8.7,
+            "alnLength": 182,
+            "qStartPos": 149,
+            "qEndPos": 298,
+            "tStartPos": 2,
+            "tEndPos": 165,
+            "tLen": 363,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Cedratvirus kamchatka",
+            "description": "A0A6G8MXQ0 Transmembrane protein"
+          }
+        ],
+        "pdb100": [
+          {
+            "target": "7vcg-assembly1.cif.gz_A Thaumatin protected by alginate gel",
+            "prob": 1,
+            "evalue": 2.841e-07,
+            "score": 280,
+            "seqId": 17.1,
+            "alnLength": 210,
+            "qStartPos": 18,
+            "qEndPos": 145,
+            "tStartPos": 1,
+            "tEndPos": 204,
+            "tLen": 205,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Thaumatococcus daniellii",
+            "description": "7vcg-assembly1.cif.gz_A Thaumatin protected by alginate gel"
+          },
+          {
+            "target": "1thu-assembly1.cif.gz_A THE STRUCTURES OF THREE CRYSTAL FORMS OF THE SWEET PROTEIN THAUMATIN",
+            "prob": 1,
+            "evalue": 3.903e-07,
+            "score": 280,
+            "seqId": 17.9,
+            "alnLength": 212,
+            "qStartPos": 18,
+            "qEndPos": 145,
+            "tStartPos": 1,
+            "tEndPos": 205,
+            "tLen": 207,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Thaumatococcus daniellii",
+            "description": "1thu-assembly1.cif.gz_A THE STRUCTURES OF THREE CRYSTAL FORMS OF THE SWEET PROTEIN THAUMATIN"
+          },
+          {
+            "target": "1aun-assembly1.cif.gz_A PATHOGENESIS-RELATED PROTEIN 5D FROM NICOTIANA TABACUM",
+            "prob": 1,
+            "evalue": 1.251e-06,
+            "score": 275,
+            "seqId": 16.6,
+            "alnLength": 210,
+            "qStartPos": 18,
+            "qEndPos": 146,
+            "tStartPos": 2,
+            "tEndPos": 207,
+            "tLen": 208,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Nicotiana tabacum",
+            "description": "1aun-assembly1.cif.gz_A PATHOGENESIS-RELATED PROTEIN 5D FROM NICOTIANA TABACUM"
+          },
+          {
+            "target": "3x3s-assembly1.cif.gz_A Recombinant thaumatin in the presence of 1.5M PST at 293K",
+            "prob": 1,
+            "evalue": 2.068e-07,
+            "score": 274,
+            "seqId": 17.6,
+            "alnLength": 210,
+            "qStartPos": 18,
+            "qEndPos": 145,
+            "tStartPos": 1,
+            "tEndPos": 205,
+            "tLen": 207,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Thaumatococcus daniellii",
+            "description": "3x3s-assembly1.cif.gz_A Recombinant thaumatin in the presence of 1.5M PST at 293K"
+          },
+          {
+            "target": "5fid-assembly1.cif.gz_B Crystal structure of the protein elicitor MoHrip2 from Magnaporthe oryzae",
+            "prob": 1,
+            "evalue": 9.344e-08,
+            "score": 273,
+            "seqId": 21,
+            "alnLength": 138,
+            "qStartPos": 17,
+            "qEndPos": 144,
+            "tStartPos": 1,
+            "tEndPos": 134,
+            "tLen": 135,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Pyricularia oryzae",
+            "description": "5fid-assembly1.cif.gz_B Crystal structure of the protein elicitor MoHrip2 from Magnaporthe oryzae"
+          },
+          {
+            "target": "1z3q-assembly1.cif.gz_A Resolution of the structure of the allergenic and antifungal banana fruit thaumatin-like protein at 1.7A",
+            "prob": 1,
+            "evalue": 2.299e-07,
+            "score": 273,
+            "seqId": 19,
+            "alnLength": 205,
+            "qStartPos": 18,
+            "qEndPos": 144,
+            "tStartPos": 1,
+            "tEndPos": 199,
+            "tLen": 200,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Musa acuminata",
+            "description": "1z3q-assembly1.cif.gz_A Resolution of the structure of the allergenic and antifungal banana fruit thaumatin-like protein at 1.7A"
+          },
+          {
+            "target": "5yyr-assembly1.cif.gz_A Structure K106A thaumatin",
+            "prob": 1,
+            "evalue": 4.824e-07,
+            "score": 273,
+            "seqId": 17,
+            "alnLength": 211,
+            "qStartPos": 18,
+            "qEndPos": 145,
+            "tStartPos": 1,
+            "tEndPos": 205,
+            "tLen": 207,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Thaumatococcus daniellii",
+            "description": "5yyr-assembly1.cif.gz_A Structure K106A thaumatin"
+          },
+          {
+            "target": "5yyp-assembly1.cif.gz_A Structure K137A thaumatin",
+            "prob": 1,
+            "evalue": 2.694e-07,
+            "score": 269,
+            "seqId": 17.6,
+            "alnLength": 210,
+            "qStartPos": 18,
+            "qEndPos": 145,
+            "tStartPos": 1,
+            "tEndPos": 205,
+            "tLen": 207,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Thaumatococcus daniellii",
+            "description": "5yyp-assembly1.cif.gz_A Structure K137A thaumatin"
+          }
+        ]
+      },
+      "A0A3G4VJU5": {
+        "afdb50": [
+          {
+            "target": "AF-A0A3G4VJU5-F1-model_v6 Uncharacterized protein",
+            "prob": 1,
+            "evalue": 0,
+            "score": 5211,
+            "seqId": 100,
+            "alnLength": 945,
+            "qStartPos": 1,
+            "qEndPos": 945,
+            "tStartPos": 1,
+            "tEndPos": 945,
+            "tLen": 945,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Vibrio mediterranei",
+            "description": "AF-A0A3G4VJU5-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "target": "AF-A0A6A5GI20-F1-model_v6 DUF38 domain-containing protein",
+            "prob": 0.601,
+            "evalue": 1.905,
+            "score": 54,
+            "seqId": 13,
+            "alnLength": 46,
+            "qStartPos": 281,
+            "qEndPos": 324,
+            "tStartPos": 271,
+            "tEndPos": 316,
+            "tLen": 316,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Caenorhabditis remanei",
+            "description": "AF-A0A6A5GI20-F1-model_v6 DUF38 domain-containing protein"
+          },
+          {
+            "target": "AF-A0A1N7HAL2-F1-model_v6 Uncharacterized protein",
+            "prob": 0.442,
+            "evalue": 1.611,
+            "score": 49,
+            "seqId": 13.1,
+            "alnLength": 122,
+            "qStartPos": 193,
+            "qEndPos": 310,
+            "tStartPos": 1,
+            "tEndPos": 110,
+            "tLen": 110,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Microbispora rosea",
+            "description": "AF-A0A1N7HAL2-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "target": "AF-A0A0M8XNN0-F1-model_v6 TesB-like acyl-CoA thioesterase 3",
+            "prob": 0.164,
+            "evalue": 4.413,
+            "score": 37,
+            "seqId": 10.5,
+            "alnLength": 57,
+            "qStartPos": 282,
+            "qEndPos": 338,
+            "tStartPos": 71,
+            "tEndPos": 127,
+            "tLen": 257,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Nocardiopsis sp. NRRL B-16309",
+            "description": "AF-A0A0M8XNN0-F1-model_v6 TesB-like acyl-CoA thioesterase 3"
+          },
+          {
+            "target": "AF-A0A0P1BAP6-F1-model_v6 Uncharacterized protein",
+            "prob": 0.15,
+            "evalue": 7.726,
+            "score": 36,
+            "seqId": 6.5,
+            "alnLength": 107,
+            "qStartPos": 254,
+            "qEndPos": 338,
+            "tStartPos": 1,
+            "tEndPos": 99,
+            "tLen": 239,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Ceraceosorus bombacis",
+            "description": "AF-A0A0P1BAP6-F1-model_v6 Uncharacterized protein"
+          },
+          {
+            "target": "AF-A0A4U0PKV4-F1-model_v6 histidine kinase",
+            "prob": 0.15,
+            "evalue": 2.384,
+            "score": 36,
+            "seqId": 14.7,
+            "alnLength": 68,
+            "qStartPos": 262,
+            "qEndPos": 317,
+            "tStartPos": 102,
+            "tEndPos": 169,
+            "tLen": 450,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Chitiniphilus eburneus",
+            "description": "AF-A0A4U0PKV4-F1-model_v6 histidine kinase"
+          },
+          {
+            "target": "AF-A0A261CFK1-F1-model_v6 F-box domain-containing protein (Fragment)",
+            "prob": 0.138,
+            "evalue": 6.176,
+            "score": 35,
+            "seqId": 15,
+            "alnLength": 93,
+            "qStartPos": 281,
+            "qEndPos": 355,
+            "tStartPos": 283,
+            "tEndPos": 372,
+            "tLen": 579,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Caenorhabditis latens",
+            "description": "AF-A0A261CFK1-F1-model_v6 F-box domain-containing protein (Fragment)"
+          },
+          {
+            "target": "AF-A0ABD5S043-F1-model_v6 HalOD1 output domain-containing protein",
+            "prob": 0.126,
+            "evalue": 8.642,
+            "score": 34,
+            "seqId": 4.7,
+            "alnLength": 42,
+            "qStartPos": 283,
+            "qEndPos": 322,
+            "tStartPos": 70,
+            "tEndPos": 111,
+            "tLen": 111,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Halobium palmae",
+            "description": "AF-A0ABD5S043-F1-model_v6 HalOD1 output domain-containing protein"
+          }
+        ],
+        "bfvd_v3": [],
+        "pdb100": [
+          {
+            "target": "7b70-assembly1.cif.gz_C TRAPPCore plus C8 (355-596) and C11 (1-718) from MiniTRAPPIII",
+            "prob": 0.116,
+            "evalue": 1.027,
+            "score": 33,
+            "seqId": 20,
+            "alnLength": 45,
+            "qStartPos": 261,
+            "qEndPos": 305,
+            "tStartPos": 45,
+            "tEndPos": 87,
+            "tLen": 145,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Drosophila melanogaster",
+            "description": "7b70-assembly1.cif.gz_C TRAPPCore plus C8 (355-596) and C11 (1-718) from MiniTRAPPIII"
+          },
+          {
+            "target": "6hwh-assembly1.cif.gz_X Structure of a functional obligate respiratory supercomplex from Mycobacterium smegmatis",
+            "prob": 0.106,
+            "evalue": 8.156,
+            "score": 32,
+            "seqId": 9.6,
+            "alnLength": 52,
+            "qStartPos": 105,
+            "qEndPos": 151,
+            "tStartPos": 91,
+            "tEndPos": 139,
+            "tLen": 139,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Mycolicibacterium smegmatis MC2 155",
+            "description": "6hwh-assembly1.cif.gz_X Structure of a functional obligate respiratory supercomplex from Mycobacterium smegmatis"
+          },
+          {
+            "target": "2zmv-assembly1.cif.gz_A Crystal structure of Synbindin",
+            "prob": 0.106,
+            "evalue": 2.011,
+            "score": 32,
+            "seqId": 15.3,
+            "alnLength": 26,
+            "qStartPos": 282,
+            "qEndPos": 307,
+            "tStartPos": 127,
+            "tEndPos": 152,
+            "tLen": 202,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Homo sapiens",
+            "description": "2zmv-assembly1.cif.gz_A Crystal structure of Synbindin"
+          },
+          {
+            "target": "3u12-assembly1.cif.gz_A The pleckstrin homology (PH) domain of USP37",
+            "prob": 0.098,
+            "evalue": 1.798,
+            "score": 31,
+            "seqId": 14.8,
+            "alnLength": 27,
+            "qStartPos": 282,
+            "qEndPos": 307,
+            "tStartPos": 61,
+            "tEndPos": 87,
+            "tLen": 104,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Homo sapiens",
+            "description": "3u12-assembly1.cif.gz_A The pleckstrin homology (PH) domain of USP37"
+          },
+          {
+            "target": "3nec-assembly1.cif.gz_A Crystal Structure of Toxoplasma gondii Profilin",
+            "prob": 0.09,
+            "evalue": 2.25,
+            "score": 30,
+            "seqId": 12,
+            "alnLength": 25,
+            "qStartPos": 283,
+            "qEndPos": 307,
+            "tStartPos": 114,
+            "tEndPos": 138,
+            "tLen": 162,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Toxoplasma gondii",
+            "description": "3nec-assembly1.cif.gz_A Crystal Structure of Toxoplasma gondii Profilin"
+          },
+          {
+            "target": "2j3t-assembly1.cif.gz_D The crystal structure of the bet3-trs33-bet5-trs23 complex.",
+            "prob": 0.09,
+            "evalue": 1.52,
+            "score": 30,
+            "seqId": 13.3,
+            "alnLength": 45,
+            "qStartPos": 262,
+            "qEndPos": 306,
+            "tStartPos": 114,
+            "tEndPos": 156,
+            "tLen": 210,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Homo sapiens",
+            "description": "2j3t-assembly1.cif.gz_D The crystal structure of the bet3-trs33-bet5-trs23 complex."
+          },
+          {
+            "target": "6czi-assembly2.cif.gz_B Structure of a redesigned beta barrel, mFAP1, bound to DFHBI",
+            "prob": 0.082,
+            "evalue": 5.829,
+            "score": 29,
+            "seqId": 16,
+            "alnLength": 25,
+            "qStartPos": 281,
+            "qEndPos": 305,
+            "tStartPos": 84,
+            "tEndPos": 108,
+            "tLen": 109,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "synthetic construct",
+            "description": "6czi-assembly2.cif.gz_B Structure of a redesigned beta barrel, mFAP1, bound to DFHBI"
+          },
+          {
+            "target": "2j3t-assembly1.cif.gz_C The crystal structure of the bet3-trs33-bet5-trs23 complex.",
+            "prob": 0.082,
+            "evalue": 1.7,
+            "score": 29,
+            "seqId": 14.5,
+            "alnLength": 48,
+            "qStartPos": 262,
+            "qEndPos": 306,
+            "tStartPos": 44,
+            "tEndPos": 87,
+            "tLen": 141,
+            "qTmScore": null,
+            "tTmScore": null,
+            "taxName": "Mus musculus",
+            "description": "2j3t-assembly1.cif.gz_C The crystal structure of the bet3-trs33-bet5-trs23 complex."
+          }
+        ]
+      }
+    },
+    "foldseek_tmalign_rjw6_full_pdb100": {
+      "pdb100": [
+        {
+          "target": "2qj1-assembly1.cif.gz_A Crystal structure of infectious bursal disease virus VP1 polymerase incubated with an oligopeptide mimicking the VP3 C-terminus",
+          "evalue_or_tm": 0.4239,
+          "prob": 0.442,
+          "score": 49,
+          "seq_id_pct": 5.4,
+          "aln_len": 678,
+          "q_range": "11-445",
+          "t_range": "64-664",
+          "tax": "Infectious bursal disease virus"
+        }
+      ]
+    },
+    "foldseek_tmalign_rjw6_core_161_402_pdb100": {
+      "pdb100": [
+        {
+          "target": "3zed-assembly3.cif.gz_A X-ray structure of the birnavirus VP1-VP3 complex",
+          "evalue_or_tm": 0.4217,
+          "prob": 0.795,
+          "score": 61,
+          "seq_id_pct": 9,
+          "aln_len": 341,
+          "q_range": "1-242",
+          "t_range": "184-492",
+          "tax": "Infectious pancreatic necrosis virus"
+        },
+        {
+          "target": "2yib-assembly4.cif.gz_D Structure of the RNA polymerase VP1 from Infectious Pancreatic Necrosis Virus",
+          "evalue_or_tm": 0.4201,
+          "prob": 0.772,
+          "score": 60,
+          "seq_id_pct": 9.7,
+          "aln_len": 337,
+          "q_range": "1-242",
+          "t_range": "206-509",
+          "tax": "Infectious pancreatic necrosis virus"
+        },
+        {
+          "target": "2pgg-assembly1.cif.gz_A Crystal Structure of a Birnavirus (IBDV) RNA-dependent RNA Polymerase VP1",
+          "evalue_or_tm": 0.4201,
+          "prob": 0.795,
+          "score": 61,
+          "seq_id_pct": 9.1,
+          "aln_len": 351,
+          "q_range": "1-242",
+          "t_range": "184-501",
+          "tax": "Infectious bursal disease virus"
+        },
+        {
+          "target": "2yi8-assembly5.cif.gz_E Structure of the RNA polymerase VP1 from Infectious Pancreatic Necrosis Virus",
+          "evalue_or_tm": 0.4195,
+          "prob": 0.795,
+          "score": 61,
+          "seq_id_pct": 9.5,
+          "aln_len": 344,
+          "q_range": "1-242",
+          "t_range": "188-497",
+          "tax": "Infectious pancreatic necrosis virus"
+        },
+        {
+          "target": "2qj1-assembly1.cif.gz_A Crystal structure of infectious bursal disease virus VP1 polymerase incubated with an oligopeptide mimicking the VP3 C-terminus",
+          "evalue_or_tm": 0.419,
+          "prob": 0.772,
+          "score": 60,
+          "seq_id_pct": 9.3,
+          "aln_len": 344,
+          "q_range": "1-242",
+          "t_range": "188-497",
+          "tax": "Infectious bursal disease virus"
+        },
+        {
+          "target": "2r70-assembly1.cif.gz_A Crystal structure of infectious bursal disease virus VP1 polymerase, cocrystallized with an oligopeptide mimicking the VP3 C-terminus.",
+          "evalue_or_tm": 0.4187,
+          "prob": 0.772,
+          "score": 60,
+          "seq_id_pct": 9.1,
+          "aln_len": 340,
+          "q_range": "1-242",
+          "t_range": "185-489",
+          "tax": "Infectious bursal disease virus"
+        },
+        {
+          "target": "3zed-assembly1.cif.gz_B X-ray structure of the birnavirus VP1-VP3 complex",
+          "evalue_or_tm": 0.4174,
+          "prob": 0.772,
+          "score": 60,
+          "seq_id_pct": 9.2,
+          "aln_len": 346,
+          "q_range": "1-242",
+          "t_range": "183-492",
+          "tax": "Infectious pancreatic necrosis virus"
+        },
+        {
+          "target": "2pus-assembly1.cif.gz_A Unprecedented activation mechanism of a non-canonical RNA-dependent RNA polymerase",
+          "evalue_or_tm": 0.413,
+          "prob": 0.747,
+          "score": 59,
+          "seq_id_pct": 8.3,
+          "aln_len": 349,
+          "q_range": "1-242",
+          "t_range": "183-496",
+          "tax": "Infectious bursal disease virus"
+        }
+      ]
+    },
+    "orf1_structural_conclusion": "Core L1 ORF1 (523-642 aa) remains largely sequence-orphan (0 hits in refprot/uniprot/mgnify30/pdb at E<=1e-2 for SRR25689500_22760; 0 hits vs GBH21711.1 via 10-seq HMM), apart from C-terminal CxxC-x12-H zinc-finger-like motifs in 3/10 complete genomes (1 strict canonical C2H2 + 2 C2H2-like) and ankyrin-like repeat signal at residues 6-126 of DRR851383_184289. Without de novo 3D structure prediction for L1 ORF1 itself, a divergent T=2 dsRNA capsid fold cannot be ruled out."
+  },
+  "synthesis_and_caveats": {
+    "rdrp_authenticity_verdict": "CONFIRMED bona fide viral right-hand RRM RdRp (Taraviricota-style cellular false positive excluded).",
+    "phylum_affinity_and_permutation": "Lineage 1 (canonical A-B-C, D-x4-E Motif A) bridges via L1b (SRR11829260_104685, DRR851383_184289) to three calibrated viral RdRp pHMM DBs (palm_annot PH5/PH12/PH16/PH30, RdRp-scan Kitrinoviricota/Pisuviricota, Olendraite77 Picornaviridae/Caliciviridae) and across all 17/17 members to a circularly permuted C-A-B sister clade of FLDS-purified marine microbial dsRNA viruses (Urayama et al. 2018, BDQA01000270.1/370.1), whose high-pLDDT palm domain (mean pLDDT 82.01, <50 0.6%) hits Birnaviridae VP1 RdRp X-ray crystal structures (3zed_A prob=0.990, 2yi8_E prob=0.988; core tmalign TM=0.4217 across top 8/8 Birnaviridae hits). Exact ICTV phylum placement remains open between Birnaviridae/Permutotetraviridae-like and Pisuviricota/Kitrinoviricota relatives.",
+    "host_interpretation_caveat": "Urayama et al. (2018) PRJDB5090 sampled oxygenated 0 m surface seawater (both <0.2 um extracellular virion filtrate and >0.2 um cellular fractions) dominated by marine bacteria, picoeukaryotes, and pelagic MGII/MGI archaea with 0 detectable Asgardarchaeota 16S rRNA across 1,292,660 Jam contigs, and canonical Birnaviridae infect eukaryotes; thus RdRp homology confirms viral dsRNA identity (not host assignment, which still depends on Pillars 1, 3, and 4).",
+    "tm_score_caveat": "Whole-core TM-score against Birnaviridae 3zed_A (TM=0.4217) sits below the 0.50 same-fold cutoff due to divergence and the C-A-B loop arrangement; structural assignment rests on convergent 3diaa (prob=0.990), top 8/8 tmalign hits, bfvd_v3 viral RdRps (prob=0.984), and residue-level Motif F/C/A/B superposition.",
+    "pdb_circular_permutation_bias_caveat": "Birnaviridae VP1 RdRps (e.g., 3zed_A, 2yi8_E, 2qj1_A) are virtually the only circularly permuted C-A-B RdRp crystal structures in PDB100. Because sequential Foldseek 3diaa and tmalign align residue order linearly, AF-A0A2V0RJW6-F1 (C-A-B) is structurally biased toward Birnaviridae VP1 over canonical A-B-C RdRp crystals; the 0.4217 (<0.50) core TM-score and this PDB representation bias preclude assigning Lineage 1 specifically to Birnaviridae based on Foldseek alone."
+  },
+  "prjdb5090_habitat_and_bdqa_translation_followup": {
+    "bioproject_metadata": {
+      "bioproject": "PRJDB5090 (NCBI numeric UID 474845)",
+      "assembly_biosample": "SAMD00078346 (Jam_RNA_virus; derived_from SAMD00057756 + SAMD00057757)",
+      "station_jam_coords_date": "Pacific Ocean coastal surface water, 35.199 N 139.392 E, depth 0 m, 2015-12-21",
+      "other_stations": "St73 (47.0122 N 160.0192 E), St79 (46.9718 N 166.7472 E), St97 (46.9859 N 179.4263 W), St122 (47.0035 N 151.4048 W); all depth 0 m pelagic surface seawater",
+      "filtration_and_library": "2 L surface seawater passed through 0.2 um filter into filter-trapped cellular fraction (Jam_Cell, SAMD00057757: DRR067252 dsRNA FLDS, DRR067253/254 rRNA-depleted ssRNA-Seq cDNA) and purified extracellular virus-particle filtrate (Jam_Flowthrough, SAMD00057756: DRR067250 dsRNA FLDS, DRR067251 ssRNA-Seq cDNA)",
+      "logan_s3_availability": "25/25 PRJDB5090 DRR runs (DRR067250..DRR067274) return HTTP 200 on Logan S3 (0.14-22.75 MB each)"
+    },
+    "jam_rrna_and_fraction_audit": {
+      "total_jam_contigs_scanned": 1292660,
+      "thresholds": "blastn E<=1e-10, alen>=120 bp, pident>=80% against 16-ref Bacteria/Archaea(MGI,MGII,Asgard MK-D1,Heimdall,Bathy,Sulfolobus)/Euk 18S+chloroplast panel",
+      "asgard_16s_hits_all_5_jam_runs": 0,
+      "pelagic_surface_archaea_detected": "Marine Group II Poseidoniales (DRR067253: 10, DRR067252: 3, DRR067251: 2) and Marine Group I Nitrosopumilus (DRR067253: 5, DRR067252: 5, DRR067251: 4, DRR067254: 1)",
+      "dominant_taxa_note": "Oxygenated 0 m surface seawater dominated by cyanobacteria/marine bacteria, marine picoeukaryotes (diatoms/dinoflagellates/prasinophytes), and pelagic MGII/MGI archaea; 0 Asgardarchaeota (MK-D1/Heimdall) detected (1 weak 203-bp 81.8% Bathyarchaeota-closest hit in DRR067252).",
+      "extracellular_and_pelagic_recovery": "BDQA01000270.1/370.1 appear in BOTH purified <0.2 um extracellular virion FLDS (DRR067250: 270 98.6%/643bp & 83.4%/1030bp; 370 94.6%/1561bp) AND >0.2 um intracellular FLDS (DRR067252: 270 96.6%/4093bp) plus pelagic St73 intracellular FLDS (DRR067257: 1 BDQA01000270.1 contig). Seven non-BDQA01 Jam contig hits (DRR067250: 2; DRR067252: 5; DRR067250_371558 and DRR067252_120749 both hit SRR26215706_105249 at 25.78%/225 aa) match L1 RdRps without matching BDQA01000270/370 (e.g., DRR067250_69016 [2,086 nt, GC 54.6%, extracellular] C-A-B ILGDD->DGVNWE->SGVWDT; DRR067252_87776 [1,075 nt, GC 50.0%] C-A-B ILGDD->DGANWE->SGVWDT; DRR067252_115277 [1,117 nt, GC 48.2%] C-A-B CLGDD->SGVWDT, E=8.0e-21).",
+      "per_run_jam": {
+        "DRR067250": {
+          "n_contigs": 406753,
+          "rrna_ge120bp_ge80id": {
+            "Bact_Ecoli_16S": 3,
+            "Euk_Scer_18S": 2,
+            "Bact_Roseobacter_16S": 1,
+            "Bact_Synechococcus_16S": 1,
+            "Euk_Ostreococcus_18S": 1
+          },
+          "archaea_hits": [],
+          "l1_detail": [
+            {
+              "contig": "DRR067250_69016",
+              "len_nt": 2086,
+              "top_l1_q": "L1_RDRP_FULL|SRR11829260_104685",
+              "pid": 27.703,
+              "alen": 296,
+              "ev": 7.81e-15,
+              "bdqa_match": ""
+            },
+            {
+              "contig": "DRR067250_290031",
+              "len_nt": 1584,
+              "top_l1_q": "L1_RDRP_FULL|SRR11829260_46916",
+              "pid": 26.484,
+              "alen": 219,
+              "ev": 2.4e-08,
+              "bdqa_match": "BDQA01000370.1\t94.619\t1561"
+            },
+            {
+              "contig": "DRR067250_144052",
+              "len_nt": 669,
+              "top_l1_q": "L1_RDRP_FULL|SRR11829260_104685",
+              "pid": 28.682,
+              "alen": 129,
+              "ev": 5.28e-08,
+              "bdqa_match": "BDQA01000270.1\t98.600\t643"
+            },
+            {
+              "contig": "DRR067250_371558",
+              "len_nt": 1160,
+              "top_l1_q": "L1_RDRP_FULL|SRR26215706_105249",
+              "pid": 25.778,
+              "alen": 225,
+              "ev": 5.07e-07,
+              "bdqa_match": ""
+            },
+            {
+              "contig": "DRR067250_287264",
+              "len_nt": 1071,
+              "top_l1_q": "L1_RDRP_FULL|SRR11829260_104685",
+              "pid": 23.232,
+              "alen": 297,
+              "ev": 4.93e-06,
+              "bdqa_match": "BDQA01000270.1\t83.398\t1030"
+            }
+          ]
+        },
+        "DRR067251": {
+          "n_contigs": 169345,
+          "rrna_ge120bp_ge80id": {
+            "Bact_Ecoli_16S": 14,
+            "Euk_Chloroplast_16S_diatom": 9,
+            "Bact_Roseobacter_16S": 8,
+            "Euk_Scer_18S": 6,
+            "Bact_Synechococcus_16S": 5,
+            "Bact_SAR11_Pelagibacter_16S": 5,
+            "Euk_Ostreococcus_18S": 4,
+            "Bact_Flavobacteria_Polaribacter_16S": 3,
+            "Euk_Thalassiosira_18S": 3,
+            "Euk_Dino_Symbiodinium_18S": 2,
+            "Arch_Nitrosopumilus_16S": 2,
+            "Arch_MGII_Poseidoniales_16S": 2
+          },
+          "archaea_hits": [
+            {
+              "contig": "DRR067251_103047",
+              "ref": "Arch_Nitrosopumilus_16S",
+              "pid": 99.535,
+              "alen": 215,
+              "evalue": 1.77e-109,
+              "qlen": 236
+            },
+            {
+              "contig": "DRR067251_121213",
+              "ref": "Arch_MGII_Poseidoniales_16S",
+              "pid": 87.986,
+              "alen": 591,
+              "evalue": 0.0,
+              "qlen": 589
+            },
+            {
+              "contig": "DRR067251_151946",
+              "ref": "Arch_Nitrosopumilus_16S",
+              "pid": 99.432,
+              "alen": 176,
+              "evalue": 1.93e-88,
+              "qlen": 177
+            },
+            {
+              "contig": "DRR067251_159087",
+              "ref": "Arch_MGII_Poseidoniales_16S",
+              "pid": 88.938,
+              "alen": 226,
+              "evalue": 2.33e-82,
+              "qlen": 224
+            }
+          ],
+          "l1_detail": []
+        },
+        "DRR067252": {
+          "n_contigs": 670748,
+          "rrna_ge120bp_ge80id": {
+            "Euk_Thalassiosira_18S": 11,
+            "Euk_Scer_18S": 8,
+            "Bact_Synechococcus_16S": 8,
+            "Euk_Ostreococcus_18S": 7,
+            "Euk_Chloroplast_16S_diatom": 7,
+            "Euk_Dino_Symbiodinium_18S": 6,
+            "Bact_Roseobacter_16S": 6,
+            "Arch_Nitrosopumilus_16S": 5,
+            "Bact_SAR11_Pelagibacter_16S": 4,
+            "Bact_Ecoli_16S": 4,
+            "Arch_MGII_Poseidoniales_16S": 3,
+            "Bact_Flavobacteria_Polaribacter_16S": 2,
+            "Arch_Bathyarchaeota_16S": 1
+          },
+          "archaea_hits": [
+            {
+              "contig": "DRR067252_96284",
+              "ref": "Arch_Nitrosopumilus_16S",
+              "pid": 98.298,
+              "alen": 235,
+              "evalue": 1.55e-116,
+              "qlen": 235
+            },
+            {
+              "contig": "DRR067252_109066",
+              "ref": "Arch_Bathyarchaeota_16S",
+              "pid": 81.773,
+              "alen": 203,
+              "evalue": 5.73e-54,
+              "qlen": 319
+            },
+            {
+              "contig": "DRR067252_119097",
+              "ref": "Arch_MGII_Poseidoniales_16S",
+              "pid": 93.818,
+              "alen": 275,
+              "evalue": 3.32e-120,
+              "qlen": 314
+            },
+            {
+              "contig": "DRR067252_182009",
+              "ref": "Arch_MGII_Poseidoniales_16S",
+              "pid": 90.043,
+              "alen": 231,
+              "evalue": 2.57e-88,
+              "qlen": 231
+            },
+            {
+              "contig": "DRR067252_183007",
+              "ref": "Arch_Nitrosopumilus_16S",
+              "pid": 99.13,
+              "alen": 345,
+              "evalue": 5.51e-177,
+              "qlen": 511
+            },
+            {
+              "contig": "DRR067252_209791",
+              "ref": "Arch_MGII_Poseidoniales_16S",
+              "pid": 83.412,
+              "alen": 211,
+              "evalue": 3.77e-60,
+              "qlen": 202
+            },
+            {
+              "contig": "DRR067252_360367",
+              "ref": "Arch_Nitrosopumilus_16S",
+              "pid": 97.596,
+              "alen": 208,
+              "evalue": 2.62e-100,
+              "qlen": 208
+            },
+            {
+              "contig": "DRR067252_397960",
+              "ref": "Arch_Nitrosopumilus_16S",
+              "pid": 100.0,
+              "alen": 325,
+              "evalue": 1.12e-170,
+              "qlen": 325
+            },
+            {
+              "contig": "DRR067252_401130",
+              "ref": "Arch_Nitrosopumilus_16S",
+              "pid": 99.448,
+              "alen": 362,
+              "evalue": 0.0,
+              "qlen": 362
+            }
+          ],
+          "l1_detail": [
+            {
+              "contig": "DRR067252_115277",
+              "len_nt": 1117,
+              "top_l1_q": "L1_RDRP_FULL|SRR11829260_104685",
+              "pid": 25.132,
+              "alen": 378,
+              "ev": 8.01e-21,
+              "bdqa_match": ""
+            },
+            {
+              "contig": "DRR067252_96808",
+              "len_nt": 4123,
+              "top_l1_q": "L1_RDRP_FULL|SRR11829260_104685",
+              "pid": 24.94,
+              "alen": 417,
+              "ev": 2.44e-15,
+              "bdqa_match": "BDQA01000270.1\t96.580\t4093"
+            },
+            {
+              "contig": "DRR067252_87776",
+              "len_nt": 1075,
+              "top_l1_q": "L1_RDRP_FULL|SRR11829260_104685",
+              "pid": 29.675,
+              "alen": 246,
+              "ev": 1.6e-13,
+              "bdqa_match": ""
+            },
+            {
+              "contig": "DRR067252_288577",
+              "len_nt": 769,
+              "top_l1_q": "L1_RDRP_FULL|SRR11829260_104685",
+              "pid": 27.869,
+              "alen": 183,
+              "ev": 8.23e-10,
+              "bdqa_match": ""
+            },
+            {
+              "contig": "DRR067252_120749",
+              "len_nt": 1141,
+              "top_l1_q": "L1_RDRP_FULL|SRR26215706_105249",
+              "pid": 25.778,
+              "alen": 225,
+              "ev": 1.29e-06,
+              "bdqa_match": ""
+            },
+            {
+              "contig": "DRR067252_364359",
+              "len_nt": 220,
+              "top_l1_q": "L1_RDRP_FULL|SRR11829260_104685",
+              "pid": 33.784,
+              "alen": 74,
+              "ev": 1.71e-06,
+              "bdqa_match": ""
+            }
+          ]
+        },
+        "DRR067253": {
+          "n_contigs": 42747,
+          "rrna_ge120bp_ge80id": {
+            "Bact_Synechococcus_16S": 16,
+            "Euk_Thalassiosira_18S": 13,
+            "Bact_Flavobacteria_Polaribacter_16S": 13,
+            "Euk_Dino_Symbiodinium_18S": 12,
+            "Bact_Ecoli_16S": 11,
+            "Arch_MGII_Poseidoniales_16S": 10,
+            "Bact_Roseobacter_16S": 9,
+            "Euk_Scer_18S": 8,
+            "Euk_Ostreococcus_18S": 8,
+            "Bact_SAR11_Pelagibacter_16S": 7,
+            "Euk_Chloroplast_16S_diatom": 6,
+            "Arch_Nitrosopumilus_16S": 5
+          },
+          "archaea_hits": [
+            {
+              "contig": "DRR067253_229",
+              "ref": "Arch_Nitrosopumilus_16S",
+              "pid": 97.934,
+              "alen": 484,
+              "evalue": 0.0,
+              "qlen": 484
+            },
+            {
+              "contig": "DRR067253_585",
+              "ref": "Arch_Nitrosopumilus_16S",
+              "pid": 100.0,
+              "alen": 142,
+              "evalue": 1.03e-71,
+              "qlen": 142
+            },
+            {
+              "contig": "DRR067253_1569",
+              "ref": "Arch_MGII_Poseidoniales_16S",
+              "pid": 84.211,
+              "alen": 152,
+              "evalue": 3.22e-42,
+              "qlen": 209
+            },
+            {
+              "contig": "DRR067253_2193",
+              "ref": "Arch_Nitrosopumilus_16S",
+              "pid": 98.869,
+              "alen": 442,
+              "evalue": 0.0,
+              "qlen": 441
+            },
+            {
+              "contig": "DRR067253_3967",
+              "ref": "Arch_Nitrosopumilus_16S",
+              "pid": 100.0,
+              "alen": 199,
+              "evalue": 1.68e-102,
+              "qlen": 199
+            },
+            {
+              "contig": "DRR067253_4686",
+              "ref": "Arch_MGII_Poseidoniales_16S",
+              "pid": 87.838,
+              "alen": 148,
+              "evalue": 1.58e-50,
+              "qlen": 148
+            },
+            {
+              "contig": "DRR067253_5093",
+              "ref": "Arch_MGII_Poseidoniales_16S",
+              "pid": 92.8,
+              "alen": 125,
+              "evalue": 4.61e-50,
+              "qlen": 125
+            },
+            {
+              "contig": "DRR067253_5179",
+              "ref": "Arch_MGII_Poseidoniales_16S",
+              "pid": 87.243,
+              "alen": 243,
+              "evalue": 2.01e-83,
+              "qlen": 235
+            },
+            {
+              "contig": "DRR067253_6210",
+              "ref": "Arch_MGII_Poseidoniales_16S",
+              "pid": 88.249,
+              "alen": 417,
+              "evalue": 1.78e-150,
+              "qlen": 418
+            },
+            {
+              "contig": "DRR067253_7004",
+              "ref": "Arch_Nitrosopumilus_16S",
+              "pid": 99.415,
+              "alen": 171,
+              "evalue": 1.1e-85,
+              "qlen": 193
+            },
+            {
+              "contig": "DRR067253_10747",
+              "ref": "Arch_MGII_Poseidoniales_16S",
+              "pid": 94.203,
+              "alen": 207,
+              "evalue": 1.92e-89,
+              "qlen": 211
+            },
+            {
+              "contig": "DRR067253_10803",
+              "ref": "Arch_MGII_Poseidoniales_16S",
+              "pid": 92.568,
+              "alen": 148,
+              "evalue": 9.34e-60,
+              "qlen": 148
+            }
+          ],
+          "l1_detail": []
+        },
+        "DRR067254": {
+          "n_contigs": 3067,
+          "rrna_ge120bp_ge80id": {
+            "Euk_Scer_18S": 8,
+            "Euk_Thalassiosira_18S": 8,
+            "Euk_Ostreococcus_18S": 2,
+            "Euk_Dino_Symbiodinium_18S": 1,
+            "Arch_Nitrosopumilus_16S": 1
+          },
+          "archaea_hits": [
+            {
+              "contig": "DRR067254_1196",
+              "ref": "Arch_Nitrosopumilus_16S",
+              "pid": 98.12,
+              "alen": 266,
+              "evalue": 1.11e-131,
+              "qlen": 266
+            }
+          ],
+          "l1_detail": []
+        }
+      }
+    },
+    "bdqa_translation_signals": {
+      "BDQA01000270.1_Jam_full_11": {
+        "len_nt": 4085,
+        "gc_pct": 51.02,
+        "overlapping_stop_start_couplings": [
+          {
+            "junction": "ORF1(TAA 2280..2282)->ORF3(ATG 2282..2284)",
+            "motif": "TAATG",
+            "overlap_nt": 1
+          },
+          {
+            "junction": "ORF3(TGA 2501..2503)->RdRp(ATG 2503..2505)",
+            "motif": "TGATG",
+            "overlap_nt": 1
+          }
+        ],
+        "orfs": [
+          {
+            "orf": "ORF1",
+            "coords_1based": "129..2282",
+            "len_aa_incl_stop": 718,
+            "start_codon": "ATG",
+            "stop_codon": "TAA",
+            "up_minus20_to_minus4": "CAATTGCTCAGTCTCA",
+            "has_GGTGA": false,
+            "has_AGGAG": false,
+            "has_GGAG_or_GAGGA": false,
+            "kozak_minus3": "C",
+            "kozak_plus4": "G",
+            "kozak_optimal_AG_G": false
+          },
+          {
+            "orf": "ORF2_s2s_no_inframe_ATG",
+            "coords_1based": "2053..2301",
+            "len_aa_incl_stop": 83,
+            "start_codon": "CCA",
+            "stop_codon": "TAC",
+            "up_minus20_to_minus4": "TACAATCTACCGCACC",
+            "has_GGTGA": false,
+            "has_AGGAG": false,
+            "has_GGAG_or_GAGGA": false,
+            "kozak_minus3": "T",
+            "kozak_plus4": "A",
+            "kozak_optimal_AG_G": false
+          },
+          {
+            "orf": "ORF3_ATG",
+            "coords_1based": "2282..2503",
+            "len_aa_incl_stop": 74,
+            "start_codon": "ATG",
+            "stop_codon": "TGA",
+            "up_minus20_to_minus4": "TCCGGTAGGAGGGAGG",
+            "has_GGTGA": false,
+            "has_AGGAG": true,
+            "has_GGAG_or_GAGGA": true,
+            "kozak_minus3": "C",
+            "kozak_plus4": "T",
+            "kozak_optimal_AG_G": false
+          },
+          {
+            "orf": "RdRp",
+            "coords_1based": "2503..4017",
+            "len_aa_incl_stop": 505,
+            "start_codon": "ATG",
+            "stop_codon": "TAG",
+            "up_minus20_to_minus4": "GAGAGGGATAGTGATG",
+            "has_GGTGA": false,
+            "has_AGGAG": false,
+            "has_GGAG_or_GAGGA": false,
+            "kozak_minus3": "G",
+            "kozak_plus4": "C",
+            "kozak_optimal_AG_G": false
+          }
+        ],
+        "orf3_aggag_context_note": "AGGAG/GGAGG upstream of ORF3@2282 (spacer 9 nt) lies inside ORF1 C-terminus encoding TSGRRED*; zero GGTGA anywhere on BDQA01000270.1 or BDQA01000370.1."
+      },
+      "BDQA01000370.1_Jam_full_201": {
+        "len_nt": 1590,
+        "gc_pct": 48.3,
+        "orfs": [
+          {
+            "orf": "RdRp",
+            "coords_1based": "23..1522",
+            "len_aa_incl_stop": 500,
+            "start_codon": "ATG",
+            "stop_codon": "TAG",
+            "up_minus20_to_minus4": "AGATAGTGGACTTCAA",
+            "has_GGTGA": false,
+            "has_AGGAG": false,
+            "has_GGAG_or_GAGGA": false,
+            "kozak_minus3": "C",
+            "kozak_plus4": "A",
+            "kozak_optimal_AG_G": false
+          }
+        ]
+      }
+    },
+    "bdqa_vs_l1_rscu_and_composition": {
+      "reference_codon_profiles": {
+        "Arch_Nitrosopumilus_GCF_000018465": {
+          "n_cds": 500,
+          "n_codons": 133126,
+          "gc": 0.337,
+          "gc3": 0.2073,
+          "cpg_oe": 0.3613,
+          "upa_oe": 0.6275,
+          "enc": 38.4827
+        },
+        "Arch_Prometheo_MKD1_GCF_008000775": {
+          "n_cds": 500,
+          "n_codons": 165542,
+          "gc": 0.3241,
+          "gc3": 0.233,
+          "cpg_oe": 0.8215,
+          "upa_oe": 0.7281,
+          "enc": 44.7994
+        },
+        "Bact_SAR11_Pelagibacter_GCF_000012345": {
+          "n_cds": 500,
+          "n_codons": 158321,
+          "gc": 0.2971,
+          "gc3": 0.1747,
+          "cpg_oe": 0.395,
+          "upa_oe": 0.7649,
+          "enc": 36.9104
+        },
+        "Bact_Ecoli_K12_GCF_000005845": {
+          "n_cds": 500,
+          "n_codons": 156564,
+          "gc": 0.5299,
+          "gc3": 0.5824,
+          "cpg_oe": 1.1695,
+          "upa_oe": 0.7341,
+          "enc": 47.6652
+        },
+        "Bact_Synechococcus_WH8102_GCF_000195975": {
+          "n_cds": 500,
+          "n_codons": 147905,
+          "gc": 0.5958,
+          "gc3": 0.6842,
+          "cpg_oe": 0.8727,
+          "upa_oe": 0.4126,
+          "enc": 47.6724
+        },
+        "Euk_Ostreococcus_tauri_GCF_000214015": {
+          "n_cds": 500,
+          "n_codons": 226273,
+          "gc": 0.5889,
+          "gc3": 0.7033,
+          "cpg_oe": 1.5077,
+          "upa_oe": 0.5064,
+          "enc": 47.3275
+        },
+        "Euk_Thalassiosira_pseudo_GCF_000149405": {
+          "n_cds": 500,
+          "n_codons": 245918,
+          "gc": 0.4794,
+          "gc3": 0.4756,
+          "cpg_oe": 0.842,
+          "upa_oe": 0.5547,
+          "enc": 56.7874
+        },
+        "Vir_IPNV_Birnaviridae": {
+          "n_cds": 3,
+          "n_codons": 1965,
+          "gc": 0.5422,
+          "gc3": 0.6372,
+          "cpg_oe": 0.6579,
+          "upa_oe": 0.6181,
+          "enc": 47.6261
+        }
+      },
+      "query_codon_profiles": {
+        "BDQA01000270_Jam_full_11": {
+          "n_cds": 2,
+          "n_codons": 1221,
+          "gc": 0.5061,
+          "gc3": 0.5635,
+          "cpg_oe": 1.0077,
+          "upa_oe": 0.8606,
+          "enc": 56.1704
+        },
+        "BDQA01000370_Jam_full_201": {
+          "n_cds": 1,
+          "n_codons": 499,
+          "gc": 0.4787,
+          "gc3": 0.511,
+          "cpg_oe": 0.9734,
+          "upa_oe": 0.7342,
+          "enc": 55.9138
+        },
+        "L1a_SRR25689500_22760": {
+          "n_cds": 2,
+          "n_codons": 1099,
+          "gc": 0.414,
+          "gc3": 0.384,
+          "cpg_oe": 0.9428,
+          "upa_oe": 0.9395,
+          "enc": 53.076
+        },
+        "L1a_SRR11829260_46916": {
+          "n_cds": 2,
+          "n_codons": 1117,
+          "gc": 0.3348,
+          "gc3": 0.2059,
+          "cpg_oe": 0.4924,
+          "upa_oe": 0.9194,
+          "enc": 38.2929
+        },
+        "L1b_SRR11829260_104685": {
+          "n_cds": 2,
+          "n_codons": 1056,
+          "gc": 0.4473,
+          "gc3": 0.4299,
+          "cpg_oe": 0.9345,
+          "upa_oe": 1.0546,
+          "enc": 54.4993
+        },
+        "L1b_DRR851383_184289": {
+          "n_cds": 2,
+          "n_codons": 1058,
+          "gc": 0.368,
+          "gc3": 0.2732,
+          "cpg_oe": 0.6841,
+          "upa_oe": 0.9529,
+          "enc": 43.2494
+        }
+      },
+      "correlations_raw_and_gc3_partial": {
+        "BDQA01000270_Jam_full_11": [
+          {
+            "ref": "Vir_IPNV_Birnaviridae",
+            "raw_rscu_r": 0.371,
+            "partial_rscu_gc3_r": 0.2987,
+            "ref_gc": 0.542,
+            "ref_gc3": 0.637
+          },
+          {
+            "ref": "Arch_Nitrosopumilus_GCF_000018465",
+            "raw_rscu_r": -0.1266,
+            "partial_rscu_gc3_r": 0.1273,
+            "ref_gc": 0.337,
+            "ref_gc3": 0.207
+          },
+          {
+            "ref": "Euk_Thalassiosira_pseudo_GCF_000149405",
+            "raw_rscu_r": 0.0414,
+            "partial_rscu_gc3_r": 0.1268,
+            "ref_gc": 0.479,
+            "ref_gc3": 0.476
+          },
+          {
+            "ref": "Euk_Ostreococcus_tauri_GCF_000214015",
+            "raw_rscu_r": 0.2297,
+            "partial_rscu_gc3_r": 0.0729,
+            "ref_gc": 0.589,
+            "ref_gc3": 0.703
+          },
+          {
+            "ref": "Bact_Ecoli_K12_GCF_000005845",
+            "raw_rscu_r": 0.1146,
+            "partial_rscu_gc3_r": 0.044,
+            "ref_gc": 0.53,
+            "ref_gc3": 0.582
+          },
+          {
+            "ref": "Bact_SAR11_Pelagibacter_GCF_000012345",
+            "raw_rscu_r": -0.1681,
+            "partial_rscu_gc3_r": 0.0414,
+            "ref_gc": 0.297,
+            "ref_gc3": 0.175
+          },
+          {
+            "ref": "Bact_Synechococcus_WH8102_GCF_000195975",
+            "raw_rscu_r": 0.1247,
+            "partial_rscu_gc3_r": -0.0521,
+            "ref_gc": 0.596,
+            "ref_gc3": 0.684
+          },
+          {
+            "ref": "Arch_Prometheo_MKD1_GCF_008000775",
+            "raw_rscu_r": -0.3123,
+            "partial_rscu_gc3_r": -0.1936,
+            "ref_gc": 0.324,
+            "ref_gc3": 0.233
+          }
+        ],
+        "BDQA01000370_Jam_full_201": [
+          {
+            "ref": "Euk_Ostreococcus_tauri_GCF_000214015",
+            "raw_rscu_r": 0.0989,
+            "partial_rscu_gc3_r": 0.2402,
+            "ref_gc": 0.589,
+            "ref_gc3": 0.703
+          },
+          {
+            "ref": "Euk_Thalassiosira_pseudo_GCF_000149405",
+            "raw_rscu_r": 0.2472,
+            "partial_rscu_gc3_r": 0.2298,
+            "ref_gc": 0.479,
+            "ref_gc3": 0.476
+          },
+          {
+            "ref": "Arch_Nitrosopumilus_GCF_000018465",
+            "raw_rscu_r": 0.1867,
+            "partial_rscu_gc3_r": 0.1818,
+            "ref_gc": 0.337,
+            "ref_gc3": 0.207
+          },
+          {
+            "ref": "Bact_SAR11_Pelagibacter_GCF_000012345",
+            "raw_rscu_r": 0.1492,
+            "partial_rscu_gc3_r": 0.1174,
+            "ref_gc": 0.297,
+            "ref_gc3": 0.175
+          },
+          {
+            "ref": "Vir_IPNV_Birnaviridae",
+            "raw_rscu_r": 0.057,
+            "partial_rscu_gc3_r": 0.1115,
+            "ref_gc": 0.542,
+            "ref_gc3": 0.637
+          },
+          {
+            "ref": "Bact_Ecoli_K12_GCF_000005845",
+            "raw_rscu_r": -0.0827,
+            "partial_rscu_gc3_r": -0.0572,
+            "ref_gc": 0.53,
+            "ref_gc3": 0.582
+          },
+          {
+            "ref": "Arch_Prometheo_MKD1_GCF_008000775",
+            "raw_rscu_r": 0.0343,
+            "partial_rscu_gc3_r": -0.1032,
+            "ref_gc": 0.324,
+            "ref_gc3": 0.233
+          },
+          {
+            "ref": "Bact_Synechococcus_WH8102_GCF_000195975",
+            "raw_rscu_r": -0.1524,
+            "partial_rscu_gc3_r": -0.1184,
+            "ref_gc": 0.596,
+            "ref_gc3": 0.684
+          }
+        ],
+        "L1a_SRR25689500_22760": [
+          {
+            "ref": "Bact_SAR11_Pelagibacter_GCF_000012345",
+            "raw_rscu_r": 0.7261,
+            "partial_rscu_gc3_r": 0.4699,
+            "ref_gc": 0.297,
+            "ref_gc3": 0.175
+          },
+          {
+            "ref": "Arch_Nitrosopumilus_GCF_000018465",
+            "raw_rscu_r": 0.7036,
+            "partial_rscu_gc3_r": 0.4087,
+            "ref_gc": 0.337,
+            "ref_gc3": 0.207
+          },
+          {
+            "ref": "Arch_Prometheo_MKD1_GCF_008000775",
+            "raw_rscu_r": 0.7111,
+            "partial_rscu_gc3_r": 0.3927,
+            "ref_gc": 0.324,
+            "ref_gc3": 0.233
+          },
+          {
+            "ref": "Vir_IPNV_Birnaviridae",
+            "raw_rscu_r": -0.2404,
+            "partial_rscu_gc3_r": 0.0659,
+            "ref_gc": 0.542,
+            "ref_gc3": 0.637
+          },
+          {
+            "ref": "Euk_Thalassiosira_pseudo_GCF_000149405",
+            "raw_rscu_r": 0.2195,
+            "partial_rscu_gc3_r": 0.0358,
+            "ref_gc": 0.479,
+            "ref_gc3": 0.476
+          },
+          {
+            "ref": "Euk_Ostreococcus_tauri_GCF_000214015",
+            "raw_rscu_r": -0.4819,
+            "partial_rscu_gc3_r": -0.039,
+            "ref_gc": 0.589,
+            "ref_gc3": 0.703
+          },
+          {
+            "ref": "Bact_Ecoli_K12_GCF_000005845",
+            "raw_rscu_r": -0.3652,
+            "partial_rscu_gc3_r": -0.2418,
+            "ref_gc": 0.53,
+            "ref_gc3": 0.582
+          },
+          {
+            "ref": "Bact_Synechococcus_WH8102_GCF_000195975",
+            "raw_rscu_r": -0.646,
+            "partial_rscu_gc3_r": -0.3924,
+            "ref_gc": 0.596,
+            "ref_gc3": 0.684
+          }
+        ],
+        "L1a_SRR11829260_46916": [
+          {
+            "ref": "Bact_SAR11_Pelagibacter_GCF_000012345",
+            "raw_rscu_r": 0.9066,
+            "partial_rscu_gc3_r": 0.7603,
+            "ref_gc": 0.297,
+            "ref_gc3": 0.175
+          },
+          {
+            "ref": "Arch_Prometheo_MKD1_GCF_008000775",
+            "raw_rscu_r": 0.9049,
+            "partial_rscu_gc3_r": 0.6984,
+            "ref_gc": 0.324,
+            "ref_gc3": 0.233
+          },
+          {
+            "ref": "Arch_Nitrosopumilus_GCF_000018465",
+            "raw_rscu_r": 0.8403,
+            "partial_rscu_gc3_r": 0.5562,
+            "ref_gc": 0.337,
+            "ref_gc3": 0.207
+          },
+          {
+            "ref": "Euk_Thalassiosira_pseudo_GCF_000149405",
+            "raw_rscu_r": 0.3043,
+            "partial_rscu_gc3_r": 0.1124,
+            "ref_gc": 0.479,
+            "ref_gc3": 0.476
+          },
+          {
+            "ref": "Euk_Ostreococcus_tauri_GCF_000214015",
+            "raw_rscu_r": -0.6054,
+            "partial_rscu_gc3_r": -0.0766,
+            "ref_gc": 0.589,
+            "ref_gc3": 0.703
+          },
+          {
+            "ref": "Vir_IPNV_Birnaviridae",
+            "raw_rscu_r": -0.3985,
+            "partial_rscu_gc3_r": -0.0814,
+            "ref_gc": 0.542,
+            "ref_gc3": 0.637
+          },
+          {
+            "ref": "Bact_Synechococcus_WH8102_GCF_000195975",
+            "raw_rscu_r": -0.6291,
+            "partial_rscu_gc3_r": -0.2423,
+            "ref_gc": 0.596,
+            "ref_gc3": 0.684
+          },
+          {
+            "ref": "Bact_Ecoli_K12_GCF_000005845",
+            "raw_rscu_r": -0.3977,
+            "partial_rscu_gc3_r": -0.2867,
+            "ref_gc": 0.53,
+            "ref_gc3": 0.582
+          }
+        ],
+        "L1b_SRR11829260_104685": [
+          {
+            "ref": "Vir_IPNV_Birnaviridae",
+            "raw_rscu_r": 0.1171,
+            "partial_rscu_gc3_r": 0.4143,
+            "ref_gc": 0.542,
+            "ref_gc3": 0.637
+          },
+          {
+            "ref": "Arch_Nitrosopumilus_GCF_000018465",
+            "raw_rscu_r": 0.5113,
+            "partial_rscu_gc3_r": 0.2491,
+            "ref_gc": 0.337,
+            "ref_gc3": 0.207
+          },
+          {
+            "ref": "Bact_SAR11_Pelagibacter_GCF_000012345",
+            "raw_rscu_r": 0.4821,
+            "partial_rscu_gc3_r": 0.2079,
+            "ref_gc": 0.297,
+            "ref_gc3": 0.175
+          },
+          {
+            "ref": "Euk_Thalassiosira_pseudo_GCF_000149405",
+            "raw_rscu_r": 0.1715,
+            "partial_rscu_gc3_r": 0.0348,
+            "ref_gc": 0.479,
+            "ref_gc3": 0.476
+          },
+          {
+            "ref": "Arch_Prometheo_MKD1_GCF_008000775",
+            "raw_rscu_r": 0.4135,
+            "partial_rscu_gc3_r": -0.0044,
+            "ref_gc": 0.324,
+            "ref_gc3": 0.233
+          },
+          {
+            "ref": "Euk_Ostreococcus_tauri_GCF_000214015",
+            "raw_rscu_r": -0.4661,
+            "partial_rscu_gc3_r": -0.2059,
+            "ref_gc": 0.589,
+            "ref_gc3": 0.703
+          },
+          {
+            "ref": "Bact_Ecoli_K12_GCF_000005845",
+            "raw_rscu_r": -0.3543,
+            "partial_rscu_gc3_r": -0.2561,
+            "ref_gc": 0.53,
+            "ref_gc3": 0.582
+          },
+          {
+            "ref": "Bact_Synechococcus_WH8102_GCF_000195975",
+            "raw_rscu_r": -0.5558,
+            "partial_rscu_gc3_r": -0.3702,
+            "ref_gc": 0.596,
+            "ref_gc3": 0.684
+          }
+        ],
+        "L1b_DRR851383_184289": [
+          {
+            "ref": "Bact_SAR11_Pelagibacter_GCF_000012345",
+            "raw_rscu_r": 0.8616,
+            "partial_rscu_gc3_r": 0.6712,
+            "ref_gc": 0.297,
+            "ref_gc3": 0.175
+          },
+          {
+            "ref": "Arch_Nitrosopumilus_GCF_000018465",
+            "raw_rscu_r": 0.8494,
+            "partial_rscu_gc3_r": 0.6251,
+            "ref_gc": 0.337,
+            "ref_gc3": 0.207
+          },
+          {
+            "ref": "Arch_Prometheo_MKD1_GCF_008000775",
+            "raw_rscu_r": 0.8216,
+            "partial_rscu_gc3_r": 0.5053,
+            "ref_gc": 0.324,
+            "ref_gc3": 0.233
+          },
+          {
+            "ref": "Vir_IPNV_Birnaviridae",
+            "raw_rscu_r": -0.109,
+            "partial_rscu_gc3_r": 0.3827,
+            "ref_gc": 0.542,
+            "ref_gc3": 0.637
+          },
+          {
+            "ref": "Euk_Thalassiosira_pseudo_GCF_000149405",
+            "raw_rscu_r": 0.3359,
+            "partial_rscu_gc3_r": 0.1758,
+            "ref_gc": 0.479,
+            "ref_gc3": 0.476
+          },
+          {
+            "ref": "Euk_Ostreococcus_tauri_GCF_000214015",
+            "raw_rscu_r": -0.5451,
+            "partial_rscu_gc3_r": -0.0138,
+            "ref_gc": 0.589,
+            "ref_gc3": 0.703
+          },
+          {
+            "ref": "Bact_Synechococcus_WH8102_GCF_000195975",
+            "raw_rscu_r": -0.5972,
+            "partial_rscu_gc3_r": -0.2188,
+            "ref_gc": 0.596,
+            "ref_gc3": 0.684
+          },
+          {
+            "ref": "Bact_Ecoli_K12_GCF_000005845",
+            "raw_rscu_r": -0.4011,
+            "partial_rscu_gc3_r": -0.2882,
+            "ref_gc": 0.53,
+            "ref_gc3": 0.582
+          }
+        ]
+      },
+      "ipnv_n_cds_caveat": "Vir_IPNV_Birnaviridae has only n=3 CDS (NC_001915.1 + NC_001916.1), so IPNV RSCU correlations are exploratory."
+    }
+  },
+  "outputs": {
+    "complete_orfs_faa": "data/p6_lineage1_complete_orfs.faa",
+    "authenticity_summary_tsv": "data/p6_rdrp_authenticity_summary.tsv",
+    "audit_json": "results/p6_rdrp_authenticity_audit.json"
+  }
+}

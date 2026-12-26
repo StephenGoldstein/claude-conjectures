@@ -1,0 +1,37 @@
+suite	model	alignment_sites	n_taxa	tree_rank_idx	topology_id	description	logL	deltaL	bp_RELL	p_KH	p_SH	p_WKH	p_WSH	c_ELW	p_AU	rejected_au_p_lt_005
+trim50_free_bestfit	Q.PFAM+F+R6	487	113	1	T0_unconstrained	Unconstrained ML tree	-93294.7636	0.0	0.383	0.693	1.0			0.379	0.762	False
+trim50_free_bestfit	Q.PFAM+F+R6	487	113	2	T1_sister_Durnavirales	Monophyletic L1 sister to Durnavirales	-93309.8112	15.048	0.0438	0.208	0.531			0.0437	0.206	False
+trim50_free_bestfit	Q.PFAM+F+R6	487	113	3	T2_sister_Pisuviricota	Monophyletic L1 sister to all Pisuviricota	-93306.4857	11.722	0.0153	0.117	0.618			0.0164	0.142	False
+trim50_free_bestfit	Q.PFAM+F+R6	487	113	4	T3_sister_Duplornaviricota	Monophyletic L1 sister to Duplornaviricota	-93307.6273	12.864	0.0663	0.23	0.577			0.0659	0.272	False
+trim50_free_bestfit	Q.PFAM+F+R6	487	113	5	T4_sister_Lenarviricota	Monophyletic L1 sister to Lenarviricota	-93303.2641	8.5005	0.115	0.341	0.744			0.116	0.506	False
+trim50_free_bestfit	Q.PFAM+F+R6	487	113	6	T5_sister_Kitrinoviricota	Monophyletic L1 sister to Kitrinoviricota	-93300.935	6.1714	0.0814	0.307	0.842			0.0829	0.513	False
+trim50_free_bestfit	Q.PFAM+F+R6	487	113	7	T6_sister_Negarnaviricota	Monophyletic L1 sister to Negarnaviricota	-93303.2742	8.5105	0.204	0.36	0.651			0.202	0.452	False
+trim50_free_bestfit	Q.PFAM+F+R6	487	113	8	T7_sister_Cystoviridae	Monophyletic L1 sister to Cystoviridae (bacterial dsRNA phage control)	-93304.7021	9.9385	0.0496	0.149	0.655			0.0514	0.237	False
+trim50_free_bestfit	Q.PFAM+F+R6	487	113	9	T8_basal_euk_phyla_Levroot	Monophyletic L1 basal to all eukaryotic phyla (splitting bacterial Leviviricetes)	-93312.5391	17.776	0.0419	0.205	0.442			0.0424	0.187	False
+trim50_free_secondary	LG+F+R6	487	113	1	T0_unconstrained	Unconstrained ML tree	-93378.7727	0.0	0.278	0.59	1.0			0.278	0.692	False
+trim50_free_secondary	LG+F+R6	487	113	2	T1_sister_Durnavirales	Monophyletic L1 sister to Durnavirales	-93390.2986	11.526	0.0388	0.212	0.634			0.0389	0.272	False
+trim50_free_secondary	LG+F+R6	487	113	3	T2_sister_Pisuviricota	Monophyletic L1 sister to all Pisuviricota	-93390.309	11.536	0.0251	0.243	0.672			0.0251	0.234	False
+trim50_free_secondary	LG+F+R6	487	113	4	T3_sister_Duplornaviricota	Monophyletic L1 sister to Duplornaviricota	-93389.2319	10.459	0.0439	0.286	0.675			0.045	0.282	False
+trim50_free_secondary	LG+F+R6	487	113	5	T4_sister_Lenarviricota	Monophyletic L1 sister to Lenarviricota	-93386.916	8.1433	0.0862	0.283	0.728			0.087	0.357	False
+trim50_free_secondary	LG+F+R6	487	113	6	T5_sister_Kitrinoviricota	Monophyletic L1 sister to Kitrinoviricota	-93384.2275	5.4549	0.153	0.386	0.811			0.152	0.58	False
+trim50_free_secondary	LG+F+R6	487	113	7	T6_sister_Negarnaviricota	Monophyletic L1 sister to Negarnaviricota	-93383.0925	4.3198	0.222	0.41	0.759			0.22	0.508	False
+trim50_free_secondary	LG+F+R6	487	113	8	T7_sister_Cystoviridae	Monophyletic L1 sister to Cystoviridae (bacterial dsRNA phage control)	-93385.6534	6.8807	0.0682	0.25	0.767			0.0687	0.357	False
+trim50_free_secondary	LG+F+R6	487	113	9	T8_basal_euk_phyla_Levroot	Monophyletic L1 basal to all eukaryotic phyla (splitting bacterial Leviviricetes)	-93392.327	13.554	0.0847	0.272	0.527			0.0851	0.274	False
+trim70_free_bestfit	Q.PFAM+F+R5	320	113	1	T0_unconstrained	Unconstrained ML tree	-66622.5195	0.0	0.287	0.675	1.0			0.286	0.737	False
+trim70_free_bestfit	Q.PFAM+F+R5	320	113	2	T1_sister_Durnavirales	Monophyletic L1 sister to Durnavirales	-66634.3535	11.834	0.0859	0.228	0.624			0.0868	0.301	False
+trim70_free_bestfit	Q.PFAM+F+R5	320	113	3	T2_sister_Pisuviricota	Monophyletic L1 sister to all Pisuviricota	-66633.252	10.733	0.0855	0.272	0.665			0.0857	0.36	False
+trim70_free_bestfit	Q.PFAM+F+R5	320	113	4	T3_sister_Duplornaviricota	Monophyletic L1 sister to Duplornaviricota	-66635.746	13.227	0.0104	0.177	0.638			0.0111	0.151	False
+trim70_free_bestfit	Q.PFAM+F+R5	320	113	5	T4_sister_Lenarviricota	Monophyletic L1 sister to Lenarviricota	-66628.3335	5.814	0.0744	0.325	0.874			0.0764	0.525	False
+trim70_free_bestfit	Q.PFAM+F+R5	320	113	6	T5_sister_Kitrinoviricota	Monophyletic L1 sister to Kitrinoviricota	-66628.8377	6.3183	0.193	0.351	0.73			0.192	0.466	False
+trim70_free_bestfit	Q.PFAM+F+R5	320	113	7	T6_sister_Negarnaviricota	Monophyletic L1 sister to Negarnaviricota	-66632.4178	9.8983	0.152	0.32	0.652			0.151	0.415	False
+trim70_free_bestfit	Q.PFAM+F+R5	320	113	8	T7_sister_Cystoviridae	Monophyletic L1 sister to Cystoviridae (bacterial dsRNA phage control)	-66634.2866	11.767	0.0961	0.272	0.622			0.0953	0.368	False
+trim70_free_bestfit	Q.PFAM+F+R5	320	113	9	T8_basal_euk_phyla_Levroot	Monophyletic L1 basal to all eukaryotic phyla (splitting bacterial Leviviricetes)	-66641.0916	18.572	0.0153	0.141	0.457			0.0157	0.149	False
+rt_trim50_free_bestfit	Q.PFAM+F+R6	471	117	1	T0_unconstrained	Unconstrained ML tree	-92912.6876	0.0	0.376	0.643	1.0			0.373	0.773	False
+rt_trim50_free_bestfit	Q.PFAM+F+R6	471	117	2	T1_sister_Durnavirales	Monophyletic L1 sister to Durnavirales	-92923.8531	11.166	0.0681	0.25	0.61			0.0677	0.312	False
+rt_trim50_free_bestfit	Q.PFAM+F+R6	471	117	3	T2_sister_Pisuviricota	Monophyletic L1 sister to all Pisuviricota	-92924.2421	11.555	0.0631	0.174	0.551			0.0651	0.296	False
+rt_trim50_free_bestfit	Q.PFAM+F+R6	471	117	4	T3_sister_Duplornaviricota	Monophyletic L1 sister to Duplornaviricota	-92931.0735	18.386	0.0194	0.092	0.367			0.0198	0.106	False
+rt_trim50_free_bestfit	Q.PFAM+F+R6	471	117	5	T4_sister_Lenarviricota	Monophyletic L1 sister to Lenarviricota	-92931.2225	18.535	0.0252	0.115	0.378			0.0262	0.128	False
+rt_trim50_free_bestfit	Q.PFAM+F+R6	471	117	6	T5_sister_Kitrinoviricota	Monophyletic L1 sister to Kitrinoviricota	-92920.1694	7.4818	0.0649	0.272	0.747			0.0644	0.361	False
+rt_trim50_free_bestfit	Q.PFAM+F+R6	471	117	7	T6_sister_Negarnaviricota	Monophyletic L1 sister to Negarnaviricota	-92918.5728	5.8852	0.139	0.356	0.765			0.139	0.485	False
+rt_trim50_free_bestfit	Q.PFAM+F+R6	471	117	8	T7_sister_Cystoviridae	Monophyletic L1 sister to Cystoviridae (bacterial dsRNA phage control)	-92919.0531	6.3655	0.153	0.353	0.736			0.153	0.464	False
+rt_trim50_free_bestfit	Q.PFAM+F+R6	471	117	9	T8_basal_to_Orthornavirae_RTroot	Monophyletic L1 basal/sister to all 5 Orthornavirae phyla (RT-outgroup rooted)	-92921.2798	8.5922	0.0912	0.299	0.673			0.0914	0.365	False

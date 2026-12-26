@@ -1,0 +1,97 @@
+seq_id	group	subclade	len_aa	palm_order	motif_F	motif_A	motif_B	motif_C	d_FA	d_AB	d_BC	d_AC	palm_annot_palm_hit	palm_annot_palm_E	palm_annot_motifs_hit	palm_annot_motifs_E	palm_annot_motifs_cE	rdrp_scan_hit	rdrp_scan_E	rdrp_scan_cE	olendraite77_hit	olendraite77_E	olendraite77_cE	neordrp2_hit	neordrp2_E_raw	neordrp2_E_bonf	l1_17_hmm_E	blastp_vs_GBH21712_21828_E	blastp_vs_GBH_alen	ebi_top_db	ebi_top_acc	ebi_top_E	ebi_top_tax
+CTRL_CELL_Athal_RDR1_cRdRp|Q9LQV2	CTRL_CELL	CTRL_CELL_Athal_RDR1_cRdRp	1107	non_RdRp									none		none			none			none			none									
+CTRL_CELL_Athal_RDR6_cRdRp|Q9SG02	CTRL_CELL	CTRL_CELL_Athal_RDR6_cRdRp	1196	non_RdRp									none		none			none			none			24813.aln_RDRP_0.25_153-270.full	5.10e-04	9.89e+00							
+CTRL_CELL_Ecoli_PolA|P00582	CTRL_CELL	CTRL_CELL_Ecoli_PolA	928	non_RdRp									none		none			none			none			none									
+CTRL_CELL_Ecoli_RpoC_DPBB|P0A8T7	CTRL_CELL	CTRL_CELL_Ecoli_RpoC_DPBB	1407	non_RdRp									none		none			none			none			none									
+CTRL_CELL_HIV1_RT_GagPol|P04585	CTRL_CELL	CTRL_CELL_HIV1_RT_GagPol	1435	non_RdRp									RVT_1	8.40e-37	PN2	1.10e-09	2.20e-11	none			none			14528.aln_RDRP_0.25_1-485.full	7.20e-04	1.40e+01							
+CTRL_CELL_Mjann_Rpo1N_DPBB|Q58445	CTRL_CELL	CTRL_CELL_Mjann_Rpo1N_DPBB	1341	non_RdRp									none		none			none			none			none									
+CTRL_CELL_Scer_PolDelta|P15436	CTRL_CELL	CTRL_CELL_Scer_PolDelta	1097	non_RdRp									none		none			none			none			23691.aln_RDRP_0.25_195-315.full	4.00e-04	7.76e+00							
+CTRL_CELL_Scer_Rpb1_DPBB|P04050	CTRL_CELL	CTRL_CELL_Scer_Rpb1_DPBB	1733	non_RdRp									none		none			none			none			none									
+L1_EXTRA_ORF|DRR851383_184289	L1_EXTRA_ORF	L1b	233	non_RdRp									none		none			none			none			5213.aln_RDRP_0.25_216-337.full	8.70e-04	1.69e+01				refprot	A0AA36JSV9	5.66e-34	Effrenium voratum
+L1_ORF1|DRR851383_184289	L1_ORF1	L1b	557	non_RdRp									none		none			none			none			none						uniprot	A0A7R8WLR7	4.30e-08	Cyprideis torosa
+L1_ORF1|SRR11829260_104685	L1_ORF1	L1b	523	non_RdRp									none		none			none			none			none						mgnify30_c5_fl	MGYP008964181984	3.68e-04	
+L1_ORF1|SRR11829260_147036	L1_ORF1	L1a	637	non_RdRp									none		none			none			none			2698.aln_RDRP_0.25_345-363.full	2.80e-05	5.43e-01							
+L1_ORF1|SRR11829260_29615	L1_ORF1	L1a	615	non_RdRp									none		none			none			none			none									
+L1_ORF1|SRR11829260_46916	L1_ORF1	L1a	612	non_RdRp									none		none			none			none			none						refprot	A0A2K5KEH9	4.05e-11	Colobus angolensis
+L1_ORF1|SRR11829260_74734	L1_ORF1	L1a	598	non_RdRp									none		none			none			none			none									
+L1_ORF1|SRR11829260_84543	L1_ORF1	L1a	629	non_RdRp									none		none			none			none			none									
+L1_ORF1|SRR25689500_22760	L1_ORF1	L1a	605	non_RdRp									none		none			none			none			2353.aln_RDRP_0.25_486-513.full	6.30e-04	1.22e+01				refprot	A0A9Q1CNG6	2.84e-02	Holothuria leucospilota
+L1_ORF1|SRR26215706_57778	L1_ORF1	L1a	642	non_RdRp									none		none			none			none			none									
+L1_ORF1|SRR26215707_122929	L1_ORF1	L1a	603	non_RdRp									none		none			none			none			none									
+L1_ORF1|SRR31926116_17168	L1_ORF1	L1a	284	non_RdRp									none		none			none			none			none									
+L1_ORF1|SRR31926144_523027	L1_ORF1	L1a	390	non_RdRp									none		none			none			none			none									
+L1_RDRP_ALN|SRR7286715_77941	L1_RdRp	L1a	388	A-B-C	RAR	DVAGME	SGVGPTSDYD	ILGDD	69	23	32	55	PH30	5.80e-04	PH30	5.80e-04	9.90e-05	none			none			9942.aln_RDRP_0.25_195-508.full	6.90e-04	1.34e+01	7.30e-138	3.33e-10	179				
+L1_RDRP_ALN|SRR7286715_941	L1_RdRp	L1a	384	A-B-C	RQI	DVAGME	SGVGPTSDWD	VLGDD	52	23	32	55	PH30	4.70e-05	PH30	4.70e-05	6.90e-06	none			none			16237.aln_RDRP_0.25_245-476.full	6.80e-04	1.32e+01	8.90e-131	9.00e-03	140				
+L1_RDRP_FULL|DRR851383_184289	L1_RdRp	L1b	526	A-B-C	RQV	DGSNWE	SGTANTSRDG	SMGDD	67	28	35	63	PH16	2.40e-05	PH16	2.40e-05	6.90e-06	none			none			4937.aln_RDRP_0.25_8-465.full	1.70e-04	3.30e+00	4.20e-143	2.94e-13	399	mgnify30_c5_fl	MGYP007640506802	1.83e-05	
+L1_RDRP_FULL|SRR11829260_104685	L1_RdRp	L1b	539	A-B-C	RAR	DGSNWE	SGIAMTTNLN	ILGDD	88	28	34	62	PH5	5.20e-08	PH5	5.20e-08	1.40e-08	Kitrinoviricota.ALL_RdRp_Palmdb_0.4.fasta	2.50e-08	6.40e-02	Caliciviridae.aln	9.90e-05	3.40e-01	20899.aln_RDRP_0.25_221-292.full	1.30e-05	2.52e-01	1.00e-144	3.70e-19	417	mgnify30_c5_fl	MGYP007677450631	8.94e-13	
+L1_RDRP_FULL|SRR11829260_147036	L1_RdRp	L1a	528	A-B-C	RAR	DVAGME	SGVGPTSDWD	ILGDD	87	38	32	70	none		none			none			none			635.aln_RDRP_0.25_2304-2393.full	1.50e-03	2.91e+01	1.20e-227	4.83e-13	381				
+L1_RDRP_FULL|SRR11829260_23636	L1_RdRp	L1a	529	A-B-C	RQR	DVRGME	SGVGATSDFD	ILGDD	88	38	32	70	none		none			none			none			none			1.60e-204	3.75e-06	158				
+L1_RDRP_FULL|SRR11829260_250025	L1_RdRp	L1a	516	A-B-C	RAR	DVRGME	SGVGPTSDFD	ILGDD	69	37	32	69	none		none			none			none			none			1.50e-227	4.01e-09	153				
+L1_RDRP_FULL|SRR11829260_29615	L1_RdRp	L1a	531	A-B-C	RSR	DVAGME	SGVGPTSDWT	ILGDD	87	38	32	70	none		none			none			none			none			3.60e-213	8.10e-08	154				
+L1_RDRP_FULL|SRR11829260_46916	L1_RdRp	L1a	510	A-B-C	RAR	DVAGME	SGVGPTSDWD	ILGDD	88	38	32	70	none		none			none			none			none			5.60e-231	2.03e-12	230				
+L1_RDRP_FULL|SRR11829260_48333	L1_RdRp	L1a	513	A-B-C	RAR	DVSGME	SGVGPTSDYD	ILGDD	88	38	32	70	none		none			none			none			none			4.50e-229	3.70e-06	146				
+L1_RDRP_FULL|SRR11829260_74734	L1_RdRp	L1a	502	A-B-C	RAR	DVAGME	SGVGPTSDWD	ILGDD	88	38	32	70	none		none			none			none			none			4.60e-230	6.82e-07	170				
+L1_RDRP_FULL|SRR11829260_84543	L1_RdRp	L1a	521	A-B-C	RAR	DVSGME	SGVGPTSDWD	ILGDD	87	38	32	70	none		none			none			none			none			4.60e-224	9.72e-10	305				
+L1_RDRP_FULL|SRR25689500_22760	L1_RdRp	L1a	524	A-B-C	RAR	DVSGME	SGVSPTSDWD	ILGDD	69	38	32	70	none		none			none			none			none			7.60e-231	4.10e-08	151	mgnify30_c5_fl	MGYP007677450631	5.75e-04	
+L1_RDRP_FULL|SRR26215706_105249	L1_RdRp	L1a	511	A-B-C	RAR	DVSGME	SGVAPTSDWD	ILGDD	88	38	32	70	none		none			none			none			2697.aln_RDRP_0.25_1-731.full	8.00e-05	1.55e+00	3.60e-233	1.67e-08	151				
+L1_RDRP_FULL|SRR26215706_57778	L1_RdRp	L1a	563	A-B-C	RSR	DVRGME	SGVFPTSDVT	ILGDD	88	38	32	70	none		none			none			none			20381.aln_RDRP_0.25_231-409.full	3.90e-06	7.56e-02	5.50e-208	5.59e-12	479				
+L1_RDRP_FULL|SRR26215707_122929	L1_RdRp	L1a	563	A-B-C	RSR	DVRGME	SGVFPTSDVT	ILGDD	88	38	32	70	none		none			none			none			20381.aln_RDRP_0.25_231-409.full	3.90e-06	7.56e-02	1.00e-207	1.85e-11	479				
+L1_RDRP_FULL|SRR31926116_17168	L1_RdRp	L1a	524	A-B-C	RQR	DVRGME	SGVGPTSDFD	ILGDD	88	37	32	69	none		none			none			none			8599.aln_RDRP_0.25_176-278.full	3.70e-05	7.18e-01	9.40e-224	2.67e-07	161	pdb	5h3n_A	1.52e-02	Homo sapiens
+NEG_REV|DRR851383_184289	NEG_REV	reversed	526	non_RdRp									none		none			none			none			41383.aln_RDRP_0.25_5-352.full	5.80e-04	1.12e+01							
+NEG_REV|SRR11829260_104685	NEG_REV	reversed	539	non_RdRp									none		none			none			none			none									
+NEG_REV|SRR11829260_147036	NEG_REV	reversed	528	non_RdRp									none		none			none			none			none									
+NEG_REV|SRR11829260_23636	NEG_REV	reversed	529	non_RdRp									none		none			none			none			none									
+NEG_REV|SRR11829260_250025	NEG_REV	reversed	516	non_RdRp									none		none			none			none			64885.aln_RDRP_0.25_1-101.full	1.80e-03	3.49e+01							
+NEG_REV|SRR11829260_29615	NEG_REV	reversed	531	non_RdRp									none		none			none			none			none									
+NEG_REV|SRR11829260_46916	NEG_REV	reversed	510	non_RdRp									none		none			none			none			none									
+NEG_REV|SRR11829260_48333	NEG_REV	reversed	513	non_RdRp									none		none			none			none			none									
+NEG_REV|SRR11829260_74734	NEG_REV	reversed	502	non_RdRp									none		none			none			none			none									
+NEG_REV|SRR11829260_84543	NEG_REV	reversed	521	non_RdRp									none		none			none			none			26635.aln_RDRP_0.25_199-305.full	3.90e-04	7.56e+00							
+NEG_REV|SRR25689500_22760	NEG_REV	reversed	524	non_RdRp									none		none			none			none			none									
+NEG_REV|SRR26215706_105249	NEG_REV	reversed	511	non_RdRp									none		none			none			none			none									
+NEG_REV|SRR26215706_57778	NEG_REV	reversed	563	non_RdRp									none		none			none			none			none									
+NEG_REV|SRR26215707_122929	NEG_REV	reversed	563	non_RdRp									none		none			none			none			none									
+NEG_REV|SRR31926116_17168	NEG_REV	reversed	524	non_RdRp									none		none			none			none			none									
+NEG_REV|SRR7286715_77941	NEG_REV	reversed	388	non_RdRp									none		none			none			Spinareovirinae_1.aln	1.10e-05	2.40e-07	2036.aln_RDRP_0.25_410-922.full	2.30e-05	4.46e-01							
+NEG_REV|SRR7286715_941	NEG_REV	reversed	384	non_RdRp									none		none			none			none			6842.aln_RDRP_0.25_408-474.full	2.90e-04	5.62e+00							
+NEG_SHUF|DRR851383_184289	NEG_SHUF	shuffled	526	non_RdRp									none		none			none			none			none									
+NEG_SHUF|SRR11829260_104685	NEG_SHUF	shuffled	539	non_RdRp									none		none			none			none			39333.aln_RDRP_0.25_132-259.full	2.10e-04	4.07e+00							
+NEG_SHUF|SRR11829260_147036	NEG_SHUF	shuffled	528	non_RdRp									none		none			none			none			none									
+NEG_SHUF|SRR11829260_23636	NEG_SHUF	shuffled	529	non_RdRp									none		none			none			none			none									
+NEG_SHUF|SRR11829260_250025	NEG_SHUF	shuffled	516	non_RdRp									none		none			none			none			37670.aln_RDRP_0.25_192-306.full	1.00e-05	1.94e-01							
+NEG_SHUF|SRR11829260_29615	NEG_SHUF	shuffled	531	non_RdRp									none		none			none			none			none									
+NEG_SHUF|SRR11829260_46916	NEG_SHUF	shuffled	510	non_RdRp									none		none			none			none			11811.aln_RDRP_0.25_179-329.full	7.20e-05	1.40e+00							
+NEG_SHUF|SRR11829260_48333	NEG_SHUF	shuffled	513	non_RdRp									none		none			none			none			none									
+NEG_SHUF|SRR11829260_74734	NEG_SHUF	shuffled	502	non_RdRp									none		none			none			none			none									
+NEG_SHUF|SRR11829260_84543	NEG_SHUF	shuffled	521	non_RdRp									none		none			none			none			36593.aln_RDRP_0.25_182-247.full	4.10e-07	7.95e-03							
+NEG_SHUF|SRR25689500_22760	NEG_SHUF	shuffled	524	non_RdRp									none		none			none			none			none									
+NEG_SHUF|SRR26215706_105249	NEG_SHUF	shuffled	511	non_RdRp									none		none			none			none			none									
+NEG_SHUF|SRR26215706_57778	NEG_SHUF	shuffled	563	non_RdRp									none		none			none			none			none									
+NEG_SHUF|SRR26215707_122929	NEG_SHUF	shuffled	563	non_RdRp									none		none			none			none			none									
+NEG_SHUF|SRR31926116_17168	NEG_SHUF	shuffled	524	non_RdRp									none		none			none			none			none									
+NEG_SHUF|SRR7286715_77941	NEG_SHUF	shuffled	388	non_RdRp									none		none			none			none			none									
+NEG_SHUF|SRR7286715_941	NEG_SHUF	shuffled	384	non_RdRp									none		none			none			none			none									
+POS_CTRL|Amalgaviridae_YP_010790416	POS_CTRL	Amalgaviridae	420	ref_unparsed									RdRpscan_Durnavirales	5.50e-69	PH2	1.10e-39	2.70e-40	ALL_NCBI_Palmdb_RdRp.Durnavirales.0.4.fasta	3.30e-69	1.10e-69	Picornaviridae.aln	4.20e-28	8.50e-29	2237.aln_RDRP_0.25_559-667.full	1.30e-68	2.52e-64							
+POS_CTRL|Birnaviridae_out_YP_010839746	POS_CTRL	Birnaviridae	431	C-A-B	KTRNI	DLTKGE	GQGSG			60			RdRpscan_Birnaviridae	1.30e-91	PH28	8.10e-76	4.50e-24	Birnaviridae.ALL_RdRp_Palmdb_0.4.fasta	6.80e-85	4.90e-38	Birnaviridae.aln	2.30e-93	2.10e-93	9209.aln_RDRP_0.25_14-442.full	5.00e-143	9.70e-139							
+POS_CTRL|Bolduc2012_putArch|JQ756122	POS_CTRL	Bolduc2012	320	A-B-C	KARLV	DDVSNW	IGSGE	TGDD	54	54	42	96	PH2	1.80e-27	PH2	1.80e-27	3.80e-28	Kitrinoviricota.ALL_RdRp_Palmdb_0.4.fasta	3.90e-31	1.10e-31	Picornaviridae.aln	3.10e-11	5.40e-12	24228.aln_RDRP_0.25_103-464.full	5.00e-43	9.70e-39							
+POS_CTRL|Bolduc2012_putArch|JQ756123	POS_CTRL	Bolduc2012	263	ref_unparsed									PH2	6.70e-26	PH2	6.70e-26	1.50e-26	Kitrinoviricota.ALL_RdRp_Palmdb_0.4.fasta	6.60e-31	2.40e-31	Flaviviridae.aln	4.70e-10	3.70e-11	24228.aln_RDRP_0.25_103-464.full	3.20e-40	6.21e-36							
+POS_CTRL|Botourmiaviridae_YP_010805673	POS_CTRL	Botourmiaviridae	451	ref_unparsed									RdRpscan_Ourlivirales	7.20e-52	PH1	1.70e-21	2.50e-22	ALL_NCBI_Palmdb_RdRp.Ourlivirales.0.4.fasta	4.40e-52	1.40e-52	Narnaviridae_cropped.aln	1.30e-32	9.80e-34	11791.aln_RDRP_0.25_104-423.full	3.30e-81	6.40e-77							
+POS_CTRL|Chrysoviridae_YP_010839423	POS_CTRL	Chrysoviridae	425	A-B-C	KSRAL	DYANFN	LLSGW	GGDD	43	63	36	99	PH9	1.10e-51	PH9	1.10e-51	2.20e-51	ALL_NCBI_Palmdb_RdRp.Ghabrivirales.0.4.fasta	1.90e-48	2.30e-49	Chrysoviridae.aln	2.00e-29	1.50e-01	2129.aln_RDRP_0.25_426-911.full	3.20e-167	6.21e-163							
+POS_CTRL|Curvulaviridae_XHA28141	POS_CTRL	Curvulaviridae	511	ref_unparsed									RdRpscan_clstr_134.Palmdb	5.40e-203	PH2	3.00e-24	6.90e-25	ALL_FINAL_RdRp_cores_0.3.clstr_134.Palmdb.0.4.fasta	3.30e-203	1.80e-203	Partitiviridae.aln	4.20e-18	1.00e-17	3490.aln_RDRP_0.25_315-430.full	1.40e-67	2.72e-63							
+POS_CTRL|Cystoviridae_YP_009618381	POS_CTRL	Cystoviridae	466	A-B-C	LRTAM	DVSDHD	GLPSG	KSDD	44	58	42	100	RdRpscan_Mindivirales	4.00e-63	PH16	2.60e-28	5.30e-29	ALL_NCBI_Palmdb_RdRp.Mindivirales.0.4.fasta	2.40e-63	4.20e-09	none			2895.aln_RDRP_0.25_131-665.full	2.20e-73	4.27e-69							
+POS_CTRL|Hypoviridae_out_YP_010800337	POS_CTRL	Hypoviridae	455	ref_unparsed									none		none			none			none			none									
+POS_CTRL|L2cand_AB_SRR26215707_345397	POS_CTRL	L2cand	460	ref_unparsed									RdRpscan_Durnavirales	5.20e-84	PH2	3.80e-44	9.60e-45	ALL_NCBI_Palmdb_RdRp.Durnavirales.0.4.fasta	3.10e-84	7.70e-85	Partitiviridae.aln	3.70e-51	9.70e-03	34116.aln_RDRP_0.25_1-428.full	3.80e-76	7.37e-72							
+POS_CTRL|L2cand_AB_SRR7286715_95695	POS_CTRL	L2cand	480	ref_unparsed									RdRpscan_Durnavirales	4.10e-74	PH2	1.80e-39	4.20e-40	ALL_NCBI_Palmdb_RdRp.Durnavirales.0.4.fasta	2.50e-74	5.40e-75	Partitiviridae.aln	4.40e-67	6.60e-06	32434.aln_RDRP_0.25_1-404.full	3.30e-90	6.40e-86							
+POS_CTRL|Leviviricetes_YP_013613608	POS_CTRL	Leviviricetes	442	A-B-C	KGRLI	DLKSAS	TTQGS	FGDD	59	52	35	87	RdRpscan_Levivirales	4.20e-67	PH1	2.20e-57	6.60e-56	ALL_NCBI_Palmdb_RdRp.Levivirales.0.4.fasta	2.60e-67	3.80e-68	Narnaviridae_cropped.aln	7.10e-10	5.20e-11	44728.aln_RDRP_0.25_1-355.full	6.60e-92	1.28e-87							
+POS_CTRL|Mitoviridae_YP_010800717	POS_CTRL	Mitoviridae	423	ref_unparsed									RdRpscan_Cryppavirales	5.00e-94	PH1	9.20e-24	1.10e-24	ALL_NCBI_Palmdb_RdRp.Cryppavirales.0.4.fasta	3.00e-94	4.60e-95	Narnaviridae_cropped.aln	1.70e-71	2.10e-01	12285.aln_RDRP_0.25_1-413.full	8.10e-82	1.57e-77							
+POS_CTRL|Narnaviridae_YP_009553325	POS_CTRL	Narnaviridae	489	A-B-C	KVRWI	DYSSAT	GVFMG	PGDD	50	57	42	99	RdRpscan_Wolframvirales	4.10e-31	PH4	4.60e-29	5.20e-30	ALL_NCBI_Palmdb_RdRp.Wolframvirales.0.4.fasta	2.50e-31	2.20e-32	Narnaviridae_cropped.aln	4.60e-21	4.20e-22	19975.aln_RDRP_0.25_198-311.full	1.10e-14	2.13e-10							
+POS_CTRL|Partitiviridae_NP_620659	POS_CTRL	Partitiviridae	374	A-B-C	KVRPV	DWSGYD	AGVPS	MGDD	61	66	40	106	RdRpscan_Durnavirales	1.80e-58	PH23	9.00e-41	3.30e-41	ALL_NCBI_Palmdb_RdRp.Durnavirales.0.4.fasta	1.10e-58	8.40e-60	Partitiviridae.aln	9.50e-128	1.70e-127	2771.aln_RDRP_0.25_279-710.full	7.50e-144	1.45e-139							
+POS_CTRL|Partitiviridae_YP_009553311	POS_CTRL	Partitiviridae	499	ref_unparsed									RdRpscan_Durnavirales	8.20e-89	PH2	1.00e-38	3.40e-39	ALL_NCBI_Palmdb_RdRp.Durnavirales.0.4.fasta	5.00e-89	1.50e-89	Partitiviridae.aln	1.00e-47	4.20e-03	4228.aln_RDRP_0.25_315-431.full	3.60e-60	6.98e-56							
+POS_CTRL|Picobirnaviridae_YP_009553306	POS_CTRL	Picobirnaviridae	474	A-B-C	KQRVV	DFTKFD	GMGSG	LGDD	62	61	36	97	RdRpscan_Durnavirales	2.70e-52	PH12	4.40e-48	6.50e-49	ALL_NCBI_Palmdb_RdRp.Durnavirales.0.4.fasta	1.60e-52	2.60e-53	Picobirnaviridae_cropped.aln	7.90e-219	3.20e-220	23589.aln_RDRP_0.25_144-338.full	1.00e-90	1.94e-86							
+POS_CTRL|Picornavirales_out_NP_740547	POS_CTRL	Picornavirales	420	A-B-C	KDELR	DYSGYD	GMPSG	YGDD	72	50	38	88	RdRpscan_Picornavirales	1.60e-63	PH2	1.90e-55	4.50e-56	Pisuviricota.ALL_RdRp_Palmdb_0.4.fasta	6.30e-72	2.10e-72	Picornaviridae.aln	2.00e-129	3.30e-130	830.aln_RDRP_0.25_1855-2285.full	1.20e-233	2.33e-229							
+POS_CTRL|Potyviridae_out_YP_010809067	POS_CTRL	Potyviridae	458	A-B-C	KTRSF	DADGSQ	GNNSG	NGDD	60	64	41	105	RdRpscan_Patatavirales	1.30e-159	PH2	6.50e-58	1.50e-58	ALL_NCBI_Palmdb_RdRp.Patatavirales.0.4.fasta	7.90e-160	6.50e-160	Potyviridae.aln	9.60e-189	7.50e-190	230.aln_RDRP_0.25_2606-3064.full	8.30e-210	1.61e-205							
+POS_CTRL|Reovirales_YP_013607744	POS_CTRL	Reovirales	512	A-B-C	QTRGI	DVSQWD	VASGE	DGDD	53	64	40	104	RdRpscan_Reovirales	1.20e-26	PH13	2.30e-21	4.10e-22	ALL_NCBI_Palmdb_RdRp.Reovirales.0.4.fasta	7.30e-27	3.30e-01	Sedoreovirinae_2.aln	5.00e-101	3.80e-04	2091.aln_RDRP_0.25_4-1162.full	1.80e-133	3.49e-129							
+POS_CTRL|Sobelivirales_out_YP_013610230	POS_CTRL	Sobelivirales	437	A-B-C	RLISS	DISGFD	MKSGS	MGDD	56	62	25	87	RdRpscan_Sobelivirales	4.10e-122	PH8	2.20e-78	3.10e-79	ALL_NCBI_Palmdb_RdRp.Sobelivirales.0.4.fasta	2.50e-122	3.00e-123	Sobemoviridae.aln	8.80e-150	7.00e-151	40803.aln_RDRP_0.25_3-384.full	7.80e-104	1.51e-99							
+POS_CTRL|Totiviridae_YP_013029273	POS_CTRL	Totiviridae	424	A-B-C	KQRAI	DFDDFN	LLSGW	NGDD	58	64	33	97	RdRpscan_Ghabrivirales	8.90e-91	PH9	2.70e-66	3.20e-67	ALL_NCBI_Palmdb_RdRp.Ghabrivirales.0.4.fasta	5.40e-91	2.20e-91	Totiviridae.aln	6.10e-105	1.70e-104	2546.aln_RDRP_0.25_252-713.full	1.60e-70	3.10e-66							
+GBH21712.1	URAYAMA2018_TWIN	FLDS_CAB	504	C-A-B	RTRIV	DGVNWE	SGVFDTSLDD	CLGDD		31			none		none			none			none			none			1.80e-23						
+GBH21828.1	URAYAMA2018_TWIN	FLDS_CAB	499	C-A-B	RTRIV	DGVNWE	SGVYDTSLDD	MLGDD		31			none		none			none			none			none			6.70e-25						
