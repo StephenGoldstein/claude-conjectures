@@ -1,0 +1,2500 @@
+{
+  "audit": "Conjecture #43 \u2014 Pillar 4 (Native ONT Runs, MTase C-GGN Audit, Follow-up #2 MGE Firewall Test, Prior Art & Threshold Governance)",
+  "runtime_seconds": 0.3,
+  "n_genomes_analyzed": 103,
+  "group_counts": {
+    "CAG465_branch_G37minus": 16,
+    "RGIG9151_outgroup": 9,
+    "Sister_Oscillospirales": 20,
+    "TANB77_G37plus": 50,
+    "TANB77_other_G37minus": 2,
+    "TANB77_rare_Arg_carrier": 6
+  },
+  "trna_validator_external_check": {
+    "gly_a37_ok": 4,
+    "gly_a37_n": 4,
+    "gly_g37_ok": 1,
+    "gly_g37_n": 1,
+    "arg_ok": 6,
+    "arg_n": 6
+  },
+  "part_a1_ont_metadata_summary": {
+    "n_cited_animal_runs": 9,
+    "n_unique_studies_named": 4,
+    "n_studies_claimed_on_page": 7,
+    "n_human_studies_undisclosed": 3,
+    "undisclosed_items": [
+      "3 human gut ONT studies and all human run accessions",
+      "All 16 TANB77 genome/fragment accessions used for methylation calls",
+      "Exact MTase motif assignments and per-genome methylation p-values/error rates",
+      "Exact coordinates of the 9 independent C-GGN sites in MTases and 3+1 lacking alt start codons"
+    ],
+    "host_counts": {
+      "mouse": 5,
+      "rat": 2,
+      "pig": 2
+    },
+    "instrument_counts": {
+      "PromethION": 4,
+      "MinION": 3,
+      "GridION": 2
+    },
+    "total_bases_gb": 109.723,
+    "n_confirmed_native_pcr_free": 9,
+    "n_sra_library_selection_pcr_mislabel": 4,
+    "all_r941_guppy_legacy": true,
+    "pfam_note_pf13659": "PF13659 returns HTTP 410 (obsolete/removed) on InterPro Pfam HMM API; substituted with PF13649 (Methyltransf_25) plus DNA-specific PF02086 (MethyltransfD12) and PF12161 (HsdM_N).",
+    "paper_excerpts": {
+      "PRJNA1070000": {
+        "pub_date": "2025-05-20",
+        "quote": "Metagenomic sequencing on PromethION platform DNA (1 \u03bcg) was used to prepare libraries for ONT according to the manufacturer\u2019s protocol. The long reads were generated with PromethION sequencing (Oxford Nanopore Technologies, UK). The sequencing libraries were prepared using the ligation sequencing kit SQK-LSK109, native barcoding expansion kit EXP-NBD196 and run in a R9.4.1 (FLO-PRO002) flow cell. Reads were basecalled using Guppy v6.5.7 using default parameters (high accuracy (HAC) model,",
+        "pmid": "40463435",
+        "doi": "10.3389/fmicb.2025.1584359",
+        "pmcid": "PMC12130029"
+      },
+      "PRJNA607328": {
+        "pub_date": "2020-05-07",
+        "quote": "Nanopore sequencing was performed using the rapid barcoding kit (SQK-RBK004), run with a MinION flow cell (FLO-MIN106D) using MinKNOW v1.13.1, and reads were base called using Guppy v2.0.10. Nanopore sequencing yielded a total of 462,441 reads with an N 50 value of 8,149 bp, totalin",
+        "pmid": "32381611",
+        "doi": "10.1128/mra.00240-20",
+        "pmcid": "PMC7206489"
+      },
+      "PRJNA1183628": {
+        "pub_date": "2026-09-21",
+        "quote": "SQK-LSK110 Ligation Sequencing Kit according to the manufacturer\u2019s instructions in combination with the following NEBNext products: NEBNext FFPE Repair Mix (M6630), NEBNext Ultra II End repair/dA-tailing Module (E7546) and the NEBNext Quick Ligation Module (E6056). Samples were sequenced for up to 72 hours on a FLO-MIN106 flow cell connected to a laptop hosting MinKNOW software. The fast5 files generated from sequencing were converted into fastq format using the high accuracy version of Oxford Nanopore\u2019s GPU-enabled \u2018Guppy\u2019 program with the following parameters: flowcell:\u2018FLO-MIN106\u2019, kit:\u2018SQK-LSK110\u2019, callers:14, gpu runners per device:8, chunks per runner:768, chunk size:500. Quality control assessment of the MinION run wa",
+        "pmid": "42766649",
+        "doi": "10.1371/journal.pntd.0014130",
+        "pmcid": "PMC13645222"
+      },
+      "PRJNA1279271": {
+        "pub_date": "2026-07-10",
+        "quote": "Nanopore library with the SQK-LSK109 kits. The library was sequenced on a SpotON R9.4.1 FLO-MIN106 flowcell for 72 h, using a GridIONx5 sequencer (Oxford Nanopore, Oxford, UK). Basecalling was performed with Guppy 5.1.13 (Oxford Nanopore, Oxford, UK) using the High Accuracy Mode. Reads were trimmed of adaptors with",
+        "pmid": "42429762",
+        "doi": "10.1128/aem.00972-26",
+        "pmcid": "PMC13488306"
+      }
+    }
+  },
+  "part_a2_and_b_summary": {
+    "trna_crosscheck_vs_shirishpothi": {
+      "n_overlap_genomes": 81,
+      "ccg_concordance": "78/81",
+      "ucg_concordance": "80/81",
+      "disagreements": [
+        {
+          "gca": "GCA_905204915.1",
+          "shirish": "Arg:CCG",
+          "got_ccg": false,
+          "got_ucg": false
+        },
+        {
+          "gca": "GCA_045643205.1",
+          "shirish": "Arg:CCG",
+          "got_ccg": false,
+          "got_ucg": false
+        },
+        {
+          "gca": "GCA_946410665.1",
+          "shirish": "Arg:CCG",
+          "got_ccg": false,
+          "got_ucg": false
+        }
+      ],
+      "note": "All 9/9 RGIG9151 Arg:CCG detected; 3 CAG-793/CAG-465 Arg:CCG confirmed manually (2 nhmmer+1 motif) and 1 CAG-269 shirishpothi Arg:TCG resolves to tRNA-Thr(CGU) TTCGTAA (A31:C39)."
+    },
+    "part_a2_mtase_by_group": {
+      "CAG465_branch_G37minus": {
+        "n_genomes": 16,
+        "n_genomes_with_strict_cggn_break": 0,
+        "total_strict_intact_mtases": 92,
+        "total_strict_cggn_breaks": 0,
+        "frac_strict_mtases_broken": 0.0,
+        "total_aux_intact": 61,
+        "total_aux_cggn_breaks": 0,
+        "total_in_frame_stop_ctrl": 0,
+        "total_minus1_fs_ctrl": 0,
+        "total_plus1_no_cgg_ctrl": 0,
+        "motif_rel_counts": {},
+        "n_breaks_no_alt_start_before_motif_IV": 0,
+        "n_breaks_no_alt_start_with_SD_before_motif_IV": 0,
+        "n_breaks_alt_start_SD_retaining_both_motifs": 0
+      },
+      "RGIG9151_outgroup": {
+        "n_genomes": 9,
+        "n_genomes_with_strict_cggn_break": 0,
+        "total_strict_intact_mtases": 79,
+        "total_strict_cggn_breaks": 0,
+        "frac_strict_mtases_broken": 0.0,
+        "total_aux_intact": 52,
+        "total_aux_cggn_breaks": 0,
+        "total_in_frame_stop_ctrl": 0,
+        "total_minus1_fs_ctrl": 0,
+        "total_plus1_no_cgg_ctrl": 0,
+        "motif_rel_counts": {},
+        "n_breaks_no_alt_start_before_motif_IV": 0,
+        "n_breaks_no_alt_start_with_SD_before_motif_IV": 0,
+        "n_breaks_alt_start_SD_retaining_both_motifs": 0
+      },
+      "Sister_Oscillospirales": {
+        "n_genomes": 20,
+        "n_genomes_with_strict_cggn_break": 0,
+        "total_strict_intact_mtases": 134,
+        "total_strict_cggn_breaks": 0,
+        "frac_strict_mtases_broken": 0.0,
+        "total_aux_intact": 237,
+        "total_aux_cggn_breaks": 0,
+        "total_in_frame_stop_ctrl": 0,
+        "total_minus1_fs_ctrl": 0,
+        "total_plus1_no_cgg_ctrl": 0,
+        "motif_rel_counts": {},
+        "n_breaks_no_alt_start_before_motif_IV": 0,
+        "n_breaks_no_alt_start_with_SD_before_motif_IV": 0,
+        "n_breaks_alt_start_SD_retaining_both_motifs": 0
+      },
+      "TANB77_G37plus": {
+        "n_genomes": 50,
+        "n_genomes_with_strict_cggn_break": 8,
+        "total_strict_intact_mtases": 390,
+        "total_strict_cggn_breaks": 9,
+        "frac_strict_mtases_broken": 0.0226,
+        "total_aux_intact": 288,
+        "total_aux_cggn_breaks": 0,
+        "total_in_frame_stop_ctrl": 3,
+        "total_minus1_fs_ctrl": 0,
+        "total_plus1_no_cgg_ctrl": 1,
+        "motif_rel_counts": {
+          "after_both_motifs": 6,
+          "between_Motif_I_and_IV": 3
+        },
+        "n_breaks_no_alt_start_before_motif_IV": 2,
+        "n_breaks_no_alt_start_with_SD_before_motif_IV": 8,
+        "n_breaks_alt_start_SD_retaining_both_motifs": 0
+      },
+      "TANB77_other_G37minus": {
+        "n_genomes": 2,
+        "n_genomes_with_strict_cggn_break": 0,
+        "total_strict_intact_mtases": 11,
+        "total_strict_cggn_breaks": 0,
+        "frac_strict_mtases_broken": 0.0,
+        "total_aux_intact": 11,
+        "total_aux_cggn_breaks": 0,
+        "total_in_frame_stop_ctrl": 0,
+        "total_minus1_fs_ctrl": 0,
+        "total_plus1_no_cgg_ctrl": 0,
+        "motif_rel_counts": {},
+        "n_breaks_no_alt_start_before_motif_IV": 0,
+        "n_breaks_no_alt_start_with_SD_before_motif_IV": 0,
+        "n_breaks_alt_start_SD_retaining_both_motifs": 0
+      },
+      "TANB77_rare_Arg_carrier": {
+        "n_genomes": 6,
+        "n_genomes_with_strict_cggn_break": 0,
+        "total_strict_intact_mtases": 31,
+        "total_strict_cggn_breaks": 0,
+        "frac_strict_mtases_broken": 0.0,
+        "total_aux_intact": 26,
+        "total_aux_cggn_breaks": 0,
+        "total_in_frame_stop_ctrl": 0,
+        "total_minus1_fs_ctrl": 0,
+        "total_plus1_no_cgg_ctrl": 0,
+        "motif_rel_counts": {},
+        "n_breaks_no_alt_start_before_motif_IV": 0,
+        "n_breaks_no_alt_start_with_SD_before_motif_IV": 0,
+        "n_breaks_alt_start_SD_retaining_both_motifs": 0
+      }
+    },
+    "part_a2_mtase_fisher": {
+      "G37plus_vs_CAG465_G37minus": {
+        "table": [
+          [
+            9,
+            390
+          ],
+          [
+            0,
+            92
+          ]
+        ],
+        "odds_ratio": null,
+        "fisher_p": 0.21997950223873766
+      },
+      "G37plus_vs_RGIG9151": {
+        "table": [
+          [
+            9,
+            390
+          ],
+          [
+            0,
+            79
+          ]
+        ],
+        "odds_ratio": null,
+        "fisher_p": 0.3671180581467445
+      },
+      "CAG465_G37minus_vs_RGIG9151": {
+        "table": [
+          [
+            0,
+            92
+          ],
+          [
+            0,
+            79
+          ]
+        ],
+        "odds_ratio": null,
+        "fisher_p": 1.0
+      }
+    },
+    "part_a2_all_strict_breaks": [
+      {
+        "is_cgg": true,
+        "contig": "JAQUGQ010000015.1",
+        "strand": "+",
+        "qacc": "PF00145",
+        "pos_cs": 11530,
+        "win_start": 11281,
+        "quad": "CGGA",
+        "prev_codon": "CAG",
+        "h1_score": 47.2,
+        "h2_score": 122.5,
+        "h1_hmm": "2-72",
+        "h2_hmm": "73-318",
+        "qlen": 324,
+        "j_aa": 83,
+        "h1_oid": "orf10170",
+        "h2_oid": "orf10240",
+        "nt_gap": 1,
+        "fused_score": 185.5,
+        "delta_score": 63.0,
+        "fused_hmm": "2-318",
+        "pfam_name": "DNA_methylase",
+        "class": "m5C",
+        "motif_I": "FANVG@12-16 (m5C_Fx[GN]x[GAS])",
+        "motif_IV": "PCQ@81-83 (m5C_PC[QST])",
+        "break_relation_to_motifs": "after_both_motifs",
+        "has_alt_start_before_motif_IV": true,
+        "has_alt_start_with_SD_before_motif_IV": false,
+        "has_alt_start_with_SD_retaining_both_motifs": false,
+        "n_alt_starts_before_motif_IV": 5,
+        "n_alt_starts_with_SD_before_motif_IV": 0,
+        "first_alt_start_with_SD": null,
+        "first_alt_start_no_SD_req": {
+          "aa_pos": 85,
+          "dist_after_break_aa": 1,
+          "codon": "ATG",
+          "sd_rbs": "",
+          "sd_spacer_nt": null,
+          "retains_motif_I": false,
+          "retains_motif_IV": false
+        },
+        "gca": "GCA_028684095.1",
+        "family": "CAG-465",
+        "empirical_group": "TANB77_G37plus",
+        "fused_aa_len": 369,
+        "in_mge_island": []
+      },
+      {
+        "is_cgg": true,
+        "contig": "JAGBAJ010000064.1",
+        "strand": "+",
+        "qacc": "PF00145",
+        "pos_cs": 82345,
+        "win_start": 81898,
+        "quad": "CGGA",
+        "prev_codon": "GGA",
+        "h1_score": 62.0,
+        "h2_score": 135.2,
+        "h1_hmm": "21-82",
+        "h2_hmm": "84-323",
+        "qlen": 324,
+        "j_aa": 149,
+        "h1_oid": "orf26831",
+        "h2_oid": "orf27002",
+        "nt_gap": 25,
+        "fused_score": 193.5,
+        "delta_score": 58.3,
+        "fused_hmm": "1-60",
+        "pfam_name": "DNA_methylase",
+        "class": "m5C",
+        "motif_I": "FSGIG@14-18 (strict_FxGxG)",
+        "motif_IV": "PCQ@134-136 (m5C_PC[QST])",
+        "break_relation_to_motifs": "after_both_motifs",
+        "has_alt_start_before_motif_IV": true,
+        "has_alt_start_with_SD_before_motif_IV": false,
+        "has_alt_start_with_SD_retaining_both_motifs": false,
+        "n_alt_starts_before_motif_IV": 2,
+        "n_alt_starts_with_SD_before_motif_IV": 0,
+        "first_alt_start_with_SD": null,
+        "first_alt_start_no_SD_req": {
+          "aa_pos": 161,
+          "dist_after_break_aa": 11,
+          "codon": "ATG",
+          "sd_rbs": "",
+          "sd_spacer_nt": null,
+          "retains_motif_I": false,
+          "retains_motif_IV": false
+        },
+        "gca": "GCA_017939755.1",
+        "family": "CAG-508",
+        "empirical_group": "TANB77_G37plus",
+        "fused_aa_len": 454,
+        "in_mge_island": []
+      },
+      {
+        "is_cgg": true,
+        "contig": "JAAWNJ010000011.1",
+        "strand": "+",
+        "qacc": "PF00145",
+        "pos_cs": 36650,
+        "win_start": 35876,
+        "quad": "CGGA",
+        "prev_codon": "GGG",
+        "h1_score": 252.2,
+        "h2_score": 60.0,
+        "h1_hmm": "1-238",
+        "h2_hmm": "269-323",
+        "qlen": 324,
+        "j_aa": 258,
+        "h1_oid": "orf7033",
+        "h2_oid": "orf6911",
+        "nt_gap": 46,
+        "fused_score": 314.8,
+        "delta_score": 62.6,
+        "fused_hmm": "1-323",
+        "pfam_name": "DNA_methylase",
+        "class": "m5C",
+        "motif_I": "FAGIG@17-21 (strict_FxGxG)",
+        "motif_IV": "PCQ@81-83 (m5C_PC[QST])",
+        "break_relation_to_motifs": "after_both_motifs",
+        "has_alt_start_before_motif_IV": true,
+        "has_alt_start_with_SD_before_motif_IV": false,
+        "has_alt_start_with_SD_retaining_both_motifs": false,
+        "n_alt_starts_before_motif_IV": 3,
+        "n_alt_starts_with_SD_before_motif_IV": 0,
+        "first_alt_start_with_SD": null,
+        "first_alt_start_no_SD_req": {
+          "aa_pos": 291,
+          "dist_after_break_aa": 32,
+          "codon": "ATG",
+          "sd_rbs": "",
+          "sd_spacer_nt": null,
+          "retains_motif_I": false,
+          "retains_motif_IV": false
+        },
+        "gca": "GCA_022798895.1",
+        "family": "CAG-508",
+        "empirical_group": "TANB77_G37plus",
+        "fused_aa_len": 367,
+        "in_mge_island": []
+      },
+      {
+        "is_cgg": true,
+        "contig": "CALXRW010000003.1",
+        "strand": "+",
+        "qacc": "PF00145",
+        "pos_cs": 52369,
+        "win_start": 51607,
+        "quad": "CGGA",
+        "prev_codon": "GGG",
+        "h1_score": 231.4,
+        "h2_score": 53.6,
+        "h1_hmm": "1-255",
+        "h2_hmm": "269-324",
+        "qlen": 324,
+        "j_aa": 254,
+        "h1_oid": "orf3291",
+        "h2_oid": "orf3457",
+        "nt_gap": -5,
+        "fused_score": 287.7,
+        "delta_score": 56.3,
+        "fused_hmm": "1-324",
+        "pfam_name": "DNA_methylase",
+        "class": "m5C",
+        "motif_I": "FAGVG@9-13 (strict_FxGxG)",
+        "motif_IV": "PCT@73-75 (m5C_PC[QST])",
+        "break_relation_to_motifs": "after_both_motifs",
+        "has_alt_start_before_motif_IV": true,
+        "has_alt_start_with_SD_before_motif_IV": false,
+        "has_alt_start_with_SD_retaining_both_motifs": false,
+        "n_alt_starts_before_motif_IV": 2,
+        "n_alt_starts_with_SD_before_motif_IV": 0,
+        "first_alt_start_with_SD": null,
+        "first_alt_start_no_SD_req": {
+          "aa_pos": 287,
+          "dist_after_break_aa": 32,
+          "codon": "TTG",
+          "sd_rbs": "",
+          "sd_spacer_nt": null,
+          "retains_motif_I": false,
+          "retains_motif_IV": false
+        },
+        "gca": "GCA_944390965.1",
+        "family": "CAG-508",
+        "empirical_group": "TANB77_G37plus",
+        "fused_aa_len": 321,
+        "in_mge_island": [
+          "mge_island"
+        ]
+      },
+      {
+        "is_cgg": true,
+        "contig": "CALXUC010000049.1",
+        "strand": "-",
+        "qacc": "PF02384",
+        "pos_cs": 9216,
+        "win_start": 8493,
+        "quad": "CGGA",
+        "prev_codon": "TCA",
+        "h1_score": 37.0,
+        "h2_score": 174.2,
+        "h1_hmm": "2-58",
+        "h2_hmm": "71-305",
+        "qlen": 311,
+        "j_aa": 241,
+        "h1_oid": "orf26159",
+        "h2_oid": "orf26174",
+        "nt_gap": 22,
+        "fused_score": 221.9,
+        "delta_score": 47.7,
+        "fused_hmm": "2-305",
+        "pfam_name": "N6_Mtase",
+        "class": "m6A_TypeI",
+        "motif_I": "FSGIS@147-151 (relaxed_Fx[GN]x[GAS])",
+        "motif_IV": "NPPF@316-319 (m6A_m4C_DPPY_like)",
+        "break_relation_to_motifs": "between_Motif_I_and_IV",
+        "has_alt_start_before_motif_IV": true,
+        "has_alt_start_with_SD_before_motif_IV": false,
+        "has_alt_start_with_SD_retaining_both_motifs": false,
+        "n_alt_starts_before_motif_IV": 3,
+        "n_alt_starts_with_SD_before_motif_IV": 0,
+        "first_alt_start_with_SD": null,
+        "first_alt_start_no_SD_req": {
+          "aa_pos": 244,
+          "dist_after_break_aa": 2,
+          "codon": "TTG",
+          "sd_rbs": "",
+          "sd_spacer_nt": null,
+          "retains_motif_I": false,
+          "retains_motif_IV": true
+        },
+        "gca": "GCA_944391575.1",
+        "family": "CAG-508",
+        "empirical_group": "TANB77_G37plus",
+        "fused_aa_len": 506,
+        "in_mge_island": []
+      },
+      {
+        "is_cgg": true,
+        "contig": "CAOKMR010000027.1",
+        "strand": "+",
+        "qacc": "PF00145",
+        "pos_cs": 19917,
+        "win_start": 19707,
+        "quad": "CGGT",
+        "prev_codon": "ATT",
+        "h1_score": 69.9,
+        "h2_score": 255.6,
+        "h1_hmm": "1-66",
+        "h2_hmm": "67-323",
+        "qlen": 324,
+        "j_aa": 70,
+        "h1_oid": "orf18731",
+        "h2_oid": "orf18780",
+        "nt_gap": 1,
+        "fused_score": 342.1,
+        "delta_score": 86.5,
+        "fused_hmm": "1-323",
+        "pfam_name": "DNA_methylase",
+        "class": "m5C",
+        "motif_I": "FSGAG@11-15 (strict_FxGxG)",
+        "motif_IV": "PCQ@74-76 (m5C_PC[QST])",
+        "break_relation_to_motifs": "between_Motif_I_and_IV",
+        "has_alt_start_before_motif_IV": false,
+        "has_alt_start_with_SD_before_motif_IV": false,
+        "has_alt_start_with_SD_retaining_both_motifs": false,
+        "n_alt_starts_before_motif_IV": 0,
+        "n_alt_starts_with_SD_before_motif_IV": 0,
+        "first_alt_start_with_SD": null,
+        "first_alt_start_no_SD_req": null,
+        "gca": "GCA_948469815.1",
+        "family": "CAG-508",
+        "empirical_group": "TANB77_G37plus",
+        "fused_aa_len": 332,
+        "in_mge_island": [
+          "mge_island"
+        ]
+      },
+      {
+        "is_cgg": true,
+        "contig": "CAOKMR010000097.1",
+        "strand": "+",
+        "qacc": "PF00145",
+        "pos_cs": 3510,
+        "win_start": 2748,
+        "quad": "CGGA",
+        "prev_codon": "GGA",
+        "h1_score": 231.8,
+        "h2_score": 54.0,
+        "h1_hmm": "1-234",
+        "h2_hmm": "269-324",
+        "qlen": 324,
+        "j_aa": 254,
+        "h1_oid": "orf33596",
+        "h2_oid": "orf33606",
+        "nt_gap": 64,
+        "fused_score": 289.7,
+        "delta_score": 57.9,
+        "fused_hmm": "1-324",
+        "pfam_name": "DNA_methylase",
+        "class": "m5C",
+        "motif_I": "FAGVG@9-13 (strict_FxGxG)",
+        "motif_IV": "PCT@73-75 (m5C_PC[QST])",
+        "break_relation_to_motifs": "after_both_motifs",
+        "has_alt_start_before_motif_IV": true,
+        "has_alt_start_with_SD_before_motif_IV": true,
+        "has_alt_start_with_SD_retaining_both_motifs": false,
+        "n_alt_starts_before_motif_IV": 2,
+        "n_alt_starts_with_SD_before_motif_IV": 1,
+        "first_alt_start_with_SD": {
+          "aa_pos": 306,
+          "dist_after_break_aa": 51,
+          "codon": "GTG",
+          "sd_rbs": "AGGAA",
+          "sd_spacer_nt": 11,
+          "retains_motif_I": false,
+          "retains_motif_IV": false
+        },
+        "first_alt_start_no_SD_req": {
+          "aa_pos": 291,
+          "dist_after_break_aa": 36,
+          "codon": "ATG",
+          "sd_rbs": "",
+          "sd_spacer_nt": null,
+          "retains_motif_I": false,
+          "retains_motif_IV": false
+        },
+        "gca": "GCA_948469815.1",
+        "family": "CAG-508",
+        "empirical_group": "TANB77_G37plus",
+        "fused_aa_len": 321,
+        "in_mge_island": []
+      },
+      {
+        "is_cgg": true,
+        "contig": "JAFTQC010000020.1",
+        "strand": "+",
+        "qacc": "PF00145",
+        "pos_cs": 39587,
+        "win_start": 39512,
+        "quad": "CGGA",
+        "prev_codon": "GCT",
+        "h1_score": 22.6,
+        "h2_score": 327.3,
+        "h1_hmm": "1-21",
+        "h2_hmm": "17-323",
+        "qlen": 324,
+        "j_aa": 25,
+        "h1_oid": "orf15683",
+        "h2_oid": "orf15228",
+        "nt_gap": -14,
+        "fused_score": 362.6,
+        "delta_score": 35.3,
+        "fused_hmm": "1-323",
+        "pfam_name": "DNA_methylase",
+        "class": "m5C",
+        "motif_I": "FSGCG@12-16 (strict_FxGxG)",
+        "motif_IV": "PCQ@77-79 (m5C_PC[QST])",
+        "break_relation_to_motifs": "between_Motif_I_and_IV",
+        "has_alt_start_before_motif_IV": false,
+        "has_alt_start_with_SD_before_motif_IV": false,
+        "has_alt_start_with_SD_retaining_both_motifs": false,
+        "n_alt_starts_before_motif_IV": 0,
+        "n_alt_starts_with_SD_before_motif_IV": 0,
+        "first_alt_start_with_SD": null,
+        "first_alt_start_no_SD_req": null,
+        "gca": "GCA_017462965.1",
+        "family": "UBA1234",
+        "empirical_group": "TANB77_G37plus",
+        "fused_aa_len": 336,
+        "in_mge_island": [
+          "mge_island"
+        ]
+      },
+      {
+        "is_cgg": true,
+        "contig": "CASDSU010000028.1",
+        "strand": "-",
+        "qacc": "PF00145",
+        "pos_cs": 159541,
+        "win_start": 158683,
+        "quad": "CGGA",
+        "prev_codon": "GGC",
+        "h1_score": 227.2,
+        "h2_score": 54.9,
+        "h1_hmm": "1-223",
+        "h2_hmm": "270-324",
+        "qlen": 324,
+        "j_aa": 286,
+        "h1_oid": "orf20381",
+        "h2_oid": "orf21811",
+        "nt_gap": 112,
+        "fused_score": 285.2,
+        "delta_score": 58.0,
+        "fused_hmm": "1-324",
+        "pfam_name": "DNA_methylase",
+        "class": "m5C",
+        "motif_I": "FAGVG@41-45 (strict_FxGxG)",
+        "motif_IV": "PCT@105-107 (m5C_PC[QST])",
+        "break_relation_to_motifs": "after_both_motifs",
+        "has_alt_start_before_motif_IV": true,
+        "has_alt_start_with_SD_before_motif_IV": false,
+        "has_alt_start_with_SD_retaining_both_motifs": false,
+        "n_alt_starts_before_motif_IV": 1,
+        "n_alt_starts_with_SD_before_motif_IV": 0,
+        "first_alt_start_with_SD": null,
+        "first_alt_start_no_SD_req": {
+          "aa_pos": 323,
+          "dist_after_break_aa": 36,
+          "codon": "ATG",
+          "sd_rbs": "",
+          "sd_spacer_nt": null,
+          "retains_motif_I": false,
+          "retains_motif_IV": false
+        },
+        "gca": "GCA_949283575.1",
+        "family": "UBA1234",
+        "empirical_group": "TANB77_G37plus",
+        "fused_aa_len": 355,
+        "in_mge_island": []
+      }
+    ],
+    "part_b_mge_by_group": {
+      "CAG465_branch_G37minus": {
+        "n_genomes": 16,
+        "fasta_mb": {
+          "median": 1.558,
+          "iqr_lo": 1.445,
+          "iqr_hi": 1.594,
+          "mean": 1.535
+        },
+        "fasta_gc_pct": {
+          "median": 27.16,
+          "iqr_lo": 26.83,
+          "iqr_hi": 27.817,
+          "mean": 27.353
+        },
+        "fasta_n50": {
+          "median": 80355.5,
+          "iqr_lo": 30922.0,
+          "iqr_hi": 147462.5,
+          "mean": 103699.625
+        },
+        "checkm2_completeness": {
+          "median": 96.255,
+          "iqr_lo": 94.075,
+          "iqr_hi": 97.088,
+          "mean": 94.351
+        },
+        "mge_per_mb": {
+          "median": 13.846,
+          "iqr_lo": 10.949,
+          "iqr_hi": 16.567,
+          "mean": 14.758
+        },
+        "phage_structural_per_mb": {
+          "median": 0.637,
+          "iqr_lo": 0.0,
+          "iqr_hi": 1.998,
+          "mean": 1.165
+        },
+        "integrase_per_mb": {
+          "median": 4.135,
+          "iqr_lo": 3.003,
+          "iqr_hi": 5.751,
+          "mean": 4.647
+        },
+        "lysis_per_mb": {
+          "median": 3.925,
+          "iqr_lo": 3.185,
+          "iqr_hi": 4.426,
+          "mean": 3.884
+        },
+        "plasmid_mob_rep_per_mb": {
+          "median": 0.631,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.816,
+          "mean": 0.579
+        },
+        "conjugative_t4ss_per_mb": {
+          "median": 1.963,
+          "iqr_lo": 1.413,
+          "iqr_hi": 2.688,
+          "mean": 2.26
+        },
+        "transposase_is_per_mb": {
+          "median": 1.773,
+          "iqr_lo": 0.488,
+          "iqr_hi": 3.317,
+          "mean": 2.224
+        },
+        "prophage_per_mb": {
+          "median": 0.312,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.666,
+          "mean": 0.427
+        },
+        "island_pct_genome": {
+          "median": 2.57,
+          "iqr_lo": 1.942,
+          "iqr_hi": 7.035,
+          "mean": 4.558
+        },
+        "mge_cggn_breaks": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.0,
+          "mean": 0.0
+        },
+        "mge_cggn_breaks_in_islands": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.0,
+          "mean": 0.0
+        },
+        "core_codons": {
+          "n_codons": 6282559,
+          "cgg": 287,
+          "arg_total": 199360,
+          "cgn_total": 18360,
+          "g3": 0.0357,
+          "cgg_per_1000": 0.046,
+          "cgg_share_of_arg": 0.0014,
+          "cgg_oe": 0.438,
+          "cgg_skip_sig": 48,
+          "skip_sig_frac_of_cgg": 0.1672
+        },
+        "mge_codons": {
+          "n_codons": 324354,
+          "cgg": 40,
+          "arg_total": 11091,
+          "cgn_total": 1202,
+          "g3": 0.0473,
+          "cgg_per_1000": 0.123,
+          "cgg_share_of_arg": 0.0036,
+          "cgg_oe": 0.704,
+          "cgg_skip_sig": 1,
+          "skip_sig_frac_of_cgg": 0.025
+        },
+        "prophage_codons": {
+          "n_codons": 74714,
+          "cgg": 3,
+          "arg_total": 2541,
+          "cgn_total": 299,
+          "g3": 0.0489,
+          "cgg_per_1000": 0.04,
+          "cgg_share_of_arg": 0.0012,
+          "cgg_oe": 0.205,
+          "cgg_skip_sig": 0,
+          "skip_sig_frac_of_cgg": 0.0
+        }
+      },
+      "RGIG9151_outgroup": {
+        "n_genomes": 9,
+        "fasta_mb": {
+          "median": 1.473,
+          "iqr_lo": 1.311,
+          "iqr_hi": 1.567,
+          "mean": 1.417
+        },
+        "fasta_gc_pct": {
+          "median": 33.05,
+          "iqr_lo": 32.05,
+          "iqr_hi": 33.47,
+          "mean": 33.403
+        },
+        "fasta_n50": {
+          "median": 19214.0,
+          "iqr_lo": 14148.0,
+          "iqr_hi": 36328.0,
+          "mean": 28450.111
+        },
+        "checkm2_completeness": {
+          "median": 96.54,
+          "iqr_lo": 93.72,
+          "iqr_hi": 99.69,
+          "mean": 92.957
+        },
+        "mge_per_mb": {
+          "median": 14.02,
+          "iqr_lo": 12.26,
+          "iqr_hi": 19.009,
+          "mean": 15.179
+        },
+        "phage_structural_per_mb": {
+          "median": 0.763,
+          "iqr_lo": 0.0,
+          "iqr_hi": 1.358,
+          "mean": 1.089
+        },
+        "integrase_per_mb": {
+          "median": 5.742,
+          "iqr_lo": 3.817,
+          "iqr_hi": 8.14,
+          "mean": 6.071
+        },
+        "lysis_per_mb": {
+          "median": 2.716,
+          "iqr_lo": 2.288,
+          "iqr_hi": 3.505,
+          "mean": 2.86
+        },
+        "plasmid_mob_rep_per_mb": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.763,
+          "mean": 0.37
+        },
+        "conjugative_t4ss_per_mb": {
+          "median": 3.395,
+          "iqr_lo": 2.545,
+          "iqr_hi": 3.82,
+          "mean": 3.408
+        },
+        "transposase_is_per_mb": {
+          "median": 0.638,
+          "iqr_lo": 0.0,
+          "iqr_hi": 1.362,
+          "mean": 1.381
+        },
+        "prophage_per_mb": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.638,
+          "mean": 0.231
+        },
+        "island_pct_genome": {
+          "median": 5.1,
+          "iqr_lo": 3.01,
+          "iqr_hi": 6.4,
+          "mean": 5.309
+        },
+        "mge_cggn_breaks": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.0,
+          "mean": 0.0
+        },
+        "mge_cggn_breaks_in_islands": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.0,
+          "mean": 0.0
+        },
+        "core_codons": {
+          "n_codons": 2670028,
+          "cgg": 3187,
+          "arg_total": 96550,
+          "cgn_total": 29055,
+          "g3": 0.1477,
+          "cgg_per_1000": 1.194,
+          "cgg_share_of_arg": 0.033,
+          "cgg_oe": 0.743,
+          "cgg_skip_sig": 14,
+          "skip_sig_frac_of_cgg": 0.0044
+        },
+        "mge_codons": {
+          "n_codons": 202449,
+          "cgg": 338,
+          "arg_total": 7879,
+          "cgn_total": 2629,
+          "g3": 0.1494,
+          "cgg_per_1000": 1.67,
+          "cgg_share_of_arg": 0.0429,
+          "cgg_oe": 0.86,
+          "cgg_skip_sig": 2,
+          "skip_sig_frac_of_cgg": 0.0059
+        },
+        "prophage_codons": {
+          "n_codons": 22585,
+          "cgg": 60,
+          "arg_total": 848,
+          "cgn_total": 222,
+          "g3": 0.1762,
+          "cgg_per_1000": 2.657,
+          "cgg_share_of_arg": 0.0708,
+          "cgg_oe": 1.534,
+          "cgg_skip_sig": 1,
+          "skip_sig_frac_of_cgg": 0.0167
+        }
+      },
+      "Sister_Oscillospirales": {
+        "n_genomes": 20,
+        "fasta_mb": {
+          "median": 2.255,
+          "iqr_lo": 1.976,
+          "iqr_hi": 2.379,
+          "mean": 2.18
+        },
+        "fasta_gc_pct": {
+          "median": 43.845,
+          "iqr_lo": 41.93,
+          "iqr_hi": 45.45,
+          "mean": 44.108
+        },
+        "fasta_n50": {
+          "median": 77267.0,
+          "iqr_lo": 37093.5,
+          "iqr_hi": 117643.75,
+          "mean": 240044.8
+        },
+        "checkm2_completeness": {
+          "median": 97.375,
+          "iqr_lo": 94.657,
+          "iqr_hi": 99.265,
+          "mean": 96.536
+        },
+        "mge_per_mb": {
+          "median": 9.947,
+          "iqr_lo": 7.3,
+          "iqr_hi": 16.396,
+          "mean": 14.658
+        },
+        "phage_structural_per_mb": {
+          "median": 0.729,
+          "iqr_lo": 0.477,
+          "iqr_hi": 1.661,
+          "mean": 1.286
+        },
+        "integrase_per_mb": {
+          "median": 5.816,
+          "iqr_lo": 3.42,
+          "iqr_hi": 8.294,
+          "mean": 6.363
+        },
+        "lysis_per_mb": {
+          "median": 2.755,
+          "iqr_lo": 1.506,
+          "iqr_hi": 3.061,
+          "mean": 2.479
+        },
+        "plasmid_mob_rep_per_mb": {
+          "median": 0.444,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.907,
+          "mean": 0.837
+        },
+        "conjugative_t4ss_per_mb": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.413,
+          "mean": 0.218
+        },
+        "transposase_is_per_mb": {
+          "median": 1.268,
+          "iqr_lo": 0.415,
+          "iqr_hi": 2.075,
+          "mean": 3.476
+        },
+        "prophage_per_mb": {
+          "median": 0.407,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.596,
+          "mean": 0.44
+        },
+        "island_pct_genome": {
+          "median": 3.87,
+          "iqr_lo": 2.36,
+          "iqr_hi": 7.697,
+          "mean": 5.645
+        },
+        "mge_cggn_breaks": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.0,
+          "mean": 0.0
+        },
+        "mge_cggn_breaks_in_islands": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.0,
+          "mean": 0.0
+        },
+        "core_codons": {
+          "n_codons": 11038619,
+          "cgg": 45716,
+          "arg_total": 479416,
+          "cgn_total": 274452,
+          "g3": 0.192,
+          "cgg_per_1000": 4.141,
+          "cgg_share_of_arg": 0.0954,
+          "cgg_oe": 0.868,
+          "cgg_skip_sig": 423,
+          "skip_sig_frac_of_cgg": 0.0093
+        },
+        "mge_codons": {
+          "n_codons": 708299,
+          "cgg": 3584,
+          "arg_total": 34495,
+          "cgn_total": 19892,
+          "g3": 0.1998,
+          "cgg_per_1000": 5.06,
+          "cgg_share_of_arg": 0.1039,
+          "cgg_oe": 0.902,
+          "cgg_skip_sig": 38,
+          "skip_sig_frac_of_cgg": 0.0106
+        },
+        "prophage_codons": {
+          "n_codons": 134647,
+          "cgg": 616,
+          "arg_total": 6551,
+          "cgn_total": 3379,
+          "g3": 0.2127,
+          "cgg_per_1000": 4.575,
+          "cgg_share_of_arg": 0.094,
+          "cgg_oe": 0.857,
+          "cgg_skip_sig": 14,
+          "skip_sig_frac_of_cgg": 0.0227
+        }
+      },
+      "TANB77_G37plus": {
+        "n_genomes": 50,
+        "fasta_mb": {
+          "median": 1.563,
+          "iqr_lo": 1.374,
+          "iqr_hi": 1.79,
+          "mean": 1.576
+        },
+        "fasta_gc_pct": {
+          "median": 28.035,
+          "iqr_lo": 27.072,
+          "iqr_hi": 29.418,
+          "mean": 28.569
+        },
+        "fasta_n50": {
+          "median": 74776.0,
+          "iqr_lo": 36291.25,
+          "iqr_hi": 127464.5,
+          "mean": 155658.44
+        },
+        "checkm2_completeness": {
+          "median": 98.15,
+          "iqr_lo": 96.028,
+          "iqr_hi": 99.465,
+          "mean": 97.265
+        },
+        "mge_per_mb": {
+          "median": 15.992,
+          "iqr_lo": 10.835,
+          "iqr_hi": 24.736,
+          "mean": 19.606
+        },
+        "phage_structural_per_mb": {
+          "median": 0.895,
+          "iqr_lo": 0.0,
+          "iqr_hi": 2.043,
+          "mean": 1.217
+        },
+        "integrase_per_mb": {
+          "median": 8.276,
+          "iqr_lo": 5.446,
+          "iqr_hi": 13.872,
+          "mean": 9.501
+        },
+        "lysis_per_mb": {
+          "median": 1.886,
+          "iqr_lo": 1.375,
+          "iqr_hi": 2.603,
+          "mean": 1.988
+        },
+        "plasmid_mob_rep_per_mb": {
+          "median": 0.752,
+          "iqr_lo": 0.0,
+          "iqr_hi": 1.907,
+          "mean": 1.184
+        },
+        "conjugative_t4ss_per_mb": {
+          "median": 2.001,
+          "iqr_lo": 1.478,
+          "iqr_hi": 2.724,
+          "mean": 2.514
+        },
+        "transposase_is_per_mb": {
+          "median": 2.176,
+          "iqr_lo": 1.175,
+          "iqr_hi": 3.626,
+          "mean": 3.202
+        },
+        "prophage_per_mb": {
+          "median": 0.466,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.664,
+          "mean": 0.398
+        },
+        "island_pct_genome": {
+          "median": 7.795,
+          "iqr_lo": 3.505,
+          "iqr_hi": 12.678,
+          "mean": 8.972
+        },
+        "mge_cggn_breaks": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 1.0,
+          "mean": 0.68
+        },
+        "mge_cggn_breaks_in_islands": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 1.0,
+          "mean": 0.68
+        },
+        "core_codons": {
+          "n_codons": 18182642,
+          "cgg": 6469,
+          "arg_total": 599579,
+          "cgn_total": 88209,
+          "g3": 0.0629,
+          "cgg_per_1000": 0.356,
+          "cgg_share_of_arg": 0.0108,
+          "cgg_oe": 1.166,
+          "cgg_skip_sig": 1415,
+          "skip_sig_frac_of_cgg": 0.2187
+        },
+        "mge_codons": {
+          "n_codons": 2067035,
+          "cgg": 945,
+          "arg_total": 72924,
+          "cgn_total": 10719,
+          "g3": 0.0609,
+          "cgg_per_1000": 0.457,
+          "cgg_share_of_arg": 0.013,
+          "cgg_oe": 1.448,
+          "cgg_skip_sig": 225,
+          "skip_sig_frac_of_cgg": 0.2381
+        },
+        "prophage_codons": {
+          "n_codons": 301279,
+          "cgg": 178,
+          "arg_total": 10547,
+          "cgn_total": 1916,
+          "g3": 0.0711,
+          "cgg_per_1000": 0.591,
+          "cgg_share_of_arg": 0.0169,
+          "cgg_oe": 1.306,
+          "cgg_skip_sig": 39,
+          "skip_sig_frac_of_cgg": 0.2191
+        }
+      },
+      "TANB77_other_G37minus": {
+        "n_genomes": 2,
+        "fasta_mb": {
+          "median": 1.225,
+          "iqr_lo": 1.066,
+          "iqr_hi": 1.383,
+          "mean": 1.225
+        },
+        "fasta_gc_pct": {
+          "median": 29.52,
+          "iqr_lo": 27.735,
+          "iqr_hi": 31.305,
+          "mean": 29.52
+        },
+        "fasta_n50": {
+          "median": 33417.5,
+          "iqr_lo": 26106.75,
+          "iqr_hi": 40728.25,
+          "mean": 33417.5
+        },
+        "checkm2_completeness": {
+          "median": 93.12,
+          "iqr_lo": 91.745,
+          "iqr_hi": 94.495,
+          "mean": 93.12
+        },
+        "mge_per_mb": {
+          "median": 6.548,
+          "iqr_lo": 6.518,
+          "iqr_hi": 6.578,
+          "mean": 6.548
+        },
+        "phage_structural_per_mb": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.0,
+          "mean": 0.0
+        },
+        "integrase_per_mb": {
+          "median": 2.95,
+          "iqr_lo": 2.772,
+          "iqr_hi": 3.127,
+          "mean": 2.95
+        },
+        "lysis_per_mb": {
+          "median": 1.2,
+          "iqr_lo": 1.15,
+          "iqr_hi": 1.249,
+          "mean": 1.2
+        },
+        "plasmid_mob_rep_per_mb": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.0,
+          "mean": 0.0
+        },
+        "conjugative_t4ss_per_mb": {
+          "median": 1.75,
+          "iqr_lo": 1.524,
+          "iqr_hi": 1.977,
+          "mean": 1.75
+        },
+        "transposase_is_per_mb": {
+          "median": 0.649,
+          "iqr_lo": 0.325,
+          "iqr_hi": 0.974,
+          "mean": 0.649
+        },
+        "prophage_per_mb": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.0,
+          "mean": 0.0
+        },
+        "island_pct_genome": {
+          "median": 3.45,
+          "iqr_lo": 1.725,
+          "iqr_hi": 5.175,
+          "mean": 3.45
+        },
+        "mge_cggn_breaks": {
+          "median": 0.5,
+          "iqr_lo": 0.25,
+          "iqr_hi": 0.75,
+          "mean": 0.5
+        },
+        "mge_cggn_breaks_in_islands": {
+          "median": 0.5,
+          "iqr_lo": 0.25,
+          "iqr_hi": 0.75,
+          "mean": 0.5
+        },
+        "core_codons": {
+          "n_codons": 562887,
+          "cgg": 490,
+          "arg_total": 22366,
+          "cgn_total": 3500,
+          "g3": 0.0967,
+          "cgg_per_1000": 0.871,
+          "cgg_share_of_arg": 0.0219,
+          "cgg_oe": 1.448,
+          "cgg_skip_sig": 175,
+          "skip_sig_frac_of_cgg": 0.3571
+        },
+        "mge_codons": {
+          "n_codons": 28566,
+          "cgg": 58,
+          "arg_total": 1404,
+          "cgn_total": 297,
+          "g3": 0.0998,
+          "cgg_per_1000": 2.03,
+          "cgg_share_of_arg": 0.0413,
+          "cgg_oe": 1.956,
+          "cgg_skip_sig": 12,
+          "skip_sig_frac_of_cgg": 0.2069
+        },
+        "prophage_codons": {
+          "n_codons": 0,
+          "cgg": 0,
+          "arg_total": 0,
+          "cgn_total": 0,
+          "g3": 0.0,
+          "cgg_per_1000": null,
+          "cgg_share_of_arg": null,
+          "cgg_oe": null,
+          "cgg_skip_sig": 0,
+          "skip_sig_frac_of_cgg": null
+        }
+      },
+      "TANB77_rare_Arg_carrier": {
+        "n_genomes": 6,
+        "fasta_mb": {
+          "median": 1.24,
+          "iqr_lo": 1.056,
+          "iqr_hi": 1.351,
+          "mean": 1.208
+        },
+        "fasta_gc_pct": {
+          "median": 28.075,
+          "iqr_lo": 27.65,
+          "iqr_hi": 30.293,
+          "mean": 28.447
+        },
+        "fasta_n50": {
+          "median": 26666.0,
+          "iqr_lo": 20058.5,
+          "iqr_hi": 97215.5,
+          "mean": 55402.667
+        },
+        "checkm2_completeness": {
+          "median": 93.335,
+          "iqr_lo": 90.477,
+          "iqr_hi": 97.752,
+          "mean": 93.657
+        },
+        "mge_per_mb": {
+          "median": 15.201,
+          "iqr_lo": 10.215,
+          "iqr_hi": 16.629,
+          "mean": 14.64
+        },
+        "phage_structural_per_mb": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.0,
+          "mean": 0.485
+        },
+        "integrase_per_mb": {
+          "median": 6.112,
+          "iqr_lo": 5.138,
+          "iqr_hi": 6.918,
+          "mean": 6.568
+        },
+        "lysis_per_mb": {
+          "median": 2.51,
+          "iqr_lo": 1.316,
+          "iqr_hi": 2.941,
+          "mean": 2.328
+        },
+        "plasmid_mob_rep_per_mb": {
+          "median": 0.355,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.764,
+          "mean": 0.665
+        },
+        "conjugative_t4ss_per_mb": {
+          "median": 1.278,
+          "iqr_lo": 0.793,
+          "iqr_hi": 2.701,
+          "mean": 1.734
+        },
+        "transposase_is_per_mb": {
+          "median": 3.205,
+          "iqr_lo": 0.625,
+          "iqr_hi": 4.252,
+          "mean": 2.86
+        },
+        "prophage_per_mb": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.0,
+          "mean": 0.243
+        },
+        "island_pct_genome": {
+          "median": 6.01,
+          "iqr_lo": 2.132,
+          "iqr_hi": 6.678,
+          "mean": 6.87
+        },
+        "mge_cggn_breaks": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.0,
+          "mean": 0.167
+        },
+        "mge_cggn_breaks_in_islands": {
+          "median": 0.0,
+          "iqr_lo": 0.0,
+          "iqr_hi": 0.0,
+          "mean": 0.167
+        },
+        "core_codons": {
+          "n_codons": 1679096,
+          "cgg": 468,
+          "arg_total": 53858,
+          "cgn_total": 6685,
+          "g3": 0.0443,
+          "cgg_per_1000": 0.279,
+          "cgg_share_of_arg": 0.0087,
+          "cgg_oe": 1.58,
+          "cgg_skip_sig": 138,
+          "skip_sig_frac_of_cgg": 0.2949
+        },
+        "mge_codons": {
+          "n_codons": 143667,
+          "cgg": 35,
+          "arg_total": 4698,
+          "cgn_total": 574,
+          "g3": 0.0552,
+          "cgg_per_1000": 0.244,
+          "cgg_share_of_arg": 0.0074,
+          "cgg_oe": 1.104,
+          "cgg_skip_sig": 11,
+          "skip_sig_frac_of_cgg": 0.3143
+        },
+        "prophage_codons": {
+          "n_codons": 9886,
+          "cgg": 2,
+          "arg_total": 342,
+          "cgn_total": 37,
+          "g3": 0.0467,
+          "cgg_per_1000": 0.202,
+          "cgg_share_of_arg": 0.0058,
+          "cgg_oe": 1.158,
+          "cgg_skip_sig": 1,
+          "skip_sig_frac_of_cgg": 0.5
+        }
+      }
+    },
+    "part_b_test1_mannwhitney": {
+      "main_TANB77_vs_RGIG9151": {
+        "mge_per_mb": {
+          "n1": 68,
+          "n2": 9,
+          "median1": 14.913,
+          "median2": 14.02,
+          "ratio_medians": 1.064,
+          "U": 318.0,
+          "p_two_sided": 0.8553213453796156,
+          "cliffs_delta": 0.039
+        },
+        "phage_structural_per_mb": {
+          "n1": 68,
+          "n2": 9,
+          "median1": 0.758,
+          "median2": 0.763,
+          "ratio_medians": 0.994,
+          "U": 307.0,
+          "p_two_sided": 0.9934579631737914,
+          "cliffs_delta": 0.003
+        },
+        "integrase_per_mb": {
+          "n1": 68,
+          "n2": 9,
+          "median1": 6.093,
+          "median2": 5.742,
+          "ratio_medians": 1.061,
+          "U": 339.0,
+          "p_two_sided": 0.6063510015797349,
+          "cliffs_delta": 0.108
+        },
+        "plasmid_mob_rep_per_mb": {
+          "n1": 68,
+          "n2": 9,
+          "median1": 0.639,
+          "median2": 0.0,
+          "ratio_medians": null,
+          "U": 396.0,
+          "p_two_sided": 0.14470874185709862,
+          "cliffs_delta": 0.294
+        },
+        "conjugative_t4ss_per_mb": {
+          "n1": 68,
+          "n2": 9,
+          "median1": 1.963,
+          "median2": 3.395,
+          "ratio_medians": 0.578,
+          "U": 145.0,
+          "p_two_sided": 0.010935530527555977,
+          "cliffs_delta": -0.526
+        },
+        "transposase_is_per_mb": {
+          "n1": 68,
+          "n2": 9,
+          "median1": 2.058,
+          "median2": 0.638,
+          "ratio_medians": 3.226,
+          "U": 427.0,
+          "p_two_sided": 0.055161199665417306,
+          "cliffs_delta": 0.395
+        },
+        "prophage_per_mb": {
+          "n1": 68,
+          "n2": 9,
+          "median1": 0.222,
+          "median2": 0.0,
+          "ratio_medians": null,
+          "U": 355.0,
+          "p_two_sided": 0.4069567875416248,
+          "cliffs_delta": 0.16
+        }
+      },
+      "main_TANB77_vs_Sister_Oscillospirales": {
+        "mge_per_mb": {
+          "n1": 68,
+          "n2": 20,
+          "median1": 14.913,
+          "median2": 9.947,
+          "ratio_medians": 1.499,
+          "U": 892.0,
+          "p_two_sided": 0.03521354834063122,
+          "cliffs_delta": 0.312
+        },
+        "phage_structural_per_mb": {
+          "n1": 68,
+          "n2": 20,
+          "median1": 0.758,
+          "median2": 0.729,
+          "ratio_medians": 1.04,
+          "U": 604.0,
+          "p_two_sided": 0.44477973348191147,
+          "cliffs_delta": -0.112
+        },
+        "integrase_per_mb": {
+          "n1": 68,
+          "n2": 20,
+          "median1": 6.093,
+          "median2": 5.816,
+          "ratio_medians": 1.048,
+          "U": 783.0,
+          "p_two_sided": 0.30745015249136987,
+          "cliffs_delta": 0.151
+        },
+        "plasmid_mob_rep_per_mb": {
+          "n1": 68,
+          "n2": 20,
+          "median1": 0.639,
+          "median2": 0.444,
+          "ratio_medians": 1.441,
+          "U": 775.0,
+          "p_two_sided": 0.334854106816999,
+          "cliffs_delta": 0.14
+        },
+        "conjugative_t4ss_per_mb": {
+          "n1": 68,
+          "n2": 20,
+          "median1": 1.963,
+          "median2": 0.0,
+          "ratio_medians": null,
+          "U": 1353.0,
+          "p_two_sided": 2.0206446566474132e-11,
+          "cliffs_delta": 0.99
+        },
+        "transposase_is_per_mb": {
+          "n1": 68,
+          "n2": 20,
+          "median1": 2.058,
+          "median2": 1.268,
+          "ratio_medians": 1.622,
+          "U": 857.0,
+          "p_two_sided": 0.07795341838391154,
+          "cliffs_delta": 0.26
+        },
+        "prophage_per_mb": {
+          "n1": 68,
+          "n2": 20,
+          "median1": 0.222,
+          "median2": 0.407,
+          "ratio_medians": 0.545,
+          "U": 682.5,
+          "p_two_sided": 0.9830958836612114,
+          "cliffs_delta": 0.004
+        }
+      },
+      "G37plus_vs_CAG465_G37minus": {
+        "mge_per_mb": {
+          "n1": 50,
+          "n2": 16,
+          "median1": 15.992,
+          "median2": 13.846,
+          "ratio_medians": 1.155,
+          "U": 483.0,
+          "p_two_sided": 0.2170472582876949,
+          "cliffs_delta": 0.207
+        },
+        "phage_structural_per_mb": {
+          "n1": 50,
+          "n2": 16,
+          "median1": 0.895,
+          "median2": 0.637,
+          "ratio_medians": 1.407,
+          "U": 404.0,
+          "p_two_sided": 0.9568991682233552,
+          "cliffs_delta": 0.01
+        },
+        "integrase_per_mb": {
+          "n1": 50,
+          "n2": 16,
+          "median1": 8.276,
+          "median2": 4.135,
+          "ratio_medians": 2.002,
+          "U": 602.0,
+          "p_two_sided": 0.0025700300708276667,
+          "cliffs_delta": 0.505
+        },
+        "plasmid_mob_rep_per_mb": {
+          "n1": 50,
+          "n2": 16,
+          "median1": 0.752,
+          "median2": 0.631,
+          "ratio_medians": 1.192,
+          "U": 488.0,
+          "p_two_sided": 0.18216327096480156,
+          "cliffs_delta": 0.22
+        },
+        "conjugative_t4ss_per_mb": {
+          "n1": 50,
+          "n2": 16,
+          "median1": 2.001,
+          "median2": 1.963,
+          "ratio_medians": 1.019,
+          "U": 404.5,
+          "p_two_sided": 0.9522741589914593,
+          "cliffs_delta": 0.011
+        },
+        "transposase_is_per_mb": {
+          "n1": 50,
+          "n2": 16,
+          "median1": 2.176,
+          "median2": 1.773,
+          "ratio_medians": 1.227,
+          "U": 455.0,
+          "p_two_sided": 0.4137325347993933,
+          "cliffs_delta": 0.138
+        },
+        "prophage_per_mb": {
+          "n1": 50,
+          "n2": 16,
+          "median1": 0.466,
+          "median2": 0.312,
+          "ratio_medians": 1.49,
+          "U": 390.0,
+          "p_two_sided": 0.8799725407303427,
+          "cliffs_delta": -0.025
+        }
+      },
+      "RGIG9151_vs_Sister_Oscillospirales": {
+        "mge_per_mb": {
+          "n1": 9,
+          "n2": 20,
+          "median1": 14.02,
+          "median2": 9.947,
+          "ratio_medians": 1.409,
+          "U": 123.0,
+          "p_two_sided": 0.12550647143746907,
+          "cliffs_delta": 0.367
+        },
+        "phage_structural_per_mb": {
+          "n1": 9,
+          "n2": 20,
+          "median1": 0.763,
+          "median2": 0.729,
+          "ratio_medians": 1.047,
+          "U": 81.0,
+          "p_two_sided": 0.6884637076035011,
+          "cliffs_delta": -0.1
+        },
+        "integrase_per_mb": {
+          "n1": 9,
+          "n2": 20,
+          "median1": 5.742,
+          "median2": 5.816,
+          "ratio_medians": 0.987,
+          "U": 92.0,
+          "p_two_sided": 0.9436280222029834,
+          "cliffs_delta": 0.022
+        },
+        "plasmid_mob_rep_per_mb": {
+          "n1": 9,
+          "n2": 20,
+          "median1": 0.0,
+          "median2": 0.444,
+          "ratio_medians": 0.0,
+          "U": 75.0,
+          "p_two_sided": 0.47374113270409124,
+          "cliffs_delta": -0.167
+        },
+        "conjugative_t4ss_per_mb": {
+          "n1": 9,
+          "n2": 20,
+          "median1": 3.395,
+          "median2": 0.0,
+          "ratio_medians": null,
+          "U": 180.0,
+          "p_two_sided": 1.208684470914961e-05,
+          "cliffs_delta": 1.0
+        },
+        "transposase_is_per_mb": {
+          "n1": 9,
+          "n2": 20,
+          "median1": 0.638,
+          "median2": 1.268,
+          "ratio_medians": 0.503,
+          "U": 77.0,
+          "p_two_sided": 0.5529389062716088,
+          "cliffs_delta": -0.144
+        },
+        "prophage_per_mb": {
+          "n1": 9,
+          "n2": 20,
+          "median1": 0.0,
+          "median2": 0.407,
+          "ratio_medians": 0.0,
+          "U": 73.0,
+          "p_two_sided": 0.4021795283794146,
+          "cliffs_delta": -0.189
+        }
+      }
+    },
+    "part_b_test1_ols_controlled": {
+      "mge_per_mb": {
+        "coef_is_main_tanb77": -0.1209,
+        "se_hc3": 0.2064,
+        "p_hc3": 0.5579938840641261,
+        "fold_effect_approx": 0.886,
+        "coef_log10_n50": 0.1709,
+        "p_log10_n50": 0.2988741096875729,
+        "coef_gc_pct": -0.0243,
+        "p_gc_pct": 0.12353277555142152,
+        "r2": 0.1102,
+        "n": 97
+      },
+      "phage_structural_per_mb": {
+        "coef_is_main_tanb77": -0.0282,
+        "se_hc3": 0.2314,
+        "p_hc3": 0.9030676072581547,
+        "fold_effect_approx": 0.972,
+        "coef_log10_n50": 0.0926,
+        "p_log10_n50": 0.5224041957903542,
+        "coef_gc_pct": 0.0057,
+        "p_gc_pct": 0.6987543940974963,
+        "r2": 0.0321,
+        "n": 97
+      },
+      "integrase_per_mb": {
+        "coef_is_main_tanb77": -0.1268,
+        "se_hc3": 0.2128,
+        "p_hc3": 0.5511899554449169,
+        "fold_effect_approx": 0.881,
+        "coef_log10_n50": 0.1501,
+        "p_log10_n50": 0.22069673122249067,
+        "coef_gc_pct": -0.0212,
+        "p_gc_pct": 0.1923831552785773,
+        "r2": 0.1104,
+        "n": 97
+      },
+      "plasmid_mob_rep_per_mb": {
+        "coef_is_main_tanb77": 0.1162,
+        "se_hc3": 0.2027,
+        "p_hc3": 0.566364858959316,
+        "fold_effect_approx": 1.123,
+        "coef_log10_n50": 0.1425,
+        "p_log10_n50": 0.22633082500083168,
+        "coef_gc_pct": -0.001,
+        "p_gc_pct": 0.9421748290713983,
+        "r2": 0.061,
+        "n": 97
+      },
+      "conjugative_t4ss_per_mb": {
+        "coef_is_main_tanb77": -0.1258,
+        "se_hc3": 0.2061,
+        "p_hc3": 0.5415864526374287,
+        "fold_effect_approx": 0.882,
+        "coef_log10_n50": -0.0897,
+        "p_log10_n50": 0.45010783686486344,
+        "coef_gc_pct": -0.0581,
+        "p_gc_pct": 9.366783841698762e-06,
+        "r2": 0.4503,
+        "n": 97
+      },
+      "transposase_is_per_mb": {
+        "coef_is_main_tanb77": 0.3394,
+        "se_hc3": 0.272,
+        "p_hc3": 0.21212762651467099,
+        "fold_effect_approx": 1.404,
+        "coef_log10_n50": 0.2028,
+        "p_log10_n50": 0.46901759430214685,
+        "coef_gc_pct": 0.0089,
+        "p_gc_pct": 0.6196699547087561,
+        "r2": 0.1202,
+        "n": 97
+      },
+      "prophage_per_mb": {
+        "coef_is_main_tanb77": 0.0479,
+        "se_hc3": 0.1299,
+        "p_hc3": 0.7125258210714742,
+        "fold_effect_approx": 1.049,
+        "coef_log10_n50": 0.1106,
+        "p_log10_n50": 0.18351478467081062,
+        "coef_gc_pct": 0.0037,
+        "p_gc_pct": 0.6756630263315073,
+        "r2": 0.0471,
+        "n": 97
+      }
+    },
+    "part_b_test1_low_gc_sister_sensitivity": {
+      "n_main": 68,
+      "n_sister_gc_le_42": 5,
+      "metrics": {
+        "mge_per_mb": {
+          "main_median": 14.913,
+          "sister_lo_gc_median": 14.995,
+          "p_two_sided": 0.30957633831577924
+        },
+        "phage_structural_per_mb": {
+          "main_median": 0.758,
+          "sister_lo_gc_median": 0.682,
+          "p_two_sided": 0.5972732104703646
+        },
+        "integrase_per_mb": {
+          "main_median": 6.093,
+          "sister_lo_gc_median": 7.295,
+          "p_two_sided": 0.8905723401357122
+        },
+        "plasmid_mob_rep_per_mb": {
+          "main_median": 0.639,
+          "sister_lo_gc_median": 0.444,
+          "p_two_sided": 0.3309565817709287
+        },
+        "transposase_is_per_mb": {
+          "main_median": 2.058,
+          "sister_lo_gc_median": 2.026,
+          "p_two_sided": 0.4768719498678211
+        },
+        "prophage_per_mb": {
+          "main_median": 0.222,
+          "sister_lo_gc_median": 0.426,
+          "p_two_sided": 1.0
+        }
+      }
+    },
+    "part_b_test2_mge_cgg_comparison": {
+      "main_TANB77_mge_islands": {
+        "skip": 238,
+        "cgg": 1043,
+        "arg": 85419,
+        "cod": 2419955
+      },
+      "main_TANB77_core": {
+        "skip": 1638,
+        "cgg": 7246,
+        "arg": 821305,
+        "cod": 25028088
+      },
+      "outgroup_and_sister_mge_islands": {
+        "skip": 40,
+        "cgg": 3922,
+        "arg": 42374,
+        "cod": 910748
+      },
+      "fisher_p_skip_sig_main_MGE_vs_outgroup_MGE": 6.372256055238226e-127,
+      "fisher_p_cgg_share_of_arg_main_MGE_vs_main_core": 2.5080219205041215e-21,
+      "total_mge_cggn_breaks_in_main_TANB77": 35,
+      "total_mge_cggn_breaks_in_islands_main_TANB77": 35,
+      "total_mge_cggn_breaks_in_outgroups": 0,
+      "main_TANB77_mge_break_examples": [
+        {
+          "gca": "GCA_045604405.1",
+          "group": "TANB77_G37plus",
+          "pfam": "Resolvase",
+          "cat": "Integrase_Recombinase",
+          "quad": "CGGT",
+          "in_island": true,
+          "delta_score": 46.1
+        },
+        {
+          "gca": "GCA_017404025.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGT",
+          "in_island": true,
+          "delta_score": 65.0
+        },
+        {
+          "gca": "GCA_017939755.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 50.5
+        },
+        {
+          "gca": "GCA_022798895.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 51.9
+        },
+        {
+          "gca": "GCA_022798895.1",
+          "group": "TANB77_G37plus",
+          "pfam": "Phage_integrase",
+          "cat": "Integrase_Recombinase",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 37.2
+        },
+        {
+          "gca": "GCA_022798895.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGT",
+          "in_island": true,
+          "delta_score": 45.2
+        },
+        {
+          "gca": "GCA_022798895.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 51.7
+        },
+        {
+          "gca": "GCA_022798895.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 40.0
+        },
+        {
+          "gca": "GCA_022798895.1",
+          "group": "TANB77_G37plus",
+          "pfam": "Mob_Pre",
+          "cat": "Plasmid_Mob_Rep",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 29.9
+        },
+        {
+          "gca": "GCA_934162365.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGT",
+          "in_island": true,
+          "delta_score": 138.2
+        },
+        {
+          "gca": "GCA_944386135.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 44.7
+        },
+        {
+          "gca": "GCA_944391575.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGT",
+          "in_island": true,
+          "delta_score": 87.8
+        },
+        {
+          "gca": "GCA_946497775.1",
+          "group": "TANB77_G37plus",
+          "pfam": "Phage_integrase",
+          "cat": "Integrase_Recombinase",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 45.0
+        },
+        {
+          "gca": "GCA_946497775.1",
+          "group": "TANB77_G37plus",
+          "pfam": "Resolvase",
+          "cat": "Integrase_Recombinase",
+          "quad": "CGGC",
+          "in_island": true,
+          "delta_score": 40.6
+        },
+        {
+          "gca": "GCA_947302485.1",
+          "group": "TANB77_G37plus",
+          "pfam": "Recombinase",
+          "cat": "Integrase_Recombinase",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 36.4
+        },
+        {
+          "gca": "GCA_947302485.1",
+          "group": "TANB77_G37plus",
+          "pfam": "Recombinase",
+          "cat": "Integrase_Recombinase",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 25.3
+        },
+        {
+          "gca": "GCA_947384775.1",
+          "group": "TANB77_G37plus",
+          "pfam": "SPP1_portal",
+          "cat": "Phage_Portal",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 19.3
+        },
+        {
+          "gca": "GCA_947581825.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGT",
+          "in_island": true,
+          "delta_score": 77.7
+        },
+        {
+          "gca": "GCA_947581825.1",
+          "group": "TANB77_G37plus",
+          "pfam": "Phage_integrase",
+          "cat": "Integrase_Recombinase",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 46.3
+        },
+        {
+          "gca": "GCA_947581825.1",
+          "group": "TANB77_G37plus",
+          "pfam": "Resolvase",
+          "cat": "Integrase_Recombinase",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 42.3
+        },
+        {
+          "gca": "GCA_947630065.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 59.7
+        },
+        {
+          "gca": "GCA_947630065.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGT",
+          "in_island": true,
+          "delta_score": 44.0
+        },
+        {
+          "gca": "GCA_948469815.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 40.1
+        },
+        {
+          "gca": "GCA_948469815.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 39.5
+        },
+        {
+          "gca": "GCA_948469815.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 57.1
+        },
+        {
+          "gca": "GCA_948469815.1",
+          "group": "TANB77_G37plus",
+          "pfam": "Resolvase",
+          "cat": "Integrase_Recombinase",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 41.0
+        },
+        {
+          "gca": "GCA_948469815.1",
+          "group": "TANB77_G37plus",
+          "pfam": "Recombinase",
+          "cat": "Integrase_Recombinase",
+          "quad": "CGGC",
+          "in_island": true,
+          "delta_score": 29.5
+        },
+        {
+          "gca": "GCA_948469815.1",
+          "group": "TANB77_G37plus",
+          "pfam": "Resolvase",
+          "cat": "Integrase_Recombinase",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 38.3
+        },
+        {
+          "gca": "GCA_963542845.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 52.8
+        },
+        {
+          "gca": "GCA_963558405.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 50.6
+        },
+        {
+          "gca": "GCA_963931155.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGT",
+          "in_island": true,
+          "delta_score": 62.7
+        },
+        {
+          "gca": "GCA_963931155.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGT",
+          "in_island": true,
+          "delta_score": 35.9
+        },
+        {
+          "gca": "GCA_963931445.1",
+          "group": "TANB77_G37plus",
+          "pfam": "T4SS-DNA_transf",
+          "cat": "Conjugative_T4SS",
+          "quad": "CGGA",
+          "in_island": true,
+          "delta_score": 41.8
+        },
+        {
+          "gca": "GCA_963931445.1",
+          "group": "TANB77_G37plus",
+          "pfam": "Resolvase",
+          "cat": "Integrase_Recombinase",
+          "quad": "CGGT",
+          "in_island": true,
+          "delta_score": 41.1
+        },
+        {
+          "gca": "GCA_009785865.1",
+          "group": "TANB77_other_G37minus",
+          "pfam": "Amidase_3",
+          "cat": "Phage_Lysis",
+          "quad": "CGGG",
+          "in_island": true,
+          "delta_score": 69.6
+        }
+      ]
+    },
+    "part_b_test3_arg_ccg_ucg_loci": {
+      "n_main_clade_loci_found": 2,
+      "n_total_loci_incl_outgroups": 32,
+      "main_clade_loci": [
+        {
+          "gca": "GCA_944383035.1",
+          "initial_group": "TANB77_rare_Arg_carrier",
+          "family": "CAG-465",
+          "genus": "CAG-465",
+          "trna_class": "Arg_CCG",
+          "anticodon": "CCG",
+          "loop": "CTCCGAT",
+          "bitscore": 23.3,
+          "contig": "CALWOE010000061.1",
+          "contig_len_bp": 5092,
+          "contig_gc_pct": 27.79,
+          "genome_gc_pct": 24.61,
+          "delta_gc_pct": 3.17,
+          "contig_n_trnas": 2,
+          "contig_n_core_markers": 0,
+          "contig_n_mge_hits": 0,
+          "contig_mge_categories": {},
+          "contig_cgg": 1,
+          "contig_cgg_per_1000": 0.758,
+          "contig_skip_sig": 0,
+          "contig_skip_sig_frac": 0.0,
+          "genome_cgg_per_1000": 0.127,
+          "genome_skip_sig_frac": 0.0,
+          "trna_seq": "GTAGGAGTAGTTTATTGGCAAAACGGAAGACTCCGATTCTTCAGTAGTGGGTTCGATTCCCATCTCCTACTCCATA"
+        },
+        {
+          "gca": "GCA_944392485.1",
+          "initial_group": "TANB77_rare_Arg_carrier",
+          "family": "CAG-508",
+          "genus": "CAG-452",
+          "trna_class": "Arg_TCG",
+          "anticodon": "TCG",
+          "loop": "CTTCGAA",
+          "bitscore": 20.0,
+          "contig": "CALXWO010000011.1",
+          "contig_len_bp": 55365,
+          "contig_gc_pct": 26.76,
+          "genome_gc_pct": 27.6,
+          "delta_gc_pct": -0.84,
+          "contig_n_trnas": 3,
+          "contig_n_core_markers": 0,
+          "contig_n_mge_hits": 3,
+          "contig_mge_categories": {
+            "Phage_Portal": 1,
+            "Phage_Capsid": 1,
+            "Phage_Lysis": 1
+          },
+          "contig_cgg": 1,
+          "contig_cgg_per_1000": 0.069,
+          "contig_skip_sig": 1,
+          "contig_skip_sig_frac": 1.0,
+          "genome_cgg_per_1000": 0.613,
+          "genome_skip_sig_frac": 0.5048,
+          "trna_seq": "ATGTCCTTGGTGTAATGGAAGCATAATGGTCTTCGAAACCATTGGTCTGAGTTCAAATCTTAGAGGATATGCCAAA"
+        }
+      ],
+      "targeted_rare_followup_audit": [
+        {
+          "gca": "GCA_045643205.1",
+          "family": "CAG-508",
+          "genus": "CAG-793",
+          "shirish_call": "Arg:CCG",
+          "resolved_call": "tRNA-Arg(CCG) (CTCCGAA, nhmmer bs=24.6)",
+          "contig": "JAZUKI010000010.1",
+          "contig_len_bp": 209607,
+          "delta_gc_pct": -0.52,
+          "contig_mge_raw": 2,
+          "contig_cgg_per_1000": 0.063,
+          "shirish_cgg_fs": "0/6",
+          "context_class": "chromosomal_non_skipper"
+        },
+        {
+          "gca": "GCA_946410665.1",
+          "family": "CAG-508",
+          "genus": "CAG-793",
+          "shirish_call": "Arg:CCG",
+          "resolved_call": "tRNA-Arg(CCG) (CTCCGAA, nhmmer bs=25.0)",
+          "contig": "CAMKBC010000001.1",
+          "contig_len_bp": 83136,
+          "delta_gc_pct": -0.91,
+          "contig_mge_raw": 1,
+          "contig_cgg_per_1000": 0.079,
+          "shirish_cgg_fs": "0/3",
+          "context_class": "chromosomal_non_skipper"
+        },
+        {
+          "gca": "GCA_905204915.1",
+          "family": "CAG-465",
+          "genus": "CAG-465",
+          "shirish_call": "Arg:CCG",
+          "resolved_call": "tRNA-Arg(CCG) (CTCCGAA, motif+cloverleaf score=87.6, missed by nhmmer bs<18); also carries G37 tRNA-Gly(UCC) on CAJLBR010000058.1",
+          "contig": "CAJLBR010000001.1",
+          "contig_len_bp": 58497,
+          "delta_gc_pct": 0.79,
+          "contig_mge_raw": 4,
+          "contig_cgg_per_1000": 0.363,
+          "shirish_cgg_fs": "1/6",
+          "context_class": "chromosomal_or_MGE_adjacent_low_skip"
+        },
+        {
+          "gca": "GCA_947573965.1",
+          "family": "CAG-508",
+          "genus": "CAG-269",
+          "shirish_call": "Arg:TCG",
+          "resolved_call": "No real tRNA-Arg(UCG) found by nhmmer or regex; nearest hit CANPHV010000002.1 is tRNA-Thr(CGU) (TTCGTAA, A31:C39 artifact; score=72.6)",
+          "contig": "CANPHV010000002.1",
+          "contig_len_bp": 40822,
+          "delta_gc_pct": -1.42,
+          "contig_mge_raw": 2,
+          "contig_cgg_per_1000": 0.597,
+          "shirish_cgg_fs": "53/87",
+          "context_class": "likely_pyaragorn_miscall_strong_skipper"
+        }
+      ],
+      "rgig9151_loci_summary": [
+        {
+          "gca": "GCA_016287855.1",
+          "trna_class": "Arg_CCG",
+          "contig": "JAEEXS010000005.1",
+          "contig_len_bp": 32173,
+          "delta_gc_pct": 0.95,
+          "contig_n_trnas": 4,
+          "contig_n_core_markers": 0,
+          "contig_n_mge_hits": 1,
+          "contig_cgg_per_1000": 0.402,
+          "contig_skip_sig_frac": 0.0
+        },
+        {
+          "gca": "GCA_017450465.1",
+          "trna_class": "Arg_CCG",
+          "contig": "JAFSUW010000005.1",
+          "contig_len_bp": 58346,
+          "delta_gc_pct": -0.8,
+          "contig_n_trnas": 1,
+          "contig_n_core_markers": 0,
+          "contig_n_mge_hits": 0,
+          "contig_cgg_per_1000": 0.341,
+          "contig_skip_sig_frac": 0.0
+        },
+        {
+          "gca": "GCA_017934955.1",
+          "trna_class": "Arg_CCG",
+          "contig": "JAGBIO010000016.1",
+          "contig_len_bp": 44421,
+          "delta_gc_pct": -1.11,
+          "contig_n_trnas": 1,
+          "contig_n_core_markers": 0,
+          "contig_n_mge_hits": 0,
+          "contig_cgg_per_1000": 6.798,
+          "contig_skip_sig_frac": 0.0118
+        },
+        {
+          "gca": "GCA_934500865.1",
+          "trna_class": "Arg_CCG",
+          "contig": "CAKSUD010000022.1",
+          "contig_len_bp": 24202,
+          "delta_gc_pct": -1.57,
+          "contig_n_trnas": 1,
+          "contig_n_core_markers": 0,
+          "contig_n_mge_hits": 0,
+          "contig_cgg_per_1000": 0.266,
+          "contig_skip_sig_frac": 0.0
+        },
+        {
+          "gca": "GCA_963635575.1",
+          "trna_class": "Arg_CCG",
+          "contig": "CAVHFU010000008.1",
+          "contig_len_bp": 44574,
+          "delta_gc_pct": -0.59,
+          "contig_n_trnas": 2,
+          "contig_n_core_markers": 1,
+          "contig_n_mge_hits": 0,
+          "contig_cgg_per_1000": 0.53,
+          "contig_skip_sig_frac": 0.0
+        },
+        {
+          "gca": "GCA_964475435.1",
+          "trna_class": "Arg_CCG",
+          "contig": "CAYYWT010000032.1",
+          "contig_len_bp": 12600,
+          "delta_gc_pct": -0.39,
+          "contig_n_trnas": 2,
+          "contig_n_core_markers": 0,
+          "contig_n_mge_hits": 0,
+          "contig_cgg_per_1000": 0.297,
+          "contig_skip_sig_frac": 0.0
+        },
+        {
+          "gca": "GCA_964478905.1",
+          "trna_class": "Arg_CCG",
+          "contig": "CAYZJZ010000054.1",
+          "contig_len_bp": 7768,
+          "delta_gc_pct": -0.68,
+          "contig_n_trnas": 1,
+          "contig_n_core_markers": 0,
+          "contig_n_mge_hits": 0,
+          "contig_cgg_per_1000": 0.445,
+          "contig_skip_sig_frac": 0.0
+        },
+        {
+          "gca": "GCA_964631135.1",
+          "trna_class": "Arg_CCG",
+          "contig": "CAZVVZ010000096.1",
+          "contig_len_bp": 5096,
+          "delta_gc_pct": 1.46,
+          "contig_n_trnas": 1,
+          "contig_n_core_markers": 0,
+          "contig_n_mge_hits": 0,
+          "contig_cgg_per_1000": 0.656,
+          "contig_skip_sig_frac": 0.0
+        },
+        {
+          "gca": "GCA_964640345.1",
+          "trna_class": "Arg_CCG",
+          "contig": "CAZXFU010000086.1",
+          "contig_len_bp": 5170,
+          "delta_gc_pct": -0.08,
+          "contig_n_trnas": 1,
+          "contig_n_core_markers": 0,
+          "contig_n_mge_hits": 0,
+          "contig_cgg_per_1000": 0.0,
+          "contig_skip_sig_frac": null
+        }
+      ]
+    }
+  },
+  "part_c_prior_art_summary": {
+    "c43_released_at": "2026-12-17T16:19:13Z",
+    "ryxu_actual_add_commit": {
+      "sha": "dece576f73af1a00afe4a9e7f8668ee81fc1a312",
+      "date": "2026-11-16T18:28:44Z",
+      "message": "Add the CGG skip result: TANB77 gut bacteria skip the C of CGG\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01BBLFv2JG6UMVcLUaF844XY"
+    },
+    "ryxu_cited_commit": {
+      "sha": "0eae3c796fc8474288523598ab790f2d0a737c56",
+      "date": "2026-11-24T20:18:02Z",
+      "message": "Add candidate mRNA introns in Asgard and TACK archaea (data, code, and experimental test plans)",
+      "files_touching_cgg_skip": []
+    },
+    "ryxu_prereg_g37_excerpt": "## 4. Log, 15 Nov 03:27-03:28: the CUU context and protein data\n\n- **G37 tRNA-Gly(UCC) lead: killed** as an explanation of the skip (`results/trna_gly37/README.md`).\n  - Not needed: WQVL01 has 149 skips and only A37, by two callers.\n  - Not enough: it is common in Actinomycetota that keep a CGG reader.\n  - It stands as an observation only: one old paralog in TANB77.",
+    "ryxu_has_results_trna_gly37_file": false,
+    "shirishpothi_created_at": "2026-11-17T12:32:11Z",
+    "shirishpothi_pushed_at": "2026-11-17T16:28:02Z",
+    "shirishpothi_commits": [
+      {
+        "sha": "c3ddebf",
+        "date": "2026-11-17T16:28:00Z",
+        "msg": "TANB77 species-level run: tRNA-CCG retention in basal RGIG9151 predicts no CGG skipping"
+      },
+      {
+        "sha": "015fa21",
+        "date": "2026-11-17T16:13:14Z",
+        "msg": "Add species-level TANB77 run: validate-all mode, sample/validate_all workflow inputs, CGG-by-genome analysis"
+      },
+      {
+        "sha": "20d107d",
+        "date": "2026-11-17T14:24:05Z",
+        "msg": "Add full-run results: TANB77 is the only orphan-codon skipper across 28k genera"
+      },
+      {
+        "sha": "8482e35",
+        "date": "2026-11-17T12:32:09Z",
+        "msg": "Orphan-codon screen: tRNA-loss filter plus frameshift alignment across GTDB genera"
+      }
+    ],
+    "melnykov_pnas_doi": "10.1073/pnas.2610659123",
+    "melnykov_pnas_pub_date": "2026-09-08",
+    "melnykov_zenodo_doi": "10.5281/zenodo.19323489",
+    "melnykov_zenodo_pub_date": "2026-06-25",
+    "kim_biorxiv_doi": "10.64898/2026.11.10.764470",
+    "kim_biorxiv_date": "2026-11-12",
+    "x_post_author": "ryan",
+    "x_post_url": "https://x.com/small_LM/status/2122396301539115056",
+    "europepmc_tanb77_cgg_fs_hits": [
+      {
+        "date": "2025-11-17",
+        "doi": "10.1186/s43556-025-00352-w",
+        "pmid": "41247642",
+        "title": "Drug resistance in cancer: molecular mechanisms and emerging treatment strategies."
+      },
+      {
+        "date": "2004-12-01",
+        "doi": "10.1128/aem.70.12.7329-7341.2004",
+        "pmid": "15574933",
+        "title": "Molecular characterization of a dechlorinating community resulting from in situ biostimulation in a trichloroethene-contaminated deep, fractured basalt aquifer and comparison to a derivative laboratory culture."
+      }
+    ],
+    "thresholds_amended": 6,
+    "thresholds_total": 8,
+    "fraction_amended": 0.75,
+    "patent_disclosure": true
+  }
+}

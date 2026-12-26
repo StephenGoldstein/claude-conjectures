@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TANB77 four-base glycine tRNA &middot; Audit of Conjecture #43</title>
+<style>
+:root {
+  --paper: #ffffff; --paper-tint: #f7f7f5; --ink: #111315; --ink-2: #22262b; --ink-3: #555c65;
+  --ink-faint: #767e88; --rule: #d8dce0; --rule-soft: #eaedf0; --rule-strong: #141619;
+  --teal: #0a8a76; --teal-dark: #065e50; --vermilion: #c85228; --vermilion-dark: #923614;
+  --indigo: #4c5b8c; --indigo-dark: #2f3b63; --ochre: #8a4b08;
+  --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --sans: "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --mono: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: var(--paper); color: var(--ink-2); font-family: var(--sans); font-size: 14.5px; line-height: 1.62; -webkit-font-smoothing: antialiased; }
+a { color: var(--indigo-dark); text-decoration: underline; text-underline-offset: 2px; }
+code { font-family: var(--mono); font-size: 0.89em; color: var(--ink); }
+.container { max-width: 1140px; margin: 0 auto; padding: 0 36px; }
+@media (max-width: 760px) { .container { padding: 0 18px; } }
+.masthead { padding-top: 32px; }
+.masthead-inner { padding-bottom: 20px; border-bottom: 2px solid var(--rule-strong); }
+.masthead-kicker { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 10px; }
+.masthead-title { margin: 0; font-family: var(--serif); font-size: 25.5px; font-weight: 600; line-height: 1.24; color: var(--ink); }
+.masthead-meta { margin-top: 13px; display: flex; flex-wrap: wrap; gap: 5px 14px; font-size: 13px; color: var(--ink-3); }
+.sticky-nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.98); border-bottom: 1px solid var(--rule); }
+.nav-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.tab-strip { display: flex; gap: 18px; overflow-x: auto; }
+.tab-btn { appearance: none; background: none; border: none; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 12px 0 11px; font-size: 12.8px; font-weight: 500; color: var(--ink-3); cursor: pointer; white-space: nowrap; }
+.tab-btn.active { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
+.nav-links-ext { display: flex; gap: 12px; font-size: 12px; }
+.main-content { padding: 30px 0 72px; }
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+.sec-title { margin: 0; font-family: var(--serif); font-size: 22px; font-weight: 600; color: var(--ink); }
+.sec-sub { margin: 6px 0 20px; font-size: 14px; color: var(--ink-3); max-width: 900px; }
+.sub-block { margin-top: 28px; padding-top: 20px; border-top: 1px solid var(--rule); }
+.sub-title { margin: 0 0 12px; font-family: var(--serif); font-size: 17.5px; font-weight: 600; color: var(--ink); }
+.metrics-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px 20px; padding: 16px 0; margin: 22px 0 26px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+@media (max-width: 980px) { .metrics-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.metric-val { font-size: 19px; font-weight: 600; color: var(--ink); }
+.metric-lbl { margin-top: 4px; font-size: 10.2px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+.metric-sub { margin-top: 2px; font-family: var(--mono); font-size: 10.4px; color: var(--ink-faint); }
+.cols-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+@media (max-width: 880px) { .cols-2 { grid-template-columns: 1fr; } }
+.prose p { margin: 0 0 12px; }
+.prose ul { margin: 0; padding-left: 18px; }
+.prose li { margin-bottom: 7px; }
+.ed-note { border-left: 2.5px solid #9aa2ac; padding: 8px 0 8px 16px; margin: 14px 0; font-size: 13.8px; line-height: 1.58; }
+.ed-note-teal { border-left-color: var(--teal); }
+.ed-note-verm { border-left-color: var(--vermilion); }
+.tbl-scroll { overflow-x: auto; }
+table.booktabs { width: 100%; border-collapse: collapse; border-top: 1.5px solid var(--rule-strong); border-bottom: 1.5px solid var(--rule-strong); font-size: 12.8px; }
+table.booktabs th { text-align: left; padding: 9px 10px; background: var(--paper-tint); color: var(--ink-3); font-size: 10.6px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid var(--rule-strong); }
+table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
+.rating { display: inline-block; font-size: 10.8px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.rating-high { color: var(--teal-dark); }
+.rating-mod { color: var(--ochre); }
+.rating-low { color: var(--vermilion-dark); }
+.fig-box { margin: 18px 0 8px; }
+.fig-box img { width: 100%; height: auto; border: 1px solid var(--rule-soft); display: block; }
+.fig-cap { margin-top: 8px; font-size: 12.6px; color: var(--ink-3); }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="container">
+    <div class="masthead-inner">
+      <div class="masthead-kicker">Computational Stress Test &middot; Anthropic Claude Conjecture #43</div>
+      <h1 class="masthead-title">TANB77 four-base glycine tRNA: real unmodified G37 and two-regime decoding, but prior art and +1 slippage remain decisive hurdles</h1>
+      <div class="masthead-meta">
+        <span>Audited 2026-12-26</span><span>&middot;</span>
+        <span>Target: <a href="https://conjectures.claude.com/genome-gazing/43" target="_blank" rel="noopener">conjectures.claude.com/genome-gazing/43</a> (patent application disclosed)</span><span>&middot;</span>
+        <span>4-pillar primary-data audit</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="sticky-nav">
+  <div class="container">
+    <div class="nav-row">
+      <div class="tab-strip">
+        <button class="tab-btn active" data-tab="overview">1. Background &amp; Verdict</button>
+        <button class="tab-btn" data-tab="trna">2. CAG-465 &amp; Stem Anatomy</button>
+        <button class="tab-btn" data-tab="invivo">3. In Vivo m1G37 &amp; mRNA</button>
+        <button class="tab-btn" data-tab="mech">4. Two-Regime Mechanism</button>
+        <button class="tab-btn" data-tab="prior">5. Nanopore, Firewall &amp; Prior Art</button>
+      </div>
+      <div class="nav-links-ext">
+        <a href="README.md">README</a>
+        <a href="METHODS.md">METHODS</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="main-content">
+  <div class="container">
+    <section id="tab-overview" class="tab-panel active">
+      <h2 class="sec-title">What Anthropic claimed, and what survives primary-data testing</h2>
+      <p class="sec-sub">Standalone background before the verdict: everything needed to follow the biology, experiments, and prior art without opening Anthropic's page.</p>
+      <div class="cols-2 prose">
+        <div>
+          <h3>The Biological Puzzle &amp; Conjecture</h3>
+          <p>Most ribosomes step three nucleotides at a time, so inserting one extra base shifts a gene out of frame. In the uncultured gut Clostridia order TANB77, nearly every species lacks the arginine tRNA for <code>CGG</code> yet carries thousands of extra <code>C</code>s right before glycine codons (<code>C-GGN</code>). Anthropic proposes four linked points: 871 of 879 main-clade species harbor 38,536 extra <code>C</code>s in the glycine phase (12,078 vs. 5 control); native nanopore reads (16 genomes across 7 studies) suggest active enzymes from interrupted DNA methyltransferases; 691 of 879 species encode a second <code>tRNA-Gly(UCC)</code> with <code>G37</code> instead of <code>A37</code> that might pair with <code>CGGA</code> as a four-base codon (though Anthropic itself judges +1 skipping more likely); and 6 of 8 preset thresholds were changed post hoc.</p>
+          <p>Two follow-ups ask whether ordinary <code>A37</code> glycine tRNAs read <code>UGGA</code> during tryptophan starvation (Follow-up #1), and whether this recoding acts as a genetic firewall excluding plasmids, prophages, and imported <code>tRNA-Arg(CCG)</code> (Follow-up #2).</p>
+        </div>
+        <div>
+          <h3>Plain-English Bottom Line</h3>
+          <div class="ed-note ed-note-teal">
+            <strong>What holds up (plus new discoveries):</strong> In mouse-gut LIME-seq (tRNA modification sequencing) and AlkB-treated DM-tRNA-seq (demethylase tRNA sequencing), <code>G37 tRNA-Gly(UCC)</code> genuinely escapes bacterial <code>TrmD</code> <code>m1G37</code> methylation (0/55 untreated reads vs. 41.9–64.9% on TANB77 <code>tRNA-Pro</code>), matures with <code>3'-CCA</code>, and faces intact <code>C-GGN</code> mRNA (16/16 reads). We also uncovered a fixed <code>C31→G31</code> stem change, a 24.5-fold break collapse when <code>G37</code> is lost in CAG-465, and an unreported 4-fold upstream <code>TCN</code>/<code>CTN</code>/<code>CCN</code> motif tied strictly to <code>G37</code>.
+          </div>
+          <div class="ed-note ed-note-verm">
+            <strong>What undercuts the conjecture &amp; patent:</strong> Escaping <code>m1G37</code> cannot distinguish A-site four-base decoding from post-decoding P-site +1 slippage, and classic -1 <code>xxC</code> slippage stays identical with or without <code>G37</code> (16.2% vs. 16.7%). Both follow-ups fail in broad form (0 conserved baseline <code>UGGA</code> breaks; zero blanket mobile genetic element [MGE] firewall). Worse, prior work (Melnykov 2026 Zenodo/<em>PNAS</em> and Ryan Xu commit <code>dece576</code>) predates Anthropic's release by 1 to 6 months, and 6 of 8 threshold amendments are undisclosed.
+          </div>
+        </div>
+      </div>
+
+      <div class="metrics-strip">
+        <div><div class="metric-val">0 / 55</div><div class="metric-lbl">G37 m1G37 untreated</div><div class="metric-sub">0/48 LIME + 0/7 DM</div></div>
+        <div><div class="metric-val">16 / 16</div><div class="metric-lbl">mRNA C-GGN intact</div><div class="metric-sub">0/16 delC in reads</div></div>
+        <div><div class="metric-val">0 / 16</div><div class="metric-lbl">CAG-465 branch G37</div><div class="metric-sub">18/20 median std tRNAs</div></div>
+        <div><div class="metric-val">24.5x</div><div class="metric-lbl">Break drop w/o G37</div><div class="metric-sub">0.237% to 0.0097%</div></div>
+        <div><div class="metric-val">p = 0.56</div><div class="metric-lbl">MGE firewall regression</div><div class="metric-sub">35 C-GGN MGE breaks</div></div>
+        <div><div class="metric-val">6 / 8</div><div class="metric-lbl">Thresholds amended</div><div class="metric-sub">0 values disclosed</div></div>
+      </div>
+
+      <div class="sub-block">
+        <h3 class="sub-title">Claim-by-Claim Audit Scorecard</h3>
+        <div class="tbl-scroll">
+          <table class="booktabs">
+            <thead><tr><th>Claim / Follow-up</th><th>Verdict</th><th>Primary Evidence</th></tr></thead>
+            <tbody>
+              <tr><td>Secondary <code>G37</code> loss &amp; anticodon anatomy</td><td><span class="rating rating-high">Confirmed + extended</span></td><td>0/16 CAG-465 branch carry <code>G37</code> (18/20 std tRNAs, <em>P</em> = 1.14 × 10<sup>-11</sup>); single-origin monophyly (ultrafast bootstrap [UFBoot] 93%); fixed <code>C31→G31</code> and <code>U30:C40</code> mismatch (49/102).</td></tr>
+              <tr><td>In vivo <code>m1G37</code> block &amp; mRNA <code>C</code>-retention</td><td><span class="rating rating-high">Unmodified + intact mRNA</span></td><td>0/55 untreated <code>G37</code> reads mutated (0/48 unique-molecular-identifier [UMI]-dedup LIME-seq + 0/7 untreated DM-tRNA-seq; 0/54 strictly sequence-dedup) vs. 41.9–64.9% on TANB77 <code>Pro(UGG)</code> (96.0% thermostable reverse transcriptase [TGIRT] stop collapsing to 10.1% with AlkB); mature <code>3'-CCA</code> 95–100% DM; 16/16 fecal RNA reads intact; low expression (0.54–2.64% of <code>A37</code>).</td></tr>
+              <tr><td>4-base decoding vs. +1 ribosomal frameshifting</td><td><span class="rating rating-mod">Unresolved (two regimes)</span></td><td>Classic -1 <code>xxC</code> slippage equal with/without <code>G37</code> (16.2% vs. 16.7%); <code>G37+</code> selectively unlocks <code>CGGA</code> (67.0% in GC-matched CAG-465 <code>G37+</code>, 71.0% across all <code>G37+</code>, vs. 40.0–40.5%) and <code>TCN</code>/<code>CTN</code>/<code>CCN</code> (38.0%, 68/179 vs. 9.5%, 4/42). Still indistinguishable from P-site +1 slippage without biochemistry.</td></tr>
+              <tr><td>Follow-up #1: baseline <code>UGGA</code> breaks</td><td><span class="rating rating-low">Null at baseline</span></td><td>0 conserved <code>T-GGN</code> breaks across 80 genomes (93,841 <code>UGG</code> codons); 19/23 raw calls are adjacent <code>C-GGT</code>+<code>TGG</code> or mis-shifts. Starvation remains untested.</td></tr>
+              <tr><td>Follow-up #2: genetic firewall excluding MGEs</td><td><span class="rating rating-low">No blanket firewall</span></td><td>MGE density matches RGIG9151 (ordinary least squares [OLS] coef -0.121, <em>P</em> = 0.558); main MGEs harbor 35 <code>C-GGN</code> breaks; 1 prophage <code>tRNA-Arg(UCG)</code> coexists with 133/193 host skips (<code>shirishpothi</code> count). Chromosomal <code>tRNA-Arg(CCG)</code> remains excluded (0/68).</td></tr>
+              <tr><td>Prior art &amp; pre-registration rigor</td><td><span class="rating rating-low">Weak novelty / opacity</span></td><td>Omits Melnykov 2026 Zenodo &amp; <em>PNAS</em>; miscites <code>ry-xu</code> commit (actual <code>dece576</code> contained <code>G37</code> in <code>pig_trnascan</code> outputs and rejected <code>G37</code>); 6/8 post-hoc threshold changes undisclosed; 3 human Oxford Nanopore (ONT) studies and 16 genome IDs withheld.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-trna" class="tab-panel">
+      <h2 class="sec-title">Pillar 1: CAG-465 branch loss, stem remodeling, and canonical TrmD pocket</h2>
+      <p class="sec-sub">145 Genome Taxonomy Database (GTDB) r232 genomes spanning all five TANB77 families plus Oscillospirales controls, benchmarked against <em>E. coli</em> (100.0%) and <em>C. difficile</em> (96.6%).</p>
+      <div class="fig-box">
+        <img src="figures/fig1_trna_census_and_anatomy.png" alt="Figure 1: TANB77 tRNA census and anticodon-stem remodeling" />
+        <div class="fig-cap">Figure 1. Secondary <code>G37</code> loss in the 16-species CAG-465 branch, 100% fixed <code>C31→G31</code> remodeling across families, and unmodified ViennaRNA anticodon-stem destabilization.</div>
+      </div>
+      <div class="cols-2 prose sub-block">
+        <div><h3>Single Origin &amp; Stem Architecture</h3><ul>
+          <li>0/16 listed CAG-465 branch genomes encode <code>G37</code> despite higher completeness (18.0 vs. 17.0 median standard tRNAs/20).</li>
+          <li>All 102 <code>G37</code> genes keep a 7-nt loop (<code>CUUCCGA</code>), intact glycyl-tRNA synthetase (GlyRS) identity elements, and fixed <code>C31→G31</code>; 49/102 pair <code>G31:C39</code> with a <code>U30:C40</code> mismatch (100% of CAG-508, UBA1234, SIG350).</li>
+          <li><code>IQ-TREE 3</code> yields strict monophyly (UFBoot 93% unmasked, 86% with pos 37 deleted).</li>
+        </ul></div>
+        <div><h3>TrmD &amp; Modification Enzymes</h3><ul>
+          <li>142/142 <code>TrmD</code> orthologs retain canonical <code>G36</code>-specificity residues (<code>D50</code>, <code>Y115</code>, <code>E116</code>, <code>R154</code> in <code>PDB: 4YVI</code>), predicting <code>C36-G37</code> escapes <code>m1G37</code> methylation.</li>
+          <li>Across all 139 TANB77 genomes, 14/136 <code>trmD</code>, 8/138 <code>mnmE</code>, and 5/133 <code>mnmG</code> genes carry <code>C-GGN</code> breaks, all confined to non-branch main-clade TANB77 (14/112 <code>trmD</code>, 8/114 <code>mnmE</code>, 5/109 <code>mnmG</code>; 0/16 in the CAG-465 branch, 0/8 detected across 9 RGIG9151 genomes).</li>
+        </ul></div>
+      </div>
+    </section>
+
+    <section id="tab-invivo" class="tab-panel">
+      <h2 class="sec-title">Pillar 2: Direct in vivo m1G37 test and mouse fecal mRNA C-retention</h2>
+      <p class="sec-sub">Disk-bounded streaming (92 MB peak cache) of 21 tRNA-seq libraries (<code>PRJNA1390215</code>, <code>PRJNA391174</code>) and 24M primary mouse fecal RNA-seq reads.</p>
+      <div class="fig-box">
+        <img src="figures/fig2_invivo_m1g37_and_mrna.png" alt="Figure 2: Direct in vivo m1G37 modification and mRNA C-retention" />
+        <div class="fig-cap">Figure 2. Zero position-37 misincorporation or TGIRT RT-stop signal on <code>G37 tRNA-Gly(UCC)</code> versus canonical AlkB-sensitive <code>m1G37</code> on TANB77 <code>tRNA-Pro(UGG)</code>, plus mature <code>3'-CCA</code> and intact <code>C-GGN</code> mRNA.</div>
+      </div>
+      <div class="cols-2 prose sub-block">
+        <div><h3>In Vivo Modification &amp; Maturation</h3><ul>
+          <li>Combined untreated <code>G37</code>: 0/55 reads (0/48 LIME-seq dedup + 0/7 DM untreated, 0/54 strictly sequence-dedup; 0/20 DM +AlkB; <em>P</em> = 5.24 × 10<sup>-15</sup> vs. TANB77 <code>Pro(UGG)</code>).</li>
+          <li>Intact mature <code>3'-CCA</code> terminus (genomically encoded in 101/102 <code>G37</code> genes): 7/7 DM untreated, 19/20 DM +AlkB, 26/39 LIME-seq.</li>
+          <li>Expression is low relative to matched-clade CAG-508 <code>A37</code>: 0.54% (AlkB DM) to 2.64% (pooled LIME-seq).</li>
+        </ul></div>
+        <div><h3>Mouse Fecal mRNA C-Retention</h3><ul>
+          <li>16/16 primary RNA-seq reads (CI 80.6–100.0%) retain intact <code>C-GGN</code> with 0/16 <code>delC</code> and 0/865 control <code>C</code> deletions.</li>
+          <li>Full Logan S3 assembly pipes confirm 14/15 intact contigs plus 1 break-preserving <code>CGGT→TGGT</code> substitution (0 <code>delC</code>).</li>
+          <li>0 <code>G37</code> tRNA reads appeared in 4M total RNA-seq reads/run (expected for short structured tRNAs).</li>
+        </ul></div>
+      </div>
+    </section>
+
+    <section id="tab-mech" class="tab-panel">
+      <h2 class="sec-title">Pillar 3: Two-regime decoding and the unreported TCN/CTN/CCN motif</h2>
+      <p class="sec-sub">Codon-blind scan of 80 genomes against 7,296 non-circular <em>B. subtilis</em> and <em>C. difficile</em> proteins, separating classic slippage from <code>G37</code>-linked contexts.</p>
+      <div class="fig-box">
+        <img src="figures/fig3_two_regime_mechanism.png" alt="Figure 3: Two-regime C-GGN decoding mechanism" />
+        <div class="fig-cap">Figure 3. 24.5-fold break-rate collapse without <code>G37</code>, strict <code>CGGA</code> preference (<code>CGGG</code> depleted), equal classic <code>-1 xxC</code> slippage, and the <code>G37</code>-linked <code>TCN</code>/<code>CTN</code>/<code>CCN</code> 4-fold box motif.</div>
+      </div>
+      <div class="cols-2 prose sub-block">
+        <div><h3>What Tracks G37 Loss</h3><ul>
+          <li><code>C-GGN</code> breaks collapse 24.5-fold (0.237% to 0.0097%, <em>P</em> = 4.14 × 10<sup>-9</sup>), while unbroken <code>CGG</code> is purged 4.7-fold deeper in CAG-465 <code>G37-</code> (0.028 vs. 0.130 per 1k codons).</li>
+          <li><code>CGGA</code> drops from 71.0% to 40.0–40.5% (Woolf RoOR = 3.78, <em>P</em> = 0.0038; <code>CGGG</code> OR = 0.65).</li>
+          <li>Upstream 4-fold boxes <code>TCN</code>, <code>CTN</code>, and <code>CCN</code> surge to 34.9% (47.9% in shared sites) overall; GC-matched CAG-465 <code>G37+</code> (38.0%, 68/179) sharply exceeds CAG-465 <code>G37-</code> (9.5%, 4/42; OR = 5.82, <em>P</em> = 2.15 × 10<sup>-4</sup>), while synonymous <code>AGY</code> (OR = 1.04) and <code>TTR</code> (OR = 1.01) stay flat.</li>
+        </ul></div>
+        <div><h3>What Stays Equal &amp; Follow-up #1</h3><ul>
+          <li>Classic -1 <code>xxC</code> P-site slippage codons are identical in GC-matched CAG-465 <code>G37+</code> (16.2%) and <code>G37-</code> (16.7%, OR = 0.97, <em>P</em> = 1.00).</li>
+          <li>Follow-up #1: baseline <code>UGGA</code> yields 0 conserved breaks across 93,841 unbroken <code>UGG</code> codons (19/23 raw calls are adjacent <code>C-GGT</code>+<code>TGG</code> or alignment artifacts).</li>
+        </ul></div>
+      </div>
+    </section>
+
+    <section id="tab-prior" class="tab-panel">
+      <h2 class="sec-title">Pillar 4: Native ONT verification, MGE firewall test, and prior art</h2>
+      <p class="sec-sub">Auditing 9 animal ONT runs, 103 genomes with 44 Pfam MGE HMMs and 5 strict DNA MTase HMMs, plus public prior-art timelines.</p>
+      <div class="fig-box">
+        <img src="figures/fig4_mge_firewall_and_adaptation.png" alt="Figure 4: Follow-up #2 MGE firewall and host-code adaptation" />
+        <div class="fig-cap">Figure 4. MGE hallmark density per Mb matches RGIG9151 before and after GC/N50/completeness adjustment, while TANB77 MGE islands harbor 35 confirmed <code>C-GGN</code> gene breaks.</div>
+      </div>
+      <div class="cols-2 prose sub-block">
+        <div><h3>ONT, MTases &amp; Follow-up #2</h3><ul>
+          <li>9/9 named animal ONT runs (109.7 Gb) are native PCR-free R9.4.1 DNA despite SRA mislabels; all 3 human studies and 16 genome IDs are undisclosed.</li>
+          <li>9/399 (2.26%) <code>G37+</code> strict DNA MTases carry <code>C-GGN</code> breaks (2 lack any downstream start before Motif IV).</li>
+          <li>Controlled OLS MGE effect: -0.121 (<em>P</em> = 0.558). Chromosomal <code>tRNA-Arg(CCG)</code> is absent in 0/68 random main-clade genomes, yet a prophage-borne <code>tRNA-Arg(UCG)</code> coexists with 133/193 host skips.</li>
+        </ul></div>
+        <div><h3>Prior Art &amp; Thresholds</h3><ul>
+          <li>Omitted: Melnykov 2026 Zenodo (<code>10.5281/zenodo.19323489</code>, 2026-06-25) and <em>PNAS</em> (<code>10.1073/pnas.2610659123</code>, 2026-09-08).</li>
+          <li>Miscited commit: Conjecture #43 cites <code>ry-xu</code> <code>0eae3c7</code> instead of <code>dece576</code> (2026-11-16), which already contained <code>G37 tRNA-Gly(UCC)</code> sequences in its <code>pig_trnascan</code> outputs and rejected <code>G37</code>.</li>
+          <li>6/8 preset statistical thresholds amended post hoc with zero values disclosed.</li>
+        </ul></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script>
+document.querySelectorAll(".tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
+  });
+});
+</script>
+</body>
+</html>
