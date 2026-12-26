@@ -1,0 +1,2165 @@
+{
+  "audit_pillar": "p1_family_structure",
+  "conjecture": 31,
+  "title": "FRIDGE (five-ribonucleotide-instructed dual-guide endonucleases): family census, structure, catalysis, and TIGR-Tas/IS110 relationship",
+  "provenance": {
+    "seed_protein": "QIG57856.1 (Microbacterium phage PauloDiaboli gp138, 264 aa, MN908685.1:85041..85835)",
+    "reference_pdbs": [
+      "9MTY (TIGR-TasR-tigRNA-DNA, 3.05 A, doi:10.1126/science.adv9789)",
+      "8WT6 (IS621-bridgeRNA-DNA, 2.50 A, doi:10.1038/s41586-024-07570-2)"
+    ],
+    "alphafold_model": "AF-0000000000271511-model_v2 (archived A0A6G6XIK6, exact 264/264 match to QIG57856.1)",
+    "flshclust_zenodo_verified": "https://zenodo.org/api/records/8371343 (doi:10.5281/zenodo.8371343; Data_S2_Redundant_Loci.zip 477.69 MB, Data_S4_ProteinProteinAssociations.tsv.zip 661.99 MB; inspected remotely without downloading 1.14 GB)",
+    "search_databases": [
+      "NCBI nr_cluster_seq BLASTP (iterative graph walk from QIG57856.1, MBU6201269.1, MHS2006644.1, HEX7600131.1, MDG6918295.1, HZV24738.1, and 5 MGnify seeds)",
+      "NCBI nuccore 7 Microbacterium Cluster GD giant phages (186-195 kb)",
+      "EBI HMMER v1 phmmer/jackhmmer/hmmsearch vs UniProt 2025_01 (245,001,337 seqs), RefProt 2025_01 (89,460,830 seqs), PDB 03.25 (170,694 seqs), Pfam 37.2 (24,076 models), and MGnify30-C2 v2026_07 (128,674,267 non-singleton clusters)",
+      "Foldseek API (mode=3diaa) across afdb50, afdb_swissprot, bfvd_v3, cath50, mgnify_esm30, and pdb100"
+    ],
+    "note_full_ncbi_nr_queue": "Full NCBI nr, refseq_protein, and env_nr BLASTP RIDs remained in WAITING queue; nr_cluster_seq completed in ~30 s per query."
+  },
+  "cohort_census": {
+    "n_total_curated": 20,
+    "n_ncbi_ena_genomic": 11,
+    "n_mgnify_metagenomic": 9,
+    "n_borderline_mgnify30_c2_seed8_unincluded": 3,
+    "borderline_mgnify30_c2_hits": [
+      {
+        "acc": "MGYP009282860669",
+        "E": 0.00189,
+        "study": "ERP121831",
+        "pfam": []
+      },
+      {
+        "acc": "MGYP001195722947",
+        "E": 0.00506,
+        "study": "ERP114498",
+        "pfam": [
+          "PF01548"
+        ]
+      },
+      {
+        "acc": "MGYP010431133962",
+        "E": 0.00603,
+        "study": "ERP122124",
+        "pfam": []
+      }
+    ],
+    "ncbi_ena_host_context_breakdown": {
+      "phage_complete": {
+        "k": 3,
+        "n": 11,
+        "p": 0.272727,
+        "ci95_low": 0.097461,
+        "ci95_high": 0.565645
+      },
+      "bacterial_mag_chromosome": {
+        "k": 3,
+        "n": 11,
+        "p": 0.272727,
+        "ci95_low": 0.097461,
+        "ci95_high": 0.565645
+      },
+      "prophage_or_mge_contig": {
+        "k": 1,
+        "n": 11,
+        "p": 0.090909,
+        "ci95_low": 0.016232,
+        "ci95_high": 0.377358
+      },
+      "cellular_or_mag_contig": {
+        "k": 1,
+        "n": 11,
+        "p": 0.090909,
+        "ci95_low": 0.016232,
+        "ci95_high": 0.377358
+      },
+      "archaeal_mag_contig": {
+        "k": 1,
+        "n": 11,
+        "p": 0.090909,
+        "ci95_low": 0.016232,
+        "ci95_high": 0.377358
+      },
+      "short_mag_contig_partial": {
+        "k": 2,
+        "n": 11,
+        "p": 0.181818,
+        "ci95_low": 0.051368,
+        "ci95_high": 0.476981
+      },
+      "note": "All 3 complete phage genomes are closely related Microbacterium Cluster GD giant phages (PauloDiaboli, A3Wally, Dodo; 99.6-100% aa identity). Thus unique INSD (NCBI+ENA) sequence clusters number 9 (1 phage cluster + 8 prokaryotic/archaeal MAG lineages, including 3 complete circular Chloroflexota chromosomes released Aug 2026 in ENA/INSD)."
+    },
+    "microbacterium_gd_phage_presence": {
+      "k": 3,
+      "n": 7,
+      "p": 0.428571,
+      "ci95_low": 0.15822,
+      "ci95_high": 0.749542
+    },
+    "length_aa_all_curated": {
+      "min": 103,
+      "median": 264.0,
+      "max": 569,
+      "values": [
+        264,
+        264,
+        264,
+        262,
+        252,
+        225,
+        337,
+        213,
+        275,
+        265,
+        198,
+        224,
+        569,
+        318,
+        199,
+        312,
+        337,
+        360,
+        368,
+        103
+      ]
+    },
+    "length_aa_standalone_only": {
+      "n": 8,
+      "min": 252,
+      "median": 264.0,
+      "max": 318
+    },
+    "motif_conservation": {
+      "aligned_cols_7_45_92_95_counts": {
+        "DEDD_intact": 7,
+        "divergent_or_shifted(EERG)": 1,
+        "partial_or_N_trunc(-EEG)": 1,
+        "divergent_or_shifted(NEED)": 1,
+        "partial_or_N_trunc(--DA)": 1,
+        "divergent_or_shifted(EEFG)": 1,
+        "divergent_or_shifted(GRDD)": 1,
+        "partial_or_N_trunc(--AA)": 1,
+        "partial_or_N_trunc(-EDD)": 2,
+        "partial_or_N_trunc(--DD)": 1,
+        "partial_or_N_trunc(-EHD)": 1,
+        "partial_or_N_trunc(-ENA)": 1,
+        "variant_EEDD": 1
+      },
+      "exact_DEDD_among_N_complete_homologs": {
+        "k": 7,
+        "n": 14,
+        "p": 0.5,
+        "ci95_low": 0.267992,
+        "ci95_high": 0.732008
+      },
+      "RuvC_III_DxxD_among_covering_homologs": {
+        "k": 12,
+        "n": 20,
+        "p": 0.6,
+        "ci95_low": 0.386582,
+        "ci95_high": 0.781193
+      },
+      "RuvC_III_DxxH_count": 0,
+      "conserved_cterm_DFER_motif": {
+        "k": 11,
+        "n": 20,
+        "p": 0.55,
+        "ci95_low": 0.342085,
+        "ci95_high": 0.741802
+      },
+      "conserved_cterm_RRxxR_motif": {
+        "k": 17,
+        "n": 20,
+        "p": 0.85,
+        "ci95_low": 0.639581,
+        "ci95_high": 0.947631
+      },
+      "IS621_S241_in_PF02371_present_count": 0,
+      "raw_RxxSG_after_aa180_non_PF02371_hits": [
+        {
+          "acc": "MDG6918295.1",
+          "hits": "RPDSG@325"
+        },
+        {
+          "acc": "OZ516070.1_ORF1",
+          "hits": "RNRSG@248"
+        },
+        {
+          "acc": "MGYP008469468752",
+          "hits": "RAVSG@260;RKPSG@279"
+        },
+        {
+          "acc": "MGYP011013323850",
+          "hits": "RSASG@292"
+        }
+      ]
+    }
+  },
+  "microbacterium_gd_synteny": [
+    {
+      "accession": "MN908685.1",
+      "phage_name": "PauloDiaboli",
+      "genome_len_bp": 191968,
+      "n_cds": 352,
+      "n_tRNA": 44,
+      "has_fridge": true,
+      "fridge_protein_id": "QIG57856.1",
+      "fridge_coords": "85041-85835",
+      "pth_to_mazG_bp": 1927,
+      "n_cds_between_pth_and_mazG": 2,
+      "pth_fridge_overlap_nt": 4
+    },
+    {
+      "accession": "MZ150783.1",
+      "phage_name": "A3Wally",
+      "genome_len_bp": 194724,
+      "n_cds": 351,
+      "n_tRNA": 43,
+      "has_fridge": true,
+      "fridge_protein_id": "QWY83972.1",
+      "fridge_coords": "85698-86492",
+      "pth_to_mazG_bp": 1927,
+      "n_cds_between_pth_and_mazG": 1,
+      "pth_fridge_overlap_nt": 4
+    },
+    {
+      "accession": "PZ531200.1",
+      "phage_name": "Dodo",
+      "genome_len_bp": 193576,
+      "n_cds": 350,
+      "n_tRNA": 38,
+      "has_fridge": true,
+      "fridge_protein_id": "YFY45131.1",
+      "fridge_coords": "86041-86835",
+      "pth_to_mazG_bp": 1927,
+      "n_cds_between_pth_and_mazG": 2,
+      "pth_fridge_overlap_nt": 4
+    },
+    {
+      "accession": "ON637770.1",
+      "phage_name": "Big4",
+      "genome_len_bp": 192363,
+      "n_cds": 318,
+      "n_tRNA": 48,
+      "has_fridge": false,
+      "fridge_protein_id": null,
+      "fridge_coords": null,
+      "pth_to_mazG_bp": 1203,
+      "n_cds_between_pth_and_mazG": 1,
+      "pth_fridge_overlap_nt": null
+    },
+    {
+      "accession": "OK040793.1",
+      "phage_name": "Zooman",
+      "genome_len_bp": 192730,
+      "n_cds": 311,
+      "n_tRNA": 42,
+      "has_fridge": false,
+      "fridge_protein_id": null,
+      "fridge_coords": null,
+      "pth_to_mazG_bp": 1162,
+      "n_cds_between_pth_and_mazG": 1,
+      "pth_fridge_overlap_nt": null
+    },
+    {
+      "accession": "NC_073468.1",
+      "phage_name": "Pumpernickel",
+      "genome_len_bp": 186095,
+      "n_cds": 312,
+      "n_tRNA": 41,
+      "has_fridge": false,
+      "fridge_protein_id": null,
+      "fridge_coords": null,
+      "pth_to_mazG_bp": 2013,
+      "n_cds_between_pth_and_mazG": 4,
+      "pth_fridge_overlap_nt": null
+    },
+    {
+      "accession": "OP068343.1",
+      "phage_name": "Cece",
+      "genome_len_bp": 186513,
+      "n_cds": 302,
+      "n_tRNA": 45,
+      "has_fridge": false,
+      "fridge_protein_id": null,
+      "fridge_coords": null,
+      "pth_to_mazG_bp": 1440,
+      "n_cds_between_pth_and_mazG": 2,
+      "pth_fridge_overlap_nt": null
+    }
+  ],
+  "direct_repeat_scan_pm3kb": [
+    {
+      "accession": "MN908685.1",
+      "label": "PauloDiaboli",
+      "window": "82042-88835",
+      "window_len_bp": 6794,
+      "exact_25mers_ge_3x": 0,
+      "max_25mer_copy": 0
+    },
+    {
+      "accession": "MZ150783.1",
+      "label": "A3Wally",
+      "window": "82699-89492",
+      "window_len_bp": 6794,
+      "exact_25mers_ge_3x": 0,
+      "max_25mer_copy": 0
+    },
+    {
+      "accession": "PZ531200.1",
+      "label": "Dodo",
+      "window": "83042-89835",
+      "window_len_bp": 6794,
+      "exact_25mers_ge_3x": 0,
+      "max_25mer_copy": 0
+    },
+    {
+      "accession": "JAGWXX010000021.1",
+      "label": "Acidobacteriota_MBU6201269",
+      "window": "1784-8571",
+      "window_len_bp": 6788,
+      "exact_25mers_ge_3x": 0,
+      "max_25mer_copy": 0
+    },
+    {
+      "accession": "JBXLPE010000182.1",
+      "label": "Limnocylindria_MHS2006644",
+      "window": "44065-50822",
+      "window_len_bp": 6758,
+      "exact_25mers_ge_3x": 0,
+      "max_25mer_copy": 0
+    },
+    {
+      "accession": "JAFMAK010000002.1",
+      "label": "Nitrososphaerota_MDG6918295",
+      "window": "29015-36027",
+      "window_len_bp": 7013,
+      "exact_25mers_ge_3x": 0,
+      "max_25mer_copy": 0
+    },
+    {
+      "accession": "OZ512466.1",
+      "label": "Chloroflexia_MFD15072",
+      "window": "1627314-1634167",
+      "window_len_bp": 6854,
+      "exact_25mers_ge_3x": 0,
+      "max_25mer_copy": 0
+    },
+    {
+      "accession": "OZ516070.1",
+      "label": "Chloroflexia_MFD15103",
+      "window": "3788063-3794943",
+      "window_len_bp": 6881,
+      "exact_25mers_ge_3x": 0,
+      "max_25mer_copy": 0
+    },
+    {
+      "accession": "OZ524933.1",
+      "label": "Chloroflexota_MFD15205",
+      "window": "3688075-3694853",
+      "window_len_bp": 6779,
+      "exact_25mers_ge_3x": 0,
+      "max_25mer_copy": 0
+    }
+  ],
+  "alphafold_model_qc": {
+    "entry_id": "AF-0000000000271511",
+    "uniprot_acc_archived": "A0A6G6XIK6",
+    "uniparc_id": "UPI0013EFD8AE",
+    "model_version": 2,
+    "exact_seq_match_QIG57856": true,
+    "length_aa": 264,
+    "mean_plddt_full": 91.11,
+    "median_plddt_full": 93.41,
+    "mean_plddt_N_1_135": 89.22,
+    "mean_plddt_C_136_264": 93.1,
+    "n_residues_plddt_ge_90": 191,
+    "n_residues_plddt_lt_70": 9,
+    "low_plddt_residues": [
+      {
+        "resi": 49,
+        "resn": "GLU",
+        "plddt": 58.62
+      },
+      {
+        "resi": 50,
+        "resn": "SER",
+        "plddt": 56.66
+      },
+      {
+        "resi": 51,
+        "resn": "PHE",
+        "plddt": 59.97
+      },
+      {
+        "resi": 76,
+        "resn": "ARG",
+        "plddt": 67.75
+      },
+      {
+        "resi": 217,
+        "resn": "ALA",
+        "plddt": 58.66
+      },
+      {
+        "resi": 218,
+        "resn": "HIS",
+        "plddt": 53.25
+      },
+      {
+        "resi": 219,
+        "resn": "GLY",
+        "plddt": 50.84
+      },
+      {
+        "resi": 220,
+        "resn": "TYR",
+        "plddt": 61.97
+      },
+      {
+        "resi": 221,
+        "resn": "PRO",
+        "plddt": 67.0
+      }
+    ],
+    "note": "UniProtKB A0A6G6XIK6 (and identical A0A8F3E839) are marked Inactive/DELETED in UniProt 2025+ ('Not part of a reference proteome'), but the v2 AlphaFold2 model remains archived at AlphaFold DB with exact 264/264 aa sequence identity to QIG57856.1. ESMFold v1 API (api.esmatlas.com) returned HTTP 410 (replaced by authenticated ESMFold2)."
+  },
+  "pfam_37_2_comparison": {
+    "FRIDGE_QIG57856.1": [
+      {
+        "acc": "PF01548.23",
+        "desc": "Transposase",
+        "evalue": 0.000355863245866169,
+        "included": true,
+        "ali_range": "54-128"
+      },
+      {
+        "acc": "PF24666.1",
+        "desc": "Fungal C2H2 zinc finger",
+        "evalue": 0.04625752971414683,
+        "included": false,
+        "ali_range": "208-218"
+      }
+    ],
+    "TasR_9MTY": [
+      {
+        "acc": "PF02371.22",
+        "desc": "Transposase IS116/IS110/IS902 family",
+        "evalue": 1.9423654862524914e-06,
+        "included": true,
+        "ali_range": "174-212"
+      }
+    ],
+    "IS621_8WT6": [
+      {
+        "acc": "PF02371.22",
+        "desc": "Transposase IS116/IS110/IS902 family",
+        "evalue": 2.3643583599616873e-26,
+        "included": true,
+        "ali_range": "198-282"
+      },
+      {
+        "acc": "PF01548.23",
+        "desc": "Transposase",
+        "evalue": 1.4580348737911563e-24,
+        "included": true,
+        "ali_range": "10-154"
+      },
+      {
+        "acc": "PF12836.13",
+        "desc": "Helix-hairpin-helix motif",
+        "evalue": 0.009305371698694722,
+        "included": true,
+        "ali_range": "198-242"
+      },
+      {
+        "acc": "PF00633.29",
+        "desc": "Helix-hairpin-helix motif",
+        "evalue": 0.03440648036447329,
+        "included": false,
+        "ali_range": "197-217"
+      },
+      {
+        "acc": "PF15903.10",
+        "desc": "Filopodia upregulated, FAM65",
+        "evalue": 0.15337849153062996,
+        "included": false,
+        "ali_range": "93-186"
+      }
+    ]
+  },
+  "structural_alignment_pymol": {
+    "domain_alignments": [
+      {
+        "query": "FRIDGE_full_1-264",
+        "target": "9MTY_A_full",
+        "L_query": 264,
+        "L_target": 331,
+        "rmsd_A": 6.023,
+        "n_aligned": 120,
+        "tm_score_query": 0.3351,
+        "tm_score_target": 0.2761
+      },
+      {
+        "query": "FRIDGE_full_1-264",
+        "target": "9MTY_B_full",
+        "L_query": 264,
+        "L_target": 331,
+        "rmsd_A": 6.097,
+        "n_aligned": 120,
+        "tm_score_query": 0.3321,
+        "tm_score_target": 0.2738
+      },
+      {
+        "query": "FRIDGE_full_1-264",
+        "target": "9MTY_A_N_1-135",
+        "L_query": 264,
+        "L_target": 135,
+        "rmsd_A": 4.278,
+        "n_aligned": 112,
+        "tm_score_query": 0.326,
+        "tm_score_target": 0.5584
+      },
+      {
+        "query": "FRIDGE_full_1-264",
+        "target": "9MTY_A_C_136-331",
+        "L_query": 264,
+        "L_target": 196,
+        "rmsd_A": 5.016,
+        "n_aligned": 104,
+        "tm_score_query": 0.266,
+        "tm_score_target": 0.3299
+      },
+      {
+        "query": "FRIDGE_full_1-264",
+        "target": "8WT6_A_full",
+        "L_query": 264,
+        "L_target": 328,
+        "rmsd_A": 5.076,
+        "n_aligned": 136,
+        "tm_score_query": 0.3863,
+        "tm_score_target": 0.3211
+      },
+      {
+        "query": "FRIDGE_full_1-264",
+        "target": "8WT6_C_full",
+        "L_query": 264,
+        "L_target": 328,
+        "rmsd_A": 5.032,
+        "n_aligned": 136,
+        "tm_score_query": 0.3884,
+        "tm_score_target": 0.3226
+      },
+      {
+        "query": "FRIDGE_full_1-264",
+        "target": "8WT6_A_N_1-145",
+        "L_query": 264,
+        "L_target": 145,
+        "rmsd_A": 4.021,
+        "n_aligned": 128,
+        "tm_score_query": 0.3609,
+        "tm_score_target": 0.5664
+      },
+      {
+        "query": "FRIDGE_full_1-264",
+        "target": "8WT6_A_C_146-328",
+        "L_query": 264,
+        "L_target": 181,
+        "rmsd_A": 5.581,
+        "n_aligned": 96,
+        "tm_score_query": 0.2341,
+        "tm_score_target": 0.3047
+      },
+      {
+        "query": "FRIDGE_N_1-135",
+        "target": "9MTY_A_full",
+        "L_query": 135,
+        "L_target": 331,
+        "rmsd_A": 3.406,
+        "n_aligned": 104,
+        "tm_score_query": 0.5756,
+        "tm_score_target": 0.266
+      },
+      {
+        "query": "FRIDGE_N_1-135",
+        "target": "9MTY_A_N_1-135",
+        "L_query": 135,
+        "L_target": 135,
+        "rmsd_A": 3.406,
+        "n_aligned": 104,
+        "tm_score_query": 0.5756,
+        "tm_score_target": 0.5756
+      },
+      {
+        "query": "FRIDGE_N_1-135",
+        "target": "9MTY_A_C_136-331",
+        "L_query": 135,
+        "L_target": 196,
+        "rmsd_A": 6.355,
+        "n_aligned": 64,
+        "tm_score_query": 0.2189,
+        "tm_score_target": 0.1761
+      },
+      {
+        "query": "FRIDGE_N_1-135",
+        "target": "8WT6_A_full",
+        "L_query": 135,
+        "L_target": 328,
+        "rmsd_A": 3.305,
+        "n_aligned": 120,
+        "tm_score_query": 0.6453,
+        "tm_score_target": 0.3073
+      },
+      {
+        "query": "FRIDGE_N_1-135",
+        "target": "8WT6_A_N_1-145",
+        "L_query": 135,
+        "L_target": 145,
+        "rmsd_A": 3.305,
+        "n_aligned": 120,
+        "tm_score_query": 0.6453,
+        "tm_score_target": 0.6103
+      },
+      {
+        "query": "FRIDGE_N_1-135",
+        "target": "8WT6_A_C_146-328",
+        "L_query": 135,
+        "L_target": 181,
+        "rmsd_A": 5.817,
+        "n_aligned": 56,
+        "tm_score_query": 0.2044,
+        "tm_score_target": 0.1702
+      },
+      {
+        "query": "FRIDGE_C_136-264",
+        "target": "9MTY_A_full",
+        "L_query": 129,
+        "L_target": 331,
+        "rmsd_A": 5.016,
+        "n_aligned": 104,
+        "tm_score_query": 0.4321,
+        "tm_score_target": 0.2236
+      },
+      {
+        "query": "FRIDGE_C_136-264",
+        "target": "9MTY_A_N_1-135",
+        "L_query": 129,
+        "L_target": 135,
+        "rmsd_A": 5.997,
+        "n_aligned": 48,
+        "tm_score_query": 0.1718,
+        "tm_score_target": 0.1676
+      },
+      {
+        "query": "FRIDGE_C_136-264",
+        "target": "9MTY_A_C_136-331",
+        "L_query": 129,
+        "L_target": 196,
+        "rmsd_A": 5.016,
+        "n_aligned": 104,
+        "tm_score_query": 0.4321,
+        "tm_score_target": 0.3299
+      },
+      {
+        "query": "FRIDGE_C_136-264",
+        "target": "8WT6_A_full",
+        "L_query": 129,
+        "L_target": 328,
+        "rmsd_A": 5.581,
+        "n_aligned": 96,
+        "tm_score_query": 0.3752,
+        "tm_score_target": 0.1989
+      },
+      {
+        "query": "FRIDGE_C_136-264",
+        "target": "8WT6_A_N_1-145",
+        "L_query": 129,
+        "L_target": 145,
+        "rmsd_A": 8.336,
+        "n_aligned": 56,
+        "tm_score_query": 0.0827,
+        "tm_score_target": 0.0793
+      },
+      {
+        "query": "FRIDGE_C_136-264",
+        "target": "8WT6_A_C_146-328",
+        "L_query": 129,
+        "L_target": 181,
+        "rmsd_A": 5.581,
+        "n_aligned": 96,
+        "tm_score_query": 0.3752,
+        "tm_score_target": 0.3047
+      }
+    ],
+    "catalytic_overlay_ca": {
+      "9MTY_A": {
+        "7": [
+          "ASP",
+          "A",
+          "ASP",
+          11,
+          1.303
+        ],
+        "45": [
+          "GLU",
+          "A",
+          "GLU",
+          43,
+          1.592
+        ],
+        "92": [
+          "ASP",
+          "A",
+          "ASP",
+          87,
+          3.143
+        ],
+        "95": [
+          "ASP",
+          "A",
+          "ASP",
+          90,
+          2.238
+        ]
+      },
+      "8WT6_A": {
+        "7": [
+          "ASP",
+          "A",
+          "ASP",
+          11,
+          1.013
+        ],
+        "45": [
+          "GLU",
+          "A",
+          "GLU",
+          60,
+          2.071
+        ],
+        "92": [
+          "ASP",
+          "A",
+          "ASP",
+          102,
+          0.776
+        ],
+        "95": [
+          "ASP",
+          "A",
+          "ASP",
+          105,
+          1.056
+        ]
+      }
+    },
+    "dimer_geometry": {
+      "tasr_9MTY_Mg401_A_to_B_A": 47.95,
+      "tasr_9MTY_DNA_cut_F1P_to_G1P_A": 41.02,
+      "tasr_9MTY_chainA_B_interface_residues_lt4p5A": 19,
+      "tasr_9MTY_chainA_tigRNA_contacts_total": 50,
+      "tasr_9MTY_chainA_tigRNA_contacts_N_1_135": 12,
+      "tasr_9MTY_chainA_tigRNA_contacts_C_136_331": 38,
+      "tasr_9MTY_Mg401_ligands_lt4p5A": [
+        "A:ASP11",
+        "A:ASP87",
+        "A:TRP12"
+      ],
+      "is621_8WT6_Mg401_A_to_C_A": 48.68,
+      "is621_8WT6_D_Ser241_OG_to_A_Mg401_A": 4.58,
+      "is621_8WT6_interface_residues_lt4p5A": {
+        "A_B": 30,
+        "A_C": 0,
+        "A_D": 25,
+        "C_D": 30
+      },
+      "is621_8WT6_Mg401_ligands_lt4p5A": [
+        "A:ASP105",
+        "A:ASP11",
+        "A:GLU60"
+      ],
+      "ideal_bform_8bp_span_A": 27.2
+    },
+    "dedd_ca_distances_A": {
+      "FRIDGE_QIG57856_D7_E45_D92_D95": {
+        "1-2 (ASP7-GLU45)": 6.87,
+        "1-3 (ASP7-ASP92)": 6.7,
+        "1-4 (ASP7-ASP95)": 6.56,
+        "2-3 (GLU45-ASP92)": 12.36,
+        "2-4 (GLU45-ASP95)": 9.77,
+        "3-4 (ASP92-ASP95)": 5.07
+      },
+      "TasR_9MTY_D11_E43_D87_D90": {
+        "1-2 (ASP11-GLU43)": 6.89,
+        "1-3 (ASP11-ASP87)": 8.26,
+        "1-4 (ASP11-ASP90)": 6.76,
+        "2-3 (GLU43-ASP87)": 12.83,
+        "2-4 (GLU43-ASP90)": 9.58,
+        "3-4 (ASP87-ASP90)": 5.61
+      },
+      "IS621_8WT6_D11_E60_D102_D105": {
+        "1-2 (ASP11-GLU60)": 7.1,
+        "1-3 (ASP11-ASP102)": 6.17,
+        "1-4 (ASP11-ASP105)": 6.07,
+        "2-3 (GLU60-ASP102)": 12.12,
+        "2-4 (GLU60-ASP105)": 9.82,
+        "3-4 (ASP102-ASP105)": 5.03
+      },
+      "pairwise_6dist_rmsd_FRIDGE_vs_IS621_A": 0.326,
+      "pairwise_6dist_rmsd_FRIDGE_vs_TasR_A": 0.711
+    },
+    "cterm_motif_geometry_to_DEDD_centroid_A": {
+      "ASP7": {
+        "dist_A": 2.87,
+        "plddt": 90.6
+      },
+      "GLU45": {
+        "dist_A": 6.95,
+        "plddt": 88.5
+      },
+      "ASP92": {
+        "dist_A": 5.5,
+        "plddt": 89.2
+      },
+      "ASP95": {
+        "dist_A": 3.93,
+        "plddt": 90.4
+      },
+      "GLY207": {
+        "dist_A": 30.61,
+        "plddt": 91.9
+      },
+      "ASP208": {
+        "dist_A": 30.21,
+        "plddt": 92.4
+      },
+      "GLU210": {
+        "dist_A": 27.4,
+        "plddt": 92.4
+      },
+      "TYR212": {
+        "dist_A": 25.9,
+        "plddt": 90.3
+      },
+      "ILE224": {
+        "dist_A": 25.01,
+        "plddt": 92.9
+      },
+      "ARG225": {
+        "dist_A": 22.11,
+        "plddt": 90.9
+      },
+      "PHE246": {
+        "dist_A": 28.7,
+        "plddt": 97.2
+      },
+      "ARG247": {
+        "dist_A": 28.17,
+        "plddt": 96.2
+      },
+      "ARG248": {
+        "dist_A": 31.7,
+        "plddt": 97.2
+      },
+      "CYS250": {
+        "dist_A": 31.28,
+        "plddt": 97.9
+      },
+      "ARG251": {
+        "dist_A": 32.99,
+        "plddt": 97.6
+      },
+      "LEU253": {
+        "dist_A": 35.67,
+        "plddt": 98.2
+      }
+    }
+  },
+  "domain_charge_polarity": {
+    "FRIDGE_QIG57856": {
+      "full": {
+        "len": 264,
+        "KR": 40,
+        "pct_KR": 15.15,
+        "DE": 33,
+        "pct_DE": 12.5,
+        "net_charge_KR_minus_DE": 7
+      },
+      "N_1_135": {
+        "len": 135,
+        "KR": 18,
+        "pct_KR": 13.33,
+        "DE": 23,
+        "pct_DE": 17.04,
+        "net_charge_KR_minus_DE": -5
+      },
+      "C_136_264": {
+        "len": 129,
+        "KR": 22,
+        "pct_KR": 17.05,
+        "DE": 10,
+        "pct_DE": 7.75,
+        "net_charge_KR_minus_DE": 12
+      }
+    },
+    "TasR_9MTY": {
+      "full": {
+        "len": 331,
+        "KR": 57,
+        "pct_KR": 17.22,
+        "DE": 43,
+        "pct_DE": 12.99,
+        "net_charge_KR_minus_DE": 14
+      },
+      "N_1_135": {
+        "len": 135,
+        "KR": 22,
+        "pct_KR": 16.3,
+        "DE": 20,
+        "pct_DE": 14.81,
+        "net_charge_KR_minus_DE": 2
+      },
+      "C_136_331": {
+        "len": 196,
+        "KR": 35,
+        "pct_KR": 17.86,
+        "DE": 23,
+        "pct_DE": 11.73,
+        "net_charge_KR_minus_DE": 12
+      }
+    },
+    "IS621_8WT6": {
+      "full": {
+        "len": 328,
+        "KR": 53,
+        "pct_KR": 16.16,
+        "DE": 40,
+        "pct_DE": 12.2,
+        "net_charge_KR_minus_DE": 13
+      },
+      "N_1_145": {
+        "len": 145,
+        "KR": 20,
+        "pct_KR": 13.79,
+        "DE": 21,
+        "pct_DE": 14.48,
+        "net_charge_KR_minus_DE": -1
+      },
+      "C_146_328": {
+        "len": 183,
+        "KR": 33,
+        "pct_KR": 18.03,
+        "DE": 19,
+        "pct_DE": 10.38,
+        "net_charge_KR_minus_DE": 14
+      }
+    }
+  },
+  "foldseek_summary": {
+    "note": "Foldseek pdb100 v20240101 predates PDB 9MTY (2025) and 8WT6 (mid-2024), so 4LD0 (T. thermophilus RuvC) ranks #1 in pdb100; 9MTY and 8WT6 were aligned directly via PyMOL cealign. All active sampled afdb50/bfvd_v3 hits (including 263-281 aa compact hits) belong to canonical IS110 transposases (PF01548 +/- PF02371 + catalytic R/D/Q-x-SG Ser241 motif) or their N-terminal fragments.",
+    "databases": {
+      "afdb50": {
+        "total_hits_returned": 1000,
+        "hits_E_le_1e3": 611,
+        "hits_prob_ge_0p9": 969,
+        "hits_qcov_ge_80pct_E_le_1e3": 560,
+        "len_bins_qcov80_Ele1e3": {
+          "lt_190": 0,
+          "190_290": 53,
+          "291_360": 351,
+          "361_450": 107,
+          "gt_450": 49
+        },
+        "prop_190_290_among_qcov80_Ele1e3": {
+          "k": 53,
+          "n": 560,
+          "p": 0.094643,
+          "ci95_low": 0.073086,
+          "ci95_high": 0.121723
+        },
+        "top_hits": [
+          {
+            "target": "AF-A0A8T7CIG8-F1-model_v6 IS110 family transposase",
+            "eval": 2.107e-07,
+            "prob": 1.0,
+            "seqId": 16.7,
+            "qStart": 3,
+            "qEnd": 263,
+            "dbStart": 7,
+            "dbEnd": 301,
+            "dbLen": 316,
+            "taxName": "Gammaproteobacteria bacterium"
+          },
+          {
+            "target": "AF-A0A2T4IB18-F1-model_v6 IS110 family transposase",
+            "eval": 3.168e-07,
+            "prob": 1.0,
+            "seqId": 13.3,
+            "qStart": 1,
+            "qEnd": 263,
+            "dbStart": 8,
+            "dbEnd": 306,
+            "dbLen": 318,
+            "taxName": "Pseudothauera lacus"
+          },
+          {
+            "target": "AF-I2JEI3-F1-model_v6 Transposase, IS110 family protein",
+            "eval": 6.47e-07,
+            "prob": 1.0,
+            "seqId": 16.7,
+            "qStart": 3,
+            "qEnd": 263,
+            "dbStart": 9,
+            "dbEnd": 302,
+            "dbLen": 311,
+            "taxName": "gamma proteobacterium BDW918"
+          },
+          {
+            "target": "AF-A0A4Q3LED3-F1-model_v6 IS110 family transposase",
+            "eval": 1.024e-06,
+            "prob": 1.0,
+            "seqId": 13.9,
+            "qStart": 2,
+            "qEnd": 263,
+            "dbStart": 6,
+            "dbEnd": 303,
+            "dbLen": 315,
+            "taxName": "Comamonadaceae bacterium"
+          },
+          {
+            "target": "AF-A0A942PPZ8-F1-model_v6 IS110 family transposase",
+            "eval": 1.077e-06,
+            "prob": 1.0,
+            "seqId": 13.2,
+            "qStart": 2,
+            "qEnd": 263,
+            "dbStart": 8,
+            "dbEnd": 310,
+            "dbLen": 327,
+            "taxName": "Sulfuricella sp."
+          },
+          {
+            "target": "AF-G2SX21-F1-model_v6 Transposase IS116/IS110/IS902 family protein",
+            "eval": 1.134e-06,
+            "prob": 1.0,
+            "seqId": 15.8,
+            "qStart": 1,
+            "qEnd": 263,
+            "dbStart": 1,
+            "dbEnd": 261,
+            "dbLen": 406,
+            "taxName": "Roseburia hominis A2-183"
+          },
+          {
+            "target": "AF-A0A967L505-F1-model_v6 IS110 family transposase",
+            "eval": 1.321e-06,
+            "prob": 1.0,
+            "seqId": 12.5,
+            "qStart": 2,
+            "qEnd": 263,
+            "dbStart": 5,
+            "dbEnd": 305,
+            "dbLen": 322,
+            "taxName": "Gammaproteobacteria bacterium"
+          },
+          {
+            "target": "AF-A0A412LIN3-F1-model_v6 IS110 family transposase",
+            "eval": 1.463e-06,
+            "prob": 1.0,
+            "seqId": 15.5,
+            "qStart": 2,
+            "qEnd": 257,
+            "dbStart": 111,
+            "dbEnd": 347,
+            "dbLen": 408,
+            "taxName": "Collinsella sp. AF20-14LB"
+          },
+          {
+            "target": "AF-A0A1Y4GBU0-F1-model_v6 Uncharacterized protein",
+            "eval": 2.091e-06,
+            "prob": 1.0,
+            "seqId": 15.9,
+            "qStart": 2,
+            "qEnd": 263,
+            "dbStart": 143,
+            "dbEnd": 388,
+            "dbLen": 525,
+            "taxName": "Gordonibacter sp. An230"
+          },
+          {
+            "target": "AF-A0A518AKD1-F1-model_v6 Transposase",
+            "eval": 2.091e-06,
+            "prob": 1.0,
+            "seqId": 14.1,
+            "qStart": 1,
+            "qEnd": 263,
+            "dbStart": 7,
+            "dbEnd": 307,
+            "dbLen": 317,
+            "taxName": "Aeoliella mucimassa"
+          }
+        ]
+      },
+      "afdb_swissprot": {
+        "total_hits_returned": 67,
+        "hits_E_le_1e3": 8,
+        "hits_prob_ge_0p9": 11,
+        "hits_qcov_ge_80pct_E_le_1e3": 8,
+        "len_bins_qcov80_Ele1e3": {
+          "lt_190": 0,
+          "190_290": 0,
+          "291_360": 3,
+          "361_450": 5,
+          "gt_450": 0
+        },
+        "prop_190_290_among_qcov80_Ele1e3": {
+          "k": 0,
+          "n": 8,
+          "p": 0.0,
+          "ci95_low": 0.0,
+          "ci95_high": 0.324408
+        },
+        "top_hits": [
+          {
+            "target": "AF-P19257-F1-model_v6 Pilin gene-inverting protein",
+            "eval": 4.119e-06,
+            "prob": 1.0,
+            "seqId": 11.9,
+            "qStart": 1,
+            "qEnd": 260,
+            "dbStart": 3,
+            "dbEnd": 313,
+            "dbLen": 322,
+            "taxName": "Moraxella lacunata"
+          },
+          {
+            "target": "AF-P20665-F1-model_v6 Pilin gene-inverting protein",
+            "eval": 8.851e-06,
+            "prob": 1.0,
+            "seqId": 12.2,
+            "qStart": 1,
+            "qEnd": 260,
+            "dbStart": 3,
+            "dbEnd": 313,
+            "dbLen": 322,
+            "taxName": "Moraxella bovis"
+          },
+          {
+            "target": "AF-P19780-F1-model_v6 Insertion element IS110 uncharacterized 43.6 kDa protein",
+            "eval": 6.467e-05,
+            "prob": 1.0,
+            "seqId": 12.2,
+            "qStart": 2,
+            "qEnd": 263,
+            "dbStart": 9,
+            "dbEnd": 255,
+            "dbLen": 405,
+            "taxName": "Streptomyces coelicolor A3(2)"
+          },
+          {
+            "target": "AF-P14707-F1-model_v6 Mini-circle putative transposase for IS117",
+            "eval": 9.725e-05,
+            "prob": 1.0,
+            "seqId": 13.8,
+            "qStart": 2,
+            "qEnd": 263,
+            "dbStart": 8,
+            "dbEnd": 262,
+            "dbLen": 414,
+            "taxName": "Streptomyces coelicolor A3(2)"
+          },
+          {
+            "target": "AF-Q56897-F1-model_v6 Transposase for insertion sequence element IS1328",
+            "eval": 0.0001077,
+            "prob": 1.0,
+            "seqId": 12.6,
+            "qStart": 2,
+            "qEnd": 263,
+            "dbStart": 5,
+            "dbEnd": 328,
+            "dbLen": 334,
+            "taxName": "Yersinia enterocolitica"
+          },
+          {
+            "target": "AF-P55615-F1-model_v6 Putative transposase y4pF/y4sB",
+            "eval": 0.0001133,
+            "prob": 1.0,
+            "seqId": 12.0,
+            "qStart": 3,
+            "qEnd": 260,
+            "dbStart": 49,
+            "dbEnd": 374,
+            "dbLen": 387,
+            "taxName": "Sinorhizobium fredii NGR234"
+          },
+          {
+            "target": "AF-P19834-F1-model_v6 Insertion element IS116 uncharacterized 44.8 kDa protein",
+            "eval": 0.000209,
+            "prob": 1.0,
+            "seqId": 13.5,
+            "qStart": 3,
+            "qEnd": 263,
+            "dbStart": 7,
+            "dbEnd": 251,
+            "dbLen": 399,
+            "taxName": "Streptomyces clavuligerus"
+          },
+          {
+            "target": "AF-P14322-F1-model_v6 Insertion element IS900 uncharacterized 42 kDa protein",
+            "eval": 0.0002199,
+            "prob": 1.0,
+            "seqId": 14.6,
+            "qStart": 2,
+            "qEnd": 263,
+            "dbStart": 3,
+            "dbEnd": 247,
+            "dbLen": 399,
+            "taxName": "Mycobacterium avium subsp. paratuberculosis"
+          },
+          {
+            "target": "AF-Q53198-F1-model_v6 Putative transposase y4uE",
+            "eval": 0.001183,
+            "prob": 1.0,
+            "seqId": 10.8,
+            "qStart": 2,
+            "qEnd": 242,
+            "dbStart": 80,
+            "dbEnd": 304,
+            "dbLen": 359,
+            "taxName": "Sinorhizobium fredii NGR234"
+          },
+          {
+            "target": "AF-Q9X1N1-F1-model_v6 Putative pre-16S rRNA nuclease",
+            "eval": 0.008647,
+            "prob": 1.0,
+            "seqId": 12.8,
+            "qStart": 1,
+            "qEnd": 117,
+            "dbStart": 12,
+            "dbEnd": 134,
+            "dbLen": 218,
+            "taxName": "Thermotoga maritima MSB8"
+          }
+        ]
+      },
+      "bfvd_v3": {
+        "total_hits_returned": 1000,
+        "hits_E_le_1e3": 39,
+        "hits_prob_ge_0p9": 214,
+        "hits_qcov_ge_80pct_E_le_1e3": 39,
+        "len_bins_qcov80_Ele1e3": {
+          "lt_190": 0,
+          "190_290": 2,
+          "291_360": 20,
+          "361_450": 17,
+          "gt_450": 0
+        },
+        "prop_190_290_among_qcov80_Ele1e3": {
+          "k": 2,
+          "n": 39,
+          "p": 0.051282,
+          "ci95_low": 0.014178,
+          "ci95_high": 0.168856
+        },
+        "top_hits": [
+          {
+            "target": "A0A6G6XIK6 Tail assembly chaperone",
+            "eval": 6.291e-44,
+            "prob": 1.0,
+            "seqId": 100.0,
+            "qStart": 1,
+            "qEnd": 264,
+            "dbStart": 1,
+            "dbEnd": 264,
+            "dbLen": 264,
+            "taxName": "Microbacterium phage PauloDiaboli"
+          },
+          {
+            "target": "A0A8F3E839 Tail assembly chaperone",
+            "eval": 9.461e-44,
+            "prob": 1.0,
+            "seqId": 100.0,
+            "qStart": 1,
+            "qEnd": 264,
+            "dbStart": 1,
+            "dbEnd": 264,
+            "dbLen": 264,
+            "taxName": "Microbacterium phage A3Wally"
+          },
+          {
+            "target": "A0AA50KKT3 Transposase",
+            "eval": 7.79e-06,
+            "prob": 1.0,
+            "seqId": 12.0,
+            "qStart": 3,
+            "qEnd": 263,
+            "dbStart": 2,
+            "dbEnd": 306,
+            "dbLen": 316,
+            "taxName": "Inovirus D_HF38_14"
+          },
+          {
+            "target": "A0A1S7J231 Transposase",
+            "eval": 1.113e-05,
+            "prob": 1.0,
+            "seqId": 12.4,
+            "qStart": 1,
+            "qEnd": 260,
+            "dbStart": 1,
+            "dbEnd": 302,
+            "dbLen": 303,
+            "taxName": "Thermus phage phiOH16"
+          },
+          {
+            "target": "A0AA50KK51 Transposase",
+            "eval": 1.365e-05,
+            "prob": 1.0,
+            "seqId": 11.5,
+            "qStart": 3,
+            "qEnd": 263,
+            "dbStart": 2,
+            "dbEnd": 306,
+            "dbLen": 316,
+            "taxName": "Inovirus D_HF3_12"
+          },
+          {
+            "target": "A0AA50QA27 Transposase",
+            "eval": 1.437e-05,
+            "prob": 1.0,
+            "seqId": 11.5,
+            "qStart": 3,
+            "qEnd": 263,
+            "dbStart": 2,
+            "dbEnd": 306,
+            "dbLen": 316,
+            "taxName": "Inovirus D_HF4_80"
+          },
+          {
+            "target": "A0AAX4PSJ0 Transposase",
+            "eval": 1.437e-05,
+            "prob": 1.0,
+            "seqId": 13.3,
+            "qStart": 4,
+            "qEnd": 260,
+            "dbStart": 5,
+            "dbEnd": 303,
+            "dbLen": 306,
+            "taxName": "Thermus phage Zuza8"
+          },
+          {
+            "target": "A0AA50KKG0 Transposase",
+            "eval": 1.674e-05,
+            "prob": 1.0,
+            "seqId": 11.5,
+            "qStart": 3,
+            "qEnd": 262,
+            "dbStart": 2,
+            "dbEnd": 305,
+            "dbLen": 316,
+            "taxName": "Inovirus D_HF5_75"
+          },
+          {
+            "target": "A0A7T0Q3P4 Transposase",
+            "eval": 3.983e-05,
+            "prob": 1.0,
+            "seqId": 15.9,
+            "qStart": 2,
+            "qEnd": 263,
+            "dbStart": 9,
+            "dbEnd": 258,
+            "dbLen": 401,
+            "taxName": "Streptomyces phage TurkishDelight"
+          },
+          {
+            "target": "A0A8S5MXD5 Transposase",
+            "eval": 4.192e-05,
+            "prob": 1.0,
+            "seqId": 14.3,
+            "qStart": 3,
+            "qEnd": 263,
+            "dbStart": 2,
+            "dbEnd": 307,
+            "dbLen": 324,
+            "taxName": "Inoviridae sp. ct6Sz5"
+          }
+        ]
+      },
+      "cath50": {
+        "total_hits_returned": 102,
+        "hits_E_le_1e3": 0,
+        "hits_prob_ge_0p9": 6,
+        "hits_qcov_ge_80pct_E_le_1e3": 0,
+        "len_bins_qcov80_Ele1e3": {
+          "lt_190": 0,
+          "190_290": 0,
+          "291_360": 0,
+          "361_450": 0,
+          "gt_450": 0
+        },
+        "prop_190_290_among_qcov80_Ele1e3": null,
+        "top_hits": [
+          {
+            "target": "af_O07182_4_158_3.30.420.10",
+            "eval": 0.02152,
+            "prob": 1.0,
+            "seqId": 14.2,
+            "qStart": 5,
+            "qEnd": 136,
+            "dbStart": 2,
+            "dbEnd": 135,
+            "dbLen": 155,
+            "taxName": "Mycobacterium tuberculosis"
+          },
+          {
+            "target": "af_P96234_14_162_3.30.420.10",
+            "eval": 0.03076,
+            "prob": 0.998,
+            "seqId": 10.4,
+            "qStart": 5,
+            "qEnd": 135,
+            "dbStart": 2,
+            "dbEnd": 136,
+            "dbLen": 149,
+            "taxName": "Mycobacterium tuberculosis"
+          },
+          {
+            "target": "3vovB01",
+            "eval": 0.05672,
+            "prob": 0.984,
+            "seqId": 10.1,
+            "qStart": 1,
+            "qEnd": 106,
+            "dbStart": 1,
+            "dbEnd": 143,
+            "dbLen": 144,
+            "taxName": "Thermus thermophilus HB8"
+          },
+          {
+            "target": "3d2eC01",
+            "eval": 0.06609,
+            "prob": 0.971,
+            "seqId": 9.6,
+            "qStart": 1,
+            "qEnd": 99,
+            "dbStart": 1,
+            "dbEnd": 121,
+            "dbLen": 132,
+            "taxName": "Homo sapiens"
+          },
+          {
+            "target": "6fpeB01",
+            "eval": 0.09445,
+            "prob": 0.961,
+            "seqId": 10.4,
+            "qStart": 1,
+            "qEnd": 106,
+            "dbStart": 1,
+            "dbEnd": 130,
+            "dbLen": 145,
+            "taxName": "unclassified"
+          },
+          {
+            "target": "3qmlB01",
+            "eval": 0.1101,
+            "prob": 0.855,
+            "seqId": 12.0,
+            "qStart": 1,
+            "qEnd": 105,
+            "dbStart": 1,
+            "dbEnd": 147,
+            "dbLen": 148,
+            "taxName": "Saccharomyces cerevisiae S288C"
+          },
+          {
+            "target": "af_Q559S3_126_326_3.30.420.10",
+            "eval": 0.135,
+            "prob": 0.9,
+            "seqId": 14.0,
+            "qStart": 12,
+            "qEnd": 106,
+            "dbStart": 81,
+            "dbEnd": 199,
+            "dbLen": 201,
+            "taxName": "Dictyostelium discoideum"
+          },
+          {
+            "target": "1z05A02",
+            "eval": 0.135,
+            "prob": 0.855,
+            "seqId": 12.2,
+            "qStart": 2,
+            "qEnd": 107,
+            "dbStart": 4,
+            "dbEnd": 145,
+            "dbLen": 154,
+            "taxName": "Vibrio cholerae O1 biovar El Tor str. N16961"
+          },
+          {
+            "target": "af_Q2FXW1_3_142_3.30.420.140",
+            "eval": 0.2756,
+            "prob": 0.817,
+            "seqId": 11.4,
+            "qStart": 1,
+            "qEnd": 103,
+            "dbStart": 2,
+            "dbEnd": 127,
+            "dbLen": 140,
+            "taxName": "Staphylococcus aureus"
+          },
+          {
+            "target": "3enoB01",
+            "eval": 0.2756,
+            "prob": 0.663,
+            "seqId": 9.9,
+            "qStart": 1,
+            "qEnd": 121,
+            "dbStart": 4,
+            "dbEnd": 166,
+            "dbLen": 172,
+            "taxName": "Pyrococcus furiosus DSM 3638"
+          }
+        ]
+      },
+      "mgnify_esm30": {
+        "total_hits_returned": 1000,
+        "hits_E_le_1e3": 826,
+        "hits_prob_ge_0p9": 977,
+        "hits_qcov_ge_80pct_E_le_1e3": 772,
+        "len_bins_qcov80_Ele1e3": {
+          "lt_190": 0,
+          "190_290": 38,
+          "291_360": 524,
+          "361_450": 165,
+          "gt_450": 45
+        },
+        "prop_190_290_among_qcov80_Ele1e3": {
+          "k": 38,
+          "n": 772,
+          "p": 0.049223,
+          "ci95_low": 0.03607,
+          "ci95_high": 0.06684
+        },
+        "top_hits": [
+          {
+            "target": "MGYP001094487653.pdb.gz",
+            "eval": 9.995e-08,
+            "prob": 1.0,
+            "seqId": 16.6,
+            "qStart": 1,
+            "qEnd": 263,
+            "dbStart": 1,
+            "dbEnd": 260,
+            "dbLen": 404,
+            "taxName": ""
+          },
+          {
+            "target": "MGYP001052824922.pdb.gz",
+            "eval": 1.939e-07,
+            "prob": 1.0,
+            "seqId": 14.8,
+            "qStart": 1,
+            "qEnd": 263,
+            "dbStart": 7,
+            "dbEnd": 306,
+            "dbLen": 320,
+            "taxName": ""
+          },
+          {
+            "target": "MGYP001105329313.pdb.gz",
+            "eval": 2.916e-07,
+            "prob": 1.0,
+            "seqId": 14.5,
+            "qStart": 1,
+            "qEnd": 262,
+            "dbStart": 1,
+            "dbEnd": 259,
+            "dbLen": 402,
+            "taxName": ""
+          },
+          {
+            "target": "MGYP003575575954.pdb.gz",
+            "eval": 3.23e-07,
+            "prob": 1.0,
+            "seqId": 14.4,
+            "qStart": 4,
+            "qEnd": 262,
+            "dbStart": 7,
+            "dbEnd": 301,
+            "dbLen": 318,
+            "taxName": ""
+          },
+          {
+            "target": "MGYP001593223205.pdb.gz",
+            "eval": 4.168e-07,
+            "prob": 1.0,
+            "seqId": 15.3,
+            "qStart": 1,
+            "qEnd": 263,
+            "dbStart": 4,
+            "dbEnd": 303,
+            "dbLen": 315,
+            "taxName": ""
+          },
+          {
+            "target": "MGYP003576212475.pdb.gz",
+            "eval": 5.378e-07,
+            "prob": 1.0,
+            "seqId": 15.3,
+            "qStart": 1,
+            "qEnd": 263,
+            "dbStart": 7,
+            "dbEnd": 304,
+            "dbLen": 320,
+            "taxName": ""
+          },
+          {
+            "target": "MGYP000076551769.pdb.gz",
+            "eval": 5.659e-07,
+            "prob": 1.0,
+            "seqId": 14.4,
+            "qStart": 2,
+            "qEnd": 263,
+            "dbStart": 6,
+            "dbEnd": 300,
+            "dbLen": 310,
+            "taxName": ""
+          },
+          {
+            "target": "MGYP000373663146.pdb.gz",
+            "eval": 7.303e-07,
+            "prob": 1.0,
+            "seqId": 15.7,
+            "qStart": 1,
+            "qEnd": 263,
+            "dbStart": 7,
+            "dbEnd": 306,
+            "dbLen": 320,
+            "taxName": ""
+          },
+          {
+            "target": "MGYP001179599083.pdb.gz",
+            "eval": 7.303e-07,
+            "prob": 1.0,
+            "seqId": 12.8,
+            "qStart": 1,
+            "qEnd": 263,
+            "dbStart": 5,
+            "dbEnd": 303,
+            "dbLen": 319,
+            "taxName": ""
+          },
+          {
+            "target": "MGYP001110539193.pdb.gz",
+            "eval": 7.303e-07,
+            "prob": 1.0,
+            "seqId": 14.7,
+            "qStart": 1,
+            "qEnd": 263,
+            "dbStart": 1,
+            "dbEnd": 260,
+            "dbLen": 402,
+            "taxName": ""
+          }
+        ]
+      },
+      "pdb100": {
+        "total_hits_returned": 84,
+        "hits_E_le_1e3": 0,
+        "hits_prob_ge_0p9": 0,
+        "hits_qcov_ge_80pct_E_le_1e3": 0,
+        "len_bins_qcov80_Ele1e3": {
+          "lt_190": 0,
+          "190_290": 0,
+          "291_360": 0,
+          "361_450": 0,
+          "gt_450": 0
+        },
+        "prop_190_290_among_qcov80_Ele1e3": null,
+        "top_hits": [
+          {
+            "target": "6jrf-assembly1.cif.gz_B Crystal structure of ZmMoc1-Holliday junction Complex in the presence of Calcium",
+            "eval": 0.2097,
+            "prob": 0.505,
+            "seqId": 11.8,
+            "qStart": 1,
+            "qEnd": 107,
+            "dbStart": 1,
+            "dbEnd": 159,
+            "dbLen": 163,
+            "taxName": "Zea mays"
+          },
+          {
+            "target": "4ld0-assembly1.cif.gz_B T. thermophilus RuvC in complex with Holliday junction substrate",
+            "eval": 0.3675,
+            "prob": 0.663,
+            "seqId": 10.6,
+            "qStart": 1,
+            "qEnd": 111,
+            "dbStart": 2,
+            "dbEnd": 155,
+            "dbLen": 157,
+            "taxName": "Thermus thermophilus HB8"
+          },
+          {
+            "target": "4nb4-assembly2.cif.gz_C Pantothenamide-bound Pantothenate kinase from Staphylococcus aureus",
+            "eval": 0.4282,
+            "prob": 0.411,
+            "seqId": 6.8,
+            "qStart": 1,
+            "qEnd": 89,
+            "dbStart": 1,
+            "dbEnd": 90,
+            "dbLen": 265,
+            "taxName": "Staphylococcus aureus subsp. aureus MRSA252"
+          },
+          {
+            "target": "7w89-assembly1.cif.gz_A The structure of Deinococcus radiodurans Yqgf",
+            "eval": 0.4742,
+            "prob": 0.632,
+            "seqId": 11.8,
+            "qStart": 2,
+            "qEnd": 105,
+            "dbStart": 4,
+            "dbEnd": 120,
+            "dbLen": 123,
+            "taxName": "Deinococcus radiodurans"
+          },
+          {
+            "target": "7vvz-assembly1.cif.gz_F NuA4 bound to the nucleosome",
+            "eval": 0.6776,
+            "prob": 0.537,
+            "seqId": 10.7,
+            "qStart": 1,
+            "qEnd": 82,
+            "dbStart": 6,
+            "dbEnd": 141,
+            "dbLen": 414,
+            "taxName": "Saccharomyces cerevisiae S288C"
+          },
+          {
+            "target": "8cta-assembly3.cif.gz_J Minimal 2:2 Ternary Complex between BI-224436 bound HIV-1 Integrase Catalytic Core Domain Dimer and Carboxy Terminal Domains",
+            "eval": 0.7131,
+            "prob": 0.254,
+            "seqId": 11.0,
+            "qStart": 2,
+            "qEnd": 132,
+            "dbStart": 5,
+            "dbEnd": 134,
+            "dbLen": 135,
+            "taxName": "Human immunodeficiency virus 1"
+          },
+          {
+            "target": "3vqq-assembly1.cif.gz_B HIV-1 integrase core domain in complex with 2,1,3-benzothiadiazol-4-amine",
+            "eval": 0.7131,
+            "prob": 0.233,
+            "seqId": 6.7,
+            "qStart": 2,
+            "qEnd": 102,
+            "dbStart": 5,
+            "dbEnd": 113,
+            "dbLen": 140,
+            "taxName": "Human immunodeficiency virus 1"
+          },
+          {
+            "target": "4s2t-assembly1.cif.gz_P Crystal structure of X-prolyl aminopeptidase from Caenorhabditis elegans: a cytosolic enzyme with a di-nuclear active site",
+            "eval": 0.7504,
+            "prob": 0.214,
+            "seqId": 8.8,
+            "qStart": 12,
+            "qEnd": 134,
+            "dbStart": 63,
+            "dbEnd": 193,
+            "dbLen": 615,
+            "taxName": "Caenorhabditis elegans"
+          },
+          {
+            "target": "6vqs-assembly1.cif.gz_A-2 HIV Integrase Core domain (IN) in complex with [5-(3-fluorophenyl)-1-benzofuran-3-yl]acetic acid",
+            "eval": 0.7897,
+            "prob": 0.254,
+            "seqId": 10.0,
+            "qStart": 2,
+            "qEnd": 102,
+            "dbStart": 5,
+            "dbEnd": 112,
+            "dbLen": 136,
+            "taxName": "Human immunodeficiency virus 1"
+          },
+          {
+            "target": "1k6y-assembly1.cif.gz_D Crystal Structure of a Two-Domain Fragment of HIV-1 Integrase",
+            "eval": 0.7897,
+            "prob": 0.179,
+            "seqId": 8.9,
+            "qStart": 2,
+            "qEnd": 132,
+            "dbStart": 52,
+            "dbEnd": 187,
+            "dbLen": 189,
+            "taxName": "Human immunodeficiency virus 1"
+          }
+        ]
+      }
+    },
+    "sampled_uniprot_verification": [
+      {
+        "uniprot_acc": "C0EGQ0",
+        "source_db": "afdb50",
+        "length_aa": 288,
+        "foldseek_eval": 3.664e-06,
+        "pfam": [
+          "PF01548"
+        ],
+        "has_PF02371": false,
+        "has_IS621_xSG_motif": false,
+        "description": "Transposase",
+        "organism": "[Clostridium] methylpentosum DSM 5476"
+      },
+      {
+        "uniprot_acc": "A0A1H1NB45",
+        "source_db": "afdb50",
+        "length_aa": 281,
+        "foldseek_eval": 1.016e-05,
+        "pfam": [
+          "PF01548",
+          "PF02371"
+        ],
+        "has_PF02371": true,
+        "has_IS621_xSG_motif": true,
+        "description": "Transposase",
+        "organism": "Halopseudomonas litoralis"
+      },
+      {
+        "uniprot_acc": "A0A6N8I0T5",
+        "source_db": "afdb50",
+        "length_aa": 243,
+        "foldseek_eval": 1.452e-05,
+        "pfam": [
+          "PF01548"
+        ],
+        "has_PF02371": false,
+        "has_IS621_xSG_motif": false,
+        "description": "IS110 family transposase ISEnfa110",
+        "organism": "Caproicibacter fermentans"
+      },
+      {
+        "uniprot_acc": "A0AA96JWE5",
+        "source_db": "afdb50",
+        "length_aa": 263,
+        "foldseek_eval": 1.528e-05,
+        "pfam": [
+          "PF01548",
+          "PF02371"
+        ],
+        "has_PF02371": true,
+        "has_IS621_xSG_motif": true,
+        "description": "IS110 family transposase",
+        "organism": "Candidatus Nitrospira allomarina"
+      },
+      {
+        "uniprot_acc": "A0A9X4C8F1",
+        "source_db": "afdb50",
+        "length_aa": 219,
+        "foldseek_eval": 2.677e-05,
+        "pfam": [
+          "PF01548"
+        ],
+        "has_PF02371": false,
+        "has_IS621_xSG_motif": false,
+        "description": "IS110 family transposase",
+        "organism": "Pseudomonas shahriarae"
+      },
+      {
+        "uniprot_acc": "A0A2T4IB18",
+        "source_db": "afdb50",
+        "length_aa": 318,
+        "foldseek_eval": 3.168e-07,
+        "pfam": [
+          "PF01548",
+          "PF02371"
+        ],
+        "has_PF02371": true,
+        "has_IS621_xSG_motif": true,
+        "description": "IS110 family transposase",
+        "organism": "Pseudothauera lacus"
+      },
+      {
+        "uniprot_acc": "G2SX21",
+        "source_db": "afdb50",
+        "length_aa": 406,
+        "foldseek_eval": 1.134e-06,
+        "pfam": [
+          "PF01548",
+          "PF02371"
+        ],
+        "has_PF02371": true,
+        "has_IS621_xSG_motif": true,
+        "description": "Transposase IS116/IS110/IS902 family protein",
+        "organism": "Roseburia hominis (strain DSM 16839 / JCM 17582 / NCIMB 14029 / A2-183)"
+      },
+      {
+        "uniprot_acc": "A0A7T0Q3P4",
+        "source_db": "bfvd_v3",
+        "length_aa": 401,
+        "foldseek_eval": 3.983e-05,
+        "pfam": [
+          "PF01548",
+          "PF02371"
+        ],
+        "has_PF02371": true,
+        "has_IS621_xSG_motif": true,
+        "description": "Transposase",
+        "organism": "Streptomyces phage TurkishDelight"
+      }
+    ],
+    "n_active_sampled_confirmed_IS110": 8,
+    "n_active_sampled": 8
+  },
+  "phylogeny_iqtree3": {
+    "full_trimmed": {
+      "n_taxa": 33,
+      "alignment_raw_cols": 812,
+      "alignment_used_cols": 273,
+      "best_fit_model": "Q.PFAM+F+R3",
+      "newick": "(FRIDGE_QIG57856.1:0.3266573928,FRIDGE_MGYP008780856986:0.3350095482,(FRIDGE_MGYP010944710120:0.8527687017,((((((FRIDGE_MBU6201269.1:0.1870010328,FRIDGE_MGYP008469468752:0.1261801055)97.1/100:0.2443168706,FRIDGE_MGYP011013323850:0.6360262919)85.6/95:0.1583479730,FRIDGE_MGYP000971792374:0.9117257793)92.7/95:0.2127391642,((FRIDGE_MDG6918295.1:0.8319596155,FRIDGE_MGYP001559723539:0.7674902596)95.4/99:0.4424099189,FRIDGE_MGYP001585452235:1.8528141358)88.2/58:0.2656537193)86.6/28:0.0960029888,((FRIDGE_HZV24738.1:0.7434997719,FRIDGE_MGYP001604800193:0.5141380131)99.8/100:0.9206364090,(((((TasR_9MTY_ref:0.3088264405,TasR_MFA5053820.1:0.8709878395)45.6/69:0.1498937637,((TasR_MFQ5405762.1:0.7770999920,(TasR_MHA1835289.1:0.6857197661,TasR_MHZ0425101.1:0.5469459251)92.7/99:0.2575423774)97/99:0.3909195639,TasR_HII36565.1:0.7234921156)74.9/94:0.1466275719)100/100:1.1745880510,((((IS110_IS621_8WT6:0.7341567723,IS110_P19257_PIV_MORLA:0.7865406588)96.1/99:0.4255641474,((IS110_P14322_YI90_MYCPC:0.7348416527,IS110_P19780_YIS1_STRCO:0.6308599139)97.5/99:0.4970480611,IS110_P14707_YM3_STRCO:1.0405812828)93.4/65:0.4023908577)87.9/62:0.2323271376,(IS110_Q45968_TRA1_COXBU:0.4868940396,IS110_Q9HI37_TPF20_PSEAE:0.4097510578)99.9/100:0.6985008192)80.7/57:0.2353567673,IS110_Q48514_TRA3_LEPBO:1.7471850835)88/87:0.3748941524)45/70:0.2530416099,OUT_TnpB_ISDra2_8BF8:2.8111985530)38.4/83:0.1661671567,OUT_Cas12f_9I8Y:2.2692706865)85.9/84:0.4111354154)0/22:0.0076461763)70/41:0.0724335074,(((FRIDGE_MHS2006644.1:0.4034913633,(FRIDGE_OZ516070.1_ORF1:0.7025496700,FRIDGE_OZ524933.1_ORF1:0.4869672858)98.8/100:0.4132386837)93/94:0.2084398901,FRIDGE_OZ512466.1_ORF1:0.6093867541)70.3/83:0.1838008880,FRIDGE_HEX7600131.1:0.4077477644)100/100:1.1924427970)85.5/88:0.1707245901)99.7/100:0.5724440806);",
+      "outgroup_monophyletic": false,
+      "outgroup_support_SHaLRT_UFBoot": null,
+      "FRIDGE_clade": {
+        "n_taxa": 17,
+        "monophyletic": true,
+        "support_SHaLRT_UFBoot": "85.9/84"
+      },
+      "largest_pure_FRIDGE_clade": {
+        "n_taxa": 17,
+        "of_total_FRIDGE": 17,
+        "support_SHaLRT_UFBoot": "85.9/84",
+        "tips": [
+          "FRIDGE_HEX7600131.1",
+          "FRIDGE_HZV24738.1",
+          "FRIDGE_MBU6201269.1",
+          "FRIDGE_MDG6918295.1",
+          "FRIDGE_MGYP000971792374",
+          "FRIDGE_MGYP001559723539",
+          "FRIDGE_MGYP001585452235",
+          "FRIDGE_MGYP001604800193",
+          "FRIDGE_MGYP008469468752",
+          "FRIDGE_MGYP008780856986",
+          "FRIDGE_MGYP010944710120",
+          "FRIDGE_MGYP011013323850",
+          "FRIDGE_MHS2006644.1",
+          "FRIDGE_OZ512466.1_ORF1",
+          "FRIDGE_OZ516070.1_ORF1",
+          "FRIDGE_OZ524933.1_ORF1",
+          "FRIDGE_QIG57856.1"
+        ]
+      },
+      "TasR_clade": {
+        "n_taxa": 6,
+        "monophyletic": true,
+        "support_SHaLRT_UFBoot": "100/100"
+      },
+      "IS110_clade": {
+        "n_taxa": 8,
+        "monophyletic": true,
+        "support_SHaLRT_UFBoot": "88/87"
+      },
+      "unrooted_bipartitions": {
+        "FRIDGE_17_vs_nonFRIDGE_16": {
+          "n_taxa": 17,
+          "present": true,
+          "support_SHaLRT_UFBoot": "85.9/84",
+          "sh_alrt": 85.9,
+          "ufboot2": 84.0
+        },
+        "FRIDGE_backbone_15_vs_2": {
+          "n_taxa": 15,
+          "present": true,
+          "support_SHaLRT_UFBoot": "0/22",
+          "sh_alrt": 0.0,
+          "ufboot2": 22.0
+        },
+        "FRIDGE_Phage_Soil_3": {
+          "n_taxa": 3,
+          "present": true,
+          "support_SHaLRT_UFBoot": "85.5/88",
+          "sh_alrt": 85.5,
+          "ufboot2": 88.0
+        },
+        "FRIDGE_Phage_Soil_core_2": {
+          "n_taxa": 2,
+          "present": true,
+          "support_SHaLRT_UFBoot": "99.7/100",
+          "sh_alrt": 99.7,
+          "ufboot2": 100.0
+        },
+        "FRIDGE_Chloroflexota_MGE_5": {
+          "n_taxa": 5,
+          "present": true,
+          "support_SHaLRT_UFBoot": "100/100",
+          "sh_alrt": 100.0,
+          "ufboot2": 100.0
+        },
+        "FRIDGE_Acidobacteriota_Fusions_4": {
+          "n_taxa": 4,
+          "present": true,
+          "support_SHaLRT_UFBoot": "92.7/95",
+          "sh_alrt": 92.7,
+          "ufboot2": 95.0
+        },
+        "FRIDGE_Archaeal_Ext_3": {
+          "n_taxa": 3,
+          "present": true,
+          "support_SHaLRT_UFBoot": "88.2/58",
+          "sh_alrt": 88.2,
+          "ufboot2": 58.0
+        },
+        "FRIDGE_Acidothermaceae_GW_2": {
+          "n_taxa": 2,
+          "present": true,
+          "support_SHaLRT_UFBoot": "99.8/100",
+          "sh_alrt": 99.8,
+          "ufboot2": 100.0
+        },
+        "TIGR_TasR_6": {
+          "n_taxa": 6,
+          "present": true,
+          "support_SHaLRT_UFBoot": "100/100",
+          "sh_alrt": 100.0,
+          "ufboot2": 100.0
+        },
+        "IS110_IS621_8": {
+          "n_taxa": 8,
+          "present": true,
+          "support_SHaLRT_UFBoot": "88/87",
+          "sh_alrt": 88.0,
+          "ufboot2": 87.0
+        }
+      }
+    },
+    "ruvc_core_trimmed": {
+      "n_taxa": 33,
+      "alignment_raw_cols": null,
+      "alignment_used_cols": 140,
+      "best_fit_model": "Q.PFAM+R3",
+      "newick": "(FRIDGE_QIG57856.1:0.3560647988,FRIDGE_MGYP008780856986:0.5525340182,(FRIDGE_MGYP010944710120:0.9928137215,(((((FRIDGE_MBU6201269.1:0.1738684751,FRIDGE_MGYP008469468752:0.1287911880)95.8/100:0.2914194113,FRIDGE_MGYP011013323850:0.6136761025)96.1/95:0.3505773264,FRIDGE_MGYP000971792374:0.8052273605)73.9/63:0.1247228218,((((FRIDGE_MHS2006644.1:0.5963559847,FRIDGE_OZ512466.1_ORF1:0.8888416604)35/54:0.1921641038,FRIDGE_OZ524933.1_ORF1:0.6020117698)0/35:0.0290961855,(FRIDGE_HEX7600131.1:0.6733007755,FRIDGE_OZ516070.1_ORF1:1.1605687322)40.3/52:0.1360244076)100/100:1.2122751860,((FRIDGE_MDG6918295.1:0.6863275668,FRIDGE_MGYP001559723539:1.2844808722)92.5/98:0.6348797380,FRIDGE_MGYP001585452235:1.7687495006)20.4/71:0.1368201144)80.5/68:0.2125454250)60/29:0.0751085935,((((FRIDGE_HZV24738.1:0.6091032451,FRIDGE_MGYP001604800193:1.0434518933)79.7/83:0.3578714568,(((((TasR_MFQ5405762.1:0.9001358007,(TasR_MHA1835289.1:0.4704076710,TasR_MHZ0425101.1:0.5292988529)42.8/58:0.2737765925)99.6/100:2.3330567390,(IS110_IS621_8WT6:0.9011246184,IS110_P19257_PIV_MORLA:0.7803282986)41.4/95:0.2184558028)75.6/56:0.3799905514,((IS110_Q45968_TRA1_COXBU:0.5182352235,IS110_Q9HI37_TPF20_PSEAE:0.5360913198)93.7/97:0.6546873075,IS110_Q48514_TRA3_LEPBO:1.4909552912)60.8/88:0.3814797989)68/34:0.2267844723,(IS110_P14322_YI90_MYCPC:0.7652237810,IS110_P19780_YIS1_STRCO:0.7935421439)99/100:0.8826377169)49.7/35:0.2011453858,(IS110_P14707_YM3_STRCO:0.2353888930,OUT_TnpB_ISDra2_8BF8:3.7729712793)92/94:0.8000718552)89.4/60:0.5789839391)53.8/58:0.2723891454,((TasR_9MTY_ref:0.1245824637,TasR_HII36565.1:2.4161929792)73.5/64:0.3757758683,TasR_MFA5053820.1:0.6357095839)99.3/66:1.0157266990)86.3/67:0.3421213771,OUT_Cas12f_9I8Y:3.0123699625)0/30:0.0000024447)54.2/54:0.1777390200)97.3/98:0.6867301801);",
+      "outgroup_monophyletic": false,
+      "outgroup_support_SHaLRT_UFBoot": null,
+      "FRIDGE_clade": {
+        "n_taxa": 17,
+        "monophyletic": false,
+        "support_SHaLRT_UFBoot": ""
+      },
+      "largest_pure_FRIDGE_clade": {
+        "n_taxa": 15,
+        "of_total_FRIDGE": 17,
+        "support_SHaLRT_UFBoot": "0/30",
+        "tips": [
+          "FRIDGE_HEX7600131.1",
+          "FRIDGE_MBU6201269.1",
+          "FRIDGE_MDG6918295.1",
+          "FRIDGE_MGYP000971792374",
+          "FRIDGE_MGYP001559723539",
+          "FRIDGE_MGYP001585452235",
+          "FRIDGE_MGYP008469468752",
+          "FRIDGE_MGYP008780856986",
+          "FRIDGE_MGYP010944710120",
+          "FRIDGE_MGYP011013323850",
+          "FRIDGE_MHS2006644.1",
+          "FRIDGE_OZ512466.1_ORF1",
+          "FRIDGE_OZ516070.1_ORF1",
+          "FRIDGE_OZ524933.1_ORF1",
+          "FRIDGE_QIG57856.1"
+        ]
+      },
+      "TasR_clade": {
+        "n_taxa": 6,
+        "monophyletic": false,
+        "support_SHaLRT_UFBoot": ""
+      },
+      "IS110_clade": {
+        "n_taxa": 8,
+        "monophyletic": false,
+        "support_SHaLRT_UFBoot": ""
+      },
+      "unrooted_bipartitions": {
+        "FRIDGE_17_vs_nonFRIDGE_16": {
+          "n_taxa": 17,
+          "present": false,
+          "support_SHaLRT_UFBoot": null,
+          "sh_alrt": null,
+          "ufboot2": null
+        },
+        "FRIDGE_backbone_15_vs_2": {
+          "n_taxa": 15,
+          "present": true,
+          "support_SHaLRT_UFBoot": "0/30",
+          "sh_alrt": 0.0,
+          "ufboot2": 30.0
+        },
+        "FRIDGE_Phage_Soil_3": {
+          "n_taxa": 3,
+          "present": true,
+          "support_SHaLRT_UFBoot": "54.2/54",
+          "sh_alrt": 54.2,
+          "ufboot2": 54.0
+        },
+        "FRIDGE_Phage_Soil_core_2": {
+          "n_taxa": 2,
+          "present": true,
+          "support_SHaLRT_UFBoot": "97.3/98",
+          "sh_alrt": 97.3,
+          "ufboot2": 98.0
+        },
+        "FRIDGE_Chloroflexota_MGE_5": {
+          "n_taxa": 5,
+          "present": true,
+          "support_SHaLRT_UFBoot": "100/100",
+          "sh_alrt": 100.0,
+          "ufboot2": 100.0
+        },
+        "FRIDGE_Acidobacteriota_Fusions_4": {
+          "n_taxa": 4,
+          "present": true,
+          "support_SHaLRT_UFBoot": "73.9/63",
+          "sh_alrt": 73.9,
+          "ufboot2": 63.0
+        },
+        "FRIDGE_Archaeal_Ext_3": {
+          "n_taxa": 3,
+          "present": true,
+          "support_SHaLRT_UFBoot": "20.4/71",
+          "sh_alrt": 20.4,
+          "ufboot2": 71.0
+        },
+        "FRIDGE_Acidothermaceae_GW_2": {
+          "n_taxa": 2,
+          "present": true,
+          "support_SHaLRT_UFBoot": "79.7/83",
+          "sh_alrt": 79.7,
+          "ufboot2": 83.0
+        },
+        "TIGR_TasR_6": {
+          "n_taxa": 6,
+          "present": false,
+          "support_SHaLRT_UFBoot": null,
+          "sh_alrt": null,
+          "ufboot2": null
+        },
+        "IS110_IS621_8": {
+          "n_taxa": 8,
+          "present": false,
+          "support_SHaLRT_UFBoot": null,
+          "sh_alrt": null,
+          "ufboot2": null
+        }
+      }
+    }
+  },
+  "key_caveats": [
+    "Anthropic's 14,702-member census pooled 1.94 billion metagenomic cluster representatives including Logan, IMG/M, IMG/VR, and structural clustering across 3,196 FLSHclust families; public sequence/HMM databases (NCBI ClusteredNR, ENA, UniProtKB, MGnify30-C2) capture only a tiny, deeply divergent slice (20 curated members, including 3 complete Microbacterium phage genomes representing a single >99.6%-identical cluster).",
+    "Across all 11 INSD genomic loci (8 NCBI + 3 complete circular ENA Chloroflexota chromosomes), 3/11 (27.3%) FRIDGE-like proteins are in complete phage genomes (3/8 = 37.5% in NCBI alone), and all 3 belong to the same Cluster GD1 Microbacterium phage lineage (PauloDiaboli, A3Wally, Dodo); the remaining 8/11 (72.7%) reside on prokaryotic/archaeal MAG chromosomes and contigs (3 complete circular Chloroflexota chromosomes, 1 integrase/excisionase-adjacent MGE, 1 archaeal 312 kb contig, 1 27.6 kb cellular/defense-like contig, and 2 short 2.0-5.3 kb partial contigs).",
+    "MGYP011013323850 (312 aa) is a natural chimeric fusion of an N-terminal FRIDGE RuvC domain (aa 16-170) to a C-terminal GIY-YIG nuclease domain (aa 171-312), and MGYP008469468752 (569 aa) fuses a C-terminal FRIDGE domain (aa 321-568) to a 320-aa unannotated N-terminal domain with zero Pfam/ClusteredNR hits.",
+    "ESMFold v1 API returned HTTP 410 (replaced by authenticated ESMFold2), so structural modeling used the archived exact-match AlphaFold2 model AF-0000000000271511-model_v2 (pLDDT=91.11). Foldseek pdb100 v20240101 predates 9MTY and 8WT6, so direct superposition used PyMOL cealign.",
+    "A single FRIDGE monomer possesses only one DEDD catalytic site (D7/E45/D92/D95). In 9MTY (TasR homodimer), the two active-site Mg2+ ions are 47.95 A apart and the DNA cuts are 41.02 A apart across a 16-18 bp bent target; dsDNA cleavage of an 8-bp site (~27.2 A B-form span) therefore requires either a distinct compact homodimerization geometry (consistent with the shorter, structurally divergent C-terminal domain) or sequential nicking.",
+    "Several divergent homologs (e.g., MHS2006644.1, HEX7600131.1, MGYP001559723539, MGYP001604800193) show substitutions or alignment shifts in RuvC-I/III; experimental/structural confirmation is needed to distinguish active variants from catalytically dead homologs."
+  ]
+}

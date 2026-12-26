@@ -1,0 +1,151 @@
+database	rank	target	evalue	prob	seq_id_pct	q_start	q_end	q_len	t_start	t_end	t_len	tax_name
+afdb50	1	AF-A0A8T7CIG8-F1-model_v6 IS110 family transposase	2.107e-07	1	16.7	3	263	264	7	301	316	Gammaproteobacteria bacterium
+afdb50	2	AF-A0A2T4IB18-F1-model_v6 IS110 family transposase	3.168e-07	1	13.3	1	263	264	8	306	318	Pseudothauera lacus
+afdb50	3	AF-I2JEI3-F1-model_v6 Transposase, IS110 family protein	6.47e-07	1	16.7	3	263	264	9	302	311	gamma proteobacterium BDW918
+afdb50	4	AF-A0A4Q3LED3-F1-model_v6 IS110 family transposase	1.024e-06	1	13.9	2	263	264	6	303	315	Comamonadaceae bacterium
+afdb50	5	AF-A0A942PPZ8-F1-model_v6 IS110 family transposase	1.077e-06	1	13.2	2	263	264	8	310	327	Sulfuricella sp.
+afdb50	6	AF-G2SX21-F1-model_v6 Transposase IS116/IS110/IS902 family protein	1.134e-06	1	15.8	1	263	264	1	261	406	Roseburia hominis A2-183
+afdb50	7	AF-A0A967L505-F1-model_v6 IS110 family transposase	1.321e-06	1	12.5	2	263	264	5	305	322	Gammaproteobacteria bacterium
+afdb50	8	AF-A0A412LIN3-F1-model_v6 IS110 family transposase	1.463e-06	1	15.5	2	257	264	111	347	408	Collinsella sp. AF20-14LB
+afdb50	9	AF-A0A1Y4GBU0-F1-model_v6 Uncharacterized protein	2.091e-06	1	15.9	2	263	264	143	388	525	Gordonibacter sp. An230
+afdb50	10	AF-A0A518AKD1-F1-model_v6 Transposase	2.091e-06	1	14.1	1	263	264	7	307	317	Aeoliella mucimassa
+afdb50	11	AF-A0AAP6JG91-F1-model_v6 IS110 family transposase	2.436e-06	1	13	2	263	264	8	304	313	Natronospira elongata
+afdb50	12	AF-A0A7L8SE94-F1-model_v6 Transposase	2.436e-06	1	15	4	262	264	8	302	321	Variovorax sp. 38R
+afdb50	13	AF-A0A395V895-F1-model_v6 IS110 family transposase (Fragment)	2.564e-06	1	16	1	263	264	1	259	302	Roseburia hominis
+afdb50	14	AF-A0A415I1A6-F1-model_v6 IS110 family transposase (Fragment)	2.698e-06	1	16.6	2	263	264	28	248	313	Collinsella sp. AF39-11AT
+afdb50	15	AF-A0A1L5KFG8-F1-model_v6 Transposase (Fragment)	2.698e-06	1	15	1	262	264	1	259	303	uncultured bacterium
+afdb50	16	AF-A0A557QZI9-F1-model_v6 IS110 family transposase	2.839e-06	1	11.5	1	263	264	50	349	365	Denitromonas halophila
+afdb50	17	AF-A0A4Q3WQM6-F1-model_v6 IS110 family transposase (Fragment)	2.839e-06	1	14.7	2	257	264	19	332	356	bacterium
+afdb50	18	AF-A0A2V0QV04-F1-model_v6 Transposase	2.988e-06	1	15.8	1	254	264	7	295	401	Pseudomonas syringae pv. actinidiae
+afdb50	19	AF-A0A932H1G7-F1-model_v6 Transposase	3.144e-06	1	13.1	1	261	264	4	304	316	Betaproteobacteria bacterium
+afdb50	20	AF-A0A661PL39-F1-model_v6 IS110 family transposase	3.308e-06	1	14.8	1	263	264	7	301	313	Deltaproteobacteria bacterium
+afdb50	21	AF-A0AAT9SQ64-F1-model_v6 IS110 family transposase	3.308e-06	1	13.6	1	264	264	11	316	316	Bosea sp. NBC_00550
+afdb50	22	AF-A0A2G6Y5X2-F1-model_v6 Transposase	3.481e-06	1	13	1	263	264	7	305	318	Acidovorax sp. 62
+afdb50	23	AF-A0A412UGH8-F1-model_v6 Transposase IS110-like N-terminal domain-containing protein (Fragment)	3.481e-06	1	16.1	2	259	264	28	266	289	Collinsella sp. AF15-51
+afdb50	24	AF-C0EGQ0-F1-model_v6 Transposase (Fragment)	3.664e-06	1	15.9	1	264	264	22	288	288	[Clostridium] methylpentosum DSM 5476
+afdb50	25	AF-I9STS5-F1-model_v6 Uncharacterized protein	3.855e-06	1	15.1	1	263	264	1	308	323	Bacteroides salyersiae CL02T12C01
+afdb_swissprot	1	AF-P19257-F1-model_v6 Pilin gene-inverting protein	4.119e-06	1	11.9	1	260	264	3	313	322	Moraxella lacunata
+afdb_swissprot	2	AF-P20665-F1-model_v6 Pilin gene-inverting protein	8.851e-06	1	12.2	1	260	264	3	313	322	Moraxella bovis
+afdb_swissprot	3	AF-P19780-F1-model_v6 Insertion element IS110 uncharacterized 43.6 kDa protein	6.467e-05	1	12.2	2	263	264	9	255	405	Streptomyces coelicolor A3(2)
+afdb_swissprot	4	AF-P14707-F1-model_v6 Mini-circle putative transposase for IS117	9.725e-05	1	13.8	2	263	264	8	262	414	Streptomyces coelicolor A3(2)
+afdb_swissprot	5	AF-Q56897-F1-model_v6 Transposase for insertion sequence element IS1328	0.0001077	1	12.6	2	263	264	5	328	334	Yersinia enterocolitica
+afdb_swissprot	6	AF-P55615-F1-model_v6 Putative transposase y4pF/y4sB	0.0001133	1	12	3	260	264	49	374	387	Sinorhizobium fredii NGR234
+afdb_swissprot	7	AF-P19834-F1-model_v6 Insertion element IS116 uncharacterized 44.8 kDa protein	0.000209	1	13.5	3	263	264	7	251	399	Streptomyces clavuligerus
+afdb_swissprot	8	AF-P14322-F1-model_v6 Insertion element IS900 uncharacterized 42 kDa protein	0.0002199	1	14.6	2	263	264	3	247	399	Mycobacterium avium subsp. paratuberculosis
+afdb_swissprot	9	AF-Q53198-F1-model_v6 Putative transposase y4uE	0.001183	1	10.8	2	242	264	80	304	359	Sinorhizobium fredii NGR234
+afdb_swissprot	10	AF-Q9X1N1-F1-model_v6 Putative pre-16S rRNA nuclease	0.008647	1	12.8	1	117	264	12	134	218	Thermotoga maritima MSB8
+afdb_swissprot	11	AF-Q88V13-F1-model_v6 Putative pre-16S rRNA nuclease	0.07362	0.993	15.1	1	107	264	1	138	144	Lactiplantibacillus plantarum WCFS1
+afdb_swissprot	12	AF-Q83GD2-F1-model_v6 Putative pre-16S rRNA nuclease	0.194	0.817	15.7	2	109	264	9	125	145	Tropheryma whipplei str. Twist
+afdb_swissprot	13	AF-Q9KR61-F1-model_v6 N-acetylmannosamine kinase	0.2261	0.747	10.3	1	85	264	1	114	287	Vibrio cholerae O1 biovar El Tor str. N16961
+afdb_swissprot	14	AF-B2USG5-F1-model_v6 Putative pre-16S rRNA nuclease	0.2379	0.837	12.4	3	107	264	2	133	134	Helicobacter pylori Shi470
+afdb_swissprot	15	AF-A7I7Y6-F1-model_v6 Protein pelota homolog	0.2634	0.473	12	1	130	264	131	283	341	Methanoregula boonei 6A8
+afdb_swissprot	16	AF-Q8D612-F1-model_v6 N-acetylmannosamine kinase	0.2772	0.817	9	1	88	264	1	117	293	Vibrio vulnificus CMCP6
+afdb_swissprot	17	AF-Q7VGU1-F1-model_v6 Putative pre-16S rRNA nuclease	0.3765	0.795	11	1	108	264	3	136	138	Helicobacter hepaticus ATCC 51449
+afdb_swissprot	18	AF-P09162-F1-model_v6 Uncharacterized protein YjaA	0.4169	0.795	12.3	1	102	264	1	126	127	Escherichia coli K-12
+afdb_swissprot	19	AF-Q1CUG7-F1-model_v6 Putative pre-16S rRNA nuclease	0.4169	0.692	9.3	3	106	264	2	132	134	Helicobacter pylori HPAG1
+afdb_swissprot	20	AF-Q2SYJ0-F1-model_v6 Putative pre-16S rRNA nuclease	0.5112	0.601	14.3	2	119	264	10	146	146	Burkholderia thailandensis E264
+afdb_swissprot	21	AF-O25101-F1-model_v6 Putative pre-16S rRNA nuclease	0.538	0.663	10	3	106	264	2	132	134	Helicobacter pylori 26695
+afdb_swissprot	22	AF-Q9HPR5-F1-model_v6 Protein pelota homolog	0.992	0.301	4.9	2	134	264	136	265	357	Halobacterium salinarum NRC-1
+afdb_swissprot	23	AF-B5ZAA2-F1-model_v6 Putative pre-16S rRNA nuclease	1.044	0.473	8.7	3	105	264	2	129	134	Helicobacter pylori G27
+afdb_swissprot	24	AF-P12077-F1-model_v6 Heat shock 70-related protein 4 (Fragment)	1.216	0.233	8.9	1	91	264	3	189	228	Leishmania major
+afdb_swissprot	25	AF-B0R5R9-F1-model_v6 Protein pelota homolog	1.216	0.233	7.9	2	130	264	136	289	357	Halobacterium salinarum R1
+bfvd_v3	1	A0A6G6XIK6 Tail assembly chaperone	6.291e-44	1	100	1	264	264	1	264	264	Microbacterium phage PauloDiaboli
+bfvd_v3	2	A0A8F3E839 Tail assembly chaperone	9.461e-44	1	100	1	264	264	1	264	264	Microbacterium phage A3Wally
+bfvd_v3	3	A0AA50KKT3 Transposase	7.79e-06	1	12	3	263	264	2	306	316	Inovirus D_HF38_14
+bfvd_v3	4	A0A1S7J231 Transposase	1.113e-05	1	12.4	1	260	264	1	302	303	Thermus phage phiOH16
+bfvd_v3	5	A0AA50KK51 Transposase	1.365e-05	1	11.5	3	263	264	2	306	316	Inovirus D_HF3_12
+bfvd_v3	6	A0AA50QA27 Transposase	1.437e-05	1	11.5	3	263	264	2	306	316	Inovirus D_HF4_80
+bfvd_v3	7	A0AAX4PSJ0 Transposase	1.437e-05	1	13.3	4	260	264	5	303	306	Thermus phage Zuza8
+bfvd_v3	8	A0AA50KKG0 Transposase	1.674e-05	1	11.5	3	262	264	2	305	316	Inovirus D_HF5_75
+bfvd_v3	9	A0A7T0Q3P4 Transposase	3.983e-05	1	15.9	2	263	264	9	258	401	Streptomyces phage TurkishDelight
+bfvd_v3	10	A0A8S5MXD5 Transposase	4.192e-05	1	14.3	3	263	264	2	307	324	Inoviridae sp. ct6Sz5
+bfvd_v3	11	A0AAU8B4R5 Transposase	4.642e-05	1	12.6	1	263	264	1	309	323	Dulem virus 54
+bfvd_v3	12	A0A8S5S317 Transposase	4.642e-05	1	12.2	1	263	264	41	349	362	Siphoviridae sp. ctBLh2
+bfvd_v3	13	A0A7R7D1B7 ISEc20 transposase	5.409e-05	1	15.2	4	263	264	14	260	398	Stx1a-converting phage Stx1_EH1995
+bfvd_v3	14	A0A7R7D110 ISEc20 transposase	5.692e-05	1	15.2	4	263	264	14	260	398	Enterobacteria phage PPompW_EH2201
+bfvd_v3	15	A0A7R7D1I5 ISEc20 transposase	5.692e-05	1	15.2	4	263	264	14	260	398	Stx1a-converting phage Stx1_EH1992
+bfvd_v3	16	A0A7R7D213 ISEc20 transposase	5.692e-05	1	15.2	4	263	264	14	260	398	Enterobacteria phage PPompW_EH2246
+bfvd_v3	17	A0A7R7D294 ISEc20 transposase	5.692e-05	1	15.2	4	263	264	14	260	398	Enterobacteria phage PPompW_EH1846
+bfvd_v3	18	A0AA50KJB5 Transposase	5.99e-05	1	12.5	1	263	264	27	330	342	Inovirus D_HF33_10
+bfvd_v3	19	A0A7R7D1H0 ISEc20 transposase	6.304e-05	1	15.2	4	263	264	14	260	398	Enterobacteria phage PPompW_EH1992
+bfvd_v3	20	A0AA50Q5Y7 Transposase	6.633e-05	1	12.9	1	263	264	1	308	321	Inovirus D_HF34_8
+bfvd_v3	21	A0A2S0M3I1 Uncharacterized protein	6.98e-05	1	15.2	4	263	264	14	260	398	Escherichia phage SH2026Stx1
+bfvd_v3	22	A0A7R7D0B3 ISEc20 transposase	7.346e-05	1	15.2	4	263	264	14	260	398	Enterobacteria phage PPompW_132418
+bfvd_v3	23	A0A7R7HKW1 ISEc20 transposase	7.346e-05	1	15.2	4	263	264	14	260	398	Enterobacteria phage PPompW_699
+bfvd_v3	24	A0A0U3ULR1 Transposase	9.008e-05	1	14.7	1	263	264	1	257	397	Bacillus phage vB_BceS-MY192
+bfvd_v3	25	A0AA50KJI5 Transposase	9.008e-05	1	15.5	3	261	264	2	308	324	Inovirus D_HF3_8
+cath50	1	af_O07182_4_158_3.30.420.10	0.02152	1	14.2	5	136	264	2	135	155	Mycobacterium tuberculosis
+cath50	2	af_P96234_14_162_3.30.420.10	0.03076	0.998	10.4	5	135	264	2	136	149	Mycobacterium tuberculosis
+cath50	3	3vovB01	0.05672	0.984	10.1	1	106	264	1	143	144	Thermus thermophilus HB8
+cath50	4	3d2eC01	0.06609	0.971	9.6	1	99	264	1	121	132	Homo sapiens
+cath50	5	6fpeB01	0.09445	0.961	10.4	1	106	264	1	130	145	unclassified
+cath50	6	3qmlB01	0.1101	0.855	12	1	105	264	1	147	148	Saccharomyces cerevisiae S288C
+cath50	7	af_Q559S3_126_326_3.30.420.10	0.135	0.9	14	12	106	264	81	199	201	Dictyostelium discoideum
+cath50	8	1z05A02	0.135	0.855	12.2	2	107	264	4	145	154	Vibrio cholerae O1 biovar El Tor str. N16961
+cath50	9	af_Q2FXW1_3_142_3.30.420.140	0.2756	0.817	11.4	1	103	264	2	127	140	Staphylococcus aureus
+cath50	10	3enoB01	0.2756	0.663	9.9	1	121	264	4	166	172	Pyrococcus furiosus DSM 3638
+cath50	11	3zeuB01	0.29	0.747	8.2	1	115	264	1	158	172	Salmonella enterica subsp. enterica serovar Typhimurium str. LT2
+cath50	12	4ld0B00	0.29	0.663	10.6	1	111	264	2	155	157	Thermus thermophilus HB8
+cath50	13	af_P9WGV7_22_163_3.30.420.140	0.29	0.382	14.8	1	108	264	1	141	142	Mycobacterium tuberculosis
+cath50	14	af_Q4D083_1_153_3.30.420.40	0.3742	0.72	12.5	1	92	264	2	148	153	Trypanosoma cruzi
+cath50	15	3wuhB01	0.3938	0.663	9.5	1	105	264	3	145	175	Saccharomyces cerevisiae S288C
+cath50	16	af_Q69PR5_145_305_3.40.50.300	0.4589	0.601	13	2	88	264	70	158	161	Oryza sativa
+cath50	17	2hoeA02	0.5348	0.411	8.2	1	105	264	4	145	146	Thermotoga maritima MSB8
+cath50	18	af_Q9SZD8_427_555_3.30.420.10	0.5348	0.277	9.7	1	105	264	1	128	129	Arabidopsis thaliana
+cath50	19	1jl2C00	0.6232	0.505	11.3	2	70	264	3	99	133	Escherichia coli K-12
+cath50	20	af_Q4D083_2_132_3.30.420.40	0.8042	0.473	11.1	1	75	264	1	130	131	Trypanosoma cruzi
+cath50	21	1z6rA02	0.9862	0.353	6.8	2	107	264	4	142	150	Escherichia coli K-12
+cath50	22	3enhA01	1.038	0.442	13.2	1	116	264	1	137	139	Methanocaldococcus jannaschii DSM 2661
+cath50	23	af_Q8I2B4_115_280_1.20.1310.20	1.038	0.138	9.8	126	263	264	8	158	166	Plasmodium falciparum
+cath50	24	af_Q0P4D6_75_363_3.30.420.10	1.339	0.233	10.1	2	106	264	102	243	289	Danio rerio
+cath50	25	af_K7MLM0_6_182_3.40.50.720	1.339	0.15	18	29	117	264	82	160	177	Glycine max
+mgnify_esm30	1	MGYP001094487653.pdb.gz	9.995e-08	1	16.6	1	263	264	1	260	404	
+mgnify_esm30	2	MGYP001052824922.pdb.gz	1.939e-07	1	14.8	1	263	264	7	306	320	
+mgnify_esm30	3	MGYP001105329313.pdb.gz	2.916e-07	1	14.5	1	262	264	1	259	402	
+mgnify_esm30	4	MGYP003575575954.pdb.gz	3.23e-07	1	14.4	4	262	264	7	301	318	
+mgnify_esm30	5	MGYP001593223205.pdb.gz	4.168e-07	1	15.3	1	263	264	4	303	315	
+mgnify_esm30	6	MGYP003576212475.pdb.gz	5.378e-07	1	15.3	1	263	264	7	304	320	
+mgnify_esm30	7	MGYP000076551769.pdb.gz	5.659e-07	1	14.4	2	263	264	6	300	310	
+mgnify_esm30	8	MGYP000373663146.pdb.gz	7.303e-07	1	15.7	1	263	264	7	306	320	
+mgnify_esm30	9	MGYP001179599083.pdb.gz	7.303e-07	1	12.8	1	263	264	5	303	319	
+mgnify_esm30	10	MGYP001110539193.pdb.gz	7.303e-07	1	14.7	1	263	264	1	260	402	
+mgnify_esm30	11	MGYP001040778095.pdb.gz	7.685e-07	1	12.9	1	263	264	7	304	320	
+mgnify_esm30	12	MGYP000998032003.pdb.gz	7.685e-07	1	16.9	1	263	264	2	294	309	
+mgnify_esm30	13	MGYP002561444775.pdb.gz	7.685e-07	1	14.2	1	262	264	1	259	416	
+mgnify_esm30	14	MGYP001071293037.pdb.gz	8.087e-07	1	17.4	2	263	264	8	304	320	
+mgnify_esm30	15	MGYP000645073422.pdb.gz	8.087e-07	1	13.9	1	262	264	1	259	403	
+mgnify_esm30	16	MGYP000904032082.pdb.gz	8.51e-07	1	15.1	4	263	264	8	309	322	
+mgnify_esm30	17	MGYP001560059932.pdb.gz	8.955e-07	1	13	1	263	264	4	303	317	
+mgnify_esm30	18	MGYP002355468944.pdb.gz	8.955e-07	1	14.1	1	263	264	7	304	313	
+mgnify_esm30	19	MGYP003639979176.pdb.gz	9.424e-07	1	13.7	2	263	264	8	304	320	
+mgnify_esm30	20	MGYP003576188776.pdb.gz	9.424e-07	1	12.6	1	263	264	7	306	323	
+mgnify_esm30	21	MGYP000452628627.pdb.gz	9.424e-07	1	13	1	263	264	3	307	319	
+mgnify_esm30	22	MGYP000419671060.pdb.gz	9.917e-07	1	12.2	1	262	264	1	259	413	
+mgnify_esm30	23	MGYP000181317395.pdb.gz	1.044e-06	1	15.3	2	263	264	3	296	306	
+mgnify_esm30	24	MGYP003390458157.pdb.gz	1.044e-06	1	15.5	1	263	264	5	304	320	
+mgnify_esm30	25	MGYP001316094299.pdb.gz	1.044e-06	1	15.7	1	263	264	4	303	316	
+pdb100	1	6jrf-assembly1.cif.gz_B Crystal structure of ZmMoc1-Holliday junction Complex in the presence of Calcium	0.2097	0.505	11.8	1	107	264	1	159	163	Zea mays
+pdb100	2	4ld0-assembly1.cif.gz_B T. thermophilus RuvC in complex with Holliday junction substrate	0.3675	0.663	10.6	1	111	264	2	155	157	Thermus thermophilus HB8
+pdb100	3	4nb4-assembly2.cif.gz_C Pantothenamide-bound Pantothenate kinase from Staphylococcus aureus	0.4282	0.411	6.8	1	89	264	1	90	265	Staphylococcus aureus subsp. aureus MRSA252
+pdb100	4	7w89-assembly1.cif.gz_A The structure of Deinococcus radiodurans Yqgf	0.4742	0.632	11.8	2	105	264	4	120	123	Deinococcus radiodurans
+pdb100	5	7vvz-assembly1.cif.gz_F NuA4 bound to the nucleosome	0.6776	0.537	10.7	1	82	264	6	141	414	Saccharomyces cerevisiae S288C
+pdb100	6	8cta-assembly3.cif.gz_J Minimal 2:2 Ternary Complex between BI-224436 bound HIV-1 Integrase Catalytic Core Domain Dimer and Carboxy Terminal Domains	0.7131	0.254	11	2	132	264	5	134	135	Human immunodeficiency virus 1
+pdb100	7	3vqq-assembly1.cif.gz_B HIV-1 integrase core domain in complex with 2,1,3-benzothiadiazol-4-amine	0.7131	0.233	6.7	2	102	264	5	113	140	Human immunodeficiency virus 1
+pdb100	8	4s2t-assembly1.cif.gz_P Crystal structure of X-prolyl aminopeptidase from Caenorhabditis elegans: a cytosolic enzyme with a di-nuclear active site	0.7504	0.214	8.8	12	134	264	63	193	615	Caenorhabditis elegans
+pdb100	9	6vqs-assembly1.cif.gz_A-2 HIV Integrase Core domain (IN) in complex with [5-(3-fluorophenyl)-1-benzofuran-3-yl]acetic acid	0.7897	0.254	10	2	102	264	5	112	136	Human immunodeficiency virus 1
+pdb100	10	1k6y-assembly1.cif.gz_D Crystal Structure of a Two-Domain Fragment of HIV-1 Integrase	0.7897	0.179	8.9	2	132	264	52	187	189	Human immunodeficiency virus 1
+pdb100	11	4gw6-assembly1.cif.gz_A-2 HIV-1 Integrase Catalytic Core Domain Complexed with Allosteric Inhibitor	0.8744	0.233	7.3	3	105	264	6	119	144	Human immunodeficiency virus type 1 (NEW YORK-5 ISOLATE)
+pdb100	12	7z8i-assembly1.cif.gz_F The barbed end complex of dynactin bound to BICDR1 and the cytoplasmic dynein tails (A2, B1, B2)	0.9202	0.569	9.9	1	84	264	3	99	279	Sus scrofa
+pdb100	13	3r6m-assembly2.cif.gz_C Crystal structure of Vibrio parahaemolyticus YeaZ	1.019	0.106	15.3	2	117	264	110	212	212	Vibrio parahaemolyticus
+pdb100	14	5c32-assembly1.cif.gz_A Constitutively active Sin recombinase cataltyic domain - I100T	1.187	0.353	11.6	30	103	264	47	117	118	Staphylococcus aureus
+pdb100	15	6dec-assembly2.cif.gz_H Crystal structure of Bos taurus Arp2/3 complex binding with C-terminus of Homo sapiens SPIN90	1.25	0.277	8.3	1	154	264	3	245	386	Bos taurus
+pdb100	16	7z8m-assembly1.cif.gz_J The pointed end complex of dynactin bound to BICDR1	1.384	0.632	11.5	1	84	264	2	121	379	Sus scrofa
+pdb100	17	6vlh-assembly1.cif.gz_B HIV Integrase Core domain (IN) in complex with dimer-spanning ligand	1.612	0.179	6.8	2	105	264	6	110	136	Human immunodeficiency virus 1
+pdb100	18	3oby-assembly1.cif.gz_A Crystal structure of Archaeoglobus fulgidus Pelota reveals inter-domain structural plasticity	1.697	0.164	9.6	2	106	264	111	221	317	Archaeoglobus fulgidus
+pdb100	19	8cta-assembly1.cif.gz_A Minimal 2:2 Ternary Complex between BI-224436 bound HIV-1 Integrase Catalytic Core Domain Dimer and Carboxy Terminal Domains	1.977	0.15	9.2	2	102	264	5	113	136	Human immunodeficiency virus 1
+pdb100	20	6w6b-assembly1.cif.gz_A-2 The X-ray crystal structure of the C-terminus domain of Staphylococcus aureus Fatty Acid Kinase A (FakA, residues 328-548) protein to 1.40 Angstrom resolution	1.977	0.116	16.6	15	102	264	40	125	233	Staphylococcus aureus
+pdb100	21	6w17-assembly1.cif.gz_A Structure of Dip1-activated Arp2/3 complex with nucleated actin filament	2.081	0.214	8.3	1	70	264	4	127	380	Schizosaccharomyces pombe 972h-
+pdb100	22	3iyg-assembly1.cif.gz_Q Ca model of bovine TRiC/CCT derived from a 4.0 Angstrom cryo-EM map	2.081	0.126	11.1	117	200	264	8	95	512	Bos taurus
+pdb100	23	5h7j-assembly2.cif.gz_B Crystal structure of Elongation factor 2	2.19	0.09	12.9	2	105	264	44	142	692	Pyrococcus horikoshii OT3
+pdb100	24	2lcq-assembly1.cif.gz_A Solution structure of the endonuclease Nob1 from P.horikoshii	2.425	0.126	16.4	28	106	264	12	93	161	Pyrococcus horikoshii OT3
+pdb100	25	7x7y-assembly1.cif.gz_d Cryo-EM structure of Human TRiC-ATP-open state	2.425	0.106	13	116	200	264	5	93	479	Homo sapiens

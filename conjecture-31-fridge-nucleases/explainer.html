@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>FRIDGE phage RNA-guided nucleases &middot; Audit of Conjecture #31</title>
+<style>
+:root {
+  --paper: #ffffff;
+  --paper-tint: #f7f7f5;
+  --ink: #111315;
+  --ink-2: #22262b;
+  --ink-3: #555c65;
+  --ink-faint: #767e88;
+  --rule: #d8dce0;
+  --rule-soft: #eaedf0;
+  --rule-strong: #141619;
+  --teal: #0a8a76;
+  --teal-dark: #065e50;
+  --vermilion: #c85228;
+  --vermilion-dark: #923614;
+  --indigo: #4c5b8c;
+  --indigo-dark: #2f3b63;
+  --ochre: #8a4b08;
+  --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, Georgia, "Times New Roman", serif;
+  --sans: "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --mono: "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; background: var(--paper); color: var(--ink-2);
+  font-family: var(--sans); font-size: 14.5px; line-height: 1.62;
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+}
+a { color: var(--indigo-dark); text-decoration: underline; text-decoration-color: rgba(47,59,99,0.35); text-underline-offset: 2px; }
+a:hover { color: var(--ink); text-decoration-color: var(--ink); }
+code { font-family: var(--mono); font-size: 0.89em; color: var(--ink); font-variant-numeric: tabular-nums; }
+.container { max-width: 1140px; margin: 0 auto; padding: 0 36px; }
+@media (max-width: 760px) { .container { padding: 0 18px; } }
+.masthead { background: var(--paper); padding-top: 32px; }
+.masthead-inner { padding-bottom: 20px; border-bottom: 2px solid var(--rule-strong); }
+.masthead-kicker { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 10px; }
+.masthead-title { margin: 0; font-family: var(--serif); font-size: 25.5px; font-weight: 600; line-height: 1.24; letter-spacing: -0.014em; color: var(--ink); }
+.masthead-meta { margin-top: 13px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 14px; font-size: 13px; color: var(--ink-3); }
+.masthead-meta .meta-sep { color: #c2c8d0; }
+.sticky-nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.98); border-bottom: 1px solid var(--rule); }
+.nav-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.tab-strip { display: flex; align-items: center; gap: 18px; overflow-x: auto; }
+.tab-btn { appearance: none; background: none; border: none; border-bottom: 2px solid transparent; margin-bottom: -1px; padding: 12px 0 11px; font-family: var(--sans); font-size: 12.8px; font-weight: 500; color: var(--ink-3); cursor: pointer; white-space: nowrap; }
+.tab-btn:hover { color: var(--ink); }
+.tab-btn.active { color: var(--ink); font-weight: 600; border-bottom-color: var(--ink); }
+.nav-links-ext { display: flex; gap: 12px; font-size: 12px; color: var(--ink-3); flex-shrink: 0; }
+.main-content { padding-top: 30px; padding-bottom: 72px; }
+.tab-panel { display: none; }
+.tab-panel.active { display: block; }
+.sec-header { margin-bottom: 20px; }
+.sec-title { margin: 0; font-family: var(--serif); font-size: 22px; font-weight: 600; color: var(--ink); }
+.sec-sub { margin: 6px 0 0; font-size: 14px; color: var(--ink-3); max-width: 900px; }
+.sub-block { margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--rule); }
+.sub-title { margin: 0 0 12px; font-family: var(--serif); font-size: 17.5px; font-weight: 600; color: var(--ink); }
+.metrics-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px 20px; padding: 16px 0; margin: 22px 0 26px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+@media (max-width: 980px) { .metrics-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .metrics-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.metric-val { font-size: 19px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--ink); }
+.metric-lbl { margin-top: 4px; font-size: 10.2px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+.metric-sub { margin-top: 2px; font-family: var(--mono); font-size: 10.4px; color: var(--ink-faint); }
+.cols-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+@media (max-width: 880px) { .cols-2 { grid-template-columns: 1fr; } }
+.prose p { margin: 0 0 12px; }
+.prose ul { margin: 0; padding-left: 18px; }
+.prose li { margin-bottom: 7px; }
+.ed-note { border-left: 2.5px solid #9aa2ac; padding: 8px 0 8px 16px; margin: 16px 0; font-size: 13.8px; line-height: 1.58; }
+.ed-note-teal { border-left-color: var(--teal); }
+.ed-note-verm { border-left-color: var(--vermilion); }
+.ed-note-indigo { border-left-color: var(--indigo); }
+.tbl-scroll { overflow-x: auto; }
+table.booktabs { width: 100%; border-collapse: collapse; border-top: 1.5px solid var(--rule-strong); border-bottom: 1.5px solid var(--rule-strong); font-size: 12.8px; font-variant-numeric: tabular-nums; }
+table.booktabs th { text-align: left; padding: 9px 10px; background: var(--paper-tint); color: var(--ink-3); font-size: 10.6px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid var(--rule-strong); }
+table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
+.rating { display: inline-block; font-size: 10.8px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.rating-high { color: var(--teal-dark); }
+.rating-mod { color: var(--ochre); }
+.rating-low { color: var(--vermilion-dark); }
+.fig-box { margin: 20px 0 8px; }
+.fig-box img { width: 100%; height: auto; border: 1px solid var(--rule-soft); display: block; }
+.fig-cap { margin-top: 8px; font-size: 12.6px; color: var(--ink-3); }
+.ctl-row { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+.ctl-btn { appearance: none; padding: 5px 11px; border: 1px solid #c9ced6; border-radius: 2px; background: var(--paper); color: var(--ink-2); font-size: 12.2px; cursor: pointer; }
+.ctl-btn.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="container">
+    <div class="masthead-inner">
+      <div class="masthead-kicker">Computational Stress Test &middot; Anthropic Claude Conjecture #31</div>
+      <h1 class="masthead-title">FRIDGE phage nucleases: strong 8-bp covariation in one phage clade, but RNA-guided programmability remains unproven</h1>
+      <div class="masthead-meta">
+        <span>Audited 2026-12-26</span><span class="meta-sep">&middot;</span>
+        <span>Target: <a href="https://conjectures.claude.com/genome-gazing/31" target="_blank" rel="noopener">conjectures.claude.com/genome-gazing/31</a> (provisional patent disclosed)</span><span class="meta-sep">&middot;</span>
+        <span>4-pillar primary-data audit</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="sticky-nav">
+  <div class="container">
+    <div class="nav-row">
+      <div class="tab-strip" role="tablist">
+        <button class="tab-btn active" data-tab="overview">1. Background &amp; Verdict</button>
+        <button class="tab-btn" data-tab="structure">2. Family &amp; Structure</button>
+        <button class="tab-btn" data-tab="repeats">3. Repeats &amp; Rules</button>
+        <button class="tab-btn" data-tab="depletion">4. Depletion &amp; Follow-up #1</button>
+        <button class="tab-btn" data-tab="wetlab">5. Metatranscriptomes &amp; Wet Lab</button>
+      </div>
+      <div class="nav-links-ext">
+        <a href="README.md">README</a>
+        <a href="METHODS.md">METHODS</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main class="main-content">
+  <div class="container">
+    <section id="tab-overview" class="tab-panel active">
+      <div class="sec-header">
+        <h2 class="sec-title">What Anthropic claimed, and what actually survives primary-data testing</h2>
+        <p class="sec-sub">Standalone background before the verdict: no need to open Anthropic's webpage to follow the biology or every control gap.</p>
+      </div>
+
+      <div class="cols-2 prose">
+        <div>
+          <h3>The Biological Puzzle &amp; Conjecture</h3>
+          <p>Classical restriction enzymes cut short 4 to 8 bp DNA motifs using rigid protein contacts, so targeting a new sequence requires evolving a new enzyme. Known RNA-guided systems such as CRISPR-Cas, TIGR-Tas (<code>TasR</code>), and IS110 bridge recombinases (<code>IS621</code>) reprogram easily by changing their RNA guide, but target longer 11 to 30 bp sequences.</p>
+          <p>Anthropic's Conjecture #31 proposes FRIDGE (five-ribonucleotide-instructed dual-guide endonucleases), a 14,702-member phage RuvC family adjacent to variable repeats whose internal RNA loop encodes two 5-nt guides overlapping by 2 nt to specify an 8-bp DNA target. Anthropic cites 92% guide-end complementarity across 1,398 repeats, 13 observed vs. 359 expected self-sites across 43 complete genomes, and cell-free PURExpress cleavage by 4 of 24 homologs in Yoon et al. (2026) under an "Experimentally supported" badge. Follow-up #1 asks whether phages evolve new guides by random mutation and keep those sparing their own genome.</p>
+        </div>
+        <div>
+          <h3>Plain-English Bottom Line</h3>
+          <div class="ed-note ed-note-teal">
+            <strong>What holds up:</strong> In the sole publicly recoverable FRIDGE phage clade (<em>Microbacterium</em> Cluster GD1, anchored by <code>MN908685.1</code>), FRIDGE is a genuinely distinct RuvC+helical lineage with exact 2-nt DNA-overlapping guide covariation (9 of 9 unique loci), 0 vs. 43.39 expected self-targets strictly at 8 bp, and a clean resolution of Anthropic's 35% FRIDGE-negative sister depletion as 97 to 98% average nucleotide identity (ANI) identity-by-descent.
+          </div>
+          <div class="ed-note ed-note-verm">
+            <strong>Where the claim and patent premise break open:</strong> The published PURExpress assays omit six core controls needed to prove RNA-guided programmability (no minus-RNA control, no guide-swap reprogramming, no single-mismatch target, no cut-site ladder, post-hoc lane assignment by band pattern, and withheld sequences for all four active orthologs and 42 of 43 genomes). Meanwhile, all four unreported environmental RNA-seq BioProjects yield just 1 expressed locus in 154 runs with flat polycistronic readthrough and zero discrete guide-RNA peaks.
+          </div>
+        </div>
+      </div>
+
+      <div class="metrics-strip">
+        <div><div class="metric-val">9 / 9</div><div class="metric-lbl">2-nt DNA overlap</div><div class="metric-sub">9! perm p = 6.6e-5</div></div>
+        <div><div class="metric-val">0 / 43.4</div><div class="metric-lbl">GD1 8-bp self-sites</div><div class="metric-sub">1-mm controls 0.85–1.07</div></div>
+        <div><div class="metric-val">0.955</div><div class="metric-lbl">GD2–4 sister O/E</div><div class="metric-sub">0.35 = 97–98% ANI IBD</div></div>
+        <div><div class="metric-val">1 / 154</div><div class="metric-lbl">Cited RNA-seq runs</div><div class="metric-sub">flat readthrough, 99.5% +</div></div>
+        <div><div class="metric-val">4 / 24</div><div class="metric-lbl">Active in PURExpress</div><div class="metric-sub">16.7% (CI 6.7–35.9%)</div></div>
+        <div><div class="metric-val">0 / 4</div><div class="metric-lbl">Active IDs disclosed</div><div class="metric-sub">6 core controls missing</div></div>
+      </div>
+
+      <div class="sub-block">
+        <h3 class="sub-title">Claim-by-Claim Audit Scorecard</h3>
+        <div class="tbl-scroll">
+          <table class="booktabs">
+            <thead>
+              <tr><th>Claim / Follow-up</th><th>Verdict</th><th>Primary Evidence</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Distinct RuvC+helical family separate from <code>TasR</code> and <code>IS621</code></td>
+                <td><span class="rating rating-high">Supported (structural)</span></td>
+                <td>N-term DEDD matches <code>8WT6</code>/<code>9MTY</code> (0.33/0.71 Å Cα dRMSD), basic (+12) C-term diverges (TM 0.375/0.432), 0/20 carry IS110 transposase domain <code>PF02371</code> or Ser241, and the unrooted tree separates all 17 FRIDGE taxa from <code>TasR</code>/<code>IS110</code>/outgroups (85.9/84); single DEDD requires tight dimer or sequential nicking.</td>
+              </tr>
+              <tr>
+                <td>5+5 nt overlapping dual guides &amp; 8-bp targeting rule</td>
+                <td><span class="rating rating-high">Supported in GD1</span></td>
+                <td>9/9 unique loci show crossing DNA-overlap WC pairing (all 7 RNA-facing pairs null, <em>P</em> = 0.08–0.96); canonical rule wins by 6 orders of magnitude and holds out on 5 dispersed repeats (0/12.14). Caveat: variable flanks span 6–7 nt and antisense folds 3.5 kcal/mol more stably.</td>
+              </tr>
+              <tr>
+                <td>Self-target depletion &amp; FRIDGE-negative sister paradox</td>
+                <td><span class="rating rating-high">Supported &amp; resolved</span></td>
+                <td>0/43.39 deduplicated 8-bp sites in GD1 vs. 0.85–1.07 at all 8 single-mismatch positions and 1.054 in hosts. Anthropic's 0.35 relative density matches 97–98% average nucleotide identity (ANI) identity-by-descent (IBD; 0.15–0.21 real pairs, 0.28–0.44 synthetic), while distant GD2–4 sisters are undepleted (0.955).</td>
+              </tr>
+              <tr>
+                <td>Follow-up #1: random guide mutation + self-sparing selection</td>
+                <td><span class="rating rating-high">Supported (hybrid)</span></td>
+                <td>GC skew leaves 16.6% of 8-mers absent in 177-kb PauloDiaboli (36x uniform; 11.0% hit host + rivals) and ~50% in 62-kb phages (40.7–40.9% hit host + rivals) vs. 95.8% host presence, with rapid dispersed guide turnover plus one verified purging event (A3Wally <code>ATTGATTC</code> to <code>ATTGATTA</code>, 602/602 reads).</td>
+              </tr>
+              <tr>
+                <td>In vivo repeat transcription in 4 cited RNA-seq BioProjects</td>
+                <td><span class="rating rating-mod">Sparse / flat readthrough</span></td>
+                <td>1/154 Logan runs yields a FRIDGE locus (<code>SRR29193657_180196</code>, 99.5% sense-strand), but upstream repeats (5.1–6.7x) fall below CDS (12.3x) with no processing peaks (small-RNA-seq still needed).</td>
+              </tr>
+              <tr>
+                <td>Experimental validation of RNA-guided programmable cleavage</td>
+                <td><span class="rating rating-low">Unproven in vitro</span></td>
+                <td>4/24 orthologs cut target vs. unrelated duplex in a RuvC-dependent way, but omit minus-RNA, guide-swap, single-mismatch, and cut-site ladder controls; lane identities were assigned by band pattern across separate gels; 0/4 active sequences and 42/43 genomes are disclosed.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-structure" class="tab-panel">
+      <div class="sec-header">
+        <h2 class="sec-title">Pillar 1: Public family census, AlphaFold2 structure, and ML phylogeny</h2>
+        <p class="sec-sub">Recovering every publicly reachable FRIDGE homolog from NCBI, ENA, UniProt, Foldseek, and MGnify30-C2, and comparing PauloDiaboli gp138 directly to <code>9MTY</code> and <code>8WT6</code>.</p>
+      </div>
+      <div class="fig-box">
+        <img src="figures/fig1_family_structure_and_phylogeny.png" alt="Figure 1: FRIDGE domain structure, genomic contexts, and ML phylogeny" />
+        <div class="fig-cap">Figure 1. Domain-resolved TM-scores against <code>IS621</code> (<code>8WT6</code>) and <code>TasR</code> (<code>9MTY</code>), genomic context distribution across 11 public INSD loci, and IQ-TREE 3 branch support across 33 taxa.</div>
+      </div>
+      <div class="cols-2 prose sub-block">
+        <div>
+          <h3>Key Structural &amp; Catalytic Findings</h3>
+          <ul>
+            <li>Exact archived AlphaFold2 v2 model <code>AF-0000000000271511-model_v2</code> (264/264 aa match to <code>QIG57856.1</code>, mean pLDDT 91.11) confirms a canonical RNase H/RuvC DEDD fold in residues 1 to 135 (TM 0.645 to <code>8WT6</code>, 0.576 to <code>9MTY</code>; internal DEDD Cα dRMSD 0.326 Å and 0.711 Å).</li>
+            <li>The compact C-terminal helical domain (residues 136 to 264, net charge +12 vs. -5 in the N-terminus) diverges structurally (TM 0.432 to <code>9MTY</code>, 0.375 to <code>8WT6</code>), lacks the IS110 C-terminal transposase domain <code>PF02371</code> and Ser241 motif (0/20), and carries conserved basic <code>RRxxR</code> (17/20) and <code>DFER</code>-like (11/20) motifs.</li>
+            <li>Because a FRIDGE monomer carries one DEDD site whereas <code>TasR</code> and <code>IS621</code> separate dimeric active sites by 48.0 to 48.7 Å for 16–18 bp targets, cleaving both strands of an 8-bp (~27 Å) site requires a tighter homodimer or sequential nicking.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Public Diversity vs. Withheld Catalog</h3>
+          <ul>
+            <li>Only 3 complete public phage genomes carry FRIDGE (<code>MN908685.1</code>, <code>MZ150783.1</code>, <code>PZ531200.1</code>), all in one >99.6%-identical Cluster GD1 subcluster carrying a 1,927-bp mobile cassette inside a 38–44 tRNA island. Four Cluster GD2–4 sisters cleanly lack the cassette.</li>
+            <li>Eight non-phage INSD MAG records span circular Chloroflexota chromosomes (<code>OZ512466.1</code>, <code>OZ516070.1</code>, <code>OZ524933.1</code>), an archaeal MAG (<code>MDG6918295.1</code>), and an integrase-linked MGE (<code>MHS2006644.1</code>), while MGnify30-C2 adds 9 cluster representatives including a natural <code>FRIDGE-RuvC :: GIY-YIG</code> chimeric fusion (<code>MGYP011013323850</code>).</li>
+            <li>0 of 6 divergent bacterial MAG loci harbor FRIDGE-like tandem repeat arrays within up to ±15 kb (2.0 to 30.8 kb available; 1 contig truncated to 2.0 kb), leaving Anthropic's cross-clade phage claims unverifiable without the 42 withheld genome accessions.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-repeats" class="tab-panel">
+      <div class="sec-header">
+        <h2 class="sec-title">Pillar 2: Repeat entropy, 2-nt DNA-overlap covariation, and 1,936-rule validation</h2>
+        <p class="sec-sub">Separating genuine antiparallel DNA-overlap signal from GC/dinucleotide bias, RNA hairpin pairing, and exploratory rule overfitting.</p>
+      </div>
+      <div class="fig-box">
+        <img src="figures/fig2_repeats_covariation_and_rules.png" alt="Figure 2: Repeat entropy, covariation nulls, and 1,936-rule scan" />
+        <div class="fig-cap">Figure 2. Shannon entropy along the 59-nt aligned GD1 repeat cassette, 49-pair DNA-crossing vs. RNA-facing covariation against four null models, and held-out isolation of the canonical 5+5 nt, 2-nt overlap rule.</div>
+      </div>
+      <div class="cols-2 prose sub-block">
+        <div>
+          <h3>What Survives Every Null</h3>
+          <ul>
+            <li>All 18 GD1 repeats (9 unique guide pairs across 4 tandem and 5 dispersed tRNA-cluster loci) show exact 2-nt WC overlap across 6 distinct dinucleotides (<code>GA, GC, CG, AG, TG, TA</code>), passing exact 9! permutation (25.9% null, <em>P</em> = 6.61 × 10<sup>-5</sup>) and 10-nt dinucleotide shuffling (22.7%, <em>P</em> = 1.00 × 10<sup>-4</sup>).</li>
+            <li>Across all 49 flank pairs, 1-based crossing DNA-overlap positions (21, 43) and (22, 42) rank #1 and #2 (9/9 WC, <em>P</em> = 0.0015 and 0.0035), while all 7 direct RNA-hairpin-facing pairs are null (<em>P</em> = 0.08–0.96).</li>
+            <li>Within matched >=7-bp rules, canonical 5+5 nt, 2-nt overlap wins by 6 orders of magnitude (Bonferroni <em>P</em> = 1.29 × 10<sup>-7</sup>) and transfers cleanly from the 4 tandem repeats to the 5 held-out dispersed repeats (0/12.14, <em>P</em> = 5.36 × 10<sup>-6</sup>) and 9/9 leave-one-locus-out folds.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Structural &amp; Statistical Nuances</h3>
+          <ul>
+            <li>High-entropy positions (H >= 1.0 bit) span 6 left bases and 7 right bases plus 15/22 outer-stem positions, broader than two rigid 5-nt windows.</li>
+            <li>ViennaRNA folding shows strict internal loops in 27.8% of 59-nt sense repeats (5/18 vs. 5.9% shuffled; relaxed 66.7%), modest guide unpaired probabilities (0.53 and 0.59), loss of thermodynamic stabilization at 43 nt without outer stems (mean z = -0.27), and 3.5 kcal/mol higher stability on the antisense strand (-25.67 vs. -22.12 kcal/mol; 44.4% strict).</li>
+            <li>Eight of 12 tandem repeats (8 of 18 repeats overall) are spuriously annotated as hypothetical CDSs in GenBank (<code>SEA_PAULODIABOLI_139</code> and <code>SEA_DODO_138</code>), whereas orthologous repeats in A3Wally are unannotated.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-depletion" class="tab-panel">
+      <div class="sec-header">
+        <h2 class="sec-title">Pillar 3: Exact 8-bp depletion, sister-phage IBD resolution, and Follow-up #1</h2>
+        <p class="sec-sub">Testing why FRIDGE-negative relatives appear 65% depleted, tracing active purging vs. random guide filtering, and auditing WGS minor alleles.</p>
+      </div>
+      <div class="fig-box">
+        <img src="figures/fig3_depletion_sisters_and_evolution.png" alt="Figure 3: Self-target depletion, ANI identity-by-descent curve, and GC-skewed 8-mer availability" />
+        <div class="fig-cap">Figure 3. Exact 8-bp depletion versus single-mismatch, sister, and host controls, synthetic and empirical ANI identity-by-descent curves explaining Anthropic's 0.35 relative density, and GC-skewed 8-mer availability in PauloDiaboli.</div>
+      </div>
+      <div class="cols-2 prose sub-block">
+        <div>
+          <h3>Depletion &amp; Sister-Phage Resolution</h3>
+          <ul>
+            <li>Cluster GD1 owner repeats show 0 observed vs. 43.39 expected deduplicated 8-bp sites (0/17.90 in PauloDiaboli alone, <em>P</em> = 1.68 × 10<sup>-8</sup>), stepping abruptly from 0.85–1.07 across all 8 single-mismatch positions and 0.88–0.92 for 7-mers.</li>
+            <li>Zero sites are palindromes or >=6-bp REBASE motifs, and all 4 <em>Microbacterium</em> host chromosomes are undepleted (203/192.54 = 1.054), ruling out host restriction avoidance.</li>
+            <li>Random 0-count 8-mers naturally show O/E = 0.15–0.21 in real 97–98% ANI pairs and 0.28–0.44 in synthetic 97–98% ANI genomes purely by identity-by-descent, matching both our non-owner GD1 dispersed-repeat siblings (0.269) and Anthropic's 0.35 figure, while distant GD2–4 FRIDGE-negative sisters (71–76% ANI) sit at 0.955 (123/128.79).</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Follow-up #1, Purging, &amp; WGS Error Floor</h3>
+          <ul>
+            <li>60.1% genomic GC skew leaves 16.56% (5,449/32,896) of canonical 8-mers absent in 177-kb PauloDiaboli (36x above the 0.46% uniform expectation; 11.0% hit host and rivals) and ~50% absent in 62-kb phages (40.7–40.9% hit host and rivals), while 95.83% occur in host <em>M. foliorum</em>.</li>
+            <li>Orthologous tracing of the A3Wally-specific dispersed repeat (<code>ATTGATTC</code>) reveals an intact ancestral site in PauloDiaboli and Dodo mutated specifically to <code>ATTGATTA</code> in A3Wally (602/602 Illumina reads in <code>SRR25641502</code>).</li>
+            <li>Single-plaque WGS minor alleles completing target sites replicate Anthropic's non-depletion (0.87–1.74x vs. controls), but drop 5-fold at matched Q>=30 between flat-Q30 MiSeq (2.47/10k) and Q40 NextSeq (0.50/10k) with 0 bidirectionally supported loci, reflecting the sequencing error floor.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-wetlab" class="tab-panel">
+      <div class="sec-header">
+        <h2 class="sec-title">Pillar 4: All four cited metatranscriptome BioProjects and quantitative wet-lab audit</h2>
+        <p class="sec-sub">Auditing 154 unreported environmental runs and testing what Yoon et al. (2026) Fig. 3e and Supplementary Fig. 4e–f do and do not prove.</p>
+      </div>
+      <div class="fig-box">
+        <img src="figures/fig4_metatranscriptome_and_wetlab.png" alt="Figure 4: Environmental locus read depth, gel densitometry, and bottom-strand uncut doublet" />
+        <div class="fig-cap">Figure 4. Flat sense-strand polycistronic transcription across <code>SRR29193657_180196</code> (sole locus in 154 runs; the 76.6x repeat-like motif overlaps downstream <code>ORF4</code> at 93.5x), independent gel densitometry vs. reported cleavage, and the 28.6–36.9% bottom-strand uncut doublet restricted to target/mutant gels.</div>
+      </div>
+
+      <div class="sub-block">
+        <h3 class="sub-title">Interactive Control &amp; Transparency Matrix</h3>
+        <div class="ctl-row" id="ctrl-filters">
+          <button class="ctl-btn active" data-filter="ALL">All 7 items</button>
+          <button class="ctl-btn" data-filter="PRESENT">Present (1)</button>
+          <button class="ctl-btn" data-filter="MISSING">Missing controls &amp; disclosures (6)</button>
+        </div>
+        <div class="tbl-scroll">
+          <table class="booktabs" id="ctrl-table">
+            <thead>
+              <tr><th>Control / Disclosure</th><th>Status</th><th>Measured Finding</th><th>Inference Limit</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script>
+const CONTROL_ROWS = [
+  {
+    status: "PRESENT",
+    item: "Sequence-discriminating, RuvC-dependent duplex cleavage (4/24)",
+    badge: "Present in paper",
+    detail: "T7, S08, N18, and T1 cut both strands of 60-bp target duplexes (11–97% reported; 18.4–97.9% densitometry) vs. <=4% unrelated duplex and 0.1–0.8% for RuvC Asp-to-Ala mutants.",
+    limit: "Demonstrates RuvC-dependent cleavage on 4 unnamed target duplexes; does not establish family-wide activity (16.7%, CI 6.7–35.9%) or RNA-guided programmability."
+  },
+  {
+    status: "MISSING",
+    item: "Minus-RNA (apo-protein) control",
+    badge: "Missing",
+    detail: "Every PURExpress reaction co-expressed the nuclease gene with a natural repeat template; no protein-only reaction was reported.",
+    limit: "Does not strictly rule out protein-intrinsic sequence recognition in vitro."
+  },
+  {
+    status: "MISSING",
+    item: "Guide-swap / reprogramming control",
+    badge: "Missing",
+    detail: "Zero reactions replaced a repeat's 5+5 nt guides to redirect an enzyme to a different 8-bp DNA target.",
+    limit: "Leaves the headline significance and provisional patent premise ('only its RNA would need to change') completely untested."
+  },
+  {
+    status: "MISSING",
+    item: "Single-mismatch target duplex control",
+    badge: "Missing",
+    detail: "Only one unrelated non-target duplex was assayed; single-mismatch intolerance (Supp Fig. 4c) is purely bioinformatic.",
+    limit: "Does not establish 8-bp single-nucleotide specificity in vitro."
+  },
+  {
+    status: "MISSING",
+    item: "Cut-site mapping & sizing ladder",
+    badge: "Missing",
+    detail: "No molecular-weight ladder or cleavage-product sequencing is shown; top-strand cut peaks span 304–336 px (T1 shifted 20–32 px below T7 and S08, with 54–119 px full-width at half-maximum).",
+    limit: "Exact cleavage coordinate, overhang polarity, and whether cuts fall inside the 8-bp motif remain unknown."
+  },
+  {
+    status: "MISSING",
+    item: "Blinded lane records, same-gel controls & 5th weak homolog",
+    badge: "Irregular / incomplete",
+    detail: "Methods p. 34 states 'Lanes were assigned by band pattern'; separate target/non-target gels show a 4x background offset, an N18 dust speck (3.36% to 1.06%), a 28.6–36.9% bottom-strand uncut doublet in all 7 target/mutant lanes, and an omitted 5th weak homolog from Supp Fig. 4e.",
+    limit: "Reduces quantitative confidence in gel comparisons and prevents verifying replicate variance or protein/RNA loading."
+  },
+  {
+    status: "MISSING",
+    item: "Sequence & accession disclosure for active enzymes and genomes",
+    badge: "Withheld",
+    detail: "0/4 active orthologs (T7, S08, N18, T1), 0/4 repeat RNAs, 0/4 duplexes, and 42/43 complete genomes are disclosed (only QIG57856.1 is named, without activity status).",
+    limit: "Blocks independent bench replication and cross-clade bioinformatic verification."
+  }
+];
+
+function renderControls(filter) {
+  const tbody = document.querySelector("#ctrl-table tbody");
+  tbody.innerHTML = "";
+  CONTROL_ROWS.filter(r => filter === "ALL" || r.status === filter).forEach(r => {
+    const tr = document.createElement("tr");
+    const cls = r.status === "PRESENT" ? "rating-high" : "rating-low";
+    tr.innerHTML =
+      "<td><strong>" + r.item + "</strong></td>" +
+      "<td><span class='rating " + cls + "'>" + r.badge + "</span></td>" +
+      "<td>" + r.detail + "</td>" +
+      "<td>" + r.limit + "</td>";
+    tbody.appendChild(tr);
+  });
+}
+
+document.querySelectorAll(".tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".tab-panel").forEach(p => p.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
+  });
+});
+
+document.querySelectorAll("#ctrl-filters .ctl-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#ctrl-filters .ctl-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderControls(btn.dataset.filter);
+  });
+});
+
+renderControls("ALL");
+</script>
+</body>
+</html>

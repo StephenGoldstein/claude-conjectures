@@ -1,0 +1,33 @@
+panel	strand	condition	ortholog	panel_height_px	local_bg_0_255	uncut_intensity	uncut_sat_px	cut_intensity	cut_sat_px	measured_pct_cut	measured_pct_cut_med7	reported_pct_cut	delta_pp_vs_reported	speck_masked_pct_cut	uncut_doublet_resolved	uncut_upper_pk_px	uncut_lower_pk_px	uncut_sep_px	uncut_valley_ratio_lo	uncut_upper_frac_pct	uncut_main_pk_px	uncut_cent_px	cut_pk_px	cut_pk_norm	cut_cent_px	cut_cent_norm	uncut_to_cut_dist_px	cut_fwhm_px	cut_subpeaks_px
+Fig3e_top_target	top	target	T7	422	14.0	100632.0	0	1052481.0	84	91.27	91.87	90.0	1.3		no						68	75.4	316	0.749	323.1	0.766	247.7	73.0	291,316
+Fig3e_top_target	top	target	S08	422	12.0	601743.0	1270	267026.0	0	30.74	30.54	25.0	5.7		no						76	80.7	304	0.72	325.0	0.77	244.3	54.0	304,328,341
+Fig3e_top_target	top	target	N18	422	11.0	633824.0	1423	142737.0	4	18.38	17.85	11.0	7.4		no						76	81.8	309	0.732	329.2	0.78	247.4	119.0	309,323,337,416
+Fig3e_top_target	top	target	T1	422	10.0	91298.0	0	1240612.0	2407	93.15	93.28	93.0	0.1		no						76	82.3	336	0.796	332.9	0.789	250.6	62.0	314,336
+Fig3e_top_nontarget	top	nontarget	T7	422	50.0	946012.0	2980	9388.0	0	0.98	0.86	2.0	-1.0		no						79	73.7							
+Fig3e_top_nontarget	top	nontarget	S08	422	48.0	987655.0	2604	5859.0	0	0.59	0.48	3.0	-2.4		no	64	82	18	0.991	45.8	64	82.8							
+Fig3e_top_nontarget	top	nontarget	N18	422	48.0	980564.0	2484	34099.0	47	3.36	2.73	4.0	-0.6	1.06	no	67	87	20	0.971	44.4	67	84.1	319	0.756	304.9	0.722	220.8	8.0	319
+Fig3e_top_nontarget	top	nontarget	T1	422	46.0	1015732.0	2077	11908.0	6	1.16	0.65	3.0	-1.8		no	66	88	22	0.99	46.3	66	84.2							
+Fig3e_bot_target	bottom	target	T7	422	8.0	23364.0	0	1064835.0	1666	97.85	97.93	97.0	0.9		no						93	83.9	292	0.692	308.5	0.731	224.7	52.0	292
+Fig3e_bot_target	bottom	target	S08	422	8.0	613372.0	0	328120.0	0	34.85	34.81	35.0	-0.1		yes	76	110	34	0.498	36.9	110	98.2	297	0.704	309.2	0.733	211.0	35.0	297
+Fig3e_bot_target	bottom	target	N18	422	8.0	666732.0	145	578178.0	252	46.44	46.41	45.0	1.4		yes	79	115	36	0.423	31.3	115	103.8	297	0.704	305.5	0.724	201.6	31.0	297
+Fig3e_bot_target	bottom	target	T1	422	8.0	65986.0	0	904913.0	1952	93.2	93.3	94.0	-0.8		yes	76	111	35	0.5	30.4	111	99.2	300	0.711	303.1	0.718	203.8	40.0	300
+Fig3e_bot_nontarget	bottom	nontarget	T7	422	10.0	983083.0	1942	540.0	0	0.05	0.0	<1			yes	71	119	48	0.148	10.7	119	114.5							
+Fig3e_bot_nontarget	bottom	nontarget	S08	422	11.0	990770.0	1816	735.0	0	0.07	0.02	<1			yes	78	128	50	0.145	11.0	128	123.1							
+Fig3e_bot_nontarget	bottom	nontarget	N18	422	10.0	942398.0	1775	4852.0	0	0.51	0.3	<1			yes	78	128	50	0.139	12.4	128	121.7							
+Fig3e_bot_nontarget	bottom	nontarget	T1	422	10.0	968997.0	1590	3239.0	0	0.33	0.12	<1			yes	77	131	54	0.138	11.4	131	124.2							
+SF4f_top_WT	top	target_WT	T7	442	14.0	107017.0	0	1142459.0	87	91.44	91.84	90.0	1.4		no						72	78.4	330	0.747	337.4	0.763	259.0	76.0	304,330
+SF4f_top_WT	top	target_WT	S08	442	12.0	653613.0	1368	290125.0	0	30.74	30.58	25.0	5.7		no						79	84.7	317	0.717	339.2	0.767	254.5	56.0	317,336,356
+SF4f_top_WT	top	target_WT	N18	442	11.0	688224.0	1532	154872.0	3	18.37	17.88	11.0	7.4		no						80	85.9	322	0.729	344.1	0.778	258.1	124.0	322,337,435
+SF4f_top_WT	top	target_WT	T1	442	10.0	98362.0	0	1349583.0	2611	93.21	93.3	93.0	0.2		no						80	86.0	350	0.792	347.7	0.787	261.7	64.0	328,350
+SF4f_top_RuvC_mut	top	RuvC_mut	T7	442	12.0	835140.0	1821	6840.0	0	0.81	0.53	~0			no						77	85.7							
+SF4f_top_RuvC_mut	top	RuvC_mut	S08	442	10.0	759100.0	1317	4618.0	0	0.6	0.3	~0			no						79	90.3							
+SF4f_top_RuvC_mut	top	RuvC_mut	N18	442	10.0	809974.0	1810	6271.0	0	0.77	0.59	~0			no						74	81.0							
+SF4f_top_RuvC_mut	top	RuvC_mut	T1	442	11.0	856518.0	1973	4174.0	0	0.48	0.34	~0			no						75	83.3							
+SF4f_bot_WT	bottom	target_WT	T7	442	7.0	39889.0	0	1183843.0	1791	96.74	97.1	97.0	-0.3		no	73	94	21	0.824	36.3	94	93.7	304	0.688	322.6	0.73	228.9	54.0	304
+SF4f_bot_WT	bottom	target_WT	S08	442	8.0	665727.0	0	356328.0	0	34.86	34.83	35.0	-0.1		yes	80	115	35	0.499	36.4	115	102.9	310	0.701	322.8	0.73	219.9	37.0	310
+SF4f_bot_WT	bottom	target_WT	N18	442	8.0	724247.0	169	626853.0	269	46.4	46.38	45.0	1.4		yes	84	120	36	0.422	31.6	120	108.8	310	0.701	319.0	0.722	210.1	32.0	310
+SF4f_bot_WT	bottom	target_WT	T1	442	8.0	70846.0	0	983215.0	2114	93.28	93.36	94.0	-0.7		yes	83	117	34	0.522	26.8	117	104.0	313	0.708	316.5	0.716	212.4	42.0	313
+SF4f_bot_RuvC_mut	bottom	RuvC_mut	T7	442	8.0	1223598.0	1855	4469.0	0	0.36	0.26	~0			yes	81	120	39	0.627	33.7	120	105.1							
+SF4f_bot_RuvC_mut	bottom	RuvC_mut	S08	442	7.0	797119.0	564	4344.0	0	0.54	0.32	~0			yes	83	124	41	0.366	28.6	124	110.8							
+SF4f_bot_RuvC_mut	bottom	RuvC_mut	N18	442	8.0	1264444.0	1754	847.0	0	0.07	0.03	~0			yes	78	117	39	0.59	33.0	117	104.2							
+SF4f_bot_RuvC_mut	bottom	RuvC_mut	T1	442	8.0	1194196.0	1633	1566.0	0	0.13	0.02	~0			yes	73	116	43	0.547	31.4	116	101.8							

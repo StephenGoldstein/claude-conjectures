@@ -1,0 +1,958 @@
+{
+  "audit": "Conjecture #31 (FRIDGE) \u2014 Pillar 4: Environmental RNA-Seq BioProjects & Wet-Lab/Gel/Control Audit",
+  "date": "2026-12-26",
+  "part_a_environmental_rnaseq": {
+    "bioprojects": {
+      "PRJNA957733": {
+        "total_runs": 46,
+        "library_strategy_counts": {
+          "RNA-Seq": 38,
+          "WGS": 8
+        },
+        "instrument_models": {
+          "NextSeq 500": 46
+        },
+        "total_reads": 993779138,
+        "total_bases": 297404223382,
+        "total_fastq_gz_gb": 98.41,
+        "logan_available_by_strategy": {
+          "RNA-Seq": 37,
+          "WGS": 8
+        },
+        "logan_zst_mb_by_strategy": {
+          "RNA-Seq": 1641.4,
+          "WGS": 940.2
+        },
+        "hmm_scanned_by_strategy": {
+          "RNA-Seq": 37,
+          "WGS": 8
+        },
+        "missing_from_logan_s3": [
+          "SRR24667945"
+        ],
+        "verified_fridge_runs": [],
+        "weak_fp_runs": [
+          "SRR24667910",
+          "SRR24667915",
+          "SRR24667921",
+          "SRR24667923",
+          "SRR24667936",
+          "SRR24667944",
+          "SRR24667948",
+          "SRR24667953"
+        ],
+        "first_public_range": [
+          "2023-06-05",
+          "2023-06-05"
+        ],
+        "metadata_notes": {
+          "origin": "Woods Hole Oceanographic Institution; Siders Pond, Falmouth, MA, USA (diel depth series)",
+          "rna_protocol": "mirVana miRNA isolation -> DNase -> RNeasy MinElute -> NuGEN Ovation Ultralow DR (275 bp shear, unstranded)",
+          "paired_wgs": true,
+          "pmid": null
+        }
+      },
+      "PRJEB59221": {
+        "total_runs": 41,
+        "library_strategy_counts": {
+          "RNA-Seq": 12,
+          "AMPLICON": 12,
+          "WGS": 17
+        },
+        "instrument_models": {
+          "Illumina NovaSeq 6000": 29,
+          "Illumina MiSeq": 12
+        },
+        "total_reads": 5605786844,
+        "total_bases": 847205069144,
+        "total_fastq_gz_gb": 379.96,
+        "logan_available_by_strategy": {
+          "RNA-Seq": 12,
+          "AMPLICON": 12,
+          "WGS": 17
+        },
+        "logan_zst_mb_by_strategy": {
+          "RNA-Seq": 1992.2,
+          "AMPLICON": 1.7,
+          "WGS": 5100.4
+        },
+        "hmm_scanned_by_strategy": {
+          "RNA-Seq": 12,
+          "WGS": 17
+        },
+        "missing_from_logan_s3": [],
+        "verified_fridge_runs": [],
+        "weak_fp_runs": [
+          "ERR13034257",
+          "ERR13034261",
+          "ERR13034264",
+          "ERR13034265"
+        ],
+        "first_public_range": [
+          "2024-07-05",
+          "2024-07-05"
+        ],
+        "metadata_notes": {
+          "origin": "University of Copenhagen; Roskilde fjord, Denmark (coastal vitamin B1 dynamics)",
+          "rna_protocol": "Illumina Stranded Total RNA Prep with Ribo-Zero Plus (200 ng total RNA; strand-specific)",
+          "paired_wgs": true,
+          "pmid": "38390520"
+        }
+      },
+      "PRJNA364805": {
+        "total_runs": 1,
+        "library_strategy_counts": {
+          "RNA-Seq": 1
+        },
+        "instrument_models": {
+          "Illumina HiSeq 2500": 1
+        },
+        "total_reads": 72081664,
+        "total_bases": 21768662528,
+        "total_fastq_gz_gb": 13.3,
+        "logan_available_by_strategy": {
+          "RNA-Seq": 1
+        },
+        "logan_zst_mb_by_strategy": {
+          "RNA-Seq": 97.6
+        },
+        "hmm_scanned_by_strategy": {
+          "RNA-Seq": 1
+        },
+        "missing_from_logan_s3": [],
+        "verified_fridge_runs": [],
+        "weak_fp_runs": [],
+        "first_public_range": [
+          "2017-07-17",
+          "2017-07-17"
+        ],
+        "metadata_notes": {
+          "origin": "Chesapeake Bay, USA (parent JGI project PRJNA432171; organic matter cycling)",
+          "rna_protocol": "Low Input (RNA)",
+          "paired_wgs": false,
+          "pmid": null
+        }
+      },
+      "PRJNA1115801": {
+        "total_runs": 79,
+        "library_strategy_counts": {
+          "RNA-Seq": 79
+        },
+        "instrument_models": {
+          "Illumina NovaSeq 6000": 79
+        },
+        "total_reads": 13869847962,
+        "total_bases": 4160954388600,
+        "total_fastq_gz_gb": 1883.52,
+        "logan_available_by_strategy": {
+          "RNA-Seq": 79
+        },
+        "logan_zst_mb_by_strategy": {
+          "RNA-Seq": 19943.9
+        },
+        "hmm_scanned_by_strategy": {
+          "RNA-Seq": 79
+        },
+        "missing_from_logan_s3": [],
+        "verified_fridge_runs": [
+          "SRR29193657"
+        ],
+        "weak_fp_runs": [
+          "SRR29193629",
+          "SRR29193664",
+          "SRR29193673"
+        ],
+        "first_public_range": [
+          "2025-06-23",
+          "2025-06-23"
+        ],
+        "metadata_notes": {
+          "origin": "ITPCAS; Tibetan Plateau cryosphere (glaciers, proglacial lakes, permafrost wetland/grassland soils)",
+          "rna_protocol": "RNeasy PowerSoil Total RNA Kit; Illumina NovaSeq 6000 PE150 (strand-specific in SRR29193657: 99.5% R1-/R2+)",
+          "paired_wgs": false,
+          "pmid": null
+        }
+      }
+    },
+    "scan_totals": {
+      "total_ena_runs": 167,
+      "total_non_amplicon_runs": 155,
+      "total_non_amplicon_runs_in_logan_s3": 154,
+      "total_runs_scanned_hmm": 154,
+      "scan_errors": 0,
+      "missing_non_amplicon_run": "SRR24667945 (PRJNA957733, Cast2_Depth-6m RNA-Seq, 10.96M reads)",
+      "total_logan_zst_gb_scanned": 29.72,
+      "hmm_model": "fridge_4seed.hmm (M=248; QIG57856.1, MBU6201269.1, MHS2006644.1, HEX7600131.1)",
+      "verified_fridge_hits_total": 1,
+      "verified_fridge_hits_aquatic_3_bioprojects": "0/75",
+      "verified_fridge_hits_cryosphere_prj1115801": "1/79",
+      "verified_fridge_run_rate_pct": 0.65,
+      "weak_hits_checked_blastp": 15,
+      "weak_hits_is110_sensitivity_controls": [
+        "SRR24667936_87348 (E=0.098, MEI7745887.1 98.3% id)",
+        "SRR29193673_223231 (E=0.046, MCU0279805.1 85.9% id)"
+      ],
+      "srr5830090_contigs_count": 1702216,
+      "srr5830090_total_bp": 265583946
+    },
+    "hmm_validation": {
+      "pairwise_identities": [
+        {
+          "seq_a": "QIG57856.1",
+          "seq_b": "MBU6201269.1",
+          "pident": 31.43,
+          "aligned_aa": 245
+        },
+        {
+          "seq_a": "QIG57856.1",
+          "seq_b": "MHS2006644.1",
+          "pident": 23.53,
+          "aligned_aa": 238
+        },
+        {
+          "seq_a": "QIG57856.1",
+          "seq_b": "HEX7600131.1",
+          "pident": 23.94,
+          "aligned_aa": 213
+        },
+        {
+          "seq_a": "MBU6201269.1",
+          "seq_b": "MHS2006644.1",
+          "pident": 30.38,
+          "aligned_aa": 237
+        },
+        {
+          "seq_a": "MBU6201269.1",
+          "seq_b": "HEX7600131.1",
+          "pident": 28.17,
+          "aligned_aa": 213
+        },
+        {
+          "seq_a": "MHS2006644.1",
+          "seq_b": "HEX7600131.1",
+          "pident": 45.05,
+          "aligned_aa": 222
+        }
+      ],
+      "leave_one_out": [
+        {
+          "holdout": "QIG57856.1",
+          "full_evalue": 3.3e-29,
+          "full_score_bits": 88.1
+        },
+        {
+          "holdout": "MBU6201269.1",
+          "full_evalue": 8.7e-38,
+          "full_score_bits": 116.2
+        },
+        {
+          "holdout": "MHS2006644.1",
+          "full_evalue": 4.9e-49,
+          "full_score_bits": 153.2
+        },
+        {
+          "holdout": "HEX7600131.1",
+          "full_evalue": 2.6e-47,
+          "full_score_bits": 147.2
+        }
+      ],
+      "tasr_9mty_negative_control": "0 hits at E <= 100"
+    },
+    "mn908685_reference_check": {
+      "repeats_checked": 7,
+      "wc_2nt_overlap_matches": "7/7",
+      "mean_mfe_kcal_mol": -21.03,
+      "shuffled_mean_mfe_kcal_mol": -13.92,
+      "total_predicted_8bp_sites_obs_ds": 0,
+      "total_rev_control_sites_obs_ds": 36,
+      "expected_per_7_sites_approx": 41.0,
+      "sites": [
+        {
+          "motif_pos": 81840,
+          "gL_5nt": "GATGA",
+          "gR_5nt": "TAATC",
+          "overlap_2nt_wc": true,
+          "site8": "GATGATTA",
+          "obs_ds": 0,
+          "rev_ctrl_ds": 0
+        },
+        {
+          "motif_pos": 85859,
+          "gL_5nt": "ATGGC",
+          "gR_5nt": "ATTGC",
+          "overlap_2nt_wc": true,
+          "site8": "ATGGCAAT",
+          "obs_ds": 0,
+          "rev_ctrl_ds": 3
+        },
+        {
+          "motif_pos": 85918,
+          "gL_5nt": "TAACG",
+          "gR_5nt": "GGACG",
+          "overlap_2nt_wc": true,
+          "site8": "TAACGTCC",
+          "obs_ds": 0,
+          "rev_ctrl_ds": 1
+        },
+        {
+          "motif_pos": 85977,
+          "gL_5nt": "CAAGA",
+          "gR_5nt": "TACTC",
+          "overlap_2nt_wc": true,
+          "site8": "CAAGAGTA",
+          "obs_ds": 0,
+          "rev_ctrl_ds": 9
+        },
+        {
+          "motif_pos": 86034,
+          "gL_5nt": "TGGAG",
+          "gR_5nt": "TAGCT",
+          "overlap_2nt_wc": true,
+          "site8": "TGGAGCTA",
+          "obs_ds": 0,
+          "rev_ctrl_ds": 16
+        },
+        {
+          "motif_pos": 89964,
+          "gL_5nt": "TATGA",
+          "gR_5nt": "ACATC",
+          "overlap_2nt_wc": true,
+          "site8": "TATGATGT",
+          "obs_ds": 0,
+          "rev_ctrl_ds": 3
+        },
+        {
+          "motif_pos": 96533,
+          "gL_5nt": "CGTTG",
+          "gR_5nt": "AACCA",
+          "overlap_2nt_wc": true,
+          "site8": "CGTTGGTT",
+          "obs_ds": 0,
+          "rev_ctrl_ds": 4
+        }
+      ]
+    },
+    "srr29193657_180196_expressed_locus": {
+      "bioproject": "PRJNA1115801",
+      "run_accession": "SRR29193657",
+      "sample_alias": "AJ-9 (Metatranscriptome:AJ4, China:Aerjin, 37.38833 N 90.196966 E, 2022-05)",
+      "contig_id": "SRR29193657_180196",
+      "contig_len_bp": 2339,
+      "gc_pct_full": 59.26,
+      "gc_pct_cds": 57.85,
+      "gc_pct_repeats_65_237": 63.01,
+      "logan_kmer_abundance": 1041.28,
+      "hmm_full_evalue": "5.3e-57",
+      "hmm_full_score_bits": 198.9,
+      "protein_len_aa": 275,
+      "orf_coords_1based": "248..1075",
+      "blastp_qig57856": "45.52% id over 268 aa, E=3.87e-65 (nr_cluster_seq) / 5.51e-74 (pairwise)",
+      "blastp_mbu6201269": "27.72% id over 267 aa, E=5.78e-13 (nr_cluster_seq)",
+      "blastp_mhs2006644": "24.20% id over 281 aa, E=1.58e-05 (nr_cluster_seq)",
+      "blastn_core_nt_hits": 0,
+      "flank_orf2_top_hits": [
+        "WP_378388666.1 [Amycolatopsis sp. NPDC059021] (36.2% id, E=1.33e-08)",
+        "WP_405055896.1 [Kribbella sp. NBC_01505] (37.6% id, E=1.98e-08)"
+      ],
+      "repeat_analysis": {
+        "n_fridge_repeats": 4,
+        "locations": "3 upstream of ATG (85, 145, 202) + 1 downstream of TAA (1111); plus repeat-like motif at 2078",
+        "mean_mfe_kcal_mol": -19.7,
+        "shuffled_mean_mfe_kcal_mol": -14.14,
+        "wc_1nt_overlap_matches": "4/4 (G-C, G-C, G-C, C-G)",
+        "outer_stem_2nt_wc_covariation": "L[1:3] vs R[47:49] (GA/TC, GC/GC, CC/GG, GG/CC) and L[4:6] vs R[44:46] (GC/GC, CG/CG, TC/GA, AG/CT)",
+        "depletion_power_note": "On a 2,339-bp RNA contig, expected counts of 4 9-bp sites are ~0.07 copies \u2014 depletion is untestable without host/phage DNA genome.",
+        "repeats": [
+          {
+            "motif_pos": 85,
+            "seq_56nt": "CGATGCAGGGCATCTCTGCACCCGCAATGGGCATTAAACAACCCGCATCACCTGTC",
+            "mfe_structure": ".(((((.(((..........(((.....)))..........)))))))).......",
+            "mfe_kcal_mol": -14.8,
+            "gL_5nt": "CTCTG",
+            "gR_5nt": "TAAAC",
+            "overlap_1nt_wc": true,
+            "candidate_site9": "CTCTGTTTA",
+            "obs_in_2339bp_contig": 0
+          },
+          {
+            "motif_pos": 145,
+            "seq_56nt": "AGCGCGAGGGCATGAAGGCACCCGCAACGGGCATTTGACAACCCCGCGCTTCAACC",
+            "mfe_structure": "((((((.(((..(.(((...((((...))))..))).)...)))))))))......",
+            "mfe_kcal_mol": -19.7,
+            "gL_5nt": "GAAGG",
+            "gR_5nt": "TTGAC",
+            "overlap_1nt_wc": true,
+            "candidate_site9": "GAAGGTCAA",
+            "obs_in_2339bp_contig": 0
+          },
+          {
+            "motif_pos": 202,
+            "seq_56nt": "GCCGTCAGGGCATAGGCGCACCCGCAACGGGCATCCCCCAACCCGACGGTACAACG",
+            "mfe_structure": "((((((.(((....((....((((...))))....))....)))))))))......",
+            "mfe_kcal_mol": -20.5,
+            "gL_5nt": "AGGCG",
+            "gR_5nt": "CCCCC",
+            "overlap_1nt_wc": true,
+            "candidate_site9": "AGGCGGGGG",
+            "obs_in_2339bp_contig": 0
+          },
+          {
+            "motif_pos": 1111,
+            "seq_56nt": "GGGTAGTGGGCATTTAGCAACCCGAGACGGGCAGGGTAGTACCCCTGCCCCCAGTG",
+            "mfe_structure": "((((.((.........)).)))).....((((((((......))))))))......",
+            "mfe_kcal_mol": -23.8,
+            "gL_5nt": "TTAGC",
+            "gR_5nt": "GGTAG",
+            "overlap_1nt_wc": true,
+            "candidate_site9": "TTAGCTACC",
+            "obs_in_2339bp_contig": 0
+          }
+        ]
+      },
+      "rnaseq_mapping_3M_pairs": {
+        "subsampled_read_pairs": 3000000,
+        "full_run_read_pairs": 185537514,
+        "fraction_subsampled_pct": 1.62,
+        "mapped_reads_total": 419,
+        "properly_paired_pct": 91.17,
+        "r1_plus": 1,
+        "r1_minus": 199,
+        "r2_plus": 218,
+        "r2_minus": 1,
+        "sense_plus_reads": 417,
+        "sense_strand_specificity_pct": 99.52,
+        "insert_size_bp": {
+          "n": 196,
+          "min": 84,
+          "p25": 194,
+          "median": 241,
+          "p75": 286,
+          "max": 360
+        },
+        "r2_5p_starts_1_to_300": [
+          [
+            1,
+            3
+          ],
+          [
+            161,
+            2
+          ],
+          [
+            203,
+            2
+          ],
+          [
+            217,
+            1
+          ],
+          [
+            218,
+            1
+          ],
+          [
+            239,
+            3
+          ],
+          [
+            263,
+            1
+          ],
+          [
+            284,
+            2
+          ]
+        ],
+        "r1_3p_ends_1_to_300": [
+          [
+            200,
+            3
+          ]
+        ],
+        "r2_5p_starts_1050_to_1200": [
+          [
+            1058,
+            1
+          ],
+          [
+            1067,
+            1
+          ],
+          [
+            1096,
+            1
+          ],
+          [
+            1098,
+            1
+          ],
+          [
+            1168,
+            1
+          ]
+        ],
+        "r1_3p_ends_1050_to_1200": [
+          [
+            1066,
+            3
+          ],
+          [
+            1078,
+            3
+          ],
+          [
+            1102,
+            1
+          ],
+          [
+            1121,
+            1
+          ],
+          [
+            1123,
+            1
+          ],
+          [
+            1156,
+            1
+          ]
+        ],
+        "feature_profile": {
+          "tRNA_5p": {
+            "start": 1,
+            "end": 65,
+            "len_bp": 65,
+            "mean_depth_3M": 3.69,
+            "extrap_full_depth": 228.4,
+            "min_depth_3M": 3,
+            "max_depth_3M": 6,
+            "pct_bases_covered": 100.0,
+            "reads_total": 6,
+            "reads_sense_plus": 6,
+            "reads_antisense_minus": 0
+          },
+          "repeat1": {
+            "start": 65,
+            "end": 120,
+            "len_bp": 56,
+            "mean_depth_3M": 6.0,
+            "extrap_full_depth": 371.1,
+            "min_depth_3M": 6,
+            "max_depth_3M": 6,
+            "pct_bases_covered": 100.0,
+            "reads_total": 6,
+            "reads_sense_plus": 6,
+            "reads_antisense_minus": 0
+          },
+          "repeat2": {
+            "start": 125,
+            "end": 180,
+            "len_bp": 56,
+            "mean_depth_3M": 5.11,
+            "extrap_full_depth": 315.9,
+            "min_depth_3M": 3,
+            "max_depth_3M": 6,
+            "pct_bases_covered": 100.0,
+            "reads_total": 8,
+            "reads_sense_plus": 8,
+            "reads_antisense_minus": 0
+          },
+          "repeat3": {
+            "start": 182,
+            "end": 237,
+            "len_bp": 56,
+            "mean_depth_3M": 6.66,
+            "extrap_full_depth": 411.9,
+            "min_depth_3M": 2,
+            "max_depth_3M": 10,
+            "pct_bases_covered": 100.0,
+            "reads_total": 13,
+            "reads_sense_plus": 13,
+            "reads_antisense_minus": 0
+          },
+          "FRIDGE_CDS": {
+            "start": 248,
+            "end": 1075,
+            "len_bp": 828,
+            "mean_depth_3M": 12.33,
+            "extrap_full_depth": 762.8,
+            "min_depth_3M": 1,
+            "max_depth_3M": 22,
+            "pct_bases_covered": 100.0,
+            "reads_total": 77,
+            "reads_sense_plus": 77,
+            "reads_antisense_minus": 0
+          },
+          "repeat4": {
+            "start": 1091,
+            "end": 1146,
+            "len_bp": 56,
+            "mean_depth_3M": 10.34,
+            "extrap_full_depth": 639.4,
+            "min_depth_3M": 9,
+            "max_depth_3M": 14,
+            "pct_bases_covered": 100.0,
+            "reads_total": 14,
+            "reads_sense_plus": 14,
+            "reads_antisense_minus": 0
+          },
+          "intergenic": {
+            "start": 1147,
+            "end": 1412,
+            "len_bp": 266,
+            "mean_depth_3M": 10.89,
+            "extrap_full_depth": 673.6,
+            "min_depth_3M": 6,
+            "max_depth_3M": 24,
+            "pct_bases_covered": 100.0,
+            "reads_total": 42,
+            "reads_sense_plus": 42,
+            "reads_antisense_minus": 0
+          },
+          "orf2": {
+            "start": 1413,
+            "end": 1793,
+            "len_bp": 381,
+            "mean_depth_3M": 15.63,
+            "extrap_full_depth": 966.6,
+            "min_depth_3M": 7,
+            "max_depth_3M": 30,
+            "pct_bases_covered": 100.0,
+            "reads_total": 70,
+            "reads_sense_plus": 69,
+            "reads_antisense_minus": 1
+          },
+          "orf3": {
+            "start": 1794,
+            "end": 2006,
+            "len_bp": 213,
+            "mean_depth_3M": 47.02,
+            "extrap_full_depth": 2907.9,
+            "min_depth_3M": 21,
+            "max_depth_3M": 64,
+            "pct_bases_covered": 100.0,
+            "reads_total": 102,
+            "reads_sense_plus": 100,
+            "reads_antisense_minus": 2
+          },
+          "repeat5_like": {
+            "start": 2061,
+            "end": 2115,
+            "len_bp": 55,
+            "mean_depth_3M": 76.62,
+            "extrap_full_depth": 4738.5,
+            "min_depth_3M": 61,
+            "max_depth_3M": 87,
+            "pct_bases_covered": 100.0,
+            "reads_total": 91,
+            "reads_sense_plus": 91,
+            "reads_antisense_minus": 0
+          },
+          "orf4": {
+            "start": 2092,
+            "end": 2292,
+            "len_bp": 201,
+            "mean_depth_3M": 93.47,
+            "extrap_full_depth": 5780.6,
+            "min_depth_3M": 78,
+            "max_depth_3M": 118,
+            "pct_bases_covered": 100.0,
+            "reads_total": 211,
+            "reads_sense_plus": 211,
+            "reads_antisense_minus": 0
+          }
+        },
+        "extrap_full_mapped_reads": 25913,
+        "interpretation": "Genuine, 99.5% sense-strand-specific in vivo transcription across 100% of the 2,339-bp locus (CDS ~12.3x in 3M pairs -> ~760x extrapolated in full 185.5M-pair run). Upstream repeats 1-3 (5.1-6.7x) are LOWER than CDS (12.3x), and downstream repeat 4 (10.3x) matches flanking CDS/intergenic readthrough (10.9x), while downstream orf3-orf4 jump 6-8x (47.0-93.5x). No discrete processing peaks appear at repeat boundaries, though median 241-bp total-RNA inserts strongly under-sample ~56-nt processed RNAs (small-RNA-seq required to test processing)."
+      },
+      "other_cccp_gggc_contigs_in_srr29193657": {
+        "strict_motif_contigs": 58,
+        "multi_repeat_arrays": "Only SRR29193657_180196 (n=4); SRR29193657_787952 is a 66-bp inverted hairpin loop (n=2); remaining 56 are n=1 GC-rich hits."
+      }
+    },
+    "caveats": [
+      "fridge_4seed.hmm spans 23.5-45.0% pairwise identity (LOO E=3.3e-29 to 4.9e-49) and even detects IS110 transposases at E=0.046-0.098, but highly divergent FRIDGE Types II/III sharing <15-20% identity without conserved motifs could be missed without Anthropic's withheld 14,702-protein catalog.",
+      "Conjecture #31 says 'Public metatranscriptomes mapped to the nuclease genes and their repeats'; Anthropic could have mapped these 4 BioProjects onto external FRIDGE genomes/contigs rather than assembling loci de novo from Logan contigs.",
+      "One PRJNA957733 RNA-Seq run (SRR24667945, Cast2_Depth-6m) is absent from Logan S3 and was not scanned.",
+      "PRJNA957733 (275 bp shear, unstranded), PRJEB59221 (Illumina Stranded Total RNA), and PRJNA1115801 (RNeasy PowerSoil PE150, median 241 bp insert in SRR29193657) are total-RNA metatranscriptomes, not small-RNA-seq; discrete ~56-nt processed repeat RNAs would be under-sampled."
+    ]
+  },
+  "part_b_wetlab_gel_control_audit": {
+    "transparency_and_binomial_cis": {
+      "active_gt10pct_both_strands": {
+        "k": 4,
+        "n": 24,
+        "pct": 16.67,
+        "wilson_95_pct": [
+          6.68,
+          35.85
+        ],
+        "clopper_pearson_95_pct": [
+          4.74,
+          37.38
+        ]
+      },
+      "active_or_weak_incl_1_weak": {
+        "k": 5,
+        "n": 24,
+        "pct": 20.83,
+        "wilson_95_pct": [
+          9.24,
+          40.47
+        ],
+        "clopper_pearson_95_pct": [
+          7.13,
+          42.15
+        ]
+      },
+      "no_cut": {
+        "k": 19,
+        "n": 24,
+        "pct": 79.17,
+        "wilson_95_pct": [
+          59.53,
+          90.76
+        ],
+        "clopper_pearson_95_pct": [
+          57.85,
+          92.87
+        ]
+      },
+      "assayed_of_selected": {
+        "k": 24,
+        "n": 26,
+        "pct": 92.31,
+        "wilson_95_pct": [
+          75.86,
+          97.86
+        ],
+        "clopper_pearson_95_pct": [
+          74.87,
+          99.05
+        ]
+      },
+      "assayed_orthologs_named": {
+        "k": 1,
+        "n": 24,
+        "pct": 4.17,
+        "wilson_95_pct": [
+          0.74,
+          20.24
+        ],
+        "clopper_pearson_95_pct": [
+          0.11,
+          21.12
+        ]
+      },
+      "active_orthologs_disclosed": {
+        "k": 0,
+        "n": 4,
+        "pct": 0.0,
+        "wilson_95_pct": [
+          0.0,
+          48.99
+        ],
+        "clopper_pearson_95_pct": [
+          0.0,
+          60.24
+        ]
+      },
+      "repeat_rna_seqs_disclosed": {
+        "k": 0,
+        "n": 4,
+        "pct": 0.0,
+        "wilson_95_pct": [
+          0.0,
+          48.99
+        ],
+        "clopper_pearson_95_pct": [
+          0.0,
+          60.24
+        ]
+      },
+      "target_nontarget_duplex_seqs_disclosed": {
+        "k": 0,
+        "n": 4,
+        "pct": 0.0,
+        "wilson_95_pct": [
+          0.0,
+          48.99
+        ],
+        "clopper_pearson_95_pct": [
+          0.0,
+          60.24
+        ]
+      },
+      "complete_genomes_withheld": {
+        "k": 42,
+        "n": 43,
+        "pct": 97.67,
+        "wilson_95_pct": [
+          87.94,
+          99.59
+        ],
+        "clopper_pearson_95_pct": [
+          87.71,
+          99.94
+        ]
+      }
+    },
+    "supp_fig_4e_pixel_measurement": {
+      "total_width_px": 332.931,
+      "border_centers_px": {
+        "0": 144.67,
+        "div1": 199.319,
+        "div2": 213.488,
+        "24": 477.601
+      },
+      "cuts_both_strands": {
+        "width_px": 54.649,
+        "orthologs_measured": 3.9395,
+        "orthologs_int": 4
+      },
+      "cuts_weakly": {
+        "width_px": 14.169,
+        "orthologs_measured": 1.0214,
+        "orthologs_int": 1
+      },
+      "no_cut": {
+        "width_px": 264.114,
+        "orthologs_measured": 19.0392,
+        "orthologs_int": 19
+      },
+      "note": "4 active + 1 'cuts weakly' = 5 homologs matching #31's mention of 'five active-site mutants (Asp to Ala)' / 'Separate assays of five homologs'; the 1 'cuts weakly' homolog is omitted from Fig. 3e and Supp Fig. 4f."
+    },
+    "wt_lane_duplication_check": {
+      "top_WT_target": {
+        "pearson_r": 0.98771,
+        "mae_0_255": 3.25
+      },
+      "bot_WT_target": {
+        "pearson_r": 0.98145,
+        "mae_0_255": 3.83
+      }
+    },
+    "n18_top_nontarget_speck_audit": {
+      "raw_pct_cut": 3.36,
+      "med7_pct_cut": 2.73,
+      "speck_masked_pct_cut": 1.06,
+      "components_gt60": [
+        {
+          "px": 7,
+          "sum_int": 571.0,
+          "mean_y_rel": 212.3
+        },
+        {
+          "px": 142,
+          "sum_int": 22991.0,
+          "mean_y_rel": 318.4
+        }
+      ]
+    },
+    "densitometry_caveats": [
+      "Published PNG/JPEG images are 8-bit rendered images with substantial saturation clipping (up to 2,980 pixels <= 5 in dark bands), compressing high-intensity band integrals relative to raw 16-bit TIFF fluorescence.",
+      "Anthropic reports means of two replicate reactions while displaying only one replicate gel; lane-by-lane differences of ~1-7 percentage points are expected.",
+      "Target and non-target duplexes were run on separate urea gels with visibly different background offsets (top_nontarget local bg 46.0-50.0 vs top_target 10.0-14.0 on 0-255 scale)."
+    ],
+    "bottom_strand_doublet_summary": {
+      "target_S08_N18_T1_upper_frac_pct": [
+        36.9,
+        31.3,
+        30.4
+      ],
+      "ruvc_mut_all4_upper_frac_pct": [
+        33.7,
+        28.6,
+        33.0,
+        31.4
+      ],
+      "nontarget_all4_upper_frac_pct": [
+        10.7,
+        11.0,
+        12.4,
+        11.4
+      ],
+      "note": "ALL 7 visible bottom-strand target/RuvC-mutant lanes (S08/N18/T1 WT + T7/S08/N18/T1 RuvC mut) show a resolved uncut doublet (28.6-36.9% upper, sep 34-43 px, valley/lower 0.366-0.627). Non-target bottom-strand lanes show a much fainter upper band (10.7-12.4%, inflated by lower-band saturation of 1,590-1,942 px; sep 48-54 px, valley/lower 0.138-0.148). Suggests shared incomplete denaturation / secondary-structure conformer / duplex-flank or gel-batch difference between target and non-target substrates."
+    },
+    "cut_band_migration_summary": {
+      "Fig3e_top_target": [
+        {
+          "ortholog": "T7",
+          "uncut_main_pk_px": 68,
+          "cut_pk_px": 316,
+          "cut_cent_px": 323.1,
+          "uncut_to_cut_dist_px": 247.7,
+          "cut_fwhm_px": 73.0,
+          "cut_subpeaks_px": "291,316"
+        },
+        {
+          "ortholog": "S08",
+          "uncut_main_pk_px": 76,
+          "cut_pk_px": 304,
+          "cut_cent_px": 325.0,
+          "uncut_to_cut_dist_px": 244.3,
+          "cut_fwhm_px": 54.0,
+          "cut_subpeaks_px": "304,328,341"
+        },
+        {
+          "ortholog": "N18",
+          "uncut_main_pk_px": 76,
+          "cut_pk_px": 309,
+          "cut_cent_px": 329.2,
+          "uncut_to_cut_dist_px": 247.4,
+          "cut_fwhm_px": 119.0,
+          "cut_subpeaks_px": "309,323,337,416"
+        },
+        {
+          "ortholog": "T1",
+          "uncut_main_pk_px": 76,
+          "cut_pk_px": 336,
+          "cut_cent_px": 332.9,
+          "uncut_to_cut_dist_px": 250.6,
+          "cut_fwhm_px": 62.0,
+          "cut_subpeaks_px": "314,336"
+        }
+      ],
+      "Fig3e_bot_target": [
+        {
+          "ortholog": "T7",
+          "uncut_main_pk_px": 93,
+          "cut_pk_px": 292,
+          "cut_cent_px": 308.5,
+          "uncut_to_cut_dist_px": 224.7,
+          "cut_fwhm_px": 52.0,
+          "cut_subpeaks_px": "292"
+        },
+        {
+          "ortholog": "S08",
+          "uncut_main_pk_px": 110,
+          "cut_pk_px": 297,
+          "cut_cent_px": 309.2,
+          "uncut_to_cut_dist_px": 211.0,
+          "cut_fwhm_px": 35.0,
+          "cut_subpeaks_px": "297"
+        },
+        {
+          "ortholog": "N18",
+          "uncut_main_pk_px": 115,
+          "cut_pk_px": 297,
+          "cut_cent_px": 305.5,
+          "uncut_to_cut_dist_px": 201.6,
+          "cut_fwhm_px": 31.0,
+          "cut_subpeaks_px": "297"
+        },
+        {
+          "ortholog": "T1",
+          "uncut_main_pk_px": 111,
+          "cut_pk_px": 300,
+          "cut_cent_px": 303.1,
+          "uncut_to_cut_dist_px": 203.8,
+          "cut_fwhm_px": 40.0,
+          "cut_subpeaks_px": "300"
+        }
+      ]
+    },
+    "control_matrix_count": 7
+  },
+  "headline_verdict": "Mixed / partially supported with major omission & transparency gaps. Part A: Across 154/155 accessible non-amplicon Logan contig assemblies from all 4 cited BioProjects (29.72 GB zst; 0 errors), exactly 1/154 run (0.65%; PRJNA1115801 SRR29193657, Altun/Aerjin AJ-9) expresses a bona fide full-length FRIDGE locus (275 aa, E=5.3e-57, 45.5% id to QIG57856.1, 4 IS110-like repeats with outer covariation stems and 4/4 1-nt-overlap covariation, 99.5% sense-stranded, ~763x extrapolated CDS depth) \u2014 showing flat polycistronic readthrough with no discrete repeat processing peaks (caveat: 241-bp median insert). The 3 aquatic BioProjects (PRJNA364805, PRJNA957733, PRJEB59221) yield 0/75 FRIDGE hits (with 2 weak IS110 hits confirming HMM sensitivity). Part B: Quantitative densitometry broadly corroborates Anthropic's reported % cut values (within 0.1-7.4 pp; note 8-bit saturation clipping and single displayed replicate) and confirms WT duplication (r=0.988/0.981) and abolition in RuvC mutants (0.07-0.81%). However, critical issues remain: N18 top_nontarget speck inflates 3.36% -> 1.06%; ALL 7 visible bottom-strand target/RuvC-mutant lanes exhibit a resolved uncut doublet (28.6-36.9% upper) vs faint 10.7-12.4% in non-target lanes; cut bands vary in migration and bimodal shape with zero sizing ladder; SF4e reveals 4 active + 1 'cuts weakly' + 19 'no cut' (omitting the 5th mutant); and 6 critical controls/disclosures (minus-RNA, guide-swap, single-mismatch, cut-site/ladder, post-hoc lane assignment/separate gels/unmeasured yield, withheld active ortholog/repeat/duplex sequences) prevent independent verification of RNA-guided programmability."
+}
