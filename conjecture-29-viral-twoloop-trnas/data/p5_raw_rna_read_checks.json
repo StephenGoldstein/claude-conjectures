@@ -1,0 +1,341 @@
+{
+  "pillar": "p5_freshwater_metatranscriptomes",
+  "method": "True zero-disk raw RNA read streaming via ENA HTTPS gzip pipe (no .sra or .fastq written)",
+  "generated_utc": "2026-12-26T20:52:33Z",
+  "runs": [
+    {
+      "run_accession": "SRR5246525",
+      "study_accession": "PRJNA366333",
+      "habitat_tag": "groundwater_aquifer",
+      "total_reads_streamed": 1966080,
+      "mate_stats": {
+        "R1": {
+          "reads_streamed": 1245184,
+          "elapsed_s": 95.5,
+          "capped_time": true,
+          "capped_reads": false
+        },
+        "R2": {
+          "reads_streamed": 720896,
+          "elapsed_s": 92.2,
+          "capped_time": true,
+          "capped_reads": false
+        }
+      },
+      "elapsed_s": 187.7,
+      "targets": [
+        {
+          "name": "SRR5246525_50168_MCP_hotspot",
+          "note": "Homologous to SRR7617176_145708 TAA 3-nt stop site",
+          "expected_gap": "ACCGCAACAG",
+          "expected_gap_len": 10,
+          "total_spanning_reads": 0,
+          "expected_uninterrupted_reads": 0,
+          "variant_or_insert_reads": 0,
+          "spanning_gap_counts": {},
+          "variant_samples": [],
+          "strand_spanning": {
+            "r1_sense": 0,
+            "r1_antisense": 0,
+            "r2_sense": 0,
+            "r2_antisense": 0
+          },
+          "strand_all_anchor_hits": {
+            "r1_sense": 1,
+            "r1_antisense": 0,
+            "r2_sense": 0,
+            "r2_antisense": 0,
+            "r1_sense_pct": 100.0,
+            "r2_sense_pct": null,
+            "paired_strand_concordant_major": 1,
+            "paired_strand_total": 1,
+            "paired_strand_major_pct": 100.0,
+            "paired_strand_binom_p": 1.0
+          }
+        },
+        {
+          "name": "SRR5246525_367819_MCP_Cterm",
+          "note": "Internal coding-strand control (contig is -1 frame)",
+          "expected_gap": "CGGCGTCGTAA",
+          "expected_gap_len": 11,
+          "total_spanning_reads": 0,
+          "expected_uninterrupted_reads": 0,
+          "variant_or_insert_reads": 0,
+          "spanning_gap_counts": {},
+          "variant_samples": [],
+          "strand_spanning": {
+            "r1_sense": 0,
+            "r1_antisense": 0,
+            "r2_sense": 0,
+            "r2_antisense": 0
+          },
+          "strand_all_anchor_hits": {
+            "r1_sense": 0,
+            "r1_antisense": 1,
+            "r2_sense": 8,
+            "r2_antisense": 0,
+            "r1_sense_pct": 0.0,
+            "r2_sense_pct": 100.0,
+            "paired_strand_concordant_major": 9,
+            "paired_strand_total": 9,
+            "paired_strand_major_pct": 100.0,
+            "paired_strand_binom_p": 0.00390625
+          },
+          "left_only_qc_status": "FALSIFIED_off_target_bacterial_rRNA_15mer_collision"
+        }
+      ]
+    },
+    {
+      "run_accession": "SRR6973926",
+      "study_accession": "PRJNA444740",
+      "habitat_tag": "groundwater_aquifer",
+      "total_reads_streamed": 1782499,
+      "mate_stats": {
+        "R1": {
+          "reads_streamed": 471779,
+          "elapsed_s": 38.5,
+          "capped_time": false,
+          "capped_reads": false
+        },
+        "R2": {
+          "reads_streamed": 1310720,
+          "elapsed_s": 94.9,
+          "capped_time": true,
+          "capped_reads": false
+        }
+      },
+      "elapsed_s": 133.4,
+      "targets": [
+        {
+          "name": "SRR6973926_685215_MCP_8_9_15nt_hotspot",
+          "note": "Canonical C29 8/9/15-nt MCP insert site (WDNATR|IPHEDI)",
+          "expected_gap": "AGGTCA",
+          "expected_gap_len": 6,
+          "total_spanning_reads": 0,
+          "expected_uninterrupted_reads": 0,
+          "variant_or_insert_reads": 0,
+          "spanning_gap_counts": {},
+          "variant_samples": [],
+          "strand_spanning": {
+            "r1_sense": 0,
+            "r1_antisense": 0,
+            "r2_sense": 0,
+            "r2_antisense": 0
+          },
+          "strand_all_anchor_hits": {
+            "r1_sense": 0,
+            "r1_antisense": 0,
+            "r2_sense": 1,
+            "r2_antisense": 0,
+            "r1_sense_pct": null,
+            "r2_sense_pct": 100.0,
+            "paired_strand_concordant_major": 1,
+            "paired_strand_total": 1,
+            "paired_strand_major_pct": 100.0,
+            "paired_strand_binom_p": 1.0
+          }
+        },
+        {
+          "name": "SRR6973926_98389_DEC_control",
+          "note": "DEC expression & strand-specificity control",
+          "expected_gap": "CGACCGGTGATGTCGTT",
+          "expected_gap_len": 17,
+          "total_spanning_reads": 0,
+          "expected_uninterrupted_reads": 0,
+          "variant_or_insert_reads": 0,
+          "spanning_gap_counts": {},
+          "variant_samples": [],
+          "strand_spanning": {
+            "r1_sense": 0,
+            "r1_antisense": 0,
+            "r2_sense": 0,
+            "r2_antisense": 0
+          },
+          "strand_all_anchor_hits": {
+            "r1_sense": 0,
+            "r1_antisense": 0,
+            "r2_sense": 0,
+            "r2_antisense": 0,
+            "r1_sense_pct": null,
+            "r2_sense_pct": null,
+            "paired_strand_concordant_major": 0,
+            "paired_strand_total": 0,
+            "paired_strand_major_pct": null,
+            "paired_strand_binom_p": null
+          }
+        }
+      ]
+    },
+    {
+      "run_accession": "SRR7976667",
+      "study_accession": "PRJNA444741",
+      "habitat_tag": "groundwater_aquifer",
+      "total_reads_streamed": 2883584,
+      "mate_stats": {
+        "R1": {
+          "reads_streamed": 1114112,
+          "elapsed_s": 91.8,
+          "capped_time": true,
+          "capped_reads": false
+        },
+        "R2": {
+          "reads_streamed": 1769472,
+          "elapsed_s": 90.4,
+          "capped_time": true,
+          "capped_reads": false
+        }
+      },
+      "elapsed_s": 182.2,
+      "targets": [
+        {
+          "name": "SRR7976667_294527_MCP_8_9_15nt_hotspot",
+          "note": "Canonical C29 MCP insert site (= SRR6973926_685215 lineage)",
+          "expected_gap": "AGGTCA",
+          "expected_gap_len": 6,
+          "total_spanning_reads": 0,
+          "expected_uninterrupted_reads": 0,
+          "variant_or_insert_reads": 0,
+          "spanning_gap_counts": {},
+          "variant_samples": [],
+          "strand_spanning": {
+            "r1_sense": 0,
+            "r1_antisense": 0,
+            "r2_sense": 0,
+            "r2_antisense": 0
+          },
+          "strand_all_anchor_hits": {
+            "r1_sense": 0,
+            "r1_antisense": 0,
+            "r2_sense": 0,
+            "r2_antisense": 0,
+            "r1_sense_pct": null,
+            "r2_sense_pct": null,
+            "paired_strand_concordant_major": 0,
+            "paired_strand_total": 0,
+            "paired_strand_major_pct": null,
+            "paired_strand_binom_p": null
+          }
+        },
+        {
+          "name": "SRR7976667_454365_DEC_9nt_hotspot",
+          "note": "Canonical C29 DEC 9-nt insert site (KEASDGK)",
+          "expected_gap": "TGACGGTATTGTCACA",
+          "expected_gap_len": 16,
+          "total_spanning_reads": 0,
+          "expected_uninterrupted_reads": 0,
+          "variant_or_insert_reads": 0,
+          "spanning_gap_counts": {},
+          "variant_samples": [],
+          "strand_spanning": {
+            "r1_sense": 0,
+            "r1_antisense": 0,
+            "r2_sense": 0,
+            "r2_antisense": 0
+          },
+          "strand_all_anchor_hits": {
+            "r1_sense": 0,
+            "r1_antisense": 0,
+            "r2_sense": 0,
+            "r2_antisense": 0,
+            "r1_sense_pct": null,
+            "r2_sense_pct": null,
+            "paired_strand_concordant_major": 0,
+            "paired_strand_total": 0,
+            "paired_strand_major_pct": null,
+            "paired_strand_binom_p": null
+          }
+        }
+      ]
+    },
+    {
+      "run_accession": "SRR23915746",
+      "study_accession": "PRJNA898080",
+      "habitat_tag": "geothermal_spring",
+      "total_reads_streamed": 2686976,
+      "mate_stats": {
+        "R1": {
+          "reads_streamed": 1376256,
+          "elapsed_s": 92.2,
+          "capped_time": true,
+          "capped_reads": false
+        },
+        "R2": {
+          "reads_streamed": 1310720,
+          "elapsed_s": 90.4,
+          "capped_time": true,
+          "capped_reads": false
+        }
+      },
+      "elapsed_s": 182.6,
+      "targets": [
+        {
+          "name": "SRR23915746_89758_MCP_N_tail",
+          "note": "MCP-N tail near hotspot (geothermal spring sediment)",
+          "expected_gap": "TGT",
+          "expected_gap_len": 3,
+          "total_spanning_reads": 0,
+          "expected_uninterrupted_reads": 0,
+          "variant_or_insert_reads": 0,
+          "spanning_gap_counts": {},
+          "variant_samples": [],
+          "strand_spanning": {
+            "r1_sense": 0,
+            "r1_antisense": 0,
+            "r2_sense": 0,
+            "r2_antisense": 0
+          },
+          "strand_all_anchor_hits": {
+            "r1_sense": 0,
+            "r1_antisense": 0,
+            "r2_sense": 0,
+            "r2_antisense": 0,
+            "r1_sense_pct": null,
+            "r2_sense_pct": null,
+            "paired_strand_concordant_major": 0,
+            "paired_strand_total": 0,
+            "paired_strand_major_pct": null,
+            "paired_strand_binom_p": null
+          }
+        },
+        {
+          "name": "SRR23915746_244750_MCP_C_head",
+          "note": "MCP-C head after hotspot (geothermal spring sediment)",
+          "expected_gap": "AGCAGT",
+          "expected_gap_len": 6,
+          "total_spanning_reads": 0,
+          "expected_uninterrupted_reads": 0,
+          "variant_or_insert_reads": 0,
+          "spanning_gap_counts": {},
+          "variant_samples": [],
+          "strand_spanning": {
+            "r1_sense": 0,
+            "r1_antisense": 0,
+            "r2_sense": 0,
+            "r2_antisense": 0
+          },
+          "strand_all_anchor_hits": {
+            "r1_sense": 0,
+            "r1_antisense": 0,
+            "r2_sense": 1,
+            "r2_antisense": 0,
+            "r1_sense_pct": null,
+            "r2_sense_pct": 100.0,
+            "paired_strand_concordant_major": 1,
+            "paired_strand_total": 1,
+            "paired_strand_major_pct": 100.0,
+            "paired_strand_binom_p": 1.0
+          }
+        }
+      ],
+      "bridge_pair_check": {
+        "name": "SRR23915746_89758_to_244750_bridge",
+        "reads_with_mcp_n_tail": 0,
+        "reads_with_mcp_c_head": 1,
+        "bridging_paired_ids": 0,
+        "same_read_bridges": 0,
+        "same_read_seqs": []
+      }
+    }
+  ],
+  "raw_read_qc_note": "IMPORTANT QC: Bare 15-mer left_only matches (with span=0) are NOT viral evidence. Direct raw-read inspection of SRR5246525 R2 (442,248 reads) proved all 9/9 strand-biased left_only hits on SRR5246525_367819 (TGAAAGGGTGCGGGA, R1=0/1, R2=8/0, binom P=0.00391) were off-target GC-rich bacterial rRNA-like fragments (...TGAAAGGGTGCGGGAAGAGCGCACCGC...), NOT viral MCP. All 8 target junctions had 0 confirmed spanning reads across the 1-5% prefix streamed per run (expected given low Logan assembly coverage ka:f:2.1-10.7)."
+}

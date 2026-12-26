@@ -69,7 +69,7 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
       <div class="masthead-meta">
         <span>Audited 2026-12-26</span><span>&middot;</span>
         <span>Target: <a href="https://conjectures.claude.com/genome-gazing/29" target="_blank" rel="noopener">conjectures.claude.com/genome-gazing/29</a> (patent application disclosed)</span><span>&middot;</span>
-        <span>4-pillar primary-data audit</span>
+        <span>5-pillar primary-data audit</span>
       </div>
     </div>
   </div>
@@ -110,7 +110,7 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
             <strong>What holds up:</strong> This is not a sequencing glitch. Every recovered insert appears verbatim in raw DNA reads (22/22), non-multiple-of-3 inserts truly shift frame, all five full-length viral RNAs form stable five-arm folds (4/5 at <em>P</em> &lt; 0.02 vs. 200 dinucleotide shuffles) whose two loops co-vary with both insert ends, and simple splicing, archaeal BHB motifs, and hairpin bypassing fail shuffled nulls.
           </div>
           <div class="ed-note ed-note-verm">
-            <strong>What blocks the main claim:</strong> Zero genuine RNA-sequencing runs exist in any cited study, so nobody knows if these inserts stay in mRNA or get translated. Inside a solved ribosome (<code>PDB: 7K00</code>), a second 7-nt loop collides severely with the decoding pocket (10 to 102 clashes from +4 to +12 nt). A built-in filter drops single-looped arginine tRNAs by construction, <em>P</em> = 0.03 collapses after just two tests, preset validation succeeded 1/6 times versus 9/9 retrospectively, and the cited "pocketknife tRNA" precedent is 52% to 91% self-cited with zero wet-lab proof.
+            <strong>What blocks the main claim:</strong> Zero genuine RNA-sequencing runs exist in any cited study, and our own independent sweep of 446 genuine public groundwater and spring metatranscriptomes (390.8 million contigs across 182 BioProjects) detected active transcription of uninterrupted sister viruses (26 viral transcripts, including 2 lineages spanning canonical insert hotspots with zero inserts) while finding zero insert-retaining mRNAs and zero five-arm viral RNAs. Inside a solved ribosome (<code>PDB: 7K00</code>), a second 7-nt loop collides severely with the decoding pocket (10 to 102 clashes from +4 to +12 nt). A built-in filter drops single-looped arginine tRNAs by construction, <em>P</em> = 0.03 collapses after just two tests, preset validation succeeded 1/6 times versus 9/9 retrospectively, and the cited "pocketknife tRNA" precedent is 52% to 91% self-cited with zero wet-lab proof.
           </div>
         </div>
       </div>
@@ -127,9 +127,9 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
           <div class="metric-sub">4/5 P &lt; 0.02 shuffled</div>
         </div>
         <div>
-          <div class="metric-val">0</div>
-          <div class="metric-lbl">Genuine RNA-seq runs</div>
-          <div class="metric-sub">all cited studies are DNA</div>
+          <div class="metric-val">0 / 446</div>
+          <div class="metric-lbl">Insert or 5-arm RNAs</div>
+          <div class="metric-sub">0 cited RNA; 446 metatranscriptomes</div>
         </div>
         <div>
           <div class="metric-val">10–102</div>
@@ -156,7 +156,7 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
             <tr><td>Inserts are real DNA features (not misassembly)</td><td><strong>Confirmed</strong></td><td>22/22 raw reads exact; 15/15 on the 15-nt virus (despite a 5-nt <code>CCCCC</code> run); 0/10 strict-filter loci have homopolymers &ge;4 nt.</td></tr>
             <tr><td>Two-looped RNAs form stable, co-varying folds</td><td><strong>Confirmed (with caveats)</strong></td><td>All 5 full-length RNAs fold into 5 arms with paired Watson-Crick covariation, yet Rfam tRNA model <code>RF00005</code> hits only the 3' half (variable/T-arm, 2.0–8.1 bits) and 3/5 lack encoded <code>3'-CCA</code>.</td></tr>
             <tr><td>Simple splicing, BHB, or hairpin bypassing explains inserts</td><td><strong>Unsupported</strong></td><td>Strict BHB 0/8 long (vs. 16.9% shuffled), group I/II/hammerhead 0/8, flanking mRNA stem-loop <em>P</em> = 0.945, hop repeats 7/45 vs. 5.45/45 chance.</td></tr>
-            <tr><td>Inserts are expressed &amp; read as single codons in vivo</td><td><strong>Unproven</strong></td><td>0 genuine RNA-seq runs in any cited study; universal <code>+4 = C</code> context confounds loop-1 pairing with leaky termination.</td></tr>
+            <tr><td>Inserts are expressed &amp; read as single codons in vivo</td><td><strong>Unproven</strong></td><td>0 genuine RNA-seq runs in cited studies; independent 446-run groundwater/spring metatranscriptome sweep (390.8M contigs) detects 26 viral transcripts (2 uninterrupted hotspot-spanning sister lineages) but 0 insert-retaining mRNAs and 0 five-arm viral RNAs; universal <code>+4 = C</code> context confounds loop-1 pairing with leaky termination.</td></tr>
             <tr><td>Rigid simultaneous binding or short double-stepping in 70S</td><td><strong>Blocked by geometry</strong></td><td>0/60 clash-free shell directions at 12–16 Å; Type II variable arms are ~2&times; too far (43.9–48.6 Å) for the 21.7–22.3 Å A&harr;P step.</td></tr>
             <tr><td>Statistics, validation &amp; Follow-up #2 mobility</td><td><strong>Fragile / ambiguous</strong></td><td>Filter excludes single-loop Arg tRNAs; <em>P</em> = 0.03 fails at <em>M</em> = 2 tests; 1/6 validation; homologous <code>HNH</code> homing endonuclease sits on an intact sister too.</td></tr>
           </tbody>
@@ -213,6 +213,22 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
             <li>Half of the 20 cited 8-nt runs (10/20) come from Lake Matano, Indonesia (2014–2015), and all 9 recovered strict-filter assemblies carry a 100% identical 50-bp capsid junction; three more are Saudi groundwater PCR-amplified WGS runs.</li>
             <li>Three run pairs between <code>PRJNA666620</code> and <code>PRJNA540674</code> have identical read and base counts with rewritten dates and instrument metadata (none are among the 5 named Manatee Springs runs; <code>SRR12852572</code> is unitigs-only on Logan S3).</li>
             <li><code>t390</code> (15 nt) and <code>t175</code> (9 nt) share 86.4% capsid identity (same 75% cluster) versus 60.5% decoration identity.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="prose sub-block cols-2">
+        <div>
+          <h3 class="sub-title">Independent 446-run groundwater &amp; spring RNA sweep</h3>
+          <ul>
+            <li>Because Anthropic's "&gt;300 freshwater RNA runs" were unpinned, we audited 446 genuine public groundwater, aquifer, freshwater spring, and geothermal spring metatranscriptomes via Logan S3 (182 BioProjects; 390.8M contigs; 47.83 Gb RNA; 100% positive-control recall including 4/4 held-out distant contigs and 5/5 full-length five-arm RNAs; 4 large runs timed out and 10 hit our 24 MB survivor cap, with 445 curated lake and river runs pinned for follow-up).</li>
+            <li>The sweep detected 26 viral capsid, decoration, and portal transcripts (16 classified genuine RNA by SRA XML alone; 0 mislabeled DNA libraries among hit runs), including 7 contigs across 2 lineages spanning canonical insert hotspots cleanly with zero inserts or internal stops: East River, Colorado floodplain (<code>PMID: 34022966</code>) and South Glens Falls, New York groundwater (<code>PMID: 30051558</code>).</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sub-title">Zero expressed inserts or five-arm viral RNAs</h3>
+          <ul>
+            <li>Zero transcripts retained a Conjecture #29 8–16 nt stop-bearing insert, and zero full-length five-arm viral RNAs were confirmed across 197,656 <code>blastn</code> hits (maximum 48.2 bits overall on cellular-tRNA-filtered <code>SRR6439730_1991287</code>; maximum 45.5 bits among 184 retained candidates; NCBI <code>nt</code> verified 6 representative longest and highest-scoring &ge;40-nt hits as bacterial tRNAs/fragments or a tandem repeat).</li>
+            <li>Streaming 9.32M raw RNA reads across 4 hit runs returned 0 junction-spanning reads (matching low Logan depths of 2.1 to 10.7) and falsified a bare 15-mer artifact as bacterial rRNA collisions. Detecting transcribed sister viruses proves assay sensitivity, yet insert retention vs. excision stays open until matched DNA and RNA are sequenced from an insert-bearing site.</li>
           </ul>
         </div>
       </div>
