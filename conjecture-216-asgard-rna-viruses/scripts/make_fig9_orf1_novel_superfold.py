@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate publication-grade Figure 8 for Conjecture #216:
+"""Generate publication-grade Figure 9 for Conjecture #216:
 Matched-camera side-by-side novel ORF1 3D superfold, 200-decoy PDB null,
 AlphaFold-free HHalign & Ridge-DCA validation, and purifying selection (dN/dS).
 """
@@ -113,7 +113,7 @@ def main() -> None:
     ax_a_frame.text(0.26, 0.02, "Lineage 1a ORF1 (A-B-C)\npLDDT 87.6; C2HC ZnF",
                     transform=ax_a_frame.transAxes, ha="center", va="top",
                     fontsize=11.8, fontweight="bold", color=INK_BLACK)
-    ax_a_frame.text(0.76, 0.02, "Marine C-A-B ORF1 (disjoint)\npLDDT 78.3; 9/9 DSSP ladders",
+    ax_a_frame.text(0.76, 0.02, "Marine C-A-B ORF1 (disjoint)\nmed. pLDDT 78.3; 9/9 ladders",
                     transform=ax_a_frame.transAxes, ha="center", va="top",
                     fontsize=11.8, fontweight="bold", color=INK_BLACK)
 

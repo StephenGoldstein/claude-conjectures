@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate publication-grade Figure 7 for Conjecture #216:
+"""Generate publication-grade Figure 8 for Conjecture #216:
 Full-run SRR11829260 (61.7M read pairs) strand parity, 12-channel RNA-strand
 substitution spectrum, PCR-deduplicated ORF1:RdRp depth ratio, and 5'/3'
 terminal coverage anatomy.

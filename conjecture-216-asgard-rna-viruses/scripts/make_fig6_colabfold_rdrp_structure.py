@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate publication-grade Figure 5 for Conjecture #216:
+"""Generate publication-grade Figure 6 for Conjecture #216:
 Custom-MSA ColabFold RdRp rescue, transparent-scaffold PyMOL superposition &
 catalytic triad, strict sequential 5-phylum US-align benchmark, and
 intra-Supergroup025 structural similarity.

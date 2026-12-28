@@ -280,7 +280,7 @@ def main() -> None:
         raise KeyError((qkey, refkey))
 
     y_d = np.arange(len(ref_specs))[::-1]
-    ax_d.axvline(0.0, ymax=0.84, color=REF_LINE, linestyle="--", linewidth=1.0, zorder=1)
+    ax_d.axvline(0.0, ymin=0.13, ymax=0.84, color=REF_LINE, linestyle="--", linewidth=1.0, zorder=1)
     for yi, (rkey, _) in zip(y_d, ref_specs):
         l1a_vals = [get_partial_r(lk, rkey) for lk in l1a_keys]
         l1b_vals = [get_partial_r(lk, rkey) for lk in l1b_keys]

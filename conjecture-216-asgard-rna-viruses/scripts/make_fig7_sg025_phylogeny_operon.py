@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Generate publication-grade Figure 6 for Conjecture #216:
+"""Generate publication-grade Figure 7 for Conjecture #216:
 Supergroup025 ecological split, rooted 393-taxon RdRp phylogeny, Shine-Dalgarno
-enrichment parity, and conserved 3-gene prokaryotic operon architecture.
+enrichment parity, and conserved 3-ORF polycistronic viral genome.
 """
 from __future__ import annotations
 
@@ -459,7 +459,7 @@ def main() -> None:
     cats_c1 = [
         ("GGTGA\n(90%)", rbs_vals("REP90_A-B-C", "GGTGA_pct"), rbs_vals("REP90_C-A-B", "GGTGA_pct"), "P = 1.00"),
         ("AGGAG\n(90%)", rbs_vals("REP90_A-B-C", "AGGAG_pct"), rbs_vals("REP90_C-A-B", "AGGAG_pct"), "P = 0.70"),
-        ("Internal\nRdRp", (13.2, 3.4), (22.0, 6.7), "3.3-3.9x"),
+        ("Int. RdRp\n(GGTGA)", (13.2, 3.4), (22.0, 6.7), "3.3-3.9x"),
     ]
     xc1 = np.arange(len(cats_c1))
     w, gap = 0.36, 0.04
