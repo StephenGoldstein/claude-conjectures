@@ -1,0 +1,5 @@
+pair	query_a	query_b	msa_relationship	full_aln	full_rmsd	full_tm1	full_tm2	pl70_aln	pl70_rmsd	pl70_seqid_pct	pl70_tm1	pl70_tm2
+B2_L1a_vs_CAB_alt_pure	boltz2_l1_22760_orf1	boltz2_cab_alt_pure_orf1	0_shared_seqs_0_ABC_in_CAB	509	4.58	0.6934	0.5922	431	4.54	8.8	0.7162	0.6125
+B2_L1a_vs_CAB_MGYP	boltz2_l1_22760_orf1	boltz2_cab_mgyp7677450631_orf1	100pct_disjoint_0_shared_8mers	499	5.08	0.6576	0.5517	354	4.60	8.5	0.5877	0.5540
+B2_L1a_vs_L1b	boltz2_l1_22760_orf1	boltz2_l1b_104685_orf1	shared_46_of_46_L1a_MSA	452	4.12	0.6344	0.7223	414	4.03	11.6	0.7155	0.7344
+B2_CAB_alt_115_vs_pure_114	boltz2_cab_alt_orf1	boltz2_cab_alt_pure_orf1	row114_wetland_ABC_excised	701	2.02	0.9409	0.9409	573	0.94	99.8	0.9717	0.9818

@@ -1,0 +1,14 @@
+group	orf_mode	n_contigs	n_cds	n_codons	gc	gc3	enc	cpg_oe	upa_oe	sokp01_raw_rank	n_taxa	sokp01_raw_r	sokp01_gc3_rank	n_taxa_gc3	sokp01_gc3_partial_r	top_gc3_taxon	notes
+L1_pooled_all_orfs	sd_free_all	56	231	45517	0.41	0.359	53.0	0.798	0.9	1	72	0.953	1	72	0.844	f__SOKP01 (0.844)	Pooled 37 L1a + 19 L1b contigs
+L1_pooled_plus_orfs	sd_free_plus	56	104	34756	0.404	0.343	51.0	0.802	0.918	1	72	0.949	1	72	0.832	f__SOKP01 (0.832)	Pooled + strand coding ORFs only
+L1a_Clstr451_all_orfs	sd_free_all	37	118	24473	0.375	0.303	48.1	0.728	0.914	1	72	0.97	1	72	0.899	f__SOKP01 (0.899)	CRISPR-matched subclade drives SOKP01 codon signal
+L1a_Clstr451_plus_orfs	sd_free_plus	37	63	19771	0.372	0.292	45.8	0.74	0.934	1	72	0.953	1	72	0.856	f__SOKP01 (0.856)	Clean + strand coding ORFs; TTA=2.92 AGA=2.61 ATA=1.17
+L1a_complete9_plus	sd_free_plus	9	25	10710	0.38	0.302	46.5	0.744	0.937	1	72	0.943	1	72	0.828	f__SOKP01 (0.828)	Complete L1a genomes only
+L1b_Clstr099_all_orfs	sd_free_all	19	113	21044	0.45	0.424	57.2	0.844	0.87	9	72	0.82	18	72	0.554	f__Heimdallarchaeaceae (0.682)	Higher GC (+7.5%); 0 SOKP01 CRISPR hits; SOKP01 drops to #18/72
+L1b_Clstr099_plus_orfs	sd_free_plus	19	41	14985	0.447	0.41	56.3	0.845	0.882	11	72	0.838	18	72	0.529	f__Sulfolobaceae (0.712)	Clean + strand coding ORFs; matches higher-GC archaea/sediment taxa
+L1b_complete6_plus	sd_free_plus	6	17	6812	0.444	0.407	55.8	0.872	0.916	11	72	0.81	17	72	0.501	f__Sulfolobaceae (0.689)	Complete L1b genomes only
+Pelagic_CAB_tara_4kb	sd_free_all	6	20	8132	0.507	0.572	56.3	1.037	0.76	64	72	-0.339	57	72	-0.155	f__Thorarchaeaceae (0.384)	Open-ocean C-A-B Supergroup025; negative fit to SOKP01
+L2_8_Aarhus_all_orfs	sd_free_all	8	15	2818	0.369	0.324	49.6	0.869	0.798	3	72	0.903	4	72	0.713	euk__Saccharomyces_cerevisiae (0.830)	Includes 6 short antisense ORFs; yeast #1 vs SOKP01 #4
+L2_8_Aarhus_clean_8RdRps	plus_longest_coding	8	8	3710	0.375	0.317	48.8	0.876	0.79	2	72	0.906	3	72	0.723	euk__Saccharomyces_cerevisiae (0.786)	All 8 + strand Gammapartitivirus RdRps; yeast #1; SOKP01-yeast baseline partial r=0.703; UpA=0.790
+Sediment_Picobirnaviridae	plus_longest_coding	23	23	11328	0.456	0.417	56.2	0.912	0.846	5	72	0.687	12	72	0.229	f__Marinilabiliaceae (0.480)	Broader sediment Picobirnaviridae
+Sediment_Partitiviridae_other	plus_longest_coding	4	4	1979	0.432	0.434	53.3	0.941	0.745	7	72	0.506	37	72	0.125	euk__Aspergillus_fumigatus (0.515)	Other sediment Partitiviridae; fungal A. fumigatus #1; UpA=0.745

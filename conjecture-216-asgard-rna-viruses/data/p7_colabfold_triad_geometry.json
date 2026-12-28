@@ -1,0 +1,180 @@
+{
+  "geometry": {
+    "l1_22760_rdrp_custom": {
+      "palm_order": "A-B-C",
+      "residues": {
+        "A": "ASP338",
+        "B": "SER376",
+        "C_D1": "ASP409",
+        "C_D2": "ASP410"
+      },
+      "motif_plddt_or_bfac": {
+        "A": 98.06,
+        "B": 97.25,
+        "C_D1": 97.62,
+        "C_D2": 97.94
+      },
+      "A_to_C_D1_ca_A": 5.63,
+      "A_to_C_D1_polar_O_A": 3.56,
+      "A_to_C_D2_or_N_ca_A": 4.9,
+      "A_to_C_D2_or_N_polar_A": 3.09,
+      "A_to_B_ca_A": 16.71,
+      "B_to_C_D1_ca_A": 12.16,
+      "C_D1_to_D2_or_N_ca_A": 3.86,
+      "C_D1_to_D2_or_N_polar_A": 3.34
+    },
+    "l1_22760_rdrp_plus_cab": {
+      "palm_order": "A-B-C",
+      "residues": {
+        "A": "ASP338",
+        "B": "SER376",
+        "C_D1": "ASP409",
+        "C_D2": "ASP410"
+      },
+      "motif_plddt_or_bfac": {
+        "A": 98.06,
+        "B": 97.25,
+        "C_D1": 97.5,
+        "C_D2": 97.88
+      },
+      "A_to_C_D1_ca_A": 5.71,
+      "A_to_C_D1_polar_O_A": 3.43,
+      "A_to_C_D2_or_N_ca_A": 4.94,
+      "A_to_C_D2_or_N_polar_A": 3.23,
+      "A_to_B_ca_A": 16.91,
+      "B_to_C_D1_ca_A": 12.27,
+      "C_D1_to_D2_or_N_ca_A": 3.87,
+      "C_D1_to_D2_or_N_polar_A": 3.38
+    },
+    "l1_104685_rdrp_custom": {
+      "palm_order": "A-B-C",
+      "residues": {
+        "A": "ASP328",
+        "B": "SER356",
+        "C_D1": "ASP391",
+        "C_D2": "ASP392"
+      },
+      "motif_plddt_or_bfac": {
+        "A": 97.62,
+        "B": 97.0,
+        "C_D1": 97.81,
+        "C_D2": 98.19
+      },
+      "A_to_C_D1_ca_A": 5.76,
+      "A_to_C_D1_polar_O_A": 2.89,
+      "A_to_C_D2_or_N_ca_A": 4.8,
+      "A_to_C_D2_or_N_polar_A": 3.57,
+      "A_to_B_ca_A": 15.91,
+      "B_to_C_D1_ca_A": 11.52,
+      "C_D1_to_D2_or_N_ca_A": 3.82,
+      "C_D1_to_D2_or_N_polar_A": 3.57
+    },
+    "AF_A0A2V0RJW6_F1_v6": {
+      "palm_order": "C-A-B",
+      "residues": {
+        "A": "ASP334",
+        "B": "SER365",
+        "C_D1": "ASP320",
+        "C_D2": "ASP321"
+      },
+      "motif_plddt_or_bfac": {
+        "A": 83.25,
+        "B": 70.0,
+        "C_D1": 81.56,
+        "C_D2": 82.25
+      },
+      "A_to_C_D1_ca_A": 5.65,
+      "A_to_C_D1_polar_O_A": 4.37,
+      "A_to_C_D2_or_N_ca_A": 4.95,
+      "A_to_C_D2_or_N_polar_A": 3.26,
+      "A_to_B_ca_A": 16.81,
+      "B_to_C_D1_ca_A": 12.47,
+      "C_D1_to_D2_or_N_ca_A": 3.87,
+      "C_D1_to_D2_or_N_polar_A": 4.17
+    },
+    "PDB_3ZED_A_IBDV": {
+      "palm_order": "C-A-B",
+      "residues": {
+        "A": "ASP402",
+        "B": "SER471",
+        "C_D1": "ASP388",
+        "C_D2": "ASN389"
+      },
+      "motif_plddt_or_bfac": {
+        "A": 36.2,
+        "B": 33.25,
+        "C_D1": 26.8,
+        "C_D2": 27.82
+      },
+      "A_to_C_D1_ca_A": 5.74,
+      "A_to_C_D1_polar_O_A": 5.97,
+      "A_to_C_D2_or_N_ca_A": 4.79,
+      "A_to_C_D2_or_N_polar_A": 2.94,
+      "A_to_B_ca_A": 15.45,
+      "B_to_C_D1_ca_A": 11.73,
+      "C_D1_to_D2_or_N_ca_A": 3.88,
+      "C_D1_to_D2_or_N_polar_A": 4.09
+    },
+    "PDB_1RA6_A_Polio": {
+      "palm_order": "A-B-C",
+      "residues": {
+        "A": "ASP233",
+        "B": "SER288",
+        "C_D1": "ASP328",
+        "C_D2": "ASP329"
+      },
+      "motif_plddt_or_bfac": {
+        "A": 40.27,
+        "B": 48.68,
+        "C_D1": 33.48,
+        "C_D2": 32.45
+      },
+      "A_to_C_D1_ca_A": 7.9,
+      "A_to_C_D1_polar_O_A": 7.1,
+      "A_to_C_D2_or_N_ca_A": 7.24,
+      "A_to_C_D2_or_N_polar_A": 5.66,
+      "A_to_B_ca_A": 18.02,
+      "B_to_C_D1_ca_A": 11.94,
+      "C_D1_to_D2_or_N_ca_A": 3.82,
+      "C_D1_to_D2_or_N_polar_A": 6.25
+    }
+  },
+  "triad_4atom_kabsch_rmsd_A": {
+    "l1_22760_rdrp_custom__vs__l1_22760_rdrp_custom": 0.0,
+    "l1_22760_rdrp_custom__vs__l1_22760_rdrp_plus_cab": 0.071,
+    "l1_22760_rdrp_custom__vs__l1_104685_rdrp_custom": 0.401,
+    "l1_22760_rdrp_custom__vs__AF_A0A2V0RJW6_F1_v6": 0.164,
+    "l1_22760_rdrp_custom__vs__PDB_3ZED_A_IBDV": 0.633,
+    "l1_22760_rdrp_custom__vs__PDB_1RA6_A_Polio": 1.012,
+    "l1_22760_rdrp_plus_cab__vs__l1_22760_rdrp_custom": 0.071,
+    "l1_22760_rdrp_plus_cab__vs__l1_22760_rdrp_plus_cab": 0.0,
+    "l1_22760_rdrp_plus_cab__vs__l1_104685_rdrp_custom": 0.455,
+    "l1_22760_rdrp_plus_cab__vs__AF_A0A2V0RJW6_F1_v6": 0.156,
+    "l1_22760_rdrp_plus_cab__vs__PDB_3ZED_A_IBDV": 0.681,
+    "l1_22760_rdrp_plus_cab__vs__PDB_1RA6_A_Polio": 0.985,
+    "l1_104685_rdrp_custom__vs__l1_22760_rdrp_custom": 0.401,
+    "l1_104685_rdrp_custom__vs__l1_22760_rdrp_plus_cab": 0.455,
+    "l1_104685_rdrp_custom__vs__l1_104685_rdrp_custom": 0.0,
+    "l1_104685_rdrp_custom__vs__AF_A0A2V0RJW6_F1_v6": 0.427,
+    "l1_104685_rdrp_custom__vs__PDB_3ZED_A_IBDV": 0.541,
+    "l1_104685_rdrp_custom__vs__PDB_1RA6_A_Polio": 1.052,
+    "AF_A0A2V0RJW6_F1_v6__vs__l1_22760_rdrp_custom": 0.164,
+    "AF_A0A2V0RJW6_F1_v6__vs__l1_22760_rdrp_plus_cab": 0.156,
+    "AF_A0A2V0RJW6_F1_v6__vs__l1_104685_rdrp_custom": 0.427,
+    "AF_A0A2V0RJW6_F1_v6__vs__AF_A0A2V0RJW6_F1_v6": 0.0,
+    "AF_A0A2V0RJW6_F1_v6__vs__PDB_3ZED_A_IBDV": 0.633,
+    "AF_A0A2V0RJW6_F1_v6__vs__PDB_1RA6_A_Polio": 0.991,
+    "PDB_3ZED_A_IBDV__vs__l1_22760_rdrp_custom": 0.633,
+    "PDB_3ZED_A_IBDV__vs__l1_22760_rdrp_plus_cab": 0.681,
+    "PDB_3ZED_A_IBDV__vs__l1_104685_rdrp_custom": 0.541,
+    "PDB_3ZED_A_IBDV__vs__AF_A0A2V0RJW6_F1_v6": 0.633,
+    "PDB_3ZED_A_IBDV__vs__PDB_3ZED_A_IBDV": 0.0,
+    "PDB_3ZED_A_IBDV__vs__PDB_1RA6_A_Polio": 1.272,
+    "PDB_1RA6_A_Polio__vs__l1_22760_rdrp_custom": 1.012,
+    "PDB_1RA6_A_Polio__vs__l1_22760_rdrp_plus_cab": 0.985,
+    "PDB_1RA6_A_Polio__vs__l1_104685_rdrp_custom": 1.052,
+    "PDB_1RA6_A_Polio__vs__AF_A0A2V0RJW6_F1_v6": 0.991,
+    "PDB_1RA6_A_Polio__vs__PDB_3ZED_A_IBDV": 1.272,
+    "PDB_1RA6_A_Polio__vs__PDB_1RA6_A_Polio": 0.0
+  }
+}

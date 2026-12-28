@@ -1,0 +1,152 @@
+query	target	lineage	L_q	L_t	seq_aln	seq_rmsd	seq_id	seq_tm_q	seq_tm_t	seq_tm_max	cp_aln	cp_rmsd	cp_tm_q	cp_tm_t	sns_aln	sns_rmsd	sns_tm_q	sns_tm_t
+l1_22760_rdrp	l1_104685_rdrp	Lineage1_ABC	524	539	483	2.85	0.18	0.85185	0.82927	0.85185								
+l1_22760_rdrp	l1_22760_plus_cab	Lineage1_ABC_deperm	524	524	524	0.81	1.0	0.99179	0.99179	0.99179								
+l1_22760_rdrp	AF_A0A2V0RJW6_GBH21712	SG025_CAB_AFDB	524	504	389	4.65	0.152	0.60711	0.62834	0.62834	389	4.65	0.60711	0.62834	429	4.46	0.67777	0.70162
+l1_22760_rdrp	Birnaviridae_IBDV_VP1_2PGG_A	Birnaviridae	524	765	387	5.93	0.07	0.54015	0.39277	0.54015	387	5.93	0.54015	0.39277	480	5.7	0.68276	0.49519
+l1_22760_rdrp	Birnaviridae_IBDV_VP1_3ZED_A	Birnaviridae	524	765	395	6.0	0.076	0.54803	0.39889	0.54803	395	6.0	0.54803	0.39889	475	5.75	0.67097	0.48733
+l1_22760_rdrp	Birnaviridae_IPNV_VP1_2YIA_A	Birnaviridae	524	790	393	5.98	0.081	0.54591	0.38642	0.54591	393	5.98	0.54591	0.38642	480	5.84	0.6735	0.47624
+l1_22760_rdrp	Cystoviridae_phi6_P2_1HHS_A	Cystoviridae	524	664	408	6.21	0.088	0.56058	0.46041	0.56058	408	6.21	0.56058	0.46041	481	5.96	0.67038	0.55028
+l1_22760_rdrp	Kitrinoviricota_DENV_NS5_2J7U_A	Kitrinoviricota	524	573	359	5.91	0.089	0.50323	0.46713	0.50323	359	5.91	0.50323	0.46713	422	6.05	0.58375	0.54224
+l1_22760_rdrp	Kitrinoviricota_HCV_NS5B_1C2P_A	Kitrinoviricota	524	547	357	5.51	0.106	0.51998	0.50137	0.51998	357	5.51	0.51998	0.50137	418	5.34	0.60883	0.58717
+l1_22760_rdrp	Kitrinoviricota_Nodavirus_8FMB_A	Kitrinoviricota	524	333	235	5.22	0.102	0.34484	0.50126	0.50126	246	5.09	0.36281	0.52712	283	5.24	0.41287	0.59839
+l1_22760_rdrp	Lenarviricota_Qbeta_3MMP_F	Lenarviricota	524	549	350	5.11	0.051	0.51727	0.49726	0.51727	350	5.11	0.51727	0.49726	404	5.43	0.58618	0.56364
+l1_22760_rdrp	Negarnaviricota_BatIAV_PB1_4WSB_B	Negarnaviricota	524	745	347	6.12	0.063	0.46832	0.35113	0.46832								
+l1_22760_rdrp	Negarnaviricota_H5N1_PB1_6QPF_B	Negarnaviricota	524	685	319	6.04	0.069	0.43378	0.3483	0.43378								
+l1_22760_rdrp	Negarnaviricota_VSV_L_6U1X_A	Negarnaviricota	524	2059	390	5.52	0.079	0.55525	0.16675	0.55525								
+l1_22760_rdrp	Permutotetraviridae_TaV_4XHI_A	Permutotetraviridae	524	663	368	5.93	0.087	0.51453	0.42261	0.51453	368	5.93	0.51453	0.42261	450	5.83	0.63117	0.51852
+l1_22760_rdrp	Permutotetraviridae_TaV_RNA_7OM6_A	Permutotetraviridae	524	630	356	5.66	0.093	0.50681	0.43416	0.50681	356	5.66	0.50681	0.43416	429	5.75	0.6038	0.51783
+l1_22760_rdrp	Picobirnaviridae_hPBV_5I61_A	Picobirnaviridae	524	505	380	5.52	0.092	0.54797	0.56518	0.56518	380	5.52	0.54797	0.56518	419	5.67	0.59726	0.61594
+l1_22760_rdrp	Picornavirales_CVB3_3Dpol_4K4Z_A	Picornavirales	524	462	361	5.6	0.089	0.51625	0.57305	0.57305	361	5.6	0.51625	0.57305	403	5.54	0.57572	0.6389
+l1_22760_rdrp	Picornavirales_Polio_3Dpol_1RA6_A	Picornavirales	524	457	354	5.52	0.113	0.50964	0.57122	0.57122	354	5.52	0.50964	0.57122	398	5.41	0.57517	0.64453
+l1_22760_rdrp	Pisuviricota_SARSCoV2_nsp12_6M71_A	Pisuviricota	524	859	389	5.54	0.075	0.55633	0.36503	0.55633								
+l1_22760_rdrp	Reovirales_BmCPV_6TY8_A	Reovirales	524	1196	383	6.23	0.097	0.52048	0.25884	0.52048								
+l1_22760_rdrp	Reovirales_Rotavirus_VP1_2R7R_A	Reovirales	524	1073	385	5.65	0.099	0.54834	0.29608	0.54834								
+l1_22760_rdrp	Reovirales_lambda3_1MUK_A	Reovirales	524	1256	402	5.74	0.09	0.56822	0.26726	0.56822								
+l1_22760_rdrp	Reovirales_lambda3_elong_1N35_A	Reovirales	524	1264	403	5.74	0.092	0.5689	0.26631	0.5689								
+l1_104685_rdrp	l1_22760_rdrp	Lineage1_ABC	539	524	483	2.85	0.18	0.82927	0.85185	0.85185								
+l1_104685_rdrp	l1_22760_plus_cab	Lineage1_ABC_deperm	539	524	481	2.81	0.179	0.82751	0.85006	0.85006								
+l1_104685_rdrp	AF_A0A2V0RJW6_GBH21712	SG025_CAB_AFDB	539	504	400	4.51	0.155	0.6041	0.64047	0.64047	400	4.51	0.6041	0.64047	439	4.36	0.66984	0.7104
+l1_104685_rdrp	Birnaviridae_IBDV_VP1_2PGG_A	Birnaviridae	539	765	402	5.96	0.124	0.54585	0.40662	0.54585	402	5.96	0.54585	0.40662	496	5.87	0.67712	0.50429
+l1_104685_rdrp	Birnaviridae_IBDV_VP1_3ZED_A	Birnaviridae	539	765	403	5.82	0.104	0.55435	0.41207	0.55435	403	5.82	0.55435	0.41207	488	5.7	0.67492	0.50172
+l1_104685_rdrp	Birnaviridae_IPNV_VP1_2YIA_A	Birnaviridae	539	790	402	5.8	0.117	0.55302	0.39994	0.55302	402	5.8	0.55302	0.39994	491	5.76	0.67532	0.48877
+l1_104685_rdrp	Cystoviridae_phi6_P2_1HHS_A	Cystoviridae	539	664	425	5.85	0.085	0.5803	0.48764	0.5803	425	5.85	0.5803	0.48764	499	5.85	0.67858	0.57062
+l1_104685_rdrp	Kitrinoviricota_DENV_NS5_2J7U_A	Kitrinoviricota	539	573	371	5.66	0.089	0.51643	0.49065	0.51643	371	5.66	0.51643	0.49065	431	5.76	0.59221	0.56289
+l1_104685_rdrp	Kitrinoviricota_HCV_NS5B_1C2P_A	Kitrinoviricota	539	547	375	5.0	0.077	0.55055	0.54361	0.55055	375	5.0	0.55055	0.54361	438	5.15	0.63318	0.62526
+l1_104685_rdrp	Kitrinoviricota_Nodavirus_8FMB_A	Kitrinoviricota	539	333	233	4.66	0.099	0.34675	0.52011	0.52011	233	4.66	0.34675	0.52011	282	4.98	0.41027	0.61215
+l1_104685_rdrp	Lenarviricota_Qbeta_3MMP_F	Lenarviricota	539	549	366	5.35	0.085	0.51757	0.50967	0.51757	366	5.35	0.51757	0.50967	428	5.62	0.59652	0.58744
+l1_104685_rdrp	Negarnaviricota_BatIAV_PB1_4WSB_B	Negarnaviricota	539	745	363	5.98	0.096	0.48434	0.37093	0.48434								
+l1_104685_rdrp	Negarnaviricota_H5N1_PB1_6QPF_B	Negarnaviricota	539	685	342	6.12	0.082	0.45259	0.37185	0.45259								
+l1_104685_rdrp	Negarnaviricota_VSV_L_6U1X_A	Negarnaviricota	539	2059	408	5.76	0.083	0.56291	0.17328	0.56291								
+l1_104685_rdrp	Permutotetraviridae_TaV_4XHI_A	Permutotetraviridae	539	663	381	5.92	0.084	0.52356	0.43975	0.52356	381	5.92	0.52356	0.43975	470	5.92	0.64387	0.54107
+l1_104685_rdrp	Permutotetraviridae_TaV_RNA_7OM6_A	Permutotetraviridae	539	630	369	5.6	0.081	0.51494	0.45145	0.51494	369	5.6	0.51494	0.45145	448	5.52	0.62599	0.54897
+l1_104685_rdrp	Picobirnaviridae_hPBV_5I61_A	Picobirnaviridae	539	505	388	5.28	0.093	0.55726	0.5889	0.5889	388	5.28	0.55726	0.5889	440	5.54	0.6196	0.6544
+l1_104685_rdrp	Picornavirales_CVB3_3Dpol_4K4Z_A	Picornavirales	539	462	376	5.45	0.093	0.53161	0.60476	0.60476	376	5.45	0.53161	0.60476	416	5.4	0.58911	0.6701
+l1_104685_rdrp	Picornavirales_Polio_3Dpol_1RA6_A	Picornavirales	539	457	374	5.45	0.096	0.52649	0.60405	0.60405	374	5.45	0.52649	0.60405	419	5.6	0.57996	0.66411
+l1_104685_rdrp	Pisuviricota_SARSCoV2_nsp12_6M71_A	Pisuviricota	539	859	398	5.5	0.073	0.55896	0.3749	0.55896								
+l1_104685_rdrp	Reovirales_BmCPV_6TY8_A	Reovirales	539	1196	404	6.16	0.101	0.53602	0.27325	0.53602								
+l1_104685_rdrp	Reovirales_Rotavirus_VP1_2R7R_A	Reovirales	539	1073	408	5.63	0.105	0.56694	0.31367	0.56694								
+l1_104685_rdrp	Reovirales_lambda3_1MUK_A	Reovirales	539	1256	428	5.95	0.086	0.58366	0.2818	0.58366								
+l1_104685_rdrp	Reovirales_lambda3_elong_1N35_A	Reovirales	539	1264	429	5.97	0.091	0.58295	0.28032	0.58295								
+l1_22760_plus_cab	l1_22760_rdrp	Lineage1_ABC	524	524	524	0.81	1.0	0.99179	0.99179	0.99179								
+l1_22760_plus_cab	l1_104685_rdrp	Lineage1_ABC	524	539	481	2.81	0.179	0.85006	0.82751	0.85006								
+l1_22760_plus_cab	AF_A0A2V0RJW6_GBH21712	SG025_CAB_AFDB	524	504	387	4.52	0.145	0.60551	0.6266	0.6266	387	4.52	0.60551	0.6266	430	4.47	0.67695	0.70069
+l1_22760_plus_cab	Birnaviridae_IBDV_VP1_2PGG_A	Birnaviridae	524	765	388	5.96	0.07	0.54199	0.39385	0.54199	388	5.96	0.54199	0.39385	478	5.72	0.68006	0.49304
+l1_22760_plus_cab	Birnaviridae_IBDV_VP1_3ZED_A	Birnaviridae	524	765	394	5.97	0.074	0.547	0.39819	0.547	394	5.97	0.547	0.39819	478	5.83	0.67082	0.48772
+l1_22760_plus_cab	Birnaviridae_IPNV_VP1_2YIA_A	Birnaviridae	524	790	391	5.92	0.064	0.54405	0.38526	0.54405	391	5.92	0.54405	0.38526	476	5.85	0.66594	0.47133
+l1_22760_plus_cab	Cystoviridae_phi6_P2_1HHS_A	Cystoviridae	524	664	406	6.16	0.094	0.56047	0.46004	0.56047	406	6.16	0.56047	0.46004	483	6.16	0.65952	0.54264
+l1_22760_plus_cab	Kitrinoviricota_DENV_NS5_2J7U_A	Kitrinoviricota	524	573	359	5.89	0.089	0.50339	0.46733	0.50339	359	5.89	0.50339	0.46733	419	5.7	0.59141	0.54907
+l1_22760_plus_cab	Kitrinoviricota_HCV_NS5B_1C2P_A	Kitrinoviricota	524	547	358	5.53	0.106	0.52035	0.50175	0.52035	358	5.53	0.52035	0.50175	420	5.48	0.60696	0.58539
+l1_22760_plus_cab	Kitrinoviricota_Nodavirus_8FMB_A	Kitrinoviricota	524	333	235	5.17	0.102	0.34566	0.50246	0.50246	245	4.94	0.36507	0.53158	277	5.03	0.40984	0.59569
+l1_22760_plus_cab	Lenarviricota_Qbeta_3MMP_F	Lenarviricota	524	549	349	5.03	0.052	0.51738	0.49735	0.51738	353	5.23	0.51885	0.49882	406	5.45	0.58911	0.56646
+l1_22760_plus_cab	Negarnaviricota_BatIAV_PB1_4WSB_B	Negarnaviricota	524	745	345	6.1	0.07	0.467	0.34994	0.467								
+l1_22760_plus_cab	Negarnaviricota_H5N1_PB1_6QPF_B	Negarnaviricota	524	685	319	6.04	0.056	0.43414	0.34852	0.43414								
+l1_22760_plus_cab	Negarnaviricota_VSV_L_6U1X_A	Negarnaviricota	524	2059	390	5.5	0.079	0.55623	0.16689	0.55623								
+l1_22760_plus_cab	Permutotetraviridae_TaV_4XHI_A	Permutotetraviridae	524	663	368	5.9	0.087	0.51255	0.42141	0.51255	368	5.9	0.51255	0.42141	448	5.83	0.62648	0.51491
+l1_22760_plus_cab	Permutotetraviridae_TaV_RNA_7OM6_A	Permutotetraviridae	524	630	359	5.75	0.075	0.50789	0.43522	0.50789	359	5.75	0.50789	0.43522	430	5.84	0.60336	0.51732
+l1_22760_plus_cab	Picobirnaviridae_hPBV_5I61_A	Picobirnaviridae	524	505	383	5.61	0.078	0.54932	0.56654	0.56654	383	5.61	0.54932	0.56654	422	5.76	0.59661	0.61514
+l1_22760_plus_cab	Picornavirales_CVB3_3Dpol_4K4Z_A	Picornavirales	524	462	361	5.56	0.094	0.51695	0.57389	0.57389	361	5.56	0.51695	0.57389	401	5.54	0.57226	0.63495
+l1_22760_plus_cab	Picornavirales_Polio_3Dpol_1RA6_A	Picornavirales	524	457	356	5.55	0.093	0.50969	0.57096	0.57096	356	5.55	0.50969	0.57096	401	5.55	0.57331	0.642
+l1_22760_plus_cab	Pisuviricota_SARSCoV2_nsp12_6M71_A	Pisuviricota	524	859	392	5.6	0.087	0.55644	0.36586	0.55644								
+l1_22760_plus_cab	Reovirales_BmCPV_6TY8_A	Reovirales	524	1196	383	6.2	0.097	0.52093	0.25906	0.52093								
+l1_22760_plus_cab	Reovirales_Rotavirus_VP1_2R7R_A	Reovirales	524	1073	384	5.59	0.096	0.54858	0.29603	0.54858								
+l1_22760_plus_cab	Reovirales_lambda3_1MUK_A	Reovirales	524	1256	404	5.77	0.094	0.56925	0.26814	0.56925								
+l1_22760_plus_cab	Reovirales_lambda3_elong_1N35_A	Reovirales	524	1264	403	5.73	0.092	0.56933	0.26648	0.56933								
+l1_22760_palm	l1_22760_rdrp	Lineage1_ABC	176	524	176	0.0	1.0	1.0	0.33588	1.0								
+l1_22760_palm	l1_104685_rdrp	Lineage1_ABC	176	539	166	1.38	0.199	0.88509	0.30006	0.88509								
+l1_22760_palm	l1_22760_plus_cab	Lineage1_ABC_deperm	176	524	176	0.09	1.0	0.99969	0.33584	0.99969								
+l1_22760_palm	AF_A0A2V0RJW6_GBH21712	SG025_CAB_AFDB	176	504	152	2.96	0.191	0.70857	0.27242	0.70857	152	2.96	0.70857	0.27242	176	3.23	0.8032	0.31111
+l1_22760_palm	Birnaviridae_IBDV_VP1_2PGG_A	Birnaviridae	176	765	145	4.0	0.083	0.59029	0.1657	0.59029	145	4.0	0.59029	0.1657	172	3.75	0.71629	0.19911
+l1_22760_palm	Birnaviridae_IBDV_VP1_3ZED_A	Birnaviridae	176	765	145	4.02	0.083	0.58893	0.16557	0.58893	145	4.02	0.58893	0.16557	169	3.68	0.70301	0.19609
+l1_22760_palm	Birnaviridae_IPNV_VP1_2YIA_A	Birnaviridae	176	790	146	4.12	0.075	0.58902	0.16121	0.58902	146	4.12	0.58902	0.16121	171	3.71	0.71742	0.19283
+l1_22760_palm	Cystoviridae_phi6_P2_1HHS_A	Cystoviridae	176	664	156	3.9	0.115	0.6367	0.20362	0.6367								
+l1_22760_palm	Kitrinoviricota_DENV_NS5_2J7U_A	Kitrinoviricota	176	573	157	4.55	0.146	0.60264	0.22482	0.60264								
+l1_22760_palm	Kitrinoviricota_HCV_NS5B_1C2P_A	Kitrinoviricota	176	547	156	3.72	0.16	0.65174	0.24554	0.65174								
+l1_22760_palm	Kitrinoviricota_Nodavirus_8FMB_A	Kitrinoviricota	176	333	128	3.71	0.133	0.52981	0.31198	0.52981								
+l1_22760_palm	Lenarviricota_Qbeta_3MMP_F	Lenarviricota	176	549	159	3.85	0.075	0.64105	0.24622	0.64105								
+l1_22760_palm	Negarnaviricota_BatIAV_PB1_4WSB_B	Negarnaviricota	176	745	152	4.74	0.079	0.55493	0.1693	0.55493								
+l1_22760_palm	Negarnaviricota_H5N1_PB1_6QPF_B	Negarnaviricota	176	685	145	4.54	0.09	0.53474	0.1756	0.53474								
+l1_22760_palm	Negarnaviricota_VSV_L_6U1X_A	Negarnaviricota	176	2059	155	3.85	0.09	0.63343	0.07044	0.63343								
+l1_22760_palm	Permutotetraviridae_TaV_4XHI_A	Permutotetraviridae	176	663	146	4.37	0.137	0.56577	0.1857	0.56577	146	4.37	0.56577	0.1857	172	4.13	0.68565	0.22199
+l1_22760_palm	Permutotetraviridae_TaV_RNA_7OM6_A	Permutotetraviridae	176	630	145	4.31	0.152	0.56889	0.19428	0.56889	145	4.31	0.56889	0.19428	173	4.19	0.69458	0.234
+l1_22760_palm	Picobirnaviridae_hPBV_5I61_A	Picobirnaviridae	176	505	155	4.06	0.116	0.62154	0.25607	0.62154								
+l1_22760_palm	Picornavirales_CVB3_3Dpol_4K4Z_A	Picornavirales	176	462	158	4.21	0.165	0.62937	0.28025	0.62937								
+l1_22760_palm	Picornavirales_Polio_3Dpol_1RA6_A	Picornavirales	176	457	155	4.16	0.148	0.61673	0.27773	0.61673								
+l1_22760_palm	Pisuviricota_SARSCoV2_nsp12_6M71_A	Pisuviricota	176	859	155	4.21	0.116	0.62277	0.15771	0.62277								
+l1_22760_palm	Reovirales_BmCPV_6TY8_A	Reovirales	176	1196	152	4.11	0.125	0.60216	0.11419	0.60216								
+l1_22760_palm	Reovirales_Rotavirus_VP1_2R7R_A	Reovirales	176	1073	158	3.81	0.165	0.64253	0.13296	0.64253								
+l1_22760_palm	Reovirales_lambda3_1MUK_A	Reovirales	176	1256	157	4.09	0.102	0.63725	0.11312	0.63725								
+l1_22760_palm	Reovirales_lambda3_elong_1N35_A	Reovirales	176	1264	158	4.17	0.108	0.63717	0.11282	0.63717								
+l1_104685_palm	l1_22760_rdrp	Lineage1_ABC	176	524	168	1.42	0.214	0.89342	0.31178	0.89342								
+l1_104685_palm	l1_104685_rdrp	Lineage1_ABC	176	539	176	0.0	1.0	1.0	0.32653	1.0								
+l1_104685_palm	l1_22760_plus_cab	Lineage1_ABC_deperm	176	524	168	1.43	0.214	0.89279	0.3117	0.89279								
+l1_104685_palm	AF_A0A2V0RJW6_GBH21712	SG025_CAB_AFDB	176	504	151	2.72	0.238	0.71964	0.27414	0.71964	151	2.72	0.71964	0.27414	170	2.96	0.79361	0.30441
+l1_104685_palm	Birnaviridae_IBDV_VP1_2PGG_A	Birnaviridae	176	765	142	3.93	0.141	0.57518	0.16262	0.57518	142	3.93	0.57518	0.16262	172	3.71	0.70787	0.19893
+l1_104685_palm	Birnaviridae_IBDV_VP1_3ZED_A	Birnaviridae	176	765	139	3.75	0.151	0.57273	0.16054	0.57273	139	3.75	0.57273	0.16054	168	3.55	0.70475	0.19588
+l1_104685_palm	Birnaviridae_IPNV_VP1_2YIA_A	Birnaviridae	176	790	139	3.77	0.137	0.57299	0.15576	0.57299	139	3.77	0.57299	0.15576	171	3.84	0.69597	0.19085
+l1_104685_palm	Cystoviridae_phi6_P2_1HHS_A	Cystoviridae	176	664	159	3.78	0.119	0.64933	0.20857	0.64933								
+l1_104685_palm	Kitrinoviricota_DENV_NS5_2J7U_A	Kitrinoviricota	176	573	152	4.36	0.118	0.5892	0.21978	0.5892								
+l1_104685_palm	Kitrinoviricota_HCV_NS5B_1C2P_A	Kitrinoviricota	176	547	154	3.14	0.11	0.67871	0.25038	0.67871								
+l1_104685_palm	Kitrinoviricota_Nodavirus_8FMB_A	Kitrinoviricota	176	333	120	3.78	0.1	0.49633	0.29206	0.49633								
+l1_104685_palm	Lenarviricota_Qbeta_3MMP_F	Lenarviricota	176	549	150	3.82	0.1	0.60178	0.23254	0.60178								
+l1_104685_palm	Negarnaviricota_BatIAV_PB1_4WSB_B	Negarnaviricota	176	745	150	4.21	0.113	0.57213	0.17199	0.57213								
+l1_104685_palm	Negarnaviricota_H5N1_PB1_6QPF_B	Negarnaviricota	176	685	138	4.25	0.101	0.51498	0.1697	0.51498								
+l1_104685_palm	Negarnaviricota_VSV_L_6U1X_A	Negarnaviricota	176	2059	151	3.46	0.106	0.63147	0.06935	0.63147								
+l1_104685_palm	Permutotetraviridae_TaV_4XHI_A	Permutotetraviridae	176	663	141	3.83	0.121	0.57584	0.18478	0.57584	141	3.83	0.57584	0.18478	170	3.77	0.70389	0.22401
+l1_104685_palm	Permutotetraviridae_TaV_RNA_7OM6_A	Permutotetraviridae	176	630	143	4.06	0.119	0.57719	0.19445	0.57719	143	4.06	0.57719	0.19445	171	3.81	0.70629	0.23565
+l1_104685_palm	Picobirnaviridae_hPBV_5I61_A	Picobirnaviridae	176	505	156	3.65	0.128	0.6526	0.26492	0.6526								
+l1_104685_palm	Picornavirales_CVB3_3Dpol_4K4Z_A	Picornavirales	176	462	157	3.75	0.127	0.6522	0.28684	0.6522								
+l1_104685_palm	Picornavirales_Polio_3Dpol_1RA6_A	Picornavirales	176	457	156	3.86	0.141	0.64068	0.28583	0.64068								
+l1_104685_palm	Pisuviricota_SARSCoV2_nsp12_6M71_A	Pisuviricota	176	859	152	3.66	0.145	0.64238	0.1589	0.64238								
+l1_104685_palm	Reovirales_BmCPV_6TY8_A	Reovirales	176	1196	146	3.84	0.151	0.59674	0.111	0.59674								
+l1_104685_palm	Reovirales_Rotavirus_VP1_2R7R_A	Reovirales	176	1073	156	3.93	0.115	0.63692	0.13105	0.63692								
+l1_104685_palm	Reovirales_lambda3_1MUK_A	Reovirales	176	1256	148	3.72	0.149	0.62737	0.10827	0.62737								
+l1_104685_palm	Reovirales_lambda3_elong_1N35_A	Reovirales	176	1264	154	4.15	0.117	0.62755	0.11016	0.62755								
+l1_22760_rdrp	AF_A0A2V0RH22_GBH21828	SG025_CAB_AFDB	524	499	380	4.22	0.139	0.606	0.633	0.633							0.674	0.703
+l1_104685_rdrp	AF_A0A2V0RH22_GBH21828	SG025_CAB_AFDB	539	499	397	4.22	0.146	0.613	0.656	0.656							0.666	0.713
+PDB_PBV_5I61_A	Picornavirales_Polio_3Dpol_1RA6_A	Calibration_PDB_PDB	505	457						0.752								
+PDB_PBV_5I61_A	Kitrinoviricota_HCV_NS5B_1C2P_A	Calibration_PDB_PDB	505	547						0.686								
+PDB_PBV_5I61_A	Birnaviridae_IBDV_VP1_3ZED_A	Calibration_PDB_PDB	505	765						0.708							0.777	
+PDB_PBV_5I61_A	Permutotetraviridae_TaV_4XHI_A	Calibration_PDB_PDB	505	663						0.731							0.788	
+PDB_PBV_5I61_A	Lenarviricota_Qbeta_3MMP_F	Calibration_PDB_PDB	505	549						0.616								
+PDB_Polio_1RA6_A	Kitrinoviricota_HCV_NS5B_1C2P_A	Calibration_PDB_PDB	457	547						0.737								
+PDB_Polio_1RA6_A	Birnaviridae_IBDV_VP1_3ZED_A	Calibration_PDB_PDB	457	765						0.743							0.801	
+PDB_Polio_1RA6_A	Permutotetraviridae_TaV_4XHI_A	Calibration_PDB_PDB	457	663						0.753							0.810	
+PDB_Polio_1RA6_A	Lenarviricota_Qbeta_3MMP_F	Calibration_PDB_PDB	457	549						0.606								
+AF_A0A2V0RBM0_PBV_ctrl	Picobirnaviridae_hPBV_5I61_A	Calibration_AF2_ctrl								0.855								
+AF_A0A2V0RBM0_PBV_ctrl	Picornavirales_Polio_3Dpol_1RA6_A	Calibration_AF2_ctrl								0.757								
+AF_A0A2V0RBM0_PBV_ctrl	Kitrinoviricota_HCV_NS5B_1C2P_A	Calibration_AF2_ctrl								0.697								
+AF_A0A2V0RBM0_PBV_ctrl	Birnaviridae_IBDV_VP1_3ZED_A	Calibration_AF2_ctrl								0.741								
+AF_A0A0K8TX75_RdRp_ctrl	Picobirnaviridae_hPBV_5I61_A	Calibration_AF2_ctrl								0.750								
+AF_A0A0K8TX75_RdRp_ctrl	Picornavirales_Polio_3Dpol_1RA6_A	Calibration_AF2_ctrl								0.794								
+AF_A0A0K8TX75_RdRp_ctrl	Kitrinoviricota_HCV_NS5B_1C2P_A	Calibration_AF2_ctrl								0.697								
+AF_A0A0K8TX75_RdRp_ctrl	Birnaviridae_IBDV_VP1_3ZED_A	Calibration_AF2_ctrl								0.768								
+AF_A0A2V0RJW6_GBH21712	Picobirnaviridae_hPBV_5I61_A	SG025_CAB_vs_PDB								0.446								
+AF_A0A2V0RJW6_GBH21712	Picornavirales_Polio_3Dpol_1RA6_A	SG025_CAB_vs_PDB								0.478								
+AF_A0A2V0RJW6_GBH21712	Kitrinoviricota_HCV_NS5B_1C2P_A	SG025_CAB_vs_PDB								0.487								
+AF_A0A2V0RJW6_GBH21712	Birnaviridae_IBDV_VP1_3ZED_A	SG025_CAB_vs_PDB								0.501							0.611	
+AF_A0A2V0RJW6_GBH21712	Permutotetraviridae_TaV_4XHI_A	SG025_CAB_vs_PDB								0.493							0.576	
+AF_A0A2V0RJW6_GBH21712	Lenarviricota_Qbeta_3MMP_F	SG025_CAB_vs_PDB								0.409								
+AF_A0A2V0RH22_GBH21828	Picobirnaviridae_hPBV_5I61_A	SG025_CAB_vs_PDB								0.457								
+AF_A0A2V0RH22_GBH21828	Picornavirales_Polio_3Dpol_1RA6_A	SG025_CAB_vs_PDB								0.499								
+AF_A0A2V0RH22_GBH21828	Kitrinoviricota_HCV_NS5B_1C2P_A	SG025_CAB_vs_PDB								0.496								
+AF_A0A2V0RH22_GBH21828	Birnaviridae_IBDV_VP1_3ZED_A	SG025_CAB_vs_PDB								0.518								

@@ -1,0 +1,52 @@
+table_type	group	metric	n_orfs	obs_value	exp_value	enrichment_or_delta	p_value	notes
+motif_enrichment	ALL_A-B-C	GGTGA_pct	2474	3.76	1.61	2.33x		obs_n=93;exp_n=39.92
+motif_enrichment	ALL_A-B-C	AGGAG_pct	2474	8.25	4.58	1.80x		obs_n=204;exp_n=113.32
+motif_enrichment	ALL_A-B-C	GGAGG_pct	2474	4.00	2.27	1.76x		obs_n=99;exp_n=56.22
+motif_enrichment	ALL_A-B-C	absent_SD_pct	2474	71.22	82.38	0.86x		obs_n=1762;exp_n=2037.96
+motif_enrichment	ALL_C-A-B	GGTGA_pct	2487	6.31	2.82	2.24x		obs_n=157;exp_n=70.06
+motif_enrichment	ALL_C-A-B	AGGAG_pct	2487	10.29	5.75	1.79x		obs_n=256;exp_n=143.06
+motif_enrichment	ALL_C-A-B	GGAGG_pct	2487	12.22	5.01	2.44x		obs_n=304;exp_n=124.48
+motif_enrichment	ALL_C-A-B	absent_SD_pct	2487	61.84	72.69	0.85x		obs_n=1538;exp_n=1807.88
+motif_enrichment	REP90_A-B-C	GGTGA_pct	812	7.51	2.41	3.11x		obs_n=61;exp_n=19.60
+motif_enrichment	REP90_A-B-C	AGGAG_pct	812	9.11	4.21	2.17x		obs_n=74;exp_n=34.18
+motif_enrichment	REP90_A-B-C	GGAGG_pct	812	6.90	2.72	2.54x		obs_n=56;exp_n=22.08
+motif_enrichment	REP90_A-B-C	absent_SD_pct	812	69.83	80.83	0.86x		obs_n=567;exp_n=656.32
+motif_enrichment	REP90_C-A-B	GGTGA_pct	548	7.48	3.02	2.48x		obs_n=41;exp_n=16.56
+motif_enrichment	REP90_C-A-B	AGGAG_pct	548	8.39	4.71	1.78x		obs_n=46;exp_n=25.82
+motif_enrichment	REP90_C-A-B	GGAGG_pct	548	9.12	4.16	2.19x		obs_n=50;exp_n=22.82
+motif_enrichment	REP90_C-A-B	absent_SD_pct	548	63.32	74.66	0.85x		obs_n=347;exp_n=409.12
+motif_enrichment	Clstr451_L1a_ABC	GGTGA_pct	94	5.32	1.28	4.17x		obs_n=5;exp_n=1.20
+motif_enrichment	Clstr451_L1a_ABC	AGGAG_pct	94	9.57	3.55	2.69x		obs_n=9;exp_n=3.34
+motif_enrichment	Clstr451_L1a_ABC	GGAGG_pct	94	9.57	1.83	5.23x		obs_n=9;exp_n=1.72
+motif_enrichment	Clstr451_L1a_ABC	absent_SD_pct	94	74.47	85.91	0.87x		obs_n=70;exp_n=80.76
+motif_enrichment	Clstr099_L1b_ABC	GGTGA_pct	307	8.47	2.96	2.86x		obs_n=26;exp_n=9.10
+motif_enrichment	Clstr099_L1b_ABC	AGGAG_pct	307	10.42	4.29	2.43x		obs_n=32;exp_n=13.16
+motif_enrichment	Clstr099_L1b_ABC	GGAGG_pct	307	7.17	2.70	2.65x		obs_n=22;exp_n=8.30
+motif_enrichment	Clstr099_L1b_ABC	absent_SD_pct	307	61.56	80.55	0.76x		obs_n=189;exp_n=247.28
+motif_enrichment	Clstr099_CAB	GGTGA_pct	206	5.34	2.19	2.43x		obs_n=11;exp_n=4.52
+motif_enrichment	Clstr099_CAB	AGGAG_pct	206	1.46	7.26	0.20x		obs_n=3;exp_n=14.96
+motif_enrichment	Clstr099_CAB	GGAGG_pct	206	3.40	9.52	0.36x		obs_n=7;exp_n=19.62
+motif_enrichment	Clstr099_CAB	absent_SD_pct	206	62.14	64.89	0.96x		obs_n=128;exp_n=133.68
+motif_enrichment	Clstr006_ABC	GGTGA_pct	1988	2.82	1.36	2.08x		obs_n=56;exp_n=26.96
+motif_enrichment	Clstr006_ABC	AGGAG_pct	1988	7.80	4.75	1.64x		obs_n=155;exp_n=94.50
+motif_enrichment	Clstr006_ABC	GGAGG_pct	1988	2.97	2.20	1.35x		obs_n=59;exp_n=43.72
+motif_enrichment	Clstr006_ABC	absent_SD_pct	1988	72.48	82.45	0.88x		obs_n=1441;exp_n=1639.06
+motif_enrichment	Clstr006_CAB	GGTGA_pct	2248	6.49	2.81	2.31x		obs_n=146;exp_n=63.18
+motif_enrichment	Clstr006_CAB	AGGAG_pct	2248	11.25	5.70	1.98x		obs_n=253;exp_n=128.10
+motif_enrichment	Clstr006_CAB	GGAGG_pct	2248	13.21	4.66	2.83x		obs_n=297;exp_n=104.86
+motif_enrichment	Clstr006_CAB	absent_SD_pct	2248	61.25	73.33	0.84x		obs_n=1377;exp_n=1648.52
+parity_test	REP90_ABC_vs_CAB	GGTGA_pct	1360	7.51	7.48	0.03pp	1.00	A-B-C n=812 vs C-A-B n=548
+parity_test	REP90_ABC_vs_CAB	AGGAG_pct	1360	9.11	8.39	0.72pp	0.70	A-B-C n=812 vs C-A-B n=548
+parity_test	REP90_ABC_vs_CAB	absent_SD_pct	1360	69.83	63.32	+6.51pp	0.013	C-A-B is more SD-positive
+turner2004_dG	SG025_ABC_ORF1	dG_bac_kcal_mol	47	-2.76	-2.34	-0.42	4.25e-02	50x Altschul-Erickson dinucleotide shuffle
+turner2004_dG	SG025_ABC_ORF1	dG_arc_kcal_mol	47	-1.61	-1.25	-0.36	7.31e-01	50x dinucleotide shuffle
+turner2004_dG	SG025_ABC_ORF_mid	dG_bac_kcal_mol	42	-1.75	-1.66	-0.09	4.91e-01	50x dinucleotide shuffle
+turner2004_dG	SG025_ABC_ORF_mid	dG_arc_kcal_mol	42	-1.64	-1.00	-0.64	1.17e-02	50x dinucleotide shuffle
+turner2004_dG	SG025_ABC_RdRp	dG_bac_kcal_mol	50	-2.61	-2.22	-0.39	6.22e-01	50x dinucleotide shuffle
+turner2004_dG	SG025_ABC_RdRp	dG_arc_kcal_mol	50	-2.08	-1.32	-0.76	2.32e-01	50x dinucleotide shuffle
+turner2004_dG	SG025_CAB_ORF1	dG_bac_kcal_mol	176	-2.49	-1.74	-0.75	6.39e-09	50x dinucleotide shuffle
+turner2004_dG	SG025_CAB_ORF1	dG_arc_kcal_mol	176	-1.18	-0.79	-0.39	7.20e-01	50x dinucleotide shuffle
+turner2004_dG	SG025_CAB_ORF_mid	dG_bac_kcal_mol	266	-4.39	-3.24	-1.15	9.07e-21	50x dinucleotide shuffle
+turner2004_dG	SG025_CAB_ORF_mid	dG_arc_kcal_mol	266	-1.77	-1.54	-0.22	7.54e-01	50x dinucleotide shuffle
+turner2004_dG	SG025_CAB_RdRp	dG_bac_kcal_mol	267	-3.67	-3.19	-0.48	4.37e-02	50x dinucleotide shuffle
+turner2004_dG	SG025_CAB_RdRp	dG_arc_kcal_mol	267	-2.39	-1.81	-0.58	8.43e-08	50x dinucleotide shuffle

@@ -1,0 +1,1201 @@
+query	decoy	mode	tm_q	tm_t	rmsd	seqId_ali	L_q	L_t	L_ali	desc
+L1_core_1_544	10LI_A	seq	0.2497	0.281	7.6	0.05	544	462	222	Diaminopimelate decarboxylase
+L1_core_1_544	10LI_A	mm6	0.3862	0.4365	6.96	0.062	544	462	322	Diaminopimelate decarboxylase
+L1_core_1_544	11KO_A	seq	0.2552	0.2599	8.37	0.065	544	530	245	Phosphoenolpyruvate carboxykinase (ATP)
+L1_core_1_544	11KO_A	mm6	0.4618	0.4711	7.02	0.062	544	530	384	Phosphoenolpyruvate carboxykinase (ATP)
+L1_core_1_544	1ACO_A	seq	0.2511	0.1962	7.73	0.058	544	753	223	ACONITASE
+L1_core_1_544	1ACO_A	mm6	0.4968	0.3831	6.74	0.065	544	753	400	ACONITASE
+L1_core_1_544	1AOP_A	seq	0.2353	0.268	7.17	0.07	544	456	201	SULFITE REDUCTASE HEMOPROTEIN
+L1_core_1_544	1AOP_A	mm6	0.3761	0.4299	6.7	0.042	544	456	307	SULFITE REDUCTASE HEMOPROTEIN
+L1_core_1_544	1B4V_A	seq	0.235	0.2513	7.39	0.045	544	498	201	PROTEIN (CHOLESTEROL OXIDASE)
+L1_core_1_544	1B4V_A	mm6	0.4551	0.4876	6.77	0.052	544	498	367	PROTEIN (CHOLESTEROL OXIDASE)
+L1_core_1_544	1BFD_A	seq	0.2335	0.2402	7.83	0.085	544	523	213	BENZOYLFORMATE DECARBOXYLASE
+L1_core_1_544	1BFD_A	mm6	0.4453	0.459	6.83	0.069	544	523	364	BENZOYLFORMATE DECARBOXYLASE
+L1_core_1_544	1C82_A	seq	0.2572	0.2092	7.98	0.068	544	719	236	HYALURONATE LYASE
+L1_core_1_544	1C82_A	mm6	0.4434	0.3576	7.22	0.069	544	719	377	HYALURONATE LYASE
+L1_core_1_544	1CF9_A	seq	0.242	0.196	8.27	0.07	544	727	229	PROTEIN (CATALASE HPII)
+L1_core_1_544	1CF9_A	mm6	0.4319	0.3446	7.19	0.069	544	727	363	PROTEIN (CATALASE HPII)
+L1_core_1_544	1CJC_A	seq	0.2034	0.2318	7.54	0.073	544	455	179	PROTEIN (ADRENODOXIN REDUCTASE)
+L1_core_1_544	1CJC_A	mm6	0.3673	0.419	7.23	0.051	544	455	315	PROTEIN (ADRENODOXIN REDUCTASE)
+L1_core_1_544	1E0T_A	seq	0.2211	0.2557	7.28	0.079	544	446	191	Pyruvate kinase
+L1_core_1_544	1E0T_A	mm6	0.3911	0.4559	6.55	0.087	544	446	312	Pyruvate kinase
+L1_core_1_544	1EU1_A	seq	0.2578	0.2008	8.07	0.062	544	767	243	DIMETHYL SULFOXIDE REDUCTASE
+L1_core_1_544	1EU1_A	mm6	0.4746	0.363	7.08	0.06	544	767	398	DIMETHYL SULFOXIDE REDUCTASE
+L1_core_1_544	1F0I_A	seq	0.2791	0.2987	7.42	0.07	544	496	244	PHOSPHOLIPASE D
+L1_core_1_544	1F0I_A	mm6	0.4236	0.4542	7.17	0.059	544	496	357	PHOSPHOLIPASE D
+L1_core_1_544	1GKP_A	seq	0.2968	0.3367	7.3	0.047	544	458	256	HYDANTOINASE
+L1_core_1_544	1GKP_A	mm6	0.4475	0.5102	6.66	0.061	544	458	363	HYDANTOINASE
+L1_core_1_544	1HDH_A	seq	0.2696	0.2771	7.23	0.066	544	525	226	Arylsulfatase
+L1_core_1_544	1HDH_A	mm6	0.4634	0.4765	6.61	0.065	544	525	368	Arylsulfatase
+L1_core_1_544	1HM2_A	seq	0.2652	0.2269	7.77	0.074	544	674	243	CHONDROITINASE AC
+L1_core_1_544	1HM2_A	mm6	0.4183	0.3547	7.19	0.059	544	674	354	CHONDROITINASE AC
+L1_core_1_544	1I19_A	seq	0.2547	0.2558	7.48	0.073	544	541	220	CHOLESTEROL OXIDASE
+L1_core_1_544	1I19_A	mm6	0.4524	0.4544	6.89	0.072	544	541	374	CHOLESTEROL OXIDASE
+L1_core_1_544	1K2Y_X	seq	0.2257	0.2543	7.88	0.062	544	459	208	phosphomannomutase
+L1_core_1_544	1K2Y_X	mm6	0.3666	0.4149	7.6	0.065	544	459	324	phosphomannomutase
+L1_core_1_544	1KWG_A	seq	0.3122	0.2751	7.4	0.074	544	644	272	BETA-GALACTOSIDASE
+L1_core_1_544	1KWG_A	mm6	0.5313	0.4653	6.65	0.063	544	644	429	BETA-GALACTOSIDASE
+L1_core_1_544	1L1L_A	seq	0.2607	0.2112	7.65	0.052	544	717	229	RIBONUCLEOSIDE TRIPHOSPHATE REDUCTASE
+L1_core_1_544	1L1L_A	mm6	0.4881	0.3944	7.29	0.087	544	717	416	RIBONUCLEOSIDE TRIPHOSPHATE REDUCTASE
+L1_core_1_544	1LF6_A	seq	0.2557	0.2176	7.73	0.057	544	674	227	glucoamylase
+L1_core_1_544	1LF6_A	mm6	0.4092	0.3471	7.29	0.052	544	674	349	glucoamylase
+L1_core_1_544	1MO9_A	seq	0.2768	0.2847	8.49	0.058	544	522	275	orf3
+L1_core_1_544	1MO9_A	mm6	0.3991	0.4112	7.74	0.069	544	522	361	orf3
+L1_core_1_544	1PN0_A	seq	0.2644	0.2316	7.91	0.045	544	652	243	Phenol 2-monooxygenase
+L1_core_1_544	1PN0_A	mm6	0.4972	0.4314	6.91	0.059	544	652	407	Phenol 2-monooxygenase
+L1_core_1_544	1R7A_A	seq	0.2539	0.2682	8.04	0.077	544	504	234	sucrose phosphorylase
+L1_core_1_544	1R7A_A	mm6	0.4843	0.5136	6.93	0.055	544	504	398	sucrose phosphorylase
+L1_core_1_544	1RM6_A	seq	0.2941	0.2294	7.82	0.056	544	761	268	4-hydroxybenzoyl-CoA reductase alpha subunit
+L1_core_1_544	1RM6_A	mm6	0.519	0.401	7.23	0.072	544	761	444	4-hydroxybenzoyl-CoA reductase alpha subunit
+L1_core_1_544	1SY7_A	seq	0.2382	0.1974	7.3	0.039	544	698	207	Catalase 1
+L1_core_1_544	1SY7_A	mm6	0.4312	0.3557	7.01	0.039	544	698	361	Catalase 1
+L1_core_1_544	1T1E_A	seq	0.2301	0.2333	7.74	0.059	544	534	204	kumamolisin
+L1_core_1_544	1T1E_A	mm6	0.4558	0.4624	6.95	0.07	544	534	373	kumamolisin
+L1_core_1_544	1UKV_G	seq	0.2278	0.2669	6.86	0.032	544	442	186	Secretory pathway GDP dissociation inhibitor
+L1_core_1_544	1UKV_G	mm6	0.3943	0.4624	6.72	0.044	544	442	319	Secretory pathway GDP dissociation inhibitor
+L1_core_1_544	1VPB_A	seq	0.2153	0.2529	7.57	0.021	544	437	188	putative modulator of DNA gyrase
+L1_core_1_544	1VPB_A	mm6	0.4133	0.4893	6.61	0.048	544	437	331	putative modulator of DNA gyrase
+L1_core_1_544	1VR5_A	seq	0.2438	0.2463	8.07	0.04	544	536	227	oligopeptide ABC transporter, periplasmic oligopeptide-binding protein
+L1_core_1_544	1VR5_A	mm6	0.4154	0.4201	7.23	0.048	544	536	351	oligopeptide ABC transporter, periplasmic oligopeptide-binding protein
+L1_core_1_544	1W4X_A	seq	0.263	0.267	7.27	0.049	544	533	226	PHENYLACETONE MONOOXYGENASE
+L1_core_1_544	1W4X_A	mm6	0.4583	0.4656	6.75	0.056	544	533	372	PHENYLACETONE MONOOXYGENASE
+L1_core_1_544	1W99_A	seq	0.226	0.2217	7.54	0.071	544	558	196	PESTICIDIAL CRYSTAL PROTEIN CRY4BA
+L1_core_1_544	1W99_A	mm6	0.4496	0.441	7.4	0.067	544	558	387	PESTICIDIAL CRYSTAL PROTEIN CRY4BA
+L1_core_1_544	1WZA_A	seq	0.2282	0.2466	7.85	0.038	544	488	208	alpha-amylase A
+L1_core_1_544	1WZA_A	mm6	0.396	0.4299	7.15	0.048	544	488	333	alpha-amylase A
+L1_core_1_544	1ZK7_A	seq	0.265	0.2948	7.85	0.049	544	467	245	Mercuric reductase
+L1_core_1_544	1ZK7_A	mm6	0.3898	0.4362	7.14	0.066	544	467	334	Mercuric reductase
+L1_core_1_544	1ZR6_A	seq	0.2392	0.262	7.74	0.028	544	479	216	glucooligosaccharide oxidase
+L1_core_1_544	1ZR6_A	mm6	0.418	0.4602	6.95	0.066	544	479	348	glucooligosaccharide oxidase
+L1_core_1_544	20XY_A	seq	0.2224	0.2488	7.53	0.051	544	465	198	Putative FAD-dependent oxidase
+L1_core_1_544	20XY_A	mm6	0.4164	0.4685	6.91	0.072	544	465	346	Putative FAD-dependent oxidase
+L1_core_1_544	24AI_A	seq	0.2532	0.2305	7.86	0.07	544	618	230	alpha-1,2-glucosidase
+L1_core_1_544	24AI_A	mm6	0.428	0.3882	7.17	0.072	544	618	361	alpha-1,2-glucosidase
+L1_core_1_544	29AJ_D	seq	0.2568	0.2996	6.73	0.048	544	444	209	Mitochondrial amidoxime-reducing component 1,Endolysin
+L1_core_1_544	29AJ_D	mm6	0.4089	0.4786	6.44	0.043	544	444	324	Mitochondrial amidoxime-reducing component 1,Endolysin
+L1_core_1_544	29WA_A	seq	0.2292	0.244	8.12	0.092	544	497	217	Cannabidiolic acid synthase
+L1_core_1_544	29WA_A	mm6	0.4065	0.4355	7.1	0.047	544	497	341	Cannabidiolic acid synthase
+L1_core_1_544	2C61_A	seq	0.223	0.263	7.52	0.075	544	431	199	A-TYPE ATP SYNTHASE NON-CATALYTIC SUBUNIT B
+L1_core_1_544	2C61_A	mm6	0.3325	0.3954	6.94	0.068	544	431	278	A-TYPE ATP SYNTHASE NON-CATALYTIC SUBUNIT B
+L1_core_1_544	2C6C_A	seq	0.2688	0.228	7.99	0.044	544	682	250	GLUTAMATE CARBOXYPEPTIDASE II
+L1_core_1_544	2C6C_A	mm6	0.4854	0.4073	7.18	0.054	544	682	407	GLUTAMATE CARBOXYPEPTIDASE II
+L1_core_1_544	2D5W_A	seq	0.2843	0.264	7.69	0.063	544	602	255	peptide ABC transporter, peptide-binding protein
+L1_core_1_544	2D5W_A	mm6	0.4979	0.4608	7.08	0.062	544	602	418	peptide ABC transporter, peptide-binding protein
+L1_core_1_544	2E7Z_A	seq	0.284	0.2287	7.76	0.047	544	727	255	Acetylene hydratase Ahy
+L1_core_1_544	2E7Z_A	mm6	0.5169	0.4114	6.98	0.042	544	727	426	Acetylene hydratase Ahy
+L1_core_1_544	2EQ6_A	seq	0.2569	0.2895	7.69	0.073	544	460	233	Pyruvate dehydrogenase complex, dihydrolipoamide dehydrogenase E3 component
+L1_core_1_544	2EQ6_A	mm6	0.4026	0.4558	7.1	0.076	544	460	342	Pyruvate dehydrogenase complex, dihydrolipoamide dehydrogenase E3 component
+L1_core_1_544	2EX2_A	seq	0.2626	0.2988	7.23	0.08	544	456	226	Penicillin-binding protein 4
+L1_core_1_544	2EX2_A	mm6	0.413	0.472	6.8	0.08	544	456	339	Penicillin-binding protein 4
+L1_core_1_544	2JAE_A	seq	0.2255	0.248	7.43	0.041	544	478	197	L-AMINO ACID OXIDASE
+L1_core_1_544	2JAE_A	mm6	0.3931	0.4335	6.89	0.04	544	478	326	L-AMINO ACID OXIDASE
+L1_core_1_544	2OSW_A	seq	0.238	0.2797	7.74	0.056	544	433	216	Endoglycoceramidase II
+L1_core_1_544	2OSW_A	mm6	0.3632	0.4255	7.95	0.053	544	433	338	Endoglycoceramidase II
+L1_core_1_544	2QCU_A	seq	0.2425	0.2589	7.04	0.044	544	499	203	Aerobic glycerol-3-phosphate dehydrogenase
+L1_core_1_544	2QCU_A	mm6	0.3981	0.4251	7.03	0.06	544	499	331	Aerobic glycerol-3-phosphate dehydrogenase
+L1_core_1_544	2VRO_A	seq	0.2469	0.2545	7.71	0.062	544	521	226	ALDEHYDE DEHYDROGENASE
+L1_core_1_544	2VRO_A	mm6	0.4534	0.4684	7.04	0.081	544	521	383	ALDEHYDE DEHYDROGENASE
+L1_core_1_544	2WDC_A	seq	0.2651	0.2658	7.82	0.042	544	542	240	SULFUR OXIDATION PROTEIN SOXB
+L1_core_1_544	2WDC_A	mm6	0.4746	0.4759	6.99	0.054	544	542	391	SULFUR OXIDATION PROTEIN SOXB
+L1_core_1_544	2WMF_A	seq	0.262	0.2581	7.53	0.035	544	555	229	FUCOLECTIN-RELATED PROTEIN
+L1_core_1_544	2WMF_A	mm6	0.4682	0.4611	7.05	0.064	544	555	391	FUCOLECTIN-RELATED PROTEIN
+L1_core_1_544	2WVV_A	seq	0.2605	0.3062	7.07	0.059	544	438	219	ALPHA-L-FUCOSIDASE
+L1_core_1_544	2WVV_A	mm6	0.4077	0.4805	6.76	0.084	544	438	333	ALPHA-L-FUCOSIDASE
+L1_core_1_544	2WVX_A	seq	0.2608	0.207	7.4	0.075	544	736	226	PUTATIVE ALPHA-1,2-MANNOSIDASE
+L1_core_1_544	2WVX_A	mm6	0.5028	0.3959	6.93	0.056	544	736	412	PUTATIVE ALPHA-1,2-MANNOSIDASE
+L1_core_1_544	2X41_A	seq	0.2698	0.2192	7.45	0.055	544	715	235	BETA-GLUCOSIDASE
+L1_core_1_544	2X41_A	mm6	0.4709	0.3785	6.51	0.051	544	715	374	BETA-GLUCOSIDASE
+L1_core_1_544	2XEX_A	seq	0.2688	0.2326	7.85	0.053	544	663	246	ELONGATION FACTOR G
+L1_core_1_544	2XEX_A	mm6	0.418	0.3603	7.56	0.076	544	663	368	ELONGATION FACTOR G
+L1_core_1_544	2XSG_A	seq	0.2615	0.2022	7.75	0.068	544	765	234	CCMAN5
+L1_core_1_544	2XSG_A	mm6	0.4874	0.3733	7.21	0.054	544	765	410	CCMAN5
+L1_core_1_544	2YR4_A	seq	0.2564	0.2193	7.93	0.038	544	674	236	Pro-enzyme of L-phenylalanine oxidase
+L1_core_1_544	2YR4_A	mm6	0.4497	0.3817	7.16	0.055	544	674	382	Pro-enzyme of L-phenylalanine oxidase
+L1_core_1_544	2Z1A_A	seq	0.2642	0.2781	7.66	0.047	544	507	235	5'-nucleotidase
+L1_core_1_544	2Z1A_A	mm6	0.4708	0.4973	6.8	0.034	544	507	381	5'-nucleotidase
+L1_core_1_544	3A9R_A	seq	0.2676	0.2523	7.56	0.072	544	589	237	D-arabinose isomerase
+L1_core_1_544	3A9R_A	mm6	0.4471	0.4217	7.72	0.067	544	589	401	D-arabinose isomerase
+L1_core_1_544	3AII_A	seq	0.2068	0.2347	7.5	0.032	544	455	185	Glutamyl-tRNA synthetase
+L1_core_1_544	3AII_A	mm6	0.3123	0.356	7.08	0.049	544	455	266	Glutamyl-tRNA synthetase
+L1_core_1_544	3AMK_A	seq	0.3093	0.2631	7.43	0.041	544	675	271	Os06g0726400 protein
+L1_core_1_544	3AMK_A	mm6	0.4729	0.3999	6.82	0.059	544	675	389	Os06g0726400 protein
+L1_core_1_544	3BDF_A	seq	0.2481	0.2944	6.64	0.059	544	434	202	Alkaline phosphatase
+L1_core_1_544	3BDF_A	mm6	0.3742	0.4444	6.67	0.079	544	434	303	Alkaline phosphatase
+L1_core_1_544	3CTZ_A	seq	0.2631	0.2395	7.73	0.073	544	617	234	Xaa-Pro aminopeptidase 1
+L1_core_1_544	3CTZ_A	mm6	0.3868	0.3512	7.14	0.067	544	617	326	Xaa-Pro aminopeptidase 1
+L1_core_1_544	3D3I_A	seq	0.272	0.2122	7.61	0.053	544	758	243	Uncharacterized protein ygjK
+L1_core_1_544	3D3I_A	mm6	0.4402	0.3392	7.0	0.06	544	758	365	Uncharacterized protein ygjK
+L1_core_1_544	3EH1_A	seq	0.3187	0.2539	7.56	0.049	544	737	283	Protein transport protein Sec24B
+L1_core_1_544	3EH1_A	mm6	0.4743	0.3761	7.33	0.061	544	737	409	Protein transport protein Sec24B
+L1_core_1_544	3FG1_A	seq	0.2856	0.2407	7.46	0.052	544	684	252	Allene oxide synthase-lipoxygenase protein
+L1_core_1_544	3FG1_A	mm6	0.4727	0.3952	6.83	0.059	544	684	388	Allene oxide synthase-lipoxygenase protein
+L1_core_1_544	3FOT_A	seq	0.2378	0.2505	8.05	0.067	544	505	224	15-O-acetyltransferase
+L1_core_1_544	3FOT_A	mm6	0.4084	0.4313	7.36	0.056	544	505	357	15-O-acetyltransferase
+L1_core_1_544	3HN7_A	seq	0.2384	0.2611	7.66	0.024	544	480	212	UDP-N-acetylmuramate-L-alanine ligase
+L1_core_1_544	3HN7_A	mm6	0.4198	0.4609	7.09	0.031	544	480	355	UDP-N-acetylmuramate-L-alanine ligase
+L1_core_1_544	3KP1_A	seq	0.2261	0.1812	7.38	0.077	544	726	195	D-ornithine aminomutase E component
+L1_core_1_544	3KP1_A	mm6	0.361	0.2886	7.19	0.066	544	726	305	D-ornithine aminomutase E component
+L1_core_1_544	3KT7_A	seq	0.2723	0.2671	7.24	0.043	544	558	232	PKHD-type hydroxylase TPA1
+L1_core_1_544	3KT7_A	mm6	0.4162	0.4082	6.93	0.049	544	558	344	PKHD-type hydroxylase TPA1
+L1_core_1_544	3MP6_A	seq	0.2339	0.2451	8.33	0.079	544	508	227	Maltose-binding periplasmic protein,LINKER,SAGA-associated factor 29
+L1_core_1_544	3MP6_A	mm6	0.4148	0.4362	7.48	0.105	544	508	363	Maltose-binding periplasmic protein,LINKER,SAGA-associated factor 29
+L1_core_1_544	3N75_A	seq	0.268	0.2167	6.82	0.05	544	711	218	Lysine decarboxylase, inducible
+L1_core_1_544	3N75_A	mm6	0.4935	0.3998	6.94	0.064	544	711	406	Lysine decarboxylase, inducible
+L1_core_1_544	3NYQ_A	seq	0.2377	0.2687	7.28	0.053	544	460	206	Malonyl-CoA Ligase
+L1_core_1_544	3NYQ_A	mm6	0.415	0.471	6.71	0.071	544	460	340	Malonyl-CoA Ligase
+L1_core_1_544	3O3U_N	seq	0.2484	0.2368	7.29	0.047	544	580	215	Maltose-binding periplasmic protein, Advanced glycosylation end product-specific
+L1_core_1_544	3O3U_N	mm6	0.403	0.3836	6.87	0.066	544	580	333	Maltose-binding periplasmic protein, Advanced glycosylation end product-specific
+L1_core_1_544	3PFE_A	seq	0.2354	0.2615	7.48	0.087	544	471	207	Succinyl-diaminopimelate desuccinylase
+L1_core_1_544	3PFE_A	mm6	0.4538	0.5073	6.62	0.08	544	471	364	Succinyl-diaminopimelate desuccinylase
+L1_core_1_544	3RQT_A	seq	0.2298	0.2563	7.36	0.069	544	467	203	Putative uncharacterized protein
+L1_core_1_544	3RQT_A	mm6	0.3937	0.4411	7.08	0.069	544	467	332	Putative uncharacterized protein
+L1_core_1_544	3SGG_A	seq	0.2587	0.2706	7.56	0.048	544	512	228	Hypothetical hydrolase
+L1_core_1_544	3SGG_A	mm6	0.4172	0.4367	7.32	0.09	544	512	355	Hypothetical hydrolase
+L1_core_1_544	3UDF_A	seq	0.2104	0.1973	8.44	0.034	544	596	203	Penicillin-binding protein 1a
+L1_core_1_544	3UDF_A	mm6	0.4443	0.4143	7.21	0.059	544	596	375	Penicillin-binding protein 1a
+L1_core_1_544	3VEN_A	seq	0.2462	0.2379	8.23	0.038	544	571	235	O-carbamoyltransferase TobZ
+L1_core_1_544	3VEN_A	mm6	0.4739	0.4565	7.02	0.053	544	571	394	O-carbamoyltransferase TobZ
+L1_core_1_544	3VNY_A	seq	0.2655	0.2979	7.05	0.062	544	466	224	beta-GLUCURONIDASE
+L1_core_1_544	3VNY_A	mm6	0.3834	0.429	7.49	0.065	544	466	338	beta-GLUCURONIDASE
+L1_core_1_544	3VTH_A	seq	0.3309	0.2559	6.84	0.089	544	753	270	Hydrogenase maturation factor
+L1_core_1_544	3VTH_A	mm6	0.5573	0.4309	6.77	0.059	544	753	454	Hydrogenase maturation factor
+L1_core_1_544	3WAI_A	seq	0.2386	0.1947	7.23	0.024	544	711	206	Maltose-binding periplasmic protein, Transmembrane oligosaccharyl transferase
+L1_core_1_544	3WAI_A	mm6	0.387	0.3145	6.98	0.028	544	711	324	Maltose-binding periplasmic protein, Transmembrane oligosaccharyl transferase
+L1_core_1_544	3WIR_A	seq	0.2504	0.1953	7.54	0.054	544	756	221	Kojibiose phosphorylase
+L1_core_1_544	3WIR_A	mm6	0.4589	0.3547	7.2	0.083	544	756	385	Kojibiose phosphorylase
+L1_core_1_544	3WMT_A	seq	0.2203	0.2333	7.5	0.041	544	503	195	Probable feruloyl esterase B-1
+L1_core_1_544	3WMT_A	mm6	0.4687	0.4976	6.93	0.044	544	503	386	Probable feruloyl esterase B-1
+L1_core_1_544	3ZMR_A	seq	0.2368	0.2641	7.3	0.063	544	469	205	CELLULASE (GLYCOSYL HYDROLASE FAMILY 5)
+L1_core_1_544	3ZMR_A	mm6	0.3687	0.4129	6.74	0.056	544	469	301	CELLULASE (GLYCOSYL HYDROLASE FAMILY 5)
+L1_core_1_544	3ZSS_A	seq	0.2607	0.2288	7.74	0.098	544	649	235	PUTATIVE GLUCANOHYDROLASE PEP1A
+L1_core_1_544	3ZSS_A	mm6	0.4547	0.3971	6.98	0.079	544	649	381	PUTATIVE GLUCANOHYDROLASE PEP1A
+L1_core_1_544	3ZTV_A	seq	0.2408	0.2345	8.38	0.056	544	565	233	NAD NUCLEOTIDASE
+L1_core_1_544	3ZTV_A	mm6	0.4173	0.4055	7.34	0.07	544	565	356	NAD NUCLEOTIDASE
+L1_core_1_544	3ZYZ_A	seq	0.2748	0.2268	8.29	0.041	544	713	266	BETA-D-GLUCOSIDE GLUCOHYDROLASE
+L1_core_1_544	3ZYZ_A	mm6	0.5427	0.4392	6.92	0.096	544	713	448	BETA-D-GLUCOSIDE GLUCOHYDROLASE
+L1_core_1_544	4BQ2_A	seq	0.2716	0.2139	7.3	0.076	544	746	236	B-AGARASE
+L1_core_1_544	4BQ2_A	mm6	0.4826	0.3754	6.54	0.073	544	746	386	B-AGARASE
+L1_core_1_544	4C1O_A	seq	0.2625	0.2179	7.93	0.037	544	702	242	BETA-XYLOSIDASE
+L1_core_1_544	4C1O_A	mm6	0.4279	0.3529	7.35	0.046	544	702	372	BETA-XYLOSIDASE
+L1_core_1_544	4CLF_A	seq	0.227	0.2566	7.38	0.061	544	461	196	ADENYLATE CYCLASE TYPE 10
+L1_core_1_544	4CLF_A	mm6	0.4011	0.4551	6.8	0.058	544	461	328	ADENYLATE CYCLASE TYPE 10
+L1_core_1_544	4CW4_A	seq	0.2837	0.2526	7.95	0.053	544	639	263	BETA-KETOACYL SYNTHASE
+L1_core_1_544	4CW4_A	mm6	0.4005	0.3538	7.11	0.051	544	639	336	BETA-KETOACYL SYNTHASE
+L1_core_1_544	4EDQ_A	seq	0.2338	0.2559	7.02	0.056	544	483	195	Maltose-binding periplasmic protein,Myosin-binding protein C, cardiac-type chime
+L1_core_1_544	4EDQ_A	mm6	0.3663	0.4017	6.87	0.064	544	483	298	Maltose-binding periplasmic protein,Myosin-binding protein C, cardiac-type chime
+L1_core_1_544	4EXK_A	seq	0.2269	0.2507	7.43	0.04	544	475	198	Maltose-binding periplasmic protein, uncharacterized protein chimera
+L1_core_1_544	4EXK_A	mm6	0.3877	0.4281	7.43	0.035	544	475	339	Maltose-binding periplasmic protein, uncharacterized protein chimera
+L1_core_1_544	4F23_A	seq	0.1984	0.2082	7.38	0.052	544	509	174	Hemagglutinin
+L1_core_1_544	4F23_A	mm6	0.2976	0.3127	7.35	0.047	544	509	256	Hemagglutinin
+L1_core_1_544	4F4H_A	seq	0.2188	0.22	7.58	0.047	544	540	192	Glutamine dependent NAD+ synthetase
+L1_core_1_544	4F4H_A	mm6	0.398	0.4002	7.26	0.035	544	540	339	Glutamine dependent NAD+ synthetase
+L1_core_1_544	4FNV_A	seq	0.2604	0.2254	7.53	0.066	544	659	229	Heparinase III protein, heparitin sulfate lyase
+L1_core_1_544	4FNV_A	mm6	0.4744	0.4081	6.75	0.057	544	659	386	Heparinase III protein, heparitin sulfate lyase
+L1_core_1_544	4FUQ_A	seq	0.2406	0.2557	7.76	0.079	544	501	214	Malonyl CoA synthetase
+L1_core_1_544	4FUQ_A	mm6	0.4358	0.4644	6.79	0.076	544	501	354	Malonyl CoA synthetase
+L1_core_1_544	4IDH_A	seq	0.2278	0.2613	7.22	0.071	544	451	196	Gene 2 protein
+L1_core_1_544	4IDH_A	mm6	0.374	0.4317	6.46	0.064	544	451	299	Gene 2 protein
+L1_core_1_544	4JN3_A	seq	0.2302	0.265	7.82	0.043	544	446	210	CDA peptide synthetase I
+L1_core_1_544	4JN3_A	mm6	0.4002	0.4641	7.16	0.038	544	446	338	CDA peptide synthetase I
+L1_core_1_544	4K35_A	seq	0.2314	0.1888	8.16	0.064	544	719	218	glycoside hydrolase family 81 endo-beta-1,3-glucanase
+L1_core_1_544	4K35_A	mm6	0.4916	0.3964	7.42	0.055	544	719	422	glycoside hydrolase family 81 endo-beta-1,3-glucanase
+L1_core_1_544	4KRG_A	seq	0.2193	0.2463	6.71	0.055	544	466	181	Phosphoethanolamine N-methyltransferase 1
+L1_core_1_544	4KRG_A	mm6	0.3908	0.4404	6.61	0.045	544	466	314	Phosphoethanolamine N-methyltransferase 1
+L1_core_1_544	4NEI_A	seq	0.2559	0.2119	8.13	0.083	544	705	240	alginate lyase
+L1_core_1_544	4NEI_A	mm6	0.436	0.3577	7.29	0.064	544	705	375	alginate lyase
+L1_core_1_544	4PLP_A	seq	0.2317	0.2561	7.19	0.045	544	475	198	Homospermidine synthase
+L1_core_1_544	4PLP_A	mm6	0.364	0.402	7.32	0.044	544	475	315	Homospermidine synthase
+L1_core_1_544	4RF6_A	seq	0.2537	0.2117	7.75	0.069	544	696	231	Arginine kinase
+L1_core_1_544	4RF6_A	mm6	0.4139	0.342	7.09	0.069	544	696	347	Arginine kinase
+L1_core_1_544	4UCF_A	seq	0.3219	0.2719	7.6	0.052	544	682	286	BETA-GALACTOSIDASE
+L1_core_1_544	4UCF_A	mm6	0.5251	0.44	6.74	0.049	544	682	429	BETA-GALACTOSIDASE
+L1_core_1_544	4V2X_A	seq	0.2541	0.2577	7.47	0.05	544	534	219	ENDO-BETA-1,4-GLUCANASE (CELLULASE B)
+L1_core_1_544	4V2X_A	mm6	0.4217	0.4278	6.87	0.038	544	534	343	ENDO-BETA-1,4-GLUCANASE (CELLULASE B)
+L1_core_1_544	4YZP_A	seq	0.2431	0.2554	7.38	0.057	544	509	210	Cellulose hydrolase
+L1_core_1_544	4YZP_A	mm6	0.4121	0.4337	6.76	0.065	544	509	336	Cellulose hydrolase
+L1_core_1_544	5AED_A	seq	0.2951	0.2511	7.68	0.073	544	674	262	ALPHA-GLUCOSIDASE YIHQ
+L1_core_1_544	5AED_A	mm6	0.5101	0.4321	7.07	0.054	544	674	426	ALPHA-GLUCOSIDASE YIHQ
+L1_core_1_544	5AWH_A	seq	0.2701	0.2096	7.58	0.025	544	759	237	Uncharacterized protein
+L1_core_1_544	5AWH_A	mm6	0.4461	0.3441	7.18	0.056	544	759	376	Uncharacterized protein
+L1_core_1_544	5BV9_A	seq	0.2837	0.2348	7.78	0.043	544	701	255	Cellulose 1,4-beta-cellobiosidase
+L1_core_1_544	5BV9_A	mm6	0.4822	0.3953	7.09	0.062	544	701	400	Cellulose 1,4-beta-cellobiosidase
+L1_core_1_544	5C9I_A	seq	0.2554	0.1975	7.93	0.073	544	768	233	Protein related to penicillin acylase
+L1_core_1_544	5C9I_A	mm6	0.4974	0.3803	7.18	0.076	544	768	419	Protein related to penicillin acylase
+L1_core_1_544	5ERX_A	seq	0.2473	0.2599	7.67	0.054	544	508	221	2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase
+L1_core_1_544	5ERX_A	mm6	0.4228	0.4448	7.56	0.076	544	508	370	2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase
+L1_core_1_544	5FQE_A	seq	0.2629	0.2508	7.33	0.043	544	580	230	BETA-N-ACETYLGALACTOSAMINIDASE
+L1_core_1_544	5FQE_A	mm6	0.4023	0.3836	7.78	0.053	544	580	360	BETA-N-ACETYLGALACTOSAMINIDASE
+L1_core_1_544	5G2V_A	seq	0.2644	0.2841	7.38	0.061	544	494	228	N-ACETYLGLUCOSAMINE-6-SULFATASE
+L1_core_1_544	5G2V_A	mm6	0.4397	0.4726	7.43	0.048	544	494	378	N-ACETYLGLUCOSAMINE-6-SULFATASE
+L1_core_1_544	5G5G_C	seq	0.2961	0.2376	7.61	0.057	544	731	265	PUTATIVE XANTHINE DEHYDROGENASE YAGS FAD-BINDING SUBUNIT
+L1_core_1_544	5G5G_C	mm6	0.5154	0.4102	6.96	0.072	544	731	432	PUTATIVE XANTHINE DEHYDROGENASE YAGS FAD-BINDING SUBUNIT
+L1_core_1_544	5HAX_A	seq	0.2339	0.193	7.48	0.03	544	698	202	Nucleoporin NUP170
+L1_core_1_544	5HAX_A	mm6	0.5164	0.4228	6.7	0.058	544	698	412	Nucleoporin NUP170
+L1_core_1_544	5IFI_A	seq	0.2881	0.2526	7.84	0.08	544	650	261	Acetyl-coenzyme A synthetase
+L1_core_1_544	5IFI_A	mm6	0.4855	0.4231	6.92	0.069	544	650	403	Acetyl-coenzyme A synthetase
+L1_core_1_544	5J72_A	seq	0.2629	0.234	7.8	0.058	544	638	240	Putative N-acetylmuramoyl-L-alanine amidase,autolysin cwp6
+L1_core_1_544	5J72_A	mm6	0.4484	0.3971	7.13	0.066	544	638	380	Putative N-acetylmuramoyl-L-alanine amidase,autolysin cwp6
+L1_core_1_544	5KDN_A	seq	0.2185	0.2299	7.6	0.107	544	507	196	F5/8 type C domain protein
+L1_core_1_544	5KDN_A	mm6	0.3579	0.3772	7.11	0.086	544	507	304	F5/8 type C domain protein
+L1_core_1_544	5LHJ_A	seq	0.2216	0.2537	7.7	0.035	544	449	202	Leucine aminopeptidase 2, chloroplastic
+L1_core_1_544	5LHJ_A	mm6	0.3119	0.3585	7.33	0.051	544	449	272	Leucine aminopeptidase 2, chloroplastic
+L1_core_1_544	5M41_A	seq	0.2407	0.1968	7.78	0.06	544	712	216	Nigritoxine
+L1_core_1_544	5M41_A	mm6	0.3917	0.3179	7.22	0.06	544	712	331	Nigritoxine
+L1_core_1_544	5M45_A	seq	0.2644	0.2049	7.49	0.073	544	762	233	Acetone carboxylase alpha subunit
+L1_core_1_544	5M45_A	mm6	0.4838	0.3707	6.83	0.068	544	762	396	Acetone carboxylase alpha subunit
+L1_core_1_544	5MZN_A	seq	0.2718	0.2291	7.17	0.051	544	682	234	Helicase SEN1,Helicase SEN1
+L1_core_1_544	5MZN_A	mm6	0.4608	0.3863	6.75	0.053	544	682	377	Helicase SEN1,Helicase SEN1
+L1_core_1_544	5NO8_A	seq	0.2473	0.2121	7.84	0.027	544	669	223	BACCELL_00875
+L1_core_1_544	5NO8_A	mm6	0.4849	0.4129	6.79	0.058	544	669	399	BACCELL_00875
+L1_core_1_544	5U47_A	seq	0.2496	0.2097	7.3	0.074	544	684	215	Penicillin binding protein 2X
+L1_core_1_544	5U47_A	mm6	0.481	0.401	6.62	0.073	544	684	385	Penicillin binding protein 2X
+L1_core_1_544	5UBL_A	seq	0.2668	0.2172	8.04	0.057	544	718	245	Acyl-homoserine lactone acylase PvdQ
+L1_core_1_544	5UBL_A	mm6	0.465	0.3748	7.08	0.067	544	718	390	Acyl-homoserine lactone acylase PvdQ
+L1_core_1_544	5UPI_A	seq	0.2658	0.2092	7.84	0.049	544	752	243	BH0236 protein
+L1_core_1_544	5UPI_A	mm6	0.4341	0.3383	7.61	0.061	544	752	377	BH0236 protein
+L1_core_1_544	5X7N_A	seq	0.2084	0.2423	7.28	0.067	544	443	179	Diaminopimelate decarboxylase
+L1_core_1_544	5X7N_A	mm6	0.3606	0.4226	6.65	0.062	544	443	289	Diaminopimelate decarboxylase
+L1_core_1_544	5XB7_A	seq	0.3128	0.2629	7.48	0.047	544	685	274	Beta-galactosidase
+L1_core_1_544	5XB7_A	mm6	0.5308	0.4437	6.9	0.057	544	685	439	Beta-galactosidase
+L1_core_1_544	5XJ1_A	seq	0.2258	0.2567	7.82	0.048	544	453	208	Uncharacterized RNA methyltransferase SP_1029
+L1_core_1_544	5XJ1_A	mm6	0.3663	0.4197	7.05	0.049	544	453	309	Uncharacterized RNA methyltransferase SP_1029
+L1_core_1_544	5Z06_A	seq	0.2362	0.1959	7.5	0.077	544	697	207	BDI_3064 protein
+L1_core_1_544	5Z06_A	mm6	0.4535	0.3732	6.89	0.091	544	697	372	BDI_3064 protein
+L1_core_1_544	5Z99_A	seq	0.2508	0.2736	6.95	0.067	544	485	208	Putative ABC transporter periplasmic binding protein
+L1_core_1_544	5Z99_A	mm6	0.4048	0.4401	7.51	0.07	544	485	357	Putative ABC transporter periplasmic binding protein
+L1_core_1_544	5ZN6_A	seq	0.3057	0.2586	7.69	0.074	544	680	272	Alpha-xylosidase MeXyl31
+L1_core_1_544	5ZN6_A	mm6	0.5323	0.4462	6.65	0.049	544	680	428	Alpha-xylosidase MeXyl31
+L1_core_1_544	6AEK_A	seq	0.2658	0.2157	7.97	0.052	544	726	249	Ectonucleotide pyrophosphatase/phosphodiesterase 1, isoform CRA_d
+L1_core_1_544	6AEK_A	mm6	0.5318	0.4241	6.99	0.045	544	726	440	Ectonucleotide pyrophosphatase/phosphodiesterase 1, isoform CRA_d
+L1_core_1_544	6D2W_A	seq	0.2287	0.191	7.22	0.046	544	687	194	Aryl-phospho-beta-D-glucosidase BglC, GH1 family
+L1_core_1_544	6D2W_A	mm6	0.4387	0.3678	7.68	0.057	544	687	387	Aryl-phospho-beta-D-glucosidase BglC, GH1 family
+L1_core_1_544	6DCR_A	seq	0.2605	0.2311	7.87	0.047	544	639	235	Primosomal protein N'
+L1_core_1_544	6DCR_A	mm6	0.4354	0.3854	7.23	0.056	544	639	373	Primosomal protein N'
+L1_core_1_544	6EJ7_A	seq	0.248	0.2041	7.83	0.054	544	706	223	Xylosyltransferase 1
+L1_core_1_544	6EJ7_A	mm6	0.4146	0.3388	7.25	0.054	544	706	351	Xylosyltransferase 1
+L1_core_1_544	6F91_A	seq	0.2908	0.2305	7.68	0.058	544	740	259	Putative alpha-1,2-mannosidase
+L1_core_1_544	6F91_A	mm6	0.4922	0.387	7.01	0.071	544	740	410	Putative alpha-1,2-mannosidase
+L1_core_1_544	6FOP_A	seq	0.2504	0.2041	7.85	0.061	544	717	228	Glycoside hydrolase family 81
+L1_core_1_544	6FOP_A	mm6	0.4266	0.3468	7.67	0.074	544	717	380	Glycoside hydrolase family 81
+L1_core_1_544	6JOW_A	seq	0.3123	0.2408	7.35	0.052	544	762	268	Beta-galactosidase
+L1_core_1_544	6JOW_A	mm6	0.5497	0.42	6.69	0.068	544	762	442	Beta-galactosidase
+L1_core_1_544	6JP4_A	seq	0.2555	0.1974	7.72	0.078	544	770	232	Alginate lyase
+L1_core_1_544	6JP4_A	mm6	0.4696	0.3586	7.13	0.04	544	770	396	Alginate lyase
+L1_core_1_544	6JWH_A	seq	0.2405	0.2714	7.84	0.041	544	460	218	Nuclear protein localization protein 4
+L1_core_1_544	6JWH_A	mm6	0.371	0.4202	7.28	0.028	544	460	318	Nuclear protein localization protein 4
+L1_core_1_544	6JYZ_A	seq	0.2417	0.2752	7.37	0.038	544	455	211	Putative secreted endoglycosylceramidase
+L1_core_1_544	6JYZ_A	mm6	0.3696	0.4219	7.15	0.07	544	455	315	Putative secreted endoglycosylceramidase
+L1_core_1_544	6KOG_A	seq	0.2547	0.2957	8.05	0.045	544	436	243	Hybrid PKS-NRPS synthetase TAS1
+L1_core_1_544	6KOG_A	mm6	0.4047	0.4756	7.16	0.043	544	436	348	Hybrid PKS-NRPS synthetase TAS1
+L1_core_1_544	6KQS_A	seq	0.2458	0.2236	8.06	0.061	544	620	228	lacto-N-biosidase
+L1_core_1_544	6KQS_A	mm6	0.4605	0.4165	7.25	0.049	544	620	389	lacto-N-biosidase
+L1_core_1_544	6L8S_A	seq	0.2422	0.2124	7.57	0.088	544	650	216	Hemocyanin
+L1_core_1_544	6L8S_A	mm6	0.4754	0.4149	7.6	0.056	544	650	413	Hemocyanin
+L1_core_1_544	6LRF_A	seq	0.2397	0.2054	7.66	0.083	544	671	216	Alr4995 protein
+L1_core_1_544	6LRF_A	mm6	0.455	0.3862	7.14	0.058	544	671	379	Alr4995 protein
+L1_core_1_544	6LU2_A	seq	0.2608	0.2854	7.41	0.061	544	481	228	Substrate binding protein
+L1_core_1_544	6LU2_A	mm6	0.4224	0.4636	6.71	0.066	544	481	346	Substrate binding protein
+L1_core_1_544	6MVR_A	seq	0.2661	0.2107	8.03	0.052	544	750	249	Aldehyde dehydrogenase
+L1_core_1_544	6MVR_A	mm6	0.5028	0.3918	7.15	0.052	544	750	424	Aldehyde dehydrogenase
+L1_core_1_544	6O6J_A	seq	0.2906	0.3075	6.8	0.063	544	505	239	Ion channel CASTOR
+L1_core_1_544	6O6J_A	mm6	0.4701	0.498	6.5	0.061	544	505	376	Ion channel CASTOR
+L1_core_1_544	6PT4_A	seq	0.2777	0.3079	7.59	0.052	544	471	248	exo-2S-iota carrageenan S1 sulfatase
+L1_core_1_544	6PT4_A	mm6	0.443	0.4938	6.72	0.063	544	471	364	exo-2S-iota carrageenan S1 sulfatase
+L1_core_1_544	6PTM_A	seq	0.2872	0.2312	7.81	0.078	544	726	258	Uncharacterized protein
+L1_core_1_544	6PTM_A	mm6	0.5299	0.4242	7.11	0.069	544	726	448	Uncharacterized protein
+L1_core_1_544	6PVF_A	seq	0.262	0.3049	7.26	0.072	544	444	223	FAD monooxygenase
+L1_core_1_544	6PVF_A	mm6	0.4025	0.4702	6.69	0.061	544	444	326	FAD monooxygenase
+L1_core_1_544	6RIM_A	seq	0.1901	0.2214	7.67	0.036	544	441	169	Putative botulinum-like toxin Wo
+L1_core_1_544	6RIM_A	mm6	0.4142	0.4856	6.81	0.056	544	441	340	Putative botulinum-like toxin Wo
+L1_core_1_544	6T85_A	seq	0.217	0.2456	7.69	0.041	544	459	193	Urocanate reductase
+L1_core_1_544	6T85_A	mm6	0.3301	0.3737	7.51	0.052	544	459	291	Urocanate reductase
+L1_core_1_544	6TN6_A	seq	0.2746	0.3089	7.13	0.056	544	465	232	Mannan endo-1,4-beta-mannosidase. Glycosyl Hydrolase family 5
+L1_core_1_544	6TN6_A	mm6	0.3917	0.4405	7.06	0.039	544	465	330	Mannan endo-1,4-beta-mannosidase. Glycosyl Hydrolase family 5
+L1_core_1_544	6V42_A	seq	0.2328	0.261	7.5	0.059	544	466	202	FAD/FMN-containing dehydrogenase
+L1_core_1_544	6V42_A	mm6	0.3993	0.4488	6.84	0.073	544	466	330	FAD/FMN-containing dehydrogenase
+L1_core_1_544	6V5A_A	seq	0.2777	0.26	7.21	0.046	544	594	239	Calcium-activated potassium channel subunit alpha-1
+L1_core_1_544	6V5A_A	mm6	0.4655	0.4349	6.85	0.063	544	594	383	Calcium-activated potassium channel subunit alpha-1
+L1_core_1_544	6WM6_A	seq	0.2342	0.2367	8.23	0.087	544	536	218	Extracellular solute-binding protein, family 5
+L1_core_1_544	6WM6_A	mm6	0.4409	0.4459	7.08	0.068	544	536	370	Extracellular solute-binding protein, family 5
+L1_core_1_544	6YJI_A	seq	0.2145	0.2363	7.32	0.065	544	477	186	FAD-binding PCMH-type domain-containing protein
+L1_core_1_544	6YJI_A	mm6	0.4447	0.4919	6.85	0.074	544	477	364	FAD-binding PCMH-type domain-containing protein
+L1_core_1_544	6ZE2_A	seq	0.2494	0.2361	7.36	0.061	544	585	214	FAD-dependent oxidoreductase
+L1_core_1_544	6ZE2_A	mm6	0.4827	0.4563	6.82	0.058	544	585	395	FAD-dependent oxidoreductase
+L1_core_1_544	7AN1_AAA	seq	0.2519	0.274	7.84	0.077	544	483	233	Arylsulfatase
+L1_core_1_544	7AN1_AAA	mm6	0.4382	0.4792	6.97	0.071	544	483	366	Arylsulfatase
+L1_core_1_544	7CBD_A	seq	0.27	0.3134	7.26	0.077	544	443	234	Exoglucanase A
+L1_core_1_544	7CBD_A	mm6	0.4247	0.4956	6.76	0.08	544	443	349	Exoglucanase A
+L1_core_1_544	7CNP_A	seq	0.3042	0.2982	7.6	0.096	544	559	271	cis-3-hydroxy-L-proline dehydratase
+L1_core_1_544	7CNP_A	mm6	0.477	0.4672	7.06	0.09	544	559	401	cis-3-hydroxy-L-proline dehydratase
+L1_core_1_544	7DCY_A	seq	0.2415	0.2138	8.32	0.07	544	644	229	Ribonuclease R
+L1_core_1_544	7DCY_A	mm6	0.4483	0.3947	7.63	0.061	544	644	394	Ribonuclease R
+L1_core_1_544	7DFQ_A	seq	0.247	0.2815	7.22	0.033	544	457	209	4-O-alpha-L-rhamnosyl-beta-D-glucuronidase
+L1_core_1_544	7DFQ_A	mm6	0.3691	0.4221	6.74	0.047	544	457	298	4-O-alpha-L-rhamnosyl-beta-D-glucuronidase
+L1_core_1_544	7DUP_A	seq	0.2162	0.2221	8.01	0.07	544	524	200	Beta-N-acetylhexosaminidase
+L1_core_1_544	7DUP_A	mm6	0.3535	0.3633	7.77	0.047	544	524	318	Beta-N-acetylhexosaminidase
+L1_core_1_544	7FE3_A	seq	0.239	0.2078	7.84	0.068	544	659	219	Candidate alpha glycoside phosphorylase Glycoside hydrolase family 65
+L1_core_1_544	7FE3_A	mm6	0.3872	0.3362	7.69	0.06	544	659	348	Candidate alpha glycoside phosphorylase Glycoside hydrolase family 65
+L1_core_1_544	7JJ9_A	seq	0.2157	0.2444	7.09	0.039	544	461	180	Zinc-binding lipoprotein AdcA
+L1_core_1_544	7JJ9_A	mm6	0.4182	0.4765	6.34	0.034	544	461	326	Zinc-binding lipoprotein AdcA
+L1_core_1_544	7K4O_A	seq	0.2628	0.2593	7.06	0.058	544	554	223	Carboxylic ester hydrolase
+L1_core_1_544	7K4O_A	mm6	0.4375	0.4315	7.3	0.064	544	554	374	Carboxylic ester hydrolase
+L1_core_1_544	7OUC_AAA	seq	0.2421	0.2476	8.14	0.039	544	527	228	Putative FAD-dependent monooxygenase GrhO5
+L1_core_1_544	7OUC_AAA	mm6	0.4649	0.4764	6.85	0.045	544	527	382	Putative FAD-dependent monooxygenase GrhO5
+L1_core_1_544	7P43_A	seq	0.3193	0.267	7.14	0.089	544	687	271	1,4-alpha-glucan-branching enzyme
+L1_core_1_544	7P43_A	mm6	0.4761	0.3989	7.3	0.056	544	687	411	1,4-alpha-glucan-branching enzyme
+L1_core_1_544	7QE1_A	seq	0.2719	0.2151	7.51	0.046	544	739	237	SN243
+L1_core_1_544	7QE1_A	mm6	0.5085	0.3985	6.65	0.088	544	739	409	SN243
+L1_core_1_544	7REO_A	seq	0.2695	0.21	7.63	0.046	544	755	237	Penicillin G Acylase
+L1_core_1_544	7REO_A	mm6	0.4635	0.3573	6.81	0.061	544	755	377	Penicillin G Acylase
+L1_core_1_544	7SIR_A	seq	0.2502	0.2984	6.7	0.059	544	431	204	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+L1_core_1_544	7SIR_A	mm6	0.3803	0.4544	6.42	0.053	544	431	303	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+L1_core_1_544	7VEQ_A	seq	0.2637	0.2425	7.43	0.082	544	609	232	SPH1118
+L1_core_1_544	7VEQ_A	mm6	0.4173	0.3826	7.0	0.072	544	609	348	SPH1118
+L1_core_1_544	7VKW_A	seq	0.322	0.2644	7.54	0.089	544	705	282	beta-1,2-glucosyltransferase
+L1_core_1_544	7VKW_A	mm6	0.5546	0.4522	6.88	0.075	544	705	454	beta-1,2-glucosyltransferase
+L1_core_1_544	7VX0_A	seq	0.274	0.2343	8.11	0.051	544	674	255	GdmN
+L1_core_1_544	7VX0_A	mm6	0.4894	0.4139	7.02	0.042	544	674	405	GdmN
+L1_core_1_544	7WJ9_A	seq	0.2874	0.2283	7.47	0.057	544	733	247	Alpha-xylosidase
+L1_core_1_544	7WJ9_A	mm6	0.5246	0.414	6.68	0.064	544	733	423	Alpha-xylosidase
+L1_core_1_544	7ZGM_A	seq	0.2615	0.2163	7.75	0.064	544	702	236	Glycoside hydrolase family 92 protein
+L1_core_1_544	7ZGM_A	mm6	0.4661	0.3822	7.02	0.072	544	702	388	Glycoside hydrolase family 92 protein
+L1_core_1_544	7ZNZ_A	seq	0.2747	0.214	7.86	0.072	544	761	250	FucOB, a GH95 family alpha-1,2-fucosidase
+L1_core_1_544	7ZNZ_A	mm6	0.4896	0.3783	7.17	0.038	544	761	418	FucOB, a GH95 family alpha-1,2-fucosidase
+L1_core_1_544	8AC7_A	seq	0.2524	0.2782	7.34	0.028	544	477	218	Keratinase KP1
+L1_core_1_544	8AC7_A	mm6	0.3982	0.4391	7.18	0.044	544	477	339	Keratinase KP1
+L1_core_1_544	8BJH_B	seq	0.2324	0.2462	7.67	0.067	544	502	210	Putative Adenylate cyclase,Profilin-1
+L1_core_1_544	8BJH_B	mm6	0.3495	0.3701	7.73	0.066	544	502	318	Putative Adenylate cyclase,Profilin-1
+L1_core_1_544	8FKL_A	seq	0.2249	0.2368	7.95	0.082	544	506	208	Glucosyltransferase-I
+L1_core_1_544	8FKL_A	mm6	0.4157	0.4392	7.12	0.074	544	506	350	Glucosyltransferase-I
+L1_core_1_544	8K2F_A	seq	0.2497	0.2675	7.43	0.051	544	496	216	Oligosaccharide-releasing beta-N-acetylgalactosaminidase
+L1_core_1_544	8K2F_A	mm6	0.44	0.4732	6.46	0.066	544	496	346	Oligosaccharide-releasing beta-N-acetylgalactosaminidase
+L1_core_1_544	8K2J_A	seq	0.2231	0.2279	7.13	0.059	544	529	188	Oligosaccharide/Monosaccharide-releasing beta-N-acetylgalactosaminidase
+L1_core_1_544	8K2J_A	mm6	0.4276	0.4371	6.53	0.076	544	529	340	Oligosaccharide/Monosaccharide-releasing beta-N-acetylgalactosaminidase
+L1_core_1_544	8ORK_AAA	seq	0.2165	0.245	7.17	0.076	544	460	185	Cyclic 2,3-diphosphoglycerate synthetase
+L1_core_1_544	8ORK_AAA	mm6	0.3336	0.379	6.89	0.055	544	460	274	Cyclic 2,3-diphosphoglycerate synthetase
+L1_core_1_544	8S6L_A	seq	0.1973	0.2327	7.47	0.029	544	433	173	Phthiocerol/phthiodiolone dimycocerosyl transferase
+L1_core_1_544	8S6L_A	mm6	0.3902	0.4642	6.88	0.05	544	433	320	Phthiocerol/phthiodiolone dimycocerosyl transferase
+L1_core_1_544	8ZEX_A	seq	0.2078	0.2432	7.35	0.061	544	438	181	HaloKbp1a
+L1_core_1_544	8ZEX_A	mm6	0.3783	0.4439	7.25	0.068	544	438	324	HaloKbp1a
+L1_core_1_544	9ERQ_A	seq	0.2092	0.2376	7.58	0.07	544	456	186	Acyclic terpene utilization AtuA family protein
+L1_core_1_544	9ERQ_A	mm6	0.3374	0.3836	7.46	0.088	544	456	296	Acyclic terpene utilization AtuA family protein
+L1_core_1_544	9FVT_A	seq	0.2686	0.2781	7.48	0.094	544	519	235	Sulfatase
+L1_core_1_544	9FVT_A	mm6	0.4171	0.4323	7.0	0.075	544	519	347	Sulfatase
+L1_core_1_544	9H92_A	seq	0.2203	0.2474	7.14	0.032	544	466	186	FAD-linked oxidoreductase sorD
+L1_core_1_544	9H92_A	mm6	0.4086	0.4593	6.74	0.081	544	466	335	FAD-linked oxidoreductase sorD
+L1_core_1_544	9JTI_A	seq	0.2674	0.2582	7.87	0.053	544	571	245	NeIle,Leu/Ile/Val-binding protein
+L1_core_1_544	9JTI_A	mm6	0.3986	0.3843	7.04	0.039	544	571	336	NeIle,Leu/Ile/Val-binding protein
+L1_core_1_544	9KP8_A	seq	0.2534	0.3	7.15	0.055	544	431	218	alpha-glucosidase,Beta-cyclopiazonate dehydrogenase
+L1_core_1_544	9KP8_A	mm6	0.3796	0.4534	6.49	0.036	544	431	304	alpha-glucosidase,Beta-cyclopiazonate dehydrogenase
+L1_core_1_544	9LB6_A	seq	0.261	0.2011	8.11	0.049	544	775	244	Trehalose-6-phosphate hydrolase
+L1_core_1_544	9LB6_A	mm6	0.4854	0.3683	7.2	0.037	544	775	410	Trehalose-6-phosphate hydrolase
+L1_core_1_544	9M0B_A	seq	0.3129	0.2388	7.32	0.074	544	773	269	Alpha-agarase
+L1_core_1_544	9M0B_A	mm6	0.5159	0.3927	6.97	0.06	544	773	432	Alpha-agarase
+L1_core_1_544	9O71_A	seq	0.2259	0.2667	6.89	0.059	544	436	187	Phenylpropionate dioxygenase-like ring-hydroxylating dioxygenase large terminal 
+L1_core_1_544	9O71_A	mm6	0.3725	0.4415	6.6	0.06	544	436	299	Phenylpropionate dioxygenase-like ring-hydroxylating dioxygenase large terminal 
+L1_core_1_544	9P47_A	seq	0.2517	0.2472	8.03	0.077	544	558	235	Peptide ABC transporter, peptide-binding protein OppA
+L1_core_1_544	9P47_A	mm6	0.4279	0.4197	7.09	0.061	544	558	360	Peptide ABC transporter, peptide-binding protein OppA
+L1_core_1_544	9QBL_B	seq	0.2402	0.2698	7.55	0.042	544	463	214	Protein argonaute
+L1_core_1_544	9QBL_B	mm6	0.4262	0.4817	6.75	0.052	544	463	349	Protein argonaute
+L1_core_1_544	9SD5_A	seq	0.2681	0.2254	7.85	0.054	544	686	241	Protein-glucosylgalactosylhydroxylysine glucosidase
+L1_core_1_544	9SD5_A	mm6	0.4289	0.358	7.16	0.053	544	686	359	Protein-glucosylgalactosylhydroxylysine glucosidase
+L1_M_120_360	10LI_A	seq	0.252	0.1595	6.97	0.051	241	462	118	Diaminopimelate decarboxylase
+L1_M_120_360	10LI_A	mm6	0.417	0.2575	6.23	0.034	241	462	176	Diaminopimelate decarboxylase
+L1_M_120_360	11KO_A	seq	0.2769	0.1495	5.78	0.093	241	530	108	Phosphoenolpyruvate carboxykinase (ATP)
+L1_M_120_360	11KO_A	mm6	0.41	0.2237	5.67	0.049	241	530	162	Phosphoenolpyruvate carboxykinase (ATP)
+L1_M_120_360	1ACO_A	seq	0.3504	0.1483	6.24	0.053	241	753	151	ACONITASE
+L1_M_120_360	1ACO_A	mm6	0.4402	0.1901	6.31	0.066	241	753	196	ACONITASE
+L1_M_120_360	1AOP_A	seq	0.2941	0.1754	5.26	0.066	241	456	106	SULFITE REDUCTASE HEMOPROTEIN
+L1_M_120_360	1AOP_A	mm6	0.3827	0.2258	4.37	0.047	241	456	129	SULFITE REDUCTASE HEMOPROTEIN
+L1_M_120_360	1B4V_A	seq	0.3403	0.2004	6.09	0.048	241	498	145	PROTEIN (CHOLESTEROL OXIDASE)
+L1_M_120_360	1B4V_A	mm6	0.4779	0.2694	5.57	0.083	241	498	181	PROTEIN (CHOLESTEROL OXIDASE)
+L1_M_120_360	1BFD_A	seq	0.2942	0.1651	5.93	0.057	241	523	122	BENZOYLFORMATE DECARBOXYLASE
+L1_M_120_360	1BFD_A	mm6	0.4806	0.2654	5.83	0.052	241	523	192	BENZOYLFORMATE DECARBOXYLASE
+L1_M_120_360	1C82_A	seq	0.3274	0.1424	6.31	0.079	241	719	140	HYALURONATE LYASE
+L1_M_120_360	1C82_A	mm6	0.5204	0.2229	5.81	0.062	241	719	211	HYALURONATE LYASE
+L1_M_120_360	1CF9_A	seq	0.3391	0.1459	6.12	0.049	241	727	143	PROTEIN (CATALASE HPII)
+L1_M_120_360	1CF9_A	mm6	0.4683	0.1957	5.43	0.044	241	727	182	PROTEIN (CATALASE HPII)
+L1_M_120_360	1CJC_A	seq	0.2729	0.1746	6.35	0.024	241	455	123	PROTEIN (ADRENODOXIN REDUCTASE)
+L1_M_120_360	1CJC_A	mm6	0.4636	0.2885	5.65	0.032	241	455	187	PROTEIN (ADRENODOXIN REDUCTASE)
+L1_M_120_360	1E0T_A	seq	0.2771	0.1754	5.63	0.098	241	446	112	Pyruvate kinase
+L1_M_120_360	1E0T_A	mm6	0.4113	0.2597	5.84	0.09	241	446	167	Pyruvate kinase
+L1_M_120_360	1EU1_A	seq	0.3087	0.1312	6.58	0.057	241	767	140	DIMETHYL SULFOXIDE REDUCTASE
+L1_M_120_360	1EU1_A	mm6	0.5421	0.2174	5.54	0.052	241	767	213	DIMETHYL SULFOXIDE REDUCTASE
+L1_M_120_360	1F0I_A	seq	0.2812	0.1617	6.13	0.061	241	496	114	PHOSPHOLIPASE D
+L1_M_120_360	1F0I_A	mm6	0.4994	0.2886	5.72	0.06	241	496	200	PHOSPHOLIPASE D
+L1_M_120_360	1GKP_A	seq	0.331	0.2024	5.46	0.047	241	458	128	HYDANTOINASE
+L1_M_120_360	1GKP_A	mm6	0.4956	0.3046	5.48	0.062	241	458	194	HYDANTOINASE
+L1_M_120_360	1HDH_A	seq	0.3132	0.1788	6.35	0.065	241	525	138	Arylsulfatase
+L1_M_120_360	1HDH_A	mm6	0.4451	0.249	5.69	0.038	241	525	182	Arylsulfatase
+L1_M_120_360	1HM2_A	seq	0.2863	0.1327	6.32	0.065	241	674	124	CHONDROITINASE AC
+L1_M_120_360	1HM2_A	mm6	0.4693	0.2124	5.68	0.058	241	674	189	CHONDROITINASE AC
+L1_M_120_360	1I19_A	seq	0.3098	0.1728	6.53	0.065	241	541	139	CHOLESTEROL OXIDASE
+L1_M_120_360	1I19_A	mm6	0.4276	0.2328	6.07	0.073	241	541	178	CHOLESTEROL OXIDASE
+L1_M_120_360	1K2Y_X	seq	0.2996	0.1839	5.66	0.076	241	459	119	phosphomannomutase
+L1_M_120_360	1K2Y_X	mm6	0.3908	0.2419	5.85	0.062	241	459	160	phosphomannomutase
+L1_M_120_360	1KWG_A	seq	0.3258	0.1598	6.55	0.061	241	644	148	BETA-GALACTOSIDASE
+L1_M_120_360	1KWG_A	mm6	0.3978	0.1921	6.2	0.052	241	644	172	BETA-GALACTOSIDASE
+L1_M_120_360	1L1L_A	seq	0.2981	0.1284	5.94	0.049	241	717	122	RIBONUCLEOSIDE TRIPHOSPHATE REDUCTASE
+L1_M_120_360	1L1L_A	mm6	0.4424	0.1938	6.2	0.048	241	717	189	RIBONUCLEOSIDE TRIPHOSPHATE REDUCTASE
+L1_M_120_360	1LF6_A	seq	0.2938	0.1339	6.14	0.041	241	674	123	glucoamylase
+L1_M_120_360	1LF6_A	mm6	0.4323	0.1956	5.96	0.023	241	674	177	glucoamylase
+L1_M_120_360	1MO9_A	seq	0.2918	0.1633	6.33	0.065	241	522	124	orf3
+L1_M_120_360	1MO9_A	mm6	0.399	0.2236	5.97	0.102	241	522	166	orf3
+L1_M_120_360	1PN0_A	seq	0.347	0.1587	5.8	0.088	241	652	137	Phenol 2-monooxygenase
+L1_M_120_360	1PN0_A	mm6	0.4607	0.2077	5.26	0.092	241	652	173	Phenol 2-monooxygenase
+L1_M_120_360	1R7A_A	seq	0.2733	0.1597	6.1	0.06	241	504	117	sucrose phosphorylase
+L1_M_120_360	1R7A_A	mm6	0.4574	0.2619	5.54	0.071	241	504	182	sucrose phosphorylase
+L1_M_120_360	1RM6_A	seq	0.3555	0.1487	6.25	0.052	241	761	153	4-hydroxybenzoyl-CoA reductase alpha subunit
+L1_M_120_360	1RM6_A	mm6	0.496	0.2018	5.73	0.075	241	761	199	4-hydroxybenzoyl-CoA reductase alpha subunit
+L1_M_120_360	1SY7_A	seq	0.306	0.141	6.72	0.05	241	698	141	Catalase 1
+L1_M_120_360	1SY7_A	mm6	0.402	0.1786	6.17	0.059	241	698	169	Catalase 1
+L1_M_120_360	1T1E_A	seq	0.3149	0.1776	6.4	0.121	241	534	140	kumamolisin
+L1_M_120_360	1T1E_A	mm6	0.4533	0.2486	5.86	0.076	241	534	185	kumamolisin
+L1_M_120_360	1UKV_G	seq	0.3002	0.192	6.28	0.071	241	442	127	Secretory pathway GDP dissociation inhibitor
+L1_M_120_360	1UKV_G	mm6	0.4306	0.2756	5.86	0.067	241	442	178	Secretory pathway GDP dissociation inhibitor
+L1_M_120_360	1VPB_A	seq	0.2581	0.1654	5.96	0.076	241	437	105	putative modulator of DNA gyrase
+L1_M_120_360	1VPB_A	mm6	0.3897	0.2494	5.7	0.077	241	437	156	putative modulator of DNA gyrase
+L1_M_120_360	1VR5_A	seq	0.3215	0.1829	6.46	0.068	241	536	147	oligopeptide ABC transporter, periplasmic oligopeptide-binding protein
+L1_M_120_360	1VR5_A	mm6	0.5196	0.2817	5.69	0.058	241	536	207	oligopeptide ABC transporter, periplasmic oligopeptide-binding protein
+L1_M_120_360	1W4X_A	seq	0.3	0.1696	6.17	0.053	241	533	132	PHENYLACETONE MONOOXYGENASE
+L1_M_120_360	1W4X_A	mm6	0.4315	0.2412	6.07	0.059	241	533	185	PHENYLACETONE MONOOXYGENASE
+L1_M_120_360	1W99_A	seq	0.3261	0.1721	5.94	0.053	241	558	133	PESTICIDIAL CRYSTAL PROTEIN CRY4BA
+L1_M_120_360	1W99_A	mm6	0.4764	0.2516	5.82	0.073	241	558	193	PESTICIDIAL CRYSTAL PROTEIN CRY4BA
+L1_M_120_360	1WZA_A	seq	0.3062	0.1797	5.6	0.066	241	488	122	alpha-amylase A
+L1_M_120_360	1WZA_A	mm6	0.4939	0.288	5.4	0.062	241	488	192	alpha-amylase A
+L1_M_120_360	1ZK7_A	seq	0.2957	0.187	6.62	0.051	241	467	137	Mercuric reductase
+L1_M_120_360	1ZK7_A	mm6	0.4215	0.2624	6.27	0.065	241	467	185	Mercuric reductase
+L1_M_120_360	1ZR6_A	seq	0.2992	0.1799	6.05	0.048	241	479	125	glucooligosaccharide oxidase
+L1_M_120_360	1ZR6_A	mm6	0.4776	0.2828	5.42	0.048	241	479	186	glucooligosaccharide oxidase
+L1_M_120_360	20XY_A	seq	0.31	0.1911	6.12	0.046	241	465	131	Putative FAD-dependent oxidase
+L1_M_120_360	20XY_A	mm6	0.4349	0.2665	5.84	0.045	241	465	178	Putative FAD-dependent oxidase
+L1_M_120_360	24AI_A	seq	0.3145	0.1548	6.14	0.06	241	618	133	alpha-1,2-glucosidase
+L1_M_120_360	24AI_A	mm6	0.4564	0.2221	5.81	0.027	241	618	186	alpha-1,2-glucosidase
+L1_M_120_360	29AJ_D	seq	0.2402	0.1562	6.79	0.064	241	444	110	Mitochondrial amidoxime-reducing component 1,Endolysin
+L1_M_120_360	29AJ_D	mm6	0.4064	0.2594	5.86	0.071	241	444	168	Mitochondrial amidoxime-reducing component 1,Endolysin
+L1_M_120_360	29WA_A	seq	0.2887	0.1671	5.57	0.078	241	497	115	Cannabidiolic acid synthase
+L1_M_120_360	29WA_A	mm6	0.4025	0.2286	5.04	0.08	241	497	150	Cannabidiolic acid synthase
+L1_M_120_360	2C61_A	seq	0.2959	0.1974	6.77	0.153	241	431	137	A-TYPE ATP SYNTHASE NON-CATALYTIC SUBUNIT B
+L1_M_120_360	2C61_A	mm6	0.4411	0.2903	6.28	0.089	241	431	190	A-TYPE ATP SYNTHASE NON-CATALYTIC SUBUNIT B
+L1_M_120_360	2C6C_A	seq	0.3223	0.1486	6.37	0.043	241	682	141	GLUTAMATE CARBOXYPEPTIDASE II
+L1_M_120_360	2C6C_A	mm6	0.4672	0.2116	5.86	0.031	241	682	193	GLUTAMATE CARBOXYPEPTIDASE II
+L1_M_120_360	2D5W_A	seq	0.3587	0.1824	6.2	0.065	241	602	155	peptide ABC transporter, peptide-binding protein
+L1_M_120_360	2D5W_A	mm6	0.5409	0.2666	5.51	0.052	241	602	213	peptide ABC transporter, peptide-binding protein
+L1_M_120_360	2E7Z_A	seq	0.3314	0.1404	6.09	0.051	241	727	136	Acetylene hydratase Ahy
+L1_M_120_360	2E7Z_A	mm6	0.5252	0.2208	5.66	0.038	241	727	208	Acetylene hydratase Ahy
+L1_M_120_360	2EQ6_A	seq	0.3039	0.1881	6.24	0.055	241	460	128	Pyruvate dehydrogenase complex, dihydrolipoamide dehydrogenase E3 component
+L1_M_120_360	2EQ6_A	mm6	0.4225	0.2569	5.57	0.061	241	460	164	Pyruvate dehydrogenase complex, dihydrolipoamide dehydrogenase E3 component
+L1_M_120_360	2EX2_A	seq	0.3442	0.215	6.04	0.069	241	456	144	Penicillin-binding protein 4
+L1_M_120_360	2EX2_A	mm6	0.4908	0.3048	5.72	0.056	241	456	198	Penicillin-binding protein 4
+L1_M_120_360	2JAE_A	seq	0.2659	0.1619	6.6	0.085	241	478	118	L-AMINO ACID OXIDASE
+L1_M_120_360	2JAE_A	mm6	0.4169	0.2505	6.01	0.075	241	478	173	L-AMINO ACID OXIDASE
+L1_M_120_360	2OSW_A	seq	0.2663	0.1742	6.33	0.035	241	433	115	Endoglycoceramidase II
+L1_M_120_360	2OSW_A	mm6	0.3989	0.2609	6.23	0.047	241	433	171	Endoglycoceramidase II
+L1_M_120_360	2QCU_A	seq	0.291	0.1717	6.36	0.102	241	499	127	Aerobic glycerol-3-phosphate dehydrogenase
+L1_M_120_360	2QCU_A	mm6	0.3975	0.2303	5.72	0.093	241	499	161	Aerobic glycerol-3-phosphate dehydrogenase
+L1_M_120_360	2VRO_A	seq	0.2888	0.1647	6.36	0.103	241	521	126	ALDEHYDE DEHYDROGENASE
+L1_M_120_360	2VRO_A	mm6	0.3919	0.2214	5.85	0.092	241	521	163	ALDEHYDE DEHYDROGENASE
+L1_M_120_360	2WDC_A	seq	0.2565	0.1439	6.7	0.076	241	542	118	SULFUR OXIDATION PROTEIN SOXB
+L1_M_120_360	2WDC_A	mm6	0.5243	0.282	5.89	0.047	241	542	212	SULFUR OXIDATION PROTEIN SOXB
+L1_M_120_360	2WMF_A	seq	0.3027	0.1653	6.5	0.081	241	555	135	FUCOLECTIN-RELATED PROTEIN
+L1_M_120_360	2WMF_A	mm6	0.4543	0.2454	6.08	0.072	241	555	194	FUCOLECTIN-RELATED PROTEIN
+L1_M_120_360	2WVV_A	seq	0.2878	0.1903	6.74	0.06	241	438	134	ALPHA-L-FUCOSIDASE
+L1_M_120_360	2WVV_A	mm6	0.4591	0.2977	6.35	0.045	241	438	199	ALPHA-L-FUCOSIDASE
+L1_M_120_360	2WVX_A	seq	0.3161	0.1311	5.98	0.055	241	736	127	PUTATIVE ALPHA-1,2-MANNOSIDASE
+L1_M_120_360	2WVX_A	mm6	0.5409	0.2218	5.3	0.039	241	736	206	PUTATIVE ALPHA-1,2-MANNOSIDASE
+L1_M_120_360	2X41_A	seq	0.2824	0.1277	6.82	0.053	241	715	131	BETA-GLUCOSIDASE
+L1_M_120_360	2X41_A	mm6	0.4926	0.2093	5.56	0.057	241	715	193	BETA-GLUCOSIDASE
+L1_M_120_360	2XEX_A	seq	0.2893	0.1354	5.91	0.049	241	663	122	ELONGATION FACTOR G
+L1_M_120_360	2XEX_A	mm6	0.4505	0.2065	5.62	0.05	241	663	181	ELONGATION FACTOR G
+L1_M_120_360	2XSG_A	seq	0.3463	0.1418	6.13	0.083	241	765	144	CCMAN5
+L1_M_120_360	2XSG_A	mm6	0.474	0.1902	5.46	0.065	241	765	185	CCMAN5
+L1_M_120_360	2YR4_A	seq	0.2711	0.1328	6.91	0.083	241	674	133	Pro-enzyme of L-phenylalanine oxidase
+L1_M_120_360	2YR4_A	mm6	0.465	0.2155	6.02	0.071	241	674	198	Pro-enzyme of L-phenylalanine oxidase
+L1_M_120_360	2Z1A_A	seq	0.2762	0.1646	6.92	0.053	241	507	131	5'-nucleotidase
+L1_M_120_360	2Z1A_A	mm6	0.4604	0.2683	6.24	0.08	241	507	200	5'-nucleotidase
+L1_M_120_360	3A9R_A	seq	0.3156	0.1559	5.63	0.066	241	589	122	D-arabinose isomerase
+L1_M_120_360	3A9R_A	mm6	0.3785	0.1942	6.09	0.081	241	589	160	D-arabinose isomerase
+L1_M_120_360	3AII_A	seq	0.2797	0.1758	6.13	0.068	241	455	118	Glutamyl-tRNA synthetase
+L1_M_120_360	3AII_A	mm6	0.4747	0.3032	6.39	0.052	241	455	212	Glutamyl-tRNA synthetase
+L1_M_120_360	3AMK_A	seq	0.3284	0.1503	6.11	0.065	241	675	138	Os06g0726400 protein
+L1_M_120_360	3AMK_A	mm6	0.5017	0.2233	5.57	0.061	241	675	196	Os06g0726400 protein
+L1_M_120_360	3BDF_A	seq	0.2924	0.1858	5.28	0.09	241	434	111	Alkaline phosphatase
+L1_M_120_360	3BDF_A	mm6	0.461	0.2891	4.82	0.103	241	434	165	Alkaline phosphatase
+L1_M_120_360	3CTZ_A	seq	0.3329	0.1668	6.48	0.034	241	617	148	Xaa-Pro aminopeptidase 1
+L1_M_120_360	3CTZ_A	mm6	0.3887	0.1945	6.17	0.036	241	617	169	Xaa-Pro aminopeptidase 1
+L1_M_120_360	3D3I_A	seq	0.3245	0.1331	5.86	0.045	241	758	132	Uncharacterized protein ygjK
+L1_M_120_360	3D3I_A	mm6	0.4415	0.1795	5.6	0.057	241	758	175	Uncharacterized protein ygjK
+L1_M_120_360	3EH1_A	seq	0.3498	0.1468	5.57	0.043	241	737	140	Protein transport protein Sec24B
+L1_M_120_360	3EH1_A	mm6	0.5035	0.2096	5.54	0.06	241	737	199	Protein transport protein Sec24B
+L1_M_120_360	3FG1_A	seq	0.3483	0.1619	6.57	0.057	241	684	157	Allene oxide synthase-lipoxygenase protein
+L1_M_120_360	3FG1_A	mm6	0.548	0.2439	5.73	0.05	241	684	220	Allene oxide synthase-lipoxygenase protein
+L1_M_120_360	3FOT_A	seq	0.2782	0.1558	5.4	0.075	241	505	106	15-O-acetyltransferase
+L1_M_120_360	3FOT_A	mm6	0.4436	0.2623	6.21	0.071	241	505	196	15-O-acetyltransferase
+L1_M_120_360	3HN7_A	seq	0.2794	0.1669	6.11	0.06	241	480	116	UDP-N-acetylmuramate-L-alanine ligase
+L1_M_120_360	3HN7_A	mm6	0.4066	0.2465	5.94	0.076	241	480	172	UDP-N-acetylmuramate-L-alanine ligase
+L1_M_120_360	3KP1_A	seq	0.2761	0.1156	5.41	0.065	241	726	107	D-ornithine aminomutase E component
+L1_M_120_360	3KP1_A	mm6	0.5234	0.2149	4.86	0.057	241	726	192	D-ornithine aminomutase E component
+L1_M_120_360	3KT7_A	seq	0.3495	0.1833	6.13	0.098	241	558	143	PKHD-type hydroxylase TPA1
+L1_M_120_360	3KT7_A	mm6	0.5043	0.2611	5.48	0.077	241	558	194	PKHD-type hydroxylase TPA1
+L1_M_120_360	3MP6_A	seq	0.2877	0.1605	5.48	0.082	241	508	110	Maltose-binding periplasmic protein,LINKER,SAGA-associated factor 29
+L1_M_120_360	3MP6_A	mm6	0.4352	0.2417	5.14	0.056	241	508	162	Maltose-binding periplasmic protein,LINKER,SAGA-associated factor 29
+L1_M_120_360	3N75_A	seq	0.3228	0.1427	6.26	0.05	241	711	139	Lysine decarboxylase, inducible
+L1_M_120_360	3N75_A	mm6	0.4715	0.2069	6.03	0.045	241	711	198	Lysine decarboxylase, inducible
+L1_M_120_360	3NYQ_A	seq	0.2699	0.1683	6.15	0.043	241	460	115	Malonyl-CoA Ligase
+L1_M_120_360	3NYQ_A	mm6	0.3702	0.2303	5.96	0.065	241	460	155	Malonyl-CoA Ligase
+L1_M_120_360	3O3U_N	seq	0.2918	0.1458	5.43	0.054	241	580	111	Maltose-binding periplasmic protein, Advanced glycosylation end product-specific
+L1_M_120_360	3O3U_N	mm6	0.4096	0.2049	5.24	0.065	241	580	155	Maltose-binding periplasmic protein, Advanced glycosylation end product-specific
+L1_M_120_360	3PFE_A	seq	0.2822	0.1732	6.31	0.098	241	471	122	Succinyl-diaminopimelate desuccinylase
+L1_M_120_360	3PFE_A	mm6	0.4469	0.2723	6.08	0.091	241	471	187	Succinyl-diaminopimelate desuccinylase
+L1_M_120_360	3RQT_A	seq	0.3535	0.2183	5.86	0.074	241	467	148	Putative uncharacterized protein
+L1_M_120_360	3RQT_A	mm6	0.5283	0.3193	5.44	0.073	241	467	206	Putative uncharacterized protein
+L1_M_120_360	3SGG_A	seq	0.2954	0.169	6.28	0.032	241	512	126	Hypothetical hydrolase
+L1_M_120_360	3SGG_A	mm6	0.4664	0.2635	5.83	0.042	241	512	189	Hypothetical hydrolase
+L1_M_120_360	3UDF_A	seq	0.2797	0.1384	5.75	0.072	241	596	111	Penicillin-binding protein 1a
+L1_M_120_360	3UDF_A	mm6	0.433	0.2122	5.75	0.106	241	596	170	Penicillin-binding protein 1a
+L1_M_120_360	3VEN_A	seq	0.3398	0.1815	6.35	0.08	241	571	150	O-carbamoyltransferase TobZ
+L1_M_120_360	3VEN_A	mm6	0.4572	0.241	6.01	0.067	241	571	193	O-carbamoyltransferase TobZ
+L1_M_120_360	3VNY_A	seq	0.2942	0.1769	5.73	0.043	241	466	115	beta-GLUCURONIDASE
+L1_M_120_360	3VNY_A	mm6	0.3809	0.2292	5.58	0.054	241	466	148	beta-GLUCURONIDASE
+L1_M_120_360	3VTH_A	seq	0.2774	0.1207	6.67	0.055	241	753	128	Hydrogenase maturation factor
+L1_M_120_360	3VTH_A	mm6	0.4537	0.1891	6.07	0.032	241	753	190	Hydrogenase maturation factor
+L1_M_120_360	3WAI_A	seq	0.2771	0.1291	6.86	0.015	241	711	134	Maltose-binding periplasmic protein, Transmembrane oligosaccharyl transferase
+L1_M_120_360	3WAI_A	mm6	0.3821	0.1734	6.66	0.034	241	711	175	Maltose-binding periplasmic protein, Transmembrane oligosaccharyl transferase
+L1_M_120_360	3WIR_A	seq	0.3048	0.1226	5.99	0.05	241	756	121	Kojibiose phosphorylase
+L1_M_120_360	3WIR_A	mm6	0.5242	0.2125	5.49	0.083	241	756	205	Kojibiose phosphorylase
+L1_M_120_360	3WMT_A	seq	0.3033	0.1751	6.35	0.023	241	503	129	Probable feruloyl esterase B-1
+L1_M_120_360	3WMT_A	mm6	0.4504	0.2574	5.81	0.044	241	503	181	Probable feruloyl esterase B-1
+L1_M_120_360	3ZMR_A	seq	0.3111	0.192	6.22	0.067	241	469	134	CELLULASE (GLYCOSYL HYDROLASE FAMILY 5)
+L1_M_120_360	3ZMR_A	mm6	0.4126	0.2534	6.36	0.067	241	469	178	CELLULASE (GLYCOSYL HYDROLASE FAMILY 5)
+L1_M_120_360	3ZSS_A	seq	0.2687	0.1261	5.66	0.037	241	649	109	PUTATIVE GLUCANOHYDROLASE PEP1A
+L1_M_120_360	3ZSS_A	mm6	0.3864	0.179	5.35	0.02	241	649	151	PUTATIVE GLUCANOHYDROLASE PEP1A
+L1_M_120_360	3ZTV_A	seq	0.3144	0.1668	6.08	0.053	241	565	133	NAD NUCLEOTIDASE
+L1_M_120_360	3ZTV_A	mm6	0.4135	0.2192	5.96	0.064	241	565	173	NAD NUCLEOTIDASE
+L1_M_120_360	3ZYZ_A	seq	0.3644	0.1622	6.51	0.043	241	713	161	BETA-D-GLUCOSIDE GLUCOHYDROLASE
+L1_M_120_360	3ZYZ_A	mm6	0.5189	0.2218	5.8	0.053	241	713	207	BETA-D-GLUCOSIDE GLUCOHYDROLASE
+L1_M_120_360	4BQ2_A	seq	0.3083	0.1228	5.15	0.07	241	746	114	B-AGARASE
+L1_M_120_360	4BQ2_A	mm6	0.4115	0.1739	6.25	0.034	241	746	175	B-AGARASE
+L1_M_120_360	4C1O_A	seq	0.3487	0.1525	5.73	0.078	241	702	141	BETA-XYLOSIDASE
+L1_M_120_360	4C1O_A	mm6	0.5538	0.2359	5.21	0.086	241	702	209	BETA-XYLOSIDASE
+L1_M_120_360	4CLF_A	seq	0.297	0.1818	6.07	0.099	241	461	121	ADENYLATE CYCLASE TYPE 10
+L1_M_120_360	4CLF_A	mm6	0.4791	0.2912	5.67	0.053	241	461	188	ADENYLATE CYCLASE TYPE 10
+L1_M_120_360	4CW4_A	seq	0.3338	0.1582	5.82	0.051	241	639	136	BETA-KETOACYL SYNTHASE
+L1_M_120_360	4CW4_A	mm6	0.5102	0.2383	5.46	0.095	241	639	199	BETA-KETOACYL SYNTHASE
+L1_M_120_360	4EDQ_A	seq	0.2945	0.1709	5.31	0.072	241	483	111	Maltose-binding periplasmic protein,Myosin-binding protein C, cardiac-type chime
+L1_M_120_360	4EDQ_A	mm6	0.4166	0.2484	5.91	0.047	241	483	172	Maltose-binding periplasmic protein,Myosin-binding protein C, cardiac-type chime
+L1_M_120_360	4EXK_A	seq	0.3494	0.2136	6.05	0.06	241	475	149	Maltose-binding periplasmic protein, uncharacterized protein chimera
+L1_M_120_360	4EXK_A	mm6	0.4505	0.2718	5.72	0.066	241	475	183	Maltose-binding periplasmic protein, uncharacterized protein chimera
+L1_M_120_360	4F23_A	seq	0.2871	0.1604	5.73	0.054	241	509	112	Hemagglutinin
+L1_M_120_360	4F23_A	mm6	0.5113	0.2856	5.14	0.047	241	509	193	Hemagglutinin
+L1_M_120_360	4F4H_A	seq	0.2973	0.1556	5.3	0.036	241	540	110	Glutamine dependent NAD+ synthetase
+L1_M_120_360	4F4H_A	mm6	0.5299	0.2809	5.32	0.05	241	540	201	Glutamine dependent NAD+ synthetase
+L1_M_120_360	4FNV_A	seq	0.281	0.1349	6.53	0.039	241	659	127	Heparinase III protein, heparitin sulfate lyase
+L1_M_120_360	4FNV_A	mm6	0.4297	0.1967	6.23	0.068	241	659	177	Heparinase III protein, heparitin sulfate lyase
+L1_M_120_360	4FUQ_A	seq	0.2962	0.1712	5.79	0.058	241	501	121	Malonyl CoA synthetase
+L1_M_120_360	4FUQ_A	mm6	0.3651	0.2103	5.65	0.048	241	501	147	Malonyl CoA synthetase
+L1_M_120_360	4IDH_A	seq	0.2813	0.1772	6.01	0.077	241	451	117	Gene 2 protein
+L1_M_120_360	4IDH_A	mm6	0.3735	0.2365	5.97	0.057	241	451	157	Gene 2 protein
+L1_M_120_360	4JN3_A	seq	0.2617	0.1645	6.02	0.037	241	446	107	CDA peptide synthetase I
+L1_M_120_360	4JN3_A	mm6	0.3624	0.2346	6.57	0.073	241	446	164	CDA peptide synthetase I
+L1_M_120_360	4K35_A	seq	0.3104	0.1275	5.88	0.092	241	719	119	glycoside hydrolase family 81 endo-beta-1,3-glucanase
+L1_M_120_360	4K35_A	mm6	0.4535	0.1862	5.27	0.083	241	719	168	glycoside hydrolase family 81 endo-beta-1,3-glucanase
+L1_M_120_360	4KRG_A	seq	0.2925	0.1751	5.02	0.018	241	466	109	Phosphoethanolamine N-methyltransferase 1
+L1_M_120_360	4KRG_A	mm6	0.4245	0.258	5.54	0.048	241	466	168	Phosphoethanolamine N-methyltransferase 1
+L1_M_120_360	4NEI_A	seq	0.3005	0.1329	6.09	0.094	241	705	127	alginate lyase
+L1_M_120_360	4NEI_A	mm6	0.5473	0.2382	5.72	0.072	241	705	221	alginate lyase
+L1_M_120_360	4PLP_A	seq	0.3386	0.2055	5.87	0.071	241	475	141	Homospermidine synthase
+L1_M_120_360	4PLP_A	mm6	0.4312	0.258	5.55	0.053	241	475	171	Homospermidine synthase
+L1_M_120_360	4RF6_A	seq	0.3067	0.1369	5.95	0.086	241	696	128	Arginine kinase
+L1_M_120_360	4RF6_A	mm6	0.4373	0.1954	5.78	0.088	241	696	181	Arginine kinase
+L1_M_120_360	4UCF_A	seq	0.3224	0.1485	6.18	0.029	241	682	139	BETA-GALACTOSIDASE
+L1_M_120_360	4UCF_A	mm6	0.4825	0.2141	5.81	0.067	241	682	193	BETA-GALACTOSIDASE
+L1_M_120_360	4V2X_A	seq	0.2567	0.1368	6.07	0.05	241	534	101	ENDO-BETA-1,4-GLUCANASE (CELLULASE B)
+L1_M_120_360	4V2X_A	mm6	0.3652	0.1944	5.7	0.043	241	534	140	ENDO-BETA-1,4-GLUCANASE (CELLULASE B)
+L1_M_120_360	4YZP_A	seq	0.2916	0.1638	5.78	0.043	241	509	116	Cellulose hydrolase
+L1_M_120_360	4YZP_A	mm6	0.5132	0.2885	5.62	0.045	241	509	202	Cellulose hydrolase
+L1_M_120_360	5AED_A	seq	0.3236	0.1469	6.08	0.045	241	674	134	ALPHA-GLUCOSIDASE YIHQ
+L1_M_120_360	5AED_A	mm6	0.482	0.2199	5.9	0.085	241	674	199	ALPHA-GLUCOSIDASE YIHQ
+L1_M_120_360	5AWH_A	seq	0.305	0.13	6.44	0.051	241	759	136	Uncharacterized protein
+L1_M_120_360	5AWH_A	mm6	0.4708	0.1956	5.99	0.066	241	759	197	Uncharacterized protein
+L1_M_120_360	5BV9_A	seq	0.3398	0.152	5.86	0.07	241	701	143	Cellulose 1,4-beta-cellobiosidase
+L1_M_120_360	5BV9_A	mm6	0.489	0.2138	5.61	0.066	241	701	196	Cellulose 1,4-beta-cellobiosidase
+L1_M_120_360	5C9I_A	seq	0.307	0.1251	6.03	0.039	241	768	127	Protein related to penicillin acylase
+L1_M_120_360	5C9I_A	mm6	0.4767	0.1917	5.7	0.095	241	768	190	Protein related to penicillin acylase
+L1_M_120_360	5ERX_A	seq	0.2571	0.1528	6.73	0.067	241	508	120	2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase
+L1_M_120_360	5ERX_A	mm6	0.4747	0.2721	5.97	0.056	241	508	197	2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase
+L1_M_120_360	5FQE_A	seq	0.2791	0.1431	6.11	0.017	241	580	116	BETA-N-ACETYLGALACTOSAMINIDASE
+L1_M_120_360	5FQE_A	mm6	0.4717	0.2369	5.57	0.016	241	580	183	BETA-N-ACETYLGALACTOSAMINIDASE
+L1_M_120_360	5G2V_A	seq	0.2996	0.171	5.57	0.104	241	494	115	N-ACETYLGLUCOSAMINE-6-SULFATASE
+L1_M_120_360	5G2V_A	mm6	0.474	0.2689	5.3	0.09	241	494	177	N-ACETYLGLUCOSAMINE-6-SULFATASE
+L1_M_120_360	5G5G_C	seq	0.3616	0.1582	6.34	0.069	241	731	159	PUTATIVE XANTHINE DEHYDROGENASE YAGS FAD-BINDING SUBUNIT
+L1_M_120_360	5G5G_C	mm6	0.4973	0.2103	5.92	0.049	241	731	203	PUTATIVE XANTHINE DEHYDROGENASE YAGS FAD-BINDING SUBUNIT
+L1_M_120_360	5HAX_A	seq	0.3278	0.145	6.05	0.051	241	698	136	Nucleoporin NUP170
+L1_M_120_360	5HAX_A	mm6	0.4869	0.2137	5.95	0.05	241	698	199	Nucleoporin NUP170
+L1_M_120_360	5IFI_A	seq	0.3512	0.1585	5.23	0.069	241	650	131	Acetyl-coenzyme A synthetase
+L1_M_120_360	5IFI_A	mm6	0.4897	0.2225	5.25	0.086	241	650	185	Acetyl-coenzyme A synthetase
+L1_M_120_360	5J72_A	seq	0.3063	0.1464	6.17	0.031	241	638	129	Putative N-acetylmuramoyl-L-alanine amidase,autolysin cwp6
+L1_M_120_360	5J72_A	mm6	0.4089	0.1964	6.31	0.023	241	638	175	Putative N-acetylmuramoyl-L-alanine amidase,autolysin cwp6
+L1_M_120_360	5KDN_A	seq	0.2666	0.1545	6.28	0.087	241	507	115	F5/8 type C domain protein
+L1_M_120_360	5KDN_A	mm6	0.417	0.2388	5.96	0.076	241	507	172	F5/8 type C domain protein
+L1_M_120_360	5LHJ_A	seq	0.3038	0.1859	5.17	0.08	241	449	113	Leucine aminopeptidase 2, chloroplastic
+L1_M_120_360	5LHJ_A	mm6	0.3834	0.2356	5.15	0.07	241	449	143	Leucine aminopeptidase 2, chloroplastic
+L1_M_120_360	5M41_A	seq	0.3289	0.1485	6.59	0.054	241	712	149	Nigritoxine
+L1_M_120_360	5M41_A	mm6	0.4564	0.2055	6.52	0.054	241	712	205	Nigritoxine
+L1_M_120_360	5M45_A	seq	0.3307	0.1362	6.08	0.058	241	762	138	Acetone carboxylase alpha subunit
+L1_M_120_360	5M45_A	mm6	0.4571	0.184	5.64	0.061	241	762	180	Acetone carboxylase alpha subunit
+L1_M_120_360	5MZN_A	seq	0.3322	0.1471	5.88	0.075	241	682	133	Helicase SEN1,Helicase SEN1
+L1_M_120_360	5MZN_A	mm6	0.4064	0.181	5.86	0.073	241	682	164	Helicase SEN1,Helicase SEN1
+L1_M_120_360	5NO8_A	seq	0.2812	0.1285	5.81	0.061	241	669	115	BACCELL_00875
+L1_M_120_360	5NO8_A	mm6	0.4514	0.2026	5.59	0.034	241	669	177	BACCELL_00875
+L1_M_120_360	5U47_A	seq	0.3268	0.1496	6.1	0.043	241	684	140	Penicillin binding protein 2X
+L1_M_120_360	5U47_A	mm6	0.5013	0.2248	5.76	0.039	241	684	204	Penicillin binding protein 2X
+L1_M_120_360	5UBL_A	seq	0.2986	0.132	6.54	0.061	241	718	132	Acyl-homoserine lactone acylase PvdQ
+L1_M_120_360	5UBL_A	mm6	0.4792	0.2066	5.9	0.03	241	718	197	Acyl-homoserine lactone acylase PvdQ
+L1_M_120_360	5UPI_A	seq	0.3134	0.1299	5.96	0.085	241	752	129	BH0236 protein
+L1_M_120_360	5UPI_A	mm6	0.5343	0.2178	5.59	0.057	241	752	210	BH0236 protein
+L1_M_120_360	5X7N_A	seq	0.2698	0.1774	6.67	0.032	241	443	126	Diaminopimelate decarboxylase
+L1_M_120_360	5X7N_A	mm6	0.4417	0.2819	6.04	0.049	241	443	184	Diaminopimelate decarboxylase
+L1_M_120_360	5XB7_A	seq	0.3054	0.1364	5.68	0.024	241	685	123	Beta-galactosidase
+L1_M_120_360	5XB7_A	mm6	0.548	0.2411	5.25	0.047	241	685	211	Beta-galactosidase
+L1_M_120_360	5XJ1_A	seq	0.2868	0.1731	5.45	0.047	241	453	106	Uncharacterized RNA methyltransferase SP_1029
+L1_M_120_360	5XJ1_A	mm6	0.4279	0.2646	5.81	0.071	241	453	170	Uncharacterized RNA methyltransferase SP_1029
+L1_M_120_360	5Z06_A	seq	0.3481	0.1559	6.05	0.048	241	697	147	BDI_3064 protein
+L1_M_120_360	5Z06_A	mm6	0.497	0.2151	5.83	0.025	241	697	197	BDI_3064 protein
+L1_M_120_360	5Z99_A	seq	0.262	0.1542	5.98	0.047	241	485	106	Putative ABC transporter periplasmic binding protein
+L1_M_120_360	5Z99_A	mm6	0.3368	0.2011	6.12	0.063	241	485	142	Putative ABC transporter periplasmic binding protein
+L1_M_120_360	5ZN6_A	seq	0.3417	0.1602	6.35	0.065	241	680	153	Alpha-xylosidase MeXyl31
+L1_M_120_360	5ZN6_A	mm6	0.4972	0.2261	6.02	0.053	241	680	208	Alpha-xylosidase MeXyl31
+L1_M_120_360	6AEK_A	seq	0.2668	0.1162	6.24	0.061	241	726	115	Ectonucleotide pyrophosphatase/phosphodiesterase 1, isoform CRA_d
+L1_M_120_360	6AEK_A	mm6	0.4197	0.1761	5.68	0.048	241	726	166	Ectonucleotide pyrophosphatase/phosphodiesterase 1, isoform CRA_d
+L1_M_120_360	6D2W_A	seq	0.3614	0.1567	5.42	0.029	241	687	138	Aryl-phospho-beta-D-glucosidase BglC, GH1 family
+L1_M_120_360	6D2W_A	mm6	0.5616	0.2419	5.33	0.052	241	687	211	Aryl-phospho-beta-D-glucosidase BglC, GH1 family
+L1_M_120_360	6DCR_A	seq	0.2952	0.1416	6.02	0.04	241	639	124	Primosomal protein N'
+L1_M_120_360	6DCR_A	mm6	0.4702	0.2244	5.86	0.041	241	639	194	Primosomal protein N'
+L1_M_120_360	6EJ7_A	seq	0.3361	0.1486	6.23	0.056	241	706	143	Xylosyltransferase 1
+L1_M_120_360	6EJ7_A	mm6	0.4678	0.2068	6.06	0.061	241	706	197	Xylosyltransferase 1
+L1_M_120_360	6F91_A	seq	0.3182	0.1326	6.08	0.062	241	740	130	Putative alpha-1,2-mannosidase
+L1_M_120_360	6F91_A	mm6	0.4855	0.1997	5.73	0.052	241	740	191	Putative alpha-1,2-mannosidase
+L1_M_120_360	6FOP_A	seq	0.3566	0.1525	5.99	0.034	241	717	145	Glycoside hydrolase family 81
+L1_M_120_360	6FOP_A	mm6	0.5692	0.2364	5.24	0.028	241	717	213	Glycoside hydrolase family 81
+L1_M_120_360	6JOW_A	seq	0.3001	0.1267	6.38	0.091	241	762	132	Beta-galactosidase
+L1_M_120_360	6JOW_A	mm6	0.4667	0.1881	5.64	0.109	241	762	184	Beta-galactosidase
+L1_M_120_360	6JP4_A	seq	0.3284	0.1334	6.05	0.066	241	770	136	Alginate lyase
+L1_M_120_360	6JP4_A	mm6	0.5603	0.2196	5.35	0.052	241	770	212	Alginate lyase
+L1_M_120_360	6JWH_A	seq	0.2955	0.1877	6.63	0.067	241	460	135	Nuclear protein localization protein 4
+L1_M_120_360	6JWH_A	mm6	0.4772	0.2983	6.07	0.059	241	460	203	Nuclear protein localization protein 4
+L1_M_120_360	6JYZ_A	seq	0.272	0.1713	6.34	0.076	241	455	118	Putative secreted endoglycosylceramidase
+L1_M_120_360	6JYZ_A	mm6	0.4877	0.3047	6.05	0.039	241	455	203	Putative secreted endoglycosylceramidase
+L1_M_120_360	6KOG_A	seq	0.2784	0.1826	6.14	0.058	241	436	121	Hybrid PKS-NRPS synthetase TAS1
+L1_M_120_360	6KOG_A	mm6	0.4138	0.2665	5.86	0.065	241	436	169	Hybrid PKS-NRPS synthetase TAS1
+L1_M_120_360	6KQS_A	seq	0.2872	0.137	6.16	0.052	241	620	116	lacto-N-biosidase
+L1_M_120_360	6KQS_A	mm6	0.3356	0.1743	6.85	0.067	241	620	163	lacto-N-biosidase
+L1_M_120_360	6L8S_A	seq	0.3175	0.1514	5.86	0.022	241	650	134	Hemocyanin
+L1_M_120_360	6L8S_A	mm6	0.483	0.226	5.9	0.056	241	650	198	Hemocyanin
+L1_M_120_360	6LRF_A	seq	0.3387	0.1522	5.52	0.045	241	671	133	Alr4995 protein
+L1_M_120_360	6LRF_A	mm6	0.4938	0.2223	5.48	0.052	241	671	194	Alr4995 protein
+L1_M_120_360	6LU2_A	seq	0.2944	0.1767	6.28	0.048	241	481	125	Substrate binding protein
+L1_M_120_360	6LU2_A	mm6	0.3481	0.2082	6.06	0.069	241	481	145	Substrate binding protein
+L1_M_120_360	6MVR_A	seq	0.3049	0.1279	5.92	0.047	241	750	127	Aldehyde dehydrogenase
+L1_M_120_360	6MVR_A	mm6	0.4156	0.1713	5.61	0.042	241	750	166	Aldehyde dehydrogenase
+L1_M_120_360	6O6J_A	seq	0.3211	0.1828	6.05	0.053	241	505	131	Ion channel CASTOR
+L1_M_120_360	6O6J_A	mm6	0.4233	0.2451	6.25	0.05	241	505	181	Ion channel CASTOR
+L1_M_120_360	6PT4_A	seq	0.3014	0.1764	5.45	0.071	241	471	112	exo-2S-iota carrageenan S1 sulfatase
+L1_M_120_360	6PT4_A	mm6	0.4318	0.2587	5.51	0.059	241	471	169	exo-2S-iota carrageenan S1 sulfatase
+L1_M_120_360	6PTM_A	seq	0.3091	0.1295	5.7	0.041	241	726	122	Uncharacterized protein
+L1_M_120_360	6PTM_A	mm6	0.419	0.1746	5.47	0.043	241	726	162	Uncharacterized protein
+L1_M_120_360	6PVF_A	seq	0.2969	0.1903	6.05	0.079	241	444	126	FAD monooxygenase
+L1_M_120_360	6PVF_A	mm6	0.4042	0.2579	6.07	0.076	241	444	170	FAD monooxygenase
+L1_M_120_360	6RIM_A	seq	0.3401	0.2166	5.8	0.058	241	441	138	Putative botulinum-like toxin Wo
+L1_M_120_360	6RIM_A	mm6	0.4558	0.2873	5.36	0.051	241	441	176	Putative botulinum-like toxin Wo
+L1_M_120_360	6T85_A	seq	0.3076	0.1874	5.57	0.067	241	459	120	Urocanate reductase
+L1_M_120_360	6T85_A	mm6	0.4511	0.274	5.31	0.052	241	459	172	Urocanate reductase
+L1_M_120_360	6TN6_A	seq	0.2847	0.177	6.13	0.066	241	465	122	Mannan endo-1,4-beta-mannosidase. Glycosyl Hydrolase family 5
+L1_M_120_360	6TN6_A	mm6	0.4639	0.2853	5.86	0.047	241	465	191	Mannan endo-1,4-beta-mannosidase. Glycosyl Hydrolase family 5
+L1_M_120_360	6V42_A	seq	0.2814	0.1758	6.3	0.089	241	466	124	FAD/FMN-containing dehydrogenase
+L1_M_120_360	6V42_A	mm6	0.4223	0.2629	6.28	0.065	241	466	184	FAD/FMN-containing dehydrogenase
+L1_M_120_360	6V5A_A	seq	0.276	0.1423	6.45	0.049	241	594	122	Calcium-activated potassium channel subunit alpha-1
+L1_M_120_360	6V5A_A	mm6	0.4069	0.2108	6.33	0.067	241	594	180	Calcium-activated potassium channel subunit alpha-1
+L1_M_120_360	6WM6_A	seq	0.2736	0.1494	6.06	0.071	241	536	113	Extracellular solute-binding protein, family 5
+L1_M_120_360	6WM6_A	mm6	0.3509	0.1903	5.79	0.05	241	536	141	Extracellular solute-binding protein, family 5
+L1_M_120_360	6YJI_A	seq	0.3105	0.1889	6.29	0.045	241	477	134	FAD-binding PCMH-type domain-containing protein
+L1_M_120_360	6YJI_A	mm6	0.4088	0.2557	6.61	0.068	241	477	191	FAD-binding PCMH-type domain-containing protein
+L1_M_120_360	6ZE2_A	seq	0.3405	0.1822	6.47	0.07	241	585	157	FAD-dependent oxidoreductase
+L1_M_120_360	6ZE2_A	mm6	0.4261	0.221	5.95	0.061	241	585	180	FAD-dependent oxidoreductase
+L1_M_120_360	7AN1_AAA	seq	0.2863	0.1711	6.3	0.049	241	483	122	Arylsulfatase
+L1_M_120_360	7AN1_AAA	mm6	0.4334	0.2561	5.82	0.063	241	483	175	Arylsulfatase
+L1_M_120_360	7CBD_A	seq	0.2715	0.1776	6.15	0.042	241	443	120	Exoglucanase A
+L1_M_120_360	7CBD_A	mm6	0.3704	0.2376	5.77	0.039	241	443	153	Exoglucanase A
+L1_M_120_360	7CNP_A	seq	0.328	0.1695	5.43	0.056	241	559	126	cis-3-hydroxy-L-proline dehydratase
+L1_M_120_360	7CNP_A	mm6	0.428	0.2225	5.43	0.066	241	559	166	cis-3-hydroxy-L-proline dehydratase
+L1_M_120_360	7DCY_A	seq	0.3153	0.1454	6.25	0.071	241	644	127	Ribonuclease R
+L1_M_120_360	7DCY_A	mm6	0.3958	0.1856	6.02	0.068	241	644	162	Ribonuclease R
+L1_M_120_360	7DFQ_A	seq	0.2781	0.1691	5.48	0.075	241	457	107	4-O-alpha-L-rhamnosyl-beta-D-glucuronidase
+L1_M_120_360	7DFQ_A	mm6	0.4801	0.2943	5.66	0.101	241	457	189	4-O-alpha-L-rhamnosyl-beta-D-glucuronidase
+L1_M_120_360	7DUP_A	seq	0.2775	0.1563	6.16	0.042	241	524	118	Beta-N-acetylhexosaminidase
+L1_M_120_360	7DUP_A	mm6	0.427	0.2395	5.95	0.051	241	524	178	Beta-N-acetylhexosaminidase
+L1_M_120_360	7FE3_A	seq	0.2974	0.1381	6.24	0.072	241	659	125	Candidate alpha glycoside phosphorylase Glycoside hydrolase family 65
+L1_M_120_360	7FE3_A	mm6	0.426	0.1988	6.0	0.045	241	659	178	Candidate alpha glycoside phosphorylase Glycoside hydrolase family 65
+L1_M_120_360	7JJ9_A	seq	0.2461	0.154	6.12	0.066	241	461	106	Zinc-binding lipoprotein AdcA
+L1_M_120_360	7JJ9_A	mm6	0.51	0.3139	5.96	0.057	241	461	209	Zinc-binding lipoprotein AdcA
+L1_M_120_360	7K4O_A	seq	0.2835	0.1568	6.71	0.008	241	554	131	Carboxylic ester hydrolase
+L1_M_120_360	7K4O_A	mm6	0.4166	0.2227	6.03	0.017	241	554	173	Carboxylic ester hydrolase
+L1_M_120_360	7OUC_AAA	seq	0.3512	0.1928	5.68	0.05	241	527	139	Putative FAD-dependent monooxygenase GrhO5
+L1_M_120_360	7OUC_AAA	mm6	0.3575	0.2017	6.19	0.084	241	527	154	Putative FAD-dependent monooxygenase GrhO5
+L1_M_120_360	7P43_A	seq	0.3287	0.1416	5.07	0.082	241	687	122	1,4-alpha-glucan-branching enzyme
+L1_M_120_360	7P43_A	mm6	0.5496	0.2351	4.97	0.07	241	687	201	1,4-alpha-glucan-branching enzyme
+L1_M_120_360	7QE1_A	seq	0.306	0.1316	6.39	0.068	241	739	133	SN243
+L1_M_120_360	7QE1_A	mm6	0.4281	0.1769	5.72	0.036	241	739	169	SN243
+L1_M_120_360	7REO_A	seq	0.3529	0.1496	6.23	0.059	241	755	153	Penicillin G Acylase
+L1_M_120_360	7REO_A	mm6	0.4828	0.2037	6.09	0.029	241	755	206	Penicillin G Acylase
+L1_M_120_360	7SIR_A	seq	0.2926	0.19	6.15	0.107	241	431	122	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+L1_M_120_360	7SIR_A	mm6	0.4362	0.2833	5.9	0.067	241	431	179	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+L1_M_120_360	7VEQ_A	seq	0.2751	0.1422	6.68	0.07	241	609	128	SPH1118
+L1_M_120_360	7VEQ_A	mm6	0.4426	0.2208	6.04	0.065	241	609	186	SPH1118
+L1_M_120_360	7VKW_A	seq	0.3266	0.1423	5.89	0.068	241	705	133	beta-1,2-glucosyltransferase
+L1_M_120_360	7VKW_A	mm6	0.4138	0.1774	5.71	0.067	241	705	163	beta-1,2-glucosyltransferase
+L1_M_120_360	7VX0_A	seq	0.3448	0.1579	6.12	0.041	241	674	145	GdmN
+L1_M_120_360	7VX0_A	mm6	0.4857	0.2202	5.84	0.035	241	674	198	GdmN
+L1_M_120_360	7WJ9_A	seq	0.2912	0.1287	6.43	0.023	241	733	131	Alpha-xylosidase
+L1_M_120_360	7WJ9_A	mm6	0.4565	0.1943	5.85	0.027	241	733	188	Alpha-xylosidase
+L1_M_120_360	7ZGM_A	seq	0.2945	0.1276	5.96	0.059	241	702	119	Glycoside hydrolase family 92 protein
+L1_M_120_360	7ZGM_A	mm6	0.4802	0.2031	5.17	0.084	241	702	179	Glycoside hydrolase family 92 protein
+L1_M_120_360	7ZNZ_A	seq	0.3478	0.1417	5.88	0.028	241	761	141	FucOB, a GH95 family alpha-1,2-fucosidase
+L1_M_120_360	7ZNZ_A	mm6	0.4696	0.192	5.77	0.037	241	761	190	FucOB, a GH95 family alpha-1,2-fucosidase
+L1_M_120_360	8AC7_A	seq	0.3358	0.2039	6.04	0.063	241	477	142	Keratinase KP1
+L1_M_120_360	8AC7_A	mm6	0.3832	0.2315	5.64	0.096	241	477	157	Keratinase KP1
+L1_M_120_360	8BJH_B	seq	0.267	0.1535	6.16	0.063	241	502	111	Putative Adenylate cyclase,Profilin-1
+L1_M_120_360	8BJH_B	mm6	0.3878	0.2213	6.01	0.045	241	502	157	Putative Adenylate cyclase,Profilin-1
+L1_M_120_360	8FKL_A	seq	0.2892	0.1667	6.25	0.033	241	506	123	Glucosyltransferase-I
+L1_M_120_360	8FKL_A	mm6	0.4609	0.261	5.8	0.038	241	506	184	Glucosyltransferase-I
+L1_M_120_360	8K2F_A	seq	0.302	0.1794	6.1	0.076	241	496	131	Oligosaccharide-releasing beta-N-acetylgalactosaminidase
+L1_M_120_360	8K2F_A	mm6	0.4733	0.2745	5.65	0.079	241	496	190	Oligosaccharide-releasing beta-N-acetylgalactosaminidase
+L1_M_120_360	8K2J_A	seq	0.2722	0.1497	5.75	0.073	241	529	109	Oligosaccharide/Monosaccharide-releasing beta-N-acetylgalactosaminidase
+L1_M_120_360	8K2J_A	mm6	0.4339	0.2433	6.12	0.027	241	529	185	Oligosaccharide/Monosaccharide-releasing beta-N-acetylgalactosaminidase
+L1_M_120_360	8ORK_AAA	seq	0.2671	0.1668	6.16	0.018	241	460	114	Cyclic 2,3-diphosphoglycerate synthetase
+L1_M_120_360	8ORK_AAA	mm6	0.4484	0.273	5.58	0.097	241	460	175	Cyclic 2,3-diphosphoglycerate synthetase
+L1_M_120_360	8S6L_A	seq	0.272	0.1785	6.36	0.067	241	433	119	Phthiocerol/phthiodiolone dimycocerosyl transferase
+L1_M_120_360	8S6L_A	mm6	0.3735	0.2427	5.82	0.052	241	433	154	Phthiocerol/phthiodiolone dimycocerosyl transferase
+L1_M_120_360	8ZEX_A	seq	0.2745	0.1758	6.15	0.079	241	438	114	HaloKbp1a
+L1_M_120_360	8ZEX_A	mm6	0.4095	0.2625	5.9	0.065	241	438	168	HaloKbp1a
+L1_M_120_360	9ERQ_A	seq	0.2992	0.1884	6.44	0.046	241	456	131	Acyclic terpene utilization AtuA family protein
+L1_M_120_360	9ERQ_A	mm6	0.414	0.2573	5.93	0.059	241	456	170	Acyclic terpene utilization AtuA family protein
+L1_M_120_360	9FVT_A	seq	0.2828	0.16	6.23	0.1	241	519	120	Sulfatase
+L1_M_120_360	9FVT_A	mm6	0.3953	0.2219	6.03	0.086	241	519	163	Sulfatase
+L1_M_120_360	9H92_A	seq	0.3017	0.1866	5.98	0.031	241	466	127	FAD-linked oxidoreductase sorD
+L1_M_120_360	9H92_A	mm6	0.4721	0.2856	5.47	0.043	241	466	184	FAD-linked oxidoreductase sorD
+L1_M_120_360	9JTI_A	seq	0.261	0.1387	6.34	0.053	241	571	114	NeIle,Leu/Ile/Val-binding protein
+L1_M_120_360	9JTI_A	mm6	0.449	0.2297	5.41	0.075	241	571	174	NeIle,Leu/Ile/Val-binding protein
+L1_M_120_360	9KP8_A	seq	0.2981	0.1975	6.2	0.046	241	431	131	alpha-glucosidase,Beta-cyclopiazonate dehydrogenase
+L1_M_120_360	9KP8_A	mm6	0.4145	0.2716	5.92	0.052	241	431	174	alpha-glucosidase,Beta-cyclopiazonate dehydrogenase
+L1_M_120_360	9LB6_A	seq	0.2897	0.1174	6.2	0.099	241	775	121	Trehalose-6-phosphate hydrolase
+L1_M_120_360	9LB6_A	mm6	0.4446	0.1761	5.84	0.034	241	775	177	Trehalose-6-phosphate hydrolase
+L1_M_120_360	9M0B_A	seq	0.3102	0.1277	6.15	0.053	241	773	132	Alpha-agarase
+L1_M_120_360	9M0B_A	mm6	0.4111	0.1643	5.52	0.056	241	773	162	Alpha-agarase
+L1_M_120_360	9O71_A	seq	0.2952	0.1869	5.87	0.017	241	436	116	Phenylpropionate dioxygenase-like ring-hydroxylating dioxygenase large terminal 
+L1_M_120_360	9O71_A	mm6	0.4336	0.2784	6.03	0.022	241	436	178	Phenylpropionate dioxygenase-like ring-hydroxylating dioxygenase large terminal 
+L1_M_120_360	9P47_A	seq	0.3457	0.1843	6.09	0.076	241	558	145	Peptide ABC transporter, peptide-binding protein OppA
+L1_M_120_360	9P47_A	mm6	0.5186	0.2735	5.59	0.063	241	558	207	Peptide ABC transporter, peptide-binding protein OppA
+L1_M_120_360	9QBL_B	seq	0.3064	0.1849	5.99	0.066	241	463	122	Protein argonaute
+L1_M_120_360	9QBL_B	mm6	0.5284	0.3166	5.43	0.06	241	463	200	Protein argonaute
+L1_M_120_360	9SD5_A	seq	0.309	0.1371	5.88	0.048	241	686	125	Protein-glucosylgalactosylhydroxylysine glucosidase
+L1_M_120_360	9SD5_A	mm6	0.4472	0.1966	5.65	0.062	241	686	176	Protein-glucosylgalactosylhydroxylysine glucosidase
+CAB_core_57_555	10LI_A	seq	0.2241	0.236	8.18	0.064	499	462	202	Diaminopimelate decarboxylase
+CAB_core_57_555	10LI_A	mm6	0.4192	0.4434	7.25	0.068	499	462	340	Diaminopimelate decarboxylase
+CAB_core_57_555	11KO_A	seq	0.2474	0.2371	7.99	0.097	499	530	217	Phosphoenolpyruvate carboxykinase (ATP)
+CAB_core_57_555	11KO_A	mm6	0.4535	0.4334	7.01	0.082	499	530	355	Phosphoenolpyruvate carboxykinase (ATP)
+CAB_core_57_555	1ACO_A	seq	0.2581	0.1896	7.55	0.056	499	753	214	ACONITASE
+CAB_core_57_555	1ACO_A	mm6	0.5295	0.3815	6.47	0.048	499	753	393	ACONITASE
+CAB_core_57_555	1AOP_A	seq	0.238	0.2543	7.04	0.069	499	456	189	SULFITE REDUCTASE HEMOPROTEIN
+CAB_core_57_555	1AOP_A	mm6	0.3811	0.4085	6.33	0.057	499	456	281	SULFITE REDUCTASE HEMOPROTEIN
+CAB_core_57_555	1B4V_A	seq	0.2699	0.2703	7.85	0.093	499	498	227	PROTEIN (CHOLESTEROL OXIDASE)
+CAB_core_57_555	1B4V_A	mm6	0.3862	0.3868	7.67	0.059	499	498	321	PROTEIN (CHOLESTEROL OXIDASE)
+CAB_core_57_555	1BFD_A	seq	0.2386	0.2301	7.02	0.027	499	523	184	BENZOYLFORMATE DECARBOXYLASE
+CAB_core_57_555	1BFD_A	mm6	0.3877	0.3739	6.9	0.071	499	523	295	BENZOYLFORMATE DECARBOXYLASE
+CAB_core_57_555	1C82_A	seq	0.2804	0.2146	7.71	0.059	499	719	239	HYALURONATE LYASE
+CAB_core_57_555	1C82_A	mm6	0.4255	0.3223	7.02	0.062	499	719	338	HYALURONATE LYASE
+CAB_core_57_555	1CF9_A	seq	0.2471	0.1879	7.92	0.023	499	727	215	PROTEIN (CATALASE HPII)
+CAB_core_57_555	1CF9_A	mm6	0.521	0.3893	7.11	0.051	499	727	409	PROTEIN (CATALASE HPII)
+CAB_core_57_555	1CJC_A	seq	0.2344	0.2501	7.67	0.045	499	455	201	PROTEIN (ADRENODOXIN REDUCTASE)
+CAB_core_57_555	1CJC_A	mm6	0.4171	0.4464	7.19	0.054	499	455	333	PROTEIN (ADRENODOXIN REDUCTASE)
+CAB_core_57_555	1E0T_A	seq	0.2531	0.2746	7.4	0.063	499	446	206	Pyruvate kinase
+CAB_core_57_555	1E0T_A	mm6	0.4287	0.4664	7.01	0.078	499	446	334	Pyruvate kinase
+CAB_core_57_555	1EU1_A	seq	0.2866	0.2095	7.89	0.088	499	767	249	DIMETHYL SULFOXIDE REDUCTASE
+CAB_core_57_555	1EU1_A	mm6	0.5382	0.3834	6.76	0.051	499	767	409	DIMETHYL SULFOXIDE REDUCTASE
+CAB_core_57_555	1F0I_A	seq	0.2419	0.243	7.27	0.061	499	496	196	PHOSPHOLIPASE D
+CAB_core_57_555	1F0I_A	mm6	0.3779	0.3796	6.74	0.062	499	496	288	PHOSPHOLIPASE D
+CAB_core_57_555	1GKP_A	seq	0.2657	0.2824	7.89	0.075	499	458	228	HYDANTOINASE
+CAB_core_57_555	1GKP_A	mm6	0.4625	0.4932	6.97	0.075	499	458	359	HYDANTOINASE
+CAB_core_57_555	1HDH_A	seq	0.2298	0.2211	7.04	0.083	499	525	180	Arylsulfatase
+CAB_core_57_555	1HDH_A	mm6	0.424	0.4084	7.28	0.058	499	525	342	Arylsulfatase
+CAB_core_57_555	1HM2_A	seq	0.2895	0.2309	7.49	0.08	499	674	237	CHONDROITINASE AC
+CAB_core_57_555	1HM2_A	mm6	0.4322	0.3426	6.91	0.063	499	674	335	CHONDROITINASE AC
+CAB_core_57_555	1I19_A	seq	0.2346	0.2212	7.79	0.07	499	541	199	CHOLESTEROL OXIDASE
+CAB_core_57_555	1I19_A	mm6	0.4315	0.4057	7.03	0.077	499	541	336	CHOLESTEROL OXIDASE
+CAB_core_57_555	1K2Y_X	seq	0.2583	0.2746	7.63	0.056	499	459	213	phosphomannomutase
+CAB_core_57_555	1K2Y_X	mm6	0.4215	0.4492	6.89	0.062	499	459	322	phosphomannomutase
+CAB_core_57_555	1KWG_A	seq	0.2814	0.2334	7.58	0.055	499	644	236	BETA-GALACTOSIDASE
+CAB_core_57_555	1KWG_A	mm6	0.4935	0.405	6.83	0.04	499	644	379	BETA-GALACTOSIDASE
+CAB_core_57_555	1L1L_A	seq	0.2921	0.2229	7.41	0.05	499	717	241	RIBONUCLEOSIDE TRIPHOSPHATE REDUCTASE
+CAB_core_57_555	1L1L_A	mm6	0.4301	0.3251	6.91	0.051	499	717	335	RIBONUCLEOSIDE TRIPHOSPHATE REDUCTASE
+CAB_core_57_555	1LF6_A	seq	0.2602	0.2088	7.64	0.068	499	674	220	glucoamylase
+CAB_core_57_555	1LF6_A	mm6	0.5077	0.4017	7.04	0.048	499	674	393	glucoamylase
+CAB_core_57_555	1MO9_A	seq	0.2328	0.2253	7.59	0.062	499	522	193	orf3
+CAB_core_57_555	1MO9_A	mm6	0.4142	0.4004	7.13	0.074	499	522	325	orf3
+CAB_core_57_555	1PN0_A	seq	0.2624	0.2161	7.91	0.066	499	652	227	Phenol 2-monooxygenase
+CAB_core_57_555	1PN0_A	mm6	0.4089	0.3338	7.12	0.058	499	652	325	Phenol 2-monooxygenase
+CAB_core_57_555	1R7A_A	seq	0.2791	0.2771	8.15	0.077	499	504	248	sucrose phosphorylase
+CAB_core_57_555	1R7A_A	mm6	0.4623	0.4589	7.09	0.077	499	504	366	sucrose phosphorylase
+CAB_core_57_555	1RM6_A	seq	0.2701	0.1972	7.79	0.044	499	761	228	4-hydroxybenzoyl-CoA reductase alpha subunit
+CAB_core_57_555	1RM6_A	mm6	0.4786	0.3429	6.88	0.052	499	761	365	4-hydroxybenzoyl-CoA reductase alpha subunit
+CAB_core_57_555	1SY7_A	seq	0.2741	0.2123	7.35	0.09	499	698	221	Catalase 1
+CAB_core_57_555	1SY7_A	mm6	0.487	0.3744	6.83	0.065	499	698	372	Catalase 1
+CAB_core_57_555	1T1E_A	seq	0.2678	0.2543	7.02	0.062	499	534	208	kumamolisin
+CAB_core_57_555	1T1E_A	mm6	0.4337	0.4116	6.65	0.071	499	534	326	kumamolisin
+CAB_core_57_555	1UKV_G	seq	0.2227	0.2429	7.43	0.065	499	442	184	Secretory pathway GDP dissociation inhibitor
+CAB_core_57_555	1UKV_G	mm6	0.3558	0.3888	7.41	0.062	499	442	289	Secretory pathway GDP dissociation inhibitor
+CAB_core_57_555	1VPB_A	seq	0.2043	0.2243	7.86	0.08	499	437	175	putative modulator of DNA gyrase
+CAB_core_57_555	1VPB_A	mm6	0.3826	0.4215	7.37	0.061	499	437	310	putative modulator of DNA gyrase
+CAB_core_57_555	1VR5_A	seq	0.2398	0.2281	8.17	0.051	499	536	215	oligopeptide ABC transporter, periplasmic oligopeptide-binding protein
+CAB_core_57_555	1VR5_A	mm6	0.4114	0.3902	7.13	0.067	499	536	330	oligopeptide ABC transporter, periplasmic oligopeptide-binding protein
+CAB_core_57_555	1W4X_A	seq	0.2594	0.2479	7.91	0.057	499	533	230	PHENYLACETONE MONOOXYGENASE
+CAB_core_57_555	1W4X_A	mm6	0.475	0.4522	7.12	0.069	499	533	378	PHENYLACETONE MONOOXYGENASE
+CAB_core_57_555	1W99_A	seq	0.2227	0.205	7.3	0.088	499	558	181	PESTICIDIAL CRYSTAL PROTEIN CRY4BA
+CAB_core_57_555	1W99_A	mm6	0.4584	0.4218	7.16	0.065	499	558	367	PESTICIDIAL CRYSTAL PROTEIN CRY4BA
+CAB_core_57_555	1WZA_A	seq	0.2745	0.2792	6.83	0.071	499	488	211	alpha-amylase A
+CAB_core_57_555	1WZA_A	mm6	0.4556	0.4635	6.79	0.075	499	488	346	alpha-amylase A
+CAB_core_57_555	1ZK7_A	seq	0.2389	0.2505	7.35	0.056	499	467	197	Mercuric reductase
+CAB_core_57_555	1ZK7_A	mm6	0.3967	0.4167	6.95	0.068	499	467	311	Mercuric reductase
+CAB_core_57_555	1ZR6_A	seq	0.2351	0.2426	6.77	0.073	499	479	178	glucooligosaccharide oxidase
+CAB_core_57_555	1ZR6_A	mm6	0.4055	0.4183	6.95	0.073	499	479	313	glucooligosaccharide oxidase
+CAB_core_57_555	20XY_A	seq	0.2181	0.2298	7.2	0.034	499	465	174	Putative FAD-dependent oxidase
+CAB_core_57_555	20XY_A	mm6	0.3841	0.4053	6.62	0.048	499	465	290	Putative FAD-dependent oxidase
+CAB_core_57_555	24AI_A	seq	0.249	0.2122	7.63	0.078	499	618	205	alpha-1,2-glucosidase
+CAB_core_57_555	24AI_A	mm6	0.5314	0.4486	6.9	0.052	499	618	400	alpha-1,2-glucosidase
+CAB_core_57_555	29AJ_D	seq	0.2304	0.2509	7.18	0.032	499	444	185	Mitochondrial amidoxime-reducing component 1,Endolysin
+CAB_core_57_555	29AJ_D	mm6	0.3822	0.4159	7.34	0.061	499	444	312	Mitochondrial amidoxime-reducing component 1,Endolysin
+CAB_core_57_555	29WA_A	seq	0.2254	0.2261	7.69	0.037	499	497	189	Cannabidiolic acid synthase
+CAB_core_57_555	29WA_A	mm6	0.4433	0.4446	6.69	0.045	499	497	334	Cannabidiolic acid synthase
+CAB_core_57_555	2C61_A	seq	0.237	0.2635	7.13	0.095	499	431	190	A-TYPE ATP SYNTHASE NON-CATALYTIC SUBUNIT B
+CAB_core_57_555	2C61_A	mm6	0.396	0.4412	6.97	0.084	499	431	311	A-TYPE ATP SYNTHASE NON-CATALYTIC SUBUNIT B
+CAB_core_57_555	2C6C_A	seq	0.2587	0.2062	7.85	0.067	499	682	223	GLUTAMATE CARBOXYPEPTIDASE II
+CAB_core_57_555	2C6C_A	mm6	0.479	0.3763	6.88	0.084	499	682	371	GLUTAMATE CARBOXYPEPTIDASE II
+CAB_core_57_555	2D5W_A	seq	0.2849	0.2475	7.5	0.073	499	602	232	peptide ABC transporter, peptide-binding protein
+CAB_core_57_555	2D5W_A	mm6	0.4807	0.4151	6.63	0.069	499	602	360	peptide ABC transporter, peptide-binding protein
+CAB_core_57_555	2E7Z_A	seq	0.3048	0.2285	7.37	0.082	499	727	245	Acetylene hydratase Ahy
+CAB_core_57_555	2E7Z_A	mm6	0.4996	0.3742	7.06	0.066	499	727	394	Acetylene hydratase Ahy
+CAB_core_57_555	2EQ6_A	seq	0.2194	0.2324	7.41	0.077	499	460	182	Pyruvate dehydrogenase complex, dihydrolipoamide dehydrogenase E3 component
+CAB_core_57_555	2EQ6_A	mm6	0.4029	0.4285	6.66	0.059	499	460	306	Pyruvate dehydrogenase complex, dihydrolipoamide dehydrogenase E3 component
+CAB_core_57_555	2EX2_A	seq	0.2456	0.2637	6.44	0.084	499	456	179	Penicillin-binding protein 4
+CAB_core_57_555	2EX2_A	mm6	0.4633	0.4981	6.17	0.091	499	456	328	Penicillin-binding protein 4
+CAB_core_57_555	2JAE_A	seq	0.2511	0.2588	7.81	0.033	499	478	215	L-AMINO ACID OXIDASE
+CAB_core_57_555	2JAE_A	mm6	0.4227	0.4365	6.95	0.057	499	478	331	L-AMINO ACID OXIDASE
+CAB_core_57_555	2OSW_A	seq	0.2599	0.2888	7.06	0.054	499	433	204	Endoglycoceramidase II
+CAB_core_57_555	2OSW_A	mm6	0.3975	0.4427	6.66	0.066	499	433	301	Endoglycoceramidase II
+CAB_core_57_555	2QCU_A	seq	0.2274	0.2274	7.73	0.036	499	499	194	Aerobic glycerol-3-phosphate dehydrogenase
+CAB_core_57_555	2QCU_A	mm6	0.4057	0.4057	7.13	0.05	499	499	320	Aerobic glycerol-3-phosphate dehydrogenase
+CAB_core_57_555	2VRO_A	seq	0.2307	0.2236	7.66	0.073	499	521	192	ALDEHYDE DEHYDROGENASE
+CAB_core_57_555	2VRO_A	mm6	0.4044	0.3916	7.04	0.044	499	521	318	ALDEHYDE DEHYDROGENASE
+CAB_core_57_555	2WDC_A	seq	0.2493	0.2352	8.01	0.095	499	542	220	SULFUR OXIDATION PROTEIN SOXB
+CAB_core_57_555	2WDC_A	mm6	0.4529	0.4258	7.28	0.069	499	542	364	SULFUR OXIDATION PROTEIN SOXB
+CAB_core_57_555	2WMF_A	seq	0.2886	0.2671	7.59	0.066	499	555	241	FUCOLECTIN-RELATED PROTEIN
+CAB_core_57_555	2WMF_A	mm6	0.473	0.4365	7.07	0.067	499	555	372	FUCOLECTIN-RELATED PROTEIN
+CAB_core_57_555	2WVV_A	seq	0.2278	0.2502	7.35	0.037	499	438	187	ALPHA-L-FUCOSIDASE
+CAB_core_57_555	2WVV_A	mm6	0.366	0.403	7.13	0.069	499	438	290	ALPHA-L-FUCOSIDASE
+CAB_core_57_555	2WVX_A	seq	0.2605	0.1939	7.29	0.086	499	736	210	PUTATIVE ALPHA-1,2-MANNOSIDASE
+CAB_core_57_555	2WVX_A	mm6	0.4598	0.3383	6.75	0.08	499	736	348	PUTATIVE ALPHA-1,2-MANNOSIDASE
+CAB_core_57_555	2X41_A	seq	0.2849	0.2164	7.29	0.057	499	715	228	BETA-GLUCOSIDASE
+CAB_core_57_555	2X41_A	mm6	0.4802	0.3621	6.87	0.035	499	715	367	BETA-GLUCOSIDASE
+CAB_core_57_555	2XEX_A	seq	0.2455	0.1985	7.54	0.045	499	663	202	ELONGATION FACTOR G
+CAB_core_57_555	2XEX_A	mm6	0.3942	0.3204	7.83	0.041	499	663	338	ELONGATION FACTOR G
+CAB_core_57_555	2XSG_A	seq	0.2501	0.1826	7.73	0.056	499	765	213	CCMAN5
+CAB_core_57_555	2XSG_A	mm6	0.4976	0.3563	6.86	0.065	499	765	384	CCMAN5
+CAB_core_57_555	2YR4_A	seq	0.2391	0.192	7.72	0.054	499	674	203	Pro-enzyme of L-phenylalanine oxidase
+CAB_core_57_555	2YR4_A	mm6	0.4832	0.3855	7.28	0.056	499	674	391	Pro-enzyme of L-phenylalanine oxidase
+CAB_core_57_555	2Z1A_A	seq	0.2421	0.2393	7.59	0.071	499	507	197	5'-nucleotidase
+CAB_core_57_555	2Z1A_A	mm6	0.3801	0.3758	7.74	0.037	499	507	320	5'-nucleotidase
+CAB_core_57_555	3A9R_A	seq	0.2718	0.2392	7.23	0.047	499	589	213	D-arabinose isomerase
+CAB_core_57_555	3A9R_A	mm6	0.5151	0.4548	7.32	0.053	499	589	415	D-arabinose isomerase
+CAB_core_57_555	3AII_A	seq	0.2348	0.2512	7.35	0.063	499	455	189	Glutamyl-tRNA synthetase
+CAB_core_57_555	3AII_A	mm6	0.3769	0.4027	7.36	0.065	499	455	310	Glutamyl-tRNA synthetase
+CAB_core_57_555	3AMK_A	seq	0.2736	0.2184	7.76	0.048	499	675	230	Os06g0726400 protein
+CAB_core_57_555	3AMK_A	mm6	0.4992	0.3937	6.65	0.056	499	675	376	Os06g0726400 protein
+CAB_core_57_555	3BDF_A	seq	0.2381	0.2636	7.28	0.042	499	434	192	Alkaline phosphatase
+CAB_core_57_555	3BDF_A	mm6	0.4036	0.4472	7.15	0.056	499	434	322	Alkaline phosphatase
+CAB_core_57_555	3CTZ_A	seq	0.3058	0.2618	7.6	0.082	499	617	256	Xaa-Pro aminopeptidase 1
+CAB_core_57_555	3CTZ_A	mm6	0.494	0.4198	6.89	0.068	499	617	382	Xaa-Pro aminopeptidase 1
+CAB_core_57_555	3D3I_A	seq	0.2772	0.2022	7.57	0.057	499	758	229	Uncharacterized protein ygjK
+CAB_core_57_555	3D3I_A	mm6	0.4119	0.2985	7.15	0.046	499	758	326	Uncharacterized protein ygjK
+CAB_core_57_555	3EH1_A	seq	0.2755	0.2073	8.0	0.054	499	737	241	Protein transport protein Sec24B
+CAB_core_57_555	3EH1_A	mm6	0.4455	0.3308	7.11	0.051	499	737	355	Protein transport protein Sec24B
+CAB_core_57_555	3FG1_A	seq	0.2956	0.2321	7.45	0.063	499	684	237	Allene oxide synthase-lipoxygenase protein
+CAB_core_57_555	3FG1_A	mm6	0.507	0.3956	6.77	0.055	499	684	384	Allene oxide synthase-lipoxygenase protein
+CAB_core_57_555	3FOT_A	seq	0.2306	0.2286	7.71	0.053	499	505	190	15-O-acetyltransferase
+CAB_core_57_555	3FOT_A	mm6	0.4229	0.4191	7.35	0.065	499	505	341	15-O-acetyltransferase
+CAB_core_57_555	3HN7_A	seq	0.2233	0.2296	7.63	0.059	499	480	188	UDP-N-acetylmuramate-L-alanine ligase
+CAB_core_57_555	3HN7_A	mm6	0.3769	0.3877	7.36	0.042	499	480	307	UDP-N-acetylmuramate-L-alanine ligase
+CAB_core_57_555	3KP1_A	seq	0.2594	0.1947	7.3	0.067	499	726	208	D-ornithine aminomutase E component
+CAB_core_57_555	3KP1_A	mm6	0.4033	0.3005	6.67	0.075	499	726	306	D-ornithine aminomutase E component
+CAB_core_57_555	3KT7_A	seq	0.2347	0.2165	7.6	0.036	499	558	197	PKHD-type hydroxylase TPA1
+CAB_core_57_555	3KT7_A	mm6	0.4957	0.4553	6.98	0.06	499	558	386	PKHD-type hydroxylase TPA1
+CAB_core_57_555	3MP6_A	seq	0.2194	0.2164	6.7	0.072	499	508	166	Maltose-binding periplasmic protein,LINKER,SAGA-associated factor 29
+CAB_core_57_555	3MP6_A	mm6	0.4622	0.4561	7.15	0.068	499	508	366	Maltose-binding periplasmic protein,LINKER,SAGA-associated factor 29
+CAB_core_57_555	3N75_A	seq	0.2674	0.2021	6.77	0.069	499	711	202	Lysine decarboxylase, inducible
+CAB_core_57_555	3N75_A	mm6	0.4006	0.302	6.58	0.064	499	711	297	Lysine decarboxylase, inducible
+CAB_core_57_555	3NYQ_A	seq	0.2344	0.2481	7.73	0.07	499	460	201	Malonyl-CoA Ligase
+CAB_core_57_555	3NYQ_A	mm6	0.3912	0.4147	7.51	0.046	499	460	325	Malonyl-CoA Ligase
+CAB_core_57_555	3O3U_N	seq	0.2426	0.2159	6.74	0.06	499	580	184	Maltose-binding periplasmic protein, Advanced glycosylation end product-specific
+CAB_core_57_555	3O3U_N	mm6	0.469	0.4174	6.77	0.079	499	580	356	Maltose-binding periplasmic protein, Advanced glycosylation end product-specific
+CAB_core_57_555	3PFE_A	seq	0.2222	0.2326	6.13	0.05	499	471	159	Succinyl-diaminopimelate desuccinylase
+CAB_core_57_555	3PFE_A	mm6	0.4506	0.4714	6.68	0.066	499	471	335	Succinyl-diaminopimelate desuccinylase
+CAB_core_57_555	3RQT_A	seq	0.262	0.2747	7.62	0.027	499	467	221	Putative uncharacterized protein
+CAB_core_57_555	3RQT_A	mm6	0.4416	0.4641	6.79	0.041	499	467	340	Putative uncharacterized protein
+CAB_core_57_555	3SGG_A	seq	0.2505	0.2459	7.81	0.065	499	512	214	Hypothetical hydrolase
+CAB_core_57_555	3SGG_A	mm6	0.4423	0.434	7.41	0.061	499	512	362	Hypothetical hydrolase
+CAB_core_57_555	3UDF_A	seq	0.2064	0.182	7.87	0.061	499	596	180	Penicillin-binding protein 1a
+CAB_core_57_555	3UDF_A	mm6	0.4167	0.3654	7.32	0.074	499	596	340	Penicillin-binding protein 1a
+CAB_core_57_555	3VEN_A	seq	0.2745	0.2493	7.96	0.059	499	571	238	O-carbamoyltransferase TobZ
+CAB_core_57_555	3VEN_A	mm6	0.4774	0.4308	6.99	0.083	499	571	372	O-carbamoyltransferase TobZ
+CAB_core_57_555	3VNY_A	seq	0.2827	0.2975	6.88	0.082	499	466	219	beta-GLUCURONIDASE
+CAB_core_57_555	3VNY_A	mm6	0.4424	0.4648	7.48	0.047	499	466	364	beta-GLUCURONIDASE
+CAB_core_57_555	3VTH_A	seq	0.2594	0.189	7.08	0.068	499	753	205	Hydrogenase maturation factor
+CAB_core_57_555	3VTH_A	mm6	0.5298	0.3836	6.69	0.062	499	753	403	Hydrogenase maturation factor
+CAB_core_57_555	3WAI_A	seq	0.223	0.1696	7.06	0.08	499	711	175	Maltose-binding periplasmic protein, Transmembrane oligosaccharyl transferase
+CAB_core_57_555	3WAI_A	mm6	0.344	0.2655	7.91	0.047	499	711	297	Maltose-binding periplasmic protein, Transmembrane oligosaccharyl transferase
+CAB_core_57_555	3WIR_A	seq	0.2464	0.177	6.83	0.075	499	756	186	Kojibiose phosphorylase
+CAB_core_57_555	3WIR_A	mm6	0.467	0.3358	6.83	0.051	499	756	354	Kojibiose phosphorylase
+CAB_core_57_555	3WMT_A	seq	0.2547	0.2532	7.22	0.063	499	503	206	Probable feruloyl esterase B-1
+CAB_core_57_555	3WMT_A	mm6	0.4443	0.4416	6.64	0.062	499	503	336	Probable feruloyl esterase B-1
+CAB_core_57_555	3ZMR_A	seq	0.2369	0.2473	8.02	0.062	499	469	209	CELLULASE (GLYCOSYL HYDROLASE FAMILY 5)
+CAB_core_57_555	3ZMR_A	mm6	0.3907	0.4085	7.51	0.049	499	469	325	CELLULASE (GLYCOSYL HYDROLASE FAMILY 5)
+CAB_core_57_555	3ZSS_A	seq	0.2861	0.2357	7.48	0.088	499	649	238	PUTATIVE GLUCANOHYDROLASE PEP1A
+CAB_core_57_555	3ZSS_A	mm6	0.4731	0.387	7.04	0.075	499	649	372	PUTATIVE GLUCANOHYDROLASE PEP1A
+CAB_core_57_555	3ZTV_A	seq	0.2317	0.2112	7.48	0.042	499	565	189	NAD NUCLEOTIDASE
+CAB_core_57_555	3ZTV_A	mm6	0.4059	0.3693	7.03	0.05	499	565	317	NAD NUCLEOTIDASE
+CAB_core_57_555	3ZYZ_A	seq	0.3044	0.232	7.23	0.049	499	713	244	BETA-D-GLUCOSIDE GLUCOHYDROLASE
+CAB_core_57_555	3ZYZ_A	mm6	0.5445	0.4102	6.63	0.069	499	713	407	BETA-D-GLUCOSIDE GLUCOHYDROLASE
+CAB_core_57_555	4BQ2_A	seq	0.2786	0.2059	7.55	0.104	499	746	231	B-AGARASE
+CAB_core_57_555	4BQ2_A	mm6	0.4635	0.3398	7.25	0.043	499	746	368	B-AGARASE
+CAB_core_57_555	4C1O_A	seq	0.2366	0.183	7.61	0.071	499	702	196	BETA-XYLOSIDASE
+CAB_core_57_555	4C1O_A	mm6	0.5142	0.3919	6.55	0.055	499	702	382	BETA-XYLOSIDASE
+CAB_core_57_555	4CLF_A	seq	0.2231	0.236	7.51	0.059	499	461	186	ADENYLATE CYCLASE TYPE 10
+CAB_core_57_555	4CLF_A	mm6	0.3629	0.3847	7.15	0.059	499	461	290	ADENYLATE CYCLASE TYPE 10
+CAB_core_57_555	4CW4_A	seq	0.2864	0.238	7.62	0.068	499	639	236	BETA-KETOACYL SYNTHASE
+CAB_core_57_555	4CW4_A	mm6	0.484	0.3991	6.9	0.076	499	639	370	BETA-KETOACYL SYNTHASE
+CAB_core_57_555	4EDQ_A	seq	0.242	0.2478	7.26	0.056	499	483	196	Maltose-binding periplasmic protein,Myosin-binding protein C, cardiac-type chime
+CAB_core_57_555	4EDQ_A	mm6	0.4162	0.4263	7.36	0.068	499	483	338	Maltose-binding periplasmic protein,Myosin-binding protein C, cardiac-type chime
+CAB_core_57_555	4EXK_A	seq	0.24	0.2488	7.37	0.036	499	475	195	Maltose-binding periplasmic protein, uncharacterized protein chimera
+CAB_core_57_555	4EXK_A	mm6	0.393	0.4078	7.05	0.042	499	475	307	Maltose-binding periplasmic protein, uncharacterized protein chimera
+CAB_core_57_555	4F23_A	seq	0.1906	0.1879	7.88	0.042	499	509	165	Hemagglutinin
+CAB_core_57_555	4F23_A	mm6	0.2876	0.2834	7.33	0.068	499	509	234	Hemagglutinin
+CAB_core_57_555	4F4H_A	seq	0.2315	0.2189	7.68	0.101	499	540	199	Glutamine dependent NAD+ synthetase
+CAB_core_57_555	4F4H_A	mm6	0.3982	0.3755	7.26	0.072	499	540	321	Glutamine dependent NAD+ synthetase
+CAB_core_57_555	4FNV_A	seq	0.2754	0.2251	7.75	0.072	499	659	236	Heparinase III protein, heparitin sulfate lyase
+CAB_core_57_555	4FNV_A	mm6	0.5154	0.4163	6.85	0.062	499	659	400	Heparinase III protein, heparitin sulfate lyase
+CAB_core_57_555	4FUQ_A	seq	0.214	0.2134	8.14	0.037	499	501	188	Malonyl CoA synthetase
+CAB_core_57_555	4FUQ_A	mm6	0.4777	0.4761	6.58	0.102	499	501	352	Malonyl CoA synthetase
+CAB_core_57_555	4IDH_A	seq	0.2056	0.2208	7.67	0.057	499	451	174	Gene 2 protein
+CAB_core_57_555	4IDH_A	mm6	0.4284	0.4624	6.84	0.048	499	451	330	Gene 2 protein
+CAB_core_57_555	4JN3_A	seq	0.2188	0.2376	7.21	0.08	499	446	175	CDA peptide synthetase I
+CAB_core_57_555	4JN3_A	mm6	0.3763	0.4097	6.64	0.07	499	446	285	CDA peptide synthetase I
+CAB_core_57_555	4K35_A	seq	0.2304	0.175	7.32	0.048	499	719	188	glycoside hydrolase family 81 endo-beta-1,3-glucanase
+CAB_core_57_555	4K35_A	mm6	0.4957	0.3706	6.61	0.065	499	719	369	glycoside hydrolase family 81 endo-beta-1,3-glucanase
+CAB_core_57_555	4KRG_A	seq	0.2338	0.2452	7.82	0.079	499	466	202	Phosphoethanolamine N-methyltransferase 1
+CAB_core_57_555	4KRG_A	mm6	0.4165	0.4382	6.95	0.055	499	466	326	Phosphoethanolamine N-methyltransferase 1
+CAB_core_57_555	4NEI_A	seq	0.2649	0.2044	7.51	0.064	499	705	218	alginate lyase
+CAB_core_57_555	4NEI_A	mm6	0.522	0.3977	6.6	0.069	499	705	393	alginate lyase
+CAB_core_57_555	4PLP_A	seq	0.2605	0.27	7.64	0.06	499	475	217	Homospermidine synthase
+CAB_core_57_555	4PLP_A	mm6	0.4393	0.4561	6.74	0.06	499	475	336	Homospermidine synthase
+CAB_core_57_555	4RF6_A	seq	0.2472	0.1929	7.73	0.053	499	696	207	Arginine kinase
+CAB_core_57_555	4RF6_A	mm6	0.4622	0.3595	7.44	0.04	499	696	377	Arginine kinase
+CAB_core_57_555	4UCF_A	seq	0.2792	0.2203	7.44	0.062	499	682	226	BETA-GALACTOSIDASE
+CAB_core_57_555	4UCF_A	mm6	0.4416	0.3462	6.86	0.053	499	682	339	BETA-GALACTOSIDASE
+CAB_core_57_555	4V2X_A	seq	0.2692	0.2564	7.78	0.074	499	534	229	ENDO-BETA-1,4-GLUCANASE (CELLULASE B)
+CAB_core_57_555	4V2X_A	mm6	0.4276	0.4065	7.2	0.044	499	534	342	ENDO-BETA-1,4-GLUCANASE (CELLULASE B)
+CAB_core_57_555	4YZP_A	seq	0.2452	0.2417	7.49	0.025	499	509	201	Cellulose hydrolase
+CAB_core_57_555	4YZP_A	mm6	0.3765	0.3709	6.87	0.038	499	509	292	Cellulose hydrolase
+CAB_core_57_555	5AED_A	seq	0.2803	0.2238	7.31	0.061	499	674	228	ALPHA-GLUCOSIDASE YIHQ
+CAB_core_57_555	5AED_A	mm6	0.4561	0.3624	7.19	0.061	499	674	362	ALPHA-GLUCOSIDASE YIHQ
+CAB_core_57_555	5AWH_A	seq	0.2792	0.2034	7.62	0.061	499	759	231	Uncharacterized protein
+CAB_core_57_555	5AWH_A	mm6	0.5054	0.3641	7.05	0.069	499	759	393	Uncharacterized protein
+CAB_core_57_555	5BV9_A	seq	0.2592	0.2003	7.19	0.062	499	701	208	Cellulose 1,4-beta-cellobiosidase
+CAB_core_57_555	5BV9_A	mm6	0.4579	0.3529	7.28	0.052	499	701	365	Cellulose 1,4-beta-cellobiosidase
+CAB_core_57_555	5C9I_A	seq	0.2827	0.2027	7.09	0.054	499	768	223	Protein related to penicillin acylase
+CAB_core_57_555	5C9I_A	mm6	0.5491	0.3875	6.68	0.052	499	768	406	Protein related to penicillin acylase
+CAB_core_57_555	5ERX_A	seq	0.2394	0.2362	7.26	0.026	499	508	190	2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase
+CAB_core_57_555	5ERX_A	mm6	0.3652	0.3603	7.08	0.049	499	508	286	2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylate synthase
+CAB_core_57_555	5FQE_A	seq	0.2612	0.2331	7.42	0.062	499	580	210	BETA-N-ACETYLGALACTOSAMINIDASE
+CAB_core_57_555	5FQE_A	mm6	0.4701	0.4191	7.14	0.068	499	580	369	BETA-N-ACETYLGALACTOSAMINIDASE
+CAB_core_57_555	5G2V_A	seq	0.2565	0.2583	7.31	0.038	499	494	209	N-ACETYLGLUCOSAMINE-6-SULFATASE
+CAB_core_57_555	5G2V_A	mm6	0.4374	0.4406	7.31	0.062	499	494	357	N-ACETYLGLUCOSAMINE-6-SULFATASE
+CAB_core_57_555	5G5G_C	seq	0.2653	0.2013	7.81	0.087	499	731	230	PUTATIVE XANTHINE DEHYDROGENASE YAGS FAD-BINDING SUBUNIT
+CAB_core_57_555	5G5G_C	mm6	0.5104	0.3775	6.8	0.065	499	731	387	PUTATIVE XANTHINE DEHYDROGENASE YAGS FAD-BINDING SUBUNIT
+CAB_core_57_555	5HAX_A	seq	0.2676	0.2083	7.67	0.054	499	698	223	Nucleoporin NUP170
+CAB_core_57_555	5HAX_A	mm6	0.4906	0.3792	7.11	0.067	499	698	387	Nucleoporin NUP170
+CAB_core_57_555	5IFI_A	seq	0.2423	0.2002	7.77	0.072	499	650	209	Acetyl-coenzyme A synthetase
+CAB_core_57_555	5IFI_A	mm6	0.4718	0.3846	6.86	0.071	499	650	364	Acetyl-coenzyme A synthetase
+CAB_core_57_555	5J72_A	seq	0.2505	0.209	7.64	0.081	499	638	210	Putative N-acetylmuramoyl-L-alanine amidase,autolysin cwp6
+CAB_core_57_555	5J72_A	mm6	0.5204	0.4306	6.93	0.067	499	638	403	Putative N-acetylmuramoyl-L-alanine amidase,autolysin cwp6
+CAB_core_57_555	5KDN_A	seq	0.2446	0.2419	7.81	0.101	499	507	208	F5/8 type C domain protein
+CAB_core_57_555	5KDN_A	mm6	0.4163	0.4114	7.26	0.084	499	507	332	F5/8 type C domain protein
+CAB_core_57_555	5LHJ_A	seq	0.2615	0.2835	6.37	0.067	499	449	195	Leucine aminopeptidase 2, chloroplastic
+CAB_core_57_555	5LHJ_A	mm6	0.4409	0.4782	6.44	0.086	499	449	326	Leucine aminopeptidase 2, chloroplastic
+CAB_core_57_555	5M41_A	seq	0.2339	0.1782	7.27	0.064	499	712	187	Nigritoxine
+CAB_core_57_555	5M41_A	mm6	0.3772	0.286	6.96	0.048	499	712	292	Nigritoxine
+CAB_core_57_555	5M45_A	seq	0.2682	0.1924	6.79	0.059	499	762	205	Acetone carboxylase alpha subunit
+CAB_core_57_555	5M45_A	mm6	0.4605	0.3286	6.57	0.061	499	762	343	Acetone carboxylase alpha subunit
+CAB_core_57_555	5MZN_A	seq	0.2723	0.215	7.26	0.059	499	682	219	Helicase SEN1,Helicase SEN1
+CAB_core_57_555	5MZN_A	mm6	0.5078	0.3975	6.73	0.065	499	682	385	Helicase SEN1,Helicase SEN1
+CAB_core_57_555	5NO8_A	seq	0.2625	0.2119	7.69	0.054	499	669	223	BACCELL_00875
+CAB_core_57_555	5NO8_A	mm6	0.4703	0.3756	7.15	0.07	499	669	371	BACCELL_00875
+CAB_core_57_555	5U47_A	seq	0.2628	0.2079	7.74	0.095	499	684	220	Penicillin binding protein 2X
+CAB_core_57_555	5U47_A	mm6	0.4785	0.3731	6.6	0.078	499	684	358	Penicillin binding protein 2X
+CAB_core_57_555	5UBL_A	seq	0.2696	0.2039	7.48	0.051	499	718	217	Acyl-homoserine lactone acylase PvdQ
+CAB_core_57_555	5UBL_A	mm6	0.492	0.3687	6.56	0.049	499	718	367	Acyl-homoserine lactone acylase PvdQ
+CAB_core_57_555	5UPI_A	seq	0.2573	0.1878	7.31	0.063	499	752	206	BH0236 protein
+CAB_core_57_555	5UPI_A	mm6	0.4939	0.3592	6.87	0.065	499	752	383	BH0236 protein
+CAB_core_57_555	5X7N_A	seq	0.2427	0.2631	8.08	0.078	499	443	217	Diaminopimelate decarboxylase
+CAB_core_57_555	5X7N_A	mm6	0.4261	0.4642	7.56	0.059	499	443	354	Diaminopimelate decarboxylase
+CAB_core_57_555	5XB7_A	seq	0.2723	0.2144	7.29	0.068	499	685	220	Beta-galactosidase
+CAB_core_57_555	5XB7_A	mm6	0.4456	0.3514	7.56	0.057	499	685	367	Beta-galactosidase
+CAB_core_57_555	5XJ1_A	seq	0.2066	0.2212	7.86	0.051	499	453	178	Uncharacterized RNA methyltransferase SP_1029
+CAB_core_57_555	5XJ1_A	mm6	0.4281	0.4603	6.82	0.045	499	453	331	Uncharacterized RNA methyltransferase SP_1029
+CAB_core_57_555	5Z06_A	seq	0.2639	0.2054	7.77	0.023	499	697	220	BDI_3064 protein
+CAB_core_57_555	5Z06_A	mm6	0.5027	0.3865	6.79	0.045	499	697	381	BDI_3064 protein
+CAB_core_57_555	5Z99_A	seq	0.2426	0.2475	7.8	0.043	499	485	208	Putative ABC transporter periplasmic binding protein
+CAB_core_57_555	5Z99_A	mm6	0.393	0.4014	6.98	0.055	499	485	307	Putative ABC transporter periplasmic binding protein
+CAB_core_57_555	5ZN6_A	seq	0.2821	0.2251	7.84	0.054	499	680	242	Alpha-xylosidase MeXyl31
+CAB_core_57_555	5ZN6_A	mm6	0.5267	0.4125	6.51	0.071	499	680	392	Alpha-xylosidase MeXyl31
+CAB_core_57_555	6AEK_A	seq	0.3032	0.2281	7.41	0.053	499	726	246	Ectonucleotide pyrophosphatase/phosphodiesterase 1, isoform CRA_d
+CAB_core_57_555	6AEK_A	mm6	0.5583	0.4148	6.72	0.052	499	726	420	Ectonucleotide pyrophosphatase/phosphodiesterase 1, isoform CRA_d
+CAB_core_57_555	6D2W_A	seq	0.2972	0.2324	7.18	0.051	499	687	235	Aryl-phospho-beta-D-glucosidase BglC, GH1 family
+CAB_core_57_555	6D2W_A	mm6	0.5294	0.414	7.07	0.06	499	687	416	Aryl-phospho-beta-D-glucosidase BglC, GH1 family
+CAB_core_57_555	6DCR_A	seq	0.2405	0.201	7.86	0.044	499	639	206	Primosomal protein N'
+CAB_core_57_555	6DCR_A	mm6	0.4491	0.3705	6.61	0.074	499	639	339	Primosomal protein N'
+CAB_core_57_555	6EJ7_A	seq	0.2416	0.1868	7.99	0.092	499	706	207	Xylosyltransferase 1
+CAB_core_57_555	6EJ7_A	mm6	0.4458	0.3434	7.42	0.066	499	706	365	Xylosyltransferase 1
+CAB_core_57_555	6F91_A	seq	0.2561	0.1903	7.35	0.033	499	740	209	Putative alpha-1,2-mannosidase
+CAB_core_57_555	6F91_A	mm6	0.4967	0.3634	6.57	0.073	499	740	372	Putative alpha-1,2-mannosidase
+CAB_core_57_555	6FOP_A	seq	0.2643	0.2016	7.61	0.059	499	717	220	Glycoside hydrolase family 81
+CAB_core_57_555	6FOP_A	mm6	0.4555	0.343	6.73	0.049	499	717	347	Glycoside hydrolase family 81
+CAB_core_57_555	6JOW_A	seq	0.3114	0.2281	7.75	0.075	499	762	266	Beta-galactosidase
+CAB_core_57_555	6JOW_A	mm6	0.5131	0.371	7.19	0.068	499	762	410	Beta-galactosidase
+CAB_core_57_555	6JP4_A	seq	0.2744	0.198	7.52	0.066	499	770	227	Alginate lyase
+CAB_core_57_555	6JP4_A	mm6	0.4665	0.3342	7.07	0.079	499	770	369	Alginate lyase
+CAB_core_57_555	6JWH_A	seq	0.2466	0.2611	7.89	0.056	499	460	213	Nuclear protein localization protein 4
+CAB_core_57_555	6JWH_A	mm6	0.4369	0.464	7.16	0.066	499	460	346	Nuclear protein localization protein 4
+CAB_core_57_555	6JYZ_A	seq	0.2581	0.2762	7.59	0.056	499	455	213	Putative secreted endoglycosylceramidase
+CAB_core_57_555	6JYZ_A	mm6	0.464	0.4982	6.63	0.089	499	455	347	Putative secreted endoglycosylceramidase
+CAB_core_57_555	6KOG_A	seq	0.2419	0.2677	6.9	0.048	499	436	187	Hybrid PKS-NRPS synthetase TAS1
+CAB_core_57_555	6KOG_A	mm6	0.3983	0.4417	6.53	0.037	499	436	297	Hybrid PKS-NRPS synthetase TAS1
+CAB_core_57_555	6KQS_A	seq	0.2665	0.2256	7.12	0.038	499	620	209	lacto-N-biosidase
+CAB_core_57_555	6KQS_A	mm6	0.4389	0.3674	5.94	0.072	499	620	306	lacto-N-biosidase
+CAB_core_57_555	6L8S_A	seq	0.2822	0.233	7.43	0.034	499	650	237	Hemocyanin
+CAB_core_57_555	6L8S_A	mm6	0.485	0.396	7.15	0.052	499	650	382	Hemocyanin
+CAB_core_57_555	6LRF_A	seq	0.2805	0.2239	7.41	0.053	499	671	226	Alr4995 protein
+CAB_core_57_555	6LRF_A	mm6	0.465	0.3704	7.06	0.058	499	671	365	Alr4995 protein
+CAB_core_57_555	6LU2_A	seq	0.2585	0.2654	7.74	0.059	499	481	219	Substrate binding protein
+CAB_core_57_555	6LU2_A	mm6	0.3798	0.3902	7.04	0.046	499	481	302	Substrate binding protein
+CAB_core_57_555	6MVR_A	seq	0.2491	0.183	7.28	0.054	499	750	202	Aldehyde dehydrogenase
+CAB_core_57_555	6MVR_A	mm6	0.5493	0.3955	6.38	0.06	499	750	401	Aldehyde dehydrogenase
+CAB_core_57_555	6O6J_A	seq	0.2962	0.2937	7.44	0.053	499	505	244	Ion channel CASTOR
+CAB_core_57_555	6O6J_A	mm6	0.4487	0.4446	6.55	0.056	499	505	339	Ion channel CASTOR
+CAB_core_57_555	6PT4_A	seq	0.2464	0.2567	7.49	0.058	499	471	206	exo-2S-iota carrageenan S1 sulfatase
+CAB_core_57_555	6PT4_A	mm6	0.4362	0.4556	6.83	0.057	499	471	336	exo-2S-iota carrageenan S1 sulfatase
+CAB_core_57_555	6PTM_A	seq	0.3174	0.2396	7.34	0.042	499	726	259	Uncharacterized protein
+CAB_core_57_555	6PTM_A	mm6	0.4887	0.3647	6.84	0.051	499	726	375	Uncharacterized protein
+CAB_core_57_555	6PVF_A	seq	0.2144	0.2339	7.02	0.065	499	444	168	FAD monooxygenase
+CAB_core_57_555	6PVF_A	mm6	0.394	0.4309	6.46	0.058	499	444	293	FAD monooxygenase
+CAB_core_57_555	6RIM_A	seq	0.267	0.2923	6.93	0.057	499	441	211	Putative botulinum-like toxin Wo
+CAB_core_57_555	6RIM_A	mm6	0.4011	0.4392	7.15	0.06	499	441	319	Putative botulinum-like toxin Wo
+CAB_core_57_555	6T85_A	seq	0.2344	0.2487	7.71	0.06	499	459	200	Urocanate reductase
+CAB_core_57_555	6T85_A	mm6	0.3488	0.3713	6.97	0.044	499	459	272	Urocanate reductase
+CAB_core_57_555	6TN6_A	seq	0.2405	0.2528	7.69	0.074	499	465	204	Mannan endo-1,4-beta-mannosidase. Glycosyl Hydrolase family 5
+CAB_core_57_555	6TN6_A	mm6	0.4321	0.4546	7.5	0.039	499	465	358	Mannan endo-1,4-beta-mannosidase. Glycosyl Hydrolase family 5
+CAB_core_57_555	6V42_A	seq	0.2143	0.2254	7.25	0.064	499	466	172	FAD/FMN-containing dehydrogenase
+CAB_core_57_555	6V42_A	mm6	0.3753	0.3955	6.55	0.071	499	466	281	FAD/FMN-containing dehydrogenase
+CAB_core_57_555	6V5A_A	seq	0.288	0.2533	7.45	0.063	499	594	237	Calcium-activated potassium channel subunit alpha-1
+CAB_core_57_555	6V5A_A	mm6	0.4795	0.4188	6.64	0.055	499	594	362	Calcium-activated potassium channel subunit alpha-1
+CAB_core_57_555	6WM6_A	seq	0.255	0.2425	7.8	0.086	499	536	220	Extracellular solute-binding protein, family 5
+CAB_core_57_555	6WM6_A	mm6	0.4759	0.451	6.95	0.064	499	536	373	Extracellular solute-binding protein, family 5
+CAB_core_57_555	6YJI_A	seq	0.2346	0.2428	6.68	0.067	499	477	179	FAD-binding PCMH-type domain-containing protein
+CAB_core_57_555	6YJI_A	mm6	0.4471	0.4628	6.86	0.058	499	477	342	FAD-binding PCMH-type domain-containing protein
+CAB_core_57_555	6ZE2_A	seq	0.2759	0.2461	7.88	0.084	499	585	238	FAD-dependent oxidoreductase
+CAB_core_57_555	6ZE2_A	mm6	0.4113	0.3663	7.5	0.053	499	585	342	FAD-dependent oxidoreductase
+CAB_core_57_555	7AN1_AAA	seq	0.2542	0.2604	7.43	0.097	499	483	207	Arylsulfatase
+CAB_core_57_555	7AN1_AAA	mm6	0.444	0.4548	7.29	0.042	499	483	357	Arylsulfatase
+CAB_core_57_555	7CBD_A	seq	0.2338	0.2546	7.49	0.077	499	443	194	Exoglucanase A
+CAB_core_57_555	7CBD_A	mm6	0.4094	0.4492	6.6	0.056	499	443	303	Exoglucanase A
+CAB_core_57_555	7CNP_A	seq	0.2803	0.2572	7.16	0.077	499	559	222	cis-3-hydroxy-L-proline dehydratase
+CAB_core_57_555	7CNP_A	mm6	0.4542	0.4159	6.68	0.07	499	559	343	cis-3-hydroxy-L-proline dehydratase
+CAB_core_57_555	7DCY_A	seq	0.2433	0.2019	7.78	0.043	499	644	207	Ribonuclease R
+CAB_core_57_555	7DCY_A	mm6	0.4186	0.3471	7.49	0.063	499	644	349	Ribonuclease R
+CAB_core_57_555	7DFQ_A	seq	0.2846	0.3031	7.3	0.06	499	457	234	4-O-alpha-L-rhamnosyl-beta-D-glucuronidase
+CAB_core_57_555	7DFQ_A	mm6	0.4538	0.4848	6.78	0.063	499	457	349	4-O-alpha-L-rhamnosyl-beta-D-glucuronidase
+CAB_core_57_555	7DUP_A	seq	0.2772	0.2677	7.61	0.038	499	524	235	Beta-N-acetylhexosaminidase
+CAB_core_57_555	7DUP_A	mm6	0.4855	0.4683	7.53	0.04	499	524	398	Beta-N-acetylhexosaminidase
+CAB_core_57_555	7FE3_A	seq	0.2369	0.1931	7.8	0.08	499	659	201	Candidate alpha glycoside phosphorylase Glycoside hydrolase family 65
+CAB_core_57_555	7FE3_A	mm6	0.5248	0.4209	6.49	0.07	499	659	388	Candidate alpha glycoside phosphorylase Glycoside hydrolase family 65
+CAB_core_57_555	7JJ9_A	seq	0.2275	0.2408	7.53	0.058	499	461	190	Zinc-binding lipoprotein AdcA
+CAB_core_57_555	7JJ9_A	mm6	0.395	0.4189	6.95	0.055	499	461	309	Zinc-binding lipoprotein AdcA
+CAB_core_57_555	7K4O_A	seq	0.263	0.244	7.55	0.068	499	554	222	Carboxylic ester hydrolase
+CAB_core_57_555	7K4O_A	mm6	0.4334	0.4004	6.8	0.072	499	554	335	Carboxylic ester hydrolase
+CAB_core_57_555	7OUC_AAA	seq	0.269	0.2584	7.35	0.055	499	527	219	Putative FAD-dependent monooxygenase GrhO5
+CAB_core_57_555	7OUC_AAA	mm6	0.4054	0.389	7.08	0.057	499	527	318	Putative FAD-dependent monooxygenase GrhO5
+CAB_core_57_555	7P43_A	seq	0.2832	0.2241	7.92	0.078	499	687	244	1,4-alpha-glucan-branching enzyme
+CAB_core_57_555	7P43_A	mm6	0.5176	0.4036	7.01	0.075	499	687	401	1,4-alpha-glucan-branching enzyme
+CAB_core_57_555	7QE1_A	seq	0.2854	0.2148	7.94	0.084	499	739	250	SN243
+CAB_core_57_555	7QE1_A	mm6	0.5277	0.3894	7.15	0.077	499	739	415	SN243
+CAB_core_57_555	7REO_A	seq	0.2731	0.201	7.86	0.073	499	755	233	Penicillin G Acylase
+CAB_core_57_555	7REO_A	mm6	0.4715	0.3419	7.16	0.073	499	755	371	Penicillin G Acylase
+CAB_core_57_555	7SIR_A	seq	0.2324	0.259	7.33	0.043	499	431	186	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+CAB_core_57_555	7SIR_A	mm6	0.3875	0.4311	6.96	0.046	499	431	307	UDP-N-acetylmuramoylalanine--D-glutamate ligase
+CAB_core_57_555	7VEQ_A	seq	0.2553	0.2201	7.51	0.076	499	609	210	SPH1118
+CAB_core_57_555	7VEQ_A	mm6	0.4385	0.3755	6.75	0.075	499	609	332	SPH1118
+CAB_core_57_555	7VKW_A	seq	0.2781	0.215	7.69	0.082	499	705	233	beta-1,2-glucosyltransferase
+CAB_core_57_555	7VKW_A	mm6	0.4621	0.3545	7.0	0.077	499	705	363	beta-1,2-glucosyltransferase
+CAB_core_57_555	7VX0_A	seq	0.2633	0.2117	8.06	0.03	499	674	230	GdmN
+CAB_core_57_555	7VX0_A	mm6	0.4861	0.3865	7.04	0.055	499	674	383	GdmN
+CAB_core_57_555	7WJ9_A	seq	0.2633	0.1979	7.68	0.032	499	733	221	Alpha-xylosidase
+CAB_core_57_555	7WJ9_A	mm6	0.4945	0.3662	6.76	0.045	499	733	378	Alpha-xylosidase
+CAB_core_57_555	7ZGM_A	seq	0.2613	0.2021	7.84	0.018	499	702	218	Glycoside hydrolase family 92 protein
+CAB_core_57_555	7ZGM_A	mm6	0.4815	0.368	7.01	0.054	499	702	369	Glycoside hydrolase family 92 protein
+CAB_core_57_555	7ZNZ_A	seq	0.2482	0.1806	7.53	0.068	499	761	205	FucOB, a GH95 family alpha-1,2-fucosidase
+CAB_core_57_555	7ZNZ_A	mm6	0.4789	0.3427	6.69	0.066	499	761	361	FucOB, a GH95 family alpha-1,2-fucosidase
+CAB_core_57_555	8AC7_A	seq	0.2382	0.246	7.81	0.084	499	477	202	Keratinase KP1
+CAB_core_57_555	8AC7_A	mm6	0.3894	0.4026	7.1	0.081	499	477	309	Keratinase KP1
+CAB_core_57_555	8BJH_B	seq	0.2384	0.2374	7.69	0.074	499	502	204	Putative Adenylate cyclase,Profilin-1
+CAB_core_57_555	8BJH_B	mm6	0.3842	0.3825	6.99	0.056	499	502	305	Putative Adenylate cyclase,Profilin-1
+CAB_core_57_555	8FKL_A	seq	0.2831	0.2803	7.55	0.06	499	506	235	Glucosyltransferase-I
+CAB_core_57_555	8FKL_A	mm6	0.4635	0.4587	6.87	0.073	499	506	357	Glucosyltransferase-I
+CAB_core_57_555	8K2F_A	seq	0.2441	0.2451	7.79	0.068	499	496	207	Oligosaccharide-releasing beta-N-acetylgalactosaminidase
+CAB_core_57_555	8K2F_A	mm6	0.4912	0.4935	6.96	0.055	499	496	382	Oligosaccharide-releasing beta-N-acetylgalactosaminidase
+CAB_core_57_555	8K2J_A	seq	0.2589	0.2481	7.79	0.078	499	529	218	Oligosaccharide/Monosaccharide-releasing beta-N-acetylgalactosaminidase
+CAB_core_57_555	8K2J_A	mm6	0.4722	0.4516	6.97	0.08	499	529	364	Oligosaccharide/Monosaccharide-releasing beta-N-acetylgalactosaminidase
+CAB_core_57_555	8ORK_AAA	seq	0.2171	0.2309	6.84	0.09	499	460	166	Cyclic 2,3-diphosphoglycerate synthetase
+CAB_core_57_555	8ORK_AAA	mm6	0.3145	0.3342	7.16	0.06	499	460	248	Cyclic 2,3-diphosphoglycerate synthetase
+CAB_core_57_555	8S6L_A	seq	0.2207	0.2441	7.44	0.049	499	433	183	Phthiocerol/phthiodiolone dimycocerosyl transferase
+CAB_core_57_555	8S6L_A	mm6	0.3506	0.3893	6.89	0.036	499	433	274	Phthiocerol/phthiodiolone dimycocerosyl transferase
+CAB_core_57_555	8ZEX_A	seq	0.2298	0.252	7.32	0.074	499	438	190	HaloKbp1a
+CAB_core_57_555	8ZEX_A	mm6	0.3535	0.3887	7.21	0.067	499	438	284	HaloKbp1a
+CAB_core_57_555	9ERQ_A	seq	0.2589	0.2765	6.91	0.039	499	456	204	Acyclic terpene utilization AtuA family protein
+CAB_core_57_555	9ERQ_A	mm6	0.3954	0.4233	6.4	0.057	499	456	296	Acyclic terpene utilization AtuA family protein
+CAB_core_57_555	9FVT_A	seq	0.2554	0.2478	7.39	0.065	499	519	201	Sulfatase
+CAB_core_57_555	9FVT_A	mm6	0.4164	0.4038	6.74	0.067	499	519	312	Sulfatase
+CAB_core_57_555	9H92_A	seq	0.2328	0.245	7.0	0.049	499	466	182	FAD-linked oxidoreductase sorD
+CAB_core_57_555	9H92_A	mm6	0.4248	0.4476	6.66	0.056	499	466	321	FAD-linked oxidoreductase sorD
+CAB_core_57_555	9JTI_A	seq	0.2225	0.2021	8.06	0.057	499	571	194	NeIle,Leu/Ile/Val-binding protein
+CAB_core_57_555	9JTI_A	mm6	0.3844	0.3473	7.29	0.075	499	571	308	NeIle,Leu/Ile/Val-binding protein
+CAB_core_57_555	9KP8_A	seq	0.2609	0.2894	7.47	0.087	499	431	218	alpha-glucosidase,Beta-cyclopiazonate dehydrogenase
+CAB_core_57_555	9KP8_A	mm6	0.363	0.4038	7.09	0.076	499	431	290	alpha-glucosidase,Beta-cyclopiazonate dehydrogenase
+CAB_core_57_555	9LB6_A	seq	0.2528	0.1813	7.84	0.061	499	775	212	Trehalose-6-phosphate hydrolase
+CAB_core_57_555	9LB6_A	mm6	0.5579	0.3904	6.34	0.057	499	775	405	Trehalose-6-phosphate hydrolase
+CAB_core_57_555	9M0B_A	seq	0.3039	0.218	7.64	0.048	499	773	251	Alpha-agarase
+CAB_core_57_555	9M0B_A	mm6	0.5252	0.3714	6.77	0.058	499	773	398	Alpha-agarase
+CAB_core_57_555	9O71_A	seq	0.2229	0.2461	7.45	0.072	499	436	181	Phenylpropionate dioxygenase-like ring-hydroxylating dioxygenase large terminal 
+CAB_core_57_555	9O71_A	mm6	0.3886	0.4302	6.89	0.047	499	436	299	Phenylpropionate dioxygenase-like ring-hydroxylating dioxygenase large terminal 
+CAB_core_57_555	9P47_A	seq	0.269	0.2479	7.52	0.049	499	558	223	Peptide ABC transporter, peptide-binding protein OppA
+CAB_core_57_555	9P47_A	mm6	0.4823	0.4441	7.42	0.048	499	558	395	Peptide ABC transporter, peptide-binding protein OppA
+CAB_core_57_555	9QBL_B	seq	0.2366	0.2498	7.5	0.051	499	463	195	Protein argonaute
+CAB_core_57_555	9QBL_B	mm6	0.4265	0.4506	6.96	0.059	499	463	337	Protein argonaute
+CAB_core_57_555	9SD5_A	seq	0.2709	0.2128	7.12	0.074	499	686	216	Protein-glucosylgalactosylhydroxylysine glucosidase
+CAB_core_57_555	9SD5_A	mm6	0.5082	0.3972	7.11	0.068	499	686	397	Protein-glucosylgalactosylhydroxylysine glucosidase

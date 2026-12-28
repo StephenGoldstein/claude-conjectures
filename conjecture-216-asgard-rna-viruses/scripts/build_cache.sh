@@ -64,7 +64,7 @@ for offset in range(0, len(accs), 100):
     missing = [a for a in batch if not (out_dir / f"{a}.fna").exists()]
     if not missing and report_path.exists():
         continue
-    url = "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/download"
+    url = "https://api.ncbi.nlm.nih.gov/datasets/v2/genome/download"
     payload = json.dumps({"accessions": batch, "include_annotation_type": ["GENOME_FASTA"]}).encode()
     req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"})
     with tempfile.TemporaryDirectory() as td:

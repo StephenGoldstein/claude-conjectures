@@ -1,0 +1,14 @@
+job	type	clade	msa_independence	length_aa	mean_plddt	ptm	iptm	ipsae_15A	ipsae_10A	pdockq2	min_inter_pae	med_if_pae	clashes_lt2A	domain_swap_aa
+L1a_22760_ORF1_monomer	monomer	A-B-C (L1a)	A-B-C_shared_46	605	87.58	0.850	NA	NA	NA	NA	NA	NA	NA	0
+L1b_104685_ORF1_monomer	monomer	A-B-C (L1b)	A-B-C_shared_57_includes_46_of_L1a	523	90.31	0.910	NA	NA	NA	NA	NA	NA	NA	0
+CAB_alt_BDQE_ORF1_monomer	monomer	C-A-B (pelagic)	CAB_115_disjoint_from_L1aL1b_1_ABC_bridge	723	86.46	0.900	NA	NA	NA	NA	NA	NA	NA	0
+L1b_104685_ORF_mid_monomer	monomer	A-B-C (L1b)	ORF_mid_shared_9	67	81.53	0.580	NA	NA	NA	NA	NA	NA	NA	0
+CAB_MGYP_ORF_mid_monomer	monomer	C-A-B (pelagic)	ORF_mid_shared_9	74	75.36	0.520	NA	NA	NA	NA	NA	NA	NA	0
+L1a_22760_ORF1_homodimer	homodimer	A-B-C (L1a)	A-B-C_shared_46	1210	81.60	0.770	0.704	0.517	0.515	0.120	2.84	5.66	2	0
+L1b_104685_ORF1_homodimer	homodimer	A-B-C (L1b)	A-B-C_shared_57_includes_46_of_L1a	1046	82.54	0.760	0.724	0.471	0.463	0.052	3.24	7.75	20	0
+CAB_alt_BDQE_ORF1_homodimer	homodimer	C-A-B (pelagic)	CAB_115_disjoint_from_L1aL1b_1_ABC_bridge	1446	74.50	0.730	0.597	0.354	0.223	0.026	4.82	10.88	17	44
+CAB_MGYP_ORF1_homodimer	homodimer	C-A-B (pelagic, N=47)	CAB_47_100pct_disjoint_from_L1a	1480	70.87	0.590	0.353	0.005	0.000	0.009	13.12	22.78	232	0
+L1a_ORF1_plus_RdRp	heterodimer	A-B-C (L1a, neg ctrl)	neg_ctrl	1143	80.64	0.530	0.165	0.000	0.000	0.009	22.72	27.73	0	0
+L1b_ORF_mid_homodimer	homodimer	A-B-C (L1b, neg ctrl)	neg_ctrl	134	75.29	0.450	0.090	0.000	0.000	0.008	17.28	22.00	0	0
+CAB_ORF_mid_homodimer	homodimer	C-A-B (pelagic, neg ctrl)	neg_ctrl	148	62.46	0.400	0.120	0.000	0.000	0.008	14.97	20.50	0	0
+L1b_ORF_mid_plus_RdRp	heterodimer	A-B-C (L1b, tentative)	tentative	607	86.31	0.850	0.436	0.052	0.011	0.016	9.87	15.34	19	0

@@ -1,0 +1,67 @@
+analysis_type	cohort	region	n_pairs_or_edges	med_dS	med_dN	omega	rdrp_omega	ratio_orf1_rdrp	p_value	notes
+paired_same_genome	SG025_ABC_Clstr451	ORF1_vs_RdRp_full	1 (disjoint=1)	0.0378	0.0	0.0	0.0242	0.0		n_genomes=14;iqr_o1=0.000-0.000;all_p=
+paired_same_genome	SG025_ABC_Clstr099	ORF1_vs_RdRp_full	1 (disjoint=1)	0.0969	0.0024	0.0252	0.0128	1.969		n_genomes=26;iqr_o1=0.025-0.025;all_p=
+paired_same_genome	SG025_CAB_Clstr006	ORF1_vs_RdRp_full	28 (disjoint=12)	0.7399	0.0806	0.1065	0.0781	1.389	1.294e-01	n_genomes=80;iqr_o1=0.093-0.123;all_p=2.805e-02
+paired_same_genome	SG025_CAB_Clstr099	ORF1_vs_RdRp_full	112 (disjoint=7)	0.1341	0.0106	0.0785	0.0339	2.433	1.562e-02	n_genomes=35;iqr_o1=0.076-0.079;all_p=3.393e-20
+domain_slac	L1_ORF1	FULL_1_605 (1-605)	1	1.1684	N=331.75;S=93.25	1.1323			0.30751610084213576	n_sites=605;mst_med_w_ng=1.3291
+domain_slac	L1_ORF1	N_tail_1_85 (1-85)	1	NA	N=0.0;S=0.0	NA			1.0	n_sites=85;mst_med_w_ng=NA
+domain_slac	L1_ORF1	Loop_86_119 (86-119)	1	NA	N=0.0;S=0.0	NA			1.0	n_sites=34;mst_med_w_ng=NA
+domain_slac	L1_ORF1	Core_M_120_360 (120-360)	1	0.9438	N=53.25;S=15.75	1.044			1.0	n_sites=241;mst_med_w_ng=1.077
+domain_slac	L1_ORF1	PIGIG_198_202 (198-202)	1	NA	N=0.0;S=0.0	NA			1.0	n_sites=5;mst_med_w_ng=NA
+domain_slac	L1_ORF1	PIGIG_flank_193_207 (193-207)	1	NA	N=0.0;S=0.0	NA			1.0	n_sites=15;mst_med_w_ng=NA
+domain_slac	L1_ORF1	C_beta_361_510 (361-510)	1	1.2585	N=192.75;S=58.25	1.0958			0.5594308866215787	n_sites=150;mst_med_w_ng=1.1656
+domain_slac	L1_ORF1	Cap_helix_511_544 (511-544)	1	0.6293	N=46.25;S=5.75	2.0319			0.1645819293789238	n_sites=34;mst_med_w_ng=NA
+domain_slac	L1_ORF1	Core_full_1_544 (1-544)	1	1.0979	N=292.25;S=79.75	1.156			0.27493742423206774	n_sites=544;mst_med_w_ng=1.3892
+domain_slac	L1_ORF1	Linker_545_570 (545-570)	1	0.9559	N=22.42;S=5.58	1.2023			1.0	n_sites=26;mst_med_w_ng=1.579
+domain_slac	L1_ORF1	ZnF_571_591 (571-591)	1	NA	N=7.0;S=3.0	0.797			0.7220002407900612	n_sites=21;mst_med_w_ng=NA
+domain_slac	L1_ORF1	C_tail_592_605 (592-605)	1	NA	N=10.08;S=4.92	0.8515			0.7782400814128219	n_sites=14;mst_med_w_ng=NA
+domain_slac	CAB_ORF1	FULL_1_740 (1-740)	7	0.8655	N=408.42;S=683.58	0.2075			2.3538201075535304e-144	n_sites=740;mst_med_w_ng=0.1374
+domain_slac	CAB_ORF1	N_tail_1_56 (1-56)	7	0.1804	N=6.5;S=10.5	0.1809			0.00024508474648191503	n_sites=56;mst_med_w_ng=0.1389
+domain_slac	CAB_ORF1	D1_57_170 (57-170)	7	1.0129	N=93.58;S=87.42	0.3436			6.290545500361205e-12	n_sites=114;mst_med_w_ng=0.2024
+domain_slac	CAB_ORF1	D2_171_240 (171-240)	7	0.3744	N=12.0;S=47.0	0.106			1.7859984383805105e-15	n_sites=70;mst_med_w_ng=0.0351
+domain_slac	CAB_ORF1	PIGLG_239_243 (239-243)	7	0.2421	N=2.0;S=1.0	0.9383			1.0	n_sites=5;mst_med_w_ng=0.4685
+domain_slac	CAB_ORF1	PIGLG_flank_234_248 (234-248)	7	0.5445	N=9.17;S=14.83	0.2073			0.00011821922247923546	n_sites=15;mst_med_w_ng=0.0621
+domain_slac	CAB_ORF1	D3_241_400 (241-400)	7	0.6216	N=80.5;S=162.5	0.1741			4.263340538961267e-40	n_sites=160;mst_med_w_ng=0.1321
+domain_slac	CAB_ORF1	Floppy_loop_401_439 (401-439)	7	0.9987	N=52.0;S=44.0	0.4065			1.8560700711854817e-05	n_sites=39;mst_med_w_ng=0.2624
+domain_slac	CAB_ORF1	D4_440_555 (440-555)	7	1.0843	N=63.92;S=135.08	0.161			4.202460054729781e-36	n_sites=116;mst_med_w_ng=0.0614
+domain_slac	CAB_ORF1	Core_57_555 (57-555)	7	0.854	N=302.0;S=476.0	0.2189			1.3167306341096717e-96	n_sites=499;mst_med_w_ng=0.1326
+domain_slac	CAB_ORF1	Linker_556_599 (556-599)	7	0.7292	N=9.25;S=46.75	0.0713			3.87633004890559e-19	n_sites=44;mst_med_w_ng=0.0445
+domain_slac	CAB_ORF1	C_ext_600_740 (600-740)	7	1.0644	N=90.67;S=150.33	0.2146			1.2029168865844953e-31	n_sites=141;mst_med_w_ng=0.1329
+domain_slac	CAB_ORF1	INS_1_138_193 (138-193)	7	1.6503	N=42.58;S=43.42	0.3124			2.1212765803794034e-07	n_sites=56;mst_med_w_ng=0.1771
+domain_slac	CAB_ORF1	INS_2_250_267 (250-267)	7	0.6361	N=17.33;S=18.67	0.2803			0.00018737440506212972	n_sites=18;mst_med_w_ng=0.1359
+domain_slac	CAB_ORF1	INS_3_325_341 (325-341)	7	0.6215	N=13.67;S=17.33	0.2414			0.00015925981414518527	n_sites=17;mst_med_w_ng=0.1377
+domain_slac	CAB_ORF1	INS_4_418_446 (418-446)	7	1.0019	N=49.5;S=30.5	0.5421			0.01370257333885936	n_sites=29;mst_med_w_ng=0.4348
+domain_slac	CAB_ORF1	INS_ALL_120aa (138-193,250-267,325-341,418-446)	7	0.7182	N=123.08;S=109.92	0.3578			2.5898649173101373e-14	n_sites=120;mst_med_w_ng=0.2347
+domain_slac	CAB_ORF1	ALIGNED_CORE_BLOCKS (24-137,194-249,268-324,342-417,447-717)	7	0.7796	N=266.92;S=556.08	0.1696			2.5828763103341245e-136	n_sites=574;mst_med_w_ng=0.1013
+domain_slac	CAB_SG025_Clstr006	FULL_1_740 (1-740)	9	NA	N=810.0;S=1576.0	0.1811			0.0	n_sites=740;mst_med_w_ng=NA
+domain_slac	CAB_SG025_Clstr006	N_tail_1_56 (1-56)	9	NA	N=2.0;S=23.0	0.0391			2.958974010269341e-10	n_sites=56;mst_med_w_ng=NA
+domain_slac	CAB_SG025_Clstr006	Core_57_555 (57-555)	9	NA	N=578.17;S=1023.83	0.1999			3.979409185765769e-220	n_sites=499;mst_med_w_ng=NA
+domain_slac	CAB_SG025_Clstr006	PIGLG_239_243 (239-243)	9	NA	N=1.0;S=5.0	0.1004			0.018039310700390613	n_sites=5;mst_med_w_ng=NA
+domain_slac	CAB_SG025_Clstr006	PIGLG_flank_234_248 (234-248)	9	NA	N=17.0;S=16.0	0.3385			0.0033078106679704823	n_sites=15;mst_med_w_ng=NA
+domain_slac	CAB_SG025_Clstr006	Floppy_loop_401_439 (401-439)	9	NA	N=82.0;S=100.0	0.2665			1.887693892636302e-18	n_sites=39;mst_med_w_ng=NA
+domain_slac	CAB_SG025_Clstr006	INS_1_138_193 (138-193)	9	NA	N=80.25;S=116.75	0.2329			5.1421964951138005e-24	n_sites=56;mst_med_w_ng=NA
+domain_slac	CAB_SG025_Clstr006	INS_2_250_267 (250-267)	9	NA	N=25.08;S=33.92	0.26			3.004921585567e-07	n_sites=18;mst_med_w_ng=NA
+domain_slac	CAB_SG025_Clstr006	INS_3_325_341 (325-341)	9	NA	N=33.17;S=46.83	0.2468			5.598987900480832e-10	n_sites=17;mst_med_w_ng=NA
+domain_slac	CAB_SG025_Clstr006	INS_4_418_446 (418-446)	9	NA	N=60.58;S=67.42	0.2925			1.6572922780260457e-11	n_sites=29;mst_med_w_ng=NA
+domain_slac	CAB_SG025_Clstr006	INS_ALL_120aa (138-193,250-267,325-341,418-446)	9	NA	N=199.08;S=264.92	0.2543			8.102566524472874e-48	n_sites=120;mst_med_w_ng=NA
+domain_slac	CAB_SG025_Clstr006	ALIGNED_CORE_BLOCKS (24-137,194-249,268-324,342-417,447-717)	9	NA	N=547.75;S=1248.25	0.1566			6.01555e-319	n_sites=574;mst_med_w_ng=NA
+domain_slac	CAB_SG025_Clstr006	Linker_556_599 (556-599)	9	NA	N=16.25;S=125.75	0.0478			8.32727821852506e-54	n_sites=44;mst_med_w_ng=NA
+domain_slac	CAB_SG025_Clstr006	C_ext_600_740 (600-740)	9	NA	N=213.58;S=403.42	0.1806			5.054415047795672e-96	n_sites=141;mst_med_w_ng=NA
+domain_slac	L1a_RdRp	FULL_RdRp (1-524)	1	NA	N=1.0;S=11.0	0.034			5.413357073943831e-06	n_sites=524;mst_med_w_ng=NA
+domain_slac	L1a_RdRp	Motif_A_6aa (338-343)	1	NA	N=0.0;S=0.0	NA			1.0	n_sites=6;mst_med_w_ng=NA
+domain_slac	L1a_RdRp	Motif_B_10aa (340-349)	1	NA	N=0.0;S=0.0	NA			1.0	n_sites=10;mst_med_w_ng=NA
+domain_slac	L1a_RdRp	Motif_C_5aa (406-410)	1	NA	N=0.0;S=0.0	NA			1.0	n_sites=5;mst_med_w_ng=NA
+domain_slac	L1a_RdRp	Palm_core_A_to_C (328-416)	1	NA	N=0.0;S=2.0	0.0			0.027722249999999993	n_sites=89;mst_med_w_ng=NA
+domain_slac	L1a_RdRp	Non_palm (1-327,417-524)	1	NA	N=1.0;S=9.0	0.046			0.00011718266851762712	n_sites=435;mst_med_w_ng=NA
+domain_slac	L1a_Clstr451_ORF1_close	FULL_1_605 (1-605)	1	NA	N=0.0;S=14.0	0.0			3.8004919130028646e-09	n_sites=605;mst_med_w_ng=NA
+domain_slac	L1a_Clstr451_ORF1_close	N_tail_1_85 (1-85)	1	NA	N=0.0;S=1.0	0.0			0.33299999999999996	n_sites=85;mst_med_w_ng=NA
+domain_slac	L1a_Clstr451_ORF1_close	Loop_86_119 (86-119)	1	NA	N=0.0;S=1.0	0.0			0.375	n_sites=34;mst_med_w_ng=NA
+domain_slac	L1a_Clstr451_ORF1_close	Core_M_120_360 (120-360)	1	NA	N=0.0;S=4.0	0.0			0.012333337962191413	n_sites=241;mst_med_w_ng=NA
+domain_slac	L1a_Clstr451_ORF1_close	PIGIG_198_202 (198-202)	1	NA	N=0.0;S=0.0	NA			1.0	n_sites=5;mst_med_w_ng=NA
+domain_slac	L1a_Clstr451_ORF1_close	PIGIG_flank_193_207 (193-207)	1	NA	N=0.0;S=0.0	NA			1.0	n_sites=15;mst_med_w_ng=NA
+domain_slac	L1a_Clstr451_ORF1_close	C_beta_361_510 (361-510)	1	NA	N=0.0;S=6.0	0.0			7.349921463661993e-05	n_sites=150;mst_med_w_ng=NA
+domain_slac	L1a_Clstr451_ORF1_close	Cap_helix_511_544 (511-544)	1	NA	N=0.0;S=1.0	0.0			0.125	n_sites=34;mst_med_w_ng=NA
+domain_slac	L1a_Clstr451_ORF1_close	Core_full_1_544 (1-544)	1	NA	N=0.0;S=13.0	0.0			2.6181246145849988e-08	n_sites=544;mst_med_w_ng=NA
+domain_slac	L1a_Clstr451_ORF1_close	Linker_545_570 (545-570)	1	NA	N=0.0;S=0.0	NA			1.0	n_sites=26;mst_med_w_ng=NA
+domain_slac	L1a_Clstr451_ORF1_close	ZnF_571_591 (571-591)	1	NA	N=0.0;S=1.0	0.0			0.11099999999999999	n_sites=21;mst_med_w_ng=NA
+domain_slac	L1a_Clstr451_ORF1_close	C_tail_592_605 (592-605)	1	NA	N=0.0;S=0.0	NA			1.0	n_sites=14;mst_med_w_ng=NA
