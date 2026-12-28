@@ -74,6 +74,7 @@ def apply_pub_style() -> None:
         "pdf.fonttype": 42,
         "ps.fonttype": 42,
         "svg.fonttype": "none",
+        "svg.hashsalt": "conjecture-216-v21",
         "text.color": INK,
         "axes.labelcolor": INK,
         "xtick.color": INK,
@@ -155,6 +156,6 @@ def save_pub_fig(fig, out_stem: str, dpi: int = 300, min_pt: float = 11.0) -> tu
     png_path = f"{out_stem}.png"
     svg_path = f"{out_stem}.svg"
     fig.savefig(png_path, dpi=dpi, facecolor=BG_WHITE, bbox_inches="tight", pad_inches=0.14)
-    fig.savefig(svg_path, facecolor=BG_WHITE, bbox_inches="tight", pad_inches=0.14)
+    fig.savefig(svg_path, facecolor=BG_WHITE, bbox_inches="tight", pad_inches=0.14, metadata={"Date": None})
     plt.close(fig)
     return png_path, svg_path
