@@ -253,6 +253,32 @@
         "rdrp_aa": null,
         "linker_count": 0,
         "extra_orf_aa": null
+      },
+      {
+        "contig_id": "SRR7286715_77941",
+        "run": "SRR7286715",
+        "subclade": "L1a",
+        "contig_type": "partial_RdRp",
+        "len_nt": 2429,
+        "gc_pct": 37.34,
+        "orig_orient": "+",
+        "orf1_aa": null,
+        "rdrp_aa": 499,
+        "linker_count": 2,
+        "extra_orf_aa": null
+      },
+      {
+        "contig_id": "SRR7286715_941",
+        "run": "SRR7286715",
+        "subclade": "L1a",
+        "contig_type": "partial_RdRp",
+        "len_nt": 2064,
+        "gc_pct": 37.84,
+        "orig_orient": "+",
+        "orf1_aa": null,
+        "rdrp_aa": 499,
+        "linker_count": 1,
+        "extra_orf_aa": null
       }
     ],
     "l1b_to_l1a_pairwise_blastp": [
@@ -261,7 +287,7 @@
         "target": "SRR11829260_104685",
         "pident": 34.302,
         "aln_len": 516,
-        "evalue": 9.77e-100,
+        "evalue": 1e-99,
         "bitscore": 303.0
       },
       {
@@ -269,7 +295,7 @@
         "target": "SRR25689500_22760",
         "pident": 26.214,
         "aln_len": 206,
-        "evalue": 4.62e-13,
+        "evalue": 4.74e-13,
         "bitscore": 61.2
       },
       {
@@ -277,7 +303,7 @@
         "target": "SRR26215706_57778",
         "pident": 25.847,
         "aln_len": 236,
-        "evalue": 1.5e-12,
+        "evalue": 1.54e-12,
         "bitscore": 59.7
       },
       {
@@ -285,7 +311,7 @@
         "target": "SRR31926116_17168",
         "pident": 26.36,
         "aln_len": 239,
-        "evalue": 1.36e-11,
+        "evalue": 1.4e-11,
         "bitscore": 56.6
       },
       {
@@ -293,7 +319,7 @@
         "target": "SRR11829260_46916",
         "pident": 21.445,
         "aln_len": 443,
-        "evalue": 9.26e-10,
+        "evalue": 9.5e-10,
         "bitscore": 50.8
       },
       {
@@ -301,7 +327,7 @@
         "target": "DRR851383_184289",
         "pident": 34.302,
         "aln_len": 516,
-        "evalue": 1e-99,
+        "evalue": 1.03e-99,
         "bitscore": 303.0
       },
       {
@@ -309,7 +335,7 @@
         "target": "SRR26215706_57778",
         "pident": 24.269,
         "aln_len": 342,
-        "evalue": 3.47e-16,
+        "evalue": 3.57e-16,
         "bitscore": 71.2
       },
       {
@@ -317,7 +343,7 @@
         "target": "SRR25689500_22760",
         "pident": 23.615,
         "aln_len": 343,
-        "evalue": 6.83e-15,
+        "evalue": 7.01e-15,
         "bitscore": 67.0
       },
       {
@@ -325,7 +351,7 @@
         "target": "SRR31926116_17168",
         "pident": 25.786,
         "aln_len": 318,
-        "evalue": 4e-14,
+        "evalue": 4.1e-14,
         "bitscore": 64.7
       },
       {
@@ -333,7 +359,7 @@
         "target": "SRR11829260_46916",
         "pident": 24.929,
         "aln_len": 353,
-        "evalue": 3.1e-11,
+        "evalue": 3.18e-11,
         "bitscore": 55.5
       }
     ],
@@ -343,7 +369,7 @@
       "rdrp_1740_3302_gc_pct": 36.28,
       "extra_ploop_3292_3978_gc_pct": 37.12,
       "rdrp_extra_overlap_nt": 11,
-      "extra_motif": "GPSGSGKST (Walker A P-loop NTPase)"
+      "extra_motif": "GPSGSGKSS (Walker A P-loop NTPase)"
     }
   },
   "specialized_rdrp_phmms": {
@@ -351,12 +377,13 @@
       "Edgar palm_annot (palm 81, rdrp_plus 43, rdrp_minus 2, motifs 36 HMMs)",
       "RdRp-scan (68 CLUSTALO HMMs)",
       "Olendraite et al. 2023 (77 curated family-level eukaryotic RNA virus RdRp HMMs)",
-      "NeoRdRp2 v2.1 (19,394 HMMs; raw per-model E-values flagged as anti-conservative without multiple-testing correction)"
+      "Pfam 13 Riboviria RdRp HMMs (PF00680, PF00978, PF00998, PF02123, PF07925, PF04196, PF04197, PF05919, PF00972, PF00946, PF08467, PF00602, PF12426)",
+      "NeoRdRp2 v2.1 (19,394 HMMs; raw per-model E-values flagged as anti-conservative without multiple-testing correction; 1/17 shuffled decoys beats every L1 RdRp even after Bonferroni correction)"
     ],
     "hit_matrix_seq_e_le_1e2": {
       "palm": {
         "n_models": 81,
-        "L1_RdRp_17": 4,
+        "L1_RdRp_17": 2,
         "L1_ORF1_12": 0,
         "L1_EXTRA_ORF_1": 0,
         "POS_CTRL_22": 21,
@@ -386,7 +413,7 @@
       },
       "motifs": {
         "n_models": 36,
-        "L1_RdRp_17": 4,
+        "L1_RdRp_17": 2,
         "L1_ORF1_12": 0,
         "L1_EXTRA_ORF_1": 0,
         "POS_CTRL_22": 21,
@@ -401,7 +428,7 @@
         "L1_EXTRA_ORF_1": 0,
         "POS_CTRL_22": 20,
         "NEG_SHUF_17": 0,
-        "NEG_REV_17": 1,
+        "NEG_REV_17": 0,
         "CTRL_CELL_8": 0
       },
       "rdrp_scan": {
@@ -414,29 +441,33 @@
         "NEG_REV_17": 0,
         "CTRL_CELL_8": 0
       },
+      "pfam13_rdrp": {
+        "n_models": 13,
+        "L1_RdRp_17": 0,
+        "L1_ORF1_12": 0,
+        "L1_EXTRA_ORF_1": 0,
+        "POS_CTRL_22": 19,
+        "NEG_SHUF_17": 0,
+        "NEG_REV_17": 0,
+        "CTRL_CELL_8": 0
+      },
       "neordrp2": {
         "n_models": 19394,
-        "L1_RdRp_17": 9,
+        "L1_RdRp_17": 7,
         "L1_ORF1_12": 2,
         "L1_EXTRA_ORF_1": 1,
         "POS_CTRL_22": 21,
         "NEG_SHUF_17": 4,
-        "NEG_REV_17": 5,
+        "NEG_REV_17": 3,
         "CTRL_CELL_8": 3,
         "bonferroni_Eeff_le_1e2_L1_RdRp_17": 0,
-        "bonferroni_Eeff_le_1e2_NEG_SHUF_17": 0,
+        "bonferroni_Eeff_le_1e2_NEG_SHUF_17": 1,
+        "bonferroni_Eeff_le_1e2_NEG_REV_17": 0,
         "bonferroni_Eeff_le_1e2_CTRL_CELL_8": 0
       }
     },
     "ordered_motif_BC_verification": {
       "palm_annot_motifs": [
-        {
-          "query": "PH12",
-          "target": "L1_RDRP_ALN|SRR7286715_941",
-          "has_SGx3T_motif_B": true,
-          "has_GDD_motif_C": true,
-          "ordered_B_before_C": true
-        },
         {
           "query": "PH16",
           "target": "L1_RDRP_FULL|DRR851383_184289",
@@ -453,21 +484,7 @@
         },
         {
           "query": "PH30",
-          "target": "L1_RDRP_ALN|SRR7286715_941",
-          "has_SGx3T_motif_B": true,
-          "has_GDD_motif_C": true,
-          "ordered_B_before_C": true
-        },
-        {
-          "query": "PH30",
           "target": "L1_RDRP_FULL|SRR11829260_104685",
-          "has_SGx3T_motif_B": true,
-          "has_GDD_motif_C": true,
-          "ordered_B_before_C": true
-        },
-        {
-          "query": "PH30",
-          "target": "L1_RDRP_ALN|SRR7286715_77941",
           "has_SGx3T_motif_B": true,
           "has_GDD_motif_C": true,
           "ordered_B_before_C": true
@@ -510,37 +527,30 @@
           "has_SGx3T_motif_B": true,
           "has_GDD_motif_C": true,
           "ordered_B_before_C": true
-        },
-        {
-          "query": "Spinareovirinae_1.aln",
-          "target": "NEG_REV|SRR7286715_77941",
-          "has_SGx3T_motif_B": false,
-          "has_GDD_motif_C": true,
-          "ordered_B_before_C": false
         }
       ],
-      "neg_rev_false_positive_note": "NEG_REV|SRR7286715_77941 hits Olendraite77 Spinareovirinae_1.aln (E=1.1e-5) solely on palindromic reversed GDD without Motif B or A, demonstrating why Karapliafis (2026) / Edgar (2023) ordered-motif inspection is mandatory."
+      "neg_rev_false_positive_note": "On the true 17 full-length Lineage 1 RdRps (499-563 aa), 0/17 NEG_REV and 0/17 NEG_SHUF decoys hit any calibrated viral RdRp HMM (palm_annot, RdRp-scan, Olendraite77, Pfam13), and 8/8 calibrated L1 hits (7 on L1b SRR11829260_104685, 1 on L1b DRR851383_184289; 0/15 full-length L1a) align canonical Motif B (SGx3T) before Motif C (GDD). A prior Olendraite77 Spinareovirinae_1.aln hit on NEG_REV|SRR7286715_77941 and palm_annot PH30/PH12 hits on L1a SRR7286715_77941/941 were artifacts of gap-stripped trimmed p2_rdrp_alignment.faa fragments (388/384 aa) and vanish completely on the true 499-aa full-length sequences."
     },
     "l1_17_rdrp_hmm_vs_twins_and_controls": {
       "GBH21828.1": {
         "hmm": "l1_17_full.aln",
-        "seq_evalue": 6.7e-25,
-        "seq_score": 80.5,
-        "c_evalue": 8.9e-24,
-        "i_evalue": 5.3e-23,
-        "dom_score": 74.2,
-        "ali_from": 108,
-        "ali_to": 375
+        "seq_evalue": 1.2e-23,
+        "seq_score": 76.3,
+        "c_evalue": 2e-22,
+        "i_evalue": 1.2e-21,
+        "dom_score": 69.7,
+        "ali_from": 107,
+        "ali_to": 374
       },
       "GBH21712.1": {
         "hmm": "l1_17_full.aln",
-        "seq_evalue": 1.8e-23,
-        "seq_score": 75.7,
-        "c_evalue": 6.9e-22,
-        "i_evalue": 4.1e-21,
-        "dom_score": 68.0,
-        "ali_from": 113,
-        "ali_to": 383
+        "seq_evalue": 9.7e-23,
+        "seq_score": 73.3,
+        "c_evalue": 3.6e-21,
+        "i_evalue": 2.2e-20,
+        "dom_score": 65.5,
+        "ali_from": 112,
+        "ali_to": 381
       },
       "pos_ctrl_hits_e_le_1": 0,
       "cell_ctrl_hits_e_le_1": 0
@@ -551,13 +561,10 @@
     }
   },
   "palmprint_motif_geometry": {
-    "key_revision_vs_p2": "Full-length 17-seq MSA (15 L1a + 2 L1b) anchored against GBH21712.1/GBH21828.1 and Birnaviridae VP1 crystal structure 3zed_A reveals that bona fide Lineage 1 Motif A is a 17/17 (100%) invariant D-x4-E motif (DV[R/S/A]GME in L1a; DGSNWE in L1b) located 28-38 aa upstream of Motif B on full-length proteins (L1a 37-38 aa; L1b 28 aa; the two Pillar-2-trimmed SRR7286715 alignments show d_AB=23 due to a 15-aa internal alignment column trim in p2_rdrp_alignment.faa) \u2014 NOT the upstream GDW/GEW/GDF site (~100-138 aa before B) noted in trimmed Pillar 2 alignments. The D-x4-E Motif A explains why all 13 standard Pfam Dx4[D/N/S] HMMs returned 0 hits.",
+    "key_revision_vs_p2": "Full-length 17-seq MSA (15 L1a incl. full-length 499-aa SRR7286715_77941 and SRR7286715_941, plus 2 L1b) anchored against GBH21712.1/GBH21828.1 and IPNV Birnaviridae VP1 crystal structure 3zed_A reveals that bona fide Lineage 1 Motif A is a 17/17 (100%) invariant D-x4-E motif (DV[R/S/A]GME in L1a; DGSNWE in L1b) located 28-38 aa upstream of Motif B across all 17 full-length proteins (L1a 37-38 aa, d_BC=32 aa; L1b 28 aa, d_BC=34-35 aa) \u2014 NOT the upstream GDW/GEW/GDF site (~100-153 aa before B) noted in trimmed Pillar 2 alignments. The D-x4-E Motif A explains why all 13 standard Pfam Dx4[D/N/S] HMMs returned 0/17 hits.",
     "l1a_d_AB_range": [
       37,
       38
-    ],
-    "l1a_p2_trimmed_d_AB_range": [
-      23
     ],
     "l1b_d_AB_range": [
       28
@@ -570,44 +577,6 @@
       35
     ],
     "l1_motifs": [
-      {
-        "contig_id": "SRR7286715_77941",
-        "subclade": "L1a",
-        "palm_order": "A-B-C",
-        "motif_F": "RAR",
-        "pos_F": 174,
-        "motif_A": "DVAGME",
-        "pos_A": 243,
-        "motif_B": "SGVGPTSDYD",
-        "pos_B": 266,
-        "motif_C": "ILGDD",
-        "pos_C": 298,
-        "d_FA": 69,
-        "d_AB": 23,
-        "d_BC": 32,
-        "d_AC": 55,
-        "upstream_GDW_motif": "GDW",
-        "upstream_GDW_to_B": 103
-      },
-      {
-        "contig_id": "SRR7286715_941",
-        "subclade": "L1a",
-        "palm_order": "A-B-C",
-        "motif_F": "RQI",
-        "pos_F": 187,
-        "motif_A": "DVAGME",
-        "pos_A": 239,
-        "motif_B": "SGVGPTSDWD",
-        "pos_B": 262,
-        "motif_C": "VLGDD",
-        "pos_C": 294,
-        "d_FA": 52,
-        "d_AB": 23,
-        "d_BC": 32,
-        "d_AC": 55,
-        "upstream_GDW_motif": "GDF",
-        "upstream_GDW_to_B": 102
-      },
       {
         "contig_id": "DRR851383_184289",
         "subclade": "L1b",
@@ -892,6 +861,44 @@
         "d_AC": 69,
         "upstream_GDW_motif": "GDW",
         "upstream_GDW_to_B": 139
+      },
+      {
+        "contig_id": "SRR7286715_77941",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RAR",
+        "pos_F": 226,
+        "motif_A": "DVAGME",
+        "pos_A": 314,
+        "motif_B": "SGVGPTSDYD",
+        "pos_B": 352,
+        "motif_C": "ILGDD",
+        "pos_C": 384,
+        "d_FA": 88,
+        "d_AB": 38,
+        "d_BC": 32,
+        "d_AC": 70,
+        "upstream_GDW_motif": "GDW",
+        "upstream_GDW_to_B": 140
+      },
+      {
+        "contig_id": "SRR7286715_941",
+        "subclade": "L1a",
+        "palm_order": "A-B-C",
+        "motif_F": "RAR",
+        "pos_F": 245,
+        "motif_A": "DVAGME",
+        "pos_A": 314,
+        "motif_B": "SGVGPTSDWD",
+        "pos_B": 352,
+        "motif_C": "VLGDD",
+        "pos_C": 384,
+        "d_FA": 69,
+        "d_AB": 38,
+        "d_BC": 32,
+        "d_AC": 70,
+        "upstream_GDW_motif": "GDF",
+        "upstream_GDW_to_B": 153
       }
     ],
     "urayama2018_permuted_twins_motifs": [
@@ -2203,21 +2210,21 @@
       },
       "SRR7286715_77941": {
         "target": "GBH21828.1",
-        "pident": 27.374,
-        "aln_len": 179,
-        "q_range": "108-261",
-        "t_range": "144-317",
-        "evalue": 3.33e-10,
-        "bitscore": 48.5
+        "pident": 25.0,
+        "aln_len": 164,
+        "q_range": "163-311",
+        "t_range": "165-310",
+        "evalue": 4.16e-08,
+        "bitscore": 42.4
       },
       "SRR7286715_941": {
         "target": "GBH21828.1",
-        "pident": 24.286,
-        "aln_len": 140,
-        "q_range": "126-244",
-        "t_range": "168-307",
-        "evalue": 0.009,
-        "bitscore": 24.6
+        "pident": 27.564,
+        "aln_len": 156,
+        "q_range": "167-318",
+        "t_range": "168-312",
+        "evalue": 3.29e-05,
+        "bitscore": 33.1
       }
     },
     "urayama2018_flds_dsrna_twins": {
@@ -4565,10 +4572,10 @@
   },
   "synthesis_and_caveats": {
     "rdrp_authenticity_verdict": "CONFIRMED bona fide viral right-hand RRM RdRp (Taraviricota-style cellular false positive excluded).",
-    "phylum_affinity_and_permutation": "Lineage 1 (canonical A-B-C, D-x4-E Motif A) bridges via L1b (SRR11829260_104685, DRR851383_184289) to three calibrated viral RdRp pHMM DBs (palm_annot PH5/PH12/PH16/PH30, RdRp-scan Kitrinoviricota/Pisuviricota, Olendraite77 Picornaviridae/Caliciviridae) and across all 17/17 members to a circularly permuted C-A-B sister clade of FLDS-purified marine microbial dsRNA viruses (Urayama et al. 2018, BDQA01000270.1/370.1), whose high-pLDDT palm domain (mean pLDDT 82.01, <50 0.6%) hits Birnaviridae VP1 RdRp X-ray crystal structures (3zed_A prob=0.990, 2yi8_E prob=0.988; core tmalign TM=0.4217 across top 8/8 Birnaviridae hits). Exact ICTV phylum placement remains open between Birnaviridae/Permutotetraviridae-like and Pisuviricota/Kitrinoviricota relatives.",
-    "host_interpretation_caveat": "Urayama et al. (2018) PRJDB5090 sampled oxygenated 0 m surface seawater (both <0.2 um extracellular virion filtrate and >0.2 um cellular fractions) dominated by marine bacteria, picoeukaryotes, and pelagic MGII/MGI archaea with 0 detectable Asgardarchaeota 16S rRNA across 1,292,660 Jam contigs, and canonical Birnaviridae infect eukaryotes; thus RdRp homology confirms viral dsRNA identity (not host assignment, which still depends on Pillars 1, 3, and 4).",
-    "tm_score_caveat": "Whole-core TM-score against Birnaviridae 3zed_A (TM=0.4217) sits below the 0.50 same-fold cutoff due to divergence and the C-A-B loop arrangement; structural assignment rests on convergent 3diaa (prob=0.990), top 8/8 tmalign hits, bfvd_v3 viral RdRps (prob=0.984), and residue-level Motif F/C/A/B superposition.",
-    "pdb_circular_permutation_bias_caveat": "Birnaviridae VP1 RdRps (e.g., 3zed_A, 2yi8_E, 2qj1_A) are virtually the only circularly permuted C-A-B RdRp crystal structures in PDB100. Because sequential Foldseek 3diaa and tmalign align residue order linearly, AF-A0A2V0RJW6-F1 (C-A-B) is structurally biased toward Birnaviridae VP1 over canonical A-B-C RdRp crystals; the 0.4217 (<0.50) core TM-score and this PDB representation bias preclude assigning Lineage 1 specifically to Birnaviridae based on Foldseek alone."
+    "phylum_affinity_and_permutation": "Lineage 1 (canonical A-B-C, 17/17 D-x4-E Motif A) bridges via L1b (2/17 full-length RdRps hit calibrated pHMMs: 0/15 L1a, 2/2 L1b SRR11829260_104685 and DRR851383_184289; 8/8 genuine ordered B->C hits: 7 on 104685, 1 on 184289) to three calibrated viral RdRp pHMM DBs (palm_annot PH5/PH2/PH16/PH30, RdRp-scan Kitrinoviricota/Pisuviricota, Olendraite77 Picornaviridae/Caliciviridae) and across all 17/17 full-length members to a circularly permuted C-A-B sister clade of FLDS-purified marine microbial dsRNA viruses (Urayama et al. 2018, BDQA01000270.1/370.1), whose high-pLDDT palm domain (mean pLDDT 82.01, <50 0.6%) hits IPNV Birnaviridae VP1 RdRp X-ray crystal structures (3zed_A prob=0.990, 2yi8_E prob=0.988; core tmalign TM=0.4217 across top 8/8 Birnaviridae hits). Exact ICTV phylum placement remains open between Birnaviridae/Permutotetraviridae-like and Pisuviricota/Kitrinoviricota relatives.",
+    "host_interpretation_caveat": "Urayama et al. (2018) PRJDB5090 sampled oxygenated 0 m surface seawater (BDQA01000270.1 in both <0.2 um extracellular virion filtrate and >0.2 um cellular fractions; BDQA01000370.1 in <0.2 um filtrate only) dominated by marine bacteria, picoeukaryotes, and pelagic MGII/MGI archaea with 0 detectable Asgardarchaeota 16S rRNA contigs across 1,292,660 Jam contigs, and canonical Birnaviridae infect eukaryotes; thus RdRp homology confirms viral dsRNA identity (not host assignment, which still depends on Pillars 1, 3, and 4).",
+    "tm_score_caveat": "Whole-core TM-score against IPNV Birnaviridae 3zed_A (TM=0.4217) sits below the 0.50 same-fold cutoff due to divergence and the C-A-B loop arrangement; structural assignment rests on convergent 3diaa (prob=0.990), top 8/8 tmalign hits, bfvd_v3 viral RdRps (prob=0.984), and residue-level Motif F/C/A/B superposition.",
+    "pdb_circular_permutation_bias_caveat": "Birnaviridae VP1 RdRps (e.g., IPNV 3zed_A, 2yi8_E; IBDV 2qj1_A) are virtually the only circularly permuted C-A-B RdRp crystal structures in PDB100. Because sequential Foldseek 3diaa and tmalign align residue order linearly, AF-A0A2V0RJW6-F1 (C-A-B) is structurally biased toward Birnaviridae VP1 over canonical A-B-C RdRp crystals; the 0.4217 (<0.50) core TM-score and this PDB representation bias preclude assigning Lineage 1 specifically to Birnaviridae based on Foldseek alone."
   },
   "prjdb5090_habitat_and_bdqa_translation_followup": {
     "bioproject_metadata": {
@@ -4580,12 +4587,13 @@
       "logan_s3_availability": "25/25 PRJDB5090 DRR runs (DRR067250..DRR067274) return HTTP 200 on Logan S3 (0.14-22.75 MB each)"
     },
     "jam_rrna_and_fraction_audit": {
+      "upstream_cache_source": "embedded_verified_snapshot:PRJDB5090_Jam_5runs_1292660_contigs",
       "total_jam_contigs_scanned": 1292660,
       "thresholds": "blastn E<=1e-10, alen>=120 bp, pident>=80% against 16-ref Bacteria/Archaea(MGI,MGII,Asgard MK-D1,Heimdall,Bathy,Sulfolobus)/Euk 18S+chloroplast panel",
       "asgard_16s_hits_all_5_jam_runs": 0,
-      "pelagic_surface_archaea_detected": "Marine Group II Poseidoniales (DRR067253: 10, DRR067252: 3, DRR067251: 2) and Marine Group I Nitrosopumilus (DRR067253: 5, DRR067252: 5, DRR067251: 4, DRR067254: 1)",
-      "dominant_taxa_note": "Oxygenated 0 m surface seawater dominated by cyanobacteria/marine bacteria, marine picoeukaryotes (diatoms/dinoflagellates/prasinophytes), and pelagic MGII/MGI archaea; 0 Asgardarchaeota (MK-D1/Heimdall) detected (1 weak 203-bp 81.8% Bathyarchaeota-closest hit in DRR067252).",
-      "extracellular_and_pelagic_recovery": "BDQA01000270.1/370.1 appear in BOTH purified <0.2 um extracellular virion FLDS (DRR067250: 270 98.6%/643bp & 83.4%/1030bp; 370 94.6%/1561bp) AND >0.2 um intracellular FLDS (DRR067252: 270 96.6%/4093bp) plus pelagic St73 intracellular FLDS (DRR067257: 1 BDQA01000270.1 contig). Seven non-BDQA01 Jam contig hits (DRR067250: 2; DRR067252: 5; DRR067250_371558 and DRR067252_120749 both hit SRR26215706_105249 at 25.78%/225 aa) match L1 RdRps without matching BDQA01000270/370 (e.g., DRR067250_69016 [2,086 nt, GC 54.6%, extracellular] C-A-B ILGDD->DGVNWE->SGVWDT; DRR067252_87776 [1,075 nt, GC 50.0%] C-A-B ILGDD->DGANWE->SGVWDT; DRR067252_115277 [1,117 nt, GC 48.2%] C-A-B CLGDD->SGVWDT, E=8.0e-21).",
+      "pelagic_surface_archaea_detected": "Marine Group II Poseidoniales (total 15; DRR067253: 10, DRR067252: 3, DRR067251: 2) and Marine Group I Nitrosopumilus (total 13; DRR067253: 5, DRR067252: 5, DRR067251: 2, DRR067254: 1)",
+      "dominant_taxa_note": "Oxygenated 0 m surface seawater dominated by cyanobacteria/marine bacteria, marine picoeukaryotes (diatoms/dinoflagellates/prasinophytes), and pelagic MGII/MGI archaea; 0 Asgardarchaeota (MK-D1/Heimdall) 16S rRNA contigs detected (1 weak 203-bp 81.8% Bathyarchaeota-closest hit in DRR067252).",
+      "extracellular_and_pelagic_recovery": "BDQA01000270.1 appears in BOTH purified <0.2 um extracellular virion FLDS (DRR067250: 98.6%/643bp & 83.4%/1030bp) AND >0.2 um intracellular FLDS (DRR067252: 96.6%/4093bp) plus pelagic St73 intracellular FLDS (DRR067257: 1 BDQA01000270.1 contig), whereas BDQA01000370.1 is recovered only in the purified <0.2 um extracellular virion filtrate (DRR067250: 94.6%/1561bp). Seven non-BDQA01 Jam contig hits (DRR067250: 2; DRR067252: 5; DRR067250_371558 and DRR067252_120749 both hit SRR26215706_105249 at 25.78%/225 aa) match L1 RdRps without matching BDQA01000270/370 (e.g., DRR067250_69016 [2,086 nt, GC 54.6%, extracellular] C-A-B ILGDD->DGVNWE->SGVWDT; DRR067252_87776 [1,075 nt, GC 50.0%] C-A-B ILGDD->DGANWE->SGVWDT; DRR067252_115277 [1,117 nt, GC 48.2%] C-A-B CLGDD->SGVWDT, E=8.0e-21).",
       "per_run_jam": {
         "DRR067250": {
           "n_contigs": 406753,
@@ -5007,7 +5015,7 @@
             "len_aa_incl_stop": 718,
             "start_codon": "ATG",
             "stop_codon": "TAA",
-            "up_minus20_to_minus4": "CAATTGCTCAGTCTCA",
+            "up_minus20_to_minus4": "CAATTGCTCAGTCTCAG",
             "has_GGTGA": false,
             "has_AGGAG": false,
             "has_GGAG_or_GAGGA": false,
@@ -5021,7 +5029,7 @@
             "len_aa_incl_stop": 83,
             "start_codon": "CCA",
             "stop_codon": "TAC",
-            "up_minus20_to_minus4": "TACAATCTACCGCACC",
+            "up_minus20_to_minus4": "TACAATCTACCGCACCA",
             "has_GGTGA": false,
             "has_AGGAG": false,
             "has_GGAG_or_GAGGA": false,
@@ -5035,7 +5043,7 @@
             "len_aa_incl_stop": 74,
             "start_codon": "ATG",
             "stop_codon": "TGA",
-            "up_minus20_to_minus4": "TCCGGTAGGAGGGAGG",
+            "up_minus20_to_minus4": "TCCGGTAGGAGGGAGGA",
             "has_GGTGA": false,
             "has_AGGAG": true,
             "has_GGAG_or_GAGGA": true,
@@ -5049,7 +5057,7 @@
             "len_aa_incl_stop": 505,
             "start_codon": "ATG",
             "stop_codon": "TAG",
-            "up_minus20_to_minus4": "GAGAGGGATAGTGATG",
+            "up_minus20_to_minus4": "GAGAGGGATAGTGATGA",
             "has_GGTGA": false,
             "has_AGGAG": false,
             "has_GGAG_or_GAGGA": false,
@@ -5058,7 +5066,7 @@
             "kozak_optimal_AG_G": false
           }
         ],
-        "orf3_aggag_context_note": "AGGAG/GGAGG upstream of ORF3@2282 (spacer 9 nt) lies inside ORF1 C-terminus encoding TSGRRED*; zero GGTGA anywhere on BDQA01000270.1 or BDQA01000370.1."
+        "orf3_aggag_context_note": "AGGAG/GGAGG upstream of ORF3@2282 (spacer 9 nt) lies inside ORF1 C-terminus encoding TSGRRED*; 0 GGTGA upstream [-20,-4] of any ORF start codon on BDQA01000270.1 or BDQA01000370.1 (9 and 3 internal + strand GGTGA occurrences, respectively, none upstream of start codons)."
       },
       "BDQA01000370.1_Jam_full_201": {
         "len_nt": 1590,
@@ -5070,7 +5078,7 @@
             "len_aa_incl_stop": 500,
             "start_codon": "ATG",
             "stop_codon": "TAG",
-            "up_minus20_to_minus4": "AGATAGTGGACTTCAA",
+            "up_minus20_to_minus4": "AGATAGTGGACTTCAAA",
             "has_GGTGA": false,
             "has_AGGAG": false,
             "has_GGAG_or_GAGGA": false,
@@ -5562,7 +5570,8 @@
           }
         ]
       },
-      "ipnv_n_cds_caveat": "Vir_IPNV_Birnaviridae has only n=3 CDS (NC_001915.1 + NC_001916.1), so IPNV RSCU correlations are exploratory."
+      "ipnv_n_cds_caveat": "Vir_IPNV_Birnaviridae has only n=3 CDS (NC_001915.1 + NC_001916.1), so IPNV RSCU correlations are exploratory.",
+      "upstream_cache_source": "embedded_verified_snapshot:8_NCBI_refs_vs_BDQA_and_L1_RSCU"
     }
   },
   "outputs": {

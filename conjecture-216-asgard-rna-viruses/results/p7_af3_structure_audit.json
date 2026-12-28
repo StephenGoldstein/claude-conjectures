@@ -1224,7 +1224,8 @@
         "A_to_B_ca_A": 15.45,
         "B_to_C_D1_ca_A": 11.73,
         "C_D1_to_D2_or_N_ca_A": 3.88,
-        "C_D1_to_D2_or_N_polar_A": 4.09
+        "C_D1_to_D2_or_N_polar_A": 4.09,
+        "species": "Infectious pancreatic necrosis virus (IPNV, Aquabirnavirus, Bahar et al. 2013 J. Virol. 87:3229, taxid 11002)"
       },
       "PDB_1RA6_A_Poliovirus_3Dpol": {
         "model": "PDB 1RA6 chain A (Poliovirus 3Dpol)",
@@ -1268,7 +1269,7 @@
       "AF_A0A2V0RJW6_F1__vs__PDB_1RA6_A_Poliovirus_3Dpol": 0.99,
       "PDB_3ZED_A_IPNV_VP1__vs__PDB_1RA6_A_Poliovirus_3Dpol": 1.27
     },
-    "canonical_reference_envelope_note": "All 3 bona fide RdRps (PDB 1RA6 A-B-C, PDB 3ZED C-A-B, AF-A0A2V0RJW6-F1 C-A-B) maintain A-C Ca=4.79-7.90 A (polar O-O/N=2.94-7.10 A), A-B Ca=15.45-18.02 A, and B-C_D1 Ca=11.73-12.47 A. None of the 3 AF3 L1 RdRp models converge on this pocket (22760 is crushed to A-B=7.56 A / B-C=6.20 A; 17168 and 46916 are expanded to A-C=12.32 A and 22.19 A).",
+    "canonical_reference_envelope_note": "All 3 bona fide RdRps (PDB 1RA6 A-B-C, PDB 3ZED IPNV C-A-B, AF-A0A2V0RJW6-F1 C-A-B) maintain A-C Ca=4.79-7.90 A (polar O-O/N=2.94-7.10 A), A-B Ca=15.45-18.02 A, and B-C_D1 Ca=11.73-12.47 A. None of the 3 AF3 L1 RdRp models converge on this pocket (22760 is crushed to A-B=7.56 A / B-C=6.20 A; 17168 and 46916 are expanded to A-C=12.32 A and 22.19 A).",
     "orf1_cterm_c2hc_zinc_finger_geometry": {
       "structural_classification": "C2HC tetrahedral zinc finger (C566-x2-C569-x12-H582-x3-C586), NOT C2H2",
       "c2h2_correction_note": "Sequence motif CPFCGKENIDSRGYKNHVDAC previously noted as C2H2-strict coordinates Zn2+ via C586 (2.35 A to centroid; 3.57-4.00 A to C566/C569/H582), while downstream H594.NE2 sits 18.34 A away.",
@@ -6809,6 +6810,621 @@
   "outputs": {
     "af3_models_dir": "data/af3_models",
     "foldseek_hits_tsv": "data/p7_af3_foldseek_hits.tsv",
-    "audit_json": "results/p7_af3_structure_audit.json"
+    "audit_json": "results/p7_af3_structure_audit.json",
+    "colabfold_usalign_tsv": "data/p7_colabfold_rdrp_usalign.tsv",
+    "colabfold_triad_json": "data/p7_colabfold_triad_geometry.json",
+    "pdb_60pair_baseline_tsv": "data/p7_rdrp_60pair_pdb_baseline.tsv"
+  },
+  "colabfold_v2_benchmark": {
+    "usalign_version": "20260527",
+    "species_correction_3ZED": "PDB 3ZED chain A corrected from IBDV to IPNV (Infectious pancreatic necrosis virus, Aquabirnavirus, Bahar et al. 2013 J. Virol. 87:3229, taxid 11002); PDB 2PGG chain A retained as true IBDV control.",
+    "pdb_panel_census": {
+      "n_pdb_entries": 21,
+      "n_distinct_viruses": 18,
+      "apo_holo_duplicate_virus_pairs": [
+        {
+          "virus": "Reovirus",
+          "pdbs": [
+            "1MUK",
+            "1N35"
+          ]
+        },
+        {
+          "virus": "IPNV",
+          "pdbs": [
+            "3ZED",
+            "2YIA"
+          ]
+        },
+        {
+          "virus": "TaV",
+          "pdbs": [
+            "4XHI",
+            "7OM6"
+          ]
+        }
+      ],
+      "n_plotted_in_fig6c": 19,
+      "omitted_from_fig6c": [
+        "Reovirales_lambda3_1MUK_A (duplicate of 1N35_A)",
+        "Kitrinoviricota_Nodavirus_8FMB_A (333-aa partial fragment)"
+      ]
+    },
+    "colabfold_5rank_qc": {
+      "colabfold_version": "1.6.3",
+      "model_type": "alphafold2_ptm",
+      "num_recycles": 6,
+      "num_relax": 0,
+      "use_templates": false,
+      "msa_audit": {
+        "l1_22760_rdrp_custom.a3m": {
+          "n_seqs": 283,
+          "query_len": 524,
+          "neff_id80": 256.8
+        },
+        "l1_104685_rdrp_custom.a3m": {
+          "n_seqs": 283,
+          "query_len": 539,
+          "neff_id80": 258.7
+        },
+        "l1_22760_rdrp_plus_cab.a3m": {
+          "n_seqs": 437,
+          "query_len": 524,
+          "neff_id80": 341.6
+        },
+        "shared_headers_l1a_vs_l1b": 283
+      },
+      "models": {
+        "l1_22760_rdrp_custom": {
+          "length_aa": 524,
+          "tracked_pdb": "data/colabfold_models/l1_22760_rdrp.pdb",
+          "rank1_byte_identical_to_tracked": true,
+          "rank1_sha256": "bb7cc144d109fd9ae19a4bc40c807a3993671cb8f2f671533c17efe3e0ed553b",
+          "rank1_mean_plddt": 95.56,
+          "rank1_median_plddt": 97.75,
+          "rank1_pct_plddt_ge70": 97.3,
+          "rank1_pct_plddt_ge90": 92.4,
+          "rank1_ptm_json_2dec": 0.94,
+          "rank1_ptm_raw_log_3dec": 0.937,
+          "all5_ptm_raw_log_3dec": {
+            "rank_001": 0.937,
+            "rank_002": 0.932,
+            "rank_003": 0.934,
+            "rank_004": 0.931,
+            "rank_005": 0.931
+          },
+          "n_core_plddt_ge70": 510,
+          "pair_rmsd_core_plddt_ge70_max_A": 0.45,
+          "pair_rmsd_core_plddt_ge70_mean_A": 0.339,
+          "pair_rmsd_full_length_max_A": 0.629,
+          "pair_rmsd_full_length_mean_A": 0.46
+        },
+        "l1_104685_rdrp_custom": {
+          "length_aa": 539,
+          "tracked_pdb": "data/colabfold_models/l1_104685_rdrp.pdb",
+          "rank1_byte_identical_to_tracked": true,
+          "rank1_sha256": "7fcdde321084a8ab75b2583dadaa5d3101cb555bb75080def8606f71834fa0b7",
+          "rank1_mean_plddt": 94.96,
+          "rank1_median_plddt": 97.75,
+          "rank1_pct_plddt_ge70": 95.4,
+          "rank1_pct_plddt_ge90": 93.7,
+          "rank1_ptm_json_2dec": 0.93,
+          "rank1_ptm_raw_log_3dec": 0.929,
+          "all5_ptm_raw_log_3dec": {
+            "rank_001": 0.929,
+            "rank_002": 0.929,
+            "rank_003": 0.926,
+            "rank_004": 0.924,
+            "rank_005": 0.927
+          },
+          "n_core_plddt_ge70": 514,
+          "pair_rmsd_core_plddt_ge70_max_A": 0.245,
+          "pair_rmsd_core_plddt_ge70_mean_A": 0.214,
+          "pair_rmsd_full_length_max_A": 0.758,
+          "pair_rmsd_full_length_mean_A": 0.535
+        },
+        "l1_22760_rdrp_plus_cab": {
+          "length_aa": 524,
+          "tracked_pdb": "data/colabfold_models/l1_22760_rdrp_plus_cab.pdb",
+          "rank1_byte_identical_to_tracked": true,
+          "rank1_sha256": "c3414b0312e04dbf13b87cb36fbadd1ed54af8b71b97ff545ed3d1070e1b055e",
+          "rank1_mean_plddt": 94.67,
+          "rank1_median_plddt": 97.81,
+          "rank1_pct_plddt_ge70": 95.4,
+          "rank1_pct_plddt_ge90": 92.6,
+          "rank1_ptm_json_2dec": 0.92,
+          "rank1_ptm_raw_log_3dec": 0.923,
+          "all5_ptm_raw_log_3dec": {
+            "rank_001": 0.923,
+            "rank_002": 0.92,
+            "rank_003": 0.921,
+            "rank_004": 0.922,
+            "rank_005": 0.922
+          },
+          "n_core_plddt_ge70": 500,
+          "pair_rmsd_core_plddt_ge70_max_A": 0.442,
+          "pair_rmsd_core_plddt_ge70_mean_A": 0.29,
+          "pair_rmsd_full_length_max_A": 1.294,
+          "pair_rmsd_full_length_mean_A": 1.003
+        }
+      }
+    },
+    "triad_geometry_highlights_A": {
+      "L1a_22760_vs_GBH21712_AF_A0A2V0RJW6": 0.164,
+      "L1b_104685_vs_GBH21712_AF_A0A2V0RJW6": 0.427,
+      "L1a_22760_vs_IPNV_3ZED": 0.633,
+      "L1b_104685_vs_IPNV_3ZED": 0.541,
+      "L1a_22760_vs_IBDV_2PGG": 0.743,
+      "L1b_104685_vs_IBDV_2PGG": 0.598,
+      "L1a_22760_vs_Polio_1RA6": 1.012,
+      "L1b_104685_vs_Polio_1RA6": 1.052
+    },
+    "baseline_12rep_66pair_summary": {
+      "rdrp_core_trims_verified": {
+        "Pisuv_SARS2_6M71": {
+          "range": "366-932",
+          "n_ca_trimmed": 552,
+          "n_ca_full": 859,
+          "motif_C": "SDD",
+          "motif_C_first_resnum": [
+            759
+          ]
+        },
+        "Duplo_Reo_1MUK": {
+          "range": "380-890",
+          "n_ca_trimmed": 511,
+          "n_ca_full": 1256,
+          "motif_C": "GDD",
+          "motif_C_first_resnum": [
+            733
+          ]
+        },
+        "Negar_VSV_6U1X": {
+          "range": "35-865",
+          "n_ca_trimmed": 831,
+          "n_ca_full": 2059,
+          "motif_C": "GDN",
+          "motif_C_first_resnum": [
+            713
+          ]
+        }
+      },
+      "inter_phylum_60_full": {
+        "n": 60,
+        "median": 0.606,
+        "min": 0.302,
+        "max": 0.753,
+        "n_le_0_60": 29
+      },
+      "inter_phylum_60_trimmed": {
+        "n": 60,
+        "median": 0.612,
+        "min": 0.453,
+        "max": 0.753,
+        "n_le_0_60": 28
+      },
+      "intra_phylum_6_pairs": [
+        {
+          "struct1": "Pisuv_PBV_5I61",
+          "struct2": "Pisuv_Polio_1RA6",
+          "tm_shorter_full": 0.752,
+          "tm_shorter_trimmed": 0.752,
+          "aln_full": 402,
+          "aln_trimmed": 402
+        },
+        {
+          "struct1": "Pisuv_PBV_5I61",
+          "struct2": "Pisuv_SARS2_6M71",
+          "tm_shorter_full": 0.719,
+          "tm_shorter_trimmed": 0.719,
+          "aln_full": 429,
+          "aln_trimmed": 428
+        },
+        {
+          "struct1": "Pisuv_Polio_1RA6",
+          "struct2": "Pisuv_SARS2_6M71",
+          "tm_shorter_full": 0.81,
+          "tm_shorter_trimmed": 0.809,
+          "aln_full": 428,
+          "aln_trimmed": 426
+        },
+        {
+          "struct1": "Kitr_HCV_1C2P",
+          "struct2": "Kitr_DENV_2J7U",
+          "tm_shorter_full": 0.707,
+          "tm_shorter_trimmed": 0.707,
+          "aln_full": 457,
+          "aln_trimmed": 457
+        },
+        {
+          "struct1": "Duplo_phi6_1HHS",
+          "struct2": "Duplo_Reo_1MUK",
+          "tm_shorter_full": 0.559,
+          "tm_shorter_trimmed": 0.58,
+          "aln_full": 484,
+          "aln_trimmed": 372
+        },
+        {
+          "struct1": "Negar_VSV_6U1X",
+          "struct2": "Negar_IAV_4WSB",
+          "tm_shorter_full": 0.599,
+          "tm_shorter_trimmed": 0.52,
+          "aln_full": 556,
+          "aln_trimmed": 451
+        }
+      ],
+      "nearest_neighbor_12rep": {
+        "all66_full": {
+          "min": 0.655,
+          "max": 0.81,
+          "median": 0.741,
+          "per_rep": {
+            "Birna_IPNV_3ZED": {
+              "neighbor": "Permut_TaV_4XHI",
+              "tm": 0.747,
+              "scope": "inter_phylum"
+            },
+            "Duplo_Reo_1MUK": {
+              "neighbor": "Lenar_Qbeta_3MMP",
+              "tm": 0.714,
+              "scope": "inter_phylum"
+            },
+            "Duplo_phi6_1HHS": {
+              "neighbor": "Pisuv_PBV_5I61",
+              "tm": 0.745,
+              "scope": "inter_phylum"
+            },
+            "Kitr_DENV_2J7U": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.722,
+              "scope": "inter_phylum"
+            },
+            "Kitr_HCV_1C2P": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.737,
+              "scope": "inter_phylum"
+            },
+            "Lenar_Qbeta_3MMP": {
+              "neighbor": "Duplo_Reo_1MUK",
+              "tm": 0.714,
+              "scope": "inter_phylum"
+            },
+            "Negar_IAV_4WSB": {
+              "neighbor": "Pisuv_PBV_5I61",
+              "tm": 0.655,
+              "scope": "inter_phylum"
+            },
+            "Negar_VSV_6U1X": {
+              "neighbor": "Lenar_Qbeta_3MMP",
+              "tm": 0.692,
+              "scope": "inter_phylum"
+            },
+            "Permut_TaV_4XHI": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.753,
+              "scope": "inter_phylum"
+            },
+            "Pisuv_PBV_5I61": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.752,
+              "scope": "intra_phylum"
+            },
+            "Pisuv_Polio_1RA6": {
+              "neighbor": "Pisuv_SARS2_6M71",
+              "tm": 0.81,
+              "scope": "intra_phylum"
+            },
+            "Pisuv_SARS2_6M71": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.81,
+              "scope": "intra_phylum"
+            }
+          }
+        },
+        "inter_full": {
+          "min": 0.655,
+          "max": 0.753,
+          "median": 0.7295,
+          "per_rep": {
+            "Birna_IPNV_3ZED": {
+              "neighbor": "Permut_TaV_4XHI",
+              "tm": 0.747,
+              "scope": "inter_phylum"
+            },
+            "Duplo_Reo_1MUK": {
+              "neighbor": "Lenar_Qbeta_3MMP",
+              "tm": 0.714,
+              "scope": "inter_phylum"
+            },
+            "Duplo_phi6_1HHS": {
+              "neighbor": "Pisuv_PBV_5I61",
+              "tm": 0.745,
+              "scope": "inter_phylum"
+            },
+            "Kitr_DENV_2J7U": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.722,
+              "scope": "inter_phylum"
+            },
+            "Kitr_HCV_1C2P": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.737,
+              "scope": "inter_phylum"
+            },
+            "Lenar_Qbeta_3MMP": {
+              "neighbor": "Duplo_Reo_1MUK",
+              "tm": 0.714,
+              "scope": "inter_phylum"
+            },
+            "Negar_IAV_4WSB": {
+              "neighbor": "Pisuv_PBV_5I61",
+              "tm": 0.655,
+              "scope": "inter_phylum"
+            },
+            "Negar_VSV_6U1X": {
+              "neighbor": "Lenar_Qbeta_3MMP",
+              "tm": 0.692,
+              "scope": "inter_phylum"
+            },
+            "Permut_TaV_4XHI": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.753,
+              "scope": "inter_phylum"
+            },
+            "Pisuv_PBV_5I61": {
+              "neighbor": "Duplo_phi6_1HHS",
+              "tm": 0.745,
+              "scope": "inter_phylum"
+            },
+            "Pisuv_Polio_1RA6": {
+              "neighbor": "Permut_TaV_4XHI",
+              "tm": 0.753,
+              "scope": "inter_phylum"
+            },
+            "Pisuv_SARS2_6M71": {
+              "neighbor": "Kitr_DENV_2J7U",
+              "tm": 0.689,
+              "scope": "inter_phylum"
+            }
+          }
+        },
+        "inter_trimmed": {
+          "min": 0.616,
+          "max": 0.753,
+          "median": 0.7295,
+          "per_rep": {
+            "Birna_IPNV_3ZED": {
+              "neighbor": "Permut_TaV_4XHI",
+              "tm": 0.747,
+              "scope": "inter_phylum"
+            },
+            "Duplo_Reo_1MUK": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.62,
+              "scope": "inter_phylum"
+            },
+            "Duplo_phi6_1HHS": {
+              "neighbor": "Pisuv_PBV_5I61",
+              "tm": 0.745,
+              "scope": "inter_phylum"
+            },
+            "Kitr_DENV_2J7U": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.722,
+              "scope": "inter_phylum"
+            },
+            "Kitr_HCV_1C2P": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.737,
+              "scope": "inter_phylum"
+            },
+            "Lenar_Qbeta_3MMP": {
+              "neighbor": "Pisuv_PBV_5I61",
+              "tm": 0.616,
+              "scope": "inter_phylum"
+            },
+            "Negar_IAV_4WSB": {
+              "neighbor": "Pisuv_PBV_5I61",
+              "tm": 0.655,
+              "scope": "inter_phylum"
+            },
+            "Negar_VSV_6U1X": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.649,
+              "scope": "inter_phylum"
+            },
+            "Permut_TaV_4XHI": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.753,
+              "scope": "inter_phylum"
+            },
+            "Pisuv_PBV_5I61": {
+              "neighbor": "Duplo_phi6_1HHS",
+              "tm": 0.745,
+              "scope": "inter_phylum"
+            },
+            "Pisuv_Polio_1RA6": {
+              "neighbor": "Permut_TaV_4XHI",
+              "tm": 0.753,
+              "scope": "inter_phylum"
+            },
+            "Pisuv_SARS2_6M71": {
+              "neighbor": "Kitr_DENV_2J7U",
+              "tm": 0.707,
+              "scope": "inter_phylum"
+            }
+          }
+        },
+        "all66_trimmed": {
+          "min": 0.616,
+          "max": 0.809,
+          "median": 0.741,
+          "per_rep": {
+            "Pisuv_PBV_5I61": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.752,
+              "scope": "intra_phylum"
+            },
+            "Pisuv_Polio_1RA6": {
+              "neighbor": "Pisuv_SARS2_6M71",
+              "tm": 0.809,
+              "scope": "intra_phylum"
+            },
+            "Pisuv_SARS2_6M71": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.809,
+              "scope": "intra_phylum"
+            },
+            "Kitr_HCV_1C2P": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.737,
+              "scope": "inter_phylum"
+            },
+            "Kitr_DENV_2J7U": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.722,
+              "scope": "inter_phylum"
+            },
+            "Duplo_phi6_1HHS": {
+              "neighbor": "Pisuv_PBV_5I61",
+              "tm": 0.745,
+              "scope": "inter_phylum"
+            },
+            "Duplo_Reo_1MUK": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.62,
+              "scope": "inter_phylum"
+            },
+            "Lenar_Qbeta_3MMP": {
+              "neighbor": "Pisuv_PBV_5I61",
+              "tm": 0.616,
+              "scope": "inter_phylum"
+            },
+            "Negar_VSV_6U1X": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.649,
+              "scope": "inter_phylum"
+            },
+            "Negar_IAV_4WSB": {
+              "neighbor": "Pisuv_PBV_5I61",
+              "tm": 0.655,
+              "scope": "inter_phylum"
+            },
+            "Birna_IPNV_3ZED": {
+              "neighbor": "Permut_TaV_4XHI",
+              "tm": 0.747,
+              "scope": "inter_phylum"
+            },
+            "Permut_TaV_4XHI": {
+              "neighbor": "Pisuv_Polio_1RA6",
+              "tm": 0.753,
+              "scope": "inter_phylum"
+            }
+          }
+        }
+      }
+    },
+    "l1_vs_21pdb_full_and_trimmed": {
+      "l1_22760_rdrp": {
+        "max_tm_full_21pdb": 0.57305,
+        "best_target_full_21pdb": "Picornavirales_CVB3_3Dpol_4K4Z_A",
+        "max_tm_trimmed_21pdb": 0.57305,
+        "best_target_trimmed_21pdb": "Picornavirales_CVB3_3Dpol_4K4Z_A",
+        "multidomain_trimmed_comparisons": {
+          "Negarnaviricota_VSV_L_6U1X_A": {
+            "trimmed_range": "35-865",
+            "tm_shorter_full": 0.55525,
+            "tm_shorter_trimmed": 0.52958,
+            "aln_full": 390,
+            "aln_trimmed": 365
+          },
+          "Pisuviricota_SARSCoV2_nsp12_6M71_A": {
+            "trimmed_range": "366-932",
+            "tm_shorter_full": 0.55633,
+            "tm_shorter_trimmed": 0.54577,
+            "aln_full": 389,
+            "aln_trimmed": 378
+          },
+          "Reovirales_BmCPV_6TY8_A": {
+            "trimmed_range": "369-885",
+            "tm_shorter_full": 0.52048,
+            "tm_shorter_trimmed": 0.39795,
+            "aln_full": 383,
+            "aln_trimmed": 277
+          },
+          "Reovirales_Rotavirus_VP1_2R7R_A": {
+            "trimmed_range": "333-778",
+            "tm_shorter_full": 0.54834,
+            "tm_shorter_trimmed": 0.51641,
+            "aln_full": 385,
+            "aln_trimmed": 296
+          },
+          "Reovirales_lambda3_1MUK_A": {
+            "trimmed_range": "380-890",
+            "tm_shorter_full": 0.56822,
+            "tm_shorter_trimmed": 0.46082,
+            "aln_full": 402,
+            "aln_trimmed": 310
+          },
+          "Reovirales_lambda3_elong_1N35_A": {
+            "trimmed_range": "380-890",
+            "tm_shorter_full": 0.5689,
+            "tm_shorter_trimmed": 0.46133,
+            "aln_full": 403,
+            "aln_trimmed": 311
+          }
+        }
+      },
+      "l1_104685_rdrp": {
+        "max_tm_full_21pdb": 0.60476,
+        "best_target_full_21pdb": "Picornavirales_CVB3_3Dpol_4K4Z_A",
+        "max_tm_trimmed_21pdb": 0.60476,
+        "best_target_trimmed_21pdb": "Picornavirales_CVB3_3Dpol_4K4Z_A",
+        "multidomain_trimmed_comparisons": {
+          "Negarnaviricota_VSV_L_6U1X_A": {
+            "trimmed_range": "35-865",
+            "tm_shorter_full": 0.56291,
+            "tm_shorter_trimmed": 0.52685,
+            "aln_full": 408,
+            "aln_trimmed": 371
+          },
+          "Pisuviricota_SARSCoV2_nsp12_6M71_A": {
+            "trimmed_range": "366-932",
+            "tm_shorter_full": 0.55896,
+            "tm_shorter_trimmed": 0.55871,
+            "aln_full": 398,
+            "aln_trimmed": 397
+          },
+          "Reovirales_BmCPV_6TY8_A": {
+            "trimmed_range": "369-885",
+            "tm_shorter_full": 0.53602,
+            "tm_shorter_trimmed": 0.42003,
+            "aln_full": 404,
+            "aln_trimmed": 285
+          },
+          "Reovirales_Rotavirus_VP1_2R7R_A": {
+            "trimmed_range": "333-778",
+            "tm_shorter_full": 0.56694,
+            "tm_shorter_trimmed": 0.53999,
+            "aln_full": 408,
+            "aln_trimmed": 309
+          },
+          "Reovirales_lambda3_1MUK_A": {
+            "trimmed_range": "380-890",
+            "tm_shorter_full": 0.58366,
+            "tm_shorter_trimmed": 0.48351,
+            "aln_full": 428,
+            "aln_trimmed": 320
+          },
+          "Reovirales_lambda3_elong_1N35_A": {
+            "trimmed_range": "380-890",
+            "tm_shorter_full": 0.58295,
+            "tm_shorter_trimmed": 0.48275,
+            "aln_full": 429,
+            "aln_trimmed": 320
+          }
+        }
+      }
+    }
   }
 }

@@ -173,8 +173,10 @@ def main() -> None:
     add_panel_label(ax_c, "C", x=-0.30, y=1.06, fontsize=18.0)
     set_panel_title(ax_c, "Deduplicated ORF1:RdRp depth ratio", pad=12.0, fontsize=13.5)
 
-    cov_sorted = sorted(cov_rows, key=lambda r: float(r["dedup_fpk_ratio_tot"]), reverse=True)
-    med_tot = 0.984
+    l1_cov = [r for r in cov_rows if r.get("group", "L1_complete4ORF") == "L1_complete4ORF"]
+    durna_cov = [r for r in cov_rows if r.get("group") == "Durnavirales_2kb_5p3p_ctrl"]
+    cov_sorted = sorted(l1_cov, key=lambda r: float(r["dedup_fpk_ratio"]), reverse=True)
+    med_tot = float(np.median([float(r["dedup_fpk_ratio"]) for r in cov_sorted]))
     n_c = len(cov_sorted)
     yc = np.arange(n_c + 1)[::-1]
 
@@ -193,18 +195,21 @@ def main() -> None:
         y_labels_c.append(r["contig_id"].replace("SRR11829260_", "L1 "))
         rp = float(r["dedup_fpk_ratio_plus"])
         rm = float(r["dedup_fpk_ratio_minus"])
-        rt = float(r["dedup_fpk_ratio_tot"])
+        rt = float(r["dedup_fpk_ratio"])
         ax_c.plot([min(rp, rm, rt), max(rp, rm, rt)], [y, y], color=PAL["gray_bar"], linewidth=1.5, zorder=2)
         ax_c.scatter([rp], [y], color=PAL["teal"], edgecolor=BG_WHITE, marker="^", s=54, linewidth=0.6, zorder=4)
         ax_c.scatter([rm], [y], color=PAL["indigo"], edgecolor=BG_WHITE, marker="s", s=48, linewidth=0.6, zorder=4)
         ax_c.scatter([rt], [y], color=PAL["vermilion"], edgecolor=BG_WHITE, marker="o", s=70, linewidth=0.8, zorder=5)
 
+    d_p = float(np.median([float(r["dedup_fpk_ratio_plus"]) for r in durna_cov]))
+    d_m = float(np.median([float(r["dedup_fpk_ratio_minus"]) for r in durna_cov]))
+    d_t = float(np.median([float(r["dedup_fpk_ratio"]) for r in durna_cov]))
     y_ctrl = yc[-1]
-    y_labels_c.append("Durnavirales\n(5'/3'-half, n=8)")
-    ax_c.plot([0.734, 0.970], [y_ctrl, y_ctrl], color=PAL["gray_bar"], linewidth=1.8, zorder=2)
-    ax_c.scatter([0.970], [y_ctrl], color=PAL["teal"], edgecolor=BG_WHITE, marker="^", s=54, zorder=4)
-    ax_c.scatter([0.734], [y_ctrl], color=PAL["indigo"], edgecolor=BG_WHITE, marker="s", s=48, zorder=4)
-    ax_c.scatter([0.854], [y_ctrl], color=PAL["slate"], edgecolor=BG_WHITE, marker="D", s=64, zorder=5)
+    y_labels_c.append(f"Durnavirales\n(5'/3'-half, n={len(durna_cov)})")
+    ax_c.plot([min(d_p, d_m, d_t), max(d_p, d_m, d_t)], [y_ctrl, y_ctrl], color=PAL["gray_bar"], linewidth=1.8, zorder=2)
+    ax_c.scatter([d_p], [y_ctrl], color=PAL["teal"], edgecolor=BG_WHITE, marker="^", s=54, zorder=4)
+    ax_c.scatter([d_m], [y_ctrl], color=PAL["indigo"], edgecolor=BG_WHITE, marker="s", s=48, zorder=4)
+    ax_c.scatter([d_t], [y_ctrl], color=PAL["slate"], edgecolor=BG_WHITE, marker="D", s=64, zorder=5)
 
     ax_c.set_yticks(yc)
     ax_c.set_yticklabels(y_labels_c, fontsize=11.8)
@@ -297,12 +302,12 @@ def main() -> None:
     ax_d3.scatter([-14, -14], [0.20, 0.82], color=[PAL["vermilion"], PAL["teal"]],
                   edgecolor=INK_BLACK, marker="D", s=44, linewidth=0.9, zorder=5)
     ax_d3.annotate(
-        "+ drops to 0.02",
-        xy=(-1, 0.03),
-        xytext=(-62, 0.14),
+        "+ tip = 0.00",
+        xy=(0, 0.01),
+        xytext=(-44, 1.18),
         ha="center", va="bottom",
         fontsize=11.8, fontweight="bold", color=PAL["vermilion_dark"],
-        arrowprops=dict(arrowstyle="->", color=PAL["vermilion_dark"], lw=1.0),
+        arrowprops=dict(arrowstyle="->", color=PAL["vermilion_dark"], lw=1.0, connectionstyle="arc3,rad=-0.12"),
         path_effects=HALO,
     )
     ax_d3.set_xlim(-99, 0)
@@ -313,8 +318,8 @@ def main() -> None:
 
     clean_ax(ax_da)
     audit_items = [
-        ("5' read extensions", 5, 8, PAL["indigo"]),
-        ("TruSeq adapters", 6, 53, PAL["vermilion"]),
+        ("5' read extensions", 5, 10, PAL["indigo"]),
+        ("TruSeq adapters", 7, 53, PAL["vermilion"]),
         ("3' poly(A) tails", 0, 12, PAL["slate"]),
         ("Circular split mates", 0, 12, PAL["slate"]),
         ("5'-3' ITR panhandles", 0, 14, PAL["slate"]),

@@ -165,6 +165,7 @@ def main() -> None:
     apply_pub_style()
 
     hab_rows = load_tsv("p8_sg025_habitat_order.tsv")
+    flds_rows = {r["cohort_id"]: r for r in load_tsv("p8_urayama_flds_replication.tsv")}
     rbs_rows = load_tsv("p8_sg025_rbs_summary.tsv")
     tree_meta = {r["id"]: r for r in load_tsv("p8_sg025_rdrp_tree_taxa.tsv")}
     tree_text = (DATA_DIR / "p8_sg025_rdrp_deperm.treefile").read_text(encoding="utf-8")
@@ -204,12 +205,16 @@ def main() -> None:
             lp_agg["non_pelagic"][0] += abc
             lp_agg["non_pelagic"][1] += cab
 
+    flds_pure = flds_rows["Urayama_FLDS_strict_pure"]
+    flds_pel_abc, flds_pel_cab = int(flds_pure["pelagic_ABC"]), int(flds_pure["pelagic_CAB"])
+    flds_non_abc, flds_non_cab = int(flds_pure["nonpelagic_ABC"]), int(flds_pure["nonpelagic_CAB"])
+
     bars_a = [
         (f"LucaProt pelagic\n(n = {sum(lp_agg['pelagic'])})", lp_agg["pelagic"][0], lp_agg["pelagic"][1]),
         (f"LucaProt estuary\n(n = {sum(lp_agg['estuary'])})", lp_agg["estuary"][0], lp_agg["estuary"][1]),
-        (f"LucaProt anoxic/\nbenthic (n = {sum(lp_agg['non_pelagic'])})", lp_agg["non_pelagic"][0], lp_agg["non_pelagic"][1]),
-        ("Urayama FLDS\nocean (n = 38)", 0, 38),
-        ("Urayama + L1\n" + r"low-$\mathrm{O}_2$ (n = 19)", 19, 0),
+        (f"LucaProt non-pelagic\n(n = {sum(lp_agg['non_pelagic'])})", lp_agg["non_pelagic"][0], lp_agg["non_pelagic"][1]),
+        (f"Urayama FLDS\nocean (n = {flds_pel_abc + flds_pel_cab})", flds_pel_abc, flds_pel_cab),
+        (f"Urayama FLDS\nhot-spr./sponge (n = {flds_non_abc + flds_non_cab})", flds_non_abc, flds_non_cab),
     ]
     ya = np.array([4.85, 3.85, 2.85, 1.10, 0.10])
     ax_a.axhline(2.12, color=REF_LINE, linestyle="--", linewidth=0.95)
@@ -220,7 +225,7 @@ def main() -> None:
     )
     ax_a.text(
         100.0, 1.54,
-        r"Urayama FLDS + L1: OR = $\infty$ ($P = 1.6 \times 10^{-15}$)",
+        r"Pure Urayama FLDS (excl. L1): OR = $\infty$ ($P = 9.4 \times 10^{-5}$)",
         ha="right", va="bottom", fontsize=11.8, fontweight="bold", color=INK_BLACK,
     )
 
@@ -432,21 +437,22 @@ def main() -> None:
             Patch(facecolor=PAL["vermilion"], label="C-A-B"),
             Patch(facecolor=PAL["indigo"], label="Clstr311"),
             Patch(facecolor=PAL["pelagic_blue"], label="Pelagic"),
+            Patch(facecolor=PAL["estuary_gold"], label="Estuary"),
             Patch(facecolor=PAL["slate"], label="Non-pelagic"),
         ],
         loc="lower center",
         bbox_to_anchor=(0.48, -0.07),
-        ncol=5,
+        ncol=6,
         fontsize=11.8,
         frameon=False,
-        handlelength=0.9,
-        columnspacing=0.8,
+        handlelength=0.8,
+        columnspacing=0.65,
     )
 
     # =========================================================================
     # PANEL C: Prokaryotic Shine-Dalgarno enrichment parity across clades
     # =========================================================================
-    gs_c = GridSpecFromSubplotSpec(1, 2, subplot_spec=outer[1, 0], width_ratios=[1.25, 1.0], wspace=0.72)
+    gs_c = GridSpecFromSubplotSpec(1, 2, subplot_spec=outer[1, 0], width_ratios=[1.15, 1.0], wspace=0.92)
     ax_c1 = fig.add_subplot(gs_c[0, 0])
     ax_c2 = fig.add_subplot(gs_c[0, 1])
 
@@ -459,7 +465,7 @@ def main() -> None:
     cats_c1 = [
         ("GGTGA\n(90%)", rbs_vals("REP90_A-B-C", "GGTGA_pct"), rbs_vals("REP90_C-A-B", "GGTGA_pct"), "P = 1.00"),
         ("AGGAG\n(90%)", rbs_vals("REP90_A-B-C", "AGGAG_pct"), rbs_vals("REP90_C-A-B", "AGGAG_pct"), "P = 0.70"),
-        ("Int. RdRp\n(GGTGA)", (13.2, 3.4), (22.0, 6.7), "3.3-3.9x"),
+        ("Int. RdRp\n(GGTGA)", rbs_vals("REP90_Int_RdRp_ge250_A-B-C", "GGTGA_pct"), rbs_vals("REP90_Int_RdRp_ge250_C-A-B", "GGTGA_pct"), "P = 0.21"),
     ]
     xc1 = np.arange(len(cats_c1))
     w, gap = 0.36, 0.04
@@ -472,9 +478,9 @@ def main() -> None:
         ax_c1.bar(xr, cab_o, width=w, color=PAL["vermilion"], edgecolor=BG_WHITE, linewidth=0.8, zorder=2)
         ax_c1.scatter([xl, xr], [abc_e, cab_e], color=BG_WHITE, edgecolor=INK_BLACK,
                       marker="D", s=44, linewidth=1.1, zorder=5)
-        ax_c1.text(xl, abc_o + 0.65, f"{abc_o:.1f}", ha="center", va="bottom",
+        ax_c1.text(xl, abc_o + 0.65, f"{abc_o + 1e-6:.1f}", ha="center", va="bottom",
                    fontsize=11.8, fontweight="bold", color=PAL["teal_dark"])
-        ax_c1.text(xr, cab_o + 0.65, f"{cab_o:.1f}", ha="center", va="bottom",
+        ax_c1.text(xr, cab_o + 0.65, f"{cab_o + 1e-6:.1f}", ha="center", va="bottom",
                    fontsize=11.8, fontweight="bold", color=PAL["vermilion_dark"])
         ax_c1.text(i, max(abc_o, cab_o) + 3.4, ptxt, ha="center", va="bottom",
                    fontsize=11.8, fontweight="normal", color=INK)
@@ -497,11 +503,12 @@ def main() -> None:
     )
 
     dg_items = [
-        ("C-A-B ORF_mid", "SG025_CAB_ORF_mid", "dG_bac_kcal_mol", PAL["vermilion"], r"$9\times10^{-21}$"),
-        ("C-A-B ORF1", "SG025_CAB_ORF1", "dG_bac_kcal_mol", PAL["vermilion"], r"$6\times10^{-9}$"),
-        ("C-A-B RdRp", "SG025_CAB_RdRp", "dG_arc_kcal_mol", PAL["vermilion_light"], r"$8\times10^{-8}$"),
-        ("A-B-C ORF_mid", "SG025_ABC_ORF_mid", "dG_arc_kcal_mol", PAL["teal"], "0.012"),
-        ("A-B-C ORF1", "SG025_ABC_ORF1", "dG_bac_kcal_mol", PAL["teal"], "0.043"),
+        ("CAB ORF_mid (bac)", "SG025_CAB_ORF_mid", "dG_bac_kcal_mol", PAL["vermilion"], r"$9\times10^{-21}$"),
+        ("CAB ORF1 (bac)", "SG025_CAB_ORF1", "dG_bac_kcal_mol", PAL["vermilion"], r"$6\times10^{-9}$"),
+        ("CAB RdRp (arc)", "SG025_CAB_RdRp", "dG_arc_kcal_mol", PAL["vermilion_light"], r"$8\times10^{-8}$"),
+        ("ABC ORF1 (bac)", "SG025_ABC_unbiased380_ORF1", "dG_bac_kcal_mol", PAL["teal"], r"$4\times10^{-10}$"),
+        ("ABC IG ORF (arc)", "SG025_ABC_unbiased380_ORF_mid", "dG_arc_kcal_mol", PAL["teal"], r"$2\times10^{-6}$"),
+        ("ABC RdRp (arc)", "SG025_ABC_unbiased380_RdRp", "dG_arc_kcal_mol", PAL["teal_light"], r"$4\times10^{-3}$"),
     ]
     yc2 = np.arange(len(dg_items))[::-1]
     clean_ax(ax_c2)
@@ -515,8 +522,8 @@ def main() -> None:
 
     ax_c2.set_yticks(yc2)
     ax_c2.set_yticklabels([d[0] for d in dg_items], fontsize=11.8)
-    ax_c2.set_xlim(-2.45, 0.10)
-    ax_c2.set_ylim(-0.6, 4.6)
+    ax_c2.set_xlim(-2.55, 0.10)
+    ax_c2.set_ylim(-0.6, 5.6)
     ax_c2.set_xlabel(r"Anti-SD $\Delta G$ shift" + "\n(kcal/mol)", fontsize=12.0, fontweight="bold")
 
     # Align C and D panel letters & titles on the EXACT same horizontal baseline!
@@ -575,44 +582,53 @@ def main() -> None:
     )
 
     clean_ax(ax_d1)
-    d1_cats = [("ORF_mid\npresent", 84.0, 99.6), ("-4 nt ATGA\ncoupling", 21.4, 42.1)]
+    # Unbiased SG025 >= 2.8 kb census: 380 A-B-C (307 any IG, 27 AGWD HMM, 84 -4nt ATGA) vs 275 non-Clstr311 C-A-B (274 IG, 273 AGWD, 115 -4nt ATGA)
+    d1_cats = [
+        ("Any IG\nORF", 80.8, 99.6),
+        ("AGWD\nHMM+", 7.1, 99.3),
+        ("-4 nt\nATGA", 22.1, 41.8),
+    ]
     xd1 = np.arange(len(d1_cats))
     for i, (lbl, v_abc, v_cab) in enumerate(d1_cats):
         ax_d1.bar(i - 0.19, v_abc, width=0.35, color=PAL["teal"], edgecolor=BG_WHITE, linewidth=0.8, zorder=2)
         ax_d1.bar(i + 0.19, v_cab, width=0.35, color=PAL["vermilion"], edgecolor=BG_WHITE, linewidth=0.8, zorder=2)
-        ax_d1.text(i - 0.19, v_abc + 2.8, f"{v_abc:.1f}", ha="center", va="bottom",
+        ax_d1.text(i - 0.19, v_abc + 2.5, f"{v_abc:.1f}", ha="center", va="bottom",
                    fontsize=11.8, fontweight="bold", color=PAL["teal_dark"])
-        ax_d1.text(i + 0.19, v_cab + 2.8, f"{v_cab:.1f}", ha="center", va="bottom",
+        ax_d1.text(i + 0.19, v_cab + 2.5, f"{v_cab:.1f}", ha="center", va="bottom",
                    fontsize=11.8, fontweight="bold", color=PAL["vermilion_dark"])
     ax_d1.set_xticks(xd1)
     ax_d1.set_xticklabels([c[0] for c in d1_cats], fontsize=11.8)
-    ax_d1.set_ylim(0, 126)
+    ax_d1.set_ylim(0, 142)
+    ax_d1.set_yticks([0, 25, 50, 75, 100])
     ax_d1.set_ylabel(r"Genomes $\geq$ 2.8 kb (%)", fontsize=12.0, fontweight="bold")
     ax_d1.legend(
         handles=[
-            Patch(facecolor=PAL["teal"], label="A-B-C (n=50)"),
-            Patch(facecolor=PAL["vermilion"], label="C-A-B (n=267)"),
+            Patch(facecolor=PAL["teal"], label="A-B-C (380)"),
+            Patch(facecolor=PAL["vermilion"], label="C-A-B (275)"),
         ],
-        loc="upper right",
+        loc="upper center",
+        bbox_to_anchor=(0.48, 1.05),
+        ncol=2,
         fontsize=11.8,
         frameon=False,
-        handlelength=1.0,
+        handlelength=0.85,
+        columnspacing=0.7,
     )
 
     clean_ax(ax_d2)
     d2_genes = [
-        ("ORF1", 8.0, PAL["indigo"], "~8%"),
-        ("RdRp", 27.0, PAL["teal"], "~27%"),
-        ("ORF_mid", 33.8, PAL["vermilion"], "33.8%"),
+        ("ORF1", 8.8, PAL["indigo"], "~9%"),
+        ("RdRp", 24.3, PAL["teal"], "24.3%"),
+        ("ORF_mid\n(L1b)", 21.5, PAL["vermilion"], "21.5%"),
     ]
     xd2 = np.arange(len(d2_genes))
     for i, (lbl, val, col, txt) in enumerate(d2_genes):
         ax_d2.bar(i, val, width=0.56, color=col, edgecolor=BG_WHITE, linewidth=0.8, zorder=2)
-        ax_d2.text(i, val + 1.4, txt, ha="center", va="bottom", fontsize=11.8, fontweight="bold", color=col)
+        ax_d2.text(i, val + 1.2, txt, ha="center", va="bottom", fontsize=11.8, fontweight="bold", color=col)
     ax_d2.set_xticks(xd2)
     ax_d2.set_xticklabels([g[0] for g in d2_genes], fontsize=11.8)
-    ax_d2.set_ylim(0, 44)
-    ax_d2.set_ylabel("Cross-clade ID (%)", fontsize=12.0, fontweight="bold")
+    ax_d2.set_ylim(0, 34)
+    ax_d2.set_ylabel("Median cross-clade ID (%)", fontsize=12.0, fontweight="bold")
 
     out_stem = str(FIGURES_DIR / "fig7_sg025_phylogeny_operon")
     png_path, svg_path = save_pub_fig(fig, out_stem, dpi=300, min_pt=11.5)

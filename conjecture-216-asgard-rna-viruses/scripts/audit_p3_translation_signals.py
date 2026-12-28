@@ -1829,7 +1829,7 @@ def load_viral_contigs_with_lineage() -> Dict[str, Dict[str, str]]:
             groups["Lineage2"][hdr] = seq
         elif "Picobirnaviridae" in hdr:
             groups["Sediment_Picobirnaviridae"][hdr] = seq
-        elif "Partitiviridae" in hdr or "Deltapartiti" in hdr:
+        elif any(k in hdr for k in ("Partitiviridae", "Alphapartiti", "Betapartiti", "Deltapartiti")):
             groups["Sediment_Partitiviridae_other"][hdr] = seq
     print(
         "Loaded P2 curated viral contigs: "
@@ -2140,6 +2140,100 @@ _DURNA_CLADE_PREFIXES = (
 )
 
 
+def call_orfs_5p_no_upstream_stop_prok(
+    contigs: Dict[str, str],
+    min_aa: int = 100,
+    start_codons=START_CODONS_PROK,
+    max_overlap_nt: int = 60,
+    require_first_ge20: bool = True,
+) -> List[Dict]:
+    """Call + strand ORFs (>=min_aa, ATG/GTG/TTG) WITHOUT requiring an in-frame upstream stop codon,
+    requiring at least 20 nt of 5' UTR before the start codon (closing the monocistronic 5'-UTR seen_stop blind spot).
+    """
+    acgt = set("ACGT")
+    out: List[Dict] = []
+    for cid, seq in contigs.items():
+        L = len(seq)
+        cands = []
+        for frame in (0, 1, 2):
+            pos = frame
+            first_start = None
+            while pos + 3 <= L:
+                cod = seq[pos : pos + 3]
+                if cod in STOP_CODONS_STD:
+                    if first_start is not None and (pos + 3 - first_start) >= min_aa * 3:
+                        if (not require_first_ge20) or first_start >= 20:
+                            cands.append((pos + 3 - first_start, first_start, pos + 3, False))
+                    first_start = None
+                elif cod in start_codons and first_start is None:
+                    if require_first_ge20 or pos >= 20:
+                        first_start = pos
+                pos += 3
+            if first_start is not None and (pos - first_start) >= min_aa * 3:
+                if (not require_first_ge20) or first_start >= 20:
+                    cands.append((pos - first_start, first_start, pos, True))
+        cands.sort(key=lambda x: x[0], reverse=True)
+        acc = []
+        for nt, a0, a1, p3 in cands:
+            if all(min(a1, pa1) - max(a0, pa0) <= max_overlap_nt for _, pa0, pa1, _ in acc):
+                acc.append((nt, a0, a1, p3))
+        for nt, a0, a1, p3 in acc:
+            if a0 < 20:
+                continue
+            up = seq[a0 - 20 : a0 - 3]
+            if len(up) != 17 or not (set(up) <= acgt):
+                continue
+            internal = seq[a0 + 39 : a0 + 56] if (a1 - a0) >= 60 and a0 + 56 <= L else ""
+            out.append({
+                "contig": cid, "start": a0, "end": a1, "strand": "+",
+                "cds_seq": seq[a0:a1], "start_codon": seq[a0 : a0 + 3],
+                "up_20_4": up, "internal_40_56": internal if (len(internal) == 17 and set(internal) <= acgt) else "",
+                "partial_5p": False, "partial_3p": p3, "nt_len": nt,
+            })
+    return out
+
+
+def call_orfs_single_strand_complete(
+    contigs: Dict[str, str],
+    min_aa: int = 60,
+    start_codons=START_CODONS_PROK,
+    max_overlap_nt: int = 60,
+) -> List[Dict]:
+    """Call complete stop-terminated ORFs on a single strand without cross-strand suppression."""
+    acgt = set("ACGT")
+    out: List[Dict] = []
+    for cid, seq in contigs.items():
+        L = len(seq)
+        cands = []
+        for frame in (0, 1, 2):
+            pos = frame
+            first_start = None
+            while pos + 3 <= L:
+                cod = seq[pos : pos + 3]
+                if cod in STOP_CODONS_STD:
+                    if first_start is not None and (pos + 3 - first_start) >= min_aa * 3:
+                        cands.append((pos + 3 - first_start, first_start, pos + 3))
+                    first_start = None
+                elif cod in start_codons and first_start is None:
+                    first_start = pos
+                pos += 3
+        cands.sort(key=lambda x: x[0], reverse=True)
+        acc = []
+        for nt, a0, a1 in cands:
+            if all(min(a1, pa1) - max(a0, pa0) <= max_overlap_nt for _, pa0, pa1 in acc):
+                acc.append((nt, a0, a1))
+        for nt, a0, a1 in acc:
+            up = seq[a0 - 20 : a0 - 3] if a0 >= 20 else ""
+            if len(up) != 17 or not (set(up) <= acgt):
+                up = ""
+            out.append({
+                "contig": cid, "start": a0, "end": a1, "strand": "+",
+                "cds_seq": seq[a0:a1], "start_codon": seq[a0 : a0 + 3],
+                "up_20_4": up, "partial_5p": False, "nt_len": nt,
+            })
+    return out
+
+
 def _call_5c_atg_plus(cid: str, seq: str, min_aa: int = 60, max_overlap_nt: int = 60) -> List[Dict]:
     """Call + strand ATG-only ORFs with an intact upstream stop codon (allowing 3'-partial ends)."""
     L = len(seq)
@@ -2179,11 +2273,323 @@ def _call_5c_atg_plus(cid: str, seq: str, min_aa: int = 60, max_overlap_nt: int 
     return out
 
 
+def run_rdrp1_filter_edge_audit() -> Dict:
+    """Test RdRP_1 (PF00680, E<=1e-4) contigs >=1,000 nt across the 19 pinned runs that failed
+    P2's Durnavirales BLASTP E<=1e-5 cutoff (closing the P2 filter-edge blind spot).
+    """
+    p3_c = pillar_cache("p3")
+    p2_c = CACHE_ROOT / "p2"
+    fa_p = p3_c / "logan_19runs_all_pfam_rdrp_oriented.fasta"
+    tsv_p = p3_c / "logan_19runs_all_pfam_rdrp_hits.tsv"
+    if not (fa_p.exists() and tsv_p.exists()):
+        fa_p = p2_c / "logan_19runs_all_pfam_rdrp_oriented.fasta"
+        tsv_p = p2_c / "logan_19runs_all_pfam_rdrp_hits.tsv"
+    if not (fa_p.exists() and tsv_p.exists()):
+        return {"status": "not_cached"}
+
+    with open(tsv_p) as f:
+        pf_rows = list(csv.DictReader(f, delimiter="\t"))
+    pf_seqs = {rec.id: str(rec.seq).upper().replace("U", "T") for rec in SeqIO.parse(fa_p, "fasta")}
+    acgt = set("ACGT")
+
+    excl_rdrp1 = [r for r in pf_rows if int(r["in_rdrp1_e1e4"]) == 1 and int(r["in_621_durna_rdrp4"]) == 0]
+    all_rdrp1 = [r for r in pf_rows if int(r["in_rdrp1_e1e4"]) == 1]
+    excl_non_rdrp4 = [r for r in pf_rows if int(r["in_rdrp4_e1e4"]) == 0 and int(r["in_621_durna_rdrp4"]) == 0]
+
+    def _eval_subset(label: str, cids: List[str], orfs: List[Dict], seed: int) -> Dict:
+        valid = [o for o in orfs if len(o.get("up_20_4", "")) == 17 and set(o["up_20_4"]) <= acgt]
+        if not valid:
+            return {"label": label, "n_contigs": len(cids), "n_starts": 0}
+        res = analyze_rbs_orfs(valid, n_shuffles=300, max_orfs_for_null=1500, seed=seed)
+        n = res["n_starts"]
+        ng = round(res["raw_all"]["ggtga"] * n)
+        nb2 = round(res["raw_all"]["b2"] * n)
+        nany = round(res["raw_all"]["any_2mot"] * n)
+        bp_g = float(stats.binomtest(ng, n, max(1e-6, res["null_dinuc"]["ggtga"]), alternative="greater").pvalue)
+        bp_b2 = float(stats.binomtest(nb2, n, max(1e-6, res["null_dinuc"]["b2"]), alternative="greater").pvalue)
+        return {
+            "label": label,
+            "n_contigs": len(cids),
+            "n_starts": n,
+            "n_ggtga": ng,
+            "n_b2": nb2,
+            "n_any2": nany,
+            "raw_ggtga": res["raw_all"]["ggtga"],
+            "raw_b2": res["raw_all"]["b2"],
+            "raw_any2": res["raw_all"]["any_2mot"],
+            "dinuc_ggtga": res["null_dinuc"]["ggtga"],
+            "dinuc_b2": res["null_dinuc"]["b2"],
+            "ex_dinuc_ggtga": res["excess_dinuc"]["ggtga"],
+            "ex_dinuc_b2": res["excess_dinuc"]["b2"],
+            "share_dinuc_2mot": res["ggtga_share_dinuc_2mot"],
+            "share_dinuc_4motA": res["ggtga_share_dinuc_4motA"],
+            "share_rc_2mot": res["ggtga_share_rc_2mot"],
+            "emp_p_ggtga": res.get("emp_p_dinuc_ggtga"),
+            "binom_p_ggtga": bp_g,
+            "binom_p_b2": bp_b2,
+        }
+
+    pooled_out: Dict[str, List[Dict]] = {}
+    for mname, fn in [
+        ("5c_plus_prok", lambda d: call_orfs_5p_complete_plus(d, min_aa=60)),
+        ("5p_no_upstream_stop_prok", lambda d: call_orfs_5p_no_upstream_stop_prok(d, min_aa=100, require_first_ge20=True)),
+        ("6frame_complete", lambda d: call_orfs_sd_free(d, min_aa=60)),
+    ]:
+        rows_m = []
+        for idx_s, (lbl, rlist) in enumerate([
+            ("EXCLUDED_RdRP1_failed_Durna_E1e5", excl_rdrp1),
+            ("ALL_RdRP1_E1e4", all_rdrp1),
+            ("EXCLUDED_nonRdRP4_failed_Durna_E1e5", excl_non_rdrp4),
+        ]):
+            cids = [r["contig_id"] for r in rlist]
+            sub_d = {c: pf_seqs[c] for c in cids}
+            rows_m.append(_eval_subset(lbl, cids, fn(sub_d), seed=810 + idx_s))
+        pooled_out[mname] = rows_m
+
+    by_rclu: Dict[str, List[str]] = collections.defaultdict(list)
+    for r in excl_rdrp1:
+        by_rclu[r["all_pfam_clu20_id"]].append(r["contig_id"])
+
+    clu_rows_5c = []
+    clu_rows_nostop = []
+    max_ggtga_hits_any_clu = 0
+    n_clu_reproducing_l2 = 0
+    for idx_c, (clu, cs) in enumerate(sorted(by_rclu.items(), key=lambda x: -len(x[1]))):
+        sub_d = {c: pf_seqs[c] for c in cs}
+        e5 = _eval_subset(clu, cs, call_orfs_5p_complete_plus(sub_d, min_aa=60), seed=900 + idx_c)
+        en = _eval_subset(clu, cs, call_orfs_5p_no_upstream_stop_prok(sub_d, min_aa=100, require_first_ge20=True), seed=1200 + idx_c)
+        max_ggtga_hits_any_clu = max(max_ggtga_hits_any_clu, e5.get("n_ggtga", 0), en.get("n_ggtga", 0))
+        for er in (e5, en):
+            sh = er.get("share_dinuc_2mot")
+            if (
+                er.get("n_starts", 0) >= 10
+                and er.get("n_ggtga", 0) >= 4
+                and er.get("raw_any2", 0.0) >= 0.20
+                and sh is not None
+                and sh >= 0.50
+            ):
+                n_clu_reproducing_l2 += 1
+        if len(cs) >= 5:
+            clu_rows_5c.append(e5)
+            clu_rows_nostop.append(en)
+
+    return {
+        "n_all_pfam_rdrp_contigs_19runs": len(pf_rows),
+        "n_all_rdrp1_e1e4_contigs": len(all_rdrp1),
+        "n_excluded_rdrp1_contigs": len(excl_rdrp1),
+        "n_excluded_non_rdrp4_contigs": len(excl_non_rdrp4),
+        "n_excluded_rdrp1_mmseqs_clu20_clusters": len(by_rclu),
+        "max_ggtga_hits_in_any_excluded_rdrp1_cluster": max_ggtga_hits_any_clu,
+        "n_excluded_rdrp1_clusters_reproducing_72pct_ggtga_sd": n_clu_reproducing_l2,
+        "pooled_by_mode": pooled_out,
+        "excluded_rdrp1_clu20_ge5_contigs": {
+            "5c_plus_prok": clu_rows_5c,
+            "5p_no_upstream_stop_prok": clu_rows_nostop,
+        },
+    }
+
+
+def run_mirrored_control_sensitivity() -> Dict:
+    """Evaluate all 3 literal interpretations of Anthropic's 'mirrored reading frames' / 'mirrored control frames':
+      (a) downstream [+4, +20] forward (s[a0+3:a0+20]) & spatially reflected [+4, +20][::-1] across start codons,
+      (b) opposite-strand (-) ORFs starting with ATG/GTG/TTG vs. + strand viral ORFs,
+      (c) de novo ORFs called on 5'->3' reversed contigs seq[::-1],
+    across L1 (56), Durna_35 (35), L1_plus_Durna_35 (91), L2a8 (8), L2_cand_Aarhus6 (6),
+    ALL_Durnavirales_391 (391), Picobirnaviridae_188 (188), Durna_nonPicobirna_203 (203), and ALL_621 (621).
+    """
+    shared = CACHE_ROOT / "shared"
+    acgt = set("ACGT")
+    ab6_ids = {
+        "SRR26215707_101118", "SRR26215707_164829", "SRR26215707_345397",
+        "SRR26215707_168543", "SRR26215707_40388", "SRR26215706_185952",
+    }
+    l2a8_ids = ab6_ids | {"SRR7286715_95695", "SRR11829101_63016"}
+
+    groups_dict: Dict[str, Dict[str, str]] = {}
+    cur_fa = shared / "p2_curated_viral_contigs.fasta"
+    if cur_fa.exists() and cur_fa.stat().st_size > 0:
+        l1_d, d35_d, l2a8_d, ab6_d = {}, {}, {}, {}
+        for rec in SeqIO.parse(cur_fa, "fasta"):
+            parts = rec.id.split("|")
+            cls = parts[0]
+            cid = parts[1] if len(parts) > 1 else parts[0]
+            seq = str(rec.seq).upper().replace("U", "T")
+            if cls == "L1":
+                l1_d[cid] = seq
+            else:
+                d35_d[cid] = seq
+                if cid in l2a8_ids:
+                    l2a8_d[cid] = seq
+                if cid in ab6_ids:
+                    ab6_d[cid] = seq
+        groups_dict["L1"] = l1_d
+        groups_dict["Durna_35"] = d35_d
+        groups_dict["L1_plus_Durna_35"] = {**l1_d, **d35_d}
+        groups_dict["L2a8"] = l2a8_d
+        groups_dict["L2_cand_Aarhus6"] = ab6_d
+
+    fa_621 = shared / "p2_all_durnavirales_19runs.fasta"
+    tsv_621 = shared / "p2_all_durnavirales_clusters.tsv"
+    if not tsv_621.exists():
+        tsv_621 = DATA_DIR / "p2_all_durnavirales_clusters.tsv"
+    if fa_621.exists() and tsv_621.exists():
+        with open(tsv_621) as f:
+            meta621 = {r["contig_id"]: r for r in csv.DictReader(f, delimiter="\t")}
+        seqs621 = {rec.id.split("|")[0]: str(rec.seq).upper().replace("U", "T") for rec in SeqIO.parse(fa_621, "fasta")}
+        groups_dict["ALL_Durnavirales_391"] = {
+            c: seqs621[c] for c, m in meta621.items() if m["clade"].startswith(_DURNA_CLADE_PREFIXES)
+        }
+        groups_dict["Picobirnaviridae_188"] = {
+            c: seqs621[c] for c, m in meta621.items() if m["clade"] == "Picobirnaviridae"
+        }
+        groups_dict["Durna_nonPicobirna_203"] = {
+            c: seqs621[c] for c, m in meta621.items()
+            if m["clade"].startswith(_DURNA_CLADE_PREFIXES) and m["clade"] != "Picobirnaviridae"
+        }
+        groups_dict["ALL_621"] = seqs621
+
+    def _window_rates(windows: List[str]) -> Dict:
+        ws = [w for w in windows if len(w) == 17 and set(w) <= acgt]
+        n = len(ws)
+        if n == 0:
+            return {"n": 0}
+        cnt = collections.Counter()
+        for w in ws:
+            g, b2, b4a, _ = _group_flags(w)
+            cnt["ggtga"] += int(g)
+            cnt["b2"] += int(b2)
+            cnt["b4a"] += int(b4a)
+            cnt["any_2mot"] += int(g or b2)
+            cnt["any_4motA"] += int(g or b4a)
+        return {
+            "n": n,
+            "n_ggtga": cnt["ggtga"],
+            "n_b2": cnt["b2"],
+            "n_any2": cnt["any_2mot"],
+            "n_any4a": cnt["any_4motA"],
+            **{k: cnt[k] / n for k in ("ggtga", "b2", "b4a", "any_2mot", "any_4motA")},
+        }
+
+    def _compare(obs_ws: List[str], ctrl_ws: List[str]) -> Dict:
+        o = _window_rates(obs_ws)
+        c = _window_rates(ctrl_ws)
+        if o["n"] == 0 or c["n"] == 0:
+            return {"obs_n": o["n"], "ctrl_n": c["n"], "ggtga_share_2mot": None, "ggtga_share_4motA": None}
+        ex_g = o["ggtga"] - c["ggtga"]
+        ex_b2 = o["b2"] - c["b2"]
+        ex_b4a = o["b4a"] - c["b4a"]
+        return {
+            "obs_n": o["n"],
+            "ctrl_n": c["n"],
+            "obs_n_ggtga": o["n_ggtga"],
+            "obs_n_b2": o["n_b2"],
+            "obs_n_any2": o["n_any2"],
+            "ctrl_n_ggtga": c["n_ggtga"],
+            "ctrl_n_b2": c["n_b2"],
+            "ctrl_n_any2": c["n_any2"],
+            "obs_ggtga": o["ggtga"],
+            "obs_b2": o["b2"],
+            "obs_b4a": o["b4a"],
+            "obs_any2": o["any_2mot"],
+            "obs_any4a": o["any_4motA"],
+            "ctrl_ggtga": c["ggtga"],
+            "ctrl_b2": c["b2"],
+            "ctrl_b4a": c["b4a"],
+            "ctrl_any2": c["any_2mot"],
+            "ctrl_any4a": c["any_4motA"],
+            "excess_ggtga": ex_g,
+            "excess_b2": ex_b2,
+            "excess_b4a": ex_b4a,
+            "ggtga_share_2mot": _compute_share(ex_g, ex_b2),
+            "ggtga_share_4motA": _compute_share(ex_g, ex_b4a),
+        }
+
+    out_groups: Dict[str, Dict] = {}
+    for gname, gseqs in groups_dict.items():
+        if not gseqs:
+            continue
+        # (a) Downstream [+4, +20] forward & spatially reflected [+4, +20][::-1]
+        ds_res = {}
+        for mlbl, orfs in [
+            ("6frame_complete_ge60aa", call_orfs_sd_free(gseqs, min_aa=60)),
+            ("5c_plus_prok_ge60aa", call_orfs_5p_complete_plus(gseqs, min_aa=60)),
+            ("5p_no_upstream_stop_prok_ge100aa", call_orfs_5p_no_upstream_stop_prok(gseqs, min_aa=100, require_first_ge20=True)),
+        ]:
+            obs_w, dw_fwd, dw_refl = [], [], []
+            for o in orfs:
+                if o.get("partial_5p") or len(o.get("up_20_4", "")) != 17 or not (set(o["up_20_4"]) <= acgt):
+                    continue
+                s = gseqs[o["contig"]] if o["strand"] == "+" else rc(gseqs[o["contig"]])
+                a0 = o["start"] if o["strand"] == "+" else (len(s) - o["end"])
+                if a0 + 20 <= len(s):
+                    dw = s[a0 + 3 : a0 + 20]
+                    if len(dw) == 17 and set(dw) <= acgt:
+                        obs_w.append(o["up_20_4"])
+                        dw_fwd.append(dw)
+                        dw_refl.append(dw[::-1])
+            ds_res[mlbl] = {
+                "forward_plus4_to_plus20": _compare(obs_w, dw_fwd),
+                "spatially_reflected_plus4_to_plus20_rev": _compare(obs_w, dw_refl),
+            }
+
+        # (b) Opposite-strand (-) ORFs starting with ATG/GTG/TTG vs + strand ORFs
+        rc_gseqs = {c: rc(s) for c, s in gseqs.items()}
+        opp_res = {
+            "5c_plus_vs_5c_minus_ge60aa": _compare(
+                [o["up_20_4"] for o in call_orfs_5p_complete_plus(gseqs, min_aa=60)],
+                [o["up_20_4"] for o in call_orfs_5p_complete_plus(rc_gseqs, min_aa=60)],
+            ),
+            "single_strand_complete_plus_vs_minus_ge60aa": _compare(
+                [o["up_20_4"] for o in call_orfs_single_strand_complete(gseqs, min_aa=60)],
+                [o["up_20_4"] for o in call_orfs_single_strand_complete(rc_gseqs, min_aa=60)],
+            ),
+            "5p_no_upstream_stop_plus_vs_minus_ge100aa": _compare(
+                [o["up_20_4"] for o in call_orfs_5p_no_upstream_stop_prok(gseqs, min_aa=100, require_first_ge20=True)],
+                [o["up_20_4"] for o in call_orfs_5p_no_upstream_stop_prok(rc_gseqs, min_aa=100, require_first_ge20=True)],
+            ),
+        }
+
+        # (c) De novo ORFs called on 5'->3' reversed contigs seq[::-1]
+        rev_gseqs = {c: s[::-1] for c, s in gseqs.items()}
+        rev_ctg_res = {
+            "6frame_complete_ge60aa": _compare(
+                [o["up_20_4"] for o in call_orfs_sd_free(gseqs, min_aa=60)],
+                [o["up_20_4"] for o in call_orfs_sd_free(rev_gseqs, min_aa=60)],
+            ),
+            "5c_plus_prok_ge60aa": _compare(
+                [o["up_20_4"] for o in call_orfs_5p_complete_plus(gseqs, min_aa=60)],
+                [o["up_20_4"] for o in call_orfs_5p_complete_plus(rev_gseqs, min_aa=60)],
+            ),
+            "5p_no_upstream_stop_prok_ge100aa": _compare(
+                [o["up_20_4"] for o in call_orfs_5p_no_upstream_stop_prok(gseqs, min_aa=100, require_first_ge20=True)],
+                [o["up_20_4"] for o in call_orfs_5p_no_upstream_stop_prok(rev_gseqs, min_aa=100, require_first_ge20=True)],
+            ),
+        }
+
+        out_groups[gname] = {
+            "n_contigs": len(gseqs),
+            "a_downstream_plus4_to_plus20": ds_res,
+            "b_opposite_strand_minus_orfs": opp_res,
+            "c_reversed_contig_5to3_orfs": rev_ctg_res,
+        }
+
+    return {
+        "controls_tested": [
+            "a_downstream_plus4_to_plus20: forward s[a0+3:a0+20] and spatially reflected s[a0+3:a0+20][::-1] across start codons",
+            "b_opposite_strand_minus_orfs: opposite-strand (-) ORFs starting with ATG/GTG/TTG vs. + strand viral ORFs",
+            "c_reversed_contig_5to3_orfs: de novo ORFs called on 5'->3' reversed contigs seq[::-1]",
+        ],
+        "groups": out_groups,
+    }
+
+
 def run_exhaustive_durnavirales_rbs() -> Dict:
     """Scan RBS GGTGA vs AGGAG/GGAG/GAGGA across all 621 oriented RdRP_4 + Durnavirales contigs."""
     shared = CACHE_ROOT / "shared"
     fa_path = shared / "p2_all_durnavirales_19runs.fasta"
     tsv_path_in = shared / "p2_all_durnavirales_clusters.tsv"
+    if not tsv_path_in.exists():
+        tsv_path_in = DATA_DIR / "p2_all_durnavirales_clusters.tsv"
     if not (fa_path.exists() and tsv_path_in.exists()):
         return {"status": "missing_shared_p2_all_durnavirales_inputs"}
 
@@ -2196,6 +2602,8 @@ def run_exhaustive_durnavirales_rbs() -> Dict:
     orfs_5c_atg: Dict[str, List[Dict]] = {}
     orfs_6f: Dict[str, List[Dict]] = {}
     orfs_rdrp: Dict[str, List[Dict]] = {}
+    orfs_5p_nostop: Dict[str, List[Dict]] = {}
+    orfs_5p_nostop_edgeskip: Dict[str, List[Dict]] = {}
     for cid, seq in seqs.items():
         orfs_5c[cid] = [
             o for o in call_orfs_5p_complete_plus({cid: seq}, min_aa=60, max_overlap_nt=60)
@@ -2206,6 +2614,12 @@ def run_exhaustive_durnavirales_rbs() -> Dict:
             o for o in call_orfs_sd_free({cid: seq}, min_aa=60, max_overlap_nt=60, allow_partial=False)
             if len(o["up_20_4"]) == 17 and set(o["up_20_4"]) <= acgt
         ]
+        orfs_5p_nostop[cid] = call_orfs_5p_no_upstream_stop_prok(
+            {cid: seq}, min_aa=100, max_overlap_nt=60, require_first_ge20=True
+        )
+        orfs_5p_nostop_edgeskip[cid] = call_orfs_5p_no_upstream_stop_prok(
+            {cid: seq}, min_aa=100, max_overlap_nt=60, require_first_ge20=False
+        )
         m = meta[cid]
         fm = m.get("first_M_offset_aa", "")
         orfs_rdrp[cid] = []
@@ -2277,6 +2691,7 @@ def run_exhaustive_durnavirales_rbs() -> Dict:
         ("5c_plus_ATG", orfs_5c_atg, 400, 202),
         ("6frame_complete", orfs_6f, 400, 303),
         ("rdrp_firstATG", orfs_rdrp, 400, 404),
+        ("5p_no_upstream_stop_prok", orfs_5p_nostop, 400, 505),
     ]
 
     block: Dict[str, object] = {
@@ -2290,9 +2705,20 @@ def run_exhaustive_durnavirales_rbs() -> Dict:
             "5c_plus_ATG": sum(len(v) for v in orfs_5c_atg.values()),
             "6frame_complete": sum(len(v) for v in orfs_6f.values()),
             "rdrp_firstATG": sum(len(v) for v in orfs_rdrp.values()),
+            "5p_no_upstream_stop_prok": sum(len(v) for v in orfs_5p_nostop.values()),
         },
         "by_mode": {},
         "clu20_summary": {},
+        "no_upstream_stop_edge_skip_sensitivity": [
+            r for lb, cs in [
+                ("ALL_621", all_cids),
+                ("ALL_Durnavirales_391", durna_cids),
+                ("Durna_nonPicobirna_203", durna_nonpico),
+                ("Picobirnaviridae", by_clade.get("Picobirnaviridae", [])),
+                ("L2_cand_Aarhus6", by_clade.get("L2_cand_Aarhus6", [])),
+            ]
+            if (r := _eval("sensitivity", lb, cs, orfs_5p_nostop_edgeskip, 400, 606))
+        ],
         "c006_ggtga_hit_audit": [],
     }
     tsv_rows: List[Dict] = []
@@ -2304,7 +2730,7 @@ def run_exhaustive_durnavirales_rbs() -> Dict:
         for r in p_rows + c_rows:
             tsv_rows.append({"orf_mode": mname, **r})
 
-    for mname, odict, nshuf, seed in modes[:3]:
+    for mname, odict, nshuf, seed in [modes[0], modes[1], modes[2], modes[4]]:
         clu_rows = []
         for clu, cs in sorted(by_c20.items(), key=lambda x: -len(x[1])):
             mix = dict(collections.Counter(meta[c]["clade"] for c in cs).most_common(4))
@@ -2317,6 +2743,8 @@ def run_exhaustive_durnavirales_rbs() -> Dict:
                 if r["n_contigs"] >= 5:
                     tsv_rows.append({"orf_mode": mname, **{k: v for k, v in r.items() if k not in ("clu20_id", "clade_mix")}})
         block["clu20_summary"][mname] = clu_rows
+
+    block["rdrp1_blastp_filter_edge_audit"] = run_rdrp1_filter_edge_audit()
 
     # Audit the 3 heterogeneous GGTGA hits driving C006's 5c+ prok spike
     for cid, m in sorted(meta.items()):
@@ -2361,13 +2789,68 @@ def main():
             raise FileNotFoundError(f"Missing {out_json}; run --mode all first.")
         with open(out_json) as f:
             payload = json.load(f)
+        # Ensure all 91 curated contigs (including 4th Sediment_Partitiviridae_other Alphapartiti) are in p3_viral_rbs_and_codons.tsv
+        groups_cur = load_viral_contigs_with_lineage()
+        if groups_cur.get("Sediment_Partitiviridae_other"):
+            sokp_asd = payload.get("task1_16s_asd_survey", {}).get("by_family", {}).get("f__SOKP01", {}).get("top_tail_14_rna")
+            ksm_asd = payload.get("task1_16s_asd_survey", {}).get("by_family", {}).get("f__Kosmotogaceae", {}).get("top_tail_14_rna")
+            tsv_rows_v = []
+            for lin_k in ("Lineage1", "Lineage1_complete4ORF", "Lineage2", "Sediment_Picobirnaviridae", "Sediment_Partitiviridae_other"):
+                ctgs_k = groups_cur.get(lin_k, {})
+                for o in call_orfs_sd_free(ctgs_k, min_aa=60, start_codons=START_CODONS_PROK, max_overlap_nt=60, allow_partial=False):
+                    w = o.get("up_20_4", "")
+                    g_hit = ("GGTGA" in w) if len(w) == 17 else False
+                    b2_hit = (("GGAG" in w) or ("GAGGA" in w)) if len(w) == 17 else False
+                    agg_hit = ("AGGAG" in w) if len(w) == 17 else False
+                    dg_sokp = best_asd_duplex(w, sokp_asd)["best_dg37"] if (sokp_asd and len(w) == 17) else None
+                    dg_ksm = best_asd_duplex(w, ksm_asd)["best_dg37"] if (ksm_asd and len(w) == 17) else None
+                    tsv_rows_v.append({
+                        "lineage": lin_k, "contig": o["contig"], "contig_len": len(ctgs_k[o["contig"]]),
+                        "strand": o["strand"], "start": o["start"], "end": o["end"],
+                        "aa_len": o["aa_len"], "start_codon": o["start_codon"], "stop_codon": o["stop_codon"],
+                        "igd_same_strand": o["igd_same_strand"], "overlap_junction": o["overlap_junction"],
+                        "up_20_4": w, "has_GGTGA": int(g_hit), "has_GGAG_or_GAGGA": int(b2_hit), "has_AGGAG": int(agg_hit),
+                        "best_dg37_sokp01_asd": dg_sokp, "best_dg37_kosmotoga_asd": dg_ksm,
+                    })
+            if tsv_rows_v:
+                v_tsv_path = DATA_DIR / "p3_viral_rbs_and_codons.tsv"
+                v_cols = list(tsv_rows_v[0].keys())
+                with open(v_tsv_path, "w") as vf:
+                    vf.write("\t".join(v_cols) + "\n")
+                    for r in tsv_rows_v:
+                        vf.write("\t".join("" if r[c] is None else str(r[c]) for c in v_cols) + "\n")
+            # Update Sediment_Partitiviridae_other n_contigs=4 RBS/codon metrics in payload
+            part_ctgs = groups_cur["Sediment_Partitiviridae_other"]
+            if len(part_ctgs) == 4 and "tasks3_4_viral_rbs_and_codons" in payload:
+                lin_p = "Sediment_Partitiviridae_other"
+                orfs_p = call_orfs_sd_free(part_ctgs, min_aa=60, start_codons=START_CODONS_PROK, max_overlap_nt=60, allow_partial=False)
+                orfs_p_atg = call_orfs_sd_free(part_ctgs, min_aa=60, start_codons={"ATG"}, max_overlap_nt=60, allow_partial=False)
+                orfs_p_100 = call_orfs_sd_free(part_ctgs, min_aa=100, start_codons=START_CODONS_PROK, max_overlap_nt=60, allow_partial=False)
+                orfs_p_5c = call_orfs_5p_complete_plus(part_ctgs, min_aa=60, max_overlap_nt=60)
+                cod_p = compute_codon_metrics([o["cds_seq"] for o in orfs_p])
+                prev_p = payload["tasks3_4_viral_rbs_and_codons"].get(lin_p, {})
+                prev_p.update(sanitize_json({
+                    "n_contigs": len(part_ctgs),
+                    "total_bp": sum(len(s) for s in part_ctgs.values()),
+                    "median_contig_len": float(np.median([len(s) for s in part_ctgs.values()])),
+                    "rbs_ge60aa_ATG_GTG_TTG": analyze_rbs_orfs(orfs_p, n_shuffles=1000, seed=7000 + len(lin_p), asd_tail_rna=sokp_asd),
+                    "rbs_ge60aa_plus_strand_only": analyze_rbs_orfs([o for o in orfs_p if o["strand"] == "+"], n_shuffles=500, seed=7300 + len(lin_p), asd_tail_rna=sokp_asd),
+                    "rbs_ge60aa_5p_complete_plus_incl_3partial": analyze_rbs_orfs(orfs_p_5c, n_shuffles=500, seed=7400 + len(lin_p), asd_tail_rna=sokp_asd),
+                    "rbs_ge60aa_ATG_only": analyze_rbs_orfs(orfs_p_atg, n_shuffles=200, seed=7100 + len(lin_p)),
+                    "rbs_ge100aa_ATG_GTG_TTG": analyze_rbs_orfs(orfs_p_100, n_shuffles=200, seed=7200 + len(lin_p)),
+                    "codons": {k: v for k, v in cod_p.items() if k != "rscu_59"},
+                    "stop_codon_recoding": test_stop_codon_recoding(part_ctgs),
+                }))
+                payload["tasks3_4_viral_rbs_and_codons"][lin_p] = prev_p
+
         payload["exhaustive_durnavirales_rbs_19runs"] = sanitize_json(run_exhaustive_durnavirales_rbs())
+        payload["mirrored_control_sensitivity"] = sanitize_json(run_mirrored_control_sensitivity())
         text = json.dumps(payload, indent=2, allow_nan=False)
         json.loads(text, parse_constant=lambda x: (_ for _ in ()).throw(ValueError(f"Non-RFC8259 constant: {x}")))
         assert "/Users/" not in text and "/home/" not in text, "Forbidden absolute home path in JSON!"
         with open(out_json, "w") as f:
             f.write(text + "\n")
-        print(f"Updated strict RFC 8259 JSON with exhaustive_durnavirales_rbs_19runs: {out_json.name} ({len(text)/1024:.1f} KB)")
+        print(f"Updated strict RFC 8259 JSON with exhaustive_durnavirales_rbs_19runs & mirrored_control_sensitivity: {out_json.name} ({len(text)/1024:.1f} KB)")
         return
 
     panel_path = p3_cache / "ref_panel.json"
@@ -2446,6 +2929,9 @@ def main():
         "tasks3_4_viral_rbs_and_codons": virus_summary,
         "exhaustive_durnavirales_rbs_19runs": (
             run_exhaustive_durnavirales_rbs() if args.mode == "all" else None
+        ),
+        "mirrored_control_sensitivity": (
+            run_mirrored_control_sensitivity() if args.mode == "all" else None
         ),
     })
 

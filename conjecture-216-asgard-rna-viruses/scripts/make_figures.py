@@ -373,7 +373,7 @@ def make_fig1(p1: dict) -> tuple[str, str]:
     ]
     ax.legend(handles=legend_handles, loc="upper center", bbox_to_anchor=(0.48, -0.22), ncol=4, frameon=False, fontsize=11.8, columnspacing=0.8, handletextpad=0.2)
     add_panel_label(ax, "D", x=-0.16, y=1.06, fontsize=18.0)
-    set_panel_title(ax, "Spacer-bearing donor contig validation", pad=12.0, fontsize=13.5)
+    set_panel_title(ax, "Donor and RT-Cas contig validation", pad=12.0, fontsize=13.5)
 
     return save_pub_fig(fig, str(FIGURES_DIR / "fig1_crispr_spacers_and_rt"), dpi=300, min_pt=11.5)
 
@@ -481,13 +481,13 @@ def make_fig2(p1: dict, p2: dict) -> tuple[str, str]:
 
     def classify_tip(name: str) -> str:
         if name.startswith("L1_"):
-            return "Lineage 1 (n=13)"
+            return "Lineage 1a (12 vs seed)"
         if name.startswith("L2cand_AB_SRR2621570"):
             return "Aarhus Durna. (n=6)"
         if name.startswith(("Gammapartiti", "Alphapartiti", "Betapartiti", "Deltapartiti", "Partitiviridae", "Cryspovirus", "L2cand_AB_")):
             return "Partitiviridae (n=16)"
         if name.startswith(("Picobirnaviridae", "Durna_")):
-            return "Picobirna. + sed. (n=17)"
+            return "Picobirna./sed. D. (n=17)"
         if name.startswith(("Amalgaviridae", "Curvulaviridae")):
             return "Amalga/Curvula (n=8)"
         if name.startswith("Cystoviridae"):
@@ -595,7 +595,7 @@ def make_fig2(p1: dict, p2: dict) -> tuple[str, str]:
     ax.set_ylim(min(y_pos) - 0.7, max(y_pos) + 1.15)
     ax.set_xlabel("Minus-strand R2 reads (%, 95% CI)", fontsize=12.0, fontweight="bold")
     add_panel_label(ax, "C", x=-0.42, y=1.06, fontsize=18.0)
-    set_panel_title(ax, "Raw-read dsRNA strandedness (4 studies)", pad=12.0, fontsize=13.5)
+    set_panel_title(ax, "Raw-read dsRNA strandedness (4 runs)", pad=12.0, fontsize=13.5)
 
     # --- Panel D: Aarhus Bay DNA-absence verification ---
     ax = axes[1, 1]
@@ -632,7 +632,7 @@ def make_fig2(p1: dict, p2: dict) -> tuple[str, str]:
     ax.set_yticks(y_d)
     ax.set_yticklabels([c[0] for c in cats_d], fontsize=11.8)
     ax.set_xlim(0, 210)
-    ax.set_xlabel("Matching DNA contigs (3 runs)", fontsize=12.0, fontweight="bold")
+    ax.set_xlabel("Matching DNA alignments (3 runs)", fontsize=12.0, fontweight="bold")
     ax.legend(loc="lower right", frameon=False, fontsize=11.8)
     add_panel_label(ax, "D", x=-0.42, y=1.06, fontsize=18.0)
     set_panel_title(ax, "Aarhus Bay DNA-absence verification", pad=12.0, fontsize=13.5)
@@ -720,7 +720,7 @@ def make_fig3(p3: dict) -> tuple[str, str]:
                 named_pts["SOKP01"] = val
         elif dom == "Bacteria":
             bact_vals.append(val)
-            if fam in ("f__Kosmotogaceae", "f__Mesoaciditogaceae", "f__Thermotogaceae"):
+            if fam in ("f__Petrotogaceae", "f__Kosmotogaceae", "f__Mesoaciditogaceae", "f__Thermotogaceae"):
                 named_pts[fam.replace("f__", "")] = val
         elif dom == "Virus_Prok":
             prok_vir_vals.append(val)
@@ -777,10 +777,10 @@ def make_fig3(p3: dict) -> tuple[str, str]:
         arrowprops=dict(arrowstyle="-", color=PAL["vermilion_dark"], lw=0.9, shrinkB=5),
     )
 
-    thermo_vals = [named_pts["Kosmotogaceae"], named_pts["Mesoaciditogaceae"], named_pts["Thermotogaceae"]]
-    ax.scatter(thermo_vals, [5.4, 5.4, 5.4], s=74, marker="s", facecolor=PAL["indigo"], edgecolor=INK_BLACK, linewidth=0.8, zorder=6)
+    thermo_vals = [named_pts["Petrotogaceae"], named_pts["Kosmotogaceae"], named_pts["Mesoaciditogaceae"], named_pts["Thermotogaceae"]]
+    ax.scatter(thermo_vals, [5.4] * len(thermo_vals), s=74, marker="s", facecolor=PAL["indigo"], edgecolor=INK_BLACK, linewidth=0.8, zorder=6)
     ax.annotate(
-        "Thermotogota\n(0.30-0.46)",
+        f"Thermotogota\n({min(thermo_vals):.2f}-{max(thermo_vals):.2f})",
         xy=(named_pts["Thermotogaceae"], 5.4), xytext=(0.58, 5.65),
         fontsize=11.8, fontweight="normal", color=PAL["indigo_dark"], va="center", ha="left",
         arrowprops=dict(arrowstyle="-", color=PAL["indigo_dark"], lw=0.9, shrinkB=5),
@@ -903,16 +903,17 @@ def make_fig3(p3: dict) -> tuple[str, str]:
     add_panel_label(ax, "D", x=-0.38, y=1.12, fontsize=18.0)
     set_panel_title(ax, "Codon-usage host fit & L1a/L1b/L2 split", pad=12.0, fontsize=13.5)
 
-    # Bottom sub-panel D: Clade-split SOKP01 partial r from data/p3_l1a_l1b_l2_codon_split.tsv
+    # Bottom sub-panel D: Clade-split SOKP01 partial r from clean plus-strand ORFs in data/p3_l1a_l1b_l2_codon_split.tsv
     ax = ax_d_bot
     clean_ax(ax)
     split_rows = {r["group"]: r for r in load_tsv("p3_l1a_l1b_l2_codon_split.tsv")}
     clade_bars = [
-        ("L1a (37)", float(split_rows["L1a_Clstr451_all_orfs"]["sokp01_gc3_partial_r"]), PAL["vermilion"], "#1/72"),
-        ("L1 pooled", float(split_rows["L1_pooled_all_orfs"]["sokp01_gc3_partial_r"]), PAL["vermilion_light"], "#1/72"),
-        ("L1b (19)", float(split_rows["L1b_Clstr099_all_orfs"]["sokp01_gc3_partial_r"]), PAL["amber_fill"], "#18 (arch.)"),
-        ("L2 Aarhus", float(split_rows["L2_8_Aarhus_clean_8RdRps"]["sokp01_gc3_partial_r"]), PAL["indigo"], "yeast #1"),
-        ("Pelagic C-A-B", float(split_rows["Pelagic_CAB_tara_4kb"]["sokp01_gc3_partial_r"]), PAL["teal"], "#57/72"),
+        ("L1a (37)", float(split_rows["L1a_Clstr451_plus_orfs"]["sokp01_gc3_partial_r"]), PAL["vermilion"], "#1/72"),
+        ("L1 pooled", float(split_rows["L1_pooled_plus_orfs"]["sokp01_gc3_partial_r"]), PAL["vermilion_light"], "#1/72"),
+        ("L1b (19)", float(split_rows["L1b_Clstr099_plus_orfs"]["sokp01_gc3_partial_r"]), PAL["amber_fill"], "#18 (arch.)"),
+        ("Aarhus L2 (6)", float(split_rows["L2_cand_Aarhus6"]["sokp01_gc3_partial_r"]), PAL["indigo_light"], "#3 (Heim. #1)"),
+        ("Aarhus L2 (8)", float(split_rows["L2_8_Aarhus_clean_8RdRps"]["sokp01_gc3_partial_r"]), PAL["indigo"], "#3 (yeast #1)"),
+        ("Pelagic C-A-B", float(split_rows["Pelagic_CAB_tara_4kb_plus"]["sokp01_gc3_partial_r"]), PAL["teal"], "#60/72"),
     ]
     y_db = np.arange(len(clade_bars))[::-1]
     ax.axvline(0.0, color=INK_BLACK, linewidth=0.95, zorder=1)
@@ -927,9 +928,9 @@ def make_fig3(p3: dict) -> tuple[str, str]:
                     fontsize=11.8, fontweight="normal", color=INK)
     ax.set_yticks(y_db)
     ax.set_yticklabels([c[0] for c in clade_bars], fontsize=11.8)
-    ax.set_xlim(-0.28, 1.48)
+    ax.set_xlim(-0.28, 1.56)
     ax.set_xticks([-0.2, 0.0, 0.4, 0.8])
-    ax.set_xlabel("SOKP01 partial r by clade (72 taxa)", fontsize=12.0, fontweight="bold")
+    ax.set_xlabel("SOKP01 partial r (+-strand, 72 taxa)", fontsize=12.0, fontweight="bold")
 
     return save_pub_fig(fig, str(FIGURES_DIR / "fig3_translation_rbs_and_codons"), dpi=300, min_pt=11.5)
 
@@ -957,8 +958,8 @@ def make_fig4(p4: dict) -> tuple[str, str]:
 
     ax.plot(d2, l1_c2, color=PAL["vermilion"], linestyle="-", marker="o", markersize=7, linewidth=2.0, markeredgecolor=INK_BLACK, markeredgewidth=0.6, label="L1 (Core 2)")
     ax.plot(d3, l1_c3, color=PAL["vermilion_dark"], linestyle="--", marker="s", markersize=7, linewidth=2.0, markeredgecolor=INK_BLACK, markeredgewidth=0.6, label="L1 (Core 3)")
-    ax.plot(d2, l2_c2, color=PAL["indigo"], linestyle="-", marker="o", markersize=6.5, linewidth=1.8, markeredgecolor=INK_BLACK, markeredgewidth=0.6, label="Durna. (Core 2)")
-    ax.plot(d3, l2_c3, color=PAL["indigo_light"], linestyle="--", marker="s", markersize=6.5, linewidth=1.8, markeredgecolor=INK_BLACK, markeredgewidth=0.6, label="Durna. (Core 3)")
+    ax.plot(d2, l2_c2, color=PAL["indigo"], linestyle="-", marker="o", markersize=6.5, linewidth=1.8, markeredgecolor=INK_BLACK, markeredgewidth=0.6, label="Aarhus L2 (Core 2)")
+    ax.plot(d3, l2_c3, color=PAL["indigo_light"], linestyle="--", marker="s", markersize=6.5, linewidth=1.8, markeredgecolor=INK_BLACK, markeredgewidth=0.6, label="Aarhus L2 (Core 3)")
 
     r_25 = [r for r in c3 if float(r["depth_cmbs"]) == 25.0][0]
     y_25 = float(r_25["L1_u25_d3"]) / 1000.0
@@ -988,7 +989,7 @@ def make_fig4(p4: dict) -> tuple[str, str]:
     y19_l2 = np.log10(np.array([float(r["L2_u25_d3"]) for r in runs19]) + 1.0)
 
     ax.scatter(x19, y19_l1, s=72, marker="o", facecolor=PAL["vermilion"], edgecolor=INK_BLACK, linewidth=0.8, alpha=0.92, zorder=4, label="L1 (19 runs)")
-    ax.scatter(x19, y19_l2, s=64, marker="^", facecolor=PAL["indigo"], edgecolor=INK_BLACK, linewidth=0.75, alpha=0.86, zorder=3, label="Durna. (19 runs)")
+    ax.scatter(x19, y19_l2, s=64, marker="^", facecolor=PAL["indigo"], edgecolor=INK_BLACK, linewidth=0.75, alpha=0.86, zorder=3, label="Durna. 35 (19 runs)")
     ax.scatter([0.0], [math.log10(float(r_25["L1_u25_d3"]) + 1.0)], s=90, marker="s", facecolor=BG_WHITE, edgecolor=PAL["vermilion_dark"], linewidth=1.7, zorder=5, label="Core 3 25 cm (L1)")
     ax.axvline(0.0, color=REF_LINE, linestyle=":", linewidth=1.0, zorder=1)
 
@@ -1021,7 +1022,7 @@ def make_fig4(p4: dict) -> tuple[str, str]:
     ax.set_ylabel("Unique viral 25-mers (log)", fontsize=12.0, fontweight="bold")
     ax.legend(loc="lower right", frameon=False, fontsize=11.8, handletextpad=0.25)
     add_panel_label(ax, "B", x=-0.18, y=1.06, fontsize=18.0)
-    set_panel_title(ax, "Viral load vs. SOKP01 abundance (19 runs)", pad=12.0, fontsize=13.5)
+    set_panel_title(ax, "Viral k-mer richness vs. SOKP01 (19 runs)", pad=12.0, fontsize=13.5)
 
     # --- Panel C: Competing-host CRISPR spacer density across 10 sediment clades ---
     ax = axes[1, 0]
@@ -1072,13 +1073,13 @@ def make_fig4(p4: dict) -> tuple[str, str]:
     fish_hr = p4["followup1_argonaute_hrago1"]["fisher_hrago1_sokp01_vs_non_sokp01_loki"]
 
     rows_d = [
-        ("HrAgo1 (PAZ+Piwi)", sok_pf["PF02170"]["pct"], oth_pf["PF02170"]["pct"], f"0/196 vs 2/26 (P={fish_hr['p_value']:.3f})"),
+        ("HrAgo1 (PAZ+Piwi)", sok_pf["PF02170"]["pct"], oth_pf["PF02170"]["pct"], f"0/196 vs 2/26 (P={fish_hr['p_value']:.3f}*)"),
         ("Any Piwi (PF02171)", sok_pf["PF02171"]["pct"], oth_pf["PF02171"]["pct"], "16/196 (PAZ-) vs 2/26"),
-        ("Lokiactin", sok_pf["PF00022"]["pct"], oth_pf["PF00022"]["pct"], ""),
-        ("Asgard profilin", sok_pf["Asgard_Profilin_diamond_1e4"]["pct"], oth_pf["Asgard_Profilin_diamond_1e4"]["pct"], ""),
-        ("Gelsolin", sok_pf["PF00626"]["pct"], oth_pf["PF00626"]["pct"], ""),
-        ("ESCRT-III / Snf7", sok_pf["PF03357"]["pct"], oth_pf["PF03357"]["pct"], ""),
-        ("Vps4 ATPase", sok_pf["Ossiferum_Vps4_diamond_1e4"]["pct"], oth_pf["Ossiferum_Vps4_diamond_1e4"]["pct"], ""),
+        ("Lokiactin (PF00022)", sok_pf["PF00022"]["pct"], oth_pf["PF00022"]["pct"], ""),
+        ("Profilin (DIAMOND)", sok_pf["Asgard_Profilin_diamond_1e4"]["pct"], oth_pf["Asgard_Profilin_diamond_1e4"]["pct"], ""),
+        ("Gelsolin (PF00626)", sok_pf["PF00626"]["pct"], oth_pf["PF00626"]["pct"], ""),
+        ("ESCRT-III (PF03357)", sok_pf["PF03357"]["pct"], oth_pf["PF03357"]["pct"], ""),
+        ("Vps4_C (PF09336)", sok_pf["PF09336"]["pct"], oth_pf["PF09336"]["pct"], "SOKP01: 68.4% (87.2% w/ MIT)"),
     ]
 
     y_d = np.array([6.8, 5.8, 4.0, 3.0, 2.0, 1.0, 0.0])
@@ -1086,20 +1087,21 @@ def make_fig4(p4: dict) -> tuple[str, str]:
     ax.barh(y_d + h_d / 2, [r[1] for r in rows_d], height=h_d, color=PAL["vermilion"], edgecolor=INK_BLACK, linewidth=0.65, label="SOKP01 (n=196)")
     ax.barh(y_d - h_d / 2, [r[2] for r in rows_d], height=h_d, color=PAL["teal"], edgecolor=INK_BLACK, linewidth=0.65, label="Other Loki (n=26)")
     ax.axhline(4.90, color=RULE_LINE, linestyle="--", linewidth=0.95, zorder=1)
-    ax.text(114.0, 5.05, "Follow-up #1: Argonaute", fontsize=11.8, fontweight="normal", color=INK, ha="right", va="bottom", style="italic")
-    ax.text(114.0, 4.72, "Follow-up #2: Protrusions", fontsize=11.8, fontweight="normal", color=INK, ha="right", va="top", style="italic")
+    ax.text(168.0, 5.05, "Follow-up #1: Argonaute", fontsize=11.8, fontweight="normal", color=INK, ha="right", va="bottom", style="italic")
+    ax.text(168.0, 4.72, "Follow-up #2: Protrusions", fontsize=11.8, fontweight="normal", color=INK, ha="right", va="top", style="italic")
 
-    for yi, (_, sv, ov, note) in zip(y_d, rows_d):
+    for yi, (rlbl, sv, ov, note) in zip(y_d, rows_d):
         if note:
+            is_vps4 = rlbl.startswith("Vps4_C")
             ax.text(
-                max(sv, ov) + 2.5, yi, note, va="center", ha="left", fontsize=11.8,
-                fontweight="bold" if "P=" in note else "normal",
-                color=PAL["vermilion_dark"] if "P=" in note else INK,
+                max(sv, ov) + 2.5, yi + (h_d / 2 if is_vps4 else 0.0), note, va="center", ha="left", fontsize=11.8,
+                fontweight="bold" if ("P=" in note or is_vps4) else "normal",
+                color=PAL["vermilion_dark"] if ("P=" in note or is_vps4) else INK,
             )
 
     ax.set_yticks(y_d)
     ax.set_yticklabels([r[0] for r in rows_d], fontsize=11.8)
-    ax.set_xlim(0, 116)
+    ax.set_xlim(0, 170)
     ax.set_xticks([0, 20, 40, 60, 80, 100])
     ax.set_ylim(-0.6, 8.15)
     ax.set_xlabel("Genomes encoding homolog (%)", fontsize=12.0, fontweight="bold")

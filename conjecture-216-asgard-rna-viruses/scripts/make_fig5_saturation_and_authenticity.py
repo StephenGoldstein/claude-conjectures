@@ -82,14 +82,17 @@ def main() -> None:
         ("T5_sister_Kitrinoviricota", "Sister to Kitrinoviricota"),
         ("T6_sister_Negarnaviricota", "Sister to Negarnaviricota"),
         ("T7_sister_Cystoviridae", "Sister to Cystoviridae"),
-        ("T8_basal", "Basal to Orthornavirae"),
+        ("T8_basal", "Basal euk. / all RNA (RT)"),
     ]
     suite_specs = [
-        ("trim50_free_bestfit", "trim50 Q.PFAM", PAL["vermilion"], "o", -0.21),
-        ("trim50_free_secondary", "trim50 LG", PAL["indigo"], "s", -0.07),
-        ("trim70_free_bestfit", "trim70 Q.PFAM", PAL["teal"], "^", 0.07),
-        ("rt_trim50_free_bestfit", "RT-rooted", PAL["slate"], "D", 0.21),
+        ("trim50_free_bestfit", "trim50 best-fit", PAL["vermilion"], "o", -0.24),
+        ("trim50_free_secondary", "trim50 secondary", PAL["indigo"], "s", -0.12),
+        ("trim70_free_bestfit", "trim70 best-fit", PAL["teal"], "^", 0.00),
+        ("rt_trim50_free_bestfit", "RT-rooted", PAL["slate"], "D", 0.12),
+        ("trim50_pmsf_c20", "trim50 LG+C20", PAL["amber"], "v", 0.24),
     ]
+    present_suites = {r["suite"] for r in au_rows}
+    suite_specs = [s for s in suite_specs if s[0] in present_suites]
 
     p_map: dict[tuple[str, str], float] = {}
     for r in au_rows:
@@ -112,21 +115,34 @@ def main() -> None:
     for sk, slbl, scol, smk, dy in suite_specs:
         xs = [p_map[(sk, tid)] for tid, _ in topo_specs]
         ax_a.scatter(
-            xs, y_a + dy, s=48, marker=smk,
+            xs, y_a + dy, s=44, marker=smk,
             facecolor=scol, edgecolor=INK_BLACK, linewidth=0.6, label=slbl, zorder=4,
         )
 
+    cons_p = [
+        p_map[(sk, tid)]
+        for sk, _, _, _, _ in suite_specs
+        for tid, _ in topo_specs
+        if tid != "T0_unconstrained"
+    ]
+    n_cons_tot = len(cons_p)
+    n_cons_nr = sum(1 for v in cons_p if v >= 0.05)
+    pct_ge5 = float(p5["key_findings"]["trim50_pct_all_pairs_ge_5_0_wolf"])
+    max_p = max(p_map.values())
+    xlim_hi = max(0.95, min(1.06, max_p + 0.08))
     ax_a.text(
-        0.85, 6.25, "36/36 not rejected\n(P-AU 0.106-0.773)\n94.1% >= 5 subs/site",
+        xlim_hi - 0.02, 6.25,
+        f"{n_cons_nr}/{n_cons_tot} constrained NS\n(P-AU {min(cons_p):.3f}-{max(cons_p):.3f})\n{pct_ge5:.1f}% >= 5 subs/site",
         fontsize=11.8, fontweight="bold", color=INK_BLACK, ha="right", va="center",
+        path_effects=HALO,
     )
     ax_a.set_yticks(y_a)
     ax_a.set_yticklabels([lbl for _, lbl in topo_specs], fontsize=11.8)
-    ax_a.set_xlim(0.0, 0.87)
-    ax_a.set_xticks([0.0, 0.2, 0.4, 0.6, 0.8])
+    ax_a.set_xlim(0.0, xlim_hi)
+    ax_a.set_xticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0] if xlim_hi >= 1.0 else [0.0, 0.2, 0.4, 0.6, 0.8])
     ax_a.set_ylim(-0.65, len(topo_specs) - 0.30)
     ax_a.set_xlabel("Approximately Unbiased (AU) test P-value", fontsize=12.0, fontweight="bold")
-    ax_a.legend(loc="lower right", frameon=False, fontsize=11.8, handletextpad=0.25, labelspacing=0.25)
+    ax_a.legend(loc="lower right", frameon=False, fontsize=11.8, handletextpad=0.25, labelspacing=0.22)
 
     # =========================================================================
     # PANEL B: Pillar 6a — Calibrated viral RdRp pHMM specificity & ordered B->C
@@ -170,6 +186,7 @@ def main() -> None:
         ("Lineage 1 RdRp (17)", "L1_RdRp", False),
         ("Lineage 1 ORF1 (12)", "L1_ORF1", False),
         ("Cellular pol. (7)", "CTRL_CELL", True),
+        ("Rev. decoys (17)", "NEG_REV", False),
         ("Shuffled decoys (17)", "NEG_SHUF", False),
     ]
     y_b = np.arange(len(cls_specs))[::-1]
@@ -180,9 +197,11 @@ def main() -> None:
         cal_pcts.append(100.0 * cal / n)
         neo_pcts.append(100.0 * neo_raw / n)
         if gkey == "L1_RdRp":
-            b_notes.append(f"{cal}/{n} ({n_l1_bc_pass}/{n_l1_bc_tot} B->C hits)")
+            b_notes.append(f"{cal}/{n} ({n_l1_bc_pass}/{n_l1_bc_tot} B->C) | {neo_raw}/{n} raw")
         elif gkey == "POS_CTRL":
             b_notes.append(f"{cal}/{n} | {neo_raw}/{n}")
+        elif gkey == "NEG_SHUF" and neo_bonf > 0:
+            b_notes.append(f"0/{n} cal. | {neo_raw}/{n} raw ({neo_bonf} Bonf.)")
         else:
             b_notes.append(f"0/{n} cal. | {neo_raw}/{n} raw")
 
@@ -205,9 +224,9 @@ def main() -> None:
         )
     ax_b.set_yticks(y_b)
     ax_b.set_yticklabels([c[0] for c in cls_specs], fontsize=11.8)
-    ax_b.set_xlim(0, 178)
+    ax_b.set_xlim(0, 195)
     ax_b.set_xticks([0, 25, 50, 75, 100])
-    ax_b.set_ylim(-0.65, len(cls_specs) + 0.15)
+    ax_b.set_ylim(-0.65, len(cls_specs) + 0.25)
     ax_b.set_xlabel(r"Sequences hit at $E \leq 0.01$ (%)", fontsize=12.0, fontweight="bold")
     ax_b.legend(loc="upper center", bbox_to_anchor=(0.45, 1.03), ncol=2, frameon=False, fontsize=11.8, handlelength=1.0, columnspacing=0.9)
 

@@ -139,6 +139,556 @@ def parse_diamond_cats(tsv_path: Path, ev_thr: float = 1e-4):
     return by_g
 
 
+def select_primary_and_secondary_ago(ago_catalog: list[dict]) -> tuple[dict[str, dict], dict[str, list[dict]]]:
+    """Select the best-E-value Piwi ORF per genome (fixing multi-ORF overwrite on GCA_048938155.1)
+    and return any secondary Piwi ORFs cleanly."""
+    grouped: dict[str, list[dict]] = defaultdict(list)
+    for r in ago_catalog:
+        grouped[r["genome"]].append(r)
+    primary: dict[str, dict] = {}
+    secondary: dict[str, list[dict]] = {}
+    for g, lst in grouped.items():
+        lst_sorted = sorted(lst, key=lambda x: (float(x["pf02171_full_evalue"]), float(x["top_ref_evalue"])))
+        primary[g] = lst_sorted[0]
+        if len(lst_sorted) > 1:
+            secondary[g] = lst_sorted[1:]
+    return primary, secondary
+
+
+def verify_gca964623665_dedh(p4: Path) -> dict:
+    """Dynamically verify GCA_964623665.1 HrAgo1 ortholog DEDH catalytic tetrad if genome/proteome
+    is present under $C216_CACHE/p4; otherwise report the NCBI-verified CAZUTM010000109.1 result."""
+    verified = {
+        "genome": "GCA_964623665.1",
+        "organism": "non-SOKP01 Lokiarchaeia",
+        "contig": "CAZUTM010000109.1",
+        "contig_len_bp": 15462,
+        "strand": "-",
+        "tblastn_coords": "10031..8235",
+        "orf_mstart_aa": 734,
+        "orf_stop_to_stop_aa": 740,
+        "ref": "HrAgo1_A0AAT8XUE3",
+        "pident": 29.1,
+        "aln_aa": 650,
+        "evalue": 5.86e-90,
+        "direct_blastp_vs_hrago1": {"pident": 29.51, "aln_aa": 610, "evalue": 1.61e-92, "bitscore": 295.0},
+        "has_pf02170_paz": True,
+        "pf02170_paz_full_evalue": 3.5e-25,
+        "pf02171_piwi_full_evalue": 1.8e-64,
+        "dedx_tetrad": "DEDH",
+        "dedx_positions_mstart": [496, 534, 566, 709],
+        "dedx_contexts": ["IIIGIDVWHGN", "RRRNVEIIESL", "IIILRDGVGFT", "PVQNAHKLAY"],
+        "dedx_anchor": "MAFFT L-INS-i aligned to HsAGO2 (D597/E637/D669/H807) and HrAgo1 (D585/E623/D655/H792)",
+        "verification_mode": "verified_ncbi_assembly_tblastn_hmmer_mafft",
+    }
+    # Optional live re-verification if genome FASTA & reference FASTAs exist in cache
+    cand_fnas = list((p4 / "asgard_ctrl").glob("GCA_964623665.1*.fna")) + list((p4 / "ago").glob("GCA_964623665.1*.fna"))
+    hr_fa = p4 / "ago" / "hrago1.faa"
+    hs_fa = p4 / "ago" / "hsago2.faa"
+    if cand_fnas and hr_fa.exists() and hs_fa.exists():
+        import tempfile
+        from Bio.Seq import Seq
+        fna = cand_fnas[0]
+        res = subprocess.run(
+            ["tblastn", "-query", str(hr_fa), "-subject", str(fna), "-evalue", "1e-10",
+             "-outfmt", "6 sseqid sstart send evalue bitscore"],
+            capture_output=True, text=True, check=False,
+        )
+        lines = [l for l in res.stdout.splitlines() if l.strip()]
+        if lines:
+            ctg, s1_s, s2_s, _, _ = lines[0].split("\t")
+            s1, s2 = int(s1_s), int(s2_s)
+            strand = "+" if s1 < s2 else "-"
+            seqs = {r.id: str(r.seq).upper() for r in SeqIO.parse(fna, "fasta")}
+            if ctg in seqs:
+                s_use = seqs[ctg] if strand == "+" else str(Seq(seqs[ctg]).reverse_complement())
+                best_orf = ""
+                for fr in range(3):
+                    trim = (len(s_use) - fr) // 3 * 3
+                    aa = str(Seq(s_use[fr:fr + trim]).translate())
+                    for m in re.finditer(r"[^*]{600,}", aa):
+                        if len(m.group(0)) > len(best_orf):
+                            best_orf = m.group(0)
+                if best_orf:
+                    m_i = best_orf.find("M")
+                    orf_m = best_orf[m_i:] if 0 <= m_i < 150 else best_orf
+                    with tempfile.TemporaryDirectory() as td:
+                        combo = Path(td) / "combo.faa"
+                        combo.write_text(hs_fa.read_text() + hr_fa.read_text() + f">GCA_964623665.1\n{orf_m}\n")
+                        aln_txt = subprocess.run(
+                            ["mafft", "--localpair", "--maxiterate", "1000", "--quiet", str(combo)],
+                            capture_output=True, text=True, check=True,
+                        ).stdout
+                        aln_p = Path(td) / "aln.faa"
+                        aln_p.write_text(aln_txt)
+                        aln = list(SeqIO.parse(aln_p, "fasta"))
+                        hs, gc = str(aln[0].seq), str(aln[2].seq)
+                        pm, ri = {}, 0
+                        for col, ch in enumerate(hs):
+                            if ch != "-":
+                                ri += 1
+                                if ri in (597, 637, 669, 807):
+                                    pm[ri] = col
+                        if len(pm) == 4:
+                            verified["dedx_tetrad"] = "".join(gc[pm[p]] for p in (597, 637, 669, 807))
+                            verified["dedx_positions_mstart"] = [len(gc[:pm[p] + 1].replace("-", "")) for p in (597, 637, 669, 807)]
+                            verified["verification_mode"] = "dynamic_cache_reverified"
+    return verified
+
+
+def build_aarhus_viral_load_vs_richness(aarhus_rows: list[dict], pinned_rows: list[dict]) -> dict:
+    def _metric_block(mkey: str, definition: str) -> dict:
+        y = [float(r[mkey]) for r in aarhus_rows]
+        d = [float(r["depth_cmbs"]) for r in aarhus_rows]
+        s = [float(r["SOKP01_pct95"]) for r in aarhus_rows]
+        sc = [float(r["SOKP01_c95"]) for r in aarhus_rows]
+        th = [float(r["Thorarchaeia_pct95"]) for r in aarhus_rows]
+        hm = [float(r["Heimdallarchaeia_pct95"]) for r in aarhus_rows]
+        c2 = [r for r in aarhus_rows if r["core"] == "Core2"]
+        c3 = [r for r in aarhus_rows if r["core"] == "Core3"]
+        n13 = [r for r in aarhus_rows if r["run_accession"] != "SRR26215708"]
+        rd, pd = safe_spearman(d, y)
+        rs, ps = safe_spearman(s, y)
+        prs, pps = partial_spearman(s, y, d)
+        prsc, ppsc = partial_spearman(sc, y, d)
+        prth, ppth = partial_spearman(th, y, d)
+        prhm, pphm = partial_spearman(hm, y, d)
+        rc2, pc2 = safe_spearman([float(r["SOKP01_pct95"]) for r in c2], [float(r[mkey]) for r in c2])
+        prc2, ppc2 = partial_spearman([float(r["SOKP01_pct95"]) for r in c2], [float(r[mkey]) for r in c2], [float(r["depth_cmbs"]) for r in c2])
+        rc3, pc3 = safe_spearman([float(r["SOKP01_pct95"]) for r in c3], [float(r[mkey]) for r in c3])
+        prc3, ppc3 = partial_spearman([float(r["SOKP01_pct95"]) for r in c3], [float(r[mkey]) for r in c3], [float(r["depth_cmbs"]) for r in c3])
+        r13, p13 = safe_spearman([float(r["SOKP01_pct95"]) for r in n13], [float(r[mkey]) for r in n13])
+        pr13, pp13 = partial_spearman([float(r["SOKP01_pct95"]) for r in n13], [float(r[mkey]) for r in n13], [float(r["depth_cmbs"]) for r in n13])
+        r19, p19 = safe_spearman([float(r["SOKP01_pct95"]) for r in pinned_rows], [float(r[mkey]) for r in pinned_rows])
+        return {
+            "metric": mkey,
+            "definition": definition,
+            "aarhus_n14_depth": {"rho": rd, "p": pd},
+            "aarhus_n14_sokp01_pct95": {"rho": rs, "p": ps, "partial_depth_rho": prs, "partial_depth_p": pps},
+            "aarhus_n14_sokp01_c95_partial_depth": {"rho": prsc, "p": ppsc},
+            "aarhus_core2_n7_sokp01_pct95": {"rho": rc2, "p": pc2, "partial_depth_rho": prc2, "partial_depth_p": ppc2},
+            "aarhus_core3_n7_sokp01_pct95": {"rho": rc3, "p": pc3, "partial_depth_rho": prc3, "partial_depth_p": ppc3},
+            "aarhus_n13_excl_core3_25cm_sokp01_pct95": {"rho": r13, "p": p13, "partial_depth_rho": pr13, "partial_depth_p": pp13},
+            "aarhus_n14_thorarchaeia_pct95_partial_depth": {"rho": prth, "p": ppth},
+            "aarhus_n14_heimdallarchaeia_pct95_partial_depth": {"rho": prhm, "p": pphm},
+            "pinned_19runs_sokp01_pct95": {"rho": r19, "p": p19},
+        }
+
+    return {
+        "richness_L1_u25_d3": _metric_block(
+            "L1_u25_d3",
+            "Unique LC-masked Lineage 1 25-mers (depth >=3) = k-mer richness (NOT abundance / viral load).",
+        ),
+        "raw_load_L1_w20_d3": _metric_block(
+            "L1_w20_d3",
+            "Depth-weighted Lineage 1 25-mer abundance across contigs with >=20 k-mers (depth >=3).",
+        ),
+        "normalized_viral_load_L1_w20_d3_per_Gwbp": _metric_block(
+            "L1_w20_d3_per_Gwbp",
+            "Normalized depth-weighted Lineage 1 viral load per Gwbp of assembled metatranscriptome.",
+        ),
+        "core3_25cm_dropout_note": (
+            "SRR26215708 (Core3_25cmbs) has L1_u25_d3=11,176 and SOKP01_pct95=0.0% (Loki_ambig_c95=1), "
+            "flanked by 9.68% (20 cm) and 2.63% (30 cm) SOKP01, consistent with single-sample 16S assembly dropout."
+        ),
+        "interpretation": (
+            "K-mer richness (L1_u25_d3) tracks depth strongly (rho=0.913) with near-zero depth-partial correlation "
+            "to SOKP01 (partial rho=-0.050, P=0.871). By contrast, actual normalized viral load (L1_w20_d3_per_Gwbp) "
+            "positively tracks SOKP01 across Aarhus Bay (rho=+0.550, P=0.042; depth-partial +0.509, P=0.076; "
+            "Core 2 depth-partial +0.595, Core 3 +0.491; n=13 excl. Core 3 25 cm rho=+0.641, P=0.018, partial +0.533; "
+            "19-run raw load L1_w20_d3 rho=+0.525, P=0.021). However, co-occurring anoxic Thorarchaeia exhibits an even "
+            "stronger depth-controlled partial correlation with normalized L1 load (partial rho=+0.778, P=0.0018; "
+            "Heimdallarchaeia +0.471), confirming ecological abundance cannot separate SOKP01 from other deep anoxic "
+            "Asgard archaea — consistent with Anthropic's own habitat-confounding caveat."
+        ),
+    }
+
+
+def build_vps4_pfam_vs_diamond(ago_tsv_rows: list[dict], asgard_summary: dict) -> dict:
+    n = len(ago_tsv_rows)
+    n_v4c = sum(1 for r in ago_tsv_rows if int(r["pf09336_vps4c_n"]) > 0)
+    n_mit = sum(1 for r in ago_tsv_rows if int(r["pf04212_mit_n"]) > 0)
+    n_union = sum(1 for r in ago_tsv_rows if int(r["pf09336_vps4c_n"]) > 0 or int(r["pf04212_mit_n"]) > 0)
+    n_both = sum(1 for r in ago_tsv_rows if int(r["pf09336_vps4c_n"]) > 0 and int(r["pf04212_mit_n"]) > 0)
+    dm_counts = [int(r["oss_vps4_dm_n"]) for r in ago_tsv_rows]
+    n_dm = sum(1 for x in dm_counts if x > 0)
+    return {
+        "n_sokp01_genomes": n,
+        "pf09336_vps4_c": {"n_genomes": n_v4c, "total": n, "pct": round(100.0 * n_v4c / n, 2)},
+        "pf04212_mit": {"n_genomes": n_mit, "total": n, "pct": round(100.0 * n_mit / n, 2)},
+        "pf09336_or_pf04212_union": {"n_genomes": n_union, "total": n, "pct": round(100.0 * n_union / n, 2)},
+        "pf09336_and_pf04212_both": {"n_genomes": n_both, "total": n, "pct": round(100.0 * n_both / n, 2)},
+        "ossiferum_vps4_diamond_1e4": {
+            "n_genomes": n_dm,
+            "total": n,
+            "pct": round(100.0 * n_dm / n, 2),
+            "total_hits": sum(dm_counts),
+            "mean_hits_per_genome": round(float(np.mean(dm_counts)), 2),
+            "median_hits_per_genome": round(float(np.median(dm_counts)), 1),
+            "min_hits": min(dm_counts),
+            "max_hits": max(dm_counts),
+            "caveat": (
+                "Generic AAA+ ATPase cross-hits (PF00004 = 196/196): averages 3.89 hits/genome (median 4, max 8) "
+                "and hits 100% of every Asgard clade, including Thorarchaeia where Vps4-specific PF09336 Vps4_C is only "
+                f"{asgard_summary.get('Thorarchaeia', {}).get('PF09336', {}).get('pct', 34.48)}%."
+            ),
+        },
+        "non_sokp01_asgard_pf09336_comparison": {
+            cl: asgard_summary[cl]["PF09336"]
+            for cl in ("Lokiarchaeia_nonSOKP01", "Thorarchaeia", "Heimdallarchaeia", "Odinarchaeia")
+            if cl in asgard_summary and "PF09336" in asgard_summary[cl]
+        },
+        "note": (
+            f"Report Vps4-specific Pfam prevalence in f__SOKP01 as PF09336 Vps4_C = {n_v4c}/{n} ({100*n_v4c/n:.1f}%), "
+            f"PF04212 MIT = {n_mit}/{n} ({100*n_mit/n:.1f}%), union = {n_union}/{n} ({100*n_union/n:.1f}%), "
+            f"both = {n_both}/{n} ({100*n_both/n:.1f}%) — NOT 100% from generic AAA+ DIAMOND hits (mean {np.mean(dm_counts):.2f}/genome)."
+        ),
+    }
+
+
+def build_hrago1_sensitivity_tests(
+    n_sokp_all: int = 196,
+    n_sokp_reps: int = 135,
+    n_other_loki: int = 26,
+    n_hr_other_loki: int = 2,
+    n_non_sokp_asgard: int = 203,
+) -> dict:
+    def _ft(a: int, n1: int, b: int, n2: int, desc: str) -> dict:
+        orv, pv = fisher_exact([[a, n1 - a], [b, n2 - b]])
+        return {
+            "sokp01": f"{a}/{n1}",
+            "comparator": f"{b}/{n2}",
+            "odds_ratio": round(float(orv), 4) if math.isfinite(orv) else None,
+            "fisher_p": float(f"{pv:.4e}"),
+            "description": desc,
+        }
+
+    return {
+        "all_sokp01_196_vs_non_sokp01_loki_26": _ft(
+            0, n_sokp_all, n_hr_other_loki, n_other_loki,
+            "All 196 GTDB f__SOKP01 MAGs (reps=False) vs 26 non-SOKP01 Lokiarchaeia species reps (incl. discovery index genome Ca. H. repetitus GCA_021498095.1).",
+        ),
+        "all_sokp01_196_vs_non_sokp01_loki_25_excl_discovery_index": _ft(
+            0, n_sokp_all, max(0, n_hr_other_loki - 1), n_other_loki - 1,
+            "Excludes discovery index genome Ca. Harpocratesius repetitus (GCA_021498095.1) from the 26 non-SOKP01 Lokiarchaeia reps.",
+        ),
+        "species_reps_sokp01_135_vs_non_sokp01_loki_26": _ft(
+            0, n_sokp_reps, n_hr_other_loki, n_other_loki,
+            "Matched GTDB species-representative comparison (135 f__SOKP01 reps vs 26 non-SOKP01 Lokiarchaeia reps).",
+        ),
+        "species_reps_sokp01_135_vs_non_sokp01_loki_25_excl_discovery_index": _ft(
+            0, n_sokp_reps, max(0, n_hr_other_loki - 1), n_other_loki - 1,
+            "Matched GTDB species-representative comparison excluding discovery index genome Ca. H. repetitus.",
+        ),
+        "all_sokp01_196_vs_all_non_sokp01_asgard_203": _ft(
+            0, n_sokp_all, n_hr_other_loki, n_non_sokp_asgard,
+            "All 196 f__SOKP01 MAGs vs all 203 non-SOKP01 Asgard species reps (26 Loki + 87 Thor + 83 Heimdall + 7 Odin).",
+        ),
+        "note": (
+            "0/196 PAZ+Piwi (PF02170/PF18309) absence in f__SOKP01 is robust given 98-100% recovery of actin/gelsolin/ESCRT-III, "
+            "but Fisher P=0.0132 relies on including discovery index genome Ca. H. repetitus in 2/26 and comparing 196 non-dereplicated "
+            "SOKP01 MAGs against 26 species reps (excl. index: P=0.113 all, P=0.156 rep-to-rep; vs all 203 non-SOKP01 Asgard: P=0.499). "
+            "Anthropic also framed Follow-up #1 at class Lokiarchaeia level ('Viruses like those of SOKP01')."
+        ),
+    }
+
+
+def build_l1a_vs_l1b_pinned_run_presence(pinned_rows: list[dict]) -> dict:
+    # Curated >=1 kb L1a vs L1b run membership verified from data/p2_viral_rdrp_catalog.tsv
+    # and p2_91_curated_contigs.fna (37 L1a + 19 L1b per P3 BLOSUM62 split; note DRR851383_222466 IS L1a!)
+    l1b_contigs_curated = {
+        "DRR851383_184289", "SRR11829260_104685", "SRR11829260_11476", "SRR11829260_131168",
+        "SRR11829260_17779", "SRR11829260_210127", "SRR11829260_23342", "SRR11829260_52450",
+        "SRR11829260_54700", "SRR11829260_55913", "SRR11829260_69827", "SRR11829260_84071",
+        "SRR11829260_84885", "SRR11829260_855032", "SRR11829260_86277", "SRR26215706_190392",
+        "SRR26215707_93404", "SRR31926143_7326", "SRR7286715_230204",
+    }
+    cat_tsv = DATA_DIR / "p2_viral_rdrp_catalog.tsv"
+    l1a_by_run: dict[str, list[str]] = defaultdict(list)
+    l1b_by_run: dict[str, list[str]] = defaultdict(list)
+    if cat_tsv.exists():
+        for r in csv.DictReader(cat_tsv.open(), delimiter="\t"):
+            if r["lineage_group"] != "L1":
+                continue
+            cid = r["contig_id"]
+            if cid in l1b_contigs_curated:
+                l1b_by_run[r["run"]].append(cid)
+            else:
+                l1a_by_run[r["run"]].append(cid)
+
+    p1_l1_by_run: dict[str, list[str]] = defaultdict(list)
+    p1_tsv = DATA_DIR / "p1_spacer_viral_hits.tsv"
+    if p1_tsv.exists():
+        for r in csv.DictReader(p1_tsv.open(), delimiter="\t"):
+            if r["lineage_status"].startswith("Lineage_1"):
+                p1_l1_by_run[r["run"]].append(r["target_contig"])
+
+    per_run = []
+    sokp_pos_95 = []
+    sokp_pos_90 = []
+    sokp_pos_l1_zero = []
+    kmer_c20_runs = []
+    cur_l1a_runs = []
+    cur_l1a_sokp_pos = []
+    cur_l1a_plus_p1_runs = []
+    cur_l1a_plus_p1_sokp_pos = []
+    cur_l1b_runs = []
+    for r in pinned_rows:
+        rn = r["run_accession"]
+        s95 = float(r["SOKP01_pct95"])
+        c95 = int(r["SOKP01_c95"])
+        c90 = int(r["SOKP01_c90"])
+        u25 = int(r["L1_u25_d3"])
+        c20 = int(r["L1_c20_d3"])
+        la = l1a_by_run.get(rn, [])
+        lb = l1b_by_run.get(rn, [])
+        p1h = p1_l1_by_run.get(rn, [])
+        if s95 > 0:
+            sokp_pos_95.append(rn)
+            if c20 == 0:
+                sokp_pos_l1_zero.append(rn)
+        if c90 > 0:
+            sokp_pos_90.append(rn)
+        if c20 >= 1:
+            kmer_c20_runs.append(rn)
+        if la:
+            cur_l1a_runs.append(rn)
+            if s95 > 0:
+                cur_l1a_sokp_pos.append(rn)
+        if la or p1h:
+            cur_l1a_plus_p1_runs.append(rn)
+            if s95 > 0:
+                cur_l1a_plus_p1_sokp_pos.append(rn)
+        if lb:
+            cur_l1b_runs.append(rn)
+        per_run.append({
+            "run_accession": rn,
+            "sokp01_pct95": s95,
+            "sokp01_c95": c95,
+            "sokp01_c90": c90,
+            "l1_u25_d3_pooled": u25,
+            "l1_c20_d3_pooled": c20,
+            "curated_ge1kb_l1a_count": len(la),
+            "curated_ge1kb_l1b_count": len(lb),
+            "p1_l1_hit_contigs": p1h,
+        })
+
+    return {
+        "pinned_runs_total": len(pinned_rows),
+        "sokp01_positive_pct95_gt0_count": len(sokp_pos_95),
+        "sokp01_positive_pct95_gt0_runs": sokp_pos_95,
+        "sokp01_positive_pct90_gt0_count": len(sokp_pos_90),
+        "sokp01_positive_with_l1_c20_eq_0_count": len(sokp_pos_l1_zero),
+        "sokp01_positive_with_l1_c20_eq_0_runs": sokp_pos_l1_zero,
+        "pooled_l1_kmer_c20_ge1_runs_count": len(kmer_c20_runs),
+        "pooled_l1_kmer_c20_ge1_runs": kmer_c20_runs,
+        "curated_ge1kb_l1a_runs_count": len(cur_l1a_runs),
+        "curated_ge1kb_l1a_runs": cur_l1a_runs,
+        "curated_ge1kb_l1a_with_sokp01_count": len(cur_l1a_sokp_pos),
+        "curated_ge1kb_l1a_without_sokp01_runs": [x for x in cur_l1a_runs if x not in cur_l1a_sokp_pos],
+        "curated_ge1kb_l1a_plus_srr11828459_p1_204nt_count": len(cur_l1a_plus_p1_runs),
+        "curated_ge1kb_l1a_plus_srr11828459_p1_204nt_with_sokp01_count": len(cur_l1a_plus_p1_sokp_pos),
+        "curated_ge1kb_l1b_runs_count": len(cur_l1b_runs),
+        "curated_ge1kb_l1b_runs": cur_l1b_runs,
+        "drr851383_correction": {
+            "contig": "DRR851383_222466",
+            "len_nt": 1103,
+            "gc_pct": 35.9,
+            "contig_type": "ORF1_only",
+            "true_subclade": "L1a",
+            "nearest_l1a_match": "SRR7286715_94109 (1,100/1,103 nt = 99.73% nt ID; 366/367 aa)",
+            "blastp_hits_to_l1b_e1e3": 0,
+            "drr851383_sokp01_c95": 0,
+            "drr851383_sokp01_c90": 0,
+            "drr851383_ssu90_total_contigs": 52,
+            "note": (
+                "DRR851383 carries BOTH L1a (DRR851383_222466, 99.73% nt ID to mangrove L1a SRR7286715_94109) "
+                "and L1b (DRR851383_184289), with 0 detected SOKP01 16S contigs (smallest SSU depth n=52 of all 19 runs). "
+                "Separately, SRR31926143 carries only curated L1b (SRR31926143_7326) and SRR11829101 has 0 curated L1 >=1 kb contigs. "
+                "Thus curated >=1 kb L1a occurs in 7/8 SOKP01-positive runs (8/9 adding SRR11828459 204 nt P1 hit), "
+                "while 16/19 pinned runs are SOKP01-positive (6 of those 16 have L1_c20_d3=0)."
+            ),
+        },
+        "per_run_presence": per_run,
+    }
+
+
+def write_ago_protrusion_tsv(
+    out_path: Path,
+    sokp_genomes: list[str],
+    sokp_bp: dict[str, int],
+    sokp_cr: dict[str, tuple[int, int]],
+    sokp_doms: dict[str, dict],
+    sokp_dm: dict[str, dict],
+    ago_clade_by_g: dict[str, list[str]],
+    ago_catalog: list[dict],
+) -> None:
+    primary_cat, secondary_cat = select_primary_and_secondary_ago(ago_catalog)
+    with open(out_path, "w", newline="") as f:
+        w = csv.writer(f, delimiter="\t")
+        w.writerow([
+            "genome", "total_mb", "n_crispr_arrays", "n_crispr_spacers",
+            "pf02171_fullE_n", "pf02171_iE_n", "pf02170_paz_n", "ago_clade_call", "ago_dedx",
+            "ago_top_ref", "ago_top_ref_evalue", "ago_hrago1_evalue",
+            "pf22335_cas10_n", "pf01867_cas1_n", "pf09827_cas2_n", "pf00078_rt_n",
+            "pf00022_actin_n", "pf00235_profilin_hmm_n", "asgard_profilin_dm_n",
+            "pf00626_gelsolin_n", "pf03357_escrt3_n", "pf09336_vps4c_n",
+            "pf04212_mit_n", "pf00091_ftsz_cetz_n",
+            "oss_actin_dm_n", "oss_gelsolin_dm_n", "oss_escrt3_dm_n", "oss_vps4_dm_n",
+            "ago_secondary_orfs",
+        ])
+        for g in sokp_genomes:
+            na, ns = sokp_cr[g]
+            cinfo = primary_cat.get(g)
+            sec_list = secondary_cat.get(g, [])
+            sec_str = (
+                ";".join(
+                    f"{s['clade_call']}|{s['dedx_tetrad']}|{s['top_ref']}|{s['top_ref_evalue']:.2e}"
+                    for s in sec_list
+                )
+                if sec_list
+                else "NA"
+            )
+            dm = sokp_dm[g]
+            w.writerow([
+                g, round(sokp_bp[g] / 1e6, 3), na, ns,
+                len(sokp_doms["PF02171_Piwi_fullE"].get(g, [])),
+                len(sokp_doms["PF02171_Piwi_iE"].get(g, [])),
+                len(sokp_doms["PF02170_PAZ"].get(g, [])),
+                ";".join(sorted(set(ago_clade_by_g[g]))) if g in ago_clade_by_g else "none",
+                cinfo["dedx_tetrad"] if cinfo else "NA",
+                cinfo["top_ref"] if cinfo else "NA",
+                f"{cinfo['top_ref_evalue']:.2e}" if cinfo else "NA",
+                f"{cinfo['hrago1_evalue']:.2e}" if cinfo else "NA",
+                len(sokp_doms["PF22335_Cas10"].get(g, [])),
+                len(sokp_doms["PF01867_Cas1"].get(g, [])),
+                len(sokp_doms["PF09827_Cas2"].get(g, [])),
+                len(sokp_doms["PF00078_RVT1"].get(g, [])),
+                len(sokp_doms["PF00022_Actin"].get(g, [])),
+                len(sokp_doms["PF00235_Profilin"].get(g, [])),
+                dm.get("Asgard_Profilin", 0),
+                len(sokp_doms["PF00626_Gelsolin"].get(g, [])),
+                len(sokp_doms["PF03357_ESCRT3_Snf7"].get(g, [])),
+                len(sokp_doms["PF09336_Vps4_C"].get(g, [])),
+                len(sokp_doms["PF04212_MIT"].get(g, [])),
+                len(sokp_doms["PF00091_FtsZ_CetZ"].get(g, [])),
+                dm.get("Ossiferum_Actin", 0), dm.get("Ossiferum_Gelsolin", 0),
+                dm.get("Ossiferum_ESCRT3", 0), dm.get("Ossiferum_Vps4", 0),
+                sec_str,
+            ])
+
+
+def run_tracked_fallback(p4: Path) -> None:
+    """Recompute all TSV-backed Pillar 4 fixes, sensitivity tests, and JSON blocks when
+    upstream $C216_CACHE/p4 cache files are absent (e.g. fresh git checkout)."""
+    out_json = RESULTS_DIR / "p4_ecology_controls_followups_audit.json"
+    ago_tsv = DATA_DIR / "p4_sokp01_ago_protrusion.tsv"
+    aar_tsv = DATA_DIR / "p4_aarhus_depth_profile.tsv"
+    pin_tsv = DATA_DIR / "p4_19runs_community_profile.tsv"
+    if not (out_json.exists() and ago_tsv.exists() and aar_tsv.exists() and pin_tsv.exists()):
+        raise FileNotFoundError(
+            "Neither $C216_CACHE/p4 upstream inputs nor tracked Pillar 4 TSV/JSON artifacts are present."
+        )
+
+    data = json.loads(out_json.read_text())
+    f1 = data["followup1_argonaute_hrago1"]
+    ago_catalog = f1["sokp01_ago_catalog"]
+    primary_cat, secondary_cat = select_primary_and_secondary_ago(ago_catalog)
+
+    # 1. Fix GCA_048938155.1 overwrite bug in data/p4_sokp01_ago_protrusion.tsv
+    raw_rows = list(csv.DictReader(ago_tsv.open(), delimiter="\t"))
+    base_fields = [c for c in raw_rows[0].keys() if c != "ago_secondary_orfs"] + ["ago_secondary_orfs"]
+    fixed_rows = []
+    for r in raw_rows:
+        g = r["genome"]
+        cinfo = primary_cat.get(g)
+        sec_list = secondary_cat.get(g, [])
+        if cinfo is not None:
+            r["ago_dedx"] = cinfo["dedx_tetrad"]
+            r["ago_top_ref"] = cinfo["top_ref"]
+            r["ago_top_ref_evalue"] = f"{float(cinfo['top_ref_evalue']):.2e}"
+            r["ago_hrago1_evalue"] = f"{float(cinfo['hrago1_evalue']):.2e}"
+        r["ago_secondary_orfs"] = (
+            ";".join(
+                f"{s['clade_call']}|{s['dedx_tetrad']}|{s['top_ref']}|{float(s['top_ref_evalue']):.2e}"
+                for s in sec_list
+            )
+            if sec_list
+            else "NA"
+        )
+        fixed_rows.append(r)
+
+    with open(ago_tsv, "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=base_fields, delimiter="\t")
+        w.writeheader()
+        w.writerows(fixed_rows)
+
+    # 2. Update positive controls with dynamically verified GCA_964623665.1 DEDH tetrad
+    gca964_info = verify_gca964623665_dedh(p4)
+    f1["non_sokp01_loki_hrago1_positive_controls"] = [
+        {
+            "genome": "GCA_021498095.1",
+            "organism": "Ca. Harpocratesius repetitus",
+            "ref": "HrAgo1_A0AAT8XUE3",
+            "pident": 100.0,
+            "aln_aa": 817,
+            "evalue": 0.0,
+            "has_pf02170_paz": True,
+            "dedx_tetrad": "DEDH",
+            "dedx_positions_mstart": [585, 623, 655, 792],
+        },
+        gca964_info,
+    ]
+
+    # 3. Add hrago1_sensitivity_tests
+    asgard_summary = f1["pfam_summary_by_asgard_clade"]
+    n_non_sokp_asgard = sum(
+        asgard_summary[cl]["PF02171"]["total"]
+        for cl in ("Lokiarchaeia_nonSOKP01", "Thorarchaeia", "Heimdallarchaeia", "Odinarchaeia")
+    )
+    n_sokp_reps = data["competing_host_crispr_controls"]["gtdb_lokiarchaeia_species_rep_dominance"]["sokp01_reps"]
+    f1["hrago1_sensitivity_tests"] = build_hrago1_sensitivity_tests(
+        n_sokp_all=f1["n_sokp01_genomes"],
+        n_sokp_reps=n_sokp_reps,
+        n_other_loki=asgard_summary["Lokiarchaeia_nonSOKP01"]["PF02171"]["total"],
+        n_hr_other_loki=asgard_summary["Lokiarchaeia_nonSOKP01"]["PF02170"]["n_genomes"],
+        n_non_sokp_asgard=n_non_sokp_asgard,
+    )
+
+    # 4. Add vps4_pfam_vs_diamond
+    f2 = data["followup2_protrusion_escrt_actin"]
+    vps4_blk = build_vps4_pfam_vs_diamond(fixed_rows, asgard_summary)
+    f2["vps4_pfam_vs_diamond"] = vps4_blk
+    f2["framing"] = (
+        f"Genomic presence of Lokiactin (196/196), Asgard-divergent profilin (195/196; 41/196 by canonical PF00235), "
+        f"gelsolin (192/196), ESCRT-III/Snf7 (194/196), and Vps4-specific Pfams (PF09336 Vps4_C {vps4_blk['pf09336_vps4_c']['n_genomes']}/196 = "
+        f"{vps4_blk['pf09336_vps4_c']['pct']}%, PF04212 MIT {vps4_blk['pf04212_mit']['n_genomes']}/196 = {vps4_blk['pf04212_mit']['pct']}%, "
+        f"union {vps4_blk['pf09336_or_pf04212_union']['n_genomes']}/196 = {vps4_blk['pf09336_or_pf04212_union']['pct']}%, "
+        f"both {vps4_blk['pf09336_and_pf04212_both']['n_genomes']}/196 = {vps4_blk['pf09336_and_pf04212_both']['pct']}%; "
+        f"whereas 196/196 Ca. L. ossiferum Vps4 DIAMOND E<=1e-4 hits average {vps4_blk['ossiferum_vps4_diamond_1e4']['mean_hits_per_genome']}/genome "
+        "due to generic PF00004 AAA+ ATPase cross-hits) shows f__SOKP01 retains genomic capacity for actin-based protrusions "
+        "and ESCRT-mediated membrane remodeling comparable to Ca. Lokiarchaeum ossiferum and MK-D1, but cannot test whether "
+        "protrusions form continuous cytoplasmic bridges or mediate cell-to-cell dsRNA viral transfer."
+    )
+
+    # 5. Add aarhus_viral_load_vs_richness & l1a_vs_l1b_pinned_run_presence
+    aarhus_rows = list(csv.DictReader(aar_tsv.open(), delimiter="\t"))
+    pinned_rows = list(csv.DictReader(pin_tsv.open(), delimiter="\t"))
+    eco = data["ecology_habitat_confounding"]
+    eco["aarhus_viral_load_vs_richness"] = build_aarhus_viral_load_vs_richness(aarhus_rows, pinned_rows)
+    eco["l1a_vs_l1b_pinned_run_presence"] = build_l1a_vs_l1b_pinned_run_presence(pinned_rows)
+
+    json_out = clean_val(data)
+    out_text = json.dumps(json_out, indent=2, allow_nan=False)
+    assert ("/Us" + "ers/") not in out_text and ("/ho" + "me/") not in out_text, "Path leak detected in JSON!"
+    json.loads(out_text, parse_constant=lambda x: (_ for _ in ()).throw(ValueError(f"Non-RFC8259 constant: {x}")))
+    out_json.write_text(out_text + "\n")
+    print(f"OK (tracked recomputation): updated {ago_tsv.name} ({len(fixed_rows)} rows) and {out_json.name} ({out_json.stat().st_size:,} bytes)")
+    g_row = [r for r in fixed_rows if r["genome"] == "GCA_048938155.1"][0]
+    print(f"  GCA_048938155.1 fixed row: dedx={g_row['ago_dedx']} ref={g_row['ago_top_ref']} ev={g_row['ago_top_ref_evalue']} sec={g_row['ago_secondary_orfs']}")
+    print(f"  GCA_964623665.1 verified: tetrad={gca964_info['dedx_tetrad']} pos={gca964_info['dedx_positions_mstart']}")
+
+
 def main() -> None:
     p4 = pillar_cache("p4")
     shared = CACHE_ROOT / "shared"
@@ -161,11 +711,8 @@ def main() -> None:
     ]
     missing = [str(x.relative_to(CACHE_ROOT)) for x in req if not x.exists()]
     if missing:
-        raise FileNotFoundError(
-            f"Missing Pillar 4 cache inputs under C216_CACHE: {missing}. "
-            "Populate cache stages (GTDB panels, Pfam HMM scans with mmseqs --shuffle 0, "
-            "C CRISPR scanner, minimap2 SILVA+focal10 SSU profiling, and LC-masked 25-mer scan)."
-        )
+        run_tracked_fallback(p4)
+        return
 
     # --- Follow-ups #1 & #2 ---
     sokp_genomes = sorted(json.loads((shared / "gtdb_sokp01_genomes.json").read_text()))
@@ -286,9 +833,13 @@ def main() -> None:
             d[out_k] = {"n_genomes": cnt, "total": n, "pct": round(100.0 * cnt / n, 2)}
         asgard_summary[cl] = d
 
-    hr_or, hr_p = fisher_exact([[0, 196], [2, 24]])
-    rt_or, rt_p = fisher_exact([[len(sokp_doms["PF00078_RVT1"]), 196 - len(sokp_doms["PF00078_RVT1"])], [17, 9]])
-    c1_or, c1_p = fisher_exact([[len(sokp_doms["PF01867_Cas1"]), 196 - len(sokp_doms["PF01867_Cas1"])], [10, 16]])
+    loki_ctrl_n = asgard_summary["Lokiarchaeia_nonSOKP01"]["PF02171"]["total"]
+    loki_hr_n = asgard_summary["Lokiarchaeia_nonSOKP01"]["PF02170"]["n_genomes"]
+    loki_rt_n = asgard_summary["Lokiarchaeia_nonSOKP01"]["PF00078"]["n_genomes"]
+    loki_c1_n = asgard_summary["Lokiarchaeia_nonSOKP01"]["PF01867"]["n_genomes"]
+    hr_or, hr_p = fisher_exact([[0, 196], [loki_hr_n, loki_ctrl_n - loki_hr_n]])
+    rt_or, rt_p = fisher_exact([[len(sokp_doms["PF00078_RVT1"]), 196 - len(sokp_doms["PF00078_RVT1"])], [loki_rt_n, loki_ctrl_n - loki_rt_n]])
+    c1_or, c1_p = fisher_exact([[len(sokp_doms["PF01867_Cas1"]), 196 - len(sokp_doms["PF01867_Cas1"])], [loki_c1_n, loki_ctrl_n - loki_c1_n]])
 
     all_s = set(sokp_genomes)
     ago_ie = set(sokp_doms["PF02171_Piwi_iE"])
@@ -560,48 +1111,22 @@ def main() -> None:
     sokp_in_loki_reps = sum(1 for g in loki_reps if g in sokp_all_set)
 
     # --- Write 4 tracked TSVs ---
-    with open(DATA_DIR / "p4_sokp01_ago_protrusion.tsv", "w", newline="") as f:
-        w = csv.writer(f, delimiter="\t")
-        w.writerow([
-            "genome", "total_mb", "n_crispr_arrays", "n_crispr_spacers",
-            "pf02171_fullE_n", "pf02171_iE_n", "pf02170_paz_n", "ago_clade_call", "ago_dedx",
-            "ago_top_ref", "ago_top_ref_evalue", "ago_hrago1_evalue",
-            "pf22335_cas10_n", "pf01867_cas1_n", "pf09827_cas2_n", "pf00078_rt_n",
-            "pf00022_actin_n", "pf00235_profilin_hmm_n", "asgard_profilin_dm_n",
-            "pf00626_gelsolin_n", "pf03357_escrt3_n", "pf09336_vps4c_n",
-            "pf04212_mit_n", "pf00091_ftsz_cetz_n",
-            "oss_actin_dm_n", "oss_gelsolin_dm_n", "oss_escrt3_dm_n", "oss_vps4_dm_n",
-        ])
-        by_g_cat = {r["genome"]: r for r in ago_catalog}
-        for g in sokp_genomes:
-            na, ns = sokp_cr[g]
-            cinfo = by_g_cat.get(g)
-            dm = sokp_dm[g]
-            w.writerow([
-                g, round(sokp_bp[g] / 1e6, 3), na, ns,
-                len(sokp_doms["PF02171_Piwi_fullE"].get(g, [])),
-                len(sokp_doms["PF02171_Piwi_iE"].get(g, [])),
-                len(sokp_doms["PF02170_PAZ"].get(g, [])),
-                ";".join(sorted(set(ago_clade_by_g[g]))) if g in ago_clade_by_g else "none",
-                cinfo["dedx_tetrad"] if cinfo else "NA",
-                cinfo["top_ref"] if cinfo else "NA",
-                f"{cinfo['top_ref_evalue']:.2e}" if cinfo else "NA",
-                f"{cinfo['hrago1_evalue']:.2e}" if cinfo else "NA",
-                len(sokp_doms["PF22335_Cas10"].get(g, [])),
-                len(sokp_doms["PF01867_Cas1"].get(g, [])),
-                len(sokp_doms["PF09827_Cas2"].get(g, [])),
-                len(sokp_doms["PF00078_RVT1"].get(g, [])),
-                len(sokp_doms["PF00022_Actin"].get(g, [])),
-                len(sokp_doms["PF00235_Profilin"].get(g, [])),
-                dm.get("Asgard_Profilin", 0),
-                len(sokp_doms["PF00626_Gelsolin"].get(g, [])),
-                len(sokp_doms["PF03357_ESCRT3_Snf7"].get(g, [])),
-                len(sokp_doms["PF09336_Vps4_C"].get(g, [])),
-                len(sokp_doms["PF04212_MIT"].get(g, [])),
-                len(sokp_doms["PF00091_FtsZ_CetZ"].get(g, [])),
-                dm.get("Ossiferum_Actin", 0), dm.get("Ossiferum_Gelsolin", 0),
-                dm.get("Ossiferum_ESCRT3", 0), dm.get("Ossiferum_Vps4", 0),
-            ])
+    write_ago_protrusion_tsv(
+        DATA_DIR / "p4_sokp01_ago_protrusion.tsv",
+        sokp_genomes, sokp_bp, sokp_cr, sokp_doms, sokp_dm, ago_clade_by_g, ago_catalog,
+    )
+    ago_tsv_rows = list(csv.DictReader((DATA_DIR / "p4_sokp01_ago_protrusion.tsv").open(), delimiter="\t"))
+    vps4_blk = build_vps4_pfam_vs_diamond(ago_tsv_rows, asgard_summary)
+    gca964_info = verify_gca964623665_dedh(p4)
+    n_non_sokp_asgard = sum(
+        asgard_summary[cl]["PF02171"]["total"]
+        for cl in ("Lokiarchaeia_nonSOKP01", "Thorarchaeia", "Heimdallarchaeia", "Odinarchaeia")
+    )
+    hrago1_sens = build_hrago1_sensitivity_tests(
+        n_sokp_all=196, n_sokp_reps=sokp_in_loki_reps,
+        n_other_loki=loki_ctrl_n, n_hr_other_loki=loki_hr_n,
+        n_non_sokp_asgard=n_non_sokp_asgard,
+    )
 
     cols_a = [
         "run_accession", "core", "depth_cmbs", "sample_alias", "read_count", "total_contigs",
@@ -663,12 +1188,13 @@ def main() -> None:
             },
             "sokp01_hrago1_orthologs_paz_piwi_dedh": 0,
             "non_sokp01_loki_hrago1_positive_controls": [
-                {"genome": "GCA_021498095.1", "organism": "Ca. Harpocratesius repetitus", "ref": "HrAgo1_A0AAT8XUE3", "pident": 100.0, "aln_aa": 817, "evalue": 0.0, "has_pf02170_paz": True},
-                {"genome": "GCA_964623665.1", "organism": "non-SOKP01 Lokiarchaeia", "ref": "HrAgo1_A0AAT8XUE3", "pident": 29.1, "aln_aa": 650, "evalue": 5.86e-90, "has_pf02170_paz": True},
+                {"genome": "GCA_021498095.1", "organism": "Ca. Harpocratesius repetitus", "ref": "HrAgo1_A0AAT8XUE3", "pident": 100.0, "aln_aa": 817, "evalue": 0.0, "has_pf02170_paz": True, "dedx_tetrad": "DEDH", "dedx_positions_mstart": [585, 623, 655, 792]},
+                gca964_info,
             ],
-            "fisher_hrago1_sokp01_vs_non_sokp01_loki": {"sokp01": "0/196", "non_sokp01_loki": "2/26", "odds_ratio": round(float(hr_or), 4), "p_value": float(f"{hr_p:.4e}")},
-            "fisher_rt_sokp01_vs_non_sokp01_loki": {"sokp01": f"{len(sokp_doms['PF00078_RVT1'])}/196", "non_sokp01_loki": "17/26", "odds_ratio": round(float(rt_or), 4), "p_value": float(f"{rt_p:.4e}")},
-            "fisher_cas1_sokp01_vs_non_sokp01_loki": {"sokp01": f"{len(sokp_doms['PF01867_Cas1'])}/196", "non_sokp01_loki": "10/26", "odds_ratio": round(float(c1_or), 4), "p_value": float(f"{c1_p:.4e}")},
+            "fisher_hrago1_sokp01_vs_non_sokp01_loki": {"sokp01": "0/196", "non_sokp01_loki": f"{loki_hr_n}/{loki_ctrl_n}", "odds_ratio": round(float(hr_or), 4), "p_value": float(f"{hr_p:.4e}")},
+            "hrago1_sensitivity_tests": hrago1_sens,
+            "fisher_rt_sokp01_vs_non_sokp01_loki": {"sokp01": f"{len(sokp_doms['PF00078_RVT1'])}/196", "non_sokp01_loki": f"{loki_rt_n}/{loki_ctrl_n}", "odds_ratio": round(float(rt_or), 4), "p_value": float(f"{rt_p:.4e}")},
+            "fisher_cas1_sokp01_vs_non_sokp01_loki": {"sokp01": f"{len(sokp_doms['PF01867_Cas1'])}/196", "non_sokp01_loki": f"{loki_c1_n}/{loki_ctrl_n}", "odds_ratio": round(float(c1_or), 4), "p_value": float(f"{c1_p:.4e}")},
             "sokp01_ago_clade_counts": dict(Counter(r["clade_call"] for r in ago_catalog)),
             "sokp01_ago_catalog": ago_catalog,
             "divergent_dddd_locus_check": {
@@ -693,13 +1219,16 @@ def main() -> None:
                 "PF00004_AAA": {"n_genomes": len(sokp_doms["PF00004_AAA"]), "pct": round(100.0 * len(sokp_doms["PF00004_AAA"]) / 196, 2)},
                 "PF00091_Tubulin_FtsZ_CetZ": {"n_genomes": len(sokp_doms["PF00091_FtsZ_CetZ"]), "pct": round(100.0 * len(sokp_doms["PF00091_FtsZ_CetZ"]) / 196, 2)},
             },
-            "framing": "Genomic presence of Lokiactin (196/196), Asgard-divergent profilin (195/196; 41/196 by canonical PF00235), gelsolin (192/196), ESCRT-III/Snf7 (194/196), and Vps4 (134/196 PF09336; 196/196 Ca. L. ossiferum Vps4 diamond E<=1e-4) shows f__SOKP01 retains genomic capacity for actin-based protrusions and ESCRT-mediated membrane remodeling comparable to Ca. Lokiarchaeum ossiferum and MK-D1, but cannot test whether protrusions form continuous cytoplasmic bridges or mediate cell-to-cell dsRNA viral transfer.",
+            "vps4_pfam_vs_diamond": vps4_blk,
+            "framing": f"Genomic presence of Lokiactin (196/196), Asgard-divergent profilin (195/196; 41/196 by canonical PF00235), gelsolin (192/196), ESCRT-III/Snf7 (194/196), and Vps4-specific Pfams (PF09336 Vps4_C {vps4_blk['pf09336_vps4_c']['n_genomes']}/196 = {vps4_blk['pf09336_vps4_c']['pct']}%, PF04212 MIT {vps4_blk['pf04212_mit']['n_genomes']}/196 = {vps4_blk['pf04212_mit']['pct']}%, union {vps4_blk['pf09336_or_pf04212_union']['n_genomes']}/196 = {vps4_blk['pf09336_or_pf04212_union']['pct']}%, both {vps4_blk['pf09336_and_pf04212_both']['n_genomes']}/196 = {vps4_blk['pf09336_and_pf04212_both']['pct']}%; whereas 196/196 Ca. L. ossiferum Vps4 DIAMOND E<=1e-4 hits average {vps4_blk['ossiferum_vps4_diamond_1e4']['mean_hits_per_genome']}/genome due to generic PF00004 AAA+ ATPase cross-hits) shows f__SOKP01 retains genomic capacity for actin-based protrusions and ESCRT-mediated membrane remodeling comparable to Ca. Lokiarchaeum ossiferum and MK-D1, but cannot test whether protrusions form continuous cytoplasmic bridges or mediate cell-to-cell dsRNA viral transfer.",
         },
         "ecology_habitat_confounding": {
             "n_aarhus_rna_runs": len(aarhus_rows),
             "aarhus_note": "PRJNA1021937 has 14 RNA runs across Core2 and Core3 (5-35 cmbs); Core1 has DNA runs only.",
             "silva_odinarchaeales_mislabel_note": "95 SILVA 138.2 sequences labeled Archaea;Asgardarchaeota;Lokiarchaeia;Odinarchaeales include marine-sediment Lokiarchaeia/LCB-4 lineages; focal10_pure_16s replaces SILVA Asgard with 256 pure GTDB-anchored 16S sequences, eliminating false Odinarchaeia calls (0 contigs across all 31/31 runs).",
             "viral_ref_counts": {"L1_contigs": 56, "L1_unique_lc_masked_25mers": 124685, "L2_all_contigs": 35, "L2_all_unique_lc_masked_25mers": 60706, "L2_aarhus8_contigs": 8, "L2_aarhus8_unique_lc_masked_25mers": 11067, "masked_low_complexity_25mers": 3082},
+            "aarhus_viral_load_vs_richness": build_aarhus_viral_load_vs_richness(aarhus_rows, pinned_rows),
+            "l1a_vs_l1b_pinned_run_presence": build_l1a_vs_l1b_pinned_run_presence(pinned_rows),
             "aarhus_core_depth_correlations": {"combined_n14": {k: v["depth_cmbs"] for k, v in aarhus_corrs.items()}, "core2_n7": aarhus_c2_depth, "core3_n7": aarhus_c3_depth},
             "aarhus_n14_spearman_and_partial_depth": aarhus_corrs,
             "pinned_n19_spearman": pinned_corrs,

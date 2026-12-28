@@ -4,7 +4,7 @@
   "title": "Viral identity, RdRp phylogeny, genome architecture (Follow-up #2), dsRNA strandedness, and Aarhus Bay DNA absence",
   "viral_recovery": {
     "pinned_logan_rna_runs_scanned": 19,
-    "total_contigs_scanned_seed_spacer": 48547849,
+    "total_contigs_scanned_seed_spacer": 48554925,
     "contigs_ge1000nt_profile_scanned": 100908,
     "orfs_ge150aa_profile_scanned": 220251,
     "lineage_1_bonafide_contigs_e1e10": 56,
@@ -47,7 +47,8 @@
       "SRR26215707_699339": "Excluded: no RdRp/L1 hit; exact 155/155 bp match in Aarhus Bay DNA SRR26215680_1904362",
       "SRR26215707_120968_and_SRR11829260_275032": "Excluded/flagged: exact 260/260 bp match in Aarhus Bay DNA SRR26215680_76514 (and partial match in SRR26215675_786810)"
     },
-    "lineage_2_identity_caveat": "0/196 GTDB SOKP01 MAGs directly match Durnavirales (per Pillar 1). Our 6-member Aarhus Bay monophyletic clade (L2_cand_Aarhus6) is an independent novel Durnavirales candidate lineage; its identity with Anthropic's 661-contig unnamed Durnavirales family cannot be proven without Anthropic's unpublished spacer/contig list (and Pillar 3 finds bacterial AGGAG SD on these 6 contigs rather than Anthropic's 0.72 GGTGA)."
+    "lineage_2_identity_caveat": "0/196 GTDB SOKP01 MAGs directly match Durnavirales (per Pillar 1). Our 6-member Aarhus Bay monophyletic clade (L2_cand_Aarhus6) is an independent novel Durnavirales candidate lineage; its identity with Anthropic's 661-contig unnamed Durnavirales family cannot be proven without Anthropic's unpublished spacer/contig list (and Pillar 3 finds bacterial AGGAG SD on these 6 contigs rather than Anthropic's 0.72 GGTGA).",
+    "total_contigs_19_logan_runs_unfiltered": 49010646
   },
   "phylogeny": {
     "global_tree": {
@@ -246,17 +247,41 @@
     "l1_complete_4orf_count": 15,
     "l1_orf1_len_aa_range": [
       523,
-      642
+      647
     ],
-    "l1_orf1_tm_zero_count": 14,
+    "l1_orf1_tm_zero_count": 13,
     "l1_orf1_sp_false_count": 14,
-    "l1_rdrp_tm_zero_count": 9,
+    "l1_rdrp_tm_zero_count": 10,
     "l1_rdrp_sp_false_count": 15,
     "l1_rdrp_gdd_present_count": 15,
-    "l1_small_basic_orfs_kr_19_to_30pct": "All 15 complete 4-ORF L1 genomes encode 1-2 tightly overlapping 66-107 aa soluble basic linker ORFs (K+R 19.1-30.3%, TM=0 in 13/15)",
+    "l1_small_basic_orfs_kr_19_to_30pct": "11/15 complete 4-ORF L1 genomes encode 1-2 overlapping 66-107 aa soluble basic linker ORFs (K+R >=18%, range 18.8-30.3%, TM=0 in 15/15 ORFs / 11/11 genomes); 4/15 genomes (all L1b: SRR11829260_23342, DRR851383_184289, SRR11829260_52450, SRR11829260_84071) encode 0 small ORFs at K+R >=18%.",
     "l2_cand_aarhus6_architecture": "Monocistronic RdRp segments (1,218-1,589 nt, 405-524 aa, all GDD+, 0 signal peptides, 0/6 multi-pass TM, 0 capsid/lysis HMM hits); putative CP segment not linked",
     "structural_prediction_note": "Sequence HMMs cannot exclude ultra-divergent capsid folds in L1 ORF1 (~523-647 aa); api.esmatlas.com returned HTTP 410 (retired), so de novo folding/Foldseek remains open",
-    "followup2_interpretation": "Absence of detectable holins, endolysins, Rz lysis proteins, phage lysozymes, signal peptides, and recognizable extracellular phage coat proteins is consistent with persistent intracellular dsRNA mycoviruses (Partitiviridae/Totiviridae/Narnaviridae) rather than lytic phages (Cystoviridae/Leviviricetes), though extreme divergence and unrecovered non-RdRp segments prevent definitive exclusion of a non-canonical virion/capsid."
+    "followup2_interpretation": "Absence of detectable holins, endolysins, Rz lysis proteins, phage lysozymes, signal peptides, and recognizable extracellular phage coat proteins is consistent with persistent intracellular dsRNA mycoviruses (Partitiviridae/Totiviridae/Narnaviridae) rather than lytic phages (Cystoviridae/Leviviricetes), though extreme divergence and unrecovered non-RdRp segments prevent definitive exclusion of a non-canonical virion/capsid.",
+    "l1_small_basic_orfs_summary": {
+      "n_complete_4orf": 15,
+      "genomes_with_basic_linker_kr_ge18": 11,
+      "genomes_with_zero_basic_linker_kr_ge18": 4,
+      "zero_basic_linker_genomes": [
+        "SRR11829260_23342",
+        "DRR851383_184289",
+        "SRR11829260_52450",
+        "SRR11829260_84071"
+      ],
+      "basic_linker_orf_count_total": 15,
+      "basic_linker_len_aa_range": [
+        66,
+        107
+      ],
+      "basic_linker_kr_pct_range": [
+        18.84,
+        30.3
+      ],
+      "basic_linker_tm_zero_orfs": 15,
+      "basic_linker_tm_zero_genomes": 11,
+      "summary_text": "11/15 complete 4-ORF L1 genomes encode 1-2 overlapping 66-107 aa soluble basic linker ORFs (K+R >=18%, range 18.8-30.3%, TM=0 in 15/15 ORFs / 11/11 genomes); 4/15 genomes (all L1b: SRR11829260_23342, DRR851383_184289, SRR11829260_52450, SRR11829260_84071) encode 0 small ORFs at K+R >=18%."
+    },
+    "orf1_rdrp_assignment_fix_note": "Fixed ORF1/RdRp assignment across all 15 complete4ORF genomes (resolving spurious-GDD ORF1 swap on SRR11829260_123235 [ORF1 647 aa TM=1, RdRp 526 aa TM=0] and SRR11829260_23342 [ORF1 562 aa, RdRp 536 aa]), partial_RdRp SRR26215707_399914 (ORF1 285 aa, RdRp 269 aa), and all 11/11 ORF1_only contigs (orf1_aa populated, rdrp_aa=0, rdrp_has_gdd=False)."
   },
   "dsrna_strandedness": {
     "statistical_unit": "R2 reads only (independent DNA fragments) to avoid R1/R2 mate pseudo-replication; R1 streamed separately for SRR11829260 to confirm exact mate concordance",
@@ -275,7 +300,7 @@
         0.896
       ]
     },
-    "r1_concordance_note": "SRR11829260 R1 (3,000,003 reads) matches R2 nearly 1:1 (HK mRNA: R1 0+/54- = 100% RF-sense; L1: R1 352+/334- = 48.7% vs R2 347+/373- = 51.8%; Durnavirales: R1 141+/108- = 43.4% vs R2 112+/148- = 56.9%)",
+    "r1_concordance_note": "SRR11829260 R1 (3,000,003 reads; RF-stranded R1 polarity flipped so '-' = sense, '+' = antisense) matches R2 within 0.4 pp (HK mRNA: R1 54 sense/0 anti = 0.0% minus vs R2 54/0 = 0.0%; L1: R1 333 sense/352 anti = 51.4% minus [352/685] vs R2 347/373 = 51.8% [373/720]; Durnavirales: R1 108 sense/141 anti = 56.6% minus [141/249] vs R2 112/148 = 56.9% [148/260]).",
     "ecoli_16s_artifact_note": "Residual E. coli 16S rRNA (NR_024570.1, verified 5'->3' + sense via 515F@505/1391@1381 and 0/1,603 antisense in SRR12659085) showed 33-69% apparent minus-strand in rRNA-depleted marsh/sediment runs (SRR11829260 63.2%, SRR11829101 68.7%, SRR7286715 33.3%), demonstrating that native housekeeping mRNAs (0/425 antisense across 4 RF-stranded runs) are the essential positive control for library strandedness.",
     "runs": [
       {
@@ -547,7 +572,26 @@
         }
       }
     ],
-    "comparison_to_snapshot": "Reproduces Anthropic's SRR11829260 dsRNA finding across both Lineage 1 (51.8% minus, 95% CI 48.2-55.4%; well-sampled contigs 35-65%) and Durnavirales (56.9%, 95% CI 50.8-62.8%), and independently replicates it in two further studies: PRJNA620308 SRR11829101 (Durnavirales 46.4%, 13/28 = 46.43%) and PRJNA360036 SRR7286715 (L1 58.5%, Durnavirales 54.2%). Anthropic's 6% minus-strand caveat for Lineage 2 in an unnamed other study was not reproduced here (SRR26215707 is unstranded; PRJEB54081/PRJNA716119 returned HTTP 403 on ENA)."
+    "comparison_to_snapshot": "Reproduces Anthropic's SRR11829260 dsRNA finding across both Lineage 1 (51.8% minus, 95% CI 48.2-55.4%; well-sampled contigs 35-65%) and Durnavirales (56.9%, 95% CI 50.8-62.8%), confirms it in a second Rowley MA marsh sample SRR11829101 (PRJNA620308, same salt-marsh study as PRJNA620315; Durnavirales 46.4%, 13/28), and independently replicates it in an unrelated study (Hong Kong mangrove PRJNA360036 SRR7286715: L1 58.5%, Durnavirales 54.2%; 56.4% [31/55] excluding the 17-read extra Amalgaviridae contig SRR7286715_120908), with Texas PRJNA654962 SRR12659085 providing a 4th RF-stranded control (0/231 HK mRNA and 0/1,603 E. coli 16S antisense; 54.4% of pooled HK mRNA control). Anthropic's 6% minus-strand caveat for Lineage 2 in an unnamed other study was not reproduced here (SRR26215707 is unstranded; PRJEB54081/PRJNA716119 returned HTTP 403 on ENA).",
+    "r1_concordance_srr11829260_rf_corrected": {
+      "CTRL_mRNA_POOLED": {
+        "r1_sense": 54,
+        "r1_antisense": 0,
+        "r1_minus_pct": 0.0
+      },
+      "L1": {
+        "r1_sense": 333,
+        "r1_antisense": 352,
+        "r1_total": 685,
+        "r1_minus_pct": 51.39
+      },
+      "Durnavirales_curated": {
+        "r1_sense": 108,
+        "r1_antisense": 141,
+        "r1_total": 249,
+        "r1_minus_pct": 56.63
+      }
+    }
   },
   "aarhus_bay_dna_absence": {
     "logan_dna_runs": [
@@ -1000,7 +1044,8 @@
       "C006": 1
     },
     "clustering_note": "Use clade and clu20_id for family-level aggregation; clu30_id=C001 merged 6 L2_cand_Aarhus6 with 97 Picobirnaviridae via --cov-mode 1 fragment chaining on SRR11829101_292443.",
-    "clusters_tsv": "data/p2_all_durnavirales_clusters.tsv"
+    "clusters_tsv": "data/p2_all_durnavirales_clusters.tsv",
+    "rdrp4_orfs_e1e4": 314
   },
   "outputs": {
     "catalog_tsv": "data/p2_viral_rdrp_catalog.tsv",
@@ -1010,5 +1055,211 @@
     "strandedness_tsv": "data/p2_strandedness_counts.tsv",
     "dna_absence_tsv": "data/p2_dna_absence_check.tsv",
     "results_json": "results/p2_virome_strandedness_audit.json"
+  },
+  "durnavirales_filter_scope_audit": {
+    "rdrp4_cutoff_clarification": {
+      "rdrp4_orfs_e1e4": 314,
+      "max_rdrp4_evalue_observed": 9.9e-05,
+      "note": "All 314 RdRP_4 hits satisfy E<=1e-4 (max observed 9.90e-5); legacy key rdrp4_orfs_e1e3 is retained only for backward compatibility."
+    },
+    "total_contigs_reconciliation": {
+      "unfiltered_19_logan_runs_total_contigs": 49010646,
+      "p1_spacer_scanned_contigs": 48554925,
+      "legacy_p2_hardcoded_contigs": 48547849,
+      "diff_unfiltered_vs_p1": 455721,
+      "diff_p1_vs_legacy_p2": 7076,
+      "note": "Direct recount across all 19 pinned Logan .contigs.fa.zst assemblies yields exactly 49,010,646 raw contigs (matching Pillar 4 p4_19runs_community_profile.tsv), 100,908 >=1,000 nt, and 220,251 ORFs >=150 aa. Pillar 1's 48,554,925 excludes 455,721 ultra-short contigs below spacer length; legacy P2 JSON had a 7,076 discrepancy (48,547,849), now aligned to 48,554,925 alongside the exact 49,010,646 unfiltered total."
+    },
+    "asymmetric_blastp_filter_edge_in_621": {
+      "rdrp4_durnavirales_total": 84,
+      "rdrp4_durnavirales_failing_blastp_e1e5": 12,
+      "rdrp4_durnavirales_failing_blastp_e1e5_pct": 14.29,
+      "rdrp4_norefhit_count": 24,
+      "non_rdrp4_kept_total": 307,
+      "non_rdrp4_kept_by_best_hmm": {
+        "RdRP_1": 306,
+        "RdRP_3": 1
+      },
+      "non_rdrp4_rdrp1_in_1e7_to_1e5_edge": 46
+    },
+    "empirical_757_excluded_non_rdrp4_audit": {
+      "reproduction_basis": "Direct streaming re-scan of all 19 pinned Logan RNA assemblies (49,010,646 raw contigs -> 100,908 >=1,000 nt -> 220,251 ORFs >=150 aa -> 1,378 Pfam RdRp HMM hits E<=1e-4 across PF00680/PF00978/PF00998/PF02123/PF07925/PF04197; 621/621 tracked contigs reproduced with 0 missing and exactly 757 excluded non-RdRP_4 contigs).",
+      "total_hmm_e1e4_contigs": 1378,
+      "kept_in_621_set": 621,
+      "excluded_non_rdrp4_total": 757,
+      "excluded_by_best_hmm": {
+        "RdRP_1": 594,
+        "RdRP_3": 105,
+        "RdRP_2": 49,
+        "Birna_RdRp_palm": 7,
+        "RdRP_5": 2
+      },
+      "excluded_rdrp1_594_by_blastp_vs_73refs": {
+        "nondurna_e_le_1e5": 372,
+        "durna_e_le_1e5_outscored_in_80ref_db": 4,
+        "durna_weak_1e5_to_1e3": 44,
+        "nondurna_weak_1e5_to_1e3": 62,
+        "norefhit_e_gt_1e3": 112,
+        "norefhit_subsplit_e_gt_1e3": {
+          "weak_durna_e_gt_1e3": 53,
+          "weak_nondurna_e_gt_1e3": 59,
+          "strictly_no_hit_e10": 0
+        },
+        "total_weak_or_noref_e_gt_1e5": 218
+      },
+      "ggtga_rbs_audit_on_discarded_contigs": {
+        "rdrp1_durna_weak_1e5_to_1e3_44": {
+          "rdrp_first_ATG": {
+            "n_starts": 41,
+            "ggtga": 0,
+            "ggtga_pct": 0.0,
+            "bact_sd": 6,
+            "bact_sd_pct": 14.63
+          },
+          "rdrp_first_prok": {
+            "n_starts": 37,
+            "ggtga": 0,
+            "ggtga_pct": 0.0,
+            "bact_sd": 5,
+            "bact_sd_pct": 13.51
+          },
+          "5c_plus_prok": {
+            "n_starts": 113,
+            "ggtga": 1,
+            "ggtga_pct": 0.88,
+            "bact_sd": 22,
+            "bact_sd_pct": 19.47
+          }
+        },
+        "rdrp1_norefhit_e_gt_1e3_112": {
+          "rdrp_first_ATG": {
+            "n_starts": 91,
+            "ggtga": 2,
+            "ggtga_pct": 2.2,
+            "bact_sd": 10,
+            "bact_sd_pct": 10.99
+          },
+          "rdrp_first_prok": {
+            "n_starts": 75,
+            "ggtga": 1,
+            "ggtga_pct": 1.33,
+            "bact_sd": 9,
+            "bact_sd_pct": 12.0
+          },
+          "5c_plus_prok": {
+            "n_starts": 336,
+            "ggtga": 3,
+            "ggtga_pct": 0.89,
+            "bact_sd": 47,
+            "bact_sd_pct": 13.99
+          }
+        },
+        "rdrp1_all_weak_or_noref_218": {
+          "rdrp_first_ATG": {
+            "n_starts": 179,
+            "ggtga": 3,
+            "ggtga_pct": 1.68,
+            "bact_sd": 20,
+            "bact_sd_pct": 11.17
+          },
+          "rdrp_first_prok": {
+            "n_starts": 152,
+            "ggtga": 2,
+            "ggtga_pct": 1.32,
+            "bact_sd": 17,
+            "bact_sd_pct": 11.18
+          },
+          "5c_plus_prok": {
+            "n_starts": 608,
+            "ggtga": 8,
+            "ggtga_pct": 1.32,
+            "bact_sd": 83,
+            "bact_sd_pct": 13.65
+          }
+        },
+        "rdrp1_all_excluded_594": {
+          "rdrp_first_ATG": {
+            "n_starts": 501,
+            "ggtga": 7,
+            "ggtga_pct": 1.4,
+            "bact_sd": 71,
+            "bact_sd_pct": 14.17
+          },
+          "rdrp_first_prok": {
+            "n_starts": 421,
+            "ggtga": 6,
+            "ggtga_pct": 1.43,
+            "bact_sd": 45,
+            "bact_sd_pct": 10.69
+          },
+          "5c_plus_prok": {
+            "n_starts": 1685,
+            "ggtga": 17,
+            "ggtga_pct": 1.01,
+            "bact_sd": 222,
+            "bact_sd_pct": 13.18
+          }
+        },
+        "all_757_excluded_non_rdrp4": {
+          "rdrp_first_ATG": {
+            "n_starts": 650,
+            "ggtga": 11,
+            "ggtga_pct": 1.69,
+            "bact_sd": 103,
+            "bact_sd_pct": 15.85
+          },
+          "rdrp_first_prok": {
+            "n_starts": 554,
+            "ggtga": 10,
+            "ggtga_pct": 1.81,
+            "bact_sd": 66,
+            "bact_sd_pct": 11.91
+          },
+          "5c_plus_prok": {
+            "n_starts": 2134,
+            "ggtga": 29,
+            "ggtga_pct": 1.36,
+            "bact_sd": 285,
+            "bact_sd_pct": 13.36
+          }
+        },
+        "conclusion": "Direct audit of all 218 weak/no-hit RdRP_1 contigs (and all 757 excluded non-RdRP_4 contigs) finds zero GGTGA enrichment (0.0-2.2% GGTGA vs 10.7-19.5% bacterial SD GGAG/GAGG/AGGA), empirically confirming no GGTGA-enriched Durnavirales lineage was hidden behind the BLASTP E<=1e-5 filter within the 19 scanned runs."
+      }
+    },
+    "remaining_scope_limitations": {
+      "runs_scanned": "19/70 of Anthropic's sediment RNA libraries (0/64 IMG/VR records)",
+      "length_and_orf_floor": ">=1,000 nt and ORF >=150 aa (63/391 = 16.1% of Durnavirales lie in 1,000-1,199 nt; 4/19 runs yield 0 contigs in the 621 set: ['SRR25689500', 'SRR31926114', 'SRR31926130', 'SRR31926144'], including target runs SRR31926114 and SRR31926130)",
+      "hmm_sensitivity_note": "Pfam E<=1e-4 only (whereas Lineage 1 itself missed all 13 Pfam RdRp HMMs at E<=1e-2 and Anthropic used hhsearch/phmmer)",
+      "bipartite_segments_excluded": "Non-RdRp (e.g. capsid/CP) segments of bipartite Durnavirales are not recovered by RdRp HMM screening"
+    },
+    "strandedness_pool_provenance": {
+      "extra_contigs_in_durnavirales_curated": [
+        {
+          "run": "SRR11829101",
+          "target": "DURNA_extra_Deltapartiti|SRR11829101_22691",
+          "sense": 1,
+          "antisense": 0,
+          "total": 1
+        },
+        {
+          "run": "SRR7286715",
+          "target": "DURNA_extra_Amalgaviridae|SRR7286715_120908",
+          "sense": 9,
+          "antisense": 8,
+          "total": 17,
+          "note": "Accounts for 17/72 (23.6%) of SRR7286715 Durnavirales_curated R2 reads; excluding it leaves 31/55 (56.4%) minus-strand."
+        }
+      ],
+      "fourth_rf_run_srr12659085": {
+        "run": "SRR12659085",
+        "bioproject": "PRJNA654962",
+        "location": "USA: Texas",
+        "hk_mrna_sense_plus": 231,
+        "hk_mrna_antisense_minus": 0,
+        "share_of_pooled_hk_control_pct": 54.35,
+        "note": "Fourth RF-stranded run contributing 231/425 (54.4%) of the pooled housekeeping mRNA control (0/231 antisense; 0/1,603 E. coli 16S antisense); carries 0 curated L1/Durnavirales contigs."
+      },
+      "rowley_marsh_study_grouping": "SRR11829260 (PRJNA620315) and SRR11829101 (PRJNA620308) are JGI per-sample BioProjects from the same Rowley, MA salt marsh study; SRR7286715 (PRJNA360036, Hong Kong mangrove) is an independent study, and SRR12659085 (PRJNA654962, Texas) is a third independent RF-stranded site."
+    }
   }
 }

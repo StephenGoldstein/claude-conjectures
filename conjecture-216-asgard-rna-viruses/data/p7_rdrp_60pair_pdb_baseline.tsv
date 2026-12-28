@@ -1,79 +1,127 @@
-record_type	struct1	struct2	seq_tm_max	seq_tm1	seq_tm2	aln_len	rmsd	seq_id
-intra_phylum	Pisuv_PBV_5I61	Pisuv_Polio_1RA6	0.752	0.688	0.752	402	3.65	0.129
-intra_phylum	Pisuv_PBV_5I61	Pisuv_SARS2_6M71	0.719	0.719	0.443	429	4.14	0.103
-inter_phylum	Pisuv_PBV_5I61	Kitr_HCV_1C2P	0.686	0.686	0.639	416	4.15	0.108
-inter_phylum	Pisuv_PBV_5I61	Kitr_DENV_2J7U	0.671	0.671	0.601	415	4.52	0.082
-inter_phylum	Pisuv_PBV_5I61	Duplo_phi6_1HHS	0.745	0.745	0.586	469	4.60	0.126
-inter_phylum	Pisuv_PBV_5I61	Duplo_Reo_1MUK	0.684	0.684	0.306	443	4.93	0.088
-inter_phylum	Pisuv_PBV_5I61	Lenar_Qbeta_3MMP	0.616	0.616	0.574	402	5.02	0.092
-inter_phylum	Pisuv_PBV_5I61	Negar_VSV_6U1X	0.683	0.683	0.195	447	5.06	0.081
-inter_phylum	Pisuv_PBV_5I61	Negar_IAV_4WSB	0.655	0.655	0.467	420	4.86	0.098
-inter_phylum	Pisuv_PBV_5I61	Birna_IBDV_3ZED	0.708	0.708	0.494	461	5.07	0.091
-inter_phylum	Pisuv_PBV_5I61	Permut_TaV_4XHI	0.731	0.731	0.575	456	4.61	0.079
-intra_phylum	Pisuv_Polio_1RA6	Pisuv_SARS2_6M71	0.810	0.810	0.452	428	3.58	0.126
-inter_phylum	Pisuv_Polio_1RA6	Kitr_HCV_1C2P	0.737	0.737	0.628	409	4.17	0.088
-inter_phylum	Pisuv_Polio_1RA6	Kitr_DENV_2J7U	0.722	0.722	0.590	393	3.87	0.125
-inter_phylum	Pisuv_Polio_1RA6	Duplo_phi6_1HHS	0.714	0.714	0.514	405	4.38	0.077
-inter_phylum	Pisuv_Polio_1RA6	Duplo_Reo_1MUK	0.676	0.676	0.278	399	4.67	0.100
-inter_phylum	Pisuv_Polio_1RA6	Lenar_Qbeta_3MMP	0.606	0.606	0.519	362	5.02	0.133
-inter_phylum	Pisuv_Polio_1RA6	Negar_VSV_6U1X	0.676	0.676	0.174	392	4.44	0.128
-inter_phylum	Pisuv_Polio_1RA6	Negar_IAV_4WSB	0.633	0.633	0.417	377	4.76	0.093
-inter_phylum	Pisuv_Polio_1RA6	Birna_IBDV_3ZED	0.743	0.743	0.468	411	4.06	0.131
-inter_phylum	Pisuv_Polio_1RA6	Permut_TaV_4XHI	0.753	0.753	0.539	409	3.79	0.122
-inter_phylum	Pisuv_SARS2_6M71	Kitr_HCV_1C2P	0.665	0.444	0.665	443	4.47	0.115
-inter_phylum	Pisuv_SARS2_6M71	Kitr_DENV_2J7U	0.689	0.478	0.689	475	4.48	0.086
-inter_phylum	Pisuv_SARS2_6M71	Duplo_phi6_1HHS	0.566	0.451	0.566	466	5.16	0.094
-inter_phylum	Pisuv_SARS2_6M71	Duplo_Reo_1MUK	0.302	0.302	0.226	424	9.11	0.071
-inter_phylum	Pisuv_SARS2_6M71	Lenar_Qbeta_3MMP	0.541	0.367	0.541	384	5.25	0.102
-inter_phylum	Pisuv_SARS2_6M71	Negar_VSV_6U1X	0.436	0.436	0.195	438	4.45	0.064
-inter_phylum	Pisuv_SARS2_6M71	Negar_IAV_4WSB	0.454	0.400	0.454	403	4.58	0.082
-inter_phylum	Pisuv_SARS2_6M71	Birna_IBDV_3ZED	0.524	0.472	0.524	465	4.42	0.075
-inter_phylum	Pisuv_SARS2_6M71	Permut_TaV_4XHI	0.596	0.471	0.596	462	4.29	0.108
-intra_phylum	Kitr_HCV_1C2P	Kitr_DENV_2J7U	0.707	0.707	0.678	457	4.30	0.129
-inter_phylum	Kitr_HCV_1C2P	Duplo_phi6_1HHS	0.624	0.624	0.529	445	5.38	0.072
-inter_phylum	Kitr_HCV_1C2P	Duplo_Reo_1MUK	0.622	0.622	0.301	450	5.65	0.084
-inter_phylum	Kitr_HCV_1C2P	Lenar_Qbeta_3MMP	0.530	0.530	0.528	374	5.32	0.083
-inter_phylum	Kitr_HCV_1C2P	Negar_VSV_6U1X	0.632	0.632	0.193	443	5.17	0.061
-inter_phylum	Kitr_HCV_1C2P	Negar_IAV_4WSB	0.593	0.593	0.454	413	5.02	0.080
-inter_phylum	Kitr_HCV_1C2P	Birna_IBDV_3ZED	0.632	0.632	0.469	421	4.49	0.088
-inter_phylum	Kitr_HCV_1C2P	Permut_TaV_4XHI	0.661	0.661	0.557	443	4.59	0.102
-inter_phylum	Kitr_DENV_2J7U	Duplo_phi6_1HHS	0.592	0.592	0.521	431	5.35	0.088
-inter_phylum	Kitr_DENV_2J7U	Duplo_Reo_1MUK	0.588	0.588	0.295	432	5.21	0.100
-inter_phylum	Kitr_DENV_2J7U	Lenar_Qbeta_3MMP	0.509	0.491	0.509	373	5.61	0.075
-inter_phylum	Kitr_DENV_2J7U	Negar_VSV_6U1X	0.584	0.584	0.186	430	5.27	0.070
-inter_phylum	Kitr_DENV_2J7U	Negar_IAV_4WSB	0.546	0.546	0.433	386	4.71	0.104
-inter_phylum	Kitr_DENV_2J7U	Birna_IBDV_3ZED	0.624	0.624	0.483	434	4.49	0.085
-inter_phylum	Kitr_DENV_2J7U	Permut_TaV_4XHI	0.648	0.648	0.569	444	4.35	0.099
-intra_phylum	Duplo_phi6_1HHS	Duplo_Reo_1MUK	0.559	0.559	0.321	484	5.85	0.087
-inter_phylum	Duplo_phi6_1HHS	Lenar_Qbeta_3MMP	0.578	0.492	0.578	421	5.60	0.071
-inter_phylum	Duplo_phi6_1HHS	Negar_VSV_6U1X	0.558	0.558	0.207	493	6.09	0.069
-inter_phylum	Duplo_phi6_1HHS	Negar_IAV_4WSB	0.519	0.519	0.471	457	5.98	0.074
-inter_phylum	Duplo_phi6_1HHS	Birna_IBDV_3ZED	0.557	0.557	0.493	469	5.44	0.100
-inter_phylum	Duplo_phi6_1HHS	Permut_TaV_4XHI	0.559	0.558	0.559	453	4.85	0.102
-inter_phylum	Duplo_Reo_1MUK	Lenar_Qbeta_3MMP	0.714	0.340	0.714	487	4.76	0.084
-inter_phylum	Duplo_Reo_1MUK	Negar_VSV_6U1X	0.606	0.606	0.393	965	6.81	0.065
-inter_phylum	Duplo_Reo_1MUK	Negar_IAV_4WSB	0.523	0.332	0.523	504	5.97	0.081
-inter_phylum	Duplo_Reo_1MUK	Birna_IBDV_3ZED	0.488	0.318	0.488	484	5.93	0.095
-inter_phylum	Duplo_Reo_1MUK	Permut_TaV_4XHI	0.553	0.319	0.553	483	5.88	0.064
-inter_phylum	Lenar_Qbeta_3MMP	Negar_VSV_6U1X	0.692	0.692	0.213	492	5.17	0.075
-inter_phylum	Lenar_Qbeta_3MMP	Negar_IAV_4WSB	0.581	0.581	0.451	440	6.00	0.093
-inter_phylum	Lenar_Qbeta_3MMP	Birna_IBDV_3ZED	0.526	0.526	0.398	386	5.57	0.093
-inter_phylum	Lenar_Qbeta_3MMP	Permut_TaV_4XHI	0.553	0.553	0.471	396	5.39	0.098
-intra_phylum	Negar_VSV_6U1X	Negar_IAV_4WSB	0.599	0.239	0.599	556	5.44	0.099
-inter_phylum	Negar_VSV_6U1X	Birna_IBDV_3ZED	0.482	0.202	0.482	483	6.20	0.079
-inter_phylum	Negar_VSV_6U1X	Permut_TaV_4XHI	0.560	0.204	0.560	474	5.40	0.091
-inter_phylum	Negar_IAV_4WSB	Birna_IBDV_3ZED	0.460	0.460	0.449	433	5.53	0.099
-inter_phylum	Negar_IAV_4WSB	Permut_TaV_4XHI	0.504	0.456	0.504	420	5.05	0.090
-inter_phylum	Birna_IBDV_3ZED	Permut_TaV_4XHI	0.747	0.654	0.747	554	3.49	0.144
-nearest_neighbor_max	Birna_IBDV_3ZED	Permut_TaV_4XHI	0.747	0.654	0.747	554	3.49	0.144
-nearest_neighbor_max	Duplo_Reo_1MUK	Lenar_Qbeta_3MMP	0.714	0.340	0.714	487	4.76	0.084
-nearest_neighbor_max	Duplo_phi6_1HHS	Pisuv_PBV_5I61	0.745	0.745	0.586	469	4.60	0.126
-nearest_neighbor_max	Kitr_DENV_2J7U	Pisuv_Polio_1RA6	0.722	0.722	0.590	393	3.87	0.125
-nearest_neighbor_max	Kitr_HCV_1C2P	Pisuv_Polio_1RA6	0.737	0.737	0.628	409	4.17	0.088
-nearest_neighbor_max	Lenar_Qbeta_3MMP	Duplo_Reo_1MUK	0.714	0.340	0.714	487	4.76	0.084
-nearest_neighbor_max	Negar_IAV_4WSB	Pisuv_PBV_5I61	0.655	0.655	0.467	420	4.86	0.098
-nearest_neighbor_max	Negar_VSV_6U1X	Lenar_Qbeta_3MMP	0.692	0.692	0.213	492	5.17	0.075
-nearest_neighbor_max	Permut_TaV_4XHI	Pisuv_Polio_1RA6	0.753	0.753	0.539	409	3.79	0.122
-nearest_neighbor_max	Pisuv_PBV_5I61	Pisuv_Polio_1RA6	0.752	0.688	0.752	402	3.65	0.129
-nearest_neighbor_max	Pisuv_Polio_1RA6	Pisuv_SARS2_6M71	0.810	0.810	0.452	428	3.58	0.126
-nearest_neighbor_max	Pisuv_SARS2_6M71	Pisuv_Polio_1RA6	0.810	0.810	0.452	428	3.58	0.126
+record_type	struct1	struct2	seq_tm_max	seq_tm1	seq_tm2	aln_len	rmsd	seq_id	pair_scope	phylum1	phylum2	range1	range2	tm_shorter_full	tm_shorter_trimmed	tm_longer_trimmed	aln_len_trimmed	rmsd_trimmed	seq_id_trimmed	trimmed_any	nn_value
+intra_phylum	Pisuv_PBV_5I61	Pisuv_Polio_1RA6	0.752	0.688	0.752	402	3.65	0.129	intra_phylum	Pisuviricota	Pisuviricota	full	full	0.75247	0.75247	0.68756	402	3.65	0.129	0	
+intra_phylum	Pisuv_PBV_5I61	Pisuv_SARS2_6M71	0.719	0.719	0.443	429	4.14	0.103	intra_phylum	Pisuviricota	Pisuviricota	full	366-932	0.71889	0.71877	0.66330	428	4.10	0.100	1	
+inter_phylum	Pisuv_PBV_5I61	Kitr_HCV_1C2P	0.686	0.686	0.639	416	4.15	0.108	inter_phylum	Pisuviricota	Kitrinoviricota	full	full	0.68592	0.68592	0.63894	416	4.15	0.108	0	
+inter_phylum	Pisuv_PBV_5I61	Kitr_DENV_2J7U	0.671	0.671	0.601	415	4.52	0.082	inter_phylum	Pisuviricota	Kitrinoviricota	full	full	0.67148	0.67148	0.60063	415	4.52	0.082	0	
+inter_phylum	Pisuv_PBV_5I61	Duplo_phi6_1HHS	0.745	0.745	0.586	469	4.60	0.126	inter_phylum	Pisuviricota	Duplornaviricota	full	full	0.74493	0.74493	0.58616	469	4.60	0.126	0	
+inter_phylum	Pisuv_PBV_5I61	Duplo_Reo_1MUK	0.684	0.684	0.306	443	4.93	0.088	inter_phylum	Pisuviricota	Duplornaviricota	full	380-890	0.68387	0.58184	0.57598	373	4.77	0.099	1	
+inter_phylum	Pisuv_PBV_5I61	Lenar_Qbeta_3MMP	0.616	0.616	0.574	402	5.02	0.092	inter_phylum	Pisuviricota	Lenarviricota	full	full	0.61610	0.61610	0.57392	402	5.02	0.092	0	
+inter_phylum	Pisuv_PBV_5I61	Negar_VSV_6U1X	0.683	0.683	0.195	447	5.06	0.081	inter_phylum	Pisuviricota	Negarnaviricota	full	35-865	0.68300	0.64312	0.41661	411	4.67	0.090	1	
+inter_phylum	Pisuv_PBV_5I61	Negar_IAV_4WSB	0.655	0.655	0.467	420	4.86	0.098	inter_phylum	Pisuviricota	Negarnaviricota	full	full	0.65476	0.65476	0.46693	420	4.86	0.098	0	
+inter_phylum	Pisuv_PBV_5I61	Birna_IPNV_3ZED	0.708	0.708	0.494	461	5.07	0.091	inter_phylum	Pisuviricota	Birnaviridae	full	full	0.70836	0.70836	0.49418	461	5.07	0.091	0	
+inter_phylum	Pisuv_PBV_5I61	Permut_TaV_4XHI	0.731	0.731	0.575	456	4.61	0.079	inter_phylum	Pisuviricota	Permutotetraviridae	full	full	0.73091	0.73091	0.57485	456	4.61	0.079	0	
+intra_phylum	Pisuv_Polio_1RA6	Pisuv_SARS2_6M71	0.810	0.810	0.452	428	3.58	0.126	intra_phylum	Pisuviricota	Pisuviricota	full	366-932	0.80968	0.80913	0.68075	426	3.50	0.127	1	
+inter_phylum	Pisuv_Polio_1RA6	Kitr_HCV_1C2P	0.737	0.737	0.628	409	4.17	0.088	inter_phylum	Pisuviricota	Kitrinoviricota	full	full	0.73672	0.73672	0.62835	409	4.17	0.088	0	
+inter_phylum	Pisuv_Polio_1RA6	Kitr_DENV_2J7U	0.722	0.722	0.590	393	3.87	0.125	inter_phylum	Pisuviricota	Kitrinoviricota	full	full	0.72238	0.72238	0.58987	393	3.87	0.125	0	
+inter_phylum	Pisuv_Polio_1RA6	Duplo_phi6_1HHS	0.714	0.714	0.514	405	4.38	0.077	inter_phylum	Pisuviricota	Duplornaviricota	full	full	0.71407	0.71407	0.51393	405	4.38	0.077	0	
+inter_phylum	Pisuv_Polio_1RA6	Duplo_Reo_1MUK	0.676	0.676	0.278	399	4.67	0.100	inter_phylum	Pisuviricota	Duplornaviricota	full	380-890	0.67580	0.62003	0.56423	366	4.71	0.109	1	
+inter_phylum	Pisuv_Polio_1RA6	Lenar_Qbeta_3MMP	0.606	0.606	0.519	362	5.02	0.133	inter_phylum	Pisuviricota	Lenarviricota	full	full	0.60595	0.60595	0.51858	362	5.02	0.133	0	
+inter_phylum	Pisuv_Polio_1RA6	Negar_VSV_6U1X	0.676	0.676	0.174	392	4.44	0.128	inter_phylum	Pisuviricota	Negarnaviricota	full	35-865	0.67626	0.64894	0.38521	376	4.47	0.125	1	
+inter_phylum	Pisuv_Polio_1RA6	Negar_IAV_4WSB	0.633	0.633	0.417	377	4.76	0.093	inter_phylum	Pisuviricota	Negarnaviricota	full	full	0.63309	0.63309	0.41689	377	4.76	0.093	0	
+inter_phylum	Pisuv_Polio_1RA6	Birna_IPNV_3ZED	0.743	0.743	0.468	411	4.06	0.131	inter_phylum	Pisuviricota	Birnaviridae	full	full	0.74312	0.74312	0.46836	411	4.06	0.131	0	
+inter_phylum	Pisuv_Polio_1RA6	Permut_TaV_4XHI	0.753	0.753	0.539	409	3.79	0.122	inter_phylum	Pisuviricota	Permutotetraviridae	full	full	0.75334	0.75334	0.53897	409	3.79	0.122	0	
+inter_phylum	Pisuv_SARS2_6M71	Kitr_HCV_1C2P	0.665	0.444	0.665	443	4.47	0.115	inter_phylum	Pisuviricota	Kitrinoviricota	366-932	full	0.66489	0.66290	0.65762	442	4.48	0.115	1	
+inter_phylum	Pisuv_SARS2_6M71	Kitr_DENV_2J7U	0.689	0.478	0.689	475	4.48	0.086	inter_phylum	Pisuviricota	Kitrinoviricota	366-932	full	0.68860	0.70662	0.68355	470	4.49	0.087	1	
+inter_phylum	Pisuv_SARS2_6M71	Duplo_phi6_1HHS	0.566	0.451	0.566	466	5.16	0.094	inter_phylum	Pisuviricota	Duplornaviricota	366-932	full	0.56555	0.66422	0.56519	459	4.91	0.098	1	
+inter_phylum	Pisuv_SARS2_6M71	Duplo_Reo_1MUK	0.302	0.302	0.226	424	9.11	0.071	inter_phylum	Pisuviricota	Duplornaviricota	366-932	380-890	0.30172	0.61108	0.57210	399	4.85	0.075	1	
+inter_phylum	Pisuv_SARS2_6M71	Lenar_Qbeta_3MMP	0.541	0.367	0.541	384	5.25	0.102	inter_phylum	Pisuviricota	Lenarviricota	366-932	full	0.54054	0.54054	0.53806	384	5.25	0.102	1	
+inter_phylum	Pisuv_SARS2_6M71	Negar_VSV_6U1X	0.436	0.436	0.195	438	4.45	0.064	inter_phylum	Pisuviricota	Negarnaviricota	366-932	35-865	0.43597	0.62076	0.43186	418	4.38	0.072	1	
+inter_phylum	Pisuv_SARS2_6M71	Negar_IAV_4WSB	0.454	0.400	0.454	403	4.58	0.082	inter_phylum	Pisuviricota	Negarnaviricota	366-932	full	0.45396	0.58776	0.45209	403	4.63	0.084	1	
+inter_phylum	Pisuv_SARS2_6M71	Birna_IPNV_3ZED	0.524	0.472	0.524	465	4.42	0.075	inter_phylum	Pisuviricota	Birnaviridae	366-932	full	0.52437	0.70011	0.51969	448	3.73	0.080	1	
+inter_phylum	Pisuv_SARS2_6M71	Permut_TaV_4XHI	0.596	0.471	0.596	462	4.29	0.108	inter_phylum	Pisuviricota	Permutotetraviridae	366-932	full	0.59621	0.70402	0.59607	450	3.69	0.111	1	
+intra_phylum	Kitr_HCV_1C2P	Kitr_DENV_2J7U	0.707	0.707	0.678	457	4.30	0.129	intra_phylum	Kitrinoviricota	Kitrinoviricota	full	full	0.70664	0.70664	0.67762	457	4.30	0.129	0	
+inter_phylum	Kitr_HCV_1C2P	Duplo_phi6_1HHS	0.624	0.624	0.529	445	5.38	0.072	inter_phylum	Kitrinoviricota	Duplornaviricota	full	full	0.62438	0.62438	0.52915	445	5.38	0.072	0	
+inter_phylum	Kitr_HCV_1C2P	Duplo_Reo_1MUK	0.622	0.622	0.301	450	5.65	0.084	inter_phylum	Kitrinoviricota	Duplornaviricota	full	380-890	0.62163	0.58868	0.55577	390	5.02	0.090	1	
+inter_phylum	Kitr_HCV_1C2P	Lenar_Qbeta_3MMP	0.530	0.530	0.528	374	5.32	0.083	inter_phylum	Kitrinoviricota	Lenarviricota	full	full	0.52956	0.52956	0.52792	374	5.32	0.083	0	
+inter_phylum	Kitr_HCV_1C2P	Negar_VSV_6U1X	0.632	0.632	0.193	443	5.17	0.061	inter_phylum	Kitrinoviricota	Negarnaviricota	full	35-865	0.63206	0.58503	0.40568	402	4.83	0.065	1	
+inter_phylum	Kitr_HCV_1C2P	Negar_IAV_4WSB	0.593	0.593	0.454	413	5.02	0.080	inter_phylum	Kitrinoviricota	Negarnaviricota	full	full	0.59274	0.59274	0.45368	413	5.02	0.080	0	
+inter_phylum	Kitr_HCV_1C2P	Birna_IPNV_3ZED	0.632	0.632	0.469	421	4.49	0.088	inter_phylum	Kitrinoviricota	Birnaviridae	full	full	0.63190	0.63190	0.46887	421	4.49	0.088	0	
+inter_phylum	Kitr_HCV_1C2P	Permut_TaV_4XHI	0.661	0.661	0.557	443	4.59	0.102	inter_phylum	Kitrinoviricota	Permutotetraviridae	full	full	0.66061	0.66061	0.55749	443	4.59	0.102	0	
+inter_phylum	Kitr_DENV_2J7U	Duplo_phi6_1HHS	0.592	0.592	0.521	431	5.35	0.088	inter_phylum	Kitrinoviricota	Duplornaviricota	full	full	0.59177	0.59177	0.52060	431	5.35	0.088	0	
+inter_phylum	Kitr_DENV_2J7U	Duplo_Reo_1MUK	0.588	0.588	0.295	432	5.21	0.100	inter_phylum	Kitrinoviricota	Duplornaviricota	full	380-890	0.58794	0.57913	0.52406	365	4.47	0.079	1	
+inter_phylum	Kitr_DENV_2J7U	Lenar_Qbeta_3MMP	0.509	0.491	0.509	373	5.61	0.075	inter_phylum	Kitrinoviricota	Lenarviricota	full	full	0.50881	0.50881	0.49105	373	5.61	0.075	0	
+inter_phylum	Kitr_DENV_2J7U	Negar_VSV_6U1X	0.584	0.584	0.186	430	5.27	0.070	inter_phylum	Kitrinoviricota	Negarnaviricota	full	35-865	0.58381	0.54601	0.39469	391	4.72	0.066	1	
+inter_phylum	Kitr_DENV_2J7U	Negar_IAV_4WSB	0.546	0.546	0.433	386	4.71	0.104	inter_phylum	Kitrinoviricota	Negarnaviricota	full	full	0.54571	0.54571	0.43321	386	4.71	0.104	0	
+inter_phylum	Kitr_DENV_2J7U	Birna_IPNV_3ZED	0.624	0.624	0.483	434	4.49	0.085	inter_phylum	Kitrinoviricota	Birnaviridae	full	full	0.62428	0.62428	0.48281	434	4.49	0.085	0	
+inter_phylum	Kitr_DENV_2J7U	Permut_TaV_4XHI	0.648	0.648	0.569	444	4.35	0.099	inter_phylum	Kitrinoviricota	Permutotetraviridae	full	full	0.64793	0.64793	0.56874	444	4.35	0.099	0	
+intra_phylum	Duplo_phi6_1HHS	Duplo_Reo_1MUK	0.559	0.559	0.321	484	5.85	0.087	intra_phylum	Duplornaviricota	Duplornaviricota	full	380-890	0.55938	0.57966	0.46128	372	4.78	0.091	1	
+inter_phylum	Duplo_phi6_1HHS	Lenar_Qbeta_3MMP	0.578	0.492	0.578	421	5.60	0.071	inter_phylum	Duplornaviricota	Lenarviricota	full	full	0.57770	0.57770	0.49188	421	5.60	0.071	0	
+inter_phylum	Duplo_phi6_1HHS	Negar_VSV_6U1X	0.558	0.558	0.207	493	6.09	0.069	inter_phylum	Duplornaviricota	Negarnaviricota	full	35-865	0.55798	0.51357	0.42367	443	5.81	0.061	1	
+inter_phylum	Duplo_phi6_1HHS	Negar_IAV_4WSB	0.519	0.519	0.471	457	5.98	0.074	inter_phylum	Duplornaviricota	Negarnaviricota	full	full	0.51903	0.51903	0.47103	457	5.98	0.074	0	
+inter_phylum	Duplo_phi6_1HHS	Birna_IPNV_3ZED	0.557	0.557	0.493	469	5.44	0.100	inter_phylum	Duplornaviricota	Birnaviridae	full	full	0.55686	0.55686	0.49261	469	5.44	0.100	0	
+inter_phylum	Duplo_phi6_1HHS	Permut_TaV_4XHI	0.559	0.558	0.559	453	4.85	0.102	inter_phylum	Duplornaviricota	Permutotetraviridae	full	full	0.55865	0.55865	0.55791	453	4.85	0.102	0	
+inter_phylum	Duplo_Reo_1MUK	Lenar_Qbeta_3MMP	0.714	0.340	0.714	487	4.76	0.084	inter_phylum	Duplornaviricota	Lenarviricota	380-890	full	0.71412	0.56685	0.53248	356	4.39	0.090	1	
+inter_phylum	Duplo_Reo_1MUK	Negar_VSV_6U1X	0.606	0.606	0.393	965	6.81	0.065	inter_phylum	Duplornaviricota	Negarnaviricota	380-890	35-865	0.60649	0.61272	0.39972	393	4.72	0.084	1	
+inter_phylum	Duplo_Reo_1MUK	Negar_IAV_4WSB	0.523	0.332	0.523	504	5.97	0.081	inter_phylum	Duplornaviricota	Negarnaviricota	380-890	full	0.52289	0.61863	0.44716	408	5.07	0.100	1	
+inter_phylum	Duplo_Reo_1MUK	Birna_IPNV_3ZED	0.488	0.318	0.488	484	5.93	0.095	inter_phylum	Duplornaviricota	Birnaviridae	380-890	full	0.48850	0.57316	0.40487	380	5.10	0.108	1	
+inter_phylum	Duplo_Reo_1MUK	Permut_TaV_4XHI	0.553	0.319	0.553	483	5.88	0.064	inter_phylum	Duplornaviricota	Permutotetraviridae	380-890	full	0.55345	0.56201	0.45047	373	4.99	0.064	1	
+inter_phylum	Lenar_Qbeta_3MMP	Negar_VSV_6U1X	0.692	0.692	0.213	492	5.17	0.075	inter_phylum	Lenarviricota	Negarnaviricota	full	35-865	0.69230	0.59451	0.41281	409	4.94	0.078	1	
+inter_phylum	Lenar_Qbeta_3MMP	Negar_IAV_4WSB	0.581	0.581	0.451	440	6.00	0.093	inter_phylum	Lenarviricota	Negarnaviricota	full	full	0.58134	0.58134	0.45114	440	6.00	0.093	0	
+inter_phylum	Lenar_Qbeta_3MMP	Birna_IPNV_3ZED	0.526	0.526	0.398	386	5.57	0.093	inter_phylum	Lenarviricota	Birnaviridae	full	full	0.52646	0.52646	0.39779	386	5.57	0.093	0	
+inter_phylum	Lenar_Qbeta_3MMP	Permut_TaV_4XHI	0.553	0.553	0.471	396	5.39	0.098	inter_phylum	Lenarviricota	Permutotetraviridae	full	full	0.55284	0.55284	0.47082	396	5.39	0.098	0	
+intra_phylum	Negar_VSV_6U1X	Negar_IAV_4WSB	0.599	0.239	0.599	556	5.44	0.099	intra_phylum	Negarnaviricota	Negarnaviricota	35-865	full	0.59860	0.52030	0.47121	451	4.27	0.091	1	
+inter_phylum	Negar_VSV_6U1X	Birna_IPNV_3ZED	0.482	0.202	0.482	483	6.20	0.079	inter_phylum	Negarnaviricota	Birnaviridae	35-865	full	0.48220	0.45314	0.42193	440	5.73	0.082	1	
+inter_phylum	Negar_VSV_6U1X	Permut_TaV_4XHI	0.560	0.204	0.560	474	5.40	0.091	inter_phylum	Negarnaviricota	Permutotetraviridae	35-865	full	0.55975	0.51582	0.42365	429	5.19	0.091	1	
+inter_phylum	Negar_IAV_4WSB	Birna_IPNV_3ZED	0.460	0.460	0.449	433	5.53	0.099	inter_phylum	Negarnaviricota	Birnaviridae	full	full	0.45973	0.45973	0.44937	433	5.53	0.099	0	
+inter_phylum	Negar_IAV_4WSB	Permut_TaV_4XHI	0.504	0.456	0.504	420	5.05	0.090	inter_phylum	Negarnaviricota	Permutotetraviridae	full	full	0.50423	0.50423	0.45604	420	5.05	0.090	0	
+inter_phylum	Birna_IPNV_3ZED	Permut_TaV_4XHI	0.747	0.654	0.747	554	3.49	0.144	inter_phylum	Birnaviridae	Permutotetraviridae	full	full	0.74736	0.74736	0.65414	554	3.49	0.144	0	
+nearest_neighbor_max	Birna_IPNV_3ZED	Permut_TaV_4XHI	0.747	0.654	0.747	554	3.49	0.144	inter_phylum	Birnaviridae	Permutotetraviridae	full	full	0.74736	0.74736	0.65414	554	3.49	0.144	0	0.747
+nearest_neighbor_max	Duplo_Reo_1MUK	Lenar_Qbeta_3MMP	0.714	0.340	0.714	487	4.76	0.084	inter_phylum	Duplornaviricota	Lenarviricota	380-890	full	0.71412	0.56685	0.53248	356	4.39	0.090	1	0.714
+nearest_neighbor_max	Duplo_phi6_1HHS	Pisuv_PBV_5I61	0.745	0.745	0.586	469	4.60	0.126	inter_phylum	Duplornaviricota	Pisuviricota	full	full	0.74493	0.74493	0.58616	469	4.60	0.126	0	0.745
+nearest_neighbor_max	Kitr_DENV_2J7U	Pisuv_Polio_1RA6	0.722	0.722	0.590	393	3.87	0.125	inter_phylum	Kitrinoviricota	Pisuviricota	full	full	0.72238	0.72238	0.58987	393	3.87	0.125	0	0.722
+nearest_neighbor_max	Kitr_HCV_1C2P	Pisuv_Polio_1RA6	0.737	0.737	0.628	409	4.17	0.088	inter_phylum	Kitrinoviricota	Pisuviricota	full	full	0.73672	0.73672	0.62835	409	4.17	0.088	0	0.737
+nearest_neighbor_max	Lenar_Qbeta_3MMP	Duplo_Reo_1MUK	0.714	0.340	0.714	487	4.76	0.084	inter_phylum	Lenarviricota	Duplornaviricota	full	380-890	0.71412	0.56685	0.53248	356	4.39	0.090	1	0.714
+nearest_neighbor_max	Negar_IAV_4WSB	Pisuv_PBV_5I61	0.655	0.655	0.467	420	4.86	0.098	inter_phylum	Negarnaviricota	Pisuviricota	full	full	0.65476	0.65476	0.46693	420	4.86	0.098	0	0.655
+nearest_neighbor_max	Negar_VSV_6U1X	Lenar_Qbeta_3MMP	0.692	0.692	0.213	492	5.17	0.075	inter_phylum	Negarnaviricota	Lenarviricota	35-865	full	0.69230	0.59451	0.41281	409	4.94	0.078	1	0.692
+nearest_neighbor_max	Permut_TaV_4XHI	Pisuv_Polio_1RA6	0.753	0.753	0.539	409	3.79	0.122	inter_phylum	Permutotetraviridae	Pisuviricota	full	full	0.75334	0.75334	0.53897	409	3.79	0.122	0	0.753
+nearest_neighbor_max	Pisuv_PBV_5I61	Pisuv_Polio_1RA6	0.752	0.688	0.752	402	3.65	0.129	intra_phylum	Pisuviricota	Pisuviricota	full	full	0.75247	0.75247	0.68756	402	3.65	0.129	0	0.752
+nearest_neighbor_max	Pisuv_Polio_1RA6	Pisuv_SARS2_6M71	0.810	0.810	0.452	428	3.58	0.126	intra_phylum	Pisuviricota	Pisuviricota	full	366-932	0.80968	0.80913	0.68075	426	3.50	0.127	1	0.810
+nearest_neighbor_max	Pisuv_SARS2_6M71	Pisuv_Polio_1RA6	0.810	0.810	0.452	428	3.58	0.126	intra_phylum	Pisuviricota	Pisuviricota	366-932	full	0.80968	0.80913	0.68075	426	3.50	0.127	1	0.810
+nearest_neighbor_inter_full	Birna_IPNV_3ZED	Permut_TaV_4XHI	0.747	0.654	0.747	554	3.49	0.144	inter_phylum	Birnaviridae	Permutotetraviridae	full	full	0.74736	0.74736	0.65414	554	3.49	0.144	0	0.747
+nearest_neighbor_inter_full	Duplo_Reo_1MUK	Lenar_Qbeta_3MMP	0.714	0.340	0.714	487	4.76	0.084	inter_phylum	Duplornaviricota	Lenarviricota	380-890	full	0.71412	0.56685	0.53248	356	4.39	0.090	1	0.714
+nearest_neighbor_inter_full	Duplo_phi6_1HHS	Pisuv_PBV_5I61	0.745	0.745	0.586	469	4.60	0.126	inter_phylum	Duplornaviricota	Pisuviricota	full	full	0.74493	0.74493	0.58616	469	4.60	0.126	0	0.745
+nearest_neighbor_inter_full	Kitr_DENV_2J7U	Pisuv_Polio_1RA6	0.722	0.722	0.590	393	3.87	0.125	inter_phylum	Kitrinoviricota	Pisuviricota	full	full	0.72238	0.72238	0.58987	393	3.87	0.125	0	0.722
+nearest_neighbor_inter_full	Kitr_HCV_1C2P	Pisuv_Polio_1RA6	0.737	0.737	0.628	409	4.17	0.088	inter_phylum	Kitrinoviricota	Pisuviricota	full	full	0.73672	0.73672	0.62835	409	4.17	0.088	0	0.737
+nearest_neighbor_inter_full	Lenar_Qbeta_3MMP	Duplo_Reo_1MUK	0.714	0.340	0.714	487	4.76	0.084	inter_phylum	Lenarviricota	Duplornaviricota	full	380-890	0.71412	0.56685	0.53248	356	4.39	0.090	1	0.714
+nearest_neighbor_inter_full	Negar_IAV_4WSB	Pisuv_PBV_5I61	0.655	0.655	0.467	420	4.86	0.098	inter_phylum	Negarnaviricota	Pisuviricota	full	full	0.65476	0.65476	0.46693	420	4.86	0.098	0	0.655
+nearest_neighbor_inter_full	Negar_VSV_6U1X	Lenar_Qbeta_3MMP	0.692	0.692	0.213	492	5.17	0.075	inter_phylum	Negarnaviricota	Lenarviricota	35-865	full	0.69230	0.59451	0.41281	409	4.94	0.078	1	0.692
+nearest_neighbor_inter_full	Permut_TaV_4XHI	Pisuv_Polio_1RA6	0.753	0.753	0.539	409	3.79	0.122	inter_phylum	Permutotetraviridae	Pisuviricota	full	full	0.75334	0.75334	0.53897	409	3.79	0.122	0	0.753
+nearest_neighbor_inter_full	Pisuv_PBV_5I61	Duplo_phi6_1HHS	0.745	0.745	0.586	469	4.60	0.126	inter_phylum	Pisuviricota	Duplornaviricota	full	full	0.74493	0.74493	0.58616	469	4.60	0.126	0	0.745
+nearest_neighbor_inter_full	Pisuv_Polio_1RA6	Permut_TaV_4XHI	0.753	0.753	0.539	409	3.79	0.122	inter_phylum	Pisuviricota	Permutotetraviridae	full	full	0.75334	0.75334	0.53897	409	3.79	0.122	0	0.753
+nearest_neighbor_inter_full	Pisuv_SARS2_6M71	Kitr_DENV_2J7U	0.689	0.478	0.689	475	4.48	0.086	inter_phylum	Pisuviricota	Kitrinoviricota	366-932	full	0.68860	0.70662	0.68355	470	4.49	0.087	1	0.689
+nearest_neighbor_inter_trimmed	Birna_IPNV_3ZED	Permut_TaV_4XHI	0.747	0.654	0.747	554	3.49	0.144	inter_phylum	Birnaviridae	Permutotetraviridae	full	full	0.74736	0.74736	0.65414	554	3.49	0.144	0	0.747
+nearest_neighbor_inter_trimmed	Duplo_Reo_1MUK	Pisuv_Polio_1RA6	0.676	0.676	0.278	399	4.67	0.100	inter_phylum	Duplornaviricota	Pisuviricota	380-890	full	0.67580	0.62003	0.56423	366	4.71	0.109	1	0.620
+nearest_neighbor_inter_trimmed	Duplo_phi6_1HHS	Pisuv_PBV_5I61	0.745	0.745	0.586	469	4.60	0.126	inter_phylum	Duplornaviricota	Pisuviricota	full	full	0.74493	0.74493	0.58616	469	4.60	0.126	0	0.745
+nearest_neighbor_inter_trimmed	Kitr_DENV_2J7U	Pisuv_Polio_1RA6	0.722	0.722	0.590	393	3.87	0.125	inter_phylum	Kitrinoviricota	Pisuviricota	full	full	0.72238	0.72238	0.58987	393	3.87	0.125	0	0.722
+nearest_neighbor_inter_trimmed	Kitr_HCV_1C2P	Pisuv_Polio_1RA6	0.737	0.737	0.628	409	4.17	0.088	inter_phylum	Kitrinoviricota	Pisuviricota	full	full	0.73672	0.73672	0.62835	409	4.17	0.088	0	0.737
+nearest_neighbor_inter_trimmed	Lenar_Qbeta_3MMP	Pisuv_PBV_5I61	0.616	0.616	0.574	402	5.02	0.092	inter_phylum	Lenarviricota	Pisuviricota	full	full	0.61610	0.61610	0.57392	402	5.02	0.092	0	0.616
+nearest_neighbor_inter_trimmed	Negar_IAV_4WSB	Pisuv_PBV_5I61	0.655	0.655	0.467	420	4.86	0.098	inter_phylum	Negarnaviricota	Pisuviricota	full	full	0.65476	0.65476	0.46693	420	4.86	0.098	0	0.655
+nearest_neighbor_inter_trimmed	Negar_VSV_6U1X	Pisuv_Polio_1RA6	0.676	0.676	0.174	392	4.44	0.128	inter_phylum	Negarnaviricota	Pisuviricota	35-865	full	0.67626	0.64894	0.38521	376	4.47	0.125	1	0.649
+nearest_neighbor_inter_trimmed	Permut_TaV_4XHI	Pisuv_Polio_1RA6	0.753	0.753	0.539	409	3.79	0.122	inter_phylum	Permutotetraviridae	Pisuviricota	full	full	0.75334	0.75334	0.53897	409	3.79	0.122	0	0.753
+nearest_neighbor_inter_trimmed	Pisuv_PBV_5I61	Duplo_phi6_1HHS	0.745	0.745	0.586	469	4.60	0.126	inter_phylum	Pisuviricota	Duplornaviricota	full	full	0.74493	0.74493	0.58616	469	4.60	0.126	0	0.745
+nearest_neighbor_inter_trimmed	Pisuv_Polio_1RA6	Permut_TaV_4XHI	0.753	0.753	0.539	409	3.79	0.122	inter_phylum	Pisuviricota	Permutotetraviridae	full	full	0.75334	0.75334	0.53897	409	3.79	0.122	0	0.753
+nearest_neighbor_inter_trimmed	Pisuv_SARS2_6M71	Kitr_DENV_2J7U	0.689	0.478	0.689	475	4.48	0.086	inter_phylum	Pisuviricota	Kitrinoviricota	366-932	full	0.68860	0.70662	0.68355	470	4.49	0.087	1	0.707
+l1_vs_rep	L1a_22760	Pisuv_PBV_5I61	0.565	0.548	0.565	380	5.52	0.092	query_vs_rep	Supergroup025	Pisuviricota	full	full	0.56518	0.56518	0.54797	380	5.52	0.092	0	
+l1_vs_rep	L1a_22760	Pisuv_Polio_1RA6	0.571	0.510	0.571	354	5.52	0.113	query_vs_rep	Supergroup025	Pisuviricota	full	full	0.57122	0.57122	0.50964	354	5.52	0.113	0	
+l1_vs_rep	L1a_22760	Pisuv_SARS2_6M71	0.556	0.556	0.365	389	5.54	0.075	query_vs_rep	Supergroup025	Pisuviricota	full	366-932	0.55633	0.54577	0.52250	378	5.37	0.077	1	
+l1_vs_rep	L1a_22760	Kitr_HCV_1C2P	0.520	0.520	0.501	357	5.51	0.106	query_vs_rep	Supergroup025	Kitrinoviricota	full	full	0.51998	0.51998	0.50137	357	5.51	0.106	0	
+l1_vs_rep	L1a_22760	Kitr_DENV_2J7U	0.503	0.503	0.467	359	5.91	0.089	query_vs_rep	Supergroup025	Kitrinoviricota	full	full	0.50323	0.50323	0.46713	359	5.91	0.089	0	
+l1_vs_rep	L1a_22760	Duplo_phi6_1HHS	0.561	0.561	0.460	408	6.21	0.088	query_vs_rep	Supergroup025	Duplornaviricota	full	full	0.56058	0.56058	0.46041	408	6.21	0.088	0	
+l1_vs_rep	L1a_22760	Duplo_Reo_1MUK	0.568	0.568	0.267	402	5.74	0.090	query_vs_rep	Supergroup025	Duplornaviricota	full	380-890	0.56822	0.46082	0.45116	310	5.43	0.065	1	
+l1_vs_rep	L1a_22760	Lenar_Qbeta_3MMP	0.517	0.517	0.497	350	5.11	0.051	query_vs_rep	Supergroup025	Lenarviricota	full	full	0.51727	0.51727	0.49726	350	5.11	0.051	0	
+l1_vs_rep	L1a_22760	Negar_VSV_6U1X	0.555	0.555	0.167	390	5.52	0.079	query_vs_rep	Supergroup025	Negarnaviricota	full	35-865	0.55525	0.52958	0.35649	365	5.37	0.079	1	
+l1_vs_rep	L1a_22760	Negar_IAV_4WSB	0.468	0.468	0.351	347	6.12	0.063	query_vs_rep	Supergroup025	Negarnaviricota	full	full	0.46832	0.46832	0.35113	347	6.12	0.063	0	
+l1_vs_rep	L1a_22760	Birna_IPNV_3ZED	0.548	0.548	0.399	395	6.00	0.076	query_vs_rep	Supergroup025	Birnaviridae	full	full	0.54803	0.54803	0.39889	395	6.00	0.076	0	
+l1_vs_rep	L1a_22760	Permut_TaV_4XHI	0.515	0.515	0.423	368	5.93	0.087	query_vs_rep	Supergroup025	Permutotetraviridae	full	full	0.51453	0.51453	0.42261	368	5.93	0.087	0	
+l1_vs_rep	L1b_104685	Pisuv_PBV_5I61	0.589	0.557	0.589	388	5.28	0.093	query_vs_rep	Supergroup025	Pisuviricota	full	full	0.58890	0.58890	0.55726	388	5.28	0.093	0	
+l1_vs_rep	L1b_104685	Pisuv_Polio_1RA6	0.604	0.526	0.604	374	5.45	0.096	query_vs_rep	Supergroup025	Pisuviricota	full	full	0.60405	0.60405	0.52649	374	5.45	0.096	0	
+l1_vs_rep	L1b_104685	Pisuv_SARS2_6M71	0.559	0.559	0.375	398	5.50	0.073	query_vs_rep	Supergroup025	Pisuviricota	full	366-932	0.55896	0.55871	0.54764	397	5.46	0.071	1	
+l1_vs_rep	L1b_104685	Kitr_HCV_1C2P	0.551	0.551	0.544	375	5.00	0.077	query_vs_rep	Supergroup025	Kitrinoviricota	full	full	0.55055	0.55055	0.54361	375	5.00	0.077	0	
+l1_vs_rep	L1b_104685	Kitr_DENV_2J7U	0.516	0.516	0.491	371	5.66	0.089	query_vs_rep	Supergroup025	Kitrinoviricota	full	full	0.51643	0.51643	0.49065	371	5.66	0.089	0	
+l1_vs_rep	L1b_104685	Duplo_phi6_1HHS	0.580	0.580	0.488	425	5.85	0.085	query_vs_rep	Supergroup025	Duplornaviricota	full	full	0.58030	0.58030	0.48764	425	5.85	0.085	0	
+l1_vs_rep	L1b_104685	Duplo_Reo_1MUK	0.584	0.584	0.282	428	5.95	0.086	query_vs_rep	Supergroup025	Duplornaviricota	full	380-890	0.58366	0.48351	0.46201	320	5.26	0.094	1	
+l1_vs_rep	L1b_104685	Lenar_Qbeta_3MMP	0.518	0.518	0.510	366	5.35	0.085	query_vs_rep	Supergroup025	Lenarviricota	full	full	0.51757	0.51757	0.50967	366	5.35	0.085	0	
+l1_vs_rep	L1b_104685	Negar_VSV_6U1X	0.563	0.563	0.173	408	5.76	0.083	query_vs_rep	Supergroup025	Negarnaviricota	full	35-865	0.56291	0.52685	0.36286	371	5.40	0.081	1	
+l1_vs_rep	L1b_104685	Negar_IAV_4WSB	0.484	0.484	0.371	363	5.98	0.096	query_vs_rep	Supergroup025	Negarnaviricota	full	full	0.48434	0.48434	0.37093	363	5.98	0.096	0	
+l1_vs_rep	L1b_104685	Birna_IPNV_3ZED	0.554	0.554	0.412	403	5.82	0.104	query_vs_rep	Supergroup025	Birnaviridae	full	full	0.55435	0.55435	0.41207	403	5.82	0.104	0	
+l1_vs_rep	L1b_104685	Permut_TaV_4XHI	0.524	0.524	0.440	381	5.92	0.084	query_vs_rep	Supergroup025	Permutotetraviridae	full	full	0.52356	0.52356	0.43975	381	5.92	0.084	0	

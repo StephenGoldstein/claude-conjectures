@@ -12,6 +12,7 @@ Writes:
 from __future__ import annotations
 
 import csv
+import gzip
 import json
 import lzma
 import math
@@ -25,7 +26,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-from _paths import DATA_DIR, RESULTS_DIR, pillar_cache
+from _paths import CACHE_ROOT, DATA_DIR, RESULTS_DIR, pillar_cache
 
 USER_AGENT = "c216-audit/1.0"
 HTTP_DELAY_S = 0.45
@@ -59,7 +60,31 @@ LOGAN_TARGETS = {
     },
     "SRR26215706": {"SRR26215706_57778", "SRR26215706_105249"},
     "SRR26215707": {"SRR26215707_122929"},
+    "SRR7286715": {"SRR7286715_77941", "SRR7286715_941"},
 }
+
+PFAM13_RDRP_IDS = [
+    "PF00680", "PF00978", "PF00998", "PF02123", "PF07925", "PF04196",
+    "PF04197", "PF05919", "PF00972", "PF00946", "PF08467", "PF00602", "PF12426",
+]
+
+FOLDSEEK_3DIAA_SPECS = [
+    ("A0A2V0RJW6", ["afdb50", "bfvd_v3", "cath50", "pdb100"]),
+    ("A0A2V0RH22", ["afdb50", "bfvd_v3", "pdb100"]),
+    ("A0A7R8WLR7", ["afdb50", "bfvd_v3", "cath50", "pdb100"]),
+    ("A0A811K8E7", ["bfvd_v3", "pdb100"]),
+    ("A0A3G4VJU5", ["afdb50", "bfvd_v3", "pdb100"]),
+]
+
+# Verified upstream snapshots persisted for clean-checkout replay when optional
+# upstream cache JSONs (prjdb5090_jam_verified.json, bdqa_rscu_comparison.json)
+# are absent from $C216_CACHE/p6/. Loaded live from cache whenever present.
+_VERIFIED_PRJDB5090_JAM_JSON = (
+    r'{"DRR067250":{"n_contigs":406753,"rrna_ge120bp_ge80id":{"Bact_Ecoli_16S":3,"Euk_Scer_18S":2,"Bact_Roseobacter_16S":1,"Bact_Synechococcus_16S":1,"Euk_Ostreococcus_18S":1},"archaea_hits":[],"l1_detail":[{"contig":"DRR067250_69016","len_nt":2086,"top_l1_q":"L1_RDRP_FULL|SRR11829260_104685","pid":27.703,"alen":296,"ev":7.81e-15,"bdqa_match":""},{"contig":"DRR067250_290031","len_nt":1584,"top_l1_q":"L1_RDRP_FULL|SRR11829260_46916","pid":26.484,"alen":219,"ev":2.4e-08,"bdqa_match":"BDQA01000370.1\t94.619\t1561"},{"contig":"DRR067250_144052","len_nt":669,"top_l1_q":"L1_RDRP_FULL|SRR11829260_104685","pid":28.682,"alen":129,"ev":5.28e-08,"bdqa_match":"BDQA01000270.1\t98.600\t643"},{"contig":"DRR067250_371558","len_nt":1160,"top_l1_q":"L1_RDRP_FULL|SRR26215706_105249","pid":25.778,"alen":225,"ev":5.07e-07,"bdqa_match":""},{"contig":"DRR067250_287264","len_nt":1071,"top_l1_q":"L1_RDRP_FULL|SRR11829260_104685","pid":23.232,"alen":297,"ev":4.93e-06,"bdqa_match":"BDQA01000270.1\t83.398\t1030"}]},"DRR067251":{"n_contigs":169345,"rrna_ge120bp_ge80id":{"Bact_Ecoli_16S":14,"Euk_Chloroplast_16S_diatom":9,"Bact_Roseobacter_16S":8,"Euk_Scer_18S":6,"Bact_Synechococcus_16S":5,"Bact_SAR11_Pelagibacter_16S":5,"Euk_Ostreococcus_18S":4,"Bact_Flavobacteria_Polaribacter_16S":3,"Euk_Thalassiosira_18S":3,"Euk_Dino_Symbiodinium_18S":2,"Arch_Nitrosopumilus_16S":2,"Arch_MGII_Poseidoniales_16S":2},"archaea_hits":[{"contig":"DRR067251_103047","ref":"Arch_Nitrosopumilus_16S","pid":99.535,"alen":215,"evalue":1.77e-109,"qlen":236},{"contig":"DRR067251_121213","ref":"Arch_MGII_Poseidoniales_16S","pid":87.986,"alen":591,"evalue":0.0,"qlen":589},{"contig":"DRR067251_151946","ref":"Arch_Nitrosopumilus_16S","pid":99.432,"alen":176,"evalue":1.93e-88,"qlen":177},{"contig":"DRR067251_159087","ref":"Arch_MGII_Poseidoniales_16S","pid":88.938,"alen":226,"evalue":2.33e-82,"qlen":224}],"l1_detail":[]},"DRR067252":{"n_contigs":670748,"rrna_ge120bp_ge80id":{"Euk_Thalassiosira_18S":11,"Euk_Scer_18S":8,"Bact_Synechococcus_16S":8,"Euk_Ostreococcus_18S":7,"Euk_Chloroplast_16S_diatom":7,"Euk_Dino_Symbiodinium_18S":6,"Bact_Roseobacter_16S":6,"Arch_Nitrosopumilus_16S":5,"Bact_SAR11_Pelagibacter_16S":4,"Bact_Ecoli_16S":4,"Arch_MGII_Poseidoniales_16S":3,"Bact_Flavobacteria_Polaribacter_16S":2,"Arch_Bathyarchaeota_16S":1},"archaea_hits":[{"contig":"DRR067252_96284","ref":"Arch_Nitrosopumilus_16S","pid":98.298,"alen":235,"evalue":1.55e-116,"qlen":235},{"contig":"DRR067252_109066","ref":"Arch_Bathyarchaeota_16S","pid":81.773,"alen":203,"evalue":5.73e-54,"qlen":319},{"contig":"DRR067252_119097","ref":"Arch_MGII_Poseidoniales_16S","pid":93.818,"alen":275,"evalue":3.32e-120,"qlen":314},{"contig":"DRR067252_182009","ref":"Arch_MGII_Poseidoniales_16S","pid":90.043,"alen":231,"evalue":2.57e-88,"qlen":231},{"contig":"DRR067252_183007","ref":"Arch_Nitrosopumilus_16S","pid":99.13,"alen":345,"evalue":5.51e-177,"qlen":511},{"contig":"DRR067252_209791","ref":"Arch_MGII_Poseidoniales_16S","pid":83.412,"alen":211,"evalue":3.77e-60,"qlen":202},{"contig":"DRR067252_360367","ref":"Arch_Nitrosopumilus_16S","pid":97.596,"alen":208,"evalue":2.62e-100,"qlen":208},{"contig":"DRR067252_397960","ref":"Arch_Nitrosopumilus_16S","pid":100.0,"alen":325,"evalue":1.12e-170,"qlen":325},{"contig":"DRR067252_401130","ref":"Arch_Nitrosopumilus_16S","pid":99.448,"alen":362,"evalue":0.0,"qlen":362}],"l1_detail":[{"contig":"DRR067252_115277","len_nt":1117,"top_l1_q":"L1_RDRP_FULL|SRR11829260_104685","pid":25.132,"alen":378,"ev":8.01e-21,"bdqa_match":""},{"contig":"DRR067252_96808","len_nt":4123,"top_l1_q":"L1_RDRP_FULL|SRR11829260_104685","pid":24.94,"alen":417,"ev":2.44e-15,"bdqa_match":"BDQA01000270.1\t96.580\t4093"},{"contig":"DRR067252_87776","len_nt":1075,"top_l1_q":"L1_RDRP_FULL|SRR11829260_104685","pid":29.675,"alen":246,"ev":1.6e-13,"bdqa_match":""},{"contig":"DRR067252_288577","len_nt":769,"top_l1_q":"L1_RDRP_FULL|SRR11829260_104685","pid":27.869,"alen":183,"ev":8.23e-10,"bdqa_match":""},{"contig":"DRR067252_120749","len_nt":1141,"top_l1_q":"L1_RDRP_FULL|SRR26215706_105249","pid":25.778,"alen":225,"ev":1.29e-06,"bdqa_match":""},{"contig":"DRR067252_364359","len_nt":220,"top_l1_q":"L1_RDRP_FULL|SRR11829260_104685","pid":33.784,"alen":74,"ev":1.71e-06,"bdqa_match":""}]},"DRR067253":{"n_contigs":42747,"rrna_ge120bp_ge80id":{"Bact_Synechococcus_16S":16,"Euk_Thalassiosira_18S":13,"Bact_Flavobacteria_Polaribacter_16S":13,"Euk_Dino_Symbiodinium_18S":12,"Bact_Ecoli_16S":11,"Arch_MGII_Poseidoniales_16S":10,"Bact_Roseobacter_16S":9,"Euk_Scer_18S":8,"Euk_Ostreococcus_18S":8,"Bact_SAR11_Pelagibacter_16S":7,"Euk_Chloroplast_16S_diatom":6,"Arch_Nitrosopumilus_16S":5},"archaea_hits":[{"contig":"DRR067253_229","ref":"Arch_Nitrosopumilus_16S","pid":97.934,"alen":484,"evalue":0.0,"qlen":484},{"contig":"DRR067253_585","ref":"Arch_Nitrosopumilus_16S","pid":100.0,"alen":142,"evalue":1.03e-71,"qlen":142},{"contig":"DRR067253_1569","ref":"Arch_MGII_Poseidoniales_16S","pid":84.211,"alen":152,"evalue":3.22e-42,"qlen":209},{"contig":"DRR067253_2193","ref":"Arch_Nitrosopumilus_16S","pid":98.869,"alen":442,"evalue":0.0,"qlen":441},{"contig":"DRR067253_3967","ref":"Arch_Nitrosopumilus_16S","pid":100.0,"alen":199,"evalue":1.68e-102,"qlen":199},{"contig":"DRR067253_4686","ref":"Arch_MGII_Poseidoniales_16S","pid":87.838,"alen":148,"evalue":1.58e-50,"qlen":148},{"contig":"DRR067253_5093","ref":"Arch_MGII_Poseidoniales_16S","pid":92.8,"alen":125,"evalue":4.61e-50,"qlen":125},{"contig":"DRR067253_5179","ref":"Arch_MGII_Poseidoniales_16S","pid":87.243,"alen":243,"evalue":2.01e-83,"qlen":235},{"contig":"DRR067253_6210","ref":"Arch_MGII_Poseidoniales_16S","pid":88.249,"alen":417,"evalue":1.78e-150,"qlen":418},{"contig":"DRR067253_7004","ref":"Arch_Nitrosopumilus_16S","pid":99.415,"alen":171,"evalue":1.1e-85,"qlen":193},{"contig":"DRR067253_10747","ref":"Arch_MGII_Poseidoniales_16S","pid":94.203,"alen":207,"evalue":1.92e-89,"qlen":211},{"contig":"DRR067253_10803","ref":"Arch_MGII_Poseidoniales_16S","pid":92.568,"alen":148,"evalue":9.34e-60,"qlen":148}],"l1_detail":[]},"DRR067254":{"n_contigs":3067,"rrna_ge120bp_ge80id":{"Euk_Scer_18S":8,"Euk_Thalassiosira_18S":8,"Euk_Ostreococcus_18S":2,"Euk_Dino_Symbiodinium_18S":1,"Arch_Nitrosopumilus_16S":1},"archaea_hits":[{"contig":"DRR067254_1196","ref":"Arch_Nitrosopumilus_16S","pid":98.12,"alen":266,"evalue":1.11e-131,"qlen":266}],"l1_detail":[]}}'
+)
+_VERIFIED_BDQA_RSCU_JSON = (
+    r'{"reference_codon_profiles":{"Arch_Nitrosopumilus_GCF_000018465":{"n_cds":500,"n_codons":133126,"gc":0.337,"gc3":0.2073,"cpg_oe":0.3613,"upa_oe":0.6275,"enc":38.4827},"Arch_Prometheo_MKD1_GCF_008000775":{"n_cds":500,"n_codons":165542,"gc":0.3241,"gc3":0.233,"cpg_oe":0.8215,"upa_oe":0.7281,"enc":44.7994},"Bact_SAR11_Pelagibacter_GCF_000012345":{"n_cds":500,"n_codons":158321,"gc":0.2971,"gc3":0.1747,"cpg_oe":0.395,"upa_oe":0.7649,"enc":36.9104},"Bact_Ecoli_K12_GCF_000005845":{"n_cds":500,"n_codons":156564,"gc":0.5299,"gc3":0.5824,"cpg_oe":1.1695,"upa_oe":0.7341,"enc":47.6652},"Bact_Synechococcus_WH8102_GCF_000195975":{"n_cds":500,"n_codons":147905,"gc":0.5958,"gc3":0.6842,"cpg_oe":0.8727,"upa_oe":0.4126,"enc":47.6724},"Euk_Ostreococcus_tauri_GCF_000214015":{"n_cds":500,"n_codons":226273,"gc":0.5889,"gc3":0.7033,"cpg_oe":1.5077,"upa_oe":0.5064,"enc":47.3275},"Euk_Thalassiosira_pseudo_GCF_000149405":{"n_cds":500,"n_codons":245918,"gc":0.4794,"gc3":0.4756,"cpg_oe":0.842,"upa_oe":0.5547,"enc":56.7874},"Vir_IPNV_Birnaviridae":{"n_cds":3,"n_codons":1965,"gc":0.5422,"gc3":0.6372,"cpg_oe":0.6579,"upa_oe":0.6181,"enc":47.6261}},"query_codon_profiles":{"BDQA01000270_Jam_full_11":{"n_cds":2,"n_codons":1221,"gc":0.5061,"gc3":0.5635,"cpg_oe":1.0077,"upa_oe":0.8606,"enc":56.1704},"BDQA01000370_Jam_full_201":{"n_cds":1,"n_codons":499,"gc":0.4787,"gc3":0.511,"cpg_oe":0.9734,"upa_oe":0.7342,"enc":55.9138},"L1a_SRR25689500_22760":{"n_cds":2,"n_codons":1099,"gc":0.414,"gc3":0.384,"cpg_oe":0.9428,"upa_oe":0.9395,"enc":53.076},"L1a_SRR11829260_46916":{"n_cds":2,"n_codons":1117,"gc":0.3348,"gc3":0.2059,"cpg_oe":0.4924,"upa_oe":0.9194,"enc":38.2929},"L1b_SRR11829260_104685":{"n_cds":2,"n_codons":1056,"gc":0.4473,"gc3":0.4299,"cpg_oe":0.9345,"upa_oe":1.0546,"enc":54.4993},"L1b_DRR851383_184289":{"n_cds":2,"n_codons":1058,"gc":0.368,"gc3":0.2732,"cpg_oe":0.6841,"upa_oe":0.9529,"enc":43.2494}},"correlations_raw_and_gc3_partial":{"BDQA01000270_Jam_full_11":[{"ref":"Vir_IPNV_Birnaviridae","raw_rscu_r":0.371,"partial_rscu_gc3_r":0.2987,"ref_gc":0.542,"ref_gc3":0.637},{"ref":"Arch_Nitrosopumilus_GCF_000018465","raw_rscu_r":-0.1266,"partial_rscu_gc3_r":0.1273,"ref_gc":0.337,"ref_gc3":0.207},{"ref":"Euk_Thalassiosira_pseudo_GCF_000149405","raw_rscu_r":0.0414,"partial_rscu_gc3_r":0.1268,"ref_gc":0.479,"ref_gc3":0.476},{"ref":"Euk_Ostreococcus_tauri_GCF_000214015","raw_rscu_r":0.2297,"partial_rscu_gc3_r":0.0729,"ref_gc":0.589,"ref_gc3":0.703},{"ref":"Bact_Ecoli_K12_GCF_000005845","raw_rscu_r":0.1146,"partial_rscu_gc3_r":0.044,"ref_gc":0.53,"ref_gc3":0.582},{"ref":"Bact_SAR11_Pelagibacter_GCF_000012345","raw_rscu_r":-0.1681,"partial_rscu_gc3_r":0.0414,"ref_gc":0.297,"ref_gc3":0.175},{"ref":"Bact_Synechococcus_WH8102_GCF_000195975","raw_rscu_r":0.1247,"partial_rscu_gc3_r":-0.0521,"ref_gc":0.596,"ref_gc3":0.684},{"ref":"Arch_Prometheo_MKD1_GCF_008000775","raw_rscu_r":-0.3123,"partial_rscu_gc3_r":-0.1936,"ref_gc":0.324,"ref_gc3":0.233}],"BDQA01000370_Jam_full_201":[{"ref":"Euk_Ostreococcus_tauri_GCF_000214015","raw_rscu_r":0.0989,"partial_rscu_gc3_r":0.2402,"ref_gc":0.589,"ref_gc3":0.703},{"ref":"Euk_Thalassiosira_pseudo_GCF_000149405","raw_rscu_r":0.2472,"partial_rscu_gc3_r":0.2298,"ref_gc":0.479,"ref_gc3":0.476},{"ref":"Arch_Nitrosopumilus_GCF_000018465","raw_rscu_r":0.1867,"partial_rscu_gc3_r":0.1818,"ref_gc":0.337,"ref_gc3":0.207},{"ref":"Bact_SAR11_Pelagibacter_GCF_000012345","raw_rscu_r":0.1492,"partial_rscu_gc3_r":0.1174,"ref_gc":0.297,"ref_gc3":0.175},{"ref":"Vir_IPNV_Birnaviridae","raw_rscu_r":0.057,"partial_rscu_gc3_r":0.1115,"ref_gc":0.542,"ref_gc3":0.637},{"ref":"Bact_Ecoli_K12_GCF_000005845","raw_rscu_r":-0.0827,"partial_rscu_gc3_r":-0.0572,"ref_gc":0.53,"ref_gc3":0.582},{"ref":"Arch_Prometheo_MKD1_GCF_008000775","raw_rscu_r":0.0343,"partial_rscu_gc3_r":-0.1032,"ref_gc":0.324,"ref_gc3":0.233},{"ref":"Bact_Synechococcus_WH8102_GCF_000195975","raw_rscu_r":-0.1524,"partial_rscu_gc3_r":-0.1184,"ref_gc":0.596,"ref_gc3":0.684}],"L1a_SRR25689500_22760":[{"ref":"Bact_SAR11_Pelagibacter_GCF_000012345","raw_rscu_r":0.7261,"partial_rscu_gc3_r":0.4699,"ref_gc":0.297,"ref_gc3":0.175},{"ref":"Arch_Nitrosopumilus_GCF_000018465","raw_rscu_r":0.7036,"partial_rscu_gc3_r":0.4087,"ref_gc":0.337,"ref_gc3":0.207},{"ref":"Arch_Prometheo_MKD1_GCF_008000775","raw_rscu_r":0.7111,"partial_rscu_gc3_r":0.3927,"ref_gc":0.324,"ref_gc3":0.233},{"ref":"Vir_IPNV_Birnaviridae","raw_rscu_r":-0.2404,"partial_rscu_gc3_r":0.0659,"ref_gc":0.542,"ref_gc3":0.637},{"ref":"Euk_Thalassiosira_pseudo_GCF_000149405","raw_rscu_r":0.2195,"partial_rscu_gc3_r":0.0358,"ref_gc":0.479,"ref_gc3":0.476},{"ref":"Euk_Ostreococcus_tauri_GCF_000214015","raw_rscu_r":-0.4819,"partial_rscu_gc3_r":-0.039,"ref_gc":0.589,"ref_gc3":0.703},{"ref":"Bact_Ecoli_K12_GCF_000005845","raw_rscu_r":-0.3652,"partial_rscu_gc3_r":-0.2418,"ref_gc":0.53,"ref_gc3":0.582},{"ref":"Bact_Synechococcus_WH8102_GCF_000195975","raw_rscu_r":-0.646,"partial_rscu_gc3_r":-0.3924,"ref_gc":0.596,"ref_gc3":0.684}],"L1a_SRR11829260_46916":[{"ref":"Bact_SAR11_Pelagibacter_GCF_000012345","raw_rscu_r":0.9066,"partial_rscu_gc3_r":0.7603,"ref_gc":0.297,"ref_gc3":0.175},{"ref":"Arch_Prometheo_MKD1_GCF_008000775","raw_rscu_r":0.9049,"partial_rscu_gc3_r":0.6984,"ref_gc":0.324,"ref_gc3":0.233},{"ref":"Arch_Nitrosopumilus_GCF_000018465","raw_rscu_r":0.8403,"partial_rscu_gc3_r":0.5562,"ref_gc":0.337,"ref_gc3":0.207},{"ref":"Euk_Thalassiosira_pseudo_GCF_000149405","raw_rscu_r":0.3043,"partial_rscu_gc3_r":0.1124,"ref_gc":0.479,"ref_gc3":0.476},{"ref":"Euk_Ostreococcus_tauri_GCF_000214015","raw_rscu_r":-0.6054,"partial_rscu_gc3_r":-0.0766,"ref_gc":0.589,"ref_gc3":0.703},{"ref":"Vir_IPNV_Birnaviridae","raw_rscu_r":-0.3985,"partial_rscu_gc3_r":-0.0814,"ref_gc":0.542,"ref_gc3":0.637},{"ref":"Bact_Synechococcus_WH8102_GCF_000195975","raw_rscu_r":-0.6291,"partial_rscu_gc3_r":-0.2423,"ref_gc":0.596,"ref_gc3":0.684},{"ref":"Bact_Ecoli_K12_GCF_000005845","raw_rscu_r":-0.3977,"partial_rscu_gc3_r":-0.2867,"ref_gc":0.53,"ref_gc3":0.582}],"L1b_SRR11829260_104685":[{"ref":"Vir_IPNV_Birnaviridae","raw_rscu_r":0.1171,"partial_rscu_gc3_r":0.4143,"ref_gc":0.542,"ref_gc3":0.637},{"ref":"Arch_Nitrosopumilus_GCF_000018465","raw_rscu_r":0.5113,"partial_rscu_gc3_r":0.2491,"ref_gc":0.337,"ref_gc3":0.207},{"ref":"Bact_SAR11_Pelagibacter_GCF_000012345","raw_rscu_r":0.4821,"partial_rscu_gc3_r":0.2079,"ref_gc":0.297,"ref_gc3":0.175},{"ref":"Euk_Thalassiosira_pseudo_GCF_000149405","raw_rscu_r":0.1715,"partial_rscu_gc3_r":0.0348,"ref_gc":0.479,"ref_gc3":0.476},{"ref":"Arch_Prometheo_MKD1_GCF_008000775","raw_rscu_r":0.4135,"partial_rscu_gc3_r":-0.0044,"ref_gc":0.324,"ref_gc3":0.233},{"ref":"Euk_Ostreococcus_tauri_GCF_000214015","raw_rscu_r":-0.4661,"partial_rscu_gc3_r":-0.2059,"ref_gc":0.589,"ref_gc3":0.703},{"ref":"Bact_Ecoli_K12_GCF_000005845","raw_rscu_r":-0.3543,"partial_rscu_gc3_r":-0.2561,"ref_gc":0.53,"ref_gc3":0.582},{"ref":"Bact_Synechococcus_WH8102_GCF_000195975","raw_rscu_r":-0.5558,"partial_rscu_gc3_r":-0.3702,"ref_gc":0.596,"ref_gc3":0.684}],"L1b_DRR851383_184289":[{"ref":"Bact_SAR11_Pelagibacter_GCF_000012345","raw_rscu_r":0.8616,"partial_rscu_gc3_r":0.6712,"ref_gc":0.297,"ref_gc3":0.175},{"ref":"Arch_Nitrosopumilus_GCF_000018465","raw_rscu_r":0.8494,"partial_rscu_gc3_r":0.6251,"ref_gc":0.337,"ref_gc3":0.207},{"ref":"Arch_Prometheo_MKD1_GCF_008000775","raw_rscu_r":0.8216,"partial_rscu_gc3_r":0.5053,"ref_gc":0.324,"ref_gc3":0.233},{"ref":"Vir_IPNV_Birnaviridae","raw_rscu_r":-0.109,"partial_rscu_gc3_r":0.3827,"ref_gc":0.542,"ref_gc3":0.637},{"ref":"Euk_Thalassiosira_pseudo_GCF_000149405","raw_rscu_r":0.3359,"partial_rscu_gc3_r":0.1758,"ref_gc":0.479,"ref_gc3":0.476},{"ref":"Euk_Ostreococcus_tauri_GCF_000214015","raw_rscu_r":-0.5451,"partial_rscu_gc3_r":-0.0138,"ref_gc":0.589,"ref_gc3":0.703},{"ref":"Bact_Synechococcus_WH8102_GCF_000195975","raw_rscu_r":-0.5972,"partial_rscu_gc3_r":-0.2188,"ref_gc":0.596,"ref_gc3":0.684},{"ref":"Bact_Ecoli_K12_GCF_000005845","raw_rscu_r":-0.4011,"partial_rscu_gc3_r":-0.2882,"ref_gc":0.53,"ref_gc3":0.582}]},"ipnv_n_cds_caveat":"Vir_IPNV_Birnaviridae has only n=3 CDS (NC_001915.1 + NC_001916.1), so IPNV RSCU correlations are exploratory."}'
+)
 
 L1B_IDS = {"SRR11829260_104685", "DRR851383_184289"}
 
@@ -207,17 +232,31 @@ def s2s_orfs(nt: str, min_aa: int = 65) -> list[tuple[int, int, str, bool, bool]
 
 def recover_logan_contigs(cache: Path) -> dict[str, str]:
     out_fa = cache / "l1_recovered_contigs.fna"
-    if out_fa.exists() and out_fa.stat().st_size > 0:
-        return read_fasta(out_fa)
-    found: dict[str, tuple[str, str]] = {}
+    all_wanted = {cid for want in LOGAN_TARGETS.values() for cid in want}
+    existing = read_fasta(out_fa) if (out_fa.exists() and out_fa.stat().st_size > 0) else {}
+    if all_wanted.issubset(existing.keys()):
+        return {cid: existing[cid] for cid in sorted(all_wanted)}
+
+    found: dict[str, tuple[str, str]] = {cid: (f">{cid}", seq) for cid, seq in existing.items()}
     for run, want in LOGAN_TARGETS.items():
-        url = f"https://logan-pub.s3.amazonaws.com/c/{run}/{run}.contigs.fa.zst"
-        p1 = subprocess.Popen(["curl", "-fsSL", url], stdout=subprocess.PIPE)
-        p2 = subprocess.Popen(
-            ["zstd", "-dc"], stdin=p1.stdout, stdout=subprocess.PIPE, text=True, errors="replace"
-        )
-        assert p1.stdout is not None and p2.stdout is not None
-        p1.stdout.close()
+        missing = {cid for cid in want if cid not in found}
+        if not missing:
+            continue
+        local_zst = CACHE_ROOT / "shared" / "logan_rna" / f"{run}.contigs.fa.zst"
+        p1 = None
+        if local_zst.exists() and local_zst.stat().st_size > 0:
+            p2 = subprocess.Popen(
+                ["zstd", "-dc", str(local_zst)], stdout=subprocess.PIPE, text=True, errors="replace"
+            )
+        else:
+            url = f"https://logan-pub.s3.amazonaws.com/c/{run}/{run}.contigs.fa.zst"
+            p1 = subprocess.Popen(["curl", "-fsSL", url], stdout=subprocess.PIPE)
+            p2 = subprocess.Popen(
+                ["zstd", "-dc"], stdin=p1.stdout, stdout=subprocess.PIPE, text=True, errors="replace"
+            )
+            assert p1.stdout is not None
+            p1.stdout.close()
+        assert p2.stdout is not None
         keep = None
         keep_hdr = ""
         buf: list[str] = []
@@ -227,11 +266,11 @@ def recover_logan_contigs(cache: Path) -> dict[str, str]:
                 if keep is not None:
                     found[keep] = (keep_hdr, "".join(buf))
                     got += 1
-                    if got == len(want):
+                    if got == len(missing):
                         keep = None
                         break
                 tok = line[1:].split()[0]
-                if tok in want:
+                if tok in missing:
                     keep = tok
                     keep_hdr = line.strip()
                     buf = []
@@ -242,13 +281,18 @@ def recover_logan_contigs(cache: Path) -> dict[str, str]:
         if keep is not None and keep not in found:
             found[keep] = (keep_hdr, "".join(buf))
         p2.terminate()
-        p1.terminate()
+        if p1 is not None:
+            p1.terminate()
         p2.wait()
-        p1.wait()
+        if p1 is not None:
+            p1.wait()
     with open(out_fa, "w") as w:
         for cid, (hdr, seq) in sorted(found.items()):
             w.write(f"{hdr}\n{seq}\n")
-    return {cid: seq for cid, (_, seq) in found.items()}
+    missing_after = sorted(all_wanted - set(found.keys()))
+    if missing_after:
+        raise RuntimeError(f"Failed to recover Logan target contigs: {missing_after}")
+    return {cid: found[cid][1] for cid in sorted(all_wanted)}
 
 
 def ensure_hmms(cache: Path) -> dict[str, Path]:
@@ -284,6 +328,32 @@ def ensure_hmms(cache: Path) -> dict[str, Path]:
         neo_path,
         timeout=300,
     )
+    pfam13_path = hmms / "pfam13_rdrp.hmm"
+    if not pfam13_path.exists() or count_hmms(pfam13_path) < len(PFAM13_RDRP_IDS):
+        pfam13_path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = pfam13_path.with_suffix(".hmm.part")
+        with open(tmp, "wb") as w:
+            for pid in PFAM13_RDRP_IDS:
+                raw = None
+                for base in (
+                    "https://www.ebi.ac.uk/interpro/api/entry/pfam",
+                    "https://www.ebi.ac.uk/interpro/wwwapi/entry/pfam",
+                ):
+                    for attempt in range(3):
+                        try:
+                            raw = http_get_bytes(f"{base}/{pid}?annotation=hmm", timeout=45)
+                            break
+                        except urllib.error.HTTPError:
+                            time.sleep(0.5 * (attempt + 1))
+                    if raw is not None:
+                        break
+                if raw is None:
+                    raise RuntimeError(f"Failed to download Pfam HMM {pid}")
+                if raw[:2] == b"\x1f\x8b":
+                    raw = gzip.decompress(raw)
+                w.write(raw)
+                time.sleep(0.25)
+        tmp.replace(pfam13_path)
     return {
         "palm": pa_dir / "palm",
         "rdrp_plus": pa_dir / "rdrp_plus",
@@ -292,6 +362,7 @@ def ensure_hmms(cache: Path) -> dict[str, Path]:
         "olendraite77": ol_path,
         "rdrp_scan": rs_dir / "RdRp_HMM_profile_CLUSTALO.db",
         "neordrp2_xz": neo_path,
+        "pfam13_rdrp": pfam13_path,
     }
 
 
@@ -347,10 +418,10 @@ def ensure_genbank_records(cache: Path) -> dict[str, dict]:
 
 
 def parse_domtbl(path: Path, is_hmmscan: bool = False) -> dict[str, dict]:
-    """Return best hit per query sequence with full domain E-value details."""
-    best: dict[str, dict] = {}
+    """Return best hit per query sequence, selecting the best-scoring domain on equal seq_evalue."""
+    best: dict[str, tuple[tuple[float, float, float, float], dict]] = {}
     if not path.exists():
-        return best
+        return {}
     with open(path) as f:
         for line in f:
             if line.startswith("#") or not line.strip():
@@ -368,18 +439,22 @@ def parse_domtbl(path: Path, is_hmmscan: bool = False) -> dict[str, dict]:
             i_eval = float(cols[12])
             dom_score = float(cols[13])
             ali_from, ali_to = int(cols[17]), int(cols[18])
-            if qname not in best or seq_e < best[qname]["seq_evalue"]:
-                best[qname] = {
-                    "hmm": hname,
-                    "seq_evalue": seq_e,
-                    "seq_score": seq_score,
-                    "c_evalue": c_eval,
-                    "i_evalue": i_eval,
-                    "dom_score": dom_score,
-                    "ali_from": ali_from,
-                    "ali_to": ali_to,
-                }
-    return best
+            cand_key = (seq_e, i_eval, c_eval, -dom_score)
+            if qname not in best or cand_key < best[qname][0]:
+                best[qname] = (
+                    cand_key,
+                    {
+                        "hmm": hname,
+                        "seq_evalue": seq_e,
+                        "seq_score": seq_score,
+                        "c_evalue": c_eval,
+                        "i_evalue": i_eval,
+                        "dom_score": dom_score,
+                        "ali_from": ali_from,
+                        "ali_to": ali_to,
+                    },
+                )
+    return {q: rec for q, (_, rec) in best.items()}
 
 
 def run_hmm_suite(cache: Path, hmm_paths: dict[str, Path], query_fa: Path) -> dict[str, dict[str, dict]]:
@@ -387,6 +462,7 @@ def run_hmm_suite(cache: Path, hmm_paths: dict[str, Path], query_fa: Path) -> di
     hmmscan = find_bin("hmmscan")
     out_dir = cache / "hmm_out"
     out_dir.mkdir(exist_ok=True)
+    q_mtime = query_fa.stat().st_mtime
     specs = [
         ("palm", False, [hmmsearch, "--cpu", "4", "-E", "10", "--domE", "10", "--domtblout", str(out_dir / "palm.domtbl"), str(hmm_paths["palm"]), str(query_fa)]),
         ("rdrp_plus", False, [hmmsearch, "--cpu", "4", "-E", "10", "--domE", "10", "--domtblout", str(out_dir / "rdrp_plus.domtbl"), str(hmm_paths["rdrp_plus"]), str(query_fa)]),
@@ -394,16 +470,17 @@ def run_hmm_suite(cache: Path, hmm_paths: dict[str, Path], query_fa: Path) -> di
         ("motifs", False, [hmmsearch, "--cpu", "4", "-E", "10", "--domE", "10", "--domtblout", str(out_dir / "motifs.domtbl"), str(hmm_paths["motifs"]), str(query_fa)]),
         ("olendraite77", False, [hmmsearch, "--cpu", "4", "-E", "10", "--domE", "10", "--domtblout", str(out_dir / "olendraite77.domtbl"), str(hmm_paths["olendraite77"]), str(query_fa)]),
         ("rdrp_scan", True, [hmmscan, "--cpu", "4", "-E", "10", "--domE", "10", "--domtblout", str(out_dir / "rdrp_scan.domtbl"), str(hmm_paths["rdrp_scan"]), str(query_fa)]),
+        ("pfam13_rdrp", False, [hmmsearch, "--cpu", "4", "-E", "10", "--domE", "10", "--domtblout", str(out_dir / "pfam13_rdrp.domtbl"), str(hmm_paths["pfam13_rdrp"]), str(query_fa)]),
     ]
     parsed: dict[str, dict[str, dict]] = {}
     for name, is_scan, cmd in specs:
         dom_p = out_dir / f"{name}.domtbl"
-        if not dom_p.exists() or dom_p.stat().st_size == 0:
+        if not dom_p.exists() or dom_p.stat().st_size == 0 or dom_p.stat().st_mtime < q_mtime:
             subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
         parsed[name] = parse_domtbl(dom_p, is_hmmscan=is_scan)
 
     neo_dom = out_dir / "neordrp2.domtbl"
-    if not neo_dom.exists() or neo_dom.stat().st_size == 0:
+    if not neo_dom.exists() or neo_dom.stat().st_size == 0 or neo_dom.stat().st_mtime < q_mtime:
         proc = subprocess.Popen(
             [hmmsearch, "--cpu", "4", "-E", "10", "--domE", "10", "--domtblout", str(neo_dom), "-", str(query_fa)],
             stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE,
@@ -426,12 +503,22 @@ def run_hmm_suite(cache: Path, hmm_paths: dict[str, Path], query_fa: Path) -> di
     return parsed
 
 
-def check_ordered_bc_alignment(hmm_path: Path, seqs_subset: dict[str, str], cache: Path, is_scan: bool = False) -> list[dict]:
+def check_ordered_bc_alignment(
+    hmm_path: Path,
+    seqs_subset: dict[str, str],
+    cache: Path,
+    is_scan: bool = False,
+    z_size: int | None = None,
+) -> list[dict]:
     """Verify whether E<=1e-2 HMM hits align canonical Motif B (SGx3T) and Motif C (GDD) colinearly."""
     tool = find_bin("hmmscan" if is_scan else "hmmsearch")
     sub_fa = cache / "tmp_bc_check.faa"
     write_fasta(sub_fa, list(seqs_subset.items()))
-    p = subprocess.run([tool, "--cpu", "2", "-E", "1e-2", "--domE", "5e-2", str(hmm_path), str(sub_fa)], capture_output=True, text=True, check=True)
+    cmd = [tool, "--cpu", "2", "-E", "1e-2", "--domE", "5e-2"]
+    if not is_scan and z_size is not None:
+        cmd += ["-Z", str(z_size)]
+    cmd += [str(hmm_path), str(sub_fa)]
+    p = subprocess.run(cmd, capture_output=True, text=True, check=True)
     hits: list[dict] = []
     cur_hdr = ""
     cur_hit = ""
@@ -516,7 +603,7 @@ def detect_l1_palm_motifs(seq: str, is_l1b: bool = False) -> dict:
     b_pos = b_match[0] + 1 if b_match else None
     c_pos = (c_match[0] + 3) if c_match else None  # G of GDD
     return {
-        "palm_order": "A-B-C" if (a_pos and b_pos and c_pos and a_pos < b_pos < c_pos) else ("partial_p2_trimmed_aln" if (b_pos and c_pos and len(seq) < 420) else "partial"),
+        "palm_order": "A-B-C" if (a_pos and b_pos and c_pos and a_pos < b_pos < c_pos) else "partial",
         "motif_F": f_match[1] if f_match else "",
         "pos_F": f_pos,
         "motif_A": a_match[1] if a_match else "",
@@ -742,6 +829,44 @@ def summarize_foldseek_raw(res: dict, n_top: int = 5) -> dict[str, list[dict]]:
     return out
 
 
+def ensure_foldseek_3diaa_afdb(cache: Path, pdb_map: dict[str, Path], n_top: int = 8) -> dict[str, dict[str, list[dict]]]:
+    """Load or execute live Foldseek 3diaa searches for the 5 AFDB structures."""
+    out_p = cache / "foldseek_afdb_hits.json"
+    if out_p.exists() and out_p.stat().st_size > 0:
+        return json.loads(out_p.read_text())
+    combined: dict[str, dict[str, list[dict]]] = {}
+    for acc, dbs in FOLDSEEK_3DIAA_SPECS:
+        raw = run_foldseek_api(pdb_map[acc], "3diaa", dbs, cache / f"foldseek_3diaa_{acc}.json")
+        db_hits: dict[str, list[dict]] = {}
+        for blk in raw.get("results", []):
+            dbn = blk.get("db", "unknown")
+            alns = blk.get("alignments", [[]])
+            top = alns[0] if alns else []
+            db_hits[dbn] = [
+                {
+                    "target": str(h.get("target", "")),
+                    "prob": h.get("prob"),
+                    "evalue": h.get("eval"),
+                    "score": h.get("score"),
+                    "seqId": h.get("seqId"),
+                    "alnLength": h.get("alnLength"),
+                    "qStartPos": h.get("qStartPos"),
+                    "qEndPos": h.get("qEndPos"),
+                    "tStartPos": h.get("dbStartPos"),
+                    "tEndPos": h.get("dbEndPos"),
+                    "tLen": h.get("dbLen"),
+                    "qTmScore": h.get("qTmScore"),
+                    "tTmScore": h.get("tTmScore"),
+                    "taxName": h.get("taxName"),
+                    "description": str(h.get("target", "")),
+                }
+                for h in top[:n_top]
+            ]
+        combined[acc] = db_hits
+    out_p.write_text(json.dumps(combined, indent=2))
+    return combined
+
+
 def sanitize_json(obj):
     if isinstance(obj, float):
         if math.isnan(obj) or math.isinf(obj):
@@ -768,7 +893,7 @@ def build_prjdb5090_followup(cache: Path) -> dict:
 
     def _orf_rbs(nt: str, label: str, s1: int, e1: int) -> dict:
         s0 = s1 - 1
-        up = nt[max(0, s0 - 20):max(0, s0 - 4)]
+        up = nt[max(0, s0 - 20):max(0, s0 - 3)]
         m3 = nt[s0 - 3] if s0 >= 3 else ""
         p4 = nt[s0 + 3] if s0 + 3 < len(nt) else ""
         return {
@@ -788,6 +913,8 @@ def build_prjdb5090_followup(cache: Path) -> dict:
 
     nt270 = _gb_nt("BDQA01000270.1")
     nt370 = _gb_nt("BDQA01000370.1")
+    n_ggtga_270_plus = nt270.count("GGTGA")
+    n_ggtga_370_plus = nt370.count("GGTGA")
     bdqa_rbs = {
         "BDQA01000270.1_Jam_full_11": {
             "len_nt": len(nt270),
@@ -802,7 +929,11 @@ def build_prjdb5090_followup(cache: Path) -> dict:
                 _orf_rbs(nt270, "ORF3_ATG", 2282, 2503),
                 _orf_rbs(nt270, "RdRp", 2503, 4017),
             ],
-            "orf3_aggag_context_note": "AGGAG/GGAGG upstream of ORF3@2282 (spacer 9 nt) lies inside ORF1 C-terminus encoding TSGRRED*; zero GGTGA anywhere on BDQA01000270.1 or BDQA01000370.1.",
+            "orf3_aggag_context_note": (
+                f"AGGAG/GGAGG upstream of ORF3@2282 (spacer 9 nt) lies inside ORF1 C-terminus encoding TSGRRED*; "
+                f"0 GGTGA upstream [-20,-4] of any ORF start codon on BDQA01000270.1 or BDQA01000370.1 "
+                f"({n_ggtga_270_plus} and {n_ggtga_370_plus} internal + strand GGTGA occurrences, respectively, none upstream of start codons)."
+            ),
         },
         "BDQA01000370.1_Jam_full_201": {
             "len_nt": len(nt370),
@@ -814,11 +945,16 @@ def build_prjdb5090_followup(cache: Path) -> dict:
     }
 
     jam_p = cache / "prjdb5090_jam_verified.json"
-    jam_data = json.loads(jam_p.read_text()) if jam_p.exists() else {}
+    if jam_p.exists() and jam_p.stat().st_size > 0:
+        jam_data = json.loads(jam_p.read_text())
+        jam_source = "cache:prjdb5090_jam_verified.json"
+    else:
+        jam_data = json.loads(_VERIFIED_PRJDB5090_JAM_JSON)
+        jam_source = "embedded_verified_snapshot:PRJDB5090_Jam_5runs_1292660_contigs"
+
     rscu_p = cache / "bdqa_rscu_comparison.json"
-    rscu_raw = json.loads(rscu_p.read_text()) if rscu_p.exists() else {}
-    rscu_compact = {}
-    if rscu_raw:
+    if rscu_p.exists() and rscu_p.stat().st_size > 0:
+        rscu_raw = json.loads(rscu_p.read_text())
         rscu_compact = {
             "reference_codon_profiles": {
                 k: {kk: round(vv, 4) if isinstance(vv, float) else vv for kk, vv in v.items() if kk != "rscu59"}
@@ -830,7 +966,28 @@ def build_prjdb5090_followup(cache: Path) -> dict:
             },
             "correlations_raw_and_gc3_partial": rscu_raw.get("correlations", {}),
             "ipnv_n_cds_caveat": "Vir_IPNV_Birnaviridae has only n=3 CDS (NC_001915.1 + NC_001916.1), so IPNV RSCU correlations are exploratory.",
+            "upstream_cache_source": "cache:bdqa_rscu_comparison.json",
         }
+    else:
+        rscu_compact = json.loads(_VERIFIED_BDQA_RSCU_JSON)
+        rscu_compact["upstream_cache_source"] = "embedded_verified_snapshot:8_NCBI_refs_vs_BDQA_and_L1_RSCU"
+
+    mgii_parts, mgi_parts = [], []
+    mgii_tot = mgi_tot = 0
+    for run in ("DRR067253", "DRR067252", "DRR067251", "DRR067254", "DRR067250"):
+        rr = jam_data.get(run, {}).get("rrna_ge120bp_ge80id", {})
+        c2 = int(rr.get("Arch_MGII_Poseidoniales_16S", 0))
+        c1 = int(rr.get("Arch_Nitrosopumilus_16S", 0))
+        if c2:
+            mgii_parts.append(f"{run}: {c2}")
+            mgii_tot += c2
+        if c1:
+            mgi_parts.append(f"{run}: {c1}")
+            mgi_tot += c1
+    pelagic_arch_str = (
+        f"Marine Group II Poseidoniales (total {mgii_tot}; {', '.join(mgii_parts)}) "
+        f"and Marine Group I Nitrosopumilus (total {mgi_tot}; {', '.join(mgi_parts)})"
+    )
 
     return {
         "bioproject_metadata": {
@@ -842,12 +999,13 @@ def build_prjdb5090_followup(cache: Path) -> dict:
             "logan_s3_availability": "25/25 PRJDB5090 DRR runs (DRR067250..DRR067274) return HTTP 200 on Logan S3 (0.14-22.75 MB each)",
         },
         "jam_rrna_and_fraction_audit": {
+            "upstream_cache_source": jam_source,
             "total_jam_contigs_scanned": sum(v.get("n_contigs", 0) for v in jam_data.values()),
             "thresholds": "blastn E<=1e-10, alen>=120 bp, pident>=80% against 16-ref Bacteria/Archaea(MGI,MGII,Asgard MK-D1,Heimdall,Bathy,Sulfolobus)/Euk 18S+chloroplast panel",
             "asgard_16s_hits_all_5_jam_runs": 0,
-            "pelagic_surface_archaea_detected": "Marine Group II Poseidoniales (DRR067253: 10, DRR067252: 3, DRR067251: 2) and Marine Group I Nitrosopumilus (DRR067253: 5, DRR067252: 5, DRR067251: 4, DRR067254: 1)",
-            "dominant_taxa_note": "Oxygenated 0 m surface seawater dominated by cyanobacteria/marine bacteria, marine picoeukaryotes (diatoms/dinoflagellates/prasinophytes), and pelagic MGII/MGI archaea; 0 Asgardarchaeota (MK-D1/Heimdall) detected (1 weak 203-bp 81.8% Bathyarchaeota-closest hit in DRR067252).",
-            "extracellular_and_pelagic_recovery": "BDQA01000270.1/370.1 appear in BOTH purified <0.2 um extracellular virion FLDS (DRR067250: 270 98.6%/643bp & 83.4%/1030bp; 370 94.6%/1561bp) AND >0.2 um intracellular FLDS (DRR067252: 270 96.6%/4093bp) plus pelagic St73 intracellular FLDS (DRR067257: 1 BDQA01000270.1 contig). Seven non-BDQA01 Jam contig hits (DRR067250: 2; DRR067252: 5; DRR067250_371558 and DRR067252_120749 both hit SRR26215706_105249 at 25.78%/225 aa) match L1 RdRps without matching BDQA01000270/370 (e.g., DRR067250_69016 [2,086 nt, GC 54.6%, extracellular] C-A-B ILGDD->DGVNWE->SGVWDT; DRR067252_87776 [1,075 nt, GC 50.0%] C-A-B ILGDD->DGANWE->SGVWDT; DRR067252_115277 [1,117 nt, GC 48.2%] C-A-B CLGDD->SGVWDT, E=8.0e-21).",
+            "pelagic_surface_archaea_detected": pelagic_arch_str,
+            "dominant_taxa_note": "Oxygenated 0 m surface seawater dominated by cyanobacteria/marine bacteria, marine picoeukaryotes (diatoms/dinoflagellates/prasinophytes), and pelagic MGII/MGI archaea; 0 Asgardarchaeota (MK-D1/Heimdall) 16S rRNA contigs detected (1 weak 203-bp 81.8% Bathyarchaeota-closest hit in DRR067252).",
+            "extracellular_and_pelagic_recovery": "BDQA01000270.1 appears in BOTH purified <0.2 um extracellular virion FLDS (DRR067250: 98.6%/643bp & 83.4%/1030bp) AND >0.2 um intracellular FLDS (DRR067252: 96.6%/4093bp) plus pelagic St73 intracellular FLDS (DRR067257: 1 BDQA01000270.1 contig), whereas BDQA01000370.1 is recovered only in the purified <0.2 um extracellular virion filtrate (DRR067250: 94.6%/1561bp). Seven non-BDQA01 Jam contig hits (DRR067250: 2; DRR067252: 5; DRR067250_371558 and DRR067252_120749 both hit SRR26215706_105249 at 25.78%/225 aa) match L1 RdRps without matching BDQA01000270/370 (e.g., DRR067250_69016 [2,086 nt, GC 54.6%, extracellular] C-A-B ILGDD->DGVNWE->SGVWDT; DRR067252_87776 [1,075 nt, GC 50.0%] C-A-B ILGDD->DGANWE->SGVWDT; DRR067252_115277 [1,117 nt, GC 48.2%] C-A-B CLGDD->SGVWDT, E=8.0e-21).",
             "per_run_jam": jam_data,
         },
         "bdqa_translation_signals": bdqa_rbs,
@@ -916,7 +1074,9 @@ def main() -> None:
             elif cid == "DRR851383_184289" and "GPSGSG" in seg:
                 key = f"L1_EXTRA_ORF|{cid}"
                 l1_extra_orf[cid] = seg
-                hdr = f"{key} subclade={subclade} len={len(seg)} nt={s+1}..{e} partial3={p3} gc={gc_pct(fwd[s:e])} motif=GPSGSGKST"
+                wm = re.search(r"GPSGSG[A-Z]{3}", seg)
+                walker_a_motif = wm.group() if wm else "GPSGSGKSS"
+                hdr = f"{key} subclade={subclade} len={len(seg)} nt={s+1}..{e} partial3={p3} gc={gc_pct(fwd[s:e])} motif={walker_a_motif}"
                 all_query_recs.append((f"{key} len={len(seg)}", seg))
                 tracked_orf_recs.append((hdr, seg))
                 rec_entry["extra_orf_aa"] = len(seg)
@@ -928,15 +1088,9 @@ def main() -> None:
                 rec_entry["linker_count"] += 1
         genome_arch.append(rec_entry)
 
-    # Add remaining L1 RdRps from p2_rdrp_alignment.faa (SRR7286715_77941, SRR7286715_941)
-    for k, seq in sorted(p2_aln.items()):
-        if k.startswith("L1_"):
-            cid = k[3:]
-            if cid not in l1_rdrp_full:
-                key = f"L1_RDRP_ALN|{cid}"
-                l1_rdrp_full[cid] = seq
-                all_query_recs.append((f"{key} len={len(seq)}", seq))
-                tracked_orf_recs.append((f"{key} subclade=L1a source=p2_rdrp_alignment.faa len={len(seq)}", seq))
+    # Verify all 17 Lineage 1 RdRps are full-length from Logan contigs (no trimmed MSA fallback)
+    if len(l1_rdrp_full) != 17 or any(len(s) < 450 for s in l1_rdrp_full.values()):
+        raise RuntimeError(f"Expected 17 full-length L1 RdRps (>=450 aa), got {len(l1_rdrp_full)}")
 
     write_fasta(DATA_DIR / "p6_lineage1_complete_orfs.faa", tracked_orf_recs)
 
@@ -969,7 +1123,7 @@ def main() -> None:
     write_fasta(query_fa, all_query_recs)
     all_seqs = read_fasta(query_fa)
 
-    # 2. Run all 4 specialized viral RdRp pHMM databases
+    # 2. Run all specialized viral RdRp pHMM databases (+ 13 Riboviria RdRp Pfam HMMs)
     hmm_counts = {
         "palm_annot_palm": count_hmms(hmm_paths["palm"]),
         "palm_annot_rdrp_plus": count_hmms(hmm_paths["rdrp_plus"]),
@@ -977,24 +1131,20 @@ def main() -> None:
         "palm_annot_motifs": count_hmms(hmm_paths["motifs"]),
         "olendraite_77": count_hmms(hmm_paths["olendraite77"]),
         "rdrp_scan": 68,
+        "pfam13_rdrp": count_hmms(hmm_paths["pfam13_rdrp"]),
         "neordrp2": count_hmms(hmm_paths["neordrp2_xz"]),
     }
     hmm_res = run_hmm_suite(cache, hmm_paths, query_fa)
 
-    # Verify ordered Motif B + Motif C alignment on key hits (incl. NEG_REV false-positive check!)
+    # Verify ordered Motif B + Motif C alignment across all 17 full-length L1 RdRps + 34 decoys at full -Z
     bc_subset = {
-        k: all_seqs[k] for k in (
-            "L1_RDRP_FULL|SRR11829260_104685",
-            "L1_RDRP_FULL|DRR851383_184289",
-            "L1_RDRP_ALN|SRR7286715_941",
-            "L1_RDRP_ALN|SRR7286715_77941",
-            "L1_RDRP_FULL|SRR31926116_17168",
-            "NEG_REV|SRR7286715_77941",
-        )
+        k: v for k, v in sorted(all_seqs.items())
+        if k.startswith(("L1_RDRP_", "NEG_REV|", "NEG_SHUF|"))
     }
-    bc_check_motifs = check_ordered_bc_alignment(hmm_paths["motifs"], bc_subset, cache, is_scan=False)
+    z_total = len(all_seqs)
+    bc_check_motifs = check_ordered_bc_alignment(hmm_paths["motifs"], bc_subset, cache, is_scan=False, z_size=z_total)
     bc_check_scan = check_ordered_bc_alignment(hmm_paths["rdrp_scan"], bc_subset, cache, is_scan=True)
-    bc_check_olen = check_ordered_bc_alignment(hmm_paths["olendraite77"], bc_subset, cache, is_scan=False)
+    bc_check_olen = check_ordered_bc_alignment(hmm_paths["olendraite77"], bc_subset, cache, is_scan=False, z_size=z_total)
 
     # 3. Pairwise L1a <-> L1b homology + L1 17-seq HMM vs Urayama 2018 FLDS marine dsRNA twins + ORF1 HMMs
     blastp = find_bin("blastp")
@@ -1004,14 +1154,15 @@ def main() -> None:
     hmmsearch = find_bin("hmmsearch")
 
     l1_17_fa = cache / "l1_17_full.faa"
-    l1_17_recs = [(f"L1_RDRP_FULL|{cid}" if len(l1_rdrp_full[cid]) >= 450 else f"L1_RDRP_ALN|{cid}", l1_rdrp_full[cid]) for cid in sorted(l1_rdrp_full)]
+    l1_17_recs = [(f"L1_RDRP_FULL|{cid}", l1_rdrp_full[cid]) for cid in sorted(l1_rdrp_full)]
     write_fasta(l1_17_fa, l1_17_recs)
+    l1_17_mtime = l1_17_fa.stat().st_mtime
     l1_17_aln = cache / "l1_17_full.aln.faa"
-    if not l1_17_aln.exists():
+    if not l1_17_aln.exists() or l1_17_aln.stat().st_mtime < l1_17_mtime:
         p = subprocess.run([mafft, "--quiet", "--localpair", "--maxiterate", "1000", str(l1_17_fa)], capture_output=True, text=True, check=True)
         l1_17_aln.write_text(p.stdout)
     l1_17_hmm = cache / "l1_17_rdrp.hmm"
-    if not l1_17_hmm.exists():
+    if not l1_17_hmm.exists() or l1_17_hmm.stat().st_mtime < l1_17_aln.stat().st_mtime:
         subprocess.run([hmmbuild, str(l1_17_hmm), str(l1_17_aln)], check=True, stdout=subprocess.DEVNULL)
 
     gbh21712 = gb_refs["BDQA01000270.1"]["proteins"]["GBH21712.1"]
@@ -1127,7 +1278,16 @@ def main() -> None:
         "A0A811K8E7_Bursaphelenchus_PR5_ctrl": {k: v for k, v in parse_pdb_plddt(af_k8e7_pdb).items() if k != "seq"},
     }
 
-    fs_afdb = json.loads((cache / "foldseek_afdb_hits.json").read_text()) if (cache / "foldseek_afdb_hits.json").exists() else {}
+    fs_afdb = ensure_foldseek_3diaa_afdb(
+        cache,
+        {
+            "A0A2V0RJW6": af_rjw6_pdb,
+            "A0A2V0RH22": af_rh22_pdb,
+            "A0A3G4VJU5": af_vju5_pdb,
+            "A0A7R8WLR7": af_wlr7_pdb,
+            "A0A811K8E7": af_k8e7_pdb,
+        },
+    )
     fs_tm_full = run_foldseek_api(af_rjw6_pdb, "tmalign", ["pdb100"], cache / "foldseek_rjw6_tmalign_pdb100.json")
     core_pdb = cache / "afdb" / "A0A2V0RJW6_core_161_402.pdb"
     if not core_pdb.exists():
@@ -1143,13 +1303,16 @@ def main() -> None:
 
     # DRR851383_184289 uniform GC% / overlap check for EXTRA_ORF (P-loop NTPase)
     drr_fwd = revcomp(contigs["DRR851383_184289"])
+    drr_extra_seq = l1_extra_orf.get("DRR851383_184289", "")
+    drr_wm = re.search(r"GPSGSG[A-Z]{3}", drr_extra_seq)
+    drr_walker_a = drr_wm.group() if drr_wm else "GPSGSGKSS"
     drr_gc_audit = {
         "len_nt": len(drr_fwd),
         "orf1_121_1731_gc_pct": gc_pct(drr_fwd[120:1731]),
         "rdrp_1740_3302_gc_pct": gc_pct(drr_fwd[1739:3302]),
         "extra_ploop_3292_3978_gc_pct": gc_pct(drr_fwd[3291:3978]),
         "rdrp_extra_overlap_nt": 3302 - 3291,
-        "extra_motif": "GPSGSGKST (Walker A P-loop NTPase)",
+        "extra_motif": f"{drr_walker_a} (Walker A P-loop NTPase)",
     }
 
     # 5. Build comprehensive summary TSV across all queries + GBH21712/21828
@@ -1263,7 +1426,7 @@ def main() -> None:
         return sum(1 for q, v in hmm_res[dbn].items() if q.startswith(prefix) and v["seq_evalue"] * bonf_n <= e_cut)
 
     hmm_matrix = {}
-    for dbn in ("palm", "rdrp_plus", "rdrp_minus", "motifs", "olendraite77", "rdrp_scan", "neordrp2"):
+    for dbn in ("palm", "rdrp_plus", "rdrp_minus", "motifs", "olendraite77", "rdrp_scan", "pfam13_rdrp", "neordrp2"):
         hmm_matrix[dbn] = {
             "n_models": hmm_counts["palm_annot_" + dbn if dbn in ("palm", "rdrp_plus", "rdrp_minus", "motifs") else ("olendraite_77" if dbn == "olendraite77" else dbn)],
             "L1_RdRp_17": count_hits(dbn, "L1_RDRP_"),
@@ -1276,7 +1439,8 @@ def main() -> None:
         }
         if dbn == "neordrp2":
             hmm_matrix[dbn]["bonferroni_Eeff_le_1e2_L1_RdRp_17"] = count_hits(dbn, "L1_RDRP_", 1e-2, n_neo)
-            hmm_matrix[dbn]["bonferroni_Eeff_le_1e2_NEG_SHUF_17"] = count_hits(dbn, "NEG_SHUF_", 1e-2, n_neo)
+            hmm_matrix[dbn]["bonferroni_Eeff_le_1e2_NEG_SHUF_17"] = count_hits(dbn, "NEG_SHUF|", 1e-2, n_neo)
+            hmm_matrix[dbn]["bonferroni_Eeff_le_1e2_NEG_REV_17"] = count_hits(dbn, "NEG_REV|", 1e-2, n_neo)
             hmm_matrix[dbn]["bonferroni_Eeff_le_1e2_CTRL_CELL_8"] = count_hits(dbn, "CTRL_CELL_", 1e-2, n_neo)
 
     # 7. Canonical 5-phylum spacing summary
@@ -1313,14 +1477,15 @@ def main() -> None:
                 "Edgar palm_annot (palm 81, rdrp_plus 43, rdrp_minus 2, motifs 36 HMMs)",
                 "RdRp-scan (68 CLUSTALO HMMs)",
                 "Olendraite et al. 2023 (77 curated family-level eukaryotic RNA virus RdRp HMMs)",
-                "NeoRdRp2 v2.1 (19,394 HMMs; raw per-model E-values flagged as anti-conservative without multiple-testing correction)",
+                "Pfam 13 Riboviria RdRp HMMs (PF00680, PF00978, PF00998, PF02123, PF07925, PF04196, PF04197, PF05919, PF00972, PF00946, PF08467, PF00602, PF12426)",
+                "NeoRdRp2 v2.1 (19,394 HMMs; raw per-model E-values flagged as anti-conservative without multiple-testing correction; 1/17 shuffled decoys beats every L1 RdRp even after Bonferroni correction)",
             ],
             "hit_matrix_seq_e_le_1e2": hmm_matrix,
             "ordered_motif_BC_verification": {
                 "palm_annot_motifs": bc_check_motifs,
                 "rdrp_scan": bc_check_scan,
                 "olendraite77": bc_check_olen,
-                "neg_rev_false_positive_note": "NEG_REV|SRR7286715_77941 hits Olendraite77 Spinareovirinae_1.aln (E=1.1e-5) solely on palindromic reversed GDD without Motif B or A, demonstrating why Karapliafis (2026) / Edgar (2023) ordered-motif inspection is mandatory.",
+                "neg_rev_false_positive_note": "On the true 17 full-length Lineage 1 RdRps (499-563 aa), 0/17 NEG_REV and 0/17 NEG_SHUF decoys hit any calibrated viral RdRp HMM (palm_annot, RdRp-scan, Olendraite77, Pfam13), and 8/8 calibrated L1 hits (7 on L1b SRR11829260_104685, 1 on L1b DRR851383_184289; 0/15 full-length L1a) align canonical Motif B (SGx3T) before Motif C (GDD). A prior Olendraite77 Spinareovirinae_1.aln hit on NEG_REV|SRR7286715_77941 and palm_annot PH30/PH12 hits on L1a SRR7286715_77941/941 were artifacts of gap-stripped trimmed p2_rdrp_alignment.faa fragments (388/384 aa) and vanish completely on the true 499-aa full-length sequences.",
             },
             "l1_17_rdrp_hmm_vs_twins_and_controls": {
                 "GBH21828.1": l1_hmm_hits.get("GBH21828.1"),
@@ -1334,9 +1499,8 @@ def main() -> None:
             },
         },
         "palmprint_motif_geometry": {
-            "key_revision_vs_p2": "Full-length 17-seq MSA (15 L1a + 2 L1b) anchored against GBH21712.1/GBH21828.1 and Birnaviridae VP1 crystal structure 3zed_A reveals that bona fide Lineage 1 Motif A is a 17/17 (100%) invariant D-x4-E motif (DV[R/S/A]GME in L1a; DGSNWE in L1b) located 28-38 aa upstream of Motif B on full-length proteins (L1a 37-38 aa; L1b 28 aa; the two Pillar-2-trimmed SRR7286715 alignments show d_AB=23 due to a 15-aa internal alignment column trim in p2_rdrp_alignment.faa) — NOT the upstream GDW/GEW/GDF site (~100-138 aa before B) noted in trimmed Pillar 2 alignments. The D-x4-E Motif A explains why all 13 standard Pfam Dx4[D/N/S] HMMs returned 0 hits.",
-            "l1a_d_AB_range": sorted({m["d_AB"] for m in l1_motif_summary if m["subclade"] == "L1a" and m["d_AB"] is not None and m["contig_id"] not in ("SRR7286715_77941", "SRR7286715_941")}),
-            "l1a_p2_trimmed_d_AB_range": sorted({m["d_AB"] for m in l1_motif_summary if m["contig_id"] in ("SRR7286715_77941", "SRR7286715_941") and m["d_AB"] is not None}),
+            "key_revision_vs_p2": "Full-length 17-seq MSA (15 L1a incl. full-length 499-aa SRR7286715_77941 and SRR7286715_941, plus 2 L1b) anchored against GBH21712.1/GBH21828.1 and IPNV Birnaviridae VP1 crystal structure 3zed_A reveals that bona fide Lineage 1 Motif A is a 17/17 (100%) invariant D-x4-E motif (DV[R/S/A]GME in L1a; DGSNWE in L1b) located 28-38 aa upstream of Motif B across all 17 full-length proteins (L1a 37-38 aa, d_BC=32 aa; L1b 28 aa, d_BC=34-35 aa) — NOT the upstream GDW/GEW/GDF site (~100-153 aa before B) noted in trimmed Pillar 2 alignments. The D-x4-E Motif A explains why all 13 standard Pfam Dx4[D/N/S] HMMs returned 0/17 hits.",
+            "l1a_d_AB_range": sorted({m["d_AB"] for m in l1_motif_summary if m["subclade"] == "L1a" and m["d_AB"] is not None}),
             "l1b_d_AB_range": sorted({m["d_AB"] for m in l1_motif_summary if m["subclade"] == "L1b" and m["d_AB"] is not None}),
             "l1a_d_BC_range": sorted({m["d_BC"] for m in l1_motif_summary if m["subclade"] == "L1a" and m["d_BC"] is not None}),
             "l1b_d_BC_range": sorted({m["d_BC"] for m in l1_motif_summary if m["subclade"] == "L1b" and m["d_BC"] is not None}),
@@ -1399,10 +1563,10 @@ def main() -> None:
         },
         "synthesis_and_caveats": {
             "rdrp_authenticity_verdict": "CONFIRMED bona fide viral right-hand RRM RdRp (Taraviricota-style cellular false positive excluded).",
-            "phylum_affinity_and_permutation": "Lineage 1 (canonical A-B-C, D-x4-E Motif A) bridges via L1b (SRR11829260_104685, DRR851383_184289) to three calibrated viral RdRp pHMM DBs (palm_annot PH5/PH12/PH16/PH30, RdRp-scan Kitrinoviricota/Pisuviricota, Olendraite77 Picornaviridae/Caliciviridae) and across all 17/17 members to a circularly permuted C-A-B sister clade of FLDS-purified marine microbial dsRNA viruses (Urayama et al. 2018, BDQA01000270.1/370.1), whose high-pLDDT palm domain (mean pLDDT 82.01, <50 0.6%) hits Birnaviridae VP1 RdRp X-ray crystal structures (3zed_A prob=0.990, 2yi8_E prob=0.988; core tmalign TM=0.4217 across top 8/8 Birnaviridae hits). Exact ICTV phylum placement remains open between Birnaviridae/Permutotetraviridae-like and Pisuviricota/Kitrinoviricota relatives.",
-            "host_interpretation_caveat": "Urayama et al. (2018) PRJDB5090 sampled oxygenated 0 m surface seawater (both <0.2 um extracellular virion filtrate and >0.2 um cellular fractions) dominated by marine bacteria, picoeukaryotes, and pelagic MGII/MGI archaea with 0 detectable Asgardarchaeota 16S rRNA across 1,292,660 Jam contigs, and canonical Birnaviridae infect eukaryotes; thus RdRp homology confirms viral dsRNA identity (not host assignment, which still depends on Pillars 1, 3, and 4).",
-            "tm_score_caveat": "Whole-core TM-score against Birnaviridae 3zed_A (TM=0.4217) sits below the 0.50 same-fold cutoff due to divergence and the C-A-B loop arrangement; structural assignment rests on convergent 3diaa (prob=0.990), top 8/8 tmalign hits, bfvd_v3 viral RdRps (prob=0.984), and residue-level Motif F/C/A/B superposition.",
-            "pdb_circular_permutation_bias_caveat": "Birnaviridae VP1 RdRps (e.g., 3zed_A, 2yi8_E, 2qj1_A) are virtually the only circularly permuted C-A-B RdRp crystal structures in PDB100. Because sequential Foldseek 3diaa and tmalign align residue order linearly, AF-A0A2V0RJW6-F1 (C-A-B) is structurally biased toward Birnaviridae VP1 over canonical A-B-C RdRp crystals; the 0.4217 (<0.50) core TM-score and this PDB representation bias preclude assigning Lineage 1 specifically to Birnaviridae based on Foldseek alone.",
+            "phylum_affinity_and_permutation": "Lineage 1 (canonical A-B-C, 17/17 D-x4-E Motif A) bridges via L1b (2/17 full-length RdRps hit calibrated pHMMs: 0/15 L1a, 2/2 L1b SRR11829260_104685 and DRR851383_184289; 8/8 genuine ordered B->C hits: 7 on 104685, 1 on 184289) to three calibrated viral RdRp pHMM DBs (palm_annot PH5/PH2/PH16/PH30, RdRp-scan Kitrinoviricota/Pisuviricota, Olendraite77 Picornaviridae/Caliciviridae) and across all 17/17 full-length members to a circularly permuted C-A-B sister clade of FLDS-purified marine microbial dsRNA viruses (Urayama et al. 2018, BDQA01000270.1/370.1), whose high-pLDDT palm domain (mean pLDDT 82.01, <50 0.6%) hits IPNV Birnaviridae VP1 RdRp X-ray crystal structures (3zed_A prob=0.990, 2yi8_E prob=0.988; core tmalign TM=0.4217 across top 8/8 Birnaviridae hits). Exact ICTV phylum placement remains open between Birnaviridae/Permutotetraviridae-like and Pisuviricota/Kitrinoviricota relatives.",
+            "host_interpretation_caveat": "Urayama et al. (2018) PRJDB5090 sampled oxygenated 0 m surface seawater (BDQA01000270.1 in both <0.2 um extracellular virion filtrate and >0.2 um cellular fractions; BDQA01000370.1 in <0.2 um filtrate only) dominated by marine bacteria, picoeukaryotes, and pelagic MGII/MGI archaea with 0 detectable Asgardarchaeota 16S rRNA contigs across 1,292,660 Jam contigs, and canonical Birnaviridae infect eukaryotes; thus RdRp homology confirms viral dsRNA identity (not host assignment, which still depends on Pillars 1, 3, and 4).",
+            "tm_score_caveat": "Whole-core TM-score against IPNV Birnaviridae 3zed_A (TM=0.4217) sits below the 0.50 same-fold cutoff due to divergence and the C-A-B loop arrangement; structural assignment rests on convergent 3diaa (prob=0.990), top 8/8 tmalign hits, bfvd_v3 viral RdRps (prob=0.984), and residue-level Motif F/C/A/B superposition.",
+            "pdb_circular_permutation_bias_caveat": "Birnaviridae VP1 RdRps (e.g., IPNV 3zed_A, 2yi8_E; IBDV 2qj1_A) are virtually the only circularly permuted C-A-B RdRp crystal structures in PDB100. Because sequential Foldseek 3diaa and tmalign align residue order linearly, AF-A0A2V0RJW6-F1 (C-A-B) is structurally biased toward Birnaviridae VP1 over canonical A-B-C RdRp crystals; the 0.4217 (<0.50) core TM-score and this PDB representation bias preclude assigning Lineage 1 specifically to Birnaviridae based on Foldseek alone.",
         },
         "prjdb5090_habitat_and_bdqa_translation_followup": build_prjdb5090_followup(cache),
         "outputs": {

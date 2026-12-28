@@ -1,4 +1,5 @@
 {
+  "species_note": "PDB 3ZED chain A is infectious pancreatic necrosis virus (IPNV, Aquabirnavirus) VP1 (Bahar et al. 2013, J. Virol. 87:3229); PDB 2PGG chain A is the true IBDV VP1 control.",
   "geometry": {
     "l1_22760_rdrp_custom": {
       "palm_order": "A-B-C",
@@ -92,7 +93,7 @@
       "C_D1_to_D2_or_N_ca_A": 3.87,
       "C_D1_to_D2_or_N_polar_A": 4.17
     },
-    "PDB_3ZED_A_IBDV": {
+    "PDB_3ZED_A_IPNV": {
       "palm_order": "C-A-B",
       "residues": {
         "A": "ASP402",
@@ -114,6 +115,29 @@
       "B_to_C_D1_ca_A": 11.73,
       "C_D1_to_D2_or_N_ca_A": 3.88,
       "C_D1_to_D2_or_N_polar_A": 4.09
+    },
+    "PDB_2PGG_A_IBDV": {
+      "palm_order": "C-A-B",
+      "residues": {
+        "A": "ASP416",
+        "B": "SER484",
+        "C_D1": "ASP402",
+        "C_D2": "ASN403"
+      },
+      "motif_plddt_or_bfac": {
+        "A": 35.06,
+        "B": 37.65,
+        "C_D1": 33.45,
+        "C_D2": 34.69
+      },
+      "A_to_C_D1_ca_A": 5.96,
+      "A_to_C_D1_polar_O_A": 4.83,
+      "A_to_C_D2_or_N_ca_A": 4.97,
+      "A_to_C_D2_or_N_polar_A": 2.93,
+      "A_to_B_ca_A": 15.27,
+      "B_to_C_D1_ca_A": 11.65,
+      "C_D1_to_D2_or_N_ca_A": 3.82,
+      "C_D1_to_D2_or_N_polar_A": 4.04
     },
     "PDB_1RA6_A_Polio": {
       "palm_order": "A-B-C",
@@ -144,37 +168,206 @@
     "l1_22760_rdrp_custom__vs__l1_22760_rdrp_plus_cab": 0.071,
     "l1_22760_rdrp_custom__vs__l1_104685_rdrp_custom": 0.401,
     "l1_22760_rdrp_custom__vs__AF_A0A2V0RJW6_F1_v6": 0.164,
-    "l1_22760_rdrp_custom__vs__PDB_3ZED_A_IBDV": 0.633,
+    "l1_22760_rdrp_custom__vs__PDB_3ZED_A_IPNV": 0.633,
+    "l1_22760_rdrp_custom__vs__PDB_2PGG_A_IBDV": 0.743,
     "l1_22760_rdrp_custom__vs__PDB_1RA6_A_Polio": 1.012,
     "l1_22760_rdrp_plus_cab__vs__l1_22760_rdrp_custom": 0.071,
     "l1_22760_rdrp_plus_cab__vs__l1_22760_rdrp_plus_cab": 0.0,
     "l1_22760_rdrp_plus_cab__vs__l1_104685_rdrp_custom": 0.455,
     "l1_22760_rdrp_plus_cab__vs__AF_A0A2V0RJW6_F1_v6": 0.156,
-    "l1_22760_rdrp_plus_cab__vs__PDB_3ZED_A_IBDV": 0.681,
+    "l1_22760_rdrp_plus_cab__vs__PDB_3ZED_A_IPNV": 0.681,
+    "l1_22760_rdrp_plus_cab__vs__PDB_2PGG_A_IBDV": 0.791,
     "l1_22760_rdrp_plus_cab__vs__PDB_1RA6_A_Polio": 0.985,
     "l1_104685_rdrp_custom__vs__l1_22760_rdrp_custom": 0.401,
     "l1_104685_rdrp_custom__vs__l1_22760_rdrp_plus_cab": 0.455,
     "l1_104685_rdrp_custom__vs__l1_104685_rdrp_custom": 0.0,
     "l1_104685_rdrp_custom__vs__AF_A0A2V0RJW6_F1_v6": 0.427,
-    "l1_104685_rdrp_custom__vs__PDB_3ZED_A_IBDV": 0.541,
+    "l1_104685_rdrp_custom__vs__PDB_3ZED_A_IPNV": 0.541,
+    "l1_104685_rdrp_custom__vs__PDB_2PGG_A_IBDV": 0.598,
     "l1_104685_rdrp_custom__vs__PDB_1RA6_A_Polio": 1.052,
     "AF_A0A2V0RJW6_F1_v6__vs__l1_22760_rdrp_custom": 0.164,
     "AF_A0A2V0RJW6_F1_v6__vs__l1_22760_rdrp_plus_cab": 0.156,
     "AF_A0A2V0RJW6_F1_v6__vs__l1_104685_rdrp_custom": 0.427,
     "AF_A0A2V0RJW6_F1_v6__vs__AF_A0A2V0RJW6_F1_v6": 0.0,
-    "AF_A0A2V0RJW6_F1_v6__vs__PDB_3ZED_A_IBDV": 0.633,
+    "AF_A0A2V0RJW6_F1_v6__vs__PDB_3ZED_A_IPNV": 0.633,
+    "AF_A0A2V0RJW6_F1_v6__vs__PDB_2PGG_A_IBDV": 0.733,
     "AF_A0A2V0RJW6_F1_v6__vs__PDB_1RA6_A_Polio": 0.991,
-    "PDB_3ZED_A_IBDV__vs__l1_22760_rdrp_custom": 0.633,
-    "PDB_3ZED_A_IBDV__vs__l1_22760_rdrp_plus_cab": 0.681,
-    "PDB_3ZED_A_IBDV__vs__l1_104685_rdrp_custom": 0.541,
-    "PDB_3ZED_A_IBDV__vs__AF_A0A2V0RJW6_F1_v6": 0.633,
-    "PDB_3ZED_A_IBDV__vs__PDB_3ZED_A_IBDV": 0.0,
-    "PDB_3ZED_A_IBDV__vs__PDB_1RA6_A_Polio": 1.272,
+    "PDB_3ZED_A_IPNV__vs__l1_22760_rdrp_custom": 0.633,
+    "PDB_3ZED_A_IPNV__vs__l1_22760_rdrp_plus_cab": 0.681,
+    "PDB_3ZED_A_IPNV__vs__l1_104685_rdrp_custom": 0.541,
+    "PDB_3ZED_A_IPNV__vs__AF_A0A2V0RJW6_F1_v6": 0.633,
+    "PDB_3ZED_A_IPNV__vs__PDB_3ZED_A_IPNV": 0.0,
+    "PDB_3ZED_A_IPNV__vs__PDB_2PGG_A_IBDV": 0.15,
+    "PDB_3ZED_A_IPNV__vs__PDB_1RA6_A_Polio": 1.272,
+    "PDB_2PGG_A_IBDV__vs__l1_22760_rdrp_custom": 0.743,
+    "PDB_2PGG_A_IBDV__vs__l1_22760_rdrp_plus_cab": 0.791,
+    "PDB_2PGG_A_IBDV__vs__l1_104685_rdrp_custom": 0.598,
+    "PDB_2PGG_A_IBDV__vs__AF_A0A2V0RJW6_F1_v6": 0.733,
+    "PDB_2PGG_A_IBDV__vs__PDB_3ZED_A_IPNV": 0.15,
+    "PDB_2PGG_A_IBDV__vs__PDB_2PGG_A_IBDV": 0.0,
+    "PDB_2PGG_A_IBDV__vs__PDB_1RA6_A_Polio": 1.269,
     "PDB_1RA6_A_Polio__vs__l1_22760_rdrp_custom": 1.012,
     "PDB_1RA6_A_Polio__vs__l1_22760_rdrp_plus_cab": 0.985,
     "PDB_1RA6_A_Polio__vs__l1_104685_rdrp_custom": 1.052,
     "PDB_1RA6_A_Polio__vs__AF_A0A2V0RJW6_F1_v6": 0.991,
-    "PDB_1RA6_A_Polio__vs__PDB_3ZED_A_IBDV": 1.272,
+    "PDB_1RA6_A_Polio__vs__PDB_3ZED_A_IPNV": 1.272,
+    "PDB_1RA6_A_Polio__vs__PDB_2PGG_A_IBDV": 1.269,
     "PDB_1RA6_A_Polio__vs__PDB_1RA6_A_Polio": 0.0
+  },
+  "triad_rmsd_vs_3ZED_IPNV_all_5_ranks_A": {
+    "l1_22760_rdrp_custom": [
+      0.633,
+      0.704,
+      0.713,
+      0.694,
+      0.751
+    ],
+    "l1_104685_rdrp_custom": [
+      0.541,
+      0.556,
+      0.566,
+      0.582,
+      0.526
+    ],
+    "l1_22760_rdrp_plus_cab": [
+      0.681,
+      0.732,
+      0.8,
+      0.742,
+      0.737
+    ]
+  },
+  "panel_and_5rank_qc_summary": {
+    "pdb_panel_census": {
+      "n_pdb_entries": 21,
+      "n_distinct_viruses": 18,
+      "apo_holo_duplicate_virus_pairs": [
+        {
+          "virus": "Reovirus",
+          "pdbs": [
+            "1MUK",
+            "1N35"
+          ]
+        },
+        {
+          "virus": "IPNV",
+          "pdbs": [
+            "3ZED",
+            "2YIA"
+          ]
+        },
+        {
+          "virus": "TaV",
+          "pdbs": [
+            "4XHI",
+            "7OM6"
+          ]
+        }
+      ],
+      "n_plotted_in_fig6c": 19,
+      "omitted_from_fig6c": [
+        "Reovirales_lambda3_1MUK_A (duplicate of 1N35_A)",
+        "Kitrinoviricota_Nodavirus_8FMB_A (333-aa partial fragment)"
+      ]
+    },
+    "colabfold_5rank_qc": {
+      "colabfold_version": "1.6.3",
+      "model_type": "alphafold2_ptm",
+      "num_recycles": 6,
+      "num_relax": 0,
+      "use_templates": false,
+      "msa_audit": {
+        "l1_22760_rdrp_custom.a3m": {
+          "n_seqs": 283,
+          "query_len": 524,
+          "neff_id80": 256.8
+        },
+        "l1_104685_rdrp_custom.a3m": {
+          "n_seqs": 283,
+          "query_len": 539,
+          "neff_id80": 258.7
+        },
+        "l1_22760_rdrp_plus_cab.a3m": {
+          "n_seqs": 437,
+          "query_len": 524,
+          "neff_id80": 341.6
+        },
+        "shared_headers_l1a_vs_l1b": 283
+      },
+      "models": {
+        "l1_22760_rdrp_custom": {
+          "length_aa": 524,
+          "tracked_pdb": "data/colabfold_models/l1_22760_rdrp.pdb",
+          "rank1_byte_identical_to_tracked": true,
+          "rank1_sha256": "bb7cc144d109fd9ae19a4bc40c807a3993671cb8f2f671533c17efe3e0ed553b",
+          "rank1_mean_plddt": 95.56,
+          "rank1_median_plddt": 97.75,
+          "rank1_pct_plddt_ge70": 97.3,
+          "rank1_pct_plddt_ge90": 92.4,
+          "rank1_ptm_json_2dec": 0.94,
+          "rank1_ptm_raw_log_3dec": 0.937,
+          "all5_ptm_raw_log_3dec": {
+            "rank_001": 0.937,
+            "rank_002": 0.932,
+            "rank_003": 0.934,
+            "rank_004": 0.931,
+            "rank_005": 0.931
+          },
+          "n_core_plddt_ge70": 510,
+          "pair_rmsd_core_plddt_ge70_max_A": 0.45,
+          "pair_rmsd_core_plddt_ge70_mean_A": 0.339,
+          "pair_rmsd_full_length_max_A": 0.629,
+          "pair_rmsd_full_length_mean_A": 0.46
+        },
+        "l1_104685_rdrp_custom": {
+          "length_aa": 539,
+          "tracked_pdb": "data/colabfold_models/l1_104685_rdrp.pdb",
+          "rank1_byte_identical_to_tracked": true,
+          "rank1_sha256": "7fcdde321084a8ab75b2583dadaa5d3101cb555bb75080def8606f71834fa0b7",
+          "rank1_mean_plddt": 94.96,
+          "rank1_median_plddt": 97.75,
+          "rank1_pct_plddt_ge70": 95.4,
+          "rank1_pct_plddt_ge90": 93.7,
+          "rank1_ptm_json_2dec": 0.93,
+          "rank1_ptm_raw_log_3dec": 0.929,
+          "all5_ptm_raw_log_3dec": {
+            "rank_001": 0.929,
+            "rank_002": 0.929,
+            "rank_003": 0.926,
+            "rank_004": 0.924,
+            "rank_005": 0.927
+          },
+          "n_core_plddt_ge70": 514,
+          "pair_rmsd_core_plddt_ge70_max_A": 0.245,
+          "pair_rmsd_core_plddt_ge70_mean_A": 0.214,
+          "pair_rmsd_full_length_max_A": 0.758,
+          "pair_rmsd_full_length_mean_A": 0.535
+        },
+        "l1_22760_rdrp_plus_cab": {
+          "length_aa": 524,
+          "tracked_pdb": "data/colabfold_models/l1_22760_rdrp_plus_cab.pdb",
+          "rank1_byte_identical_to_tracked": true,
+          "rank1_sha256": "c3414b0312e04dbf13b87cb36fbadd1ed54af8b71b97ff545ed3d1070e1b055e",
+          "rank1_mean_plddt": 94.67,
+          "rank1_median_plddt": 97.81,
+          "rank1_pct_plddt_ge70": 95.4,
+          "rank1_pct_plddt_ge90": 92.6,
+          "rank1_ptm_json_2dec": 0.92,
+          "rank1_ptm_raw_log_3dec": 0.923,
+          "all5_ptm_raw_log_3dec": {
+            "rank_001": 0.923,
+            "rank_002": 0.92,
+            "rank_003": 0.921,
+            "rank_004": 0.922,
+            "rank_005": 0.922
+          },
+          "n_core_plddt_ge70": 500,
+          "pair_rmsd_core_plddt_ge70_max_A": 0.442,
+          "pair_rmsd_core_plddt_ge70_mean_A": 0.29,
+          "pair_rmsd_full_length_max_A": 1.294,
+          "pair_rmsd_full_length_mean_A": 1.003
+        }
+      }
+    }
   }
 }

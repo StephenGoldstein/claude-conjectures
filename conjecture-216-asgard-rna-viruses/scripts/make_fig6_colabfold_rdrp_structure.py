@@ -156,13 +156,13 @@ def main() -> None:
         return float(p.get(f"{k1}__vs__{k2}", p.get(f"{k2}__vs__{k1}")))
 
     rmsd_l1a_gbh = get_triad_rmsd("l1_22760_rdrp_custom", "AF_A0A2V0RJW6_F1_v6")
-    rmsd_l1b_3zed = get_triad_rmsd("l1_104685_rdrp_custom", "PDB_3ZED_A_IBDV")
-    rmsd_l1a_3zed = get_triad_rmsd("l1_22760_rdrp_custom", "PDB_3ZED_A_IBDV")
+    rmsd_l1b_3zed = get_triad_rmsd("l1_104685_rdrp_custom", "PDB_3ZED_A_IPNV")
+    rmsd_l1a_3zed = get_triad_rmsd("l1_22760_rdrp_custom", "PDB_3ZED_A_IPNV")
 
     rmsd_rows = [
         ("Default AF3\n(3 L1 RdRps)", [3.13, 3.85, 4.65, 7.69], 7.69, PAL["vermilion"], "3.1-7.7"),
-        ("L1a vs\nIBDV 3ZED", [rmsd_l1a_3zed], rmsd_l1a_3zed, PAL["teal"], f"{rmsd_l1a_3zed:.2f}"),
-        ("L1b vs\nIBDV 3ZED", [rmsd_l1b_3zed], rmsd_l1b_3zed, PAL["teal"], f"{rmsd_l1b_3zed:.2f}"),
+        ("L1a vs\nIPNV 3ZED", [rmsd_l1a_3zed], rmsd_l1a_3zed, PAL["teal"], f"{rmsd_l1a_3zed:.2f}"),
+        ("L1b vs\nIPNV 3ZED", [rmsd_l1b_3zed], rmsd_l1b_3zed, PAL["teal"], f"{rmsd_l1b_3zed:.2f}"),
         ("L1a vs\nGBH21712", [rmsd_l1a_gbh], rmsd_l1a_gbh, PAL["indigo"], f"{rmsd_l1a_gbh:.2f}"),
     ]
     y_r = np.arange(len(rmsd_rows))[::-1]
@@ -251,20 +251,20 @@ def main() -> None:
         return float(by_qt[(q, t)]["seq_tm_max"])
 
     pdb60_rows = load_tsv("p7_rdrp_60pair_pdb_baseline.tsv")
-    nearest_pdb_max = [float(r["seq_tm_max"]) for r in pdb60_rows if r["record_type"] == "nearest_neighbor_max"]
-    inter_pdb_60 = [float(r["seq_tm_max"]) for r in pdb60_rows if r["record_type"] == "inter_phylum"]
-    inter_med = float(np.median(inter_pdb_60))
-    inter_q25, inter_q75 = float(np.percentile(inter_pdb_60, 25)), float(np.percentile(inter_pdb_60, 75))
+    nearest_inter_trim = [float(r["nn_value"]) for r in pdb60_rows if r["record_type"] == "nearest_neighbor_inter_trimmed"]
+    inter_pdb_60_trim = [float(r["tm_shorter_trimmed"]) for r in pdb60_rows if r["record_type"] == "inter_phylum"]
+    inter_med = float(np.median(inter_pdb_60_trim))
+    inter_q25, inter_q75 = float(np.percentile(inter_pdb_60_trim, 25)), float(np.percentile(inter_pdb_60_trim, 75))
 
     c_groups = [
-        ("Nearest PDB RdRp\n(12 phylum reps)", nearest_pdb_max, None, "ctrl_nearest"),
-        ("60 inter-phylum\nPDB pairs", inter_pdb_60, None, "ctrl_pdb60"),
+        ("Inter-phylum NN\n(RdRp core, 12)", nearest_inter_trim, None, "ctrl_nearest"),
+        ("60 inter-phylum\nPDB cores", inter_pdb_60_trim, None, "ctrl_pdb60"),
         ("Pisuviricota", [seq_tm("l1_22760_rdrp", t) for t in ("Picobirnaviridae_hPBV_5I61_A", "Picornavirales_CVB3_3Dpol_4K4Z_A", "Picornavirales_Polio_3Dpol_1RA6_A", "Pisuviricota_SARSCoV2_nsp12_6M71_A")],
          [seq_tm("l1_104685_rdrp", t) for t in ("Picobirnaviridae_hPBV_5I61_A", "Picornavirales_CVB3_3Dpol_4K4Z_A", "Picornavirales_Polio_3Dpol_1RA6_A", "Pisuviricota_SARSCoV2_nsp12_6M71_A")], "phylum"),
         ("Duplornaviricota", [seq_tm("l1_22760_rdrp", t) for t in ("Reovirales_lambda3_elong_1N35_A", "Reovirales_Rotavirus_VP1_2R7R_A", "Reovirales_BmCPV_6TY8_A", "Cystoviridae_phi6_P2_1HHS_A")],
          [seq_tm("l1_104685_rdrp", t) for t in ("Reovirales_lambda3_elong_1N35_A", "Reovirales_Rotavirus_VP1_2R7R_A", "Reovirales_BmCPV_6TY8_A", "Cystoviridae_phi6_P2_1HHS_A")], "phylum"),
-        ("Birnaviridae\n(permuted C-A-B)", [seq_tm("l1_22760_rdrp", t) for t in ("Birnaviridae_IBDV_VP1_3ZED_A", "Birnaviridae_IBDV_VP1_2PGG_A", "Birnaviridae_IPNV_VP1_2YIA_A")],
-         [seq_tm("l1_104685_rdrp", t) for t in ("Birnaviridae_IBDV_VP1_3ZED_A", "Birnaviridae_IBDV_VP1_2PGG_A", "Birnaviridae_IPNV_VP1_2YIA_A")], "permuted"),
+        ("Birnaviridae\n(permuted C-A-B)", [seq_tm("l1_22760_rdrp", t) for t in ("Birnaviridae_IPNV_VP1_3ZED_A", "Birnaviridae_IBDV_VP1_2PGG_A", "Birnaviridae_IPNV_VP1_2YIA_A")],
+         [seq_tm("l1_104685_rdrp", t) for t in ("Birnaviridae_IPNV_VP1_3ZED_A", "Birnaviridae_IBDV_VP1_2PGG_A", "Birnaviridae_IPNV_VP1_2YIA_A")], "permuted"),
         ("Kitrinoviricota", [seq_tm("l1_22760_rdrp", t) for t in ("Kitrinoviricota_HCV_NS5B_1C2P_A", "Kitrinoviricota_DENV_NS5_2J7U_A")],
          [seq_tm("l1_104685_rdrp", t) for t in ("Kitrinoviricota_HCV_NS5B_1C2P_A", "Kitrinoviricota_DENV_NS5_2J7U_A")], "phylum"),
         ("Permutotetravir.\n(permuted C-A-B)", [seq_tm("l1_22760_rdrp", t) for t in ("Permutotetraviridae_TaV_4XHI_A", "Permutotetraviridae_TaV_RNA_7OM6_A")],
@@ -277,13 +277,13 @@ def main() -> None:
 
     yc = np.arange(len(c_groups))[::-1]
     ax_c.axvspan(0.50, 0.605, color=PAL["vermilion_wash"], alpha=0.80, zorder=0)
-    ax_c.axvspan(min(nearest_pdb_max), max(nearest_pdb_max), color=PAL["teal_wash"], alpha=0.85, zorder=0)
+    ax_c.axvspan(min(nearest_inter_trim), max(nearest_inter_trim), color=PAL["teal_wash"], alpha=0.85, zorder=0)
     ax_c.axvline(inter_med, color=REF_LINE, linestyle=":", linewidth=1.1, zorder=1)
     ax_c.axhline(6.5, color=REF_LINE, linestyle="--", linewidth=0.9, zorder=1)
 
     ax_c.text(0.545, 8.65, "L1 max\n(0.57-0.60)", ha="center", va="top",
               fontsize=11.8, fontweight="bold", color=PAL["vermilion_dark"], path_effects=HALO)
-    ax_c.text(0.735, 6.20, "Known RdRp\nnearest match\n(0.66-0.81)", ha="center", va="top",
+    ax_c.text(0.715, 6.20, f"Inter-phylum\ncore NN\n({min(nearest_inter_trim):.2f}-{max(nearest_inter_trim):.2f})", ha="center", va="top",
               fontsize=11.8, fontweight="bold", color=PAL["teal_dark"], path_effects=HALO)
 
     for i, (lbl, vals1, vals2, kind) in enumerate(c_groups):

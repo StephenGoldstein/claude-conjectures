@@ -15,6 +15,7 @@ under $C216_CACHE/p7/.
 """
 from __future__ import annotations
 
+import argparse
 import csv
 import json
 import math
@@ -639,12 +640,20 @@ def inspect_p6_enrichment(stem: str) -> dict | None:
 
 
 def main() -> None:
+    ap = argparse.ArgumentParser(description="Pillar 7 AlphaFold 3 structural QC, triad geometry, and Foldseek audit.")
+    ap.add_argument("--refresh-foldseek", action="store_true", help="Query live Foldseek web API even when tracked outputs exist.")
+    args = ap.parse_args()
+
     p7_cache = pillar_cache("p7")
     fs_dir = p7_cache / "foldseek"
     fs_dir.mkdir(parents=True, exist_ok=True)
     af3_dir = DATA_DIR / "af3_models"
     p6_orfs = read_fasta(DATA_DIR / "p6_lineage1_complete_orfs.faa")
     ref_paths = ensure_ref_structures(p7_cache)
+
+    out_json = RESULTS_DIR / "p7_af3_structure_audit.json"
+    existing_report = json.loads(out_json.read_text()) if out_json.exists() else {}
+    existing_qc = existing_report.get("af3_models_qc_monttinen_2026", {})
 
     # 1. Load AF3 models + Mönttinen 2026 / Lytras 2026 QC
     loaded_models = {}
@@ -704,6 +713,8 @@ def main() -> None:
         }
         if enr is not None:
             entry["enrichment_from_full_af3_archive"] = enr
+        elif key in existing_qc and "enrichment_from_full_af3_archive" in existing_qc[key]:
+            entry["enrichment_from_full_af3_archive"] = existing_qc[key]["enrichment_from_full_af3_archive"]
         qc_report[key] = entry
 
     # 2. Catalytic pocket 3D geometry (3 L1 RdRps vs 3 positive controls) + ORF1 C2HC ZnF geometry
@@ -718,6 +729,7 @@ def main() -> None:
 
     geom_objs["AF_A0A2V0RJW6_F1"] = rdrp_geometry(rjw_pol, 334, 365, 320, 321, "AF-A0A2V0RJW6-F1 (GBH21712.1)", "C-A-B", False)
     geom_objs["PDB_3ZED_A_IPNV_VP1"] = rdrp_geometry(z3_pol, 402, 471, 388, 389, "PDB 3ZED chain A (IPNV Birnaviridae VP1)", "C-A-B", False)
+    geom_objs["PDB_3ZED_A_IPNV_VP1"]["species"] = "Infectious pancreatic necrosis virus (IPNV, Aquabirnavirus, Bahar et al. 2013 J. Virol. 87:3229, taxid 11002)"
     geom_objs["PDB_1RA6_A_Poliovirus_3Dpol"] = rdrp_geometry(ra_pol, 233, 288, 328, 329, "PDB 1RA6 chain A (Poliovirus 3Dpol)", "A-B-C", False)
 
     # 4-atom active-site triad RMSD matrix (permutation-invariant!)
@@ -789,100 +801,130 @@ def main() -> None:
         fs_queries.append((qname, "l1_22760_orf1", qkind, qp, qc, round(float(plq.mean()), 2), n_q))
 
     # 5. Execute Foldseek searches (3diaa + tmalign) across pdb100, bfvd_v3, afdb50
-    tsv_rows = []
-    fs_summary = {}
-    rdrp_hit_tally = {"total_hits": 0, "viral_rdrp_hits": 0, "by_class": {}, "tm_ge_0_50_viral": 0, "birnaviridae_hits": 0, "canonical_abc_phyla_hits": 0}
-    orf1_nterm_tally = {"total_hits": 0, "capsid_or_sjr_hits": 0, "viral_hits": 0, "tm_ge_0_50": 0}
-    orf1_znf_tally = {"total_hits": 0, "zinc_finger_hits": 0, "tm_ge_0_50": 0, "top_znf_hit": None}
-
-    for qname, model_key, qkind, qpdb, qcoords, q_plddt, q_len in fs_queries:
-        fs_summary[qname] = {"model": model_key, "kind": qkind, "q_len": q_len, "mean_plddt": q_plddt, "modes": {}}
-        for mode in ("3diaa", "tmalign"):
-            out_j = fs_dir / f"{qname}_{mode}.json"
-            res = run_foldseek_api(qpdb, mode, out_j)
-            mode_out = {}
-            for blk in res.get("results", []):
-                dbn = blk.get("db", "unknown")
-                alns = blk.get("alignments", [[]])
-                hits = alns[0] if alns else []
-                parsed = []
-                for rank, h in enumerate(hits[:10], start=1):
-                    target = str(h.get("target", ""))
-                    tax = str(h.get("taxName", "") or "")
-                    cls = classify_hit(target, tax)
-                    tms = compute_hit_tm_from_tca(qcoords, h)
-                    row = {
-                        "query": qname,
-                        "model": model_key,
-                        "query_kind": qkind,
-                        "query_len": q_len,
-                        "query_mean_plddt": q_plddt,
-                        "mode": mode,
-                        "db": dbn,
-                        "rank": rank,
-                        "target": target,
-                        "tax": tax,
-                        "hit_class": cls,
-                        "foldseek_eval_or_tm": h.get("eval"),
-                        "prob": h.get("prob"),
-                        "score": h.get("score"),
-                        "seq_id_pct": h.get("seqId"),
-                        "aln_len": h.get("alnLength"),
-                        "db_len": h.get("dbLen"),
-                        "q_range": f"{h.get('qStartPos')}-{h.get('qEndPos')}",
-                        "t_range": f"{h.get('dbStartPos')}-{h.get('dbEndPos')}",
-                        "qTM": tms["qTM"],
-                        "tTM": tms["tTM"],
-                        "avgTM": tms["avgTM"],
-                        "minTM": tms["minTM"],
-                        "maxTM": tms["maxTM"],
-                        "rmsd_ali_A": tms["rmsd_ali_A"],
-                    }
-                    tsv_rows.append(row)
-                    parsed.append(row)
-                    if qkind.startswith("RdRp"):
-                        rdrp_hit_tally["total_hits"] += 1
-                        rdrp_hit_tally["by_class"][cls] = rdrp_hit_tally["by_class"].get(cls, 0) + 1
-                        if cls in ("Birnaviridae_VP1", "Permutotetraviridae", "Pisuviricota", "Kitrinoviricota", "Duplornaviricota", "Lenarviricota", "Negarnaviricota", "Other_viral_RdRp"):
-                            rdrp_hit_tally["viral_rdrp_hits"] += 1
-                            if (tms["qTM"] or 0.0) >= 0.50 or (tms["tTM"] or 0.0) >= 0.50:
-                                rdrp_hit_tally["tm_ge_0_50_viral"] += 1
-                        if cls == "Birnaviridae_VP1":
-                            rdrp_hit_tally["birnaviridae_hits"] += 1
-                        if cls in ("Pisuviricota", "Kitrinoviricota", "Duplornaviricota", "Lenarviricota", "Negarnaviricota"):
-                            rdrp_hit_tally["canonical_abc_phyla_hits"] += 1
-                    elif qkind in ("ORF1_full", "ORF1_nterm"):
-                        orf1_nterm_tally["total_hits"] += 1
-                        if cls == "Capsid_or_SJR":
-                            orf1_nterm_tally["capsid_or_sjr_hits"] += 1
-                        if cls != "Non_viral_or_other" and cls != "Zinc_finger":
-                            orf1_nterm_tally["viral_hits"] += 1
-                        if (tms["qTM"] or 0.0) >= 0.50 or (tms["tTM"] or 0.0) >= 0.50:
-                            orf1_nterm_tally["tm_ge_0_50"] += 1
-                    elif qkind == "ORF1_C2HC_ZnF":
-                        orf1_znf_tally["total_hits"] += 1
-                        if cls == "Zinc_finger":
-                            orf1_znf_tally["zinc_finger_hits"] += 1
-                            if orf1_znf_tally["top_znf_hit"] is None or (h.get("prob") or 0.0) > (orf1_znf_tally["top_znf_hit"].get("prob") or 0.0):
-                                orf1_znf_tally["top_znf_hit"] = {k: row[k] for k in ("mode", "db", "target", "tax", "prob", "foldseek_eval_or_tm", "qTM", "tTM", "seq_id_pct", "aln_len")}
-                        if (tms["qTM"] or 0.0) >= 0.50 or (tms["tTM"] or 0.0) >= 0.50:
-                            orf1_znf_tally["tm_ge_0_50"] += 1
-                mode_out[dbn] = {"n_total_hits": len(hits), "top5": parsed[:5]}
-            fs_summary[qname]["modes"][mode] = mode_out
-        print(f"Completed Foldseek 3diaa+tmalign for {qname} (L={q_len}, mean pLDDT={q_plddt})")
-
-    # 6. Write tracked TSV
     tsv_path = DATA_DIR / "p7_af3_foldseek_hits.tsv"
-    fieldnames = [
-        "query", "model", "query_kind", "query_len", "query_mean_plddt",
-        "mode", "db", "rank", "target", "tax", "hit_class",
-        "foldseek_eval_or_tm", "prob", "score", "seq_id_pct", "aln_len", "db_len",
-        "q_range", "t_range", "qTM", "tTM", "avgTM", "minTM", "maxTM", "rmsd_ali_A",
-    ]
-    with open(tsv_path, "w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=fieldnames, delimiter="\t")
-        w.writeheader()
-        w.writerows(tsv_rows)
+    all_cached_fs = all((fs_dir / f"{q[0]}_{m}.json").exists() for q in fs_queries for m in ("3diaa", "tmalign"))
+    use_existing_fs = (
+        not args.refresh_foldseek
+        and not all_cached_fs
+        and tsv_path.exists()
+        and "foldseek_searches" in existing_report
+    )
+
+    if use_existing_fs:
+        with open(tsv_path, newline="") as f:
+            existing_tsv_rows = list(csv.DictReader(f, delimiter="\t"))
+        foldseek_block = existing_report["foldseek_searches"]
+        assert len(existing_tsv_rows) == foldseek_block["n_tsv_rows_top10"], (
+            len(existing_tsv_rows),
+            foldseek_block["n_tsv_rows_top10"],
+        )
+        print(f"Verified tracked {tsv_path.name} ({len(existing_tsv_rows)} rows; pass --refresh-foldseek to re-query API)")
+    else:
+        tsv_rows = []
+        fs_summary = {}
+        rdrp_hit_tally = {"total_hits": 0, "viral_rdrp_hits": 0, "by_class": {}, "tm_ge_0_50_viral": 0, "birnaviridae_hits": 0, "canonical_abc_phyla_hits": 0}
+        orf1_nterm_tally = {"total_hits": 0, "capsid_or_sjr_hits": 0, "viral_hits": 0, "tm_ge_0_50": 0}
+        orf1_znf_tally = {"total_hits": 0, "zinc_finger_hits": 0, "tm_ge_0_50": 0, "top_znf_hit": None}
+
+        for qname, model_key, qkind, qpdb, qcoords, q_plddt, q_len in fs_queries:
+            fs_summary[qname] = {"model": model_key, "kind": qkind, "q_len": q_len, "mean_plddt": q_plddt, "modes": {}}
+            for mode in ("3diaa", "tmalign"):
+                out_j = fs_dir / f"{qname}_{mode}.json"
+                res = run_foldseek_api(qpdb, mode, out_j)
+                mode_out = {}
+                for blk in res.get("results", []):
+                    dbn = blk.get("db", "unknown")
+                    alns = blk.get("alignments", [[]])
+                    hits = alns[0] if alns else []
+                    parsed = []
+                    for rank, h in enumerate(hits[:10], start=1):
+                        target = str(h.get("target", ""))
+                        tax = str(h.get("taxName", "") or "")
+                        cls = classify_hit(target, tax)
+                        tms = compute_hit_tm_from_tca(qcoords, h)
+                        row = {
+                            "query": qname,
+                            "model": model_key,
+                            "query_kind": qkind,
+                            "query_len": q_len,
+                            "query_mean_plddt": q_plddt,
+                            "mode": mode,
+                            "db": dbn,
+                            "rank": rank,
+                            "target": target,
+                            "tax": tax,
+                            "hit_class": cls,
+                            "foldseek_eval_or_tm": h.get("eval"),
+                            "prob": h.get("prob"),
+                            "score": h.get("score"),
+                            "seq_id_pct": h.get("seqId"),
+                            "aln_len": h.get("alnLength"),
+                            "db_len": h.get("dbLen"),
+                            "q_range": f"{h.get('qStartPos')}-{h.get('qEndPos')}",
+                            "t_range": f"{h.get('dbStartPos')}-{h.get('dbEndPos')}",
+                            "qTM": tms["qTM"],
+                            "tTM": tms["tTM"],
+                            "avgTM": tms["avgTM"],
+                            "minTM": tms["minTM"],
+                            "maxTM": tms["maxTM"],
+                            "rmsd_ali_A": tms["rmsd_ali_A"],
+                        }
+                        tsv_rows.append(row)
+                        parsed.append(row)
+                        if qkind.startswith("RdRp"):
+                            rdrp_hit_tally["total_hits"] += 1
+                            rdrp_hit_tally["by_class"][cls] = rdrp_hit_tally["by_class"].get(cls, 0) + 1
+                            if cls in ("Birnaviridae_VP1", "Permutotetraviridae", "Pisuviricota", "Kitrinoviricota", "Duplornaviricota", "Lenarviricota", "Negarnaviricota", "Other_viral_RdRp"):
+                                rdrp_hit_tally["viral_rdrp_hits"] += 1
+                                if (tms["qTM"] or 0.0) >= 0.50 or (tms["tTM"] or 0.0) >= 0.50:
+                                    rdrp_hit_tally["tm_ge_0_50_viral"] += 1
+                            if cls == "Birnaviridae_VP1":
+                                rdrp_hit_tally["birnaviridae_hits"] += 1
+                            if cls in ("Pisuviricota", "Kitrinoviricota", "Duplornaviricota", "Lenarviricota", "Negarnaviricota"):
+                                rdrp_hit_tally["canonical_abc_phyla_hits"] += 1
+                        elif qkind in ("ORF1_full", "ORF1_nterm"):
+                            orf1_nterm_tally["total_hits"] += 1
+                            if cls == "Capsid_or_SJR":
+                                orf1_nterm_tally["capsid_or_sjr_hits"] += 1
+                            if cls != "Non_viral_or_other" and cls != "Zinc_finger":
+                                orf1_nterm_tally["viral_hits"] += 1
+                            if (tms["qTM"] or 0.0) >= 0.50 or (tms["tTM"] or 0.0) >= 0.50:
+                                orf1_nterm_tally["tm_ge_0_50"] += 1
+                        elif qkind == "ORF1_C2HC_ZnF":
+                            orf1_znf_tally["total_hits"] += 1
+                            if cls == "Zinc_finger":
+                                orf1_znf_tally["zinc_finger_hits"] += 1
+                                if orf1_znf_tally["top_znf_hit"] is None or (h.get("prob") or 0.0) > (orf1_znf_tally["top_znf_hit"].get("prob") or 0.0):
+                                    orf1_znf_tally["top_znf_hit"] = {k: row[k] for k in ("mode", "db", "target", "tax", "prob", "foldseek_eval_or_tm", "qTM", "tTM", "seq_id_pct", "aln_len")}
+                            if (tms["qTM"] or 0.0) >= 0.50 or (tms["tTM"] or 0.0) >= 0.50:
+                                orf1_znf_tally["tm_ge_0_50"] += 1
+                    mode_out[dbn] = {"n_total_hits": len(hits), "top5": parsed[:5]}
+                fs_summary[qname]["modes"][mode] = mode_out
+            print(f"Completed Foldseek 3diaa+tmalign for {qname} (L={q_len}, mean pLDDT={q_plddt})")
+
+        # 6. Write tracked TSV
+        fieldnames = [
+            "query", "model", "query_kind", "query_len", "query_mean_plddt",
+            "mode", "db", "rank", "target", "tax", "hit_class",
+            "foldseek_eval_or_tm", "prob", "score", "seq_id_pct", "aln_len", "db_len",
+            "q_range", "t_range", "qTM", "tTM", "avgTM", "minTM", "maxTM", "rmsd_ali_A",
+        ]
+        with open(tsv_path, "w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=fieldnames, delimiter="\t")
+            w.writeheader()
+            w.writerows(tsv_rows)
+        print(f"Wrote {tsv_path} ({len(tsv_rows)} rows)")
+        foldseek_block = {
+            "api_endpoint": FOLDSEEK_API,
+            "databases": FOLDSEEK_DBS,
+            "modes": ["3diaa", "tmalign"],
+            "n_queries": len(fs_queries),
+            "n_tsv_rows_top10": len(tsv_rows),
+            "rdrp_linear_abc_bias_test_tally": rdrp_hit_tally,
+            "orf1_nterm_and_full_tally": orf1_nterm_tally,
+            "orf1_c2hc_znf_tally": orf1_znf_tally,
+            "per_query_results": fs_summary,
+        }
 
     # 7. Assemble strict RFC 8259 JSON report
     report = {
@@ -893,21 +935,11 @@ def main() -> None:
         "catalytic_geometry_and_positive_controls": {
             "rdrp_pocket_comparison": geom_report,
             "active_site_4atom_triad_kabsch_rmsd_A": triad_rmsd,
-            "canonical_reference_envelope_note": "All 3 bona fide RdRps (PDB 1RA6 A-B-C, PDB 3ZED C-A-B, AF-A0A2V0RJW6-F1 C-A-B) maintain A-C Ca=4.79-7.90 A (polar O-O/N=2.94-7.10 A), A-B Ca=15.45-18.02 A, and B-C_D1 Ca=11.73-12.47 A. None of the 3 AF3 L1 RdRp models converge on this pocket (22760 is crushed to A-B=7.56 A / B-C=6.20 A; 17168 and 46916 are expanded to A-C=12.32 A and 22.19 A).",
+            "canonical_reference_envelope_note": "All 3 bona fide RdRps (PDB 1RA6 A-B-C, PDB 3ZED IPNV C-A-B, AF-A0A2V0RJW6-F1 C-A-B) maintain A-C Ca=4.79-7.90 A (polar O-O/N=2.94-7.10 A), A-B Ca=15.45-18.02 A, and B-C_D1 Ca=11.73-12.47 A. None of the 3 AF3 L1 RdRp models converge on this pocket (22760 is crushed to A-B=7.56 A / B-C=6.20 A; 17168 and 46916 are expanded to A-C=12.32 A and 22.19 A).",
             "orf1_cterm_c2hc_zinc_finger_geometry": orf1_znf_geom,
         },
         "pairwise_3d_superposition": pairwise_super,
-        "foldseek_searches": {
-            "api_endpoint": FOLDSEEK_API,
-            "databases": FOLDSEEK_DBS,
-            "modes": ["3diaa", "tmalign"],
-            "n_queries": len(fs_queries),
-            "n_tsv_rows_top10": len(tsv_rows),
-            "rdrp_linear_abc_bias_test_tally": rdrp_hit_tally,
-            "orf1_nterm_and_full_tally": orf1_nterm_tally,
-            "orf1_c2hc_znf_tally": orf1_znf_tally,
-            "per_query_results": fs_summary,
-        },
+        "foldseek_searches": foldseek_block,
         "synthesis_and_verdicts": {
             "af3_server_failure_mode": "All 4 AlphaFold 3 server models failed global folding (pTM 0.15-0.22, ranking_score 0.20-0.28, mean pLDDT 27.40-32.96, 91.3-100.0% residues <50, consistent across all 5/5 seeds per job) because AF3 server's genetic database retrieved virtually zero viral homologs (1-2 sequences for 17168/22760_orf1/22760_rdrp; 6-8 short eukaryotic tandem-repeat fragments for 46916) and selected spurious non-viral PDB templates (gelsolin, HDAC/isomerase/RecQ/CD81/Csa3/NEQ261).",
             "linear_abc_vs_birnaviridae_question": "UNRESOLVED by default AF3 Server predictions. Because all 3 linear A-B-C RdRp models collapsed at pLDDT 27.4-33.0 (palm motifs F/A/B/C pLDDT 19.8-36.3), Foldseek 3diaa and tmalign cannot test Birnaviridae VP1 vs canonical A-B-C phyla (Pisuviricota/Kitrinoviricota/Duplornaviricota/Lenarviricota/Negarnaviricota) using these models. Resolving the circular-permutation bias requires folding Lineage 1 RdRps with a custom MSA containing the 17+ L1 + MGnify30/RVMT/Serratus homologs (ColabFold/AF3 custom-MSA or ESM-C/ProstT5-based Foldseek).",
@@ -920,9 +952,14 @@ def main() -> None:
             "audit_json": "results/p7_af3_structure_audit.json",
         },
     }
-    out_json = RESULTS_DIR / "p7_af3_structure_audit.json"
+    if "colabfold_v2_benchmark" in existing_report:
+        report["outputs"].update({
+            "colabfold_usalign_tsv": "data/p7_colabfold_rdrp_usalign.tsv",
+            "colabfold_triad_json": "data/p7_colabfold_triad_geometry.json",
+            "pdb_60pair_baseline_tsv": "data/p7_rdrp_60pair_pdb_baseline.tsv",
+        })
+        report["colabfold_v2_benchmark"] = existing_report["colabfold_v2_benchmark"]
     out_json.write_text(json.dumps(sanitize_json(report), indent=2, allow_nan=False) + "\n")
-    print(f"Wrote {tsv_path} ({len(tsv_rows)} rows)")
     print(f"Wrote {out_json} (strict JSON, allow_nan=False)")
 
 

@@ -50,3 +50,39 @@ turner2004_dG	SG025_CAB_ORF_mid	dG_bac_kcal_mol	266	-4.39	-3.24	-1.15	9.07e-21	5
 turner2004_dG	SG025_CAB_ORF_mid	dG_arc_kcal_mol	266	-1.77	-1.54	-0.22	7.54e-01	50x dinucleotide shuffle
 turner2004_dG	SG025_CAB_RdRp	dG_bac_kcal_mol	267	-3.67	-3.19	-0.48	4.37e-02	50x dinucleotide shuffle
 turner2004_dG	SG025_CAB_RdRp	dG_arc_kcal_mol	267	-2.39	-1.81	-0.58	8.43e-08	50x dinucleotide shuffle
+motif_enrichment	REP90_ge250_A-B-C	GGTGA_pct	349	8.02	2.65	3.02x		obs_n=28;exp_n=9.26
+motif_enrichment	REP90_ge250_A-B-C	AGGAG_pct	349	10.89	5.09	2.14x		obs_n=38;exp_n=17.76
+motif_enrichment	REP90_ge250_A-B-C	GGAGG_pct	349	7.16	2.92	2.45x		obs_n=25;exp_n=10.20
+motif_enrichment	REP90_ge250_A-B-C	absent_SD_pct	349	68.19	78.32	0.87x		obs_n=238;exp_n=273.34
+motif_enrichment	REP90_ge250_C-A-B	GGTGA_pct	167	15.57	4.89	3.19x		obs_n=26;exp_n=8.16
+motif_enrichment	REP90_ge250_C-A-B	AGGAG_pct	167	8.38	5.34	1.57x		obs_n=14;exp_n=8.92
+motif_enrichment	REP90_ge250_C-A-B	GGAGG_pct	167	11.98	5.37	2.23x		obs_n=20;exp_n=8.96
+motif_enrichment	REP90_ge250_C-A-B	absent_SD_pct	167	46.71	65.45	0.71x		obs_n=78;exp_n=109.30
+motif_enrichment	REP90_5prime_ORF1_ge250_A-B-C	GGTGA_pct	235	5.53	2.28	2.43x		obs_n=13;exp_n=5.36
+motif_enrichment	REP90_5prime_ORF1_ge250_A-B-C	AGGAG_pct	235	10.64	4.23	2.52x		obs_n=25;exp_n=9.94
+motif_enrichment	REP90_5prime_ORF1_ge250_A-B-C	GGAGG_pct	235	6.38	2.59	2.47x		obs_n=15;exp_n=6.08
+motif_enrichment	REP90_5prime_ORF1_ge250_A-B-C	absent_SD_pct	235	70.21	80.68	0.87x		obs_n=165;exp_n=189.60
+motif_enrichment	REP90_5prime_ORF1_ge250_C-A-B	GGTGA_pct	126	13.49	4.30	3.14x		obs_n=17;exp_n=5.42
+motif_enrichment	REP90_5prime_ORF1_ge250_C-A-B	AGGAG_pct	126	6.35	4.54	1.40x		obs_n=8;exp_n=5.72
+motif_enrichment	REP90_5prime_ORF1_ge250_C-A-B	GGAGG_pct	126	9.52	5.49	1.73x		obs_n=12;exp_n=6.92
+motif_enrichment	REP90_5prime_ORF1_ge250_C-A-B	absent_SD_pct	126	52.38	68.46	0.77x		obs_n=66;exp_n=86.26
+motif_enrichment	REP90_Int_RdRp_ge250_A-B-C	GGTGA_pct	114	13.16	3.42	3.85x		obs_n=15;exp_n=3.90
+motif_enrichment	REP90_Int_RdRp_ge250_A-B-C	AGGAG_pct	114	11.40	6.86	1.66x		obs_n=13;exp_n=7.82
+motif_enrichment	REP90_Int_RdRp_ge250_A-B-C	GGAGG_pct	114	8.77	3.61	2.43x		obs_n=10;exp_n=4.12
+motif_enrichment	REP90_Int_RdRp_ge250_A-B-C	absent_SD_pct	114	64.04	73.46	0.87x		obs_n=73;exp_n=83.74
+motif_enrichment	REP90_Int_RdRp_ge250_C-A-B	GGTGA_pct	41	21.95	6.68	3.28x		obs_n=9;exp_n=2.74
+motif_enrichment	REP90_Int_RdRp_ge250_C-A-B	AGGAG_pct	41	14.63	7.80	1.88x		obs_n=6;exp_n=3.20
+motif_enrichment	REP90_Int_RdRp_ge250_C-A-B	GGAGG_pct	41	19.51	4.98	3.92x		obs_n=8;exp_n=2.04
+motif_enrichment	REP90_Int_RdRp_ge250_C-A-B	absent_SD_pct	41	29.27	56.20	0.52x		obs_n=12;exp_n=23.04
+parity_test	REP90_Int_RdRp_ge250_ABC_vs_CAB	GGTGA_pct	155	13.16	21.95	-8.79pp	0.21	A-B-C n=114 (15/114) vs C-A-B n=41 (9/41)
+parity_test	REP90_Int_RdRp_ge250_ABC_vs_CAB	AGGAG_pct	155	11.40	14.63	-3.23pp	0.586	A-B-C n=114 (13/114) vs C-A-B n=41 (6/41)
+parity_test	REP90_Int_RdRp_ge250_ABC_vs_CAB	absent_SD_pct	155	64.04	29.27	+34.77pp	0.000203	A-B-C n=114 (73/114) vs C-A-B n=41 (12/41)
+parity_test	REP90_ge250_ABC_vs_CAB	GGTGA_pct	516	8.02	15.57	-7.55pp	0.0132	A-B-C n=349 (28/349) vs C-A-B n=167 (26/167)
+parity_test	REP90_ge250_ABC_vs_CAB	AGGAG_pct	516	10.89	8.38	+2.51pp	0.436	A-B-C n=349 (38/349) vs C-A-B n=167 (14/167)
+parity_test	REP90_ge250_ABC_vs_CAB	absent_SD_pct	516	68.19	46.71	+21.49pp	3.43e-06	A-B-C n=349 (238/349) vs C-A-B n=167 (78/167)
+turner2004_dG	SG025_ABC_unbiased380_ORF1	dG_bac_kcal_mol	333	-2.45	-1.88	-0.57	4.28e-10	Unbiased all SG025 A-B-C >=2.8 kb; 50x dinucleotide shuffle (UCCUCC)
+turner2004_dG	SG025_ABC_unbiased380_ORF1	dG_arc_kcal_mol	333	-1.07	-1.03	-0.04	1.29e-04	Unbiased all SG025 A-B-C >=2.8 kb; 50x dinucleotide shuffle (UCCACU)
+turner2004_dG	SG025_ABC_unbiased380_ORF_mid	dG_bac_kcal_mol	307	-2.20	-1.73	-0.46	4.00e-05	Unbiased all SG025 A-B-C >=2.8 kb; 50x dinucleotide shuffle (UCCUCC)
+turner2004_dG	SG025_ABC_unbiased380_ORF_mid	dG_arc_kcal_mol	307	-1.44	-0.89	-0.55	1.74e-06	Unbiased all SG025 A-B-C >=2.8 kb; 50x dinucleotide shuffle (UCCACU)
+turner2004_dG	SG025_ABC_unbiased380_RdRp	dG_bac_kcal_mol	380	-2.18	-2.26	0.08	2.18e-02	Unbiased all SG025 A-B-C >=2.8 kb; 50x dinucleotide shuffle (UCCUCC)
+turner2004_dG	SG025_ABC_unbiased380_RdRp	dG_arc_kcal_mol	380	-1.42	-1.08	-0.34	3.79e-03	Unbiased all SG025 A-B-C >=2.8 kb; 50x dinucleotide shuffle (UCCACU)

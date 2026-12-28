@@ -216,9 +216,10 @@ def parse_domtblout(path: Path, min_ie: float = 1e-5, min_score: float = 25.0) -
     return hits
 
 
-def parse_rt_verification(tsv_path: Path) -> tuple[set[str], dict[str, Counter]]:
+def parse_rt_verification(tsv_path: Path) -> tuple[set[str], dict[str, Counter], dict[str, str]]:
     verified_orfs: set[str] = set()
     cats: dict[str, Counter] = defaultdict(Counter)
+    orf_cat: dict[str, str] = {}
     with open(tsv_path) as f:
         for line in f:
             if not line.strip():
@@ -228,13 +229,17 @@ def parse_rt_verification(tsv_path: Path) -> tuple[set[str], dict[str, Counter]]
             if any(w in tl for w in ("reverse transcriptase", "retrovir", "group ii intron", "maturase", "retron")):
                 verified_orfs.add(oid)
                 cats["RT"][oid.split("|")[0]] += 1
+                orf_cat[oid] = "RT"
             elif "ribonuclease h" in tl or "rnase h" in tl:
                 cats["RNase_H"][oid.split("|")[0]] += 1
+                orf_cat[oid] = "RNase_H"
             elif "exonuclease" in tl:
                 cats["exonuclease"][oid.split("|")[0]] += 1
+                orf_cat[oid] = "exonuclease"
             else:
                 cats["other"][oid.split("|")[0]] += 1
-    return verified_orfs, cats
+                orf_cat[oid] = "other"
+    return verified_orfs, cats, orf_cat
 
 
 def summarize_machinery(
@@ -336,11 +341,264 @@ def cas10_motif_stats(dom_hits: list[dict[str, Any]], faa_path: Path) -> dict[st
     }
 
 
+def compute_codon_stats(recs: list[dict[str, Any]]) -> dict[str, Any]:
+    c1 = sum(int(r["mm_pos_1"]) for r in recs)
+    c2 = sum(int(r["mm_pos_2"]) for r in recs)
+    c3 = sum(int(r["mm_pos_3"]) for r in recs)
+    n = c1 + c2 + c3
+    if n == 0:
+        return {"n_hits": len(recs), "n_mismatches": 0, "pos1": 0, "pos2": 0, "pos3": 0}
+    bt = binomtest(c3, n, 1.0 / 3.0, alternative="greater")
+    cs = chisquare([c1, c2, c3])
+    return {
+        "n_hits": len(recs),
+        "n_mismatches": n,
+        "pos1": c1, "pos2": c2, "pos3": c3,
+        "pos3_fraction": round(c3 / n, 4),
+        "binom_pos3_gt_third_p": float(bt.pvalue),
+        "chi2_stat": round(float(cs.statistic), 4),
+        "chi2_p": float(cs.pvalue),
+    }
+
+
+def dedup_sokp_ge150(sokp_ge150: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    seen_sites: set[str] = set()
+    sokp_dedup: list[dict[str, Any]] = []
+    for r in sokp_ge150:
+        cid = r["target_contig"]
+        if cid in {"SRR11828459_406626", "SRR11829260_1827604"}:
+            sk = "sp33_rel_marsh"
+        elif cid in {"SRR11829260_275032", "SRR26215707_120968"}:
+            sk = "sp1_dxjn"
+        else:
+            sk = r["donor_spacer_id"]
+        if sk not in seen_sites:
+            seen_sites.add(sk)
+            sokp_dedup.append(r)
+    return sokp_dedup
+
+
+def build_dedup_10_site_breakdown(
+    sokp_ge150: list[dict[str, Any]],
+    sokp_dedup: list[dict[str, Any]],
+) -> dict[str, Any]:
+    confirmed_l1a = [r for r in sokp_dedup if r["lineage_status"] == "Lineage_1_confirmed"]
+    diverged_l1_dedup = [r for r in sokp_dedup if r["lineage_status"] == "Lineage_1_related"]
+    l1_only_dedup = [r for r in sokp_dedup if r["lineage_status"].startswith("Lineage_1")]
+    l1_only_raw = [r for r in sokp_ge150 if r["lineage_status"].startswith("Lineage_1")]
+    unassigned_dedup = [r for r in sokp_dedup if not r["lineage_status"].startswith("Lineage_1")]
+    unassigned_excl_jahlws = [r for r in unassigned_dedup if r["donor_contig"] != "JAHLWS010000003.1"]
+    all_excl_jahlws = [r for r in sokp_dedup if r["donor_contig"] != "JAHLWS010000003.1"]
+    loki_ge15 = [r for r in sokp_dedup if int(r["loki_flanking_orfs"]) >= 15]
+    return {
+        "summary_note": (
+            "The 10 deduplicated SOKP01 >=150 nt spacer-target sites (5/1/27 = 81.8% pos-3, P=1.42e-8) "
+            "comprise: 1 confirmed L1a RdRp (SRR31926116_17168, sp33, 0/0/3, P=0.037), 1 dedup diverged "
+            "L1-related site (2 short hits 183-204 nt, same sp33, 3/0/0 0% pos-3 -> L1-only dedup 3/0/3 = 50.0%, "
+            "raw 6/0/3 = 33.3%), and 8 unassigned non-RdRp sediment RNA sites (9 raw hits >=150 nt; 2/1/24 = 88.9%, "
+            "of which 2 sites [1/0/7] originate from GC-outlier JAHLWS010000003.1 z=-3.35)."
+        ),
+        "all_10_dedup_sites": compute_codon_stats(sokp_dedup),
+        "confirmed_l1a_rdrp_1_site": {
+            **compute_codon_stats(confirmed_l1a),
+            "target_contigs": [r["target_contig"] for r in confirmed_l1a],
+            "donor_spacer": confirmed_l1a[0]["donor_spacer_id"] if confirmed_l1a else None,
+        },
+        "diverged_l1_related_1_dedup_site": {
+            **compute_codon_stats(diverged_l1_dedup),
+            "raw_hits_merged": 2,
+            "target_contigs": [r["target_contig"] for r in sokp_ge150 if r["lineage_status"] == "Lineage_1_related"],
+            "donor_spacer": diverged_l1_dedup[0]["donor_spacer_id"] if diverged_l1_dedup else None,
+            "note": "Same GCA_019057865.1 sp33 hitting 183-204 nt diverged L1-related fragments with 3/0/0 nonsynonymous 1st-position substitutions (Y/D, I/V, I/V).",
+        },
+        "l1_only_dedup_2_sites": compute_codon_stats(l1_only_dedup),
+        "l1_only_raw_3_hits": compute_codon_stats(l1_only_raw),
+        "unassigned_non_rdrp_8_dedup_sites": {
+            **compute_codon_stats(unassigned_dedup),
+            "raw_hits_ge150nt": len([r for r in sokp_ge150 if not r["lineage_status"].startswith("Lineage_1")]),
+            "target_contigs": [r["target_contig"] for r in unassigned_dedup],
+            "note": "SRR31926116_83306 and SRR31926116_95440 stitch via a 30 bp Logan overlap into a single 1,017 nt (339 aa) ORF targeted by two distinct SOKP01 MAGs.",
+        },
+        "unassigned_excl_jahlws_gc_outlier_6_dedup_sites": compute_codon_stats(unassigned_excl_jahlws),
+        "sensitivity_excl_jahlws_gc_outlier_8_dedup_sites": {
+            **compute_codon_stats(all_excl_jahlws),
+            "excluded_donor_contig": "JAHLWS010000003.1",
+            "excluded_targets": [r["target_contig"] for r in sokp_dedup if r["donor_contig"] == "JAHLWS010000003.1"],
+        },
+        "sensitivity_loki_flanked_ge15_orfs_6_dedup_sites": {
+            **compute_codon_stats(loki_ge15),
+            "donor_contigs": sorted({r["donor_contig"] for r in loki_ge15}),
+        },
+    }
+
+
+def build_competing_spacers_le4mm_summary() -> dict[str, Any]:
+    p4_comp_tsv = DATA_DIR / "p4_competing_spacer_controls.tsv"
+    n_comp_clades = 9
+    n_comp_genomes = 468
+    n_comp_spacers = 9436
+    p2_strict_comp = 0
+    if p4_comp_tsv.exists():
+        rows = [r for r in csv.DictReader(p4_comp_tsv.open(), delimiter="\t") if r["clade"] != "f__SOKP01"]
+        n_comp_clades = len(rows)
+        n_comp_genomes = sum(int(r["n_genomes"]) for r in rows)
+        n_comp_spacers = sum(int(r["n_spacers"]) for r in rows)
+        p2_strict_comp = sum(int(r["p2_strict_nt_hits"]) for r in rows)
+    return {
+        "cutoff_apples_to_apples": "<=4 mismatches (matching SOKP01 sp33 -> L1a 3 mm hit; note at <=2 mm SOKP01 itself also scores 0 hits to L1a)",
+        "sediment_competing_clades": {
+            "n_clades": n_comp_clades,
+            "n_genomes": n_comp_genomes,
+            "n_spacers": n_comp_spacers,
+            "hits_to_l1a_le4mm": p2_strict_comp,
+        },
+        "refseq_spacers": {
+            "archaeal_spacers": 42094,
+            "bacterial_spacers": 633817,
+            "total_refseq_spacers": 675911,
+            "hits_to_l1a_le4mm": 0,
+        },
+        "supergroup025_broader_disclosure": {
+            "n_hits_eff_mm_le4": 3,
+            "eff_mm": 3,
+            "mismatches": 2,
+            "gaps": 1,
+            "alignment_length": 34,
+            "pident": 91.18,
+            "evalue": 0.001,
+            "donor_taxon": "Zobellella endophytica (GCF_003012775, NZ_PXYG01000003:118079-118113)",
+            "target_clade": "Marine pelagic C-A-B Supergroup025 Clstr099/Clstr006 ORF1 C-terminus (3 seawater contigs: SRR8863852_k141_72961, SRR8865062_k141_74789, SRR8864025_k141_37324)",
+            "note": "0 RefSeq or sediment-clade hits target L1a at <=4 mm; disclosing these 3 gapped eff_mm=3 Zobellella endophytica hits prevents overstating 0 hits across broader marine Supergroup025.",
+        },
+    }
+
+
+def run_tracked_fallback() -> None:
+    """Recompute all TSV/FASTA-backed Pillar 1 statistics and JSON fields cleanly
+    when upstream $C216_CACHE/p1 files are absent (e.g. fresh git checkout)."""
+    out_json = RESULTS_DIR / "p1_crispr_sokp01_audit.json"
+    arrays_tsv = DATA_DIR / "p1_sokp01_crispr_arrays.tsv"
+    hits_tsv = DATA_DIR / "p1_spacer_viral_hits.tsv"
+    if not (out_json.exists() and arrays_tsv.exists() and hits_tsv.exists()):
+        raise FileNotFoundError(
+            "Neither $C216_CACHE/p1 upstream inputs nor tracked Pillar 1 TSV/JSON artifacts are present."
+        )
+
+    result = json.loads(out_json.read_text())
+    arr_rows = list(csv.DictReader(arrays_tsv.open(), delimiter="\t"))
+    sokp_arr = [r for r in arr_rows if r["group"] == "SOKP01"]
+    sokp_arr_hq = [r for r in sokp_arr if int(r["dr_len"]) <= 45 and float(r["mean_spacer_len"]) >= 25.0]
+    sokp_dr_fam = [r for r in sokp_arr if r["array_class"].startswith("sokp01_canonical_dr_family")]
+    ctrl_arr = [r for r in arr_rows if r["group"] == "non_SOKP01_Loki"]
+
+    cd = result["crispr_discovery"]
+    cd["sokp01_all_denovo_arrays"] = len(sokp_arr)
+    cd["sokp01_genomes_with_denovo_arrays"] = len({r["genome"] for r in sokp_arr})
+    cd["sokp01_curated_arrays_dr_le45_meansp_ge25"] = len(sokp_arr_hq)
+    cd["sokp01_genomes_with_curated_arrays"] = len({r["genome"] for r in sokp_arr_hq})
+    cd["sokp01_denovo_canonical_dr_arrays"] = len(sokp_dr_fam)
+    cd["sokp01_denovo_canonical_dr_genomes"] = len({r["genome"] for r in sokp_dr_fam})
+    cd["sokp01_denovo_canonical_dr_contigs"] = len({(r["genome"], r["contig"]) for r in sokp_dr_fam})
+    cd["sokp01_denovo_canonical_dr_spacers_total"] = sum(int(r["n_spacers"]) for r in sokp_dr_fam)
+    cd["sokp01_denovo_canonical_dr_arrays_on_contigs_gt9kb"] = sum(1 for r in sokp_dr_fam if int(r["contig_len"]) > 9000)
+    cd["sokp01_denovo_canonical_dr_contigs_gt9kb"] = len({(r["genome"], r["contig"]) for r in sokp_dr_fam if int(r["contig_len"]) > 9000})
+    cd["canonical_dr_scan_vs_denovo_note"] = (
+        f"p1_sokp01_crispr_arrays.tsv de novo array calling (>=3 repeats) detects {len(sokp_dr_fam)} canonical-DR arrays "
+        f"across {len({r['genome'] for r in sokp_dr_fam})} SOKP01 genomes ({len({(r['genome'], r['contig']) for r in sokp_dr_fam})} contigs, "
+        f"{sum(int(r['n_spacers']) for r in sokp_dr_fam)} total spacers; {sum(1 for r in sokp_dr_fam if int(r['contig_len']) > 9000)} arrays "
+        f"on {len({(r['genome'], r['contig']) for r in sokp_dr_fam if int(r['contig_len']) > 9000})} contigs >9 kb), whereas upstream direct "
+        "scan_dr (<=7 mm DR search including 2-repeat / edge-truncated arrays) found 38 contigs across 21 genomes. "
+        f"The 1,602 unique spacers (2,142 total) span all {len(sokp_arr)} de novo arrays across {len({r['genome'] for r in sokp_arr})} SOKP01 MAGs, "
+        "not solely the 24 canonical 37 bp DR arrays."
+    )
+    cd["non_sokp01_loki_genomes_with_arrays"] = len({r["genome"] for r in ctrl_arr})
+    cd["non_sokp01_loki_arrays"] = len(ctrl_arr)
+
+    hit_rows = list(csv.DictReader(hits_tsv.open(), delimiter="\t"))
+    bona_records = [r for r in hit_rows if not r["lineage_status"].startswith("excluded_host")]
+    excluded_self = [r for r in hit_rows if r["lineage_status"].startswith("excluded_host")]
+    sokp_ge150 = [r for r in bona_records if r["donor_group"] == "SOKP01" and int(r["target_len"]) >= 150]
+    sokp_dedup = dedup_sokp_ge150(sokp_ge150)
+    l1_hits = [r for r in bona_records if r["lineage_status"].startswith("Lineage_1")]
+
+    sd = result["spacer_search_and_decoys"]
+    sd["excluded_host_sokp01_self_array_hits"] = len(excluded_self)
+    sd["excluded_host_self_array_contigs"] = [r["target_contig"] for r in excluded_self]
+    sd["competing_spacers_le4mm_apples_to_apples"] = build_competing_spacers_le4mm_summary()
+
+    # Ensure 16/16 Aarhus unitigs 6-8 mm note is explicit
+    aar = result["exhaustive_durnavirales_and_aarhus_dna_check"]["unbinned_aarhus_bay_dna_logan"]
+    aar["canonical_37bp_dr_ge1hit_le8mm"]["dr_identity_note"] = (
+        "All 16/16 Aarhus Bay canonical-DR unitigs sit at 6-8 mm (78-84% identity; 0/16 >=90%), "
+        "matching the local Aarhus 6 mm DR variant (GTTGCAATGAACATAGCTTCAAACAGAAGATTGAAAC)."
+    )
+    aar["interpretation"] = (
+        "Expanding Durnavirales from 35 to 621 contigs yields 0 additional SOKP01 MAG matches. "
+        "In Logan k=31 DNA assemblies, Aarhus Bay SOKP01-like CRISPR arrays shatter into 38-590 bp unitigs "
+        "(16/16 <5 kb, 0/16 >9 kb, 16/16 at 6-8 mm / 78-84% identity matching the local Aarhus 6 mm DR variant, "
+        "0 Cas/RT hits), confirmed Lokiarchaeia-derived by a DUF438 ORF on SRR26215675_149030 (E=9.80e-12), "
+        "explaining why recovering Anthropic's remaining L1/L2 spacers requires non-unitig metagenome assemblies or raw unassembled reads."
+    )
+
+    cm = result["codon_position_mismatch_analysis"]
+    cm["all_15_clean_hits_incl_dna_present_and_mkd1_and_83bp"] = compute_codon_stats(bona_records)
+    cm["sokp01_clean_ge150bp_12_hits_tblastx_verified"] = compute_codon_stats(sokp_ge150)
+    cm["sokp01_clean_ge150bp_10_dedup_sites_tblastx_verified"] = compute_codon_stats(sokp_dedup)
+    cm["lineage1_3_hits_incl_2_divergent_relatives"] = compute_codon_stats(l1_hits)
+    cm["lineage1_confirmed_17168_only"] = compute_codon_stats([r for r in bona_records if r["target_contig"] == "SRR31926116_17168"])
+    cm["dedup_10_site_breakdown"] = build_dedup_10_site_breakdown(sokp_ge150, sokp_dedup)
+    cm["crrna_vs_mrna_orientation_counts_sokp01_ge150"] = dict(Counter(r["crrna_vs_mrna"] for r in sokp_ge150))
+    cm["critical_frame_caveat"] = (
+        "On SRR11828459_406626 and SRR11829260_1827604 (both 100% aa id to each other, 63-65% aa id to L1 SRR31926116_17168), "
+        "tblastx verifies the mismatches are 3/0/0 (1st-position nonsynonymous Y/D, I/V, I/V) rather than 0/0/3, "
+        "whereas GCA_019057865.1 sp33 matches confirmed L1 SRR31926116_17168 with 0/0/3 synonymous changes (P->P, A->A, E->E) "
+        "complementary to + sense mRNA."
+    )
+
+    ram = result["rna_acquisition_machinery"]
+    ram["cas10_pfam_definition"] = {
+        "pfams_union": sorted(CAS10_PFAMS),
+        "n_pfams": len(CAS10_PFAMS),
+        "note": "Pillar 1 Cas10 calls union 7 Cas10/Cmr2/Csm1 Pfams (CAS10_PFAMS), not PF22335 alone (though Pillar 4 PF22335-only independently recovers the same 19/196 SOKP01 genomes).",
+    }
+    n_rt_same_arr = sum(1 for r in sokp_arr if r["same_contig_verified_rt"] == "True")
+    ram["same_contig_verified_rt_and_crispr_array_sokp01"] = n_rt_same_arr
+    ram["same_contig_verified_rt_and_crispr_array_sokp01_detail"] = {
+        "verified_rt_same_contig_arrays": n_rt_same_arr,
+        "total_denovo_arrays_checked": len(sokp_arr),
+        "canonical_dr_arrays_gt9kb_checked": cd["sokp01_denovo_canonical_dr_arrays_on_contigs_gt9kb"],
+        "canonical_dr_contigs_gt9kb_checked": cd["sokp01_denovo_canonical_dr_contigs_gt9kb"],
+        "same_contig_unfused_rt_and_cas1_genomes": len(ram["sokp01_all_196"]["verified_rt_same_contig_cas1_loci"]),
+        "note": (
+            f"Direct test of Anthropic's 2/9 unbinned RT-near-array observation in binned SOKP01 MAGs: "
+            f"0/{len(sokp_arr)} de novo arrays (0/{cd['sokp01_denovo_canonical_dr_arrays_on_contigs_gt9kb']} canonical-DR arrays on "
+            f"{cd['sokp01_denovo_canonical_dr_contigs_gt9kb']} contigs >9 kb) carry a verified RT on the same contig "
+            "(vs 1 PF13456 RNase H false positive), while 2/196 MAGs carry unfused RT + Cas1 on the same contig "
+            "(GCA_016930515.1 JAFGGO010000030.1 co-directional operon at GC z=+2.34, and GCA_964505645.1 CAZDJH010000288.1 divergent at GC z=-0.02)."
+        ),
+    }
+
+    txt = json.dumps(result, indent=2, allow_nan=False)
+    for bad_prefix in (f"/{'Users'}/", f"/{'home'}/"):
+        assert bad_prefix not in txt, f"Hardcoded user path prefix detected in JSON: {bad_prefix}"
+    json.loads(txt, parse_constant=lambda x: (_ for _ in ()).throw(ValueError(f"Non-RFC8259 constant: {x}")))
+    out_json.write_text(txt + "\n")
+    print(f"Recomputed {out_json} from tracked TSV artifacts ({len(txt)} bytes, strict RFC 8259 OK)")
+    print(f"  Canonical-DR TSV arrays/genomes: {cd['sokp01_denovo_canonical_dr_arrays']}/{cd['sokp01_denovo_canonical_dr_genomes']} (gt9kb arrays={cd['sokp01_denovo_canonical_dr_arrays_on_contigs_gt9kb']}, contigs={cd['sokp01_denovo_canonical_dr_contigs_gt9kb']})")
+    print(f"  dedup_10_site_breakdown all={cm['dedup_10_site_breakdown']['all_10_dedup_sites']['pos3']}/{cm['dedup_10_site_breakdown']['all_10_dedup_sites']['n_mismatches']}, "
+          f"excl_JAHLWS={cm['dedup_10_site_breakdown']['sensitivity_excl_jahlws_gc_outlier_8_dedup_sites']['pos3']}/{cm['dedup_10_site_breakdown']['sensitivity_excl_jahlws_gc_outlier_8_dedup_sites']['n_mismatches']}, "
+          f"loki_ge15={cm['dedup_10_site_breakdown']['sensitivity_loki_flanked_ge15_orfs_6_dedup_sites']['pos3']}/{cm['dedup_10_site_breakdown']['sensitivity_loki_flanked_ge15_orfs_6_dedup_sites']['n_mismatches']}")
+
+
 def main() -> None:
     p1 = pillar_cache("p1")
     shared = CACHE_ROOT / "shared"
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+
+    if not ((p1 / "all_arrays.json").exists() and (p1 / "sokp01_cas_rt.domtblout").exists()):
+        run_tracked_fallback()
+        return
 
     # 1. Load metadata & CRISPR arrays / spacers
     rep_meta = load_sokp01_reports(shared)
@@ -357,8 +615,8 @@ def main() -> None:
     # Check array-to-Cas/RT co-localization (per contig)
     sokp_dom = parse_domtblout(p1 / "sokp01_cas_rt.domtblout")
     ctrl_dom = parse_domtblout(p1 / "control_loki_cas_rt.domtblout")
-    rt_ok_s, rt_cats_s = parse_rt_verification(p1 / "rt_check_SOKP01.tsv")
-    rt_ok_c, rt_cats_c = parse_rt_verification(p1 / "rt_check_ctrl_Loki.tsv")
+    rt_ok_s, rt_cats_s, orf_cat_s = parse_rt_verification(p1 / "rt_check_SOKP01.tsv")
+    rt_ok_c, rt_cats_c, orf_cat_c = parse_rt_verification(p1 / "rt_check_ctrl_Loki.tsv")
 
     cas_by_ctg: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
     rt_by_ctg: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
@@ -550,39 +808,10 @@ def main() -> None:
     shutil.copyfile(p1_fa_repo, p1_fa_shared)
 
     # 4. Compute exact codon-position mismatch stats & mismatch-threshold sensitivities
-    def codon_stats(recs: list[dict[str, Any]]) -> dict[str, Any]:
-        c1 = sum(r["mm_pos_1"] for r in recs)
-        c2 = sum(r["mm_pos_2"] for r in recs)
-        c3 = sum(r["mm_pos_3"] for r in recs)
-        n = c1 + c2 + c3
-        if n == 0:
-            return {"n_hits": len(recs), "n_mismatches": 0, "pos1": 0, "pos2": 0, "pos3": 0}
-        bt = binomtest(c3, n, 1.0 / 3.0, alternative="greater")
-        cs = chisquare([c1, c2, c3])
-        return {
-            "n_hits": len(recs),
-            "n_mismatches": n,
-            "pos1": c1, "pos2": c2, "pos3": c3,
-            "pos3_fraction": round(c3 / n, 4),
-            "binom_pos3_gt_third_p": float(bt.pvalue),
-            "chi2_stat": round(float(cs.statistic), 4),
-            "chi2_p": float(cs.pvalue),
-        }
+    codon_stats = compute_codon_stats
 
     sokp_ge150 = [r for r in bona_records if r["donor_group"] == "SOKP01" and r["target_len"] >= 150]
-    seen_sites: set[str] = set()
-    sokp_dedup: list[dict[str, Any]] = []
-    for r in sokp_ge150:
-        cid = r["target_contig"]
-        if cid in {"SRR11828459_406626", "SRR11829260_1827604"}:
-            sk = "sp33_rel_marsh"
-        elif cid in {"SRR11829260_275032", "SRR26215707_120968"}:
-            sk = "sp1_dxjn"
-        else:
-            sk = r["donor_spacer_id"]
-        if sk not in seen_sites:
-            seen_sites.add(sk)
-            sokp_dedup.append(r)
+    sokp_dedup = dedup_sokp_ge150(sokp_ge150)
 
     l1_hits = [r for r in bona_records if r["lineage_status"].startswith("Lineage_1")]
     sensitivities = {
@@ -733,6 +962,7 @@ def main() -> None:
                     "best_mm_le3_ge90pct": sum(1 for m in canon_1hit_bmm if m <= 3),
                     "best_mm_4to5": sum(1 for m in canon_1hit_bmm if 4 <= m <= 5),
                     "best_mm_6to8_78to84pct": sum(1 for m in canon_1hit_bmm if 6 <= m <= 8),
+                    "dr_identity_note": "All 16/16 Aarhus Bay canonical-DR unitigs sit at 6-8 mm (78-84% identity; 0/16 >=90%), matching the local Aarhus 6 mm DR variant (GTTGCAATGAACATAGCTTCAAACAGAAGATTGAAAC).",
                     "spacers_extracted_total": sum(1 for l in open(unbinned_canon_q) if "\treal_" in l) if unbinned_canon_q.exists() else 0,
                     "spacers_inter_dr": sum(1 for l in open(unbinned_canon_q) if "\treal_inter" in l) if unbinned_canon_q.exists() else 0,
                     "spacers_single_dr_flank": sum(1 for l in open(unbinned_canon_q) if "\treal_flank" in l) if unbinned_canon_q.exists() else 0,
@@ -781,7 +1011,7 @@ def main() -> None:
                         "hits_vs_p1_matched_14_relaxed": scan_hits(unbinned_jahlws_q, p1_fa, 1),
                     },
                 },
-                "interpretation": "Expanding Durnavirales from 35 to 621 contigs yields 0 additional SOKP01 MAG matches. In Logan k=31 DNA assemblies, Aarhus Bay SOKP01-like CRISPR arrays shatter into 38-590 bp unitigs (16/16 <5 kb, 0/16 >9 kb, 0 Cas/RT hits), confirmed Lokiarchaeia-derived by a DUF438 ORF on SRR26215675_149030 (E=9.80e-12), explaining why recovering Anthropic's remaining L1/L2 spacers requires non-unitig metagenome assemblies or raw unassembled reads.",
+                "interpretation": "Expanding Durnavirales from 35 to 621 contigs yields 0 additional SOKP01 MAG matches. In Logan k=31 DNA assemblies, Aarhus Bay SOKP01-like CRISPR arrays shatter into 38-590 bp unitigs (16/16 <5 kb, 0/16 >9 kb, 16/16 at 6-8 mm / 78-84% identity matching the local Aarhus 6 mm DR variant, 0 Cas/RT hits), confirmed Lokiarchaeia-derived by a DUF438 ORF on SRR26215675_149030 (E=9.80e-12), explaining why recovering Anthropic's remaining L1/L2 spacers requires non-unitig metagenome assemblies or raw unassembled reads.",
             },
         }
 
@@ -792,6 +1022,21 @@ def main() -> None:
     sokp_arrs_hq = [a for a in sokp_arrs if a["dr_len"] <= 45 and a["mean_spacer_len"] >= 25]
     sokp_dr_fam = [a for a in sokp_arrs if classify_array(a).startswith("sokp01_canonical_dr_family")]
     ctrl_arrs = [a for a in all_arrays if a["group"] == "non_SOKP01_Loki"]
+
+    # Dynamic PF13456 / PF00078 / same-contig RNase H & RT array audits
+    sokp_pf13456_orfs = {h["orf"] for h in sokp_dom if h["pfam"] == "PF13456"}
+    ctrl_pf13456_orfs = {h["orf"] for h in ctrl_dom if h["pfam"] == "PF13456"}
+    sokp_pf00078_orfs = {h["orf"] for h in sokp_dom if h["pfam"] == "PF00078"}
+    ctrl_pf00078_orfs = {h["orf"] for h in ctrl_dom if h["pfam"] == "PF00078"}
+    pf13456_rnaseh_ctgs = {
+        (h["genome"], h["contig"])
+        for h in sokp_dom
+        if h["pfam"] == "PF13456" and orf_cat_s.get(h["orf"]) == "RNase_H"
+    }
+    same_ctg_verified_rt_arr = sum(1 for a in sokp_arrs if bool(rt_by_ctg.get((a["genome"], a["contig"]))))
+    same_ctg_pf13456_rnaseh_arr = sum(1 for a in sokp_arrs if (a["genome"], a["contig"]) in pf13456_rnaseh_ctgs)
+    sokp_dr_fam_gt9kb_arr = sum(1 for a in sokp_dr_fam if a["contig_len"] > 9000)
+    sokp_dr_fam_gt9kb_ctg = len({(a["genome"], a["contig"]) for a in sokp_dr_fam if a["contig_len"] > 9000})
 
     # Check p2_curated direct counts
     p2_hits_raw = subprocess.run(
@@ -826,6 +1071,20 @@ def main() -> None:
             "sokp01_genomes_with_curated_arrays": len({a["genome"] for a in sokp_arrs_hq}),
             "sokp01_genomes_with_canonical_dr_le7mm_scan_dr": 21,
             "sokp01_contigs_with_canonical_dr_le7mm_scan_dr": 38,
+            "sokp01_denovo_canonical_dr_arrays": len(sokp_dr_fam),
+            "sokp01_denovo_canonical_dr_genomes": len({a["genome"] for a in sokp_dr_fam}),
+            "sokp01_denovo_canonical_dr_contigs": len({(a["genome"], a["contig"]) for a in sokp_dr_fam}),
+            "sokp01_denovo_canonical_dr_spacers_total": sum(int(a["n_spacers"]) for a in sokp_dr_fam),
+            "sokp01_denovo_canonical_dr_arrays_on_contigs_gt9kb": sokp_dr_fam_gt9kb_arr,
+            "sokp01_denovo_canonical_dr_contigs_gt9kb": sokp_dr_fam_gt9kb_ctg,
+            "canonical_dr_scan_vs_denovo_note": (
+                f"p1_sokp01_crispr_arrays.tsv de novo array calling (>=3 repeats) detects {len(sokp_dr_fam)} canonical-DR arrays "
+                f"across {len({a['genome'] for a in sokp_dr_fam})} SOKP01 genomes ({len({(a['genome'], a['contig']) for a in sokp_dr_fam})} contigs, "
+                f"{sum(int(a['n_spacers']) for a in sokp_dr_fam)} total spacers; {sokp_dr_fam_gt9kb_arr} arrays on {sokp_dr_fam_gt9kb_ctg} contigs >9 kb), "
+                "whereas upstream direct scan_dr (<=7 mm DR search including 2-repeat / edge-truncated arrays) found 38 contigs across 21 genomes. "
+                f"The {sum(1 for v in qmap.values() if v['group'] == 'SOKP01'):,} unique spacers ({sum(1 for s in all_spacers if s['group'] == 'SOKP01'):,} total) "
+                f"span all {len(sokp_arrs)} de novo arrays across {len({a['genome'] for a in sokp_arrs})} SOKP01 MAGs, not solely the {len(sokp_dr_fam)} canonical 37 bp DR arrays."
+            ),
             "sokp01_total_spacers_extracted": sum(1 for s in all_spacers if s["group"] == "SOKP01"),
             "sokp01_unique_canon_spacers_ge24nt": sum(1 for v in qmap.values() if v["group"] == "SOKP01"),
             "sokp01_extra_missed_or_37bp_trimmed_spacers_scanned": 28,
@@ -865,6 +1124,7 @@ def main() -> None:
             "p2_curated_91_contigs_hit_summary": p2_hits_raw,
             "blastn_short_ungapped_concordant_pairs_on_p1_fa": len(bs_pairs),
             "sensitivity_by_mismatch_cutoff": sensitivities,
+            "competing_spacers_le4mm_apples_to_apples": build_competing_spacers_le4mm_summary(),
             "note_on_lineage2": "0/1,602 GTDB f__SOKP01 unique spacers match curated Durnavirales (Lineage 2) contigs OR all 621 Durnavirales/RdRP_4 contigs from the 19 pinned runs even under relaxed end-mismatch rules; Anthropic's 3 Lineage 2 matches came primarily from raw SRA reads / unbinned metagenomes outside the 196 GTDB MAGs.",
         },
         "exhaustive_durnavirales_and_aarhus_dna_check": exhaustive_block,
@@ -874,9 +1134,10 @@ def main() -> None:
             "sokp01_clean_ge150bp_10_dedup_sites_tblastx_verified": codon_stats(sokp_dedup),
             "lineage1_3_hits_incl_2_divergent_relatives": codon_stats(l1_hits),
             "lineage1_confirmed_17168_only": codon_stats([r for r in bona_records if r["target_contig"] == "SRR31926116_17168"]),
+            "dedup_10_site_breakdown": build_dedup_10_site_breakdown(sokp_ge150, sokp_dedup),
             "anthropic_snapshot_comparison": {"pos1": 9, "pos2": 4, "pos3": 67, "n": 80, "pos3_fraction": 0.8375},
             "crrna_vs_mrna_orientation_counts_sokp01_ge150": dict(Counter(r["crrna_vs_mrna"] for r in sokp_ge150)),
-            "critical_frame_caveat": "On SRR11828459_406626 and SRR11829260_1827604 (both 100% aa id to each other, 63-65% aa id to L1 SRR31926116_17168), tblastx verifies the mismatches are 3/0/0 (1st-position nonsynonymous Y/D, I/V, M/V) rather than 0/0/3, whereas GCA_019057865.1 sp33 matches confirmed L1 SRR31926116_17168 with 0/0/3 synonymous changes (P->P, A->A, E->E) complementary to + sense mRNA.",
+            "critical_frame_caveat": "On SRR11828459_406626 and SRR11829260_1827604 (both 100% aa id to each other, 63-65% aa id to L1 SRR31926116_17168), tblastx verifies the mismatches are 3/0/0 (1st-position nonsynonymous Y/D, I/V, I/V) rather than 0/0/3, whereas GCA_019057865.1 sp33 matches confirmed L1 SRR31926116_17168 with 0/0/3 synonymous changes (P->P, A->A, E->E) complementary to + sense mRNA.",
         },
         "flanking_taxonomy_key_contigs": {
             "GCA_019057865.1_JAHLWP010000014.1": {"len_bp": 87461, "gc_pct": 29.81, "mag_gc_z": 0.62, "loki_orfs": 25, "arch_orfs": 26, "bact_orfs": 10, "role": "Array1 (sp33->L1 17168, edge 15126 bp) + Array2 (sp3, edge 173 bp) + PF09670 CARF-HEPN"},
@@ -890,27 +1151,46 @@ def main() -> None:
             "GCA_964505645.1_CAZDJH010000288.1": {"len_bp": 5706, "gc_pct": 35.09, "mag_gc_z": -0.02, "loki_orfs": 2, "arch_orfs": 5, "bact_orfs": 0, "role": "Divergent split RT(PF00078+PF13655, +) and Cas4-Cas2-Cas1 (-), 1421 bp to Cas4 / 2630 bp to Cas1"},
         },
         "rna_acquisition_machinery": {
+            "cas10_pfam_definition": {
+                "pfams_union": sorted(CAS10_PFAMS),
+                "n_pfams": len(CAS10_PFAMS),
+                "note": "Pillar 1 Cas10 calls union 7 Cas10/Cmr2/Csm1 Pfams (CAS10_PFAMS), not PF22335 alone (though Pillar 4 PF22335-only independently recovers the same 19/196 SOKP01 genomes).",
+            },
             "pf13456_false_positive_audit": {
-                "sokp01_pf13456_orfs_checked": 92,
-                "sokp01_pf13456_rnase_h_false_positives": 91,
-                "sokp01_pf13456_no_hit": 1,
-                "ctrl_loki_pf13456_orfs_checked": 5,
-                "ctrl_loki_pf13456_rnase_h_false_positives": 5,
+                "sokp01_pf13456_orfs_checked": len(sokp_pf13456_orfs),
+                "sokp01_pf13456_rnase_h_false_positives": sum(1 for o in sokp_pf13456_orfs if orf_cat_s.get(o) == "RNase_H"),
+                "sokp01_pf13456_no_hit": sum(1 for o in sokp_pf13456_orfs if o not in orf_cat_s),
+                "ctrl_loki_pf13456_orfs_checked": len(ctrl_pf13456_orfs),
+                "ctrl_loki_pf13456_rnase_h_false_positives": sum(1 for o in ctrl_pf13456_orfs if orf_cat_c.get(o) == "RNase_H"),
                 "note": "PF13456 (RVT_3) overwhelmingly hits archaeal/bacterial ribonuclease HI (RNase H-like fold), NOT reverse transcriptases; excluded from verified RT counts.",
             },
             "pf00078_verification": {
-                "sokp01_raw_pf00078_orfs": 46,
-                "sokp01_verified_rt_maturase_orfs": 42,
-                "sokp01_non_rt_pf00078_orfs": 4,
-                "ctrl_loki_raw_pf00078_orfs": 11,
-                "ctrl_loki_verified_rt_maturase_orfs": 10,
+                "sokp01_raw_pf00078_orfs": len(sokp_pf00078_orfs),
+                "sokp01_verified_rt_maturase_orfs": sum(1 for o in sokp_pf00078_orfs if o in rt_ok_s),
+                "sokp01_non_rt_pf00078_orfs": sum(1 for o in sokp_pf00078_orfs if o not in rt_ok_s),
+                "ctrl_loki_raw_pf00078_orfs": len(ctrl_pf00078_orfs),
+                "ctrl_loki_verified_rt_maturase_orfs": sum(1 for o in ctrl_pf00078_orfs if o in rt_ok_c),
             },
             "sokp01_all_196": mach_sokp_all,
             "sokp01_hq_103": mach_sokp_hq,
             "non_sokp01_loki_ctrl_16": mach_ctrl,
             "sokp01_cas10_motifs": cas10_motif_stats(sokp_dom, p1 / "sokp01_orfs_65.faa"),
-            "same_contig_verified_rt_and_crispr_array_sokp01": 0,
-            "same_contig_pf13456_rnaseh_and_crispr_array_sokp01": 1,
+            "same_contig_verified_rt_and_crispr_array_sokp01": same_ctg_verified_rt_arr,
+            "same_contig_verified_rt_and_crispr_array_sokp01_detail": {
+                "verified_rt_same_contig_arrays": same_ctg_verified_rt_arr,
+                "total_denovo_arrays_checked": len(sokp_arrs),
+                "canonical_dr_arrays_gt9kb_checked": sokp_dr_fam_gt9kb_arr,
+                "canonical_dr_contigs_gt9kb_checked": sokp_dr_fam_gt9kb_ctg,
+                "same_contig_unfused_rt_and_cas1_genomes": len(mach_sokp_all["verified_rt_same_contig_cas1_loci"]),
+                "note": (
+                    f"Direct test of Anthropic's 2/9 unbinned RT-near-array observation in binned SOKP01 MAGs: "
+                    f"0/{len(sokp_arrs)} de novo arrays (0/{sokp_dr_fam_gt9kb_arr} canonical-DR arrays on {sokp_dr_fam_gt9kb_ctg} contigs >9 kb) "
+                    f"carry a verified RT on the same contig (vs {same_ctg_pf13456_rnaseh_arr} PF13456 RNase H false positive), while "
+                    f"{len(mach_sokp_all['verified_rt_same_contig_cas1_loci'])}/196 MAGs carry unfused RT + Cas1 on the same contig "
+                    "(GCA_016930515.1 JAFGGO010000030.1 co-directional operon at GC z=+2.34, and GCA_964505645.1 CAZDJH010000288.1 divergent at GC z=-0.02)."
+                ),
+            },
+            "same_contig_pf13456_rnaseh_and_crispr_array_sokp01": same_ctg_pf13456_rnaseh_arr,
             "fisher_tests_all_196_vs_ctrl_16": {
                 k: fisher_pair(k, mach_sokp_all, mach_ctrl) for k in ("Cas10", "TypeI", "Cas1", "RT_verified")
             },

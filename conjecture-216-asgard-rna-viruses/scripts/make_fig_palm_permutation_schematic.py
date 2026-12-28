@@ -139,8 +139,8 @@ ax_a.text(
 ax_a.plot([0.45, 9.65], [1.02, 1.02], color=RULE_LINE, linewidth=1.0)
 ax_a.text(
     0.45, 0.84,
-    "Same Supergroup025: shared 3-ORF viral genome (ORF1 + ORF_mid 34% ID + -4 nt ATGA)\n"
-    "and homologous RdRp palm fold (TM = 0.80)",
+    "Same Supergroup025: shared novel ORF1 fold, homologous RdRp palm (TM = 0.80),\n"
+    "and conserved AGWD ORF_mid (21.5% med. ID in L1b/C-A-B; -4 nt ATGA coupling)",
     fontsize=11.8, fontweight="normal", color=INK, va="top", ha="left", linespacing=1.35,
 )
 

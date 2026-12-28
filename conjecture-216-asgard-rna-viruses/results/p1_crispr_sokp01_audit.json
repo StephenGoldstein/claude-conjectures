@@ -53,7 +53,14 @@
       "passes_anthropic_90pct_threshold": false,
       "flanking_archaeal_orfs": 0,
       "flanking_bacterial_orfs": 0
-    }
+    },
+    "sokp01_denovo_canonical_dr_arrays": 24,
+    "sokp01_denovo_canonical_dr_genomes": 14,
+    "sokp01_denovo_canonical_dr_contigs": 20,
+    "sokp01_denovo_canonical_dr_spacers_total": 703,
+    "sokp01_denovo_canonical_dr_arrays_on_contigs_gt9kb": 18,
+    "sokp01_denovo_canonical_dr_contigs_gt9kb": 14,
+    "canonical_dr_scan_vs_denovo_note": "p1_sokp01_crispr_arrays.tsv de novo array calling (>=3 repeats) detects 24 canonical-DR arrays across 14 SOKP01 genomes (20 contigs, 703 total spacers; 18 arrays on 14 contigs >9 kb), whereas upstream direct scan_dr (<=7 mm DR search including 2-repeat / edge-truncated arrays) found 38 contigs across 21 genomes. The 1,602 unique spacers (2,142 total) span all 307 de novo arrays across 113 SOKP01 MAGs, not solely the 24 canonical 37 bp DR arrays."
   },
   "spacer_search_and_decoys": {
     "queries_total_with_decoys": 8327,
@@ -100,7 +107,34 @@
         "sokp01_L2_durnavirales": 0
       }
     },
-    "note_on_lineage2": "0/1,602 GTDB f__SOKP01 unique spacers match curated Durnavirales (Lineage 2) contigs OR all 621 Durnavirales/RdRP_4 contigs from the 19 pinned runs even under relaxed end-mismatch rules; Anthropic's 3 Lineage 2 matches came primarily from raw SRA reads / unbinned metagenomes outside the 196 GTDB MAGs."
+    "note_on_lineage2": "0/1,602 GTDB f__SOKP01 unique spacers match curated Durnavirales (Lineage 2) contigs OR all 621 Durnavirales/RdRP_4 contigs from the 19 pinned runs even under relaxed end-mismatch rules; Anthropic's 3 Lineage 2 matches came primarily from raw SRA reads / unbinned metagenomes outside the 196 GTDB MAGs.",
+    "competing_spacers_le4mm_apples_to_apples": {
+      "cutoff_apples_to_apples": "<=4 mismatches (matching SOKP01 sp33 -> L1a 3 mm hit; note at <=2 mm SOKP01 itself also scores 0 hits to L1a)",
+      "sediment_competing_clades": {
+        "n_clades": 9,
+        "n_genomes": 468,
+        "n_spacers": 9436,
+        "hits_to_l1a_le4mm": 0
+      },
+      "refseq_spacers": {
+        "archaeal_spacers": 42094,
+        "bacterial_spacers": 633817,
+        "total_refseq_spacers": 675911,
+        "hits_to_l1a_le4mm": 0
+      },
+      "supergroup025_broader_disclosure": {
+        "n_hits_eff_mm_le4": 3,
+        "eff_mm": 3,
+        "mismatches": 2,
+        "gaps": 1,
+        "alignment_length": 34,
+        "pident": 91.18,
+        "evalue": 0.001,
+        "donor_taxon": "Zobellella endophytica (GCF_003012775, NZ_PXYG01000003:118079-118113)",
+        "target_clade": "Marine pelagic C-A-B Supergroup025 Clstr099/Clstr006 ORF1 C-terminus (3 seawater contigs: SRR8863852_k141_72961, SRR8865062_k141_74789, SRR8864025_k141_37324)",
+        "note": "0 RefSeq or sediment-clade hits target L1a at <=4 mm; disclosing these 3 gapped eff_mm=3 Zobellella endophytica hits prevents overstating 0 hits across broader marine Supergroup025."
+      }
+    }
   },
   "exhaustive_durnavirales_and_aarhus_dna_check": {
     "binned_mag_queries_vs_all_durnavirales_621": {
@@ -155,7 +189,8 @@
           "top_hit": "Loki_MKD1|WP_147662169.1 DUF438 domain-containing protein [Promethearchaeum syntrophicum]",
           "pident": 46.3,
           "evalue": 9.8e-12
-        }
+        },
+        "dr_identity_note": "All 16/16 Aarhus Bay canonical-DR unitigs sit at 6-8 mm (78-84% identity; 0/16 >=90%), matching the local Aarhus 6 mm DR variant (GTTGCAATGAACATAGCTTCAAACAGAAGATTGAAAC)."
       },
       "local_aarhus_dr_variant_le5mm": {
         "dr_seq": "GTTGCAATGAACATAGCTTCAAACAGAAGATTGAAAC",
@@ -198,7 +233,7 @@
           "hits_vs_p1_matched_14_relaxed": 0
         }
       },
-      "interpretation": "Expanding Durnavirales from 35 to 621 contigs yields 0 additional SOKP01 MAG matches. In Logan k=31 DNA assemblies, Aarhus Bay SOKP01-like CRISPR arrays shatter into 38-590 bp unitigs (16/16 <5 kb, 0/16 >9 kb, 0 Cas/RT hits), confirmed Lokiarchaeia-derived by a DUF438 ORF on SRR26215675_149030 (E=9.80e-12), explaining why recovering Anthropic's remaining L1/L2 spacers requires non-unitig metagenome assemblies or raw unassembled reads."
+      "interpretation": "Expanding Durnavirales from 35 to 621 contigs yields 0 additional SOKP01 MAG matches. In Logan k=31 DNA assemblies, Aarhus Bay SOKP01-like CRISPR arrays shatter into 38-590 bp unitigs (16/16 <5 kb, 0/16 >9 kb, 16/16 at 6-8 mm / 78-84% identity matching the local Aarhus 6 mm DR variant, 0 Cas/RT hits), confirmed Lokiarchaeia-derived by a DUF438 ORF on SRR26215675_149030 (E=9.80e-12), explaining why recovering Anthropic's remaining L1/L2 spacers requires non-unitig metagenome assemblies or raw unassembled reads."
     }
   },
   "codon_position_mismatch_analysis": {
@@ -269,7 +304,142 @@
       "same_as_mRNA": 6,
       "unknown": 1
     },
-    "critical_frame_caveat": "On SRR11828459_406626 and SRR11829260_1827604 (both 100% aa id to each other, 63-65% aa id to L1 SRR31926116_17168), tblastx verifies the mismatches are 3/0/0 (1st-position nonsynonymous Y/D, I/V, M/V) rather than 0/0/3, whereas GCA_019057865.1 sp33 matches confirmed L1 SRR31926116_17168 with 0/0/3 synonymous changes (P->P, A->A, E->E) complementary to + sense mRNA."
+    "critical_frame_caveat": "On SRR11828459_406626 and SRR11829260_1827604 (both 100% aa id to each other, 63-65% aa id to L1 SRR31926116_17168), tblastx verifies the mismatches are 3/0/0 (1st-position nonsynonymous Y/D, I/V, I/V) rather than 0/0/3, whereas GCA_019057865.1 sp33 matches confirmed L1 SRR31926116_17168 with 0/0/3 synonymous changes (P->P, A->A, E->E) complementary to + sense mRNA.",
+    "dedup_10_site_breakdown": {
+      "summary_note": "The 10 deduplicated SOKP01 >=150 nt spacer-target sites (5/1/27 = 81.8% pos-3, P=1.42e-8) comprise: 1 confirmed L1a RdRp (SRR31926116_17168, sp33, 0/0/3, P=0.037), 1 dedup diverged L1-related site (2 short hits 183-204 nt, same sp33, 3/0/0 0% pos-3 -> L1-only dedup 3/0/3 = 50.0%, raw 6/0/3 = 33.3%), and 8 unassigned non-RdRp sediment RNA sites (9 raw hits >=150 nt; 2/1/24 = 88.9%, of which 2 sites [1/0/7] originate from GC-outlier JAHLWS010000003.1 z=-3.35).",
+      "all_10_dedup_sites": {
+        "n_hits": 10,
+        "n_mismatches": 33,
+        "pos1": 5,
+        "pos2": 1,
+        "pos3": 27,
+        "pos3_fraction": 0.8182,
+        "binom_pos3_gt_third_p": 1.424335102163869e-08,
+        "chi2_stat": 35.6364,
+        "chi2_p": 1.8266778339886177e-08
+      },
+      "confirmed_l1a_rdrp_1_site": {
+        "n_hits": 1,
+        "n_mismatches": 3,
+        "pos1": 0,
+        "pos2": 0,
+        "pos3": 3,
+        "pos3_fraction": 1.0,
+        "binom_pos3_gt_third_p": 0.03703703703703703,
+        "chi2_stat": 6.0,
+        "chi2_p": 0.04978706836786395,
+        "target_contigs": [
+          "SRR31926116_17168"
+        ],
+        "donor_spacer": "GCA_019057865.1__JAHLWP010000014.1__68996_72335__sp33"
+      },
+      "diverged_l1_related_1_dedup_site": {
+        "n_hits": 1,
+        "n_mismatches": 3,
+        "pos1": 3,
+        "pos2": 0,
+        "pos3": 0,
+        "pos3_fraction": 0.0,
+        "binom_pos3_gt_third_p": 1.0,
+        "chi2_stat": 6.0,
+        "chi2_p": 0.04978706836786395,
+        "raw_hits_merged": 2,
+        "target_contigs": [
+          "SRR11828459_406626",
+          "SRR11829260_1827604"
+        ],
+        "donor_spacer": "GCA_019057865.1__JAHLWP010000014.1__68996_72335__sp33",
+        "note": "Same GCA_019057865.1 sp33 hitting 183-204 nt diverged L1-related fragments with 3/0/0 nonsynonymous 1st-position substitutions (Y/D, I/V, I/V)."
+      },
+      "l1_only_dedup_2_sites": {
+        "n_hits": 2,
+        "n_mismatches": 6,
+        "pos1": 3,
+        "pos2": 0,
+        "pos3": 3,
+        "pos3_fraction": 0.5,
+        "binom_pos3_gt_third_p": 0.31961591220850477,
+        "chi2_stat": 3.0,
+        "chi2_p": 0.22313016014842982
+      },
+      "l1_only_raw_3_hits": {
+        "n_hits": 3,
+        "n_mismatches": 9,
+        "pos1": 6,
+        "pos2": 0,
+        "pos3": 3,
+        "pos3_fraction": 0.3333,
+        "binom_pos3_gt_third_p": 0.6228217243306404,
+        "chi2_stat": 6.0,
+        "chi2_p": 0.04978706836786395
+      },
+      "unassigned_non_rdrp_8_dedup_sites": {
+        "n_hits": 8,
+        "n_mismatches": 27,
+        "pos1": 2,
+        "pos2": 1,
+        "pos3": 24,
+        "pos3_fraction": 0.8889,
+        "binom_pos3_gt_third_p": 3.2599412765939285e-09,
+        "chi2_stat": 37.5556,
+        "chi2_p": 6.997045994265067e-09,
+        "raw_hits_ge150nt": 9,
+        "target_contigs": [
+          "SRR11829260_275032",
+          "SRR11829260_360702",
+          "SRR25689500_350376",
+          "SRR31926116_13842",
+          "SRR31926116_83306",
+          "SRR31926116_95440",
+          "SRR31926130_252",
+          "SRR31926144_857565"
+        ],
+        "note": "SRR31926116_83306 and SRR31926116_95440 stitch via a 30 bp Logan overlap into a single 1,017 nt (339 aa) ORF targeted by two distinct SOKP01 MAGs."
+      },
+      "unassigned_excl_jahlws_gc_outlier_6_dedup_sites": {
+        "n_hits": 6,
+        "n_mismatches": 19,
+        "pos1": 1,
+        "pos2": 1,
+        "pos3": 17,
+        "pos3_fraction": 0.8947,
+        "binom_pos3_gt_third_p": 6.220631248028801e-07,
+        "chi2_stat": 26.9474,
+        "chi2_p": 1.407515857556125e-06
+      },
+      "sensitivity_excl_jahlws_gc_outlier_8_dedup_sites": {
+        "n_hits": 8,
+        "n_mismatches": 25,
+        "pos1": 4,
+        "pos2": 1,
+        "pos3": 20,
+        "pos3_fraction": 0.8,
+        "binom_pos3_gt_third_p": 2.268661443783179e-06,
+        "chi2_stat": 25.04,
+        "chi2_p": 3.652860495145935e-06,
+        "excluded_donor_contig": "JAHLWS010000003.1",
+        "excluded_targets": [
+          "SRR25689500_350376",
+          "SRR31926116_13842"
+        ]
+      },
+      "sensitivity_loki_flanked_ge15_orfs_6_dedup_sites": {
+        "n_hits": 6,
+        "n_mismatches": 21,
+        "pos1": 4,
+        "pos2": 0,
+        "pos3": 17,
+        "pos3_fraction": 0.8095,
+        "binom_pos3_gt_third_p": 1.0256154636272845e-05,
+        "chi2_stat": 22.5714,
+        "chi2_p": 1.2550948899607171e-05,
+        "donor_contigs": [
+          "DXJN01000023.1",
+          "JAHLWP010000014.1",
+          "NJBI01000008.1"
+        ]
+      }
+    }
   },
   "flanking_taxonomy_key_contigs": {
     "GCA_019057865.1_JAHLWP010000014.1": {
@@ -608,6 +778,27 @@
         "odds_ratio": 0.2365,
         "fisher_p": 0.014635314427947193
       }
+    },
+    "cas10_pfam_definition": {
+      "pfams_union": [
+        "PF12469",
+        "PF18211",
+        "PF18504",
+        "PF20822",
+        "PF20823",
+        "PF20824",
+        "PF22335"
+      ],
+      "n_pfams": 7,
+      "note": "Pillar 1 Cas10 calls union 7 Cas10/Cmr2/Csm1 Pfams (CAS10_PFAMS), not PF22335 alone (though Pillar 4 PF22335-only independently recovers the same 19/196 SOKP01 genomes)."
+    },
+    "same_contig_verified_rt_and_crispr_array_sokp01_detail": {
+      "verified_rt_same_contig_arrays": 0,
+      "total_denovo_arrays_checked": 307,
+      "canonical_dr_arrays_gt9kb_checked": 18,
+      "canonical_dr_contigs_gt9kb_checked": 14,
+      "same_contig_unfused_rt_and_cas1_genomes": 2,
+      "note": "Direct test of Anthropic's 2/9 unbinned RT-near-array observation in binned SOKP01 MAGs: 0/307 de novo arrays (0/18 canonical-DR arrays on 14 contigs >9 kb) carry a verified RT on the same contig (vs 1 PF13456 RNase H false positive), while 2/196 MAGs carry unfused RT + Cas1 on the same contig (GCA_016930515.1 JAFGGO010000030.1 co-directional operon at GC z=+2.34, and GCA_964505645.1 CAZDJH010000288.1 divergent at GC z=-0.02)."
     }
   },
   "hits_detail": [

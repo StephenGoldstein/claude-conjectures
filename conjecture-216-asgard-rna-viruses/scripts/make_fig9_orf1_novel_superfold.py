@@ -143,11 +143,17 @@ def main() -> None:
     add_panel_label(ax_b, "B", x=-0.28, y=1.06, fontsize=18.0)
     set_panel_title(ax_b, "Empirical 200-decoy PDB null rejects coincidence", pad=12.0, fontsize=13.5)
 
+    def z_all200(dist_vals: list[float], obs: float) -> str:
+        a = np.asarray(dist_vals, dtype=float)
+        z = (obs - float(np.mean(a))) / float(np.std(a, ddof=1))
+        n_ge = int(np.sum(a >= obs))
+        return f"Z=+{z:.1f} ({n_ge}/{len(a)})"
+
     rows_b = [
-        ("L1 central (241 aa)\nvs C-A-B (seq)", decoy_vals[("L1_M_120_360", "seq")], 0.7361, "Z=+18.1 (0/200)", PAL["teal"]),
-        ("L1 core (544 aa)\nvs hi-conf (seq)", decoy_vals[("L1_core_1_544", "seq")], 0.5159, "Z=+12.5 (0/200)", PAL["teal"]),
-        ("L1 core (544 aa)\nvs core (seq)", decoy_vals[("L1_core_1_544", "seq")], 0.4817, "Z=+11.0 (0/200)", PAL["teal_dark"]),
-        ("L1 core (544 aa)\nvs core (non-seq)", decoy_vals[("L1_core_1_544", "mm6")], 0.5389, "Z=+2.0 (4/200)", PAL["vermilion"]),
+        ("L1 central (241 aa)\nvs C-A-B (seq)", decoy_vals[("L1_M_120_360", "seq")], 0.7361, z_all200(decoy_vals[("L1_M_120_360", "seq")], 0.7361), PAL["teal"]),
+        ("L1 core (544 aa)\nvs hi-conf (seq)", decoy_vals[("L1_core_1_544", "seq")], 0.5159, z_all200(decoy_vals[("L1_core_1_544", "seq")], 0.5159), PAL["teal"]),
+        ("L1 core (544 aa)\nvs core (seq)", decoy_vals[("L1_core_1_544", "seq")], 0.4817, z_all200(decoy_vals[("L1_core_1_544", "seq")], 0.4817), PAL["teal_dark"]),
+        ("L1 core (544 aa)\nvs core (non-seq)", decoy_vals[("L1_core_1_544", "mm6")], 0.5389, z_all200(decoy_vals[("L1_core_1_544", "mm6")], 0.5389), PAL["vermilion"]),
     ]
 
     ypos = np.arange(len(rows_b))[::-1]

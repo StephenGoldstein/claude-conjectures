@@ -410,16 +410,52 @@
         "pident": 100.0,
         "aln_aa": 817,
         "evalue": 0.0,
-        "has_pf02170_paz": true
+        "has_pf02170_paz": true,
+        "dedx_tetrad": "DEDH",
+        "dedx_positions_mstart": [
+          585,
+          623,
+          655,
+          792
+        ]
       },
       {
         "genome": "GCA_964623665.1",
         "organism": "non-SOKP01 Lokiarchaeia",
+        "contig": "CAZUTM010000109.1",
+        "contig_len_bp": 15462,
+        "strand": "-",
+        "tblastn_coords": "10031..8235",
+        "orf_mstart_aa": 734,
+        "orf_stop_to_stop_aa": 740,
         "ref": "HrAgo1_A0AAT8XUE3",
         "pident": 29.1,
         "aln_aa": 650,
         "evalue": 5.86e-90,
-        "has_pf02170_paz": true
+        "direct_blastp_vs_hrago1": {
+          "pident": 29.51,
+          "aln_aa": 610,
+          "evalue": 1.61e-92,
+          "bitscore": 295.0
+        },
+        "has_pf02170_paz": true,
+        "pf02170_paz_full_evalue": 3.5e-25,
+        "pf02171_piwi_full_evalue": 1.8e-64,
+        "dedx_tetrad": "DEDH",
+        "dedx_positions_mstart": [
+          496,
+          534,
+          566,
+          709
+        ],
+        "dedx_contexts": [
+          "IIIGIDVWHGN",
+          "RRRNVEIIESL",
+          "IIILRDGVGFT",
+          "PVQNAHKLAY"
+        ],
+        "dedx_anchor": "MAFFT L-INS-i aligned to HsAGO2 (D597/E637/D669/H807) and HrAgo1 (D585/E623/D655/H792)",
+        "verification_mode": "verified_ncbi_assembly_tblastn_hmmer_mafft"
       }
     ],
     "fisher_hrago1_sokp01_vs_non_sokp01_loki": {
@@ -978,7 +1014,45 @@
         "mwu_p": 0.0084993
       }
     },
-    "takeaway": "0/196 f__SOKP01 genomes encode an unambiguous HrAgo1-like (PAZ+Piwi, DEDH) eukaryotic-like PIWI Argonaute, vs 2/26 (7.7%) in non-SOKP01 Lokiarchaeia (Fisher p=0.0132). Only canonical/divergent prokaryotic pAgos occur in SOKP01 (4 DEDD long-A AaAgo-like, 3 DEDQ, 1 PAZ-less DDDD, remainder inactive short GsAgo-like/divergent). Apparent positive Ago-Cas10/Cas1/Cas2 co-occurrence (Fisher OR 5.6-7.2, p=0.01-0.02) shows no mutual exclusion and attenuates to non-significance after adjusting for MAG assembly size (total_bp)."
+    "takeaway": "0/196 f__SOKP01 genomes encode an unambiguous HrAgo1-like (PAZ+Piwi, DEDH) eukaryotic-like PIWI Argonaute, vs 2/26 (7.7%) in non-SOKP01 Lokiarchaeia (Fisher p=0.0132). Only canonical/divergent prokaryotic pAgos occur in SOKP01 (4 DEDD long-A AaAgo-like, 3 DEDQ, 1 PAZ-less DDDD, remainder inactive short GsAgo-like/divergent). Apparent positive Ago-Cas10/Cas1/Cas2 co-occurrence (Fisher OR 5.6-7.2, p=0.01-0.02) shows no mutual exclusion and attenuates to non-significance after adjusting for MAG assembly size (total_bp).",
+    "hrago1_sensitivity_tests": {
+      "all_sokp01_196_vs_non_sokp01_loki_26": {
+        "sokp01": "0/196",
+        "comparator": "2/26",
+        "odds_ratio": 0.0,
+        "fisher_p": 0.013249,
+        "description": "All 196 GTDB f__SOKP01 MAGs (reps=False) vs 26 non-SOKP01 Lokiarchaeia species reps (incl. discovery index genome Ca. H. repetitus GCA_021498095.1)."
+      },
+      "all_sokp01_196_vs_non_sokp01_loki_25_excl_discovery_index": {
+        "sokp01": "0/196",
+        "comparator": "1/25",
+        "odds_ratio": 0.0,
+        "fisher_p": 0.11312,
+        "description": "Excludes discovery index genome Ca. Harpocratesius repetitus (GCA_021498095.1) from the 26 non-SOKP01 Lokiarchaeia reps."
+      },
+      "species_reps_sokp01_135_vs_non_sokp01_loki_26": {
+        "sokp01": "0/135",
+        "comparator": "2/26",
+        "odds_ratio": 0.0,
+        "fisher_p": 0.025233,
+        "description": "Matched GTDB species-representative comparison (135 f__SOKP01 reps vs 26 non-SOKP01 Lokiarchaeia reps)."
+      },
+      "species_reps_sokp01_135_vs_non_sokp01_loki_25_excl_discovery_index": {
+        "sokp01": "0/135",
+        "comparator": "1/25",
+        "odds_ratio": 0.0,
+        "fisher_p": 0.15625,
+        "description": "Matched GTDB species-representative comparison excluding discovery index genome Ca. H. repetitus."
+      },
+      "all_sokp01_196_vs_all_non_sokp01_asgard_203": {
+        "sokp01": "0/196",
+        "comparator": "2/203",
+        "odds_ratio": 0.0,
+        "fisher_p": 0.4989,
+        "description": "All 196 f__SOKP01 MAGs vs all 203 non-SOKP01 Asgard species reps (26 Loki + 87 Thor + 83 Heimdall + 7 Odin)."
+      },
+      "note": "0/196 PAZ+Piwi (PF02170/PF18309) absence in f__SOKP01 is robust given 98-100% recovery of actin/gelsolin/ESCRT-III, but Fisher P=0.0132 relies on including discovery index genome Ca. H. repetitus in 2/26 and comparing 196 non-dereplicated SOKP01 MAGs against 26 species reps (excl. index: P=0.113 all, P=0.156 rep-to-rep; vs all 203 non-SOKP01 Asgard: P=0.499). Anthropic also framed Follow-up #1 at class Lokiarchaeia level ('Viruses like those of SOKP01')."
+    }
   },
   "followup2_protrusion_escrt_actin": {
     "asgard_toolkit_summary": {
@@ -1261,7 +1335,64 @@
         "pct": 98.47
       }
     },
-    "framing": "Genomic presence of Lokiactin (196/196), Asgard-divergent profilin (195/196; 41/196 by canonical PF00235), gelsolin (192/196), ESCRT-III/Snf7 (194/196), and Vps4 (134/196 PF09336; 196/196 Ca. L. ossiferum Vps4 diamond E<=1e-4) shows f__SOKP01 retains genomic capacity for actin-based protrusions and ESCRT-mediated membrane remodeling comparable to Ca. Lokiarchaeum ossiferum and MK-D1, but cannot test whether protrusions form continuous cytoplasmic bridges or mediate cell-to-cell dsRNA viral transfer."
+    "framing": "Genomic presence of Lokiactin (196/196), Asgard-divergent profilin (195/196; 41/196 by canonical PF00235), gelsolin (192/196), ESCRT-III/Snf7 (194/196), and Vps4-specific Pfams (PF09336 Vps4_C 134/196 = 68.37%, PF04212 MIT 166/196 = 84.69%, union 171/196 = 87.24%, both 129/196 = 65.82%; whereas 196/196 Ca. L. ossiferum Vps4 DIAMOND E<=1e-4 hits average 3.89/genome due to generic PF00004 AAA+ ATPase cross-hits) shows f__SOKP01 retains genomic capacity for actin-based protrusions and ESCRT-mediated membrane remodeling comparable to Ca. Lokiarchaeum ossiferum and MK-D1, but cannot test whether protrusions form continuous cytoplasmic bridges or mediate cell-to-cell dsRNA viral transfer.",
+    "vps4_pfam_vs_diamond": {
+      "n_sokp01_genomes": 196,
+      "pf09336_vps4_c": {
+        "n_genomes": 134,
+        "total": 196,
+        "pct": 68.37
+      },
+      "pf04212_mit": {
+        "n_genomes": 166,
+        "total": 196,
+        "pct": 84.69
+      },
+      "pf09336_or_pf04212_union": {
+        "n_genomes": 171,
+        "total": 196,
+        "pct": 87.24
+      },
+      "pf09336_and_pf04212_both": {
+        "n_genomes": 129,
+        "total": 196,
+        "pct": 65.82
+      },
+      "ossiferum_vps4_diamond_1e4": {
+        "n_genomes": 196,
+        "total": 196,
+        "pct": 100.0,
+        "total_hits": 763,
+        "mean_hits_per_genome": 3.89,
+        "median_hits_per_genome": 4.0,
+        "min_hits": 1,
+        "max_hits": 8,
+        "caveat": "Generic AAA+ ATPase cross-hits (PF00004 = 196/196): averages 3.89 hits/genome (median 4, max 8) and hits 100% of every Asgard clade, including Thorarchaeia where Vps4-specific PF09336 Vps4_C is only 34.48%."
+      },
+      "non_sokp01_asgard_pf09336_comparison": {
+        "Lokiarchaeia_nonSOKP01": {
+          "n_genomes": 22,
+          "total": 26,
+          "pct": 84.62
+        },
+        "Thorarchaeia": {
+          "n_genomes": 30,
+          "total": 87,
+          "pct": 34.48
+        },
+        "Heimdallarchaeia": {
+          "n_genomes": 72,
+          "total": 83,
+          "pct": 86.75
+        },
+        "Odinarchaeia": {
+          "n_genomes": 7,
+          "total": 7,
+          "pct": 100.0
+        }
+      },
+      "note": "Report Vps4-specific Pfam prevalence in f__SOKP01 as PF09336 Vps4_C = 134/196 (68.4%), PF04212 MIT = 166/196 (84.7%), union = 171/196 (87.2%), both = 129/196 (65.8%) \u2014 NOT 100% from generic AAA+ DIAMOND hits (mean 3.89/genome)."
+    }
   },
   "ecology_habitat_confounding": {
     "n_aarhus_rna_runs": 14,
@@ -6390,7 +6521,457 @@
         "location": "Finland: Storfjarden",
         "read_count": 45015124
       }
-    ]
+    ],
+    "aarhus_viral_load_vs_richness": {
+      "richness_L1_u25_d3": {
+        "metric": "L1_u25_d3",
+        "definition": "Unique LC-masked Lineage 1 25-mers (depth >=3) = k-mer richness (NOT abundance / viral load).",
+        "aarhus_n14_depth": {
+          "rho": 0.9125,
+          "p": 5.3394e-06
+        },
+        "aarhus_n14_sokp01_pct95": {
+          "rho": 0.2879,
+          "p": 0.31819,
+          "partial_depth_rho": -0.0501,
+          "partial_depth_p": 0.87078
+        },
+        "aarhus_n14_sokp01_c95_partial_depth": {
+          "rho": 0.0495,
+          "p": 0.8725
+        },
+        "aarhus_core2_n7_sokp01_pct95": {
+          "rho": 0.6071,
+          "p": 0.14823,
+          "partial_depth_rho": 0.5449,
+          "partial_depth_p": 0.26349
+        },
+        "aarhus_core3_n7_sokp01_pct95": {
+          "rho": 0.1071,
+          "p": 0.81915,
+          "partial_depth_rho": -0.1168,
+          "partial_depth_p": 0.82563
+        },
+        "aarhus_n13_excl_core3_25cm_sokp01_pct95": {
+          "rho": 0.522,
+          "p": 0.067292,
+          "partial_depth_rho": 0.2952,
+          "partial_depth_p": 0.35166
+        },
+        "aarhus_n14_thorarchaeia_pct95_partial_depth": {
+          "rho": 0.0144,
+          "p": 0.96285
+        },
+        "aarhus_n14_heimdallarchaeia_pct95_partial_depth": {
+          "rho": -0.1507,
+          "p": 0.62322
+        },
+        "pinned_19runs_sokp01_pct95": {
+          "rho": 0.3975,
+          "p": 0.091897
+        }
+      },
+      "raw_load_L1_w20_d3": {
+        "metric": "L1_w20_d3",
+        "definition": "Depth-weighted Lineage 1 25-mer abundance across contigs with >=20 k-mers (depth >=3).",
+        "aarhus_n14_depth": {
+          "rho": 0.8204,
+          "p": 0.00032495
+        },
+        "aarhus_n14_sokp01_pct95": {
+          "rho": 0.5237,
+          "p": 0.054627,
+          "partial_depth_rho": 0.4596,
+          "partial_depth_p": 0.11409
+        },
+        "aarhus_n14_sokp01_c95_partial_depth": {
+          "rho": 0.5063,
+          "p": 0.07745
+        },
+        "aarhus_core2_n7_sokp01_pct95": {
+          "rho": 0.6786,
+          "p": 0.09375,
+          "partial_depth_rho": 0.5952,
+          "partial_depth_p": 0.2126
+        },
+        "aarhus_core3_n7_sokp01_pct95": {
+          "rho": 0.4643,
+          "p": 0.29393,
+          "partial_depth_rho": 0.4913,
+          "partial_depth_p": 0.32237
+        },
+        "aarhus_n13_excl_core3_25cm_sokp01_pct95": {
+          "rho": 0.608,
+          "p": 0.027493,
+          "partial_depth_rho": 0.4644,
+          "partial_depth_p": 0.12824
+        },
+        "aarhus_n14_thorarchaeia_pct95_partial_depth": {
+          "rho": 0.7307,
+          "p": 0.004556
+        },
+        "aarhus_n14_heimdallarchaeia_pct95_partial_depth": {
+          "rho": 0.4544,
+          "p": 0.11873
+        },
+        "pinned_19runs_sokp01_pct95": {
+          "rho": 0.525,
+          "p": 0.021001
+        }
+      },
+      "normalized_viral_load_L1_w20_d3_per_Gwbp": {
+        "metric": "L1_w20_d3_per_Gwbp",
+        "definition": "Normalized depth-weighted Lineage 1 viral load per Gwbp of assembled metatranscriptome.",
+        "aarhus_n14_depth": {
+          "rho": 0.8204,
+          "p": 0.00032495
+        },
+        "aarhus_n14_sokp01_pct95": {
+          "rho": 0.5501,
+          "p": 0.041556,
+          "partial_depth_rho": 0.5086,
+          "partial_depth_p": 0.075893
+        },
+        "aarhus_n14_sokp01_c95_partial_depth": {
+          "rho": 0.538,
+          "p": 0.057878
+        },
+        "aarhus_core2_n7_sokp01_pct95": {
+          "rho": 0.6786,
+          "p": 0.09375,
+          "partial_depth_rho": 0.5952,
+          "partial_depth_p": 0.2126
+        },
+        "aarhus_core3_n7_sokp01_pct95": {
+          "rho": 0.4643,
+          "p": 0.29393,
+          "partial_depth_rho": 0.4913,
+          "partial_depth_p": 0.32237
+        },
+        "aarhus_n13_excl_core3_25cm_sokp01_pct95": {
+          "rho": 0.641,
+          "p": 0.018235,
+          "partial_depth_rho": 0.5329,
+          "partial_depth_p": 0.074411
+        },
+        "aarhus_n14_thorarchaeia_pct95_partial_depth": {
+          "rho": 0.7776,
+          "p": 0.0017538
+        },
+        "aarhus_n14_heimdallarchaeia_pct95_partial_depth": {
+          "rho": 0.4707,
+          "p": 0.10451
+        },
+        "pinned_19runs_sokp01_pct95": {
+          "rho": 0.4136,
+          "p": 0.078367
+        }
+      },
+      "core3_25cm_dropout_note": "SRR26215708 (Core3_25cmbs) has L1_u25_d3=11,176 and SOKP01_pct95=0.0% (Loki_ambig_c95=1), flanked by 9.68% (20 cm) and 2.63% (30 cm) SOKP01, consistent with single-sample 16S assembly dropout.",
+      "interpretation": "K-mer richness (L1_u25_d3) tracks depth strongly (rho=0.913) with near-zero depth-partial correlation to SOKP01 (partial rho=-0.050, P=0.871). By contrast, actual normalized viral load (L1_w20_d3_per_Gwbp) positively tracks SOKP01 across Aarhus Bay (rho=+0.550, P=0.042; depth-partial +0.509, P=0.076; Core 2 depth-partial +0.595, Core 3 +0.491; n=13 excl. Core 3 25 cm rho=+0.641, P=0.018, partial +0.533; 19-run raw load L1_w20_d3 rho=+0.525, P=0.021). However, co-occurring anoxic Thorarchaeia exhibits an even stronger depth-controlled partial correlation with normalized L1 load (partial rho=+0.778, P=0.0018; Heimdallarchaeia +0.471), confirming ecological abundance cannot separate SOKP01 from other deep anoxic Asgard archaea \u2014 consistent with Anthropic's own habitat-confounding caveat."
+    },
+    "l1a_vs_l1b_pinned_run_presence": {
+      "pinned_runs_total": 19,
+      "sokp01_positive_pct95_gt0_count": 16,
+      "sokp01_positive_pct95_gt0_runs": [
+        "ERR14949582",
+        "SRR31926143",
+        "SRR31926144",
+        "SRR31926116",
+        "ERR14949589",
+        "SRR26215707",
+        "SRR11829260",
+        "SRR7286715",
+        "SRR14039795",
+        "SRR11829101",
+        "SRR26215706",
+        "SRR11828459",
+        "SRR31926114",
+        "SRR10482247",
+        "SRR12659085",
+        "SRR25689500"
+      ],
+      "sokp01_positive_pct90_gt0_count": 17,
+      "sokp01_positive_with_l1_c20_eq_0_count": 6,
+      "sokp01_positive_with_l1_c20_eq_0_runs": [
+        "ERR14949582",
+        "ERR14949589",
+        "SRR14039795",
+        "SRR31926114",
+        "SRR10482247",
+        "SRR12659085"
+      ],
+      "pooled_l1_kmer_c20_ge1_runs_count": 11,
+      "pooled_l1_kmer_c20_ge1_runs": [
+        "SRR31926143",
+        "SRR31926144",
+        "SRR31926116",
+        "SRR26215707",
+        "SRR11829260",
+        "SRR7286715",
+        "SRR11829101",
+        "SRR26215706",
+        "SRR11828459",
+        "DRR851383",
+        "SRR25689500"
+      ],
+      "curated_ge1kb_l1a_runs_count": 8,
+      "curated_ge1kb_l1a_runs": [
+        "SRR31926144",
+        "SRR31926116",
+        "SRR26215707",
+        "SRR11829260",
+        "SRR7286715",
+        "SRR26215706",
+        "DRR851383",
+        "SRR25689500"
+      ],
+      "curated_ge1kb_l1a_with_sokp01_count": 7,
+      "curated_ge1kb_l1a_without_sokp01_runs": [
+        "DRR851383"
+      ],
+      "curated_ge1kb_l1a_plus_srr11828459_p1_204nt_count": 9,
+      "curated_ge1kb_l1a_plus_srr11828459_p1_204nt_with_sokp01_count": 8,
+      "curated_ge1kb_l1b_runs_count": 6,
+      "curated_ge1kb_l1b_runs": [
+        "SRR31926143",
+        "SRR26215707",
+        "SRR11829260",
+        "SRR7286715",
+        "SRR26215706",
+        "DRR851383"
+      ],
+      "drr851383_correction": {
+        "contig": "DRR851383_222466",
+        "len_nt": 1103,
+        "gc_pct": 35.9,
+        "contig_type": "ORF1_only",
+        "true_subclade": "L1a",
+        "nearest_l1a_match": "SRR7286715_94109 (1,100/1,103 nt = 99.73% nt ID; 366/367 aa)",
+        "blastp_hits_to_l1b_e1e3": 0,
+        "drr851383_sokp01_c95": 0,
+        "drr851383_sokp01_c90": 0,
+        "drr851383_ssu90_total_contigs": 52,
+        "note": "DRR851383 carries BOTH L1a (DRR851383_222466, 99.73% nt ID to mangrove L1a SRR7286715_94109) and L1b (DRR851383_184289), with 0 detected SOKP01 16S contigs (smallest SSU depth n=52 of all 19 runs). Separately, SRR31926143 carries only curated L1b (SRR31926143_7326) and SRR11829101 has 0 curated L1 >=1 kb contigs. Thus curated >=1 kb L1a occurs in 7/8 SOKP01-positive runs (8/9 adding SRR11828459 204 nt P1 hit), while 16/19 pinned runs are SOKP01-positive (6 of those 16 have L1_c20_d3=0)."
+      },
+      "per_run_presence": [
+        {
+          "run_accession": "SRR31926130",
+          "sokp01_pct95": 0.0,
+          "sokp01_c95": 0,
+          "sokp01_c90": 0,
+          "l1_u25_d3_pooled": 17,
+          "l1_c20_d3_pooled": 0,
+          "curated_ge1kb_l1a_count": 0,
+          "curated_ge1kb_l1b_count": 0,
+          "p1_l1_hit_contigs": []
+        },
+        {
+          "run_accession": "ERR14949582",
+          "sokp01_pct95": 0.5797,
+          "sokp01_c95": 1,
+          "sokp01_c90": 1,
+          "l1_u25_d3_pooled": 0,
+          "l1_c20_d3_pooled": 0,
+          "curated_ge1kb_l1a_count": 0,
+          "curated_ge1kb_l1b_count": 0,
+          "p1_l1_hit_contigs": []
+        },
+        {
+          "run_accession": "SRR31926143",
+          "sokp01_pct95": 2.5711,
+          "sokp01_c95": 3,
+          "sokp01_c90": 3,
+          "l1_u25_d3_pooled": 2701,
+          "l1_c20_d3_pooled": 1,
+          "curated_ge1kb_l1a_count": 0,
+          "curated_ge1kb_l1b_count": 1,
+          "p1_l1_hit_contigs": []
+        },
+        {
+          "run_accession": "SRR31926144",
+          "sokp01_pct95": 8.2693,
+          "sokp01_c95": 5,
+          "sokp01_c90": 5,
+          "l1_u25_d3_pooled": 3865,
+          "l1_c20_d3_pooled": 14,
+          "curated_ge1kb_l1a_count": 2,
+          "curated_ge1kb_l1b_count": 0,
+          "p1_l1_hit_contigs": []
+        },
+        {
+          "run_accession": "SRR31926116",
+          "sokp01_pct95": 5.6,
+          "sokp01_c95": 7,
+          "sokp01_c90": 7,
+          "l1_u25_d3_pooled": 5447,
+          "l1_c20_d3_pooled": 7,
+          "curated_ge1kb_l1a_count": 1,
+          "curated_ge1kb_l1b_count": 0,
+          "p1_l1_hit_contigs": [
+            "SRR31926116_17168"
+          ]
+        },
+        {
+          "run_accession": "ERR14949589",
+          "sokp01_pct95": 0.4611,
+          "sokp01_c95": 2,
+          "sokp01_c90": 2,
+          "l1_u25_d3_pooled": 0,
+          "l1_c20_d3_pooled": 0,
+          "curated_ge1kb_l1a_count": 0,
+          "curated_ge1kb_l1b_count": 0,
+          "p1_l1_hit_contigs": []
+        },
+        {
+          "run_accession": "SRR26215707",
+          "sokp01_pct95": 2.627,
+          "sokp01_c95": 4,
+          "sokp01_c90": 4,
+          "l1_u25_d3_pooled": 11914,
+          "l1_c20_d3_pooled": 6,
+          "curated_ge1kb_l1a_count": 2,
+          "curated_ge1kb_l1b_count": 1,
+          "p1_l1_hit_contigs": []
+        },
+        {
+          "run_accession": "SRR11829260",
+          "sokp01_pct95": 0.5833,
+          "sokp01_c95": 1,
+          "sokp01_c90": 2,
+          "l1_u25_d3_pooled": 87837,
+          "l1_c20_d3_pooled": 37,
+          "curated_ge1kb_l1a_count": 22,
+          "curated_ge1kb_l1b_count": 14,
+          "p1_l1_hit_contigs": [
+            "SRR11829260_1827604"
+          ]
+        },
+        {
+          "run_accession": "SRR7286715",
+          "sokp01_pct95": 5.8759,
+          "sokp01_c95": 5,
+          "sokp01_c90": 5,
+          "l1_u25_d3_pooled": 7948,
+          "l1_c20_d3_pooled": 7,
+          "curated_ge1kb_l1a_count": 4,
+          "curated_ge1kb_l1b_count": 1,
+          "p1_l1_hit_contigs": []
+        },
+        {
+          "run_accession": "SRR14039795",
+          "sokp01_pct95": 0.2024,
+          "sokp01_c95": 4,
+          "sokp01_c90": 5,
+          "l1_u25_d3_pooled": 6,
+          "l1_c20_d3_pooled": 0,
+          "curated_ge1kb_l1a_count": 0,
+          "curated_ge1kb_l1b_count": 0,
+          "p1_l1_hit_contigs": []
+        },
+        {
+          "run_accession": "SRR11829101",
+          "sokp01_pct95": 0.1723,
+          "sokp01_c95": 4,
+          "sokp01_c90": 5,
+          "l1_u25_d3_pooled": 438,
+          "l1_c20_d3_pooled": 2,
+          "curated_ge1kb_l1a_count": 0,
+          "curated_ge1kb_l1b_count": 0,
+          "p1_l1_hit_contigs": []
+        },
+        {
+          "run_accession": "SRR26215706",
+          "sokp01_pct95": 1.6303,
+          "sokp01_c95": 2,
+          "sokp01_c90": 2,
+          "l1_u25_d3_pooled": 13241,
+          "l1_c20_d3_pooled": 11,
+          "curated_ge1kb_l1a_count": 4,
+          "curated_ge1kb_l1b_count": 1,
+          "p1_l1_hit_contigs": []
+        },
+        {
+          "run_accession": "SRR11828459",
+          "sokp01_pct95": 1.2911,
+          "sokp01_c95": 4,
+          "sokp01_c90": 4,
+          "l1_u25_d3_pooled": 4376,
+          "l1_c20_d3_pooled": 15,
+          "curated_ge1kb_l1a_count": 0,
+          "curated_ge1kb_l1b_count": 0,
+          "p1_l1_hit_contigs": [
+            "SRR11828459_406626"
+          ]
+        },
+        {
+          "run_accession": "SRR31926114",
+          "sokp01_pct95": 0.5749,
+          "sokp01_c95": 1,
+          "sokp01_c90": 1,
+          "l1_u25_d3_pooled": 14,
+          "l1_c20_d3_pooled": 0,
+          "curated_ge1kb_l1a_count": 0,
+          "curated_ge1kb_l1b_count": 0,
+          "p1_l1_hit_contigs": []
+        },
+        {
+          "run_accession": "SRR10482247",
+          "sokp01_pct95": 0.4042,
+          "sokp01_c95": 1,
+          "sokp01_c90": 1,
+          "l1_u25_d3_pooled": 42,
+          "l1_c20_d3_pooled": 0,
+          "curated_ge1kb_l1a_count": 0,
+          "curated_ge1kb_l1b_count": 0,
+          "p1_l1_hit_contigs": []
+        },
+        {
+          "run_accession": "SRR12659085",
+          "sokp01_pct95": 6.0957,
+          "sokp01_c95": 4,
+          "sokp01_c90": 4,
+          "l1_u25_d3_pooled": 39,
+          "l1_c20_d3_pooled": 0,
+          "curated_ge1kb_l1a_count": 0,
+          "curated_ge1kb_l1b_count": 0,
+          "p1_l1_hit_contigs": []
+        },
+        {
+          "run_accession": "SRR7004411",
+          "sokp01_pct95": 0.0,
+          "sokp01_c95": 0,
+          "sokp01_c90": 1,
+          "l1_u25_d3_pooled": 42,
+          "l1_c20_d3_pooled": 0,
+          "curated_ge1kb_l1a_count": 0,
+          "curated_ge1kb_l1b_count": 0,
+          "p1_l1_hit_contigs": []
+        },
+        {
+          "run_accession": "DRR851383",
+          "sokp01_pct95": 0.0,
+          "sokp01_c95": 0,
+          "sokp01_c90": 0,
+          "l1_u25_d3_pooled": 6585,
+          "l1_c20_d3_pooled": 9,
+          "curated_ge1kb_l1a_count": 1,
+          "curated_ge1kb_l1b_count": 1,
+          "p1_l1_hit_contigs": []
+        },
+        {
+          "run_accession": "SRR25689500",
+          "sokp01_pct95": 1.7442,
+          "sokp01_c95": 4,
+          "sokp01_c90": 5,
+          "l1_u25_d3_pooled": 3686,
+          "l1_c20_d3_pooled": 1,
+          "curated_ge1kb_l1a_count": 1,
+          "curated_ge1kb_l1b_count": 0,
+          "p1_l1_hit_contigs": []
+        }
+      ]
+    }
   },
   "competing_host_crispr_controls": {
     "n_genomes_total": 664,
