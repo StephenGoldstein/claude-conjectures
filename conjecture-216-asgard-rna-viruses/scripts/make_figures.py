@@ -818,7 +818,7 @@ def make_fig3(p3: dict) -> tuple[str, str]:
     add_panel_label(ax, "B", x=-0.34, y=1.06, fontsize=18.0)
     set_panel_title(ax, "GGTGA share across 67 families & virome", pad=12.0, fontsize=13.5)
 
-    # --- Panel C: Mirrored-frame null-control artifact ---
+    # --- Panel C: Null-control benchmark & string-reversal trap ---
     ax = ax_c_top
     clean_ax(ax)
     ds = p3["task2_rbs_family_benchmark"]["domain_separation"]
@@ -828,8 +828,8 @@ def make_fig3(p3: dict) -> tuple[str, str]:
         ("Dinuc. (2-mot)", ds["median_share_dinuc_2mot"]["roc_auc_arch_vs_bact"], PAL["indigo"], ""),
         ("Rev. comp. (2-mot)", ds["median_share_rc_2mot"]["roc_auc_arch_vs_bact"], PAL["teal"], ""),
         ("Dinuc. (4-mot)", ds["median_share_dinuc_4motA"]["roc_auc_arch_vs_bact"], PAL["indigo"], ""),
-        ("Mirrored (2-mot)", ds["median_share_rev_2mot"]["roc_auc_arch_vs_bact"], PAL["vermilion"], "13 bact=1"),
-        ("Mirrored (4-mot)", ds["median_share_rev_4motA"]["roc_auc_arch_vs_bact"], PAL["vermilion_dark"], "collapse"),
+        ("Str.-rev. (2-mot)", ds["median_share_rev_2mot"]["roc_auc_arch_vs_bact"], PAL["vermilion"], "13 bact=1"),
+        ("Str.-rev. (4-mot)", ds["median_share_rev_4motA"]["roc_auc_arch_vs_bact"], PAL["vermilion_dark"], "collapse"),
     ]
     y_c = np.arange(len(null_specs))[::-1]
     ax.axvline(0.5, color=REF_LINE, linestyle="--", linewidth=1.0, zorder=1)
@@ -847,7 +847,7 @@ def make_fig3(p3: dict) -> tuple[str, str]:
     ax.set_xticks([0.4, 0.6, 0.8, 1.0])
     ax.set_xlabel("Archaea vs. Bacteria AUC", fontsize=12.0, fontweight="bold")
     add_panel_label(ax, "C", x=-0.36, y=1.12, fontsize=18.0)
-    set_panel_title(ax, "Mirrored-frame null-control artifact", pad=12.0, fontsize=13.5)
+    set_panel_title(ax, "Null-control benchmark (string-rev. trap)", pad=12.0, fontsize=13.5)
 
     ax = ax_c_bot
     clean_ax(ax)
@@ -871,7 +871,7 @@ def make_fig3(p3: dict) -> tuple[str, str]:
     ax.set_xlim(-0.04, 1.08)
     ax.set_ylim(-0.45, 1.75)
     ax.set_xticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
-    ax.set_xlabel("GGTGA share: dinuc. vs. mirrored", fontsize=12.0, fontweight="bold")
+    ax.set_xlabel("GGTGA share: dinuc. vs. string-rev.", fontsize=12.0, fontweight="bold")
 
     # --- Panel D: Codon-usage host fit (Top: Pooled L1 top 7; Bottom: L1a/L1b/C-A-B/L2 split) ---
     ax = ax_d_top
