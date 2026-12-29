@@ -120,6 +120,17 @@ sub { vertical-align: -0.22em; }
 }
 .sub-note { font-size: 12.2px; color: var(--ink-3); }
 
+/* ==================== PLAIN-ENGLISH BACKGROUND CLAIM BOX ==================== */
+.claim-box { background: var(--paper-tint); border-top: 1.5px solid var(--rule-strong); border-bottom: 1px solid var(--rule); padding: 18px 22px; margin: 0 0 22px; }
+.claim-box-kicker { font-size: 10.6px; font-weight: 700; letter-spacing: 0.10em; text-transform: uppercase; color: var(--indigo-dark); margin-bottom: 6px; }
+.claim-box h2 { margin: 0 0 9px; font-family: var(--serif); font-size: 18.8px; font-weight: 600; color: var(--ink); }
+.claim-box p { margin: 0 0 11px; font-size: 13.6px; color: var(--ink-2); }
+.claim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 28px; margin-top: 10px; }
+@media (max-width: 820px) { .claim-grid { grid-template-columns: 1fr; } }
+.claim-grid h3 { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+.claim-grid ul { margin: 0; padding-left: 18px; }
+.claim-grid li { margin-bottom: 5px; font-size: 13.1px; line-height: 1.48; color: var(--ink-2); }
+
 /* ==================== TUFTE KEY NUMBERS STRIP ==================== */
 .metrics-strip {
   display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -252,11 +263,13 @@ input[type=range] { accent-color: var(--ink); cursor: pointer; }
 
 #lightbox {
   display: none; position: fixed; inset: 0; z-index: 200;
-  background: rgba(17, 19, 21, 0.90); padding: 24px;
-  align-items: center; justify-content: center; cursor: zoom-out;
+  background: rgba(17, 19, 21, 0.92); padding: 24px;
+  flex-direction: column; align-items: center; justify-content: center; gap: 12px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 96vw; max-height: 92vh; background: #fff; padding: 8px; }
+#lightbox img { max-width: 95vw; max-height: 82vh; background: #fff; padding: 8px; }
+#lightboxCap { max-width: 960px; color: #e2e6eb; font-size: 12.6px; line-height: 1.48; text-align: center; }
+#lightboxHint { color: #9aa2ac; font-size: 11.2px; }
 
 /* ==================== EDITORIAL COLLAPSIBLES & FOOTER ==================== */
 details.ed-qa { border-top: 1px solid var(--rule); padding: 12px 0; }
@@ -323,6 +336,29 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
 
   <!-- ==================== TAB 1: DEBRIEF & SCORECARD ==================== -->
   <section class="tab-panel active" id="tab-overview">
+    <div class="claim-box">
+      <div class="claim-box-kicker">Plain-English Background: What Anthropic Claimed</div>
+      <h2>Could soil bacteria read the glutamate codon GAA as a 23rd amino acid?</h2>
+      <p>In the standard genetic code, <code>GAA</code> and <code>GAG</code> both encode glutamate. Conjecture #4 proposes that a clade of acidic-soil bacteria (<em>Solirubrobacterales</em>) reassigned <code>GAA</code> to a 23rd genetically encoded amino acid: L-homocysteate, a glutamate analogue whose carboxylate (<code>-COO&minus;</code>) is replaced by a sulfonate (<code>-SO<sub>3</sub>&minus;</code>). These bacteria lose canonical <code>tRNA-Glu(UUC)</code> and instead carry a three-part cassette: a 96-nt enlarged-D-loop <code>tRNA(UUC)</code>, a remodeled leucine synthetase (<code>LeuRS2</code>), and a modified methionine-pathway enzyme (<code>MetM2</code>).</p>
+      <div class="claim-grid">
+        <div>
+          <h3>Core Hypothesis &amp; Follow-Ups</h3>
+          <ul>
+            <li><strong>Core claim:</strong> <code>LeuRS2</code> + <code>MetM2</code> + 96-nt <code>tRNA(UUC)</code> charge L-homocysteate onto <code>GAA</code>, avoiding catalytic Glu sites while enriching in secreted proteins.</li>
+            <li><strong>Follow-up #1 (acid-proof charge):</strong> Do exported proteins in acidic soils recruit <code>GAA</code> onto outer surfaces because sulfonate stays ionized below pH 1 while glutamate neutralizes near pH 4.2?</li>
+            <li><strong>Follow-up #2 (wobble restriction):</strong> Does the enlarged D-loop block wobble <code>U34</code> modification so the tRNA reads <code>GAA</code> without spilling onto <code>GAG</code>?</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Open Puzzles Checked Here</h3>
+          <ul>
+            <li><strong>Two-lineage anomaly:</strong> Why do two non-<code>MetM2</code> lineages still purge <code>GAA</code> from catalytic glutamate sites?</li>
+            <li><strong>Raw proteomics &amp; 3D specificity:</strong> Does the +35.967 Da shift survive blind decoy searches, rule out <code>E+HCl</code> adducts, show MS1 <sup>34</sup>S / MS2 <code>y1</code>, and match active-site geometry?</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
     <div class="metrics-strip">
       <div>
         <div class="metric-val">33 / 34</div>
@@ -488,8 +524,8 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
     </div>
 
     <div class="fig-frame">
-      <img src="figures/fig1_genomics_anomaly_and_trna.png" alt="Figure 1" onclick="openLB(this.src)" />
-      <div class="fig-cap"><strong>Figure 1.</strong> Catalytic vs &ge;95%-conserved non-catalytic <code>GAA</code> usage across 333 GTDB R232 genomes resolving the 2-lineage anomaly via within-genus natural experiments (<strong>a</strong>); tRNA loss and Follow-up #2 wobble <code>U34</code> machinery heatmap (<strong>b</strong>); target cassette synteny and 0/34 <code>MetO</code> absence (<strong>c</strong>); and untemplated <code>3&prime;-CC/CCA</code> maturation across 33.9M bulk-soil small-RNA reads (<strong>d</strong>). Click to zoom.</div>
+      <img src="figures/fig1_genomics_anomaly_and_trna.png" alt="Figure 1" />
+      <div class="fig-cap"><strong>Figure 1.</strong> Catalytic vs &ge;95%-conserved non-catalytic <code>GAA</code> usage across 333 GTDB R232 genomes resolving the 2-lineage anomaly via within-genus natural experiments (<strong>A</strong>); tRNA loss and Follow-up #2 wobble <code>U34</code> machinery heatmap (<strong>B</strong>); target cassette synteny and 0/34 <code>MetO</code> absence (<strong>C</strong>); and untemplated <code>3&prime;-CC/CCA</code> maturation across 33.9M bulk-soil small-RNA reads (<strong>D</strong>). Click to zoom.</div>
     </div>
   </section>
 
@@ -525,8 +561,8 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
     </div>
 
     <div class="fig-frame">
-      <img src="figures/fig2_acid_charge_and_3d_surface.png" alt="Figure 2" onclick="openLB(this.src)" />
-      <div class="fig-cap"><strong>Figure 2.</strong> Subcellular (26 target vs 23 GC-matched control genomes) and dual-TM topological <code>GAA</code> enrichment (<strong>a</strong>); sister-control ancestral residues proving 81.9% <em>de novo</em> non-Glu recruitment at cross-family conserved exported <code>GAA</code> sites (<strong>b</strong>); single-study Microflora Danica (<code>PRJEB58634</code>, 1,128 habitat-classified of 1,141 MAGs) acidic biome enrichment (<strong>c</strong>); and 3D relative solvent accessibility (<code>rSASA</code>) across 65 exact <em>70-9</em> AFDB structures (<strong>d</strong>). Click to zoom.</div>
+      <img src="figures/fig2_acid_charge_and_3d_surface.png" alt="Figure 2" />
+      <div class="fig-cap"><strong>Figure 2.</strong> Subcellular (26 target vs 23 GC-matched control genomes) and dual-TM topological <code>GAA</code> enrichment (<strong>A</strong>); sister-control ancestral residues proving 81.9% <em>de novo</em> non-Glu recruitment at cross-family conserved exported <code>GAA</code> sites (<strong>B</strong>); single-study Microflora Danica (<code>PRJEB58634</code>, 1,128 habitat-classified of 1,141 MAGs) acidic biome enrichment (<strong>C</strong>); and 3D relative solvent accessibility (<code>rSASA</code>) across 65 exact <em>70-9</em> AFDB structures (<strong>D</strong>). Click to zoom.</div>
     </div>
   </section>
 
@@ -585,8 +621,8 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
     </div>
 
     <div class="fig-frame">
-      <img src="figures/fig3_raw_ms_isotopes_and_y1.png" alt="Figure 3" onclick="openLB(this.src)" />
-      <div class="fig-cap"><strong>Figure 3.</strong> Blind 29-channel mass-shift and isobar search in <code>PXD009096</code> Swedish palsa vs Fen/Bog controls (<strong>a</strong>); calibrated precursor mass errors rejecting <code>E + HCl</code> (<em>P</em> = 6.2&times;10<sup>&minus;6</sup>) and blind modified-vs-unmodified <code>GAA</code> share (<strong>b</strong>); real Orbitrap MS1 <sup>34</sup>S dose&ndash;response under unified clean QC (<strong>c</strong>); and direct float64 MS2 <code>y1</code> / <code>y2</code> mass accuracy and 0/94 &minus;H<sub>2</sub>SO<sub>3</sub> neutral-loss test on <code>TTSAEAVIKSE</code> (<strong>d</strong>). Click to zoom.</div>
+      <img src="figures/fig3_raw_ms_isotopes_and_y1.png" alt="Figure 3" />
+      <div class="fig-cap"><strong>Figure 3.</strong> Blind 29-channel mass-shift and isobar search in <code>PXD009096</code> Swedish palsa vs Fen/Bog controls (<strong>A</strong>); calibrated precursor mass errors rejecting <code>E + HCl</code> (<em>P</em> = 6.2&times;10<sup>&minus;6</sup>) and blind modified-vs-unmodified <code>GAA</code> share (<strong>B</strong>); real Orbitrap MS1 <sup>34</sup>S dose&ndash;response under unified clean QC (<strong>C</strong>); and direct float64 MS2 <code>y1</code> / <code>y2</code> mass accuracy and 0/94 &minus;H<sub>2</sub>SO<sub>3</sub> neutral-loss test on <code>TTSAEAVIKSE</code> (<strong>D</strong>). Click to zoom.</div>
     </div>
   </section>
 
@@ -608,8 +644,8 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
     <div id="structPanel"></div>
 
     <div class="fig-frame">
-      <img src="figures/fig4_leurs2_metm2_catalytic_geometry.png" alt="Figure 4" onclick="openLB(this.src)" />
-      <div class="fig-cap"><strong>Figure 4.</strong> Amino-acid binding cavity expansion (2.23&times;) and hydrophobicity drop in <em>70-9</em> <code>LeuRS2</code> vs canonical and spare <code>LeuRS2</code> controls (<strong>a</strong>); tridentate &minus;SO<sub>3</sub><sup>&minus;</sup> donor&ndash;oxygen distances for L-homocysteate vs L-glutamate (<strong>b</strong>); CP1 editing collapse (24/33 clashes) and 65-aa CTD deletion rewiring tRNA contacts (<strong>c</strong>); and <code>MetM2</code> basic channel doubling (3 &rarr; 6), <code>MetO</code> loss, and <code>Y218</code> catalytic comparison to <code>9K3O</code> CapA2 (<strong>d</strong>). Click to zoom.</div>
+      <img src="figures/fig4_leurs2_metm2_catalytic_geometry.png" alt="Figure 4" />
+      <div class="fig-cap"><strong>Figure 4.</strong> Amino-acid binding cavity expansion (2.23&times;) and hydrophobicity drop in <em>70-9</em> <code>LeuRS2</code> vs canonical and spare <code>LeuRS2</code> controls (<strong>A</strong>); tridentate &minus;SO<sub>3</sub><sup>&minus;</sup> donor&ndash;oxygen distances for L-homocysteate vs L-glutamate (<strong>B</strong>); CP1 editing collapse (24/33 clashes) and 65-aa CTD deletion rewiring tRNA contacts (<strong>C</strong>); and <code>MetM2</code> basic channel doubling (3 &rarr; 6), <code>MetO</code> loss, and <code>Y218</code> catalytic comparison to <code>9K3O</code> CapA2 (<strong>D</strong>). Click to zoom.</div>
     </div>
   </section>
 
@@ -618,25 +654,25 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
     <div class="sec-header">
       <h2 class="sec-title">Publication Figures (1&ndash;4)</h2>
       <p class="sec-sub">
-        All four multi-panel figures follow <code>style/figure_style.py</code> (300-DPI PNG + editable SVG, pure white background, programmatically verified &ge; 9.0 pt minimum font, generated deterministically from <code>results/</code> and <code>data/</code>). Click any figure to open full-resolution lightbox.
+        All four multi-panel figures follow <code>scripts/_pub_style.py</code> (300-DPI PNG + editable SVG, pure white background, programmatically verified &ge; 11.8 pt minimum font, generated deterministically from <code>results/</code> and <code>data/</code>). Click any figure to open full-resolution lightbox.
       </p>
     </div>
 
     <div class="fig-frame">
-      <img src="figures/fig1_genomics_anomaly_and_trna.png" alt="Figure 1" onclick="openLB(this.src)" />
-      <div class="fig-cap"><strong>Figure 1. Comparative genomics, 2-lineage anomaly, and soil small-RNA CCA maturation.</strong> Live Swiss-Prot catalytic vs non-catalytic <code>GAA</code> across 333 genomes (<strong>a</strong>); tRNA loss &amp; Follow-up #2 wobble <code>U34</code> machinery (<strong>b</strong>); cassette synteny &amp; 0/34 <code>MetO</code> absence (<strong>c</strong>); and <code>PRJNA1107220</code> untemplated <code>3&prime;-CC/CCA</code> across 33.9M reads (<strong>d</strong>).</div>
+      <img src="figures/fig1_genomics_anomaly_and_trna.png" alt="Figure 1" />
+      <div class="fig-cap"><strong>Figure 1. Comparative genomics, 2-lineage anomaly, and soil small-RNA CCA maturation.</strong> Live Swiss-Prot catalytic vs non-catalytic <code>GAA</code> across 333 genomes (<strong>A</strong>); tRNA loss &amp; Follow-up #2 wobble <code>U34</code> machinery (<strong>B</strong>); cassette synteny &amp; 0/34 <code>MetO</code> absence (<strong>C</strong>); and <code>PRJNA1107220</code> untemplated <code>3&prime;-CC/CCA</code> across 33.9M reads (<strong>D</strong>).</div>
     </div>
     <div class="fig-frame">
-      <img src="figures/fig2_acid_charge_and_3d_surface.png" alt="Figure 2" onclick="openLB(this.src)" />
-      <div class="fig-cap"><strong>Figure 2. Follow-up #1: acid-proof permanent negative surface charge.</strong> Subcellular and dual-TM topological <code>GAA</code> polarity (<strong>a</strong>); 81.9% <em>de novo</em> non-Glu recruitment at cross-family conserved exported <code>GAA</code> sites (<strong>b</strong>); Microflora Danica <code>PRJEB58634</code> acidic biome enrichment across 1,128 classified MAGs (<strong>c</strong>); and 3D outer-surface <code>rSASA</code> confinement across 65 exact <em>70-9</em> AFDB structures (<strong>d</strong>).</div>
+      <img src="figures/fig2_acid_charge_and_3d_surface.png" alt="Figure 2" />
+      <div class="fig-cap"><strong>Figure 2. Follow-up #1: acid-proof permanent negative surface charge.</strong> Subcellular and dual-TM topological <code>GAA</code> polarity (<strong>A</strong>); 81.9% <em>de novo</em> non-Glu recruitment at cross-family conserved exported <code>GAA</code> sites (<strong>B</strong>); Microflora Danica <code>PRJEB58634</code> acidic biome enrichment across 1,128 classified MAGs (<strong>C</strong>); and 3D outer-surface <code>rSASA</code> confinement across 65 exact <em>70-9</em> AFDB structures (<strong>D</strong>).</div>
     </div>
     <div class="fig-frame">
-      <img src="figures/fig3_raw_ms_isotopes_and_y1.png" alt="Figure 3" onclick="openLB(this.src)" />
-      <div class="fig-cap"><strong>Figure 3. Blind raw-spectra PRIDE re-search, MS1 <sup>34</sup>S, and float64 <code>y1</code>.</strong> Blind 29-channel search across 193,995 Palsa vs 189,912 Fen/Bog MS2 spectra (<strong>a</strong>); calibrated precursor mass errors rejecting <code>E+HCl</code> &amp; blind <code>GAA</code> occupancy (<strong>b</strong>); empirical Orbitrap MS1 <sup>34</sup>S dose&ndash;response under clean QC (<strong>c</strong>); and float64 MS2 <code>y1</code> / <code>y2</code> + neutral-loss verification on <code>TTSAEAVIKSE</code> (<strong>d</strong>).</div>
+      <img src="figures/fig3_raw_ms_isotopes_and_y1.png" alt="Figure 3" />
+      <div class="fig-cap"><strong>Figure 3. Blind raw-spectra PRIDE re-search, MS1 <sup>34</sup>S, and float64 <code>y1</code>.</strong> Blind 29-channel search across 193,995 Palsa vs 189,912 Fen/Bog MS2 spectra (<strong>A</strong>); calibrated precursor mass errors rejecting <code>E+HCl</code> &amp; blind <code>GAA</code> occupancy (<strong>B</strong>); empirical Orbitrap MS1 <sup>34</sup>S dose&ndash;response under clean QC (<strong>C</strong>); and float64 MS2 <code>y1</code> / <code>y2</code> + neutral-loss verification on <code>TTSAEAVIKSE</code> (<strong>D</strong>).</div>
     </div>
     <div class="fig-frame">
-      <img src="figures/fig4_leurs2_metm2_catalytic_geometry.png" alt="Figure 4" onclick="openLB(this.src)" />
-      <div class="fig-cap"><strong>Figure 4. <code>LeuRS2</code> and <code>MetM2</code> catalytic geometry.</strong> <code>LeuRS2</code> cavity expansion (2.23&times;) vs canonical &amp; spare controls (<strong>a</strong>); tridentate &minus;SO<sub>3</sub><sup>&minus;</sup> donor distances for L-homocysteate vs L-glutamate (<strong>b</strong>); CP1 editing collapse &amp; 65-aa CTD deletion (<strong>c</strong>); and <code>MetM2</code> basic channel doubling, <code>MetO</code> loss &amp; <code>Y218</code> comparison to <code>9K3O</code> CapA2 (<strong>d</strong>).</div>
+      <img src="figures/fig4_leurs2_metm2_catalytic_geometry.png" alt="Figure 4" />
+      <div class="fig-cap"><strong>Figure 4. <code>LeuRS2</code> and <code>MetM2</code> catalytic geometry.</strong> <code>LeuRS2</code> cavity expansion (2.23&times;) vs canonical &amp; spare controls (<strong>A</strong>); tridentate &minus;SO<sub>3</sub><sup>&minus;</sup> donor distances for L-homocysteate vs L-glutamate (<strong>B</strong>); CP1 editing collapse &amp; 65-aa CTD deletion (<strong>C</strong>); and <code>MetM2</code> basic channel doubling, <code>MetO</code> loss &amp; <code>Y218</code> comparison to <code>9K3O</code> CapA2 (<strong>D</strong>).</div>
     </div>
   </section>
 
@@ -711,7 +747,11 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
   </section>
 </main>
 
-<div id="lightbox" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="Zoomed figure" /></div>
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded figure">
+  <img id="lightboxImg" src="" alt="Expanded figure" />
+  <div id="lightboxCap"></div>
+  <div id="lightboxHint">Click anywhere or press Esc to close</div>
+</div>
 
 <footer class="container site-footer">
   <div>Independent computational stress test of <a href="https://conjectures.claude.com/genome-gazing/4" target="_blank" rel="noopener">Anthropic Claude Conjecture #4</a> &middot; Self-contained zero-dependency supplement</div>
@@ -732,11 +772,21 @@ document.querySelectorAll("#tabStrip .tab-btn").forEach(btn => {
     window.scrollTo({ top: 0, behavior: "instant" });
   });
 });
-function openLB(src) {
-  document.getElementById("lbImg").src = src;
-  document.getElementById("lightbox").classList.add("open");
-}
-document.addEventListener("keydown", e => { if (e.key === "Escape") document.getElementById("lightbox").classList.remove("open"); });
+const lb = document.getElementById("lightbox");
+const lbImg = document.getElementById("lightboxImg");
+const lbCap = document.getElementById("lightboxCap");
+document.querySelectorAll(".fig-frame img").forEach(img => {
+  img.addEventListener("click", () => {
+    lbImg.src = img.src;
+    const capEl = img.closest(".fig-frame").querySelector(".fig-cap");
+    lbCap.innerHTML = capEl ? capEl.innerHTML : "";
+    lb.classList.add("open");
+  });
+});
+lb.addEventListener("click", () => lb.classList.remove("open"));
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && lb.classList.contains("open")) lb.classList.remove("open");
+});
 
 // --- Tab 1: Interactive 3-Column Debrief ---
 const DEBRIEF = {

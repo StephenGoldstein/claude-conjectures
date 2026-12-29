@@ -2,7 +2,7 @@
 
 **Target Conjecture:** [Claude Conjectures, Genome Gazing #278](https://conjectures.claude.com/genome-gazing/278) (*"Bacterial defense proteins may use ADAR1-like domains to sense viral Z-DNA"*, archived verbatim in [`data/conjecture_278_snapshot_2026-12-22.txt`](data/conjecture_278_snapshot_2026-12-22.txt)).  
 **Execution Date:** 2026-12-22 (deep domain-review extensions & revision 2026-12-23).  
-**Reproducibility Policy:** Every metric, test statistic, and figure panel is computed deterministically from primary public structural, sequence, genomic-neighborhood, and phage/host datasets via `11` portable Python scripts under `scripts/` (zero hardcoded personal paths; external caches resolved via `C278_CACHE` in `scripts/_paths.py`).
+**Reproducibility Policy:** Every metric, test statistic, and figure panel is computed deterministically from primary public structural, sequence, genomic-neighborhood, and phage/host datasets via `12` portable Python scripts under `scripts/` (zero hardcoded personal paths; external caches resolved via `C278_CACHE` in `scripts/_paths.py`).
 
 ---
 
@@ -60,7 +60,7 @@
 
 ## 6. Visualization, Font Verification & Independent QC
 
-- **Figures (`scripts/make_figures.py`):** Figures 0–4 use `../style/figure_style.py` (`#ffffff` background, `0.85 pt` hairline axes, locked vermilion `#c85228` / teal `#0a8a76` / indigo `#4c5b8c`, `IBM Plex Sans`), load values dynamically from `results/*.json`, pass programmatic `verify_min_font(fig, min_pt=9.0)`, and underwent direct visual inspection and layout polish across all panels.
+- **Figures (`scripts/make_figures.py`):** Figures 0–4 and 3S use `scripts/_pub_style.py` (`#FFFFFF` background, dark ink `#111827`/`#000000`, `0.95 pt` open axes, `#C2410C` vermilion / `#0F766E` teal / `#1D4ED8` indigo, `Arial` / `Helvetica` / `DejaVu Sans`), load values dynamically from `results/*.json`, pass programmatic `verify_min_font(fig, min_pt=11.8)`, and underwent direct visual inspection and layout polish across all panels.
 - **Interactive Explainer (`explainer.html`):** Self-contained Tufte/*Nature* editorial supplement matching Conjecture #304's design system (`7` sticky tabs, KPI strip, interactive debrief switcher, sortable/filterable booktabs tables, collapsible Q&A, lightbox figures).
 - **Independent Fresh-Context QC & Domain-Review Revision (`qc-c278-1`, `qc-c278-neon`, Expert Reviews #1–#2, & User Checks A–G):**
   - *`qc-c278-1` (Gemini Helium; 2 critical, 7 moderate, 4 minor, all resolved):* Fixed `explainer.html` phage vs. host-group count, `README.md` UniProt non-SF2-helicase class count (`n=135`), exact `K–K–R` (`1.2%`) vs. `3/3` basic `K/R` (`2.4%`), broad vs. strict aromatic wing, `n=160`/`172` & `sec_12`/`ext_14` denominators, `K173.C` vs. `K173.NZ` & `A0A6J6L6F9` caveats, dynamic `host_triad_pairs.csv` loading in `make_figures.py`, figure label polish, and removed `scripts/__pycache__/`.
@@ -81,6 +81,7 @@
 | File | Type (LOC) | Role |
 |---|---:|---|
 | `scripts/_paths.py` | Py (28) | Portable path & `C278_CACHE` resolver |
+| `scripts/_pub_style.py` | Py (157) | Journal-grade publication figure style, deterministic SVG hashsalt, and `11.8 pt` font verifier |
 | `scripts/audit_3d_interface.py` | Py (1,030) | Pillar 1 40-structure alignment, 9-site/electrostatics, clashes, Foldseek & `8R68` mapping |
 | `scripts/render_3d_panels.py` | Py (453) | Headless PyMOL 3.1 ray-traced 3D panels (`PNG`, clean `.pse`, `3d_anchors.json`) |
 | `scripts/audit_hmm_convergence.py` | Py (1,647) | Pillar 2 corpus curation, 832-HMM CL0123 masking, arbitrary triad & IQ-TREE 3 phylogeny |
@@ -89,13 +90,13 @@
 | `scripts/run_review_checks_abc.py` | Py (1,187) | Domain-review Checks A, B & C (de-duplicated controls, PO₄ K/R patch, 165-domain ladder, 45×45 TM matrix) |
 | `scripts/run_review_checks_de.py` | Py (1,156) | Domain-review Checks D & E (known-defense base rates, MAG truncation, Pillar 4 re-score, Fig 3b stats) |
 | `scripts/run_review_checks_fg.py` | Py (1,099) | Domain-review Checks F & G (divergent/tandem/convergent promoters, dataset sweep, RefSeq Viral Zα screen) |
-| `scripts/make_figures.py` | Py (804) | Generates verified `≥9.0 pt` *Nature*-style Figures 0–4 + Supplementary 3S (`PNG` 300 DPI + `SVG`) |
+| `scripts/make_figures.py` | Py (797) | Generates verified `≥11.8 pt` Figures 0–4 + Supplementary 3S (`PNG` 300 DPI + `SVG`) |
 | `scripts/extract_telemetry.py` | Py (115) | Reproducible extraction of session/subagent compute telemetry and LOC manifest |
 | `explainer.html` | HTML/JS | Self-contained Tufte/*Nature* editorial interactive walkthrough (`7` tabs + lightbox) |
 
 ```bash
 # 1. Clean-checkout figure replay (zero external cache needed; reads tracked results/ and panel renders)
-uv run --with matplotlib --with numpy --with pillow \
+uv run --with matplotlib --with numpy --with scipy --with pillow \
   python3 conjecture-278-bacterial-zdna-za/scripts/make_figures.py
 
 # 2. Pillar audits and review extensions require pillar-specific C278_CACHE subdirectories

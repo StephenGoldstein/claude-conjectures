@@ -64,7 +64,7 @@ Small-sample proportions report both numerator/denominator (`k/n`) and exact 95%
 
 ## Figure generation
 
-All four publication figures (`figures/fig1` through `figures/fig4`, 300 DPI PNG and vector SVG) were generated directly from tracked `results/*.json` and `data/*.tsv` files via `scripts/make_figures.py` and `../style/figure_style.py` (`uv run --with matplotlib --with numpy`) with zero external cache dependency and programmatic `>= 9.0 pt` font validation.
+All four publication figures (`figures/fig1` through `figures/fig4`, 300 DPI PNG and vector SVG) were generated directly from tracked `results/*.json` and `data/*.tsv` files via `scripts/make_figures.py` and `scripts/_pub_style.py` (`uv run --with matplotlib --with numpy`) with zero external cache dependency, deterministic SVG hashing (`conjecture-31-pub`, `Date=None`), and programmatic `>= 11.8 pt` font validation.
 
 ---
 
@@ -87,12 +87,13 @@ All scripts resolve external scratch caches through **one** environment variable
 | File | Type (LOC) | Role |
 |---|---:|---|
 | `scripts/_paths.py` | Py (27) | Portable path and single `C31_CACHE` resolver |
+| `scripts/_pub_style.py` | Py (159) | Local publication figure style (`>= 11.8 pt` floor, deterministic SVG, dark ink) |
 | `scripts/build_cache.sh` | Bash (45) | Fetches pinned primary inputs into `C31_CACHE` for clean-checkout replay |
 | `scripts/audit_p1_family_structure.py` | Py (1,231) | Pillar 1: public FRIDGE census, structure (`AF2`/`9MTY`/`8WT6`), Foldseek, ML phylogeny |
 | `scripts/audit_p2_repeats_guides.py` | Py (1,924) | Pillar 2: repeat discovery, entropy, ViennaRNA folding, 4-tier nulls, 1,936-rule scan |
 | `scripts/audit_p3_depletion_evolution.py` | Py (1,791) | Pillar 3: Markov depletion, sister ANI IBD curve, purging trace, Follow-up #1, WGS alleles |
 | `scripts/audit_p4_rnaseq_and_wetlab.py` | Py (1,128) | Pillar 4: 154-run Logan metatranscriptome scan, `SRR29193657` mapping, gel densitometry & controls |
-| `scripts/make_figures.py` | Py (467) | Clean-checkout 300-DPI PNG + SVG generator for Figs. 1–4 |
+| `scripts/make_figures.py` | Py (497) | Clean-checkout 300-DPI PNG + SVG generator for Figs. 1–4 |
 
 ```bash
 # 1. Populate C31_CACHE and verify repository hygiene

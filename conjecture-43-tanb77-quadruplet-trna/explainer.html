@@ -20,11 +20,15 @@ a { color: var(--indigo-dark); text-decoration: underline; text-underline-offset
 code { font-family: var(--mono); font-size: 0.89em; color: var(--ink); }
 .container { max-width: 1140px; margin: 0 auto; padding: 0 36px; }
 @media (max-width: 760px) { .container { padding: 0 18px; } }
-.masthead { padding-top: 32px; }
-.masthead-inner { padding-bottom: 20px; border-bottom: 2px solid var(--rule-strong); }
-.masthead-kicker { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 10px; }
-.masthead-title { margin: 0; font-family: var(--serif); font-size: 25.5px; font-weight: 600; line-height: 1.24; color: var(--ink); }
-.masthead-meta { margin-top: 13px; display: flex; flex-wrap: wrap; gap: 5px 14px; font-size: 13px; color: var(--ink-3); }
+.masthead { padding-top: 28px; }
+.masthead-inner { padding-bottom: 16px; border-bottom: 2px solid var(--rule-strong); }
+.masthead-kicker { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 8px; }
+.masthead-title { margin: 0; font-family: var(--serif); font-size: 24px; font-weight: 600; line-height: 1.24; letter-spacing: -0.014em; color: var(--ink); }
+.masthead-meta { margin-top: 11px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 12px; font-size: 13px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.masthead-meta .meta-sep { color: #c2c8d0; user-select: none; }
+.conf-hi { color: var(--teal-dark); font-weight: 600; }
+.conf-mod { color: var(--ochre); font-weight: 600; }
+.conf-low { color: var(--vermilion-dark); font-weight: 600; }
 .sticky-nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.98); border-bottom: 1px solid var(--rule); }
 .nav-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
 .tab-strip { display: flex; gap: 18px; overflow-x: auto; }
@@ -59,9 +63,16 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
 .rating-high { color: var(--teal-dark); }
 .rating-mod { color: var(--ochre); }
 .rating-low { color: var(--vermilion-dark); }
-.fig-box { margin: 18px 0 8px; }
-.fig-box img { width: 100%; height: auto; border: 1px solid var(--rule-soft); display: block; }
-.fig-cap { margin-top: 8px; font-size: 12.6px; color: var(--ink-3); }
+.fig-frame { border-top: 1.5px solid var(--rule-strong); border-bottom: 1px solid var(--rule); padding: 16px 0 13px; margin: 20px 0; scroll-margin-top: 64px; }
+.fig-frame img { width: 100%; height: auto; display: block; cursor: zoom-in; }
+.fig-cap { margin-top: 10px; font-size: 12.6px; line-height: 1.52; color: var(--ink-3); }
+.fig-cap strong { color: var(--ink); }
+#lightbox { display: none; position: fixed; inset: 0; z-index: 200; background: rgba(17,19,21,0.92); padding: 24px; flex-direction: column; align-items: center; justify-content: center; gap: 12px; cursor: zoom-out; }
+#lightbox.open { display: flex; }
+#lightbox img { max-width: 95vw; max-height: 82vh; background: #fff; padding: 8px; }
+#lightboxCap { max-width: 960px; color: #e2e6eb; font-size: 12.6px; line-height: 1.48; text-align: center; }
+#lightboxHint { color: #9aa2ac; font-size: 11.2px; }
+.site-footer { border-top: 1.5px solid var(--rule-strong); padding: 18px 0 40px; margin-top: 20px; font-size: 12.2px; color: var(--ink-3); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 18px; }
 </style>
 </head>
 <body>
@@ -71,9 +82,9 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
       <div class="masthead-kicker">Computational Stress Test &middot; Anthropic Claude Conjecture #43</div>
       <h1 class="masthead-title">TANB77 four-base glycine tRNA: real unmodified G37 and two-regime decoding, but prior art and +1 slippage remain decisive hurdles</h1>
       <div class="masthead-meta">
-        <span>Audited 2026-12-26</span><span>&middot;</span>
-        <span>Target: <a href="https://conjectures.claude.com/genome-gazing/43" target="_blank" rel="noopener">conjectures.claude.com/genome-gazing/43</a> (patent application disclosed)</span><span>&middot;</span>
-        <span>4-pillar primary-data audit</span>
+        <span>Audited 2026-12-26</span><span class="meta-sep">&middot;</span>
+        <span>Target: <a href="https://conjectures.claude.com/genome-gazing/43" target="_blank" rel="noopener">conjectures.claude.com/genome-gazing/43</a> (patent application disclosed)</span><span class="meta-sep">&middot;</span>
+        <span><span class="conf-hi">Unmodified G37 confirmed</span>; <span class="conf-mod">4-base vs. +1 slippage unresolved</span>; <span class="conf-low">follow-ups &amp; prior art undercut novelty</span></span>
       </div>
     </div>
   </div>
@@ -149,9 +160,9 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
     <section id="tab-trna" class="tab-panel">
       <h2 class="sec-title">Pillar 1: CAG-465 branch loss, stem remodeling, and canonical TrmD pocket</h2>
       <p class="sec-sub">145 Genome Taxonomy Database (GTDB) r232 genomes spanning all five TANB77 families plus Oscillospirales controls, benchmarked against <em>E. coli</em> (100.0%) and <em>C. difficile</em> (96.6%).</p>
-      <div class="fig-box">
+      <div class="fig-frame" id="fig-1">
         <img src="figures/fig1_trna_census_and_anatomy.png" alt="Figure 1: TANB77 tRNA census and anticodon-stem remodeling" />
-        <div class="fig-cap">Figure 1. Secondary <code>G37</code> loss in the 16-species CAG-465 branch, 100% fixed <code>C31→G31</code> remodeling across families, and unmodified ViennaRNA anticodon-stem destabilization.</div>
+        <div class="fig-cap"><strong>Figure 1.</strong> Secondary <code>G37</code> loss in the 16-species CAG-465 branch (18/20 vs. 17/20 median standard tRNAs) (<strong>A</strong>), 100% fixed <code>C31&rarr;G31</code> remodeling across families with ancestral <code>U30:C40</code> mismatch (n = 102) (<strong>B</strong>), and unmodified ViennaRNA anticodon-stem destabilization (all 6 tests <em>P</em> &le; 1.1 &times; 10<sup>-11</sup>; single origin) (<strong>C</strong>).</div>
       </div>
       <div class="cols-2 prose sub-block">
         <div><h3>Single Origin &amp; Stem Architecture</h3><ul>
@@ -169,9 +180,9 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
     <section id="tab-invivo" class="tab-panel">
       <h2 class="sec-title">Pillar 2: Direct in vivo m1G37 test and mouse fecal mRNA C-retention</h2>
       <p class="sec-sub">Disk-bounded streaming (92 MB peak cache) of 21 tRNA-seq libraries (<code>PRJNA1390215</code>, <code>PRJNA391174</code>) and 24M primary mouse fecal RNA-seq reads.</p>
-      <div class="fig-box">
+      <div class="fig-frame" id="fig-2">
         <img src="figures/fig2_invivo_m1g37_and_mrna.png" alt="Figure 2: Direct in vivo m1G37 modification and mRNA C-retention" />
-        <div class="fig-cap">Figure 2. Zero position-37 misincorporation or TGIRT RT-stop signal on <code>G37 tRNA-Gly(UCC)</code> versus canonical AlkB-sensitive <code>m1G37</code> on TANB77 <code>tRNA-Pro(UGG)</code>, plus mature <code>3'-CCA</code> and intact <code>C-GGN</code> mRNA.</div>
+        <div class="fig-cap"><strong>Figure 2.</strong> Zero position-37 misincorporation on <code>G37 tRNA-Gly(UCC)</code> (0/55 untreated reads; <em>P</em> = 5.2 &times; 10<sup>-15</sup>) versus canonical <code>m1G37</code> on TANB77 <code>tRNA-Pro(UGG)</code> (<strong>A</strong>), TGIRT RT-stop collapse from 96.0% to 10.1% with AlkB confirming unmodified <code>G37</code> (<strong>B</strong>), and mature <code>3'-CCA</code> alongside intact <code>C-GGN</code> mouse fecal mRNA (*1 <code>C&rarr;T</code> substitution retains break; 0 <code>delC</code>) (<strong>C</strong>).</div>
       </div>
       <div class="cols-2 prose sub-block">
         <div><h3>In Vivo Modification &amp; Maturation</h3><ul>
@@ -190,9 +201,9 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
     <section id="tab-mech" class="tab-panel">
       <h2 class="sec-title">Pillar 3: Two-regime decoding and the unreported TCN/CTN/CCN motif</h2>
       <p class="sec-sub">Codon-blind scan of 80 genomes against 7,296 non-circular <em>B. subtilis</em> and <em>C. difficile</em> proteins, separating classic slippage from <code>G37</code>-linked contexts.</p>
-      <div class="fig-box">
+      <div class="fig-frame" id="fig-3">
         <img src="figures/fig3_two_regime_mechanism.png" alt="Figure 3: Two-regime C-GGN decoding mechanism" />
-        <div class="fig-cap">Figure 3. 24.5-fold break-rate collapse without <code>G37</code>, strict <code>CGGA</code> preference (<code>CGGG</code> depleted), equal classic <code>-1 xxC</code> slippage, and the <code>G37</code>-linked <code>TCN</code>/<code>CTN</code>/<code>CCN</code> 4-fold box motif.</div>
+        <div class="fig-cap"><strong>Figure 3.</strong> 24.5-fold break-rate collapse without <code>G37</code> (pooled break counts shown above bars) (<strong>A</strong>), strict <code>CGGA</code> preference (<code>CGGG</code> OR = 0.65; *&plusmn;6-codon anchor) (<strong>B</strong>), and equal classic -1 <code>xxC</code> slippage versus the <code>G37</code>-linked <code>TCN</code>/<code>CTN</code>/<code>CCN</code> 4-fold box motif (synonymous <code>AGY</code>/<code>TTR</code> flat, OR = 1.01-1.04) (<strong>C</strong>).</div>
       </div>
       <div class="cols-2 prose sub-block">
         <div><h3>What Tracks G37 Loss</h3><ul>
@@ -210,9 +221,9 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
     <section id="tab-prior" class="tab-panel">
       <h2 class="sec-title">Pillar 4: Native ONT verification, MGE firewall test, and prior art</h2>
       <p class="sec-sub">Auditing 9 animal ONT runs, 103 genomes with 44 Pfam MGE HMMs and 5 strict DNA MTase HMMs, plus public prior-art timelines.</p>
-      <div class="fig-box">
+      <div class="fig-frame" id="fig-4">
         <img src="figures/fig4_mge_firewall_and_adaptation.png" alt="Figure 4: Follow-up #2 MGE firewall and host-code adaptation" />
-        <div class="fig-cap">Figure 4. MGE hallmark density per Mb matches RGIG9151 before and after GC/N50/completeness adjustment, while TANB77 MGE islands harbor 35 confirmed <code>C-GGN</code> gene breaks.</div>
+        <div class="fig-cap"><strong>Figure 4.</strong> MGE hallmark density per Mb matches RGIG9151 (MWU <em>P</em> = 0.86; Panel <strong>A</strong> shows 101 of 103 audited genomes excluding 2 other non-branch <code>G37-</code> genomes) (<strong>A</strong>), GC/N50/completeness-adjusted OLS regression across n = 97 genomes excluding the 6 rare <code>Arg</code> carriers (every class crosses zero) (<strong>B</strong>), and TANB77 MGE islands adopting the host <code>C-GGN</code> code (35 confirmed breaks; Fisher <em>P</em> = 6.4 &times; 10<sup>-127</sup> vs. outgroups) (<strong>C</strong>).</div>
       </div>
       <div class="cols-2 prose sub-block">
         <div><h3>ONT, MTases &amp; Follow-up #2</h3><ul>
@@ -230,6 +241,17 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
   </div>
 </main>
 
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Zoomed figure">
+  <img id="lightboxImg" src="" alt="" />
+  <div id="lightboxCap"></div>
+  <div id="lightboxHint">Click anywhere or press Escape to close</div>
+</div>
+
+<footer class="container site-footer">
+  <div>Conjecture #43 Primary-Data Stress Test &middot; TANB77 Four-Base Glycine tRNA</div>
+  <div>Click any figure to zoom &middot; <a href="README.md">README</a> &middot; <a href="METHODS.md">METHODS</a></div>
+</footer>
+
 <script>
 document.querySelectorAll(".tab-btn").forEach(btn => {
   btn.addEventListener("click", () => {
@@ -238,6 +260,22 @@ document.querySelectorAll(".tab-btn").forEach(btn => {
     btn.classList.add("active");
     document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
   });
+});
+
+const lb = document.getElementById("lightbox");
+const lbImg = document.getElementById("lightboxImg");
+const lbCap = document.getElementById("lightboxCap");
+document.querySelectorAll(".fig-frame img").forEach(img => {
+  img.addEventListener("click", () => {
+    lbImg.src = img.src;
+    const capEl = img.closest(".fig-frame").querySelector(".fig-cap");
+    lbCap.innerHTML = capEl ? capEl.innerHTML : "";
+    lb.classList.add("open");
+  });
+});
+lb.addEventListener("click", () => lb.classList.remove("open"));
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && lb.classList.contains("open")) lb.classList.remove("open");
 });
 </script>
 </body>

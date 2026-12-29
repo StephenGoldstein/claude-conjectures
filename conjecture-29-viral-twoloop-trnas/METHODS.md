@@ -50,7 +50,7 @@ The live Conjecture #29 page (`https://conjectures.claude.com/genome-gazing/29`,
 ### 3. Statistical audit, duplicates, Follow-up #2 HMMs, and phylogenies (`audit_p3_*.py`)
 - **Statistical recomputations:** Exact two- and one-sided Fisher, Barnard pooled, Boschloo, Clopper-Pearson/Wilson 95% CIs, Šidák/Bonferroni curves (*M* = 1–50), design-effect clustering sensitivity (DEFF 1.25–2.0), exact *n* = 5 permutation partitions (`[2,2,1]` → 4/120 = 0.0333; `[4,1]` → 24/120 = 0.2000), and exact uniform/GC-adjusted in-frame 2-nt hop-repeat math (`1 - (15/16)^2 = 31/256 = 0.1211`, 5.45/45; 30%/70% GC = 7.18/45).
 - **`PRJNA666620` vs. `PRJNA540674` & Logan S3:** Three exact read+base duplicates verified (`SRR12852567=SRR8996931` 42,481,767 / 12,829,493,634; `SRR12852569=SRR8996937` 47,428,038 / 14,323,267,476; `SRR12852570=SRR8996938` 33,590,807 / 10,144,423,714) with 0 shared MD5s, `collection_date` shifted `2017-05` to `2020-05`, and `instrument_model` shifted `NextSeq 500` to `Illumina NovaSeq 6000`. `aws s3 ls` verified 38/39 named runs in `s3://logan-pub/c/` (22.79 GB) and 39/39 in `s3://logan-pub/u/` (72.37 GB).
-- **Follow-up #2 & phylogenies (`audit_p3_partb_analysis.py`):** 31 deduplicated contigs (92,149 bp; 966 `std` and 1,143 `uagQ` 6-frame ORFs ≥45 aa; 0/31 untruncated ±10 kb) were scanned with 33 Pfam HMMs (`--cut_ga` + exploratory `E <= 1e-3`). Three `PF01844.31` `HNH` hits were compared via 3-way `blastp` (34.7–53.7% AA ID). Exact `tblastn` coordinates aligned the three `HNH` contigs for Fig. 3c: `SRR39021949_91198` (9,407 bp; tRNA `4236..4344` +, DEC `4364..4810` +, MCP `5031..5897` +, insert `5475..5489` +, `HNH` `9216..9407` - truncated), `SRR35384741_214819` (10,930 bp; MCP `1668..2560` -, insert `2079..2086` -, DEC `2750..3211` -, tRNA `3245..3342` -, `HNH` `9398..9652` +), and `ERR3281021_164686` (4,560 bp; `HNH` `684..944` +, intact MCP `3200..4069` -, partial DEC `4360..4560` -). MCP (*n* = 21) and DEC (*n* = 14) alignments (`MAFFT --auto`) were inferred in `IQ-TREE 3` (`Q.PFAM+G4`, `-B 1000`, `-alrt 1000`).
+- **Follow-up #2 & phylogenies (`audit_p3_partb_analysis.py`):** 31 deduplicated contigs (92,149 bp; 966 `std` and 1,143 `uagQ` 6-frame ORFs ≥45 aa; 0/31 untruncated ±10 kb) were scanned with 33 Pfam HMMs (`--cut_ga` + exploratory `E <= 1e-3`). Three `PF01844.31` `HNH` hits were compared via 3-way `blastp` (34.7–53.7% AA ID). Exact `tblastn` coordinates aligned the three `HNH` contigs for Fig. 3C: `SRR39021949_91198` (9,407 bp; tRNA `4236..4344` +, DEC `4364..4810` +, MCP `5031..5897` +, insert `5475..5489` +, `HNH` `9216..9407` - truncated), `SRR35384741_214819` (10,930 bp; MCP `1668..2560` -, insert `2079..2086` -, DEC `2750..3211` -, tRNA `3245..3342` -, `HNH` `9398..9652` +), and `ERR3281021_164686` (4,560 bp; `HNH` `684..944` +, intact MCP `3200..4069` -, partial DEC `4360..4560` -). MCP (*n* = 21) and DEC (*n* = 14) alignments (`MAFFT --auto`) were inferred in `IQ-TREE 3` (`Q.PFAM+G4`, `-B 1000`, `-alrt 1000`).
 
 ### 4. 3D ribosome geometry, steric clashes, and literature audit (`audit_p4_*.py`, `render_fig4_pymol.py`)
 - **Streaming mmCIF parser & coordinate checks:** 20 RCSB PDB structures (51.09 MB `.cif.gz`) were parsed directly from `_atom_site` records with insertion-code-exact `(auth_seq_id, pdbx_PDB_ins_code)` indexing (note `4L47` chain IDs vs. RCSB metadata verified directly from sequences `QX=AUGCCCUA`, `QY=UCGUUCGG1ACGA`). mRNA `P–P` and `C3'–C3'` distances, A-site clearances (`7K00`: `A1493` 2.59, `A1492` 2.70, `uS12` 3.11, `G530` 3.23, `uS3` 2.91, `uS5` 4.25 Å), intramolecular tRNA spans (`1EHZ`, `4TRA`, `3RG5`, `3A3A`, `1WZ2`), and A↔P anticodon steps (21.65–22.28 Å) were measured explicitly.
@@ -78,7 +78,7 @@ All proportions report exact `k/n` and Clopper-Pearson or Wilson 95% confidence 
 
 ## Figure generation
 
-All four figures (`figures/fig1` through `figures/fig4`, 300 DPI PNG and vector SVG) were generated cleanly from tracked `results/*.json`, `data/p4_steric_clashes.tsv`, and tracked `figures/panel_fig4_ribosome_pymol.png` via `scripts/make_figures.py` and `../style/figure_style.py` (`uv run --with matplotlib --with numpy --with scipy`), with zero dependency on `C29_CACHE` and programmatic `>= 9.0 pt` font validation.
+All four figures (`figures/fig1` through `figures/fig4`, 300 DPI PNG and vector SVG) were generated cleanly from tracked `results/*.json`, `data/p4_steric_clashes.tsv`, and tracked `figures/panel_fig4_ribosome_pymol.png` via `scripts/make_figures.py` and `scripts/_pub_style.py` (`uv run --with matplotlib --with numpy --with scipy`), with zero dependency on `C29_CACHE`, deterministic SVG hashing (`conjecture-29-pub`, `Date=None`), and programmatic `>= 11.8 pt` font validation.
 
 ---
 
@@ -100,6 +100,7 @@ All scripts resolve external scratch caches through **one** environment variable
 | File | Type (LOC) | Role |
 |---|---:|---|
 | `scripts/_paths.py` | Py (27) | Portable path and single `C29_CACHE` resolver |
+| `scripts/_pub_style.py` | Py (159) | Local publication figure style (`>= 11.8 pt` floor, deterministic SVG, dark ink) |
 | `scripts/build_cache.sh` | Bash (30) | Fetches pinned page JSON, `RF00005` HMM, and `PDB: 7K00` |
 | `scripts/audit_p1_extract_cited.py` | Py (134) | Pillar 1: extracts 4 exact cited contigs from Logan S3 |
 | `scripts/audit_p1_fast_filter.c` | C (277) | Pillar 1: compiled 6-frame protein 6-mer / DNA 15-mer pipe filter |
@@ -130,7 +131,7 @@ All scripts resolve external scratch caches through **one** environment variable
 | `scripts/audit_p5_deep_verify_hits.py` | Py (946) | Pillar 5: SRA XML audit, hotspot alignments, `RF00005` filter, QBLAST, JSON/TSV assembly |
 | `scripts/audit_p5_raw_reads.py` | Py (393) | Pillar 5: zero-disk ENA HTTPS raw RNA read pipes (9.32M reads across 4 runs) |
 | `scripts/render_fig4_pymol.py` | Py (150) | Renders tracked `figures/panel_fig4_ribosome_pymol.png` via `pymol -cq` |
-| `scripts/make_figures.py` | Py (580) | Clean-checkout 300-DPI PNG + SVG generator for Figs. 1–4 |
+| `scripts/make_figures.py` | Py (605) | Clean-checkout 300-DPI PNG + SVG generator for Figs. 1–4 |
 
 ```bash
 # 1. Populate C29_CACHE core pinned inputs and verify repository hygiene

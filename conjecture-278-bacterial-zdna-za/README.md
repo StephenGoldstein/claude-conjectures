@@ -37,7 +37,7 @@ Conjecture #278 identifies bacterial winged-helix domains carrying the same Asn-
 ## Key Findings
 
 ![Figure 0: PyMOL 3D views of bacterial Zα-like domain on Z-DNA, the Bacillota PD-(D/E)XK nuclease fusion, and modular ZorC cryo-EM mapping](figures/fig0_3d_structures.png)
-*Figure 0. Superposition of M. fungiae ZorC (`A0A0K6ILA5`, orange) on human ADAR1 (`PDB: 1QBJ`, teal) bound to Z-DNA (**a**); resolved fold of the dominant 250-aa Bacillota carrier (`A0A3E5GQV8`) fused to a PD-(D/E)XK nuclease domain matching Can2's effector core (`PDB: 8Q41`, 1.01 Å active-site RMSD; no CARF/CRISPR context) (**b**); and modular C-terminal Zα-like tails mapped onto E. coli ZorC cryo-EM (`PDB: 8R68`) (**c**).*
+*Figure 0. Superposition of M. fungiae ZorC (`A0A0K6ILA5`, orange) on human ADAR1 (`PDB: 1QBJ`, teal) bound to Z-DNA (**A**); resolved fold of the dominant 250-aa Bacillota carrier (`A0A3E5GQV8`) fused to a PD-(D/E)XK nuclease domain matching Can2's effector core (`PDB: 8Q41`, 1.01 Å active-site RMSD; no CARF/CRISPR context) (**B**); and modular C-terminal Zα-like tails mapped onto E. coli ZorC cryo-EM (`PDB: 8R68`) (**C**).*
 
 ### 1. Structural comparisons and phosphate-ladder distribution
 
@@ -47,7 +47,7 @@ Conjecture #278 identifies bacterial winged-helix domains carrying the same Asn-
 - **The dominant Bacillota carrier is a PD-(D/E)XK nuclease fusion.** Foldseek resolves residues 66–250 of `A0A3E5GQV8` (*Dorea formicigenerans*) as a PD-(D/E)XK nuclease domain (the fold shared by CRISPR Can2, Type II restriction enzymes, McrBC, and `DUF2075` repair nucleases; `PDB: 8Q41`, 1.01 Å active-site RMSD, conserved `D158/E171/K173`). It lacks Can2's `CARF` domain and CRISPR context. The 65-aa Zα-like domain packs tightly against the nuclease core (170 heavy-atom pairs <4.5 Å), making a solo DNA-binding and antiphage nuclease fusion a plausible hypothesis.
 
 ![Figure 1: Non-self contact retention, nearby K/R counts vs B-DNA wHTHs, 165-domain ladder split, and pairwise TM-score distances](figures/fig1_structure_interface_audit.png)
-*Figure 1. Feature retention for non-self positive controls (n = 7, `1QBJ` self-hit dropped) versus bacterial Triad+ domains (n = 25) (**a**); canonical versus other nearby `K/R` residues within 6 Å of DNA phosphates, including four B-DNA winged helices on cognate B-DNA (**b**); exact `K169/K170/R174` ladder ≥ +2 across all 165 bacterial Triad+ sequences by carrier family versus animal/viral Zα and Zβ (**c**); and mean pairwise TM-score similarity to natural Zα across 45 domains (**d**).*
+*Figure 1. Feature retention for non-self positive controls (n = 7, `1QBJ` self-hit dropped) versus bacterial Triad+ domains (n = 25) (**A**); canonical versus other nearby `K/R` residues within 6 Å of DNA phosphates, including four B-DNA winged helices on cognate B-DNA (**B**); exact `K169/K170/R174` ladder ≥ +2 across all 165 bacterial Triad+ sequences by carrier family versus animal/viral Zα and Zβ (**C**); and mean pairwise TM-score similarity to natural Zα across 45 domains (**D**).*
 
 ### 2. Triad-masked Pfam competition and phylogeny
 
@@ -56,7 +56,7 @@ Conjecture #278 identifies bacterial winged-helix domains carrying the same Asn-
 - **Phylogenetics rejects a recent triad-only transfer while leaving deep origin open.** On a 128-domain maximum-likelihood tree (~43 well-occupied columns), bacterial triad-bearing domains sit closer to triad-negative bacterial cousins (mean distance 2.91) and `IclR` outgroups (2.90) than to animal/viral Zα (3.57). An AU test strongly rejects grouping animal/viral Zα with bacterial triad-positive domains apart from triad-negative bacterial sisters (*p*-AU = 1.4 × 10⁻⁷), while deep homology uniting all bacterial and animal/viral domains cannot be rejected (*p*-AU = 0.38).
 
 ![Figure 2: Triad-masked Pfam competition, top competing profiles, carrier motif retention, and IQ-TREE 3 phylogeny](figures/fig2_hmm_and_phylogeny.png)
-*Figure 2. `PF02295` #1 hit rates unmasked, with `N–Y–W` masked, and with all 9 contacts masked (**a**); top competing `CL0123` profiles with plain-language domain descriptions after masking `N–Y–W` (**b**); extended motif retention across six named carrier families pooling Triad+ and Triad− curated domains (unlike Figure 1c, which shows Triad+ only) (**c**); and IQ-TREE 3 mean patristic distances alongside AU topology tests (**d**).*
+*Figure 2. `PF02295` #1 hit rates unmasked, with `N–Y–W` masked, and with all 9 contacts masked (**A**); top competing `CL0123` profiles with plain-language domain descriptions after masking `N–Y–W` (**B**); extended motif retention across six named carrier families pooling Triad+ and Triad− curated domains (unlike Figure 1C, which shows Triad+ only) (**C**); and IQ-TREE 3 mean patristic distances alongside AU topology tests (**D**).*
 
 ### 3. Defense-island enrichment tracks carrier families
 
@@ -66,7 +66,7 @@ Conjecture #278 identifies bacterial winged-helix domains carrying the same Asn-
 - **Contig truncation affects Pillar 4 but not Pillar 3 small-nuclease counts.** In Pillar 3, 9/10 triad-positive and 4/4 broken-triad Bacillota small-nuclease loci have ≥10 flanking ORFs, and 0/9 and 0/4 sit near defense genes (5/10 share same-strand operons ≤100 bp with housekeeping genes such as peptide deformylase and `ProRS`). In Pillar 4, 14/45 (31%) are truncated (<10 flanks). Re-scoring with Pillar 3's rules gives 4/45 (8.9%) overall and **4/31 (12.9%, 95% CI 5.1–28.9%)** on untruncated loci (including one Type I-C CRISPR-Cas, one paired `PmeII` Type II RM, one `AbiH`/AIPR island, and one TIR locus). Across all 59 loci, 0 have `CARF`/`Cas10`/Type III CRISPR neighbors, 1/45 sits near a paired Type II RM methyltransferase (not in the same operon), and only 2/13 DNA-repair neighbors share the operon (both *Pol IV*).
 
 ![Figure 3: Per-family defense-island rates with known-defense base rates, per-family odds ratios, ZorC architecture, and CapK/small-nuclease rates](figures/fig3_defense_islands_and_operons.png)
-*Figure 3. Defense-island rates (±10 ORFs, excluding self-operon) by carrier family relative to random background (15.5%), CRISPR-Cas (25%, 2/8), and Zorya (79%) (**a**); per-family Triad+ versus Triad− odds ratios alongside three pooled CMH summaries (**b**; full CMH sensitivity sweep in [Supplementary Figure 3S](figures/fig3s_cmh_sensitivity.png)); `ZorC` C-terminal domain architecture (**c**); and `CapK` plus Bacillota small-nuclease defense and housekeeping-operon rates including untruncated Pillar 4 loci (**d**).*
+*Figure 3. Defense-island rates (±10 ORFs, excluding self-operon) by carrier family relative to random background (15.5%), CRISPR-Cas (25%, 2/8), and Zorya (79%) (**A**); per-family Triad+ versus Triad− odds ratios alongside three pooled CMH summaries (**B**; full CMH sensitivity sweep in [Supplementary Figure 3S](figures/fig3s_cmh_sensitivity.png)); `ZorC` C-terminal domain architecture (**C**); and `CapK` plus Bacillota small-nuclease defense and housekeeping-operon rates including untruncated Pillar 4 loci (**D**).*
 
 ### 4. Follow-up #1 on transcription-driven phage Z-DNA
 
@@ -90,7 +90,7 @@ Eukaryotic viruses frequently encode Zα as an immune decoy (all 104 UniProt `PF
 Of 168 matched Bacillota small-nuclease assemblies, **159 (94.6%)** come from uncultured gut metagenome-assembled genomes (85.7% contig-level, only 1 complete genome). Across our broader contig-resolved NCBI triad-positive census (425 proteins), 9/10 named phyla sit on ≥100 kb contigs and 4/10 reach complete chromosomes (5/10 adding UniProt *Actinomycetota*). The sole archaeal hit (*Thermoplasmatota*) sits on a <10 kb contig.
 
 ![Figure 4: Phage Z-DNA depletion, divergent-promoter orientation test, Follow-up #2 native-unit metrics, and MAG assembly quality](figures/fig4_followups_and_taxonomy.png)
-*Figure 4. Static sequence phage Z-DNA propensity (O/E for Z-forming tracts at ΔG ≤ 15 kcal/mol) across 7 host groups (**a**); per-interval dinucleotide-normalized O/E across divergent (← | →), tandem, and convergent (→ | ←) intergenic regions in 144 phages and 42 host genomes at ΔG ≤ 18 and ΔG ≤ 15 kcal/mol (**b**); Follow-up #2 metrics in native units: signal peptides, cysteine content, pH 5.5 net charge, and neighbor counts out of 45 (DNA repair, Pillar 3 defense, repair operon, biofilm DNase, prophage/holin) (**c**); and phylum retention plus gut MAG assembly quality (**d**).*
+*Figure 4. Static sequence phage Z-DNA propensity (O/E for Z-forming tracts at ΔG ≤ 15 kcal/mol) across 7 host groups (**A**); per-interval dinucleotide-normalized O/E across divergent (← | →), tandem, and convergent (→ | ←) intergenic regions in 144 phages and 42 host genomes at ΔG ≤ 18 and ΔG ≤ 15 kcal/mol (**B**); Follow-up #2 metrics in native units: signal peptides, cysteine content, pH 5.5 net charge, and neighbor counts out of 45 (DNA repair, Pillar 3 defense, repair operon, biofilm DNase, prophage/holin) (**C**); and phylum retention plus gut MAG assembly quality (**D**).*
 
 ---
 
@@ -111,4 +111,4 @@ Of 168 matched Bacillota small-nuclease assemblies, **159 (94.6%)** come from un
 - [`figures/`](figures/): 300-DPI PNG and editable SVG Figures 0–4 plus Supplementary Figure 3S (`scripts/make_figures.py`), ray-traced PyMOL panels, clean `.pse` binaries, and `3d_anchors.json`.
 - [`data/`](data/): Archived conjecture snapshot, 9 domain PDBs plus Foldseek summary, 530 curated sequences, alignments, IQ-TREE 3 trees, 498-locus neighborhood tables, and phage/host/localization/taxonomic CSVs.
 - [`results/`](results/): Strict RFC 8259 JSON outputs driving all figures.
-- [`scripts/`](scripts/): 11 portable Python scripts (`_paths.py`, 4 pillar audits, 3 review extension scripts, PyMOL renderer, figure generator, telemetry extractor).
+- [`scripts/`](scripts/): 12 portable Python scripts (`_paths.py`, `_pub_style.py`, 4 pillar audits, 3 review extension scripts, PyMOL renderer, figure generator, telemetry extractor).

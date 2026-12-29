@@ -40,7 +40,7 @@ Our four-worker swarm audited 11 flagship ocean libraries (437.7M Logan unitigs,
 - **Genuine DNA absence survives on strict South Atlantic segments:** Across 437.7M same-filter unitigs, strictly motif-verified Stn 81 `poly(G)` segments yield **0/54 non-repetitive DNA hits** (the 3 raw k-mer hits are simple tandem repeats), remaining 8.4–11.8× depleted in DNA/RNA even against GC-matched single-copy dinoflagellate nuclear BUSCOs (*P* = 8.4 × 10⁻⁵) with zero rescue from intron- or RNA-editing-aware scans. Strict Stn 67 motif/homolog segments similarly hit 1/14 (0/8 Stn 81 homologs) vs. 46.4% for single-copy BUSCOs (*P* = 0.0041, 12.7× depleted). By contrast, non-strict `comp_shift` candidates hit DNA at 39.9%, showing heavy host-mRNA spillover.
 
 ![Figure 1: Terminal architecture, paralog-inflation refutation, and stratified dinoflagellate DNA null control](figures/fig1_segments_panhandle_and_dna_null.png)
-*Figure 1. Terminal architectures and internal A-rich oligo-dT capture mechanism (**a**); MMseqs2 and 4-iteration profile clustering refuting paralog inflation on Arctic and Stn 81 vs. Baltic host spillover (**b**); and stratified DNA hit rates across Stn 67 (**c**) and Stn 81 vs. the collapsed Arctic → Stn 201 comparison (**d**).*
+*Figure 1. Terminal architectures and internal A-rich oligo-dT capture mechanism (**A**); MMseqs2 and 4-iteration profile clustering refuting paralog inflation on Arctic and Stn 81 vs. Baltic host spillover (**B**); and stratified DNA hit rates across Stn 67 (**C**) and Stn 81 vs. the collapsed Arctic → Stn 201 comparison (**D**).*
 
 ### 3. Unbiased antisense, SL asymmetry, and tight stoichiometry hold despite dsRNA depletion
 
@@ -49,7 +49,7 @@ Our four-worker swarm audited 11 flagship ocean libraries (437.7M Logan unitigs,
 - **Razor-tight stoichiometry vs. dsRNA-seq depletion:** Strict segments maintain remarkably uniform abundance across segments (IQR 1.38–1.45× in Arctic and Stn 81), consistent with a coordinated replicon system inside one host compartment. Yet scanning 53 marine dsRNA-seq (FLDS) runs (295,252 contigs) recovers zero `CTCAAG…CTTGAG` sets and finds segments 2.9–5.1× *depleted* compared to host controls (*P* ≤ 2.7 × 10⁻¹⁰), suggesting either ssRNA/RNP packaging or coastal host mismatch in existing FLDS libraries.
 
 ![Figure 2: Unbiased antisense distribution, 10-decile gradient, SL 5'/3' asymmetry, and marine FLDS dsRNA depletion](figures/fig2_antisense_sl_stoichiometry_and_dsrna.png)
-*Figure 2. Unbiased per-segment antisense distribution in Arctic `SRR39733258` vs. host mRNAs (**a**); 10-decile full-body antisense profile with EXPORTS confirmation (**b**); single-read 5′/3′ spliced-leader asymmetry and unimodal stoichiometry (**c**); and segment depletion across 53 marine FLDS dsRNA-seq runs (**d**).*
+*Figure 2. Unbiased per-segment antisense distribution in Arctic `SRR39733258` vs. host mRNAs (**A**); 10-decile full-body antisense profile with EXPORTS confirmation (**B**); single-read 5′/3′ spliced-leader asymmetry (**C**); and segment depletion across 53 marine FLDS dsRNA-seq runs (**D**).*
 
 ### 4. Split-RdRp remains unconfirmed beside an RNA-repair core and helper RdRPs
 
@@ -60,7 +60,7 @@ Because an autonomous RdRp is what separates a self-sufficient 640-kb RNA genome
 - **AlphaFold 3 + Foldseek resolves strict-segment AlkB repair (0/6 RdRps) and exposes host spillover:** Because Anthropic did not publish contig IDs for their candidate RdRp halves, we folded 6 pan-oceanic dark-core candidates with AlphaFold 3 and searched 5 Foldseek databases (`bfvd_v3`, `pdb100`, `afdb50`, `cath50`, `mgnify_esm30`). Zero folded as an RdRp. Instead, strict DNA-absent segment `ERR1740121_1405350` (`pTM` = 0.65) resolves cleanly as an **AlkB Fe(II)/2OG RNA repair dioxygenase** (276 viral `BFVD v3` hits down to *E* = 2.8 × 10⁻¹²), joining a conserved non-capsid RNA-metabolism toolkit (`KptA`, `REXO4`, `NPPF` MTase, `Viral_helicase1`, `NUDIX`). Two Stn 67 `comp_shift` candidates (97028 GT-A transferase and DNA-positive 223169 LRR) turn out to be *Alexandrium* host dinoflagellate spillover, 824044 gives only a low-confidence (`pTM` = 0.36) exonuclease local hit, and two strict orphans (415312, 603261) remain low-pTM unresolved folds. Meanwhile, the exact same libraries contain **136 conventional viral RdRps** (11/11 libraries) and **39 host eukaryotic cellular RdRPs** (`PF05183`, 9/11 libraries) capable of replicating these RNAs *in trans*.
 
 ![Figure 3: Split-RdRp falsification, core dN/dS & AF3/Foldseek resolution, and helper RdRPs](figures/fig3_rdrp_split_core_proteome_and_helpers.png)
-*Figure 3. Authentic *Splipalmivirus* `B|C` split vs. proposed `A|B` split (**a**); blind motif scans collapsing against 5× AA-shuffled controls (**b**); pan-oceanic core *dN/dS* and AlphaFold 3 + Foldseek resolutions alongside the conserved Pfam RNA-repair toolkit (**c**); and co-occurring viral and host cellular RdRPs across all 11 libraries (**d**).*
+*Figure 3. Authentic *Splipalmivirus* `B|C` split vs. proposed `A|B` split (**A**); blind motif scans collapsing against 5× AA-shuffled controls (**B**); pan-oceanic core *dN/dS* and AlphaFold 3 + Foldseek resolutions alongside the conserved Pfam RNA-repair toolkit (**C**); and co-occurring viral and host cellular RdRPs across all 11 libraries (**D**).*
 
 ---
 
@@ -76,7 +76,7 @@ Because an autonomous RdRp is what separates a self-sufficient 640-kb RNA genome
 
 - [`explainer.html`](explainer.html) ([live page](https://stephengoldstein.github.io/claude-conjectures/conjecture-312-plankton-rna-genome/explainer.html)): Self-contained interactive editorial supplement with a 3-column Anthropic debrief, paralog explorer, stratified DNA null viewer, unbiased antisense & FLDS dsRNA browser, split-RdRp & AF3/Foldseek inspector, and lightbox figures.
 - [`METHODS.md`](METHODS.md): Full Online Methods covering accessions, C/Python algorithms, AlphaFold 3 + Foldseek protocols, exact stats, 2-round QC log, replay commands, and 6-agent compute telemetry.
-- [`figures/`](figures/): Publication-grade 300-DPI PNG and editable SVG Figures 1–3 (minimum font ≥ 9.0 pt verified).
+- [`figures/`](figures/): Publication-grade 300-DPI PNG and editable SVG Figures 1–3 (minimum font ≥ 11.8 pt verified).
 - [`data/`](data/): Archived conjecture snapshot, oriented segment FASTAs (`segments_arctic/st81/st67/baltic.fna`), and `rdrp_halves.faa`.
 - [`results/`](results/): Machine-readable JSON outputs driving all figures.
-- [`scripts/`](scripts/): 3 C scanners (1,912 LOC), tiered `build_cache.sh`, and 8 portable Python scripts (4,611 LOC).
+- [`scripts/`](scripts/): 3 C scanners (1,912 LOC), tiered `build_cache.sh`, and 9 portable Python scripts (4,856 LOC).

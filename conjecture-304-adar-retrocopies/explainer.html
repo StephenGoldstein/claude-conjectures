@@ -74,6 +74,16 @@ sub { vertical-align: -0.22em; }
 .sub-title { margin: 0; font-family: var(--serif); font-size: 17.5px; font-weight: 600; line-height: 1.28; color: var(--ink); }
 .sub-note { font-size: 12.2px; color: var(--ink-3); }
 
+.claim-box { background: var(--paper-tint); border-top: 1.5px solid var(--rule-strong); border-bottom: 1px solid var(--rule); padding: 18px 22px; margin: 0 0 22px; }
+.claim-box-kicker { font-size: 10.6px; font-weight: 700; letter-spacing: 0.10em; text-transform: uppercase; color: var(--indigo-dark); margin-bottom: 6px; }
+.claim-box h2 { margin: 0 0 9px; font-family: var(--serif); font-size: 18.8px; font-weight: 600; color: var(--ink); }
+.claim-box p { margin: 0 0 11px; font-size: 13.6px; color: var(--ink-2); }
+.claim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 28px; margin-top: 10px; }
+@media (max-width: 820px) { .claim-grid { grid-template-columns: 1fr; } }
+.claim-grid h3 { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); }
+.claim-grid ul { margin: 0; padding-left: 18px; }
+.claim-grid li { margin-bottom: 5px; font-size: 13.1px; line-height: 1.48; color: var(--ink-2); }
+
 .metrics-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px 20px; padding: 16px 0; margin: 0 0 30px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
 @media (max-width: 980px) { .metrics-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .metrics-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -131,9 +141,11 @@ table.booktabs tbody tr.row-tint td { background: var(--paper-tint); }
 .fig-cap { margin-top: 12px; font-size: 12.8px; line-height: 1.54; color: var(--ink-3); }
 .fig-cap strong { color: var(--ink); }
 
-#lightbox { display: none; position: fixed; inset: 0; z-index: 200; background: rgba(17,19,21,0.90); padding: 24px; align-items: center; justify-content: center; cursor: zoom-out; }
+#lightbox { display: none; position: fixed; inset: 0; z-index: 200; background: rgba(17,19,21,0.92); padding: 24px; flex-direction: column; align-items: center; justify-content: center; gap: 12px; cursor: zoom-out; }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 96vw; max-height: 92vh; background: #fff; padding: 8px; }
+#lightbox img { max-width: 95vw; max-height: 82vh; background: #fff; padding: 8px; }
+#lightboxCap { max-width: 960px; color: #e2e6eb; font-size: 12.6px; line-height: 1.48; text-align: center; }
+#lightboxHint { color: #9aa2ac; font-size: 11.2px; }
 
 details.ed-qa { border-top: 1px solid var(--rule); padding: 12px 0; }
 details.ed-qa:last-of-type { border-bottom: 1px solid var(--rule); }
@@ -189,6 +201,28 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
 <main class="container main-content">
 
   <section class="tab-panel active" id="tab-overview">
+    <div class="claim-box">
+      <div class="claim-box-kicker">Plain-English Background: What Anthropic Claimed</div>
+      <h2>Are RNA edits made by ADAR inherited as DNA changes in retrocopies?</h2>
+      <p>ADAR enzymes edit double-stranded RNA by converting adenosine (A) to inosine (I), which reverse transcriptases and ribosomes read as guanosine (G). In human mRNAs, ADAR1 editing is especially dense wherever two inverted Alu repeats fold into an RNA hairpin. Normally those edits vanish when the transcript degrades, but when LINE-1 machinery reverse-transcribes an edited mRNA back into chromosomal DNA to create a retrocopy, RNA edits could become permanent, heritable <code>A&rarr;G</code> mutations.</p>
+      <div class="claim-grid">
+        <div>
+          <h3>Core Hypothesis</h3>
+          <ul>
+            <li><strong>Inherited RNA edits:</strong> Conjecture #304 asks whether human and mammalian retrocopies preserve heritable ADAR1 <code>A&rarr;G</code> edits, how broadly across genes, and whether catalytically active parent RNA editing matches those exact DNA changes.</li>
+            <li><strong>Comparative ADAR loss:</strong> Do animals that lost ADAR enzymes deplete long <code>A&rarr;G</code> clusters in young hairpin repeats?</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Follow-Up Hypotheses</h3>
+          <ul>
+            <li><strong>Follow-up #1 (retrotransposon subfamilies):</strong> Can ADAR edits seed new multi-copy retrotransposon subfamilies without creating stop codons?</li>
+            <li><strong>Follow-up #2 (CpG restoration):</strong> Can ADAR edits restore methylated CpG sites lost to ancestral mutation?</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
     <div class="metrics-strip">
       <div><div class="metric-val">15.9% vs 3.6%</div><div class="metric-lbl">2-Arm A&rarr;G vs T&rarr;C</div><div class="metric-sub">4.4&times; (P=8.6e-20; 1-arm null)</div></div>
       <div><div class="metric-val">29&times; Drop</div><div class="metric-lbl">ADAR1-E912A-KI</div><div class="metric-sub">12.8% &rarr; 0.44% (96.6% gone)</div></div>
@@ -266,8 +300,8 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
     </div>
     <div id="humPanel"></div>
     <div class="fig-frame">
-      <img src="figures/fig1_human_retrocopies_and_cpg.png" alt="Figure 1" onclick="openLB(this.src)" />
-      <div class="fig-cap"><strong>Figure 1.</strong> Polarized substitution spectrum across human retrocopy cohorts (<strong>a</strong>); leave-top-genes-out robustness (<strong>b</strong>); two-arm ADAR1 dsRNA pairing and <code>5&prime;-G</code> depletion (<strong>c</strong>); and Follow-up #2 CpG restoration paired with Loyfer 2023 in vivo WGBS methylation across 6 primary human tissues (<strong>d</strong>). Click to zoom.</div>
+      <img src="figures/fig1_human_retrocopies_and_cpg.png" alt="Figure 1" />
+      <div class="fig-cap"><strong>Figure 1.</strong> Polarized substitution spectrum across human retrocopy cohorts (<strong>A</strong>); leave-top-genes-out robustness (<strong>B</strong>); two-arm ADAR1 dsRNA pairing and <code>5&prime;-G</code> depletion (<strong>C</strong>); and Follow-up #2 CpG restoration paired with Loyfer 2023 in vivo WGBS methylation across 6 primary human tissues (<strong>D</strong>). Click to zoom.</div>
     </div>
   </section>
 
@@ -291,8 +325,8 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
       <strong>Why <code>HAP1 ADAR1-E912A-KI</code> is decisive:</strong> In catalytically dead <code>E912A-KI</code> cells, the ADAR1 protein is expressed at WT levels and every genomic retrocopy is 100% identical to WT, yet parent-mRNA editing at retrocopy-changed sites plunges <strong>29&times;</strong> (12.84% &rarr; 0.44%, 96.6% abolished; <strong>94&times;</strong> on Follow-up #2 CpG-restoring sites to 0.17%), definitively ruling out retrocopy read mismapping. Simultaneously, leave-top-10-out collapses to null (MWU <em>P</em> &gt; 0.12) across H9, oocytes, HAP1, and REDIportal v3 (all WT systems null by CMH).
     </div>
     <div class="fig-frame">
-      <img src="figures/fig2_rna_editing_and_adar1_ko.png" alt="Figure 2" onclick="openLB(this.src)" />
-      <div class="fig-cap"><strong>Figure 2.</strong> Parent mRNA editing across WT and ADAR1-depleted systems (<strong>a</strong>); leave-top-5 vs. leave-top-10 gene sensitivity (<strong>b</strong>); Follow-up #2 germline/ESC ADAR1 editing at CpG-restoring <code>CpA:CpG</code> sites (<strong>c</strong>); and substitution spectrum of 39 clone-private <em>de novo</em> LINE-1 retrocopies in <code>PRJNA1197453</code> plus HPRC fixation (<strong>d</strong>). Click to zoom.</div>
+      <img src="figures/fig2_rna_editing_and_adar1_ko.png" alt="Figure 2" />
+      <div class="fig-cap"><strong>Figure 2.</strong> Parent mRNA editing across WT and ADAR1-depleted systems (<strong>A</strong>); leave-top-5 vs. leave-top-10 gene sensitivity (<strong>B</strong>); Follow-up #2 germline/ESC ADAR1 editing at CpG-restoring <code>CpA:CpG</code> sites (<strong>C</strong>); and substitution spectrum of 39 clone-private <em>de novo</em> LINE-1 retrocopies in <code>PRJNA1197453</code> plus HPRC fixation (<strong>D</strong>). Click to zoom.</div>
     </div>
   </section>
 
@@ -308,8 +342,8 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
     </div>
     <div id="mamPanel"></div>
     <div class="fig-frame">
-      <img src="figures/fig3_rhesus_mammals_and_subfamilies.png" alt="Figure 3" onclick="openLB(this.src)" />
-      <div class="fig-cap"><strong>Figure 3.</strong> Rhesus <em>ZNF669</em> RNA vs. DNA hairpin substitutions and phylogenetic independence tests (<strong>a</strong>); young RNA hairpin rates across 6 mammalian orders (<strong>b</strong>); exact <code>d = 35 nt</code> ADAR1 structural-disruption peak across 2,846 hairpins (<strong>c</strong>); and Follow-up #1 ADAR-seeded subfamilies alongside <code>L1HS</code> stop-codon asymmetry (<strong>d</strong>). Click to zoom.</div>
+      <img src="figures/fig3_rhesus_mammals_and_subfamilies.png" alt="Figure 3" />
+      <div class="fig-cap"><strong>Figure 3.</strong> Rhesus <em>ZNF669</em> RNA vs. DNA hairpin substitutions and phylogenetic independence tests (<strong>A</strong>); young RNA hairpin rates across 6 mammalian orders (<strong>B</strong>); exact <code>d = 35 nt</code> ADAR1 structural-disruption peak across 2,846 hairpins (<strong>C</strong>); and Follow-up #1 ADAR-seeded subfamilies alongside <code>L1HS</code> stop-codon asymmetry (<strong>D</strong>). Click to zoom.</div>
     </div>
   </section>
 
@@ -347,20 +381,20 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
       </div>
     </div>
     <div class="fig-frame">
-      <img src="figures/fig4_adar_loss_and_longreads.png" alt="Figure 4" onclick="openLB(this.src)" />
-      <div class="fig-cap"><strong>Figure 4.</strong> Hairpin-normalized &ge;15 <code>A&rarr;G</code> run rates across ADAR+ and ADAR&minus; clades (<strong>a</strong>); head-to-head flatworm confound falsification (<strong>b</strong>); <code>5&prime;-G</code> odds ratios confirming ADAR biochemistry (<strong>c</strong>); and 80-locus single-molecule long-read chromosomal confirmation (<strong>d</strong>). Click to zoom.</div>
+      <img src="figures/fig4_adar_loss_and_longreads.png" alt="Figure 4" />
+      <div class="fig-cap"><strong>Figure 4.</strong> Hairpin-normalized &ge;15 <code>A&rarr;G</code> run rates across ADAR+ and ADAR&minus; clades (<strong>A</strong>); head-to-head flatworm confound falsification (<strong>B</strong>); <code>5&prime;-G</code> odds ratios confirming ADAR biochemistry (<strong>C</strong>); and 80-locus single-molecule long-read chromosomal confirmation (<strong>D</strong>). Click to zoom.</div>
     </div>
   </section>
 
   <section class="tab-panel" id="tab-figures">
     <div class="sec-header">
       <h2 class="sec-title">Publication Figures (1&ndash;4)</h2>
-      <p class="sec-sub">All four multi-panel figures follow <code>style/figure_style.py</code> (300-DPI PNG + SVG, pure white background, minimum font &ge; 9.0 pt verified). Click any figure to zoom.</p>
+      <p class="sec-sub">All four multi-panel figures follow <code>scripts/_pub_style.py</code> (300-DPI PNG + SVG, pure white background, minimum font &ge; 11.8 pt verified). Click any figure to zoom.</p>
     </div>
-    <div class="fig-frame"><img src="figures/fig1_human_retrocopies_and_cpg.png" alt="Figure 1" onclick="openLB(this.src)" /><div class="fig-cap"><strong>Figure 1 &middot; Human GRCh38 retrocopy hairpins, leave-top-genes-out robustness, ADAR1 biochemistry &amp; Follow-up #2 CpG WGBS methylation.</strong></div></div>
-    <div class="fig-frame"><img src="figures/fig2_rna_editing_and_adar1_ko.png" alt="Figure 2" onclick="openLB(this.src)" /><div class="fig-cap"><strong>Figure 2 &middot; Primary RNA-seq editing, catalytically dead <code>ADAR1-E912A-KI</code> control, leave-top-10 collapse, Follow-up #2 germline editing &amp; RPE-1 de novo LINE-1 retrocopies.</strong></div></div>
-    <div class="fig-frame"><img src="figures/fig3_rhesus_mammals_and_subfamilies.png" alt="Figure 3" onclick="openLB(this.src)" /><div class="fig-cap"><strong>Figure 3 &middot; Rhesus <em>ZNF669</em> natural experiment, 6-order mammal census, exact 35-nt ADAR1 spacing peak &amp; Follow-up #1 ADAR-seeded subfamilies + <code>L1HS</code> stop-codon asymmetry.</strong></div></div>
-    <div class="fig-frame"><img src="figures/fig4_adar_loss_and_longreads.png" alt="Figure 4" onclick="openLB(this.src)" /><div class="fig-cap"><strong>Figure 4 &middot; 43-genome hairpin-normalized ADAR-loss depletion, head-to-head flatworm confound falsification, <code>5&prime;-G</code> biochemistry &amp; 80-locus single-molecule long-read proof.</strong></div></div>
+    <div class="fig-frame"><img src="figures/fig1_human_retrocopies_and_cpg.png" alt="Figure 1" /><div class="fig-cap"><strong>Figure 1 &middot; Human GRCh38 retrocopy hairpins, leave-top-genes-out robustness, ADAR1 biochemistry &amp; Follow-up #2 CpG WGBS methylation.</strong></div></div>
+    <div class="fig-frame"><img src="figures/fig2_rna_editing_and_adar1_ko.png" alt="Figure 2" /><div class="fig-cap"><strong>Figure 2 &middot; Primary RNA-seq editing, catalytically dead <code>ADAR1-E912A-KI</code> control, leave-top-10 collapse, Follow-up #2 germline editing &amp; RPE-1 de novo LINE-1 retrocopies.</strong></div></div>
+    <div class="fig-frame"><img src="figures/fig3_rhesus_mammals_and_subfamilies.png" alt="Figure 3" /><div class="fig-cap"><strong>Figure 3 &middot; Rhesus <em>ZNF669</em> natural experiment, 6-order mammal census, exact 35-nt ADAR1 spacing peak &amp; Follow-up #1 ADAR-seeded subfamilies + <code>L1HS</code> stop-codon asymmetry.</strong></div></div>
+    <div class="fig-frame"><img src="figures/fig4_adar_loss_and_longreads.png" alt="Figure 4" /><div class="fig-cap"><strong>Figure 4 &middot; 43-genome hairpin-normalized ADAR-loss depletion, head-to-head flatworm confound falsification, <code>5&prime;-G</code> biochemistry &amp; 80-locus single-molecule long-read proof.</strong></div></div>
   </section>
 
   <section class="tab-panel" id="tab-caveats">
@@ -385,12 +419,16 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
         <h3 class="sub-title">Swarm compute &amp; code manifest</h3>
         <span class="sub-note">Full finalized telemetry table including fresh-context QC (<code>qc-c304-1</code>) archived in <code>METHODS.md</code></span>
       </div>
-      <p style="font-size:13.4px;color:var(--ink-2);">9 compiled C scanners (3,054 LOC), 1 tiered cache builder &amp; compiler (<code>scripts/build_cache.sh</code>), and 7 portable Python scripts (~8.5k LOC total) executed across a 6-agent swarm + fresh-context QC auditor. See <a href="https://github.com/StephenGoldstein/claude-conjectures/blob/main/conjecture-304-adar-retrocopies/METHODS.md">METHODS.md</a> Section 8 for exact session call, tool, and token breakdowns.</p>
+      <p style="font-size:13.4px;color:var(--ink-2);">9 compiled C scanners (3,054 LOC), 1 tiered cache builder &amp; compiler (<code>scripts/build_cache.sh</code>), and 8 portable Python scripts (8,610 LOC total) executed across a 6-agent swarm + fresh-context QC auditor. See <a href="https://github.com/StephenGoldstein/claude-conjectures/blob/main/conjecture-304-adar-retrocopies/METHODS.md">METHODS.md</a> Section 8 for exact session call, tool, and token breakdowns.</p>
     </div>
   </section>
 </main>
 
-<div id="lightbox" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="Zoomed figure" /></div>
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded figure">
+  <img id="lightboxImg" src="" alt="Expanded figure" />
+  <div id="lightboxCap"></div>
+  <div id="lightboxHint">Click anywhere or press Esc to close</div>
+</div>
 
 <footer class="container site-footer">
   <div>Independent computational stress test of <a href="https://conjectures.claude.com/genome-gazing/304" target="_blank" rel="noopener">Anthropic Claude Conjecture #304</a> &middot; Self-contained zero-dependency supplement</div>
@@ -410,8 +448,19 @@ document.querySelectorAll("#tabStrip .tab-btn").forEach(btn => {
     window.scrollTo({ top: 0, behavior: "instant" });
   });
 });
-function openLB(src) { document.getElementById("lbImg").src = src; document.getElementById("lightbox").classList.add("open"); }
-document.addEventListener("keydown", e => { if (e.key === "Escape") document.getElementById("lightbox").classList.remove("open"); });
+const lb = document.getElementById("lightbox");
+const lbImg = document.getElementById("lightboxImg");
+const lbCap = document.getElementById("lightboxCap");
+document.querySelectorAll(".fig-frame img").forEach(img => {
+  img.addEventListener("click", () => {
+    lbImg.src = img.src;
+    const capEl = img.closest(".fig-frame").querySelector(".fig-cap");
+    lbCap.innerHTML = capEl ? capEl.innerHTML : "";
+    lb.classList.add("open");
+  });
+});
+lb.addEventListener("click", () => lb.classList.remove("open"));
+document.addEventListener("keydown", e => { if (e.key === "Escape" && lb.classList.contains("open")) lb.classList.remove("open"); });
 
 const DEBRIEF = {
   p1: {

@@ -2,7 +2,7 @@
 
 **Target Conjecture:** [Claude Conjectures: Genome Gazing #4](https://conjectures.claude.com/genome-gazing/4) (*"Some soil bacteria may read the glutamate codon GAA as a 23rd amino acid"*, archived verbatim in [`data/conjecture_4_snapshot_2026-12-21.txt`](data/conjecture_4_snapshot_2026-12-21.txt)).  
 **Execution Date:** 2026-12-21 (4-worker parallel swarm + coordinator synthesis + independent fresh-context QC).  
-**Reproducibility Policy:** Every reported metric, statistic, and figure panel is computed deterministically from public GTDB R232, NCBI GenBank/RefSeq, UniProt/Swiss-Prot, ENA/SRA, PRIDE (`PXD009096`, `PXD019912`, `PXD011738`), RCSB PDB, and AlphaFold DB datasets via `1` compiled C search engine (`1,033` LOC), `1` tiered cache-builder script (`92` LOC), and `7` portable Python scripts (`3,820` LOC) under `scripts/` (zero hardcoded personal paths; external caches resolved via `C4_CACHE` in `scripts/_paths.py`).
+**Reproducibility Policy:** Every reported metric, statistic, and figure panel is computed deterministically from public GTDB R232, NCBI GenBank/RefSeq, UniProt/Swiss-Prot, ENA/SRA, PRIDE (`PXD009096`, `PXD019912`, `PXD011738`), RCSB PDB, and AlphaFold DB datasets via `1` compiled C search engine (`1,033` LOC), `1` tiered cache-builder script (`92` LOC), and `8` portable Python scripts (`4,002` LOC) under `scripts/` (zero hardcoded personal paths; external caches resolved via `C4_CACHE` in `scripts/_paths.py`).
 
 ---
 
@@ -61,7 +61,7 @@
 
 ## 6. Visualization, Font Verification & Independent QC
 
-- **Figures (`scripts/make_figures.py`):** Figures 1–4 follow `../style/figure_style.py` (`#ffffff` background, hairline `0.85 pt` axes, `#c85228` vermilion / `#0a8a76` teal / `#4c5b8c` indigo palette, `IBM Plex Sans`), pull all plotted data dynamically from `results/*.json`, `results/ms_top_psms.tsv`, and `data/structures/exported_gaa_3d_surface.tsv`, pass programmatic `verify_min_font(fig, min_pt=9.0)`, and underwent direct visual inspection and spacing refinement on every 300-DPI PNG.
+- **Figures (`scripts/make_figures.py`):** Figures 1–4 follow `scripts/_pub_style.py` (`#FFFFFF` background, dark ink `#111827`/`#000000`, `0.95 pt` open axes, `#C2410C` vermilion / `#0F766E` teal / `#1D4ED8` indigo palette, `Arial` / `Helvetica` / `DejaVu Sans`), pull all plotted data dynamically from `results/*.json`, `results/ms_top_psms.tsv`, and `data/structures/exported_gaa_3d_surface.tsv`, pass programmatic `verify_min_font(fig, min_pt=11.8)`, and underwent direct visual inspection and spacing refinement on every 300-DPI PNG.
 - **Interactive Explainer (`explainer.html`):** Self-contained zero-dependency HTML/CSS/JS walkthrough embedding verified subsets of `results/*.json` and `results/ms_top_psms.tsv`.
 - **Independent Fresh-Context QC (`qc-c4-1`):** A fresh-context adversarial auditor verified every reported number, statistical test, figure panel, cache-builder download, and interactive JS calculation against the primary JSON/TSV outputs (`results/*.json`, `results/ms_top_psms.tsv`, `data/structures/*.tsv`). Every flagged item (`5` critical, `7` moderate, `8` minor) was resolved prior to finalization:
   - *MS1 `³⁴S` & Decoy Harmonization:* Unified Figure 3c and all prose under the clean QC filter (`|M+1 err| ≤ 10%`, `≥5` scans: `n = 14` vs `27`, `+0.750 S`, `P = 4.3 × 10⁻³`, `1× n = 11` `+0.664 S` → `2× n = 3` `+1.595 S`, `M+2` `−3.4 mDa` `P = 0.020`) while explicitly distinguishing Anthropic's stricter filter (`≥25` scans, `|M+1 err| ≤ 7%`: `n = 11` vs `25`, `+0.772 S`, `P = 4.3 × 10⁻⁴`, `1× n = 9` `+0.728 S` → `2× n = 2` `+1.590 S`, `M+2` `−2.9 mDa` `P = 0.063`); exported exact clean decoy values (`[0.182, 0.213, 1.207]`) into `results/ms_search_audit.json` and plotted them directly on Figure 3c.
@@ -72,18 +72,19 @@
 
 ## 7. Code, Data Manifest, and Reproducibility
 
-All `1` compiled C search engine (`1,033` LOC), `1` tiered cache-builder script (`92` LOC), `7` portable Python scripts (`3,820` LOC, zero hardcoded personal paths), `1` self-contained interactive walkthrough (`explainer.html`), archived primary data (`data/`), and `5` machine-readable results files (`results/`) live under `conjecture-4-soil-23rd-aa/`.
+All `1` compiled C search engine (`1,033` LOC), `1` tiered cache-builder script (`92` LOC), `8` portable Python scripts (`4,002` LOC, zero hardcoded personal paths), `1` self-contained interactive walkthrough (`explainer.html`), archived primary data (`data/`), and `5` machine-readable results files (`results/`) live under `conjecture-4-soil-23rd-aa/`.
 
 | File | Type (LOC) | Role |
 |---|---:|---|
 | `scripts/ms_search.c` | C (1,033) | Multithreaded `-O3` O(1)-bitmap 29-channel blind MS/MS search engine (`±10 ppm` MS1, `±0.02 Da` MS2) |
 | `scripts/build_cache.sh` | Bash (92) | Tiered cache builder (`--core`, `--palsa-ms`, `--farm`, `--all`) populating `C4_CACHE` from RCSB, AFDB, ENA, PRIDE |
 | `scripts/_paths.py` | Py (11) | Portable path & `C4_CACHE` resolver |
+| `scripts/_pub_style.py` | Py (157) | Journal-grade publication figure style, deterministic SVG hashsalt, and `11.8 pt` font verifier |
 | `scripts/audit_genomics.py` | Py (711) | 333-genome GTDB R232 census, 2-lineage anomaly dissection, Swiss-Prot catalytic Glu, wobble `U34` & `PRJNA1107220` smRNA |
 | `scripts/audit_acid_charge.py` | Py (563) | Follow-up #1 subcellular/TM/9-codon-pair, cross-family `Z` & *de novo* origin, acid-pH charge, `E/(D+E)` & `2,592`-biome audit |
 | `scripts/audit_ms_search.py` | Py (633) | Orchestrates 29-channel search, `Hcy`-vs-`HCl` calibration, blind `GAA`/`GAG`, `indexedmzML` MS1 `³⁴S`, `y1`, & `PXD011738` |
 | `scripts/audit_structure.py` | Py (1,031) | `LeuRS2`/`MetM2` superpositions, cavity/rotamer/CP1/CTD/channel audits, `65` AFDB 3D `rSASA` & AF3 JSON staging |
-| `scripts/make_figures.py` | Py (680) | Generates verified `≥ 9.0 pt` *Nature*-style Figures 1–4 (`PNG` 300 DPI + `SVG`) |
+| `scripts/make_figures.py` | Py (705) | Generates verified `≥ 11.8 pt` Figures 1–4 (`PNG` 300 DPI + `SVG`) |
 | `scripts/extract_telemetry.py` | Py (191) | Reproducible extraction of coded swarm/session time, token/cache counts, tool calls, and LOC inventory |
 | `explainer.html` | HTML/JS | Self-contained interactive walkthrough with acid-pH simulator, 31-PSM blind browser, and lightbox figures |
 
@@ -101,8 +102,8 @@ uv run --with biopython --with scipy --with numpy --with pyrodigal python3 conje
 uv run --with pyteomics --with lxml --with numpy --with scipy --with pyrodigal --with biopython python3 conjecture-4-soil-23rd-aa/scripts/audit_ms_search.py
 uv run --with biopython --with numpy --with scipy --with requests python3 conjecture-4-soil-23rd-aa/scripts/audit_structure.py
 
-# 4. Regenerate verified >= 9.0 pt Figures 1-4 (requires only archived results/ and data/)
-uv run --with matplotlib --with numpy --with scipy python3 conjecture-4-soil-23rd-aa/scripts/make_figures.py
+# 4. Regenerate verified >= 11.8 pt Figures 1-4 (requires only archived results/ and data/)
+uv run --with matplotlib --with numpy --with scipy --with pillow python3 conjecture-4-soil-23rd-aa/scripts/make_figures.py
 ```
 
 ---

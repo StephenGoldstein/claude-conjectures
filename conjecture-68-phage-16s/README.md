@@ -2,7 +2,7 @@
 
 **Date:** 2026-12-18  
 **Target conjecture:** [Claude Conjectures: Genome Gazing #68](https://conjectures.claude.com/genome-gazing/68) (*"Some freshwater T4-like phages may supply their own 16S ribosomal RNA to host ribosomes"*, released 2026-12-17).  
-**Full Methods & Telemetry:** [METHODS.md](METHODS.md)
+**Interactive walkthrough:** [Interactive Explainer](https://stephengoldstein.github.io/claude-conjectures/conjecture-68-phage-16s/explainer.html) ([source](explainer.html)) · **Full Methods & Telemetry:** [METHODS.md](METHODS.md)
 
 ---
 
@@ -44,7 +44,7 @@ Uncultured freshwater T4-like huge phages (*Maltschvirus*-related, ≈330–370 
 - **Remodeled helix 45 without compensatory bS21 changes:** Across Europe and Texas, every verified phage 16S fixes `C1509G/C1510G + G1525C/G1526C` in helix 45. In 2.0 Å *E. coli* 70S cryo-EM (`PDB: 7K00`), `G1526` and `G1525` form direct purine hydrogen bonds to bS21 Lys40 (2.51 and 3.40 Å); cellular bacteria in GenBank with `C1525–C1526` stems have all lost bS21. Yet complete Texas phage bS21 (73 aa) preserves 100% of its canonical `YEKPTT` contact interface.
 
 ![Figure 1: Genomic locus architecture, helix 45 secondary structure, and 3D cryo-EM interface](figures/fig1_locus_and_h45_structure.png)
-*Figure 1. Locus organization across empty-site phages, 16S-bearing phages, Raritan cellular sister operons, and the `CBBGJA` chimera (**a**); helix 45 secondary structures highlighting locked phage `G1509–C1526 / G1510–C1525` remodeling (**b**); and 3D cryo-EM close-up (`PDB: 7K00`) of the `h45`–bS21 interface (**c**).*
+*Figure 1. Locus organization across empty-site phages, 16S-bearing phages, Raritan cellular sister operons, and the `CBBGJA` chimera (**A**); helix 45 secondary structures highlighting locked phage `G1509–C1526 / G1510–C1525` remodeling (**B**); and 3D cryo-EM close-up (`PDB: 7K00`) of the `h45`–bS21 interface (**C**).*
 
 ### 2. Phage `TAGGG` RNAs lack `U1498` methylation and stall at +24 nt
 
@@ -62,7 +62,7 @@ PHAGE_CBBGJA  : TATTTTAACCGCAAGGAGGAAGTTCACCACAGTGGTAGCGATGACTGGGGTAAAGTCGTAACAA
 - **A two-source mixture reproduces both bulk observables:** Mixing just 0.25% DNA from an unsampled cellular host (60% `U1498` RT error, 1× rRNA/DNA) with 99.75% phage DNA (0% error, 0.0025× unassembled RNA/DNA) reproduces both Anthropic's 1/200× bulk RNA/DNA ratio and 29.9% bulk `U1498` mismatch rate. If that 98%-identical `TAGCC` bacterium is the phage's host, phage lytic transcripts will naturally track its 16S abundance across ponds (*r* = 0.62) far more tightly than unrelated bacteria.
 
 ![Figure 2: Per-molecule U1498 x h45 linkage, same-pond census, 3'-trailer maturation control, and mixture model](figures/fig2_u1498_tiebreaker.png)
-*Figure 2. Alignment across `U1498`, `h45`, and the +24 nt 3′ trailer in German ponds (**a**); same-pond `SRR12063611` `U1498` mismatch rates comparing phage `TAGGG` (0.0%) against cellular `TAGCC` sisters (15.5–43.6%) (**b**); empirical 3′-trailer maturation cliff comparing *P. hahnii* (<0.02% by +15..+24 nt) against phage `TAGGG` arrest at +24 nt (**c**); and the two-source cellular+phage mixture model (**d**).*
+*Figure 2. Alignment across `U1498`, `h45`, and the +24 nt 3′ trailer in German ponds (**A**); same-pond `SRR12063611` `U1498` mismatch rates comparing phage `TAGGG` (0.0%) against cellular `TAGCC` sisters (15.5–43.6%) (**B**); empirical 3′-trailer maturation cliff comparing *P. hahnii* (<0.02% by +15..+24 nt) against phage `TAGGG` arrest at +24 nt (**C**); and the two-source cellular+phage mixture model (**D**).*
 
 ### 3. Core 16S fold is conserved while sister operons carry `TAGCC`
 
@@ -70,7 +70,7 @@ PHAGE_CBBGJA  : TATTTTAACCGCAAGGAGGAAGTTCACCACAGTGGTAGCGATGACTGGGGTAAAGTCGTAACAA
 - **Folded core preserved, but RBS usage argues against altered anti-SD specificity:** All 49/49 dominant-lethal 16S positions remain intact, and clade mutations strongly avoid 3D heavy-atom nucleobase contacts in `PDB: 7K00` (5.1% polymorphic and 1.6% fixed vs. 16.8% background, *P* < 4 × 10⁻⁴). Empty-site phage `LR796341.1` is actually enriched for strong canonical Shine–Dalgarno motifs compared to *P. hahnii* (41.5% vs. 27.6%), arguing against an altered anti-SD sequence. (*McNutt et al. 2023* showed that bS21-deficient ribosomes initiate faster on strong canonical SD mRNAs, which is conceptually interesting if `h45` remodeling were meant to eject bS21, though that sits uneasily beside the phage retaining an unmutated `YEKPTT` bS21 right next to 16S and failing to mature or methylate its 16S RNA in ponds.)
 
 ![Figure 3: 3D nucleobase-contact depletion and Shine-Dalgarno RBS usage](figures/fig3_3d_conservation_and_rbs.png)
-*Figure 3. 3D heavy-atom nucleobase-contact depletion (`PDB: 7K00`, ≤4.0 Å, ±95% Wilson CI) (**a**), and canonical Shine–Dalgarno motif prevalence in *P. hahnii* ZE-4 versus empty-site phage `LR796341.1` (**b**).*
+*Figure 3. 3D heavy-atom nucleobase-contact depletion (`PDB: 7K00`, ≤4.0 Å, ±95% Wilson CI) (**A**), and canonical Shine–Dalgarno motif prevalence in *P. hahnii* ZE-4 versus empty-site phage `LR796341.1` (**B**).*
 
 ---
 
@@ -83,10 +83,11 @@ PHAGE_CBBGJA  : TATTTTAACCGCAAGGAGGAAGTTCACCACAGTGGTAGCGATGACTGGGGTAAAGTCGTAACAA
 
 ## Repository Contents
 
+- [`explainer.html`](explainer.html) ([live page](https://stephengoldstein.github.io/claude-conjectures/conjecture-68-phage-16s/explainer.html)): Self-contained interactive editorial supplement with a 6-test debrief, `h45` allele table, same-pond `U1498` / 3′-cliff / Fisher explorer, 3D contact bars, and lightbox figures.
 - [`METHODS.md`](METHODS.md): Full Online Methods covering accessions, C/Python algorithms, probes, QC corrections, mixture equations, code/data manifest, and full compute telemetry.
-- [`figures/`](figures/): Publication-grade 300-DPI PNG and editable SVG Figures 1–3 (minimum font ≥ 9.0 pt verified) plus PyMOL 3D cryo-EM session (`7k00_h45_bs21.pse`).
+- [`figures/`](figures/): Publication-grade 300-DPI PNG and editable SVG Figures 1–3 (minimum font ≥ 11.8 pt verified) plus PyMOL 3D cryo-EM session (`7k00_h45_bs21.pse`).
 - [`data/`](data/): Archived conjecture snapshot, 16S references, Raritan cellular operons, Texas/Elbe phage loci, German pond unitigs, and 3′-trailer cliff table (`trailer_maturation_cliff.tsv`).
-- [`scripts/`](scripts/): 5 C scanners (453 LOC) and 22 portable Python scripts (`_paths.py`, `fetch_cache.py`, analysis, trailer control, PyMOL renderer, figures, telemetry).
+- [`scripts/`](scripts/): 5 C scanners (453 LOC) and 23 portable Python scripts (`_paths.py`, `_pub_style.py`, `fetch_cache.py`, analysis, trailer control, PyMOL renderer, figures, telemetry).
 - [`results/`](results/): Completed `env_nt` `blastn` table (`blast_env_nt_JB0R5V6R016.tsv`).
 
 ---

@@ -37,12 +37,15 @@ a:hover { color: var(--ink); text-decoration-color: var(--ink); }
 code { font-family: var(--mono); font-size: 0.89em; color: var(--ink); font-variant-numeric: tabular-nums; }
 .container { max-width: 1140px; margin: 0 auto; padding: 0 36px; }
 @media (max-width: 760px) { .container { padding: 0 18px; } }
-.masthead { background: var(--paper); padding-top: 32px; }
-.masthead-inner { padding-bottom: 20px; border-bottom: 2px solid var(--rule-strong); }
-.masthead-kicker { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 10px; }
-.masthead-title { margin: 0; font-family: var(--serif); font-size: 25.5px; font-weight: 600; line-height: 1.24; letter-spacing: -0.014em; color: var(--ink); }
-.masthead-meta { margin-top: 13px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 14px; font-size: 13px; color: var(--ink-3); }
-.masthead-meta .meta-sep { color: #c2c8d0; }
+.masthead { background: var(--paper); padding-top: 28px; }
+.masthead-inner { padding-bottom: 16px; border-bottom: 2px solid var(--rule-strong); }
+.masthead-kicker { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 8px; }
+.masthead-title { margin: 0; font-family: var(--serif); font-size: 24px; font-weight: 600; line-height: 1.24; letter-spacing: -0.014em; color: var(--ink); }
+.masthead-meta { margin-top: 11px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 12px; font-size: 13px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.masthead-meta .meta-sep { color: #c2c8d0; user-select: none; }
+.conf-hi { color: var(--teal-dark); font-weight: 600; }
+.conf-mod { color: var(--ochre); font-weight: 600; }
+.conf-low { color: var(--vermilion-dark); font-weight: 600; }
 .sticky-nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.98); border-bottom: 1px solid var(--rule); }
 .nav-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
 .tab-strip { display: flex; align-items: center; gap: 18px; overflow-x: auto; }
@@ -81,9 +84,16 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
 .rating-high { color: var(--teal-dark); }
 .rating-mod { color: var(--ochre); }
 .rating-low { color: var(--vermilion-dark); }
-.fig-box { margin: 20px 0 8px; }
-.fig-box img { width: 100%; height: auto; border: 1px solid var(--rule-soft); display: block; }
-.fig-cap { margin-top: 8px; font-size: 12.6px; color: var(--ink-3); }
+.fig-frame { border-top: 1.5px solid var(--rule-strong); border-bottom: 1px solid var(--rule); padding: 16px 0 13px; margin: 20px 0; scroll-margin-top: 64px; }
+.fig-frame img { width: 100%; height: auto; display: block; cursor: zoom-in; }
+.fig-cap { margin-top: 10px; font-size: 12.6px; line-height: 1.52; color: var(--ink-3); }
+.fig-cap strong { color: var(--ink); }
+#lightbox { display: none; position: fixed; inset: 0; z-index: 200; background: rgba(17,19,21,0.92); padding: 24px; flex-direction: column; align-items: center; justify-content: center; gap: 12px; cursor: zoom-out; }
+#lightbox.open { display: flex; }
+#lightbox img { max-width: 95vw; max-height: 82vh; background: #fff; padding: 8px; }
+#lightboxCap { max-width: 960px; color: #e2e6eb; font-size: 12.6px; line-height: 1.48; text-align: center; }
+#lightboxHint { color: #9aa2ac; font-size: 11.2px; }
+.site-footer { border-top: 1.5px solid var(--rule-strong); padding: 18px 0 40px; margin-top: 20px; font-size: 12.2px; color: var(--ink-3); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 18px; }
 .ctl-row { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
 .ctl-btn { appearance: none; padding: 5px 11px; border: 1px solid #c9ced6; border-radius: 2px; background: var(--paper); color: var(--ink-2); font-size: 12.2px; cursor: pointer; }
 .ctl-btn.active { background: var(--ink); color: var(--paper); border-color: var(--ink); }
@@ -98,7 +108,7 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
       <div class="masthead-meta">
         <span>Audited 2026-12-26</span><span class="meta-sep">&middot;</span>
         <span>Target: <a href="https://conjectures.claude.com/genome-gazing/31" target="_blank" rel="noopener">conjectures.claude.com/genome-gazing/31</a> (provisional patent disclosed)</span><span class="meta-sep">&middot;</span>
-        <span>4-pillar primary-data audit</span>
+        <span><span class="conf-hi">GD1 8-bp covariation &amp; depletion strong</span>; <span class="conf-mod">1/154 RNA-seq readthrough</span>; <span class="conf-low">programmability unproven in vitro</span></span>
       </div>
     </div>
   </div>
@@ -205,9 +215,9 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
         <h2 class="sec-title">Pillar 1: Public family census, AlphaFold2 structure, and ML phylogeny</h2>
         <p class="sec-sub">Recovering every publicly reachable FRIDGE homolog from NCBI, ENA, UniProt, Foldseek, and MGnify30-C2, and comparing PauloDiaboli gp138 directly to <code>9MTY</code> and <code>8WT6</code>.</p>
       </div>
-      <div class="fig-box">
+      <div class="fig-frame" id="fig-1">
         <img src="figures/fig1_family_structure_and_phylogeny.png" alt="Figure 1: FRIDGE domain structure, genomic contexts, and ML phylogeny" />
-        <div class="fig-cap">Figure 1. Domain-resolved TM-scores against <code>IS621</code> (<code>8WT6</code>) and <code>TasR</code> (<code>9MTY</code>), genomic context distribution across 11 public INSD loci, and IQ-TREE 3 branch support across 33 taxa.</div>
+        <div class="fig-cap"><strong>Figure 1.</strong> Domain-resolved TM-scores against <code>IS621</code> (<code>8WT6</code>) and <code>TasR</code> (<code>9MTY</code>) (DEDD C&alpha; dRMSD 0.33 Å / 0.71 Å; C-term +12) (<strong>A</strong>), genomic context distribution across 11 public INSD loci with 95% Wilson CIs (<strong>B</strong>), and IQ-TREE 3 branch support across 33 taxa (273 aa; 17 FRIDGE separated at 85.9/84) (<strong>C</strong>).</div>
       </div>
       <div class="cols-2 prose sub-block">
         <div>
@@ -234,9 +244,9 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
         <h2 class="sec-title">Pillar 2: Repeat entropy, 2-nt DNA-overlap covariation, and 1,936-rule validation</h2>
         <p class="sec-sub">Separating genuine antiparallel DNA-overlap signal from GC/dinucleotide bias, RNA hairpin pairing, and exploratory rule overfitting.</p>
       </div>
-      <div class="fig-box">
+      <div class="fig-frame" id="fig-2">
         <img src="figures/fig2_repeats_covariation_and_rules.png" alt="Figure 2: Repeat entropy, covariation nulls, and 1,936-rule scan" />
-        <div class="fig-cap">Figure 2. Shannon entropy along the 59-nt aligned GD1 repeat cassette, 49-pair DNA-crossing vs. RNA-facing covariation against four null models, and held-out isolation of the canonical 5+5 nt, 2-nt overlap rule.</div>
+        <div class="fig-cap"><strong>Figure 2.</strong> Shannon entropy along the 59-nt aligned GD1 repeat cassette (canonical 5+5 guides in vermilion) (<strong>A</strong>), 49-pair DNA-crossing vs. RNA-facing covariation (1-based coordinates; all 7 RNA-hairpin-facing pairs null) against four null models (<strong>B</strong>), and held-out isolation of the canonical 5+5 nt, 2-nt overlap rule across 1,936 tested rules (6-order gap to next distinct rule &ge; 7 bp) (<strong>C</strong>).</div>
       </div>
       <div class="cols-2 prose sub-block">
         <div>
@@ -263,9 +273,9 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
         <h2 class="sec-title">Pillar 3: Exact 8-bp depletion, sister-phage IBD resolution, and Follow-up #1</h2>
         <p class="sec-sub">Testing why FRIDGE-negative relatives appear 65% depleted, tracing active purging vs. random guide filtering, and auditing WGS minor alleles.</p>
       </div>
-      <div class="fig-box">
+      <div class="fig-frame" id="fig-3">
         <img src="figures/fig3_depletion_sisters_and_evolution.png" alt="Figure 3: Self-target depletion, ANI identity-by-descent curve, and GC-skewed 8-mer availability" />
-        <div class="fig-cap">Figure 3. Exact 8-bp depletion versus single-mismatch, sister, and host controls, synthetic and empirical ANI identity-by-descent curves explaining Anthropic's 0.35 relative density, and GC-skewed 8-mer availability in PauloDiaboli.</div>
+        <div class="fig-cap"><strong>Figure 3.</strong> Exact 8-bp depletion versus single-mismatch, sister, and host controls (~1.0) (<strong>A</strong>), synthetic and empirical ANI identity-by-descent curves explaining Anthropic's 0.35 relative density (distant GD2-4 sisters undepleted at 0.955) (<strong>B</strong>), and GC-skewed 8-mer availability in PauloDiaboli for Follow-up #1 (vermilion bars hold 8/9 GD1 sites; host 95.8%) (<strong>C</strong>).</div>
       </div>
       <div class="cols-2 prose sub-block">
         <div>
@@ -292,9 +302,9 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
         <h2 class="sec-title">Pillar 4: All four cited metatranscriptome BioProjects and quantitative wet-lab audit</h2>
         <p class="sec-sub">Auditing 154 unreported environmental runs and testing what Yoon et al. (2026) Fig. 3e and Supplementary Fig. 4e–f do and do not prove.</p>
       </div>
-      <div class="fig-box">
+      <div class="fig-frame" id="fig-4">
         <img src="figures/fig4_metatranscriptome_and_wetlab.png" alt="Figure 4: Environmental locus read depth, gel densitometry, and bottom-strand uncut doublet" />
-        <div class="fig-cap">Figure 4. Flat sense-strand polycistronic transcription across <code>SRR29193657_180196</code> (sole locus in 154 runs; the 76.6x repeat-like motif overlaps downstream <code>ORF4</code> at 93.5x), independent gel densitometry vs. reported cleavage, and the 28.6–36.9% bottom-strand uncut doublet restricted to target/mutant gels.</div>
+        <div class="fig-cap"><strong>Figure 4.</strong> Flat sense-strand (99.5% +) polycistronic transcription across <code>SRR29193657_180196</code> (sole locus in 154 runs; the 76.6x repeat-like motif overlaps downstream <code>ORF4</code> at 93.5x) (<strong>A</strong>), independent gel densitometry vs. reported cleavage (4/24 active, 1/24 omitted weak, 19/24 none) (<strong>B</strong>), and the 28.6-36.9% bottom-strand uncut doublet restricted to target/mutant gels (missing 6 controls; separate gels) (<strong>C</strong>).</div>
       </div>
 
       <div class="sub-block">
@@ -316,6 +326,17 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
     </section>
   </div>
 </main>
+
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Zoomed figure">
+  <img id="lightboxImg" src="" alt="" />
+  <div id="lightboxCap"></div>
+  <div id="lightboxHint">Click anywhere or press Escape to close</div>
+</div>
+
+<footer class="container site-footer">
+  <div>Conjecture #31 Primary-Data Stress Test &middot; FRIDGE Phage Nucleases</div>
+  <div>Click any figure to zoom &middot; <a href="README.md">README</a> &middot; <a href="METHODS.md">METHODS</a></div>
+</footer>
 
 <script>
 const CONTROL_ROWS = [
@@ -403,6 +424,22 @@ document.querySelectorAll("#ctrl-filters .ctl-btn").forEach(btn => {
 });
 
 renderControls("ALL");
+
+const lb = document.getElementById("lightbox");
+const lbImg = document.getElementById("lightboxImg");
+const lbCap = document.getElementById("lightboxCap");
+document.querySelectorAll(".fig-frame img").forEach(img => {
+  img.addEventListener("click", () => {
+    lbImg.src = img.src;
+    const capEl = img.closest(".fig-frame").querySelector(".fig-cap");
+    lbCap.innerHTML = capEl ? capEl.innerHTML : "";
+    lb.classList.add("open");
+  });
+});
+lb.addEventListener("click", () => lb.classList.remove("open"));
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && lb.classList.contains("open")) lb.classList.remove("open");
+});
 </script>
 </body>
 </html>

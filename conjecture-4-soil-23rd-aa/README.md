@@ -46,7 +46,7 @@ Four independent computational audits (spanning comparative genomics, biophysics
 - **Ancestral pre-adaptation:** Follow-up #2 asked whether the enlarged D-loop blocks `xm⁵U34` modification enzymes (MnmE/MnmG) so the tRNA reads `GAA` without wobbling to `GAG`. In fact, MnmE and MnmG are missing across ≈99% of all *Solirubrobacterales* (0.0% in targets, 0.4% in controls), an ancestral Actinobacterial loss that pre-dates this cassette. Targets instead preserve catalytically intact MnmA (`s²U34`, 97.1%) alongside canonical tRNA-Glu(CUC) (91.2%) while shedding the GluQ paralog (5.9% vs. 47–93% in controls), leaving the whole order pre-adapted for clean `GAA`/`GAG` splitting.
 
 ![Figure 1: Comparative genomics, 2-lineage causal dissection, Follow-up #2 wobble U34 machinery, and multi-run soil smRNA CCA maturation](figures/fig1_genomics_anomaly_and_trna.png)
-*Figure 1. Catalytic vs. conserved non-catalytic `GAA` usage across 333 *Solirubrobacterales* genomes resolving the 2-lineage anomaly via within-genus comparisons (**a**); tRNA loss and Follow-up #2 wobble U34 machinery (**b**); target cassette synteny and MetO absence (**c**); and untemplated `3′-CC/CCA` maturation across 33.9M soil small-RNA reads (**d**). Full statistics in [METHODS.md](METHODS.md).*
+*Figure 1. Catalytic vs. conserved non-catalytic `GAA` usage across 333 *Solirubrobacterales* genomes resolving the 2-lineage anomaly via within-genus comparisons (**A**); tRNA loss and Follow-up #2 wobble U34 machinery (**B**); target cassette synteny and MetO absence (**C**); and untemplated `3′-CC/CCA` maturation across 33.9M soil small-RNA reads (**D**). Full statistics in [METHODS.md](METHODS.md).*
 
 ### 2. Follow-up #1: Acid-proof permanent negative surface charge
 
@@ -55,7 +55,7 @@ Four independent computational audits (spanning comparative genomics, biophysics
 - **Acidic biome enrichment and 3D outer-surface confinement:** Across 2,592 GTDB genomes and inside the controlled Microflora Danica survey (`PRJEB58634`, 1,128 habitat-classified MAGs), target clades dominate acidic heath/scrub (67.7%), forests (67.0%), and bogs/fens (54.1%) while nearly vanishing from agricultural fields (4.3%) and saltwater (0.0%; OR = 3.88, *P* = 2.4 × 10⁻²⁰). Mapping codons onto 65 exact 100%-identity AlphaFold structures from family *70-9* delivers the cleanest test of all: exported `GAA` residues sit almost exclusively on solvent-exposed outer surfaces (median `rSASA` = 0.448, only 2.9% buried), whereas exported `GAG` residues sit 11× more often in the buried core (`rSASA` = 0.253, 32.1% buried; *P* = 2.6 × 10⁻⁵⁶, holding in 42/43 individual exported proteins), while cytosolic controls show zero difference (*P* = 0.57).
 
 ![Figure 2: Follow-up #1 acid-proof exported GAA selection, de novo recruitment, Microflora Danica biome acidity, and 3D outer-surface confinement](figures/fig2_acid_charge_and_3d_surface.png)
-*Figure 2. Subcellular and within-gene transmembrane `GAA` enrichment (**a**); ancestral residues in sister controls showing 81.9% *de novo* recruitment from non-glutamate sites (**b**); habitat distribution across 1,128 Microflora Danica MAGs (**c**); and 3D relative solvent accessibility (`rSASA`) across 65 exact *70-9* AlphaFold structures (**d**).*
+*Figure 2. Subcellular and within-gene transmembrane `GAA` enrichment (**A**); ancestral residues in sister controls showing 81.9% *de novo* recruitment from non-glutamate sites (**B**); habitat distribution across 1,128 Microflora Danica MAGs (**C**); and 3D relative solvent accessibility (`rSASA`) across 65 exact *70-9* AlphaFold structures (**D**).*
 
 ### 3. Blind mass spectrometry detects homocysteate at GAA codons
 
@@ -64,7 +64,7 @@ Four independent computational audits (spanning comparative genomics, biophysics
 - **Direct MS1 `³⁴S` scaling and intact free-homocysteate `y1` ion:** Streaming 80 real Orbitrap MS1 elution profiles directly from PRIDE `.mzML` files confirms the expected sulfur isotope signature: under clean QC, unmodified controls sit at +0.002 S while *Palsa-744* peptides rise to +0.75 S (*P* = 4.3 × 10⁻³), scaling from +0.66 S on 1× `GAA` peptides to +1.60 S on 2× `GAA` peptides, accompanied by the characteristic −3.4 mDa leftward `M+2` mass shift from `³⁴S` (*P* = 0.020; Anthropic's stricter filter gives +0.77 S, *P* = 4.3 × 10⁻⁴). Finally, on a natural C-terminal peptide (`TTSAEAVIKSE`) from a Tat-secreted *Palsa-744* protein carrying two `GAA` codons, raw float64 MS2 directly detects the intact free homocysteate `y1` ion at 184.027679 Da (+1.41 ppm; ruling out `E + HCl` by −51.3 ppm) and `y2` at +1.13 ppm, with 0/94 `−H₂SO₃` neutral losses, confirming a stable covalent C–S sulfonate bond.
 
 ![Figure 3: Blind 29-channel raw PRIDE mass-spec search, E+HCl refutation & blind GAA/GAG codons, real MS1 34S dose-response, and float64 MS2 y1 forensics](figures/fig3_raw_ms_isotopes_and_y1.png)
-*Figure 3. Blind 29-channel search across Swedish palsa vs. Fen/Bog negative-control spectra (**a**); calibrated precursor mass errors rejecting `E + HCl` and blind `GAA` vs. `GAG` occupancy (**b**); empirical Orbitrap MS1 `³⁴S` dose–response under clean QC (**c**); and float64 MS2 `y1`/`y2` mass accuracy plus neutral-loss check on `TTSAEAVIKSE` (**d**).*
+*Figure 3. Blind 29-channel search across Swedish palsa vs. Fen/Bog negative-control spectra (**A**); calibrated precursor mass errors rejecting `E + HCl` and blind `GAA` vs. `GAG` occupancy (**B**); empirical Orbitrap MS1 `³⁴S` dose–response under clean QC (**C**); and float64 MS2 `y1`/`y2` mass accuracy plus neutral-loss check on `TTSAEAVIKSE` (**D**).*
 
 ### 4. LeuRS2 and MetM2 catalytic geometry
 
@@ -72,7 +72,7 @@ Four independent computational audits (spanning comparative genomics, biophysics
 - **MetM2 opens a basic channel and loses MetO, retaining `Y218`:** Comparing *70-9* MetM2 (`AF-A0A1M3BM49`) against canonical MetM from the exact same genome (0.99 Å RMSD) confirms intact PLP catalysis alongside three sulfite-compatible shifts: genomic loss of the MetO sulfur carrier (0/6 vs. 6/6 in canonical MetM), a 13.8 Å shift in the C-terminal MetO-docking loop, and a doubling of basic residues (`K/R/H`) lining the active-site channel (3 → 6). However, unlike the known cysteate synthase CapA2 (`9K3O`), which clamps sulfite directly with an arginine (`Arg215` at 1.96 Å), MetM2 keeps its ancestral tyrosine (`Y218`) at that position.
 
 ![Figure 4: 3D catalytic geometry of LeuRS2 tridentate sulfonate pocket, CP1/CTD rewiring, and MetM2 channel remodeling](figures/fig4_leurs2_metm2_catalytic_geometry.png)
-*Figure 4. LeuRS2 binding-cavity expansion vs. canonical and spare controls (**a**); donor–oxygen distances for L-homocysteate vs. L-glutamate (**b**); CP1 editing collapse and CTD deletion rewiring tRNA contacts (**c**); and MetM2 basic channel doubling, MetO loss, and `Y218` comparison to CapA2 (**d**).*
+*Figure 4. LeuRS2 binding-cavity expansion vs. canonical and spare controls (**A**); donor–oxygen distances for L-homocysteate vs. L-glutamate (**B**); CP1 editing collapse and CTD deletion rewiring tRNA contacts (**C**); and MetM2 basic channel doubling, MetO loss, and `Y218` comparison to CapA2 (**D**).*
 
 ---
 
@@ -88,7 +88,7 @@ Four independent computational audits (spanning comparative genomics, biophysics
 
 - [`explainer.html`](explainer.html) ([live page](https://stephengoldstein.github.io/claude-conjectures/conjecture-4-soil-23rd-aa/explainer.html)): Self-contained interactive editorial supplement with a 3-column Anthropic debrief, acid-pH charge simulator, sortable 31-PSM browser, 2-lineage anomaly table, and lightbox figures.
 - [`METHODS.md`](METHODS.md): Full Online Methods covering dataset accessions, pipelines, compiled C search engine, `indexedmzML` MS1/MS2 forensics, 3D structural protocols, replay commands, fresh-context QC log, and 6-agent compute telemetry.
-- [`figures/`](figures/): Publication-grade 300-DPI PNG and editable SVG versions of Figures 1–4 (minimum font ≥ 9.0 pt verified).
+- [`figures/`](figures/): Publication-grade 300-DPI PNG and editable SVG versions of Figures 1–4 (minimum font ≥ 11.8 pt verified).
 - [`data/`](data/): Archived conjecture snapshot, 333-genome catalog, representative machinery and tRNA sequences, 15 conserved-`GAA` exported proteins, 3D structural tables, and staged AlphaFold 3 payloads.
 - [`results/`](results/): Machine-readable JSON/TSV outputs (`genomics_audit.json`, `acid_charge_audit.json`, `ms_search_audit.json`, `ms_top_psms.tsv`, `structure_audit.json`) driving all figures.
-- [`scripts/`](scripts/): Multithreaded C MS/MS search engine (`ms_search.c`, 1,033 LOC), tiered cache builder (`build_cache.sh`, 92 LOC), and 7 portable Python scripts (3,820 LOC).
+- [`scripts/`](scripts/): Multithreaded C MS/MS search engine (`ms_search.c`, 1,033 LOC), tiered cache builder (`build_cache.sh`, 92 LOC), and 8 portable Python scripts (4,002 LOC).

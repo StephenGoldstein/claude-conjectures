@@ -99,7 +99,7 @@ Following initial pipeline completion and drafting, a fresh-context adversarial 
 
 ## 7. Visualization Standards (`scripts/make_figures.py`)
 
-Figures 1–3 (`figures/fig1_igh_loci_and_fc_evolution.{png,svg}`, `figures/fig2_repertoire_and_neohinge.{png,svg}`, `figures/fig3_vh_evolution_fr2_and_3d.{png,svg}`) were generated at `300 DPI` (PNG) and editable vector SVG (`svg.fonttype = none`) using `../style/figure_style.py` (`Python 3.12.16`, `matplotlib 3.11.2`, `numpy 2.5.4`, `scipy 1.18.1`, `IBM Plex Sans`). Every figure reads all values dynamically from `results/*.json`, `results/ighg_eu_fc_matrix.tsv`, and `figures/3d_anchors.json`, uses the locked colorblind-safe semantic palette (`#c85228` vermilion = `H1`/`Cys47`, `#0a8a76` teal = conventional IgG/controls, `#4c5b8c` indigo = `IgM`/`G1 (H2)`/`P329Q`), and passes programmatic `verify_min_font(fig, min_pt=9.0)` validation plus full visual inspection.
+Figures 1–3 (`figures/fig1_igh_loci_and_fc_evolution.{png,svg}`, `figures/fig2_repertoire_and_neohinge.{png,svg}`, `figures/fig3_vh_evolution_fr2_and_3d.{png,svg}`) were generated at `300 DPI` (PNG) and editable vector SVG (`svg.fonttype = none`) using `scripts/_pub_style.py` (`Python 3.12+`, `matplotlib`, `numpy`, Arial/Helvetica/DejaVu Sans typography, pure white `#FFFFFF` background, dark ink `#111827`/`#000000`, bold uppercase panel letters `A`–`C`, centered bold titles, open top/right spines, zero gridlines, and frameless legends). Every figure reads all values dynamically from `results/*.json`, `results/ighg_eu_fc_matrix.tsv`, and `figures/3d_anchors.json`, uses the locked colorblind-safe semantic palette (`#C2410C` vermilion = `H1`/`Cys47`, `#0F766E` teal = conventional IgG/controls, `#1D4ED8` indigo = `IgM`/`G1 (H2)`/`P329Q`), passes programmatic `verify_min_font(fig, min_pt=11.8)` validation and `pub_style_audit.py` (0 violations), replays bit-for-bit deterministically across consecutive runs, and passed high-resolution visual inspection.
 
 ---
 
@@ -125,7 +125,7 @@ This audit was executed interactively via Antigravity CLI (`session-c111-main`; 
 
 ## 9. Code, Data Manifest, and Reproducibility
 
-All `4` compiled C programs (`284` LOC), `1` cache-builder shell script (`63` LOC), `8` portable Python scripts (`2,907` LOC, zero hardcoded personal paths), `1` self-contained interactive walkthrough (`explainer.html`, zero external dependencies), `6` archived data files (`data/`), and `5` machine-readable results files (`results/`) live under `conjecture-111-hippo-igg/`. External caches are resolved via `C111_CACHE` (`scripts/_paths.py`).
+All `4` compiled C programs (`284` LOC), `1` cache-builder shell script (`63` LOC), `9` portable Python scripts (`3,039` LOC, zero hardcoded personal paths), `1` self-contained interactive walkthrough (`explainer.html`, zero external dependencies), `6` archived data files (`data/`), and `5` machine-readable results files (`results/`) live under `conjecture-111-hippo-igg/`. External caches are resolved via `C111_CACHE` (`scripts/_paths.py`).
 
 | File | Type (LOC) | Role |
 |---|---:|---|
@@ -135,12 +135,13 @@ All `4` compiled C programs (`284` LOC), `1` cache-builder shell script (`63` LO
 | `scripts/extract_all_vh_fr2.c` | C (106) | Unbiased 6-frame `FR2`/`VH` paired-end extractor across all `2.43M` IG-enriched pairs |
 | `scripts/build_cache.sh` | Bash (63) | Fetches the 8 pinned NCBI nuccore `IGH` intervals (Section 1.1) and 4 RCSB PDB `.cif.gz` crystal structures (Section 1.3) into `C111_CACHE` for clean-checkout replay |
 | `scripts/_paths.py` | Py (20) | Portable path & `C111_CACHE` resolver |
+| `scripts/_pub_style.py` | Py (159) | Publication figure style, dark-ink palette, & `>= 11.8 pt` font validator |
 | `scripts/audit_igh_loci.py` | Py (434) | Diploid `IGH` gap/homozygosity, landmark EU-Fc matrix, `G1 (H2)` hinges, `dN/dS`, & exon GC% |
 | `scripts/audit_comparative_vh.py` | Py (201) | 6-species germline `VH` `Cys47`/`FR2` + RSS census, Fisher tests, & 5-genome WGS ratio parser |
 | `scripts/audit_srr2183469_repertoire.py` | Py (900) | Unified `SRR2183469` share, `A93` linkage, `M1`/`G1`, `WGxG` neo-hinges, `CDR3`, & zero-hop `FR2`/codon-NW SHM |
 | `scripts/audit_3d_structures.py` | Py (194) | Quantitative mmCIF distance measurements on `7EO0`, `1HZH`, `5DK3`, and `1MEL` |
 | `scripts/render_7eo0_1hzh_3d.py` | Py (240) | Headless PyMOL ray-tracer for `1HZH` & `7EO0` panels + leak-free `.pse` sessions + `3d_anchors.json` |
-| `scripts/make_figures.py` | Py (731) | Generates verified `≥ 9.0 pt` *Nature*-style Figures 1–3 (`PNG` 300 DPI + `SVG`) |
+| `scripts/make_figures.py` | Py (704) | Generates verified `≥ 11.8 pt` publication-grade Figures 1–3 (`PNG` 300 DPI + `SVG`) |
 | `scripts/extract_telemetry.py` | Py (187) | Reproducible extraction of session time, token/cache counts, tool calls, and LOC inventory |
 | `explainer.html` | HTML/JS | Self-contained interactive walkthrough embedding verified `results/` + `data/` tables and Figures 1–3 |
 
@@ -159,9 +160,9 @@ python3 conjecture-111-hippo-igg/scripts/audit_comparative_vh.py
 python3 conjecture-111-hippo-igg/scripts/audit_3d_structures.py
 python3 conjecture-111-hippo-igg/scripts/audit_srr2183469_repertoire.py
 
-# 3. Render 3D PyMOL panels and verified >= 9.0 pt Figures 1-3
+# 3. Render 3D PyMOL panels and verified >= 11.8 pt Figures 1-3
 python3 conjecture-111-hippo-igg/scripts/render_7eo0_1hzh_3d.py
-python3 conjecture-111-hippo-igg/scripts/make_figures.py
+uv run --with matplotlib --with numpy --with scipy --with pillow python3 conjecture-111-hippo-igg/scripts/make_figures.py
 
 # 4. Recompute coded session + QC telemetry
 python3 conjecture-111-hippo-igg/scripts/extract_telemetry.py /path/to/main_transcript.jsonl \

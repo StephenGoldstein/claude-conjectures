@@ -37,7 +37,7 @@ Re-analyzing the gap-free diploid common hippo IGH locus (`GCF_030028045.1`), 5 
 - **Ancestral G1 (H2) is a second, expressed CH1-less IgG:** Upstream of G2 sits a second ΔCH1 gene (≈2.2 kb deletion) that predates the common/pygmy hippo split. G1/H2 carries four tandem Cys-rich hinge exons (189 bp, 18 cysteines), shares 100% CH2 nucleotide identity with pygmy hippo (0/327 diffs vs. 1.6% intron divergence), appears in all 5 hippo WGS genomes, and produces productive in-frame `J → Hinge3 → Hinge4 → CH2` transcripts in `SRR2183469` (roughly 0.3% of IgG). Its loss of FcRn binding (`H435P`) explains why serum half-life would favor H1 once H1 evolved in common hippos.
 
 ![Figure 1: Gap-free hippo IGH locus, dual CH1-less architecture, EU Fc motif matrix, and PDB 1HZH structural mapping](figures/fig1_igh_loci_and_fc_evolution.png)
-*Figure 1. Gap-free common hippo IGH locus comparing conventional IgGs against both CH1-less genes (G3/H1 and ancestral G1/H2) (**a**); EU-numbered Fc motif matrix across hippos, dolphin, camel, and human (**b**); and `PDB: 1HZH` Fc dimer mapping `Cys232` (9.90 Å), `P329Q`, and `R409` (**c**).*
+*Figure 1. Gap-free common hippo IGH locus comparing conventional IgGs against both CH1-less genes (G3/H1 and ancestral G1/H2) (**A**); EU-numbered Fc motif matrix across hippos, dolphin, camel, and human (Pygmy G1/H2 scaffold `CAXKWH010064426.1`, 0/327 CH2 diffs vs. Common G1) (**B**); and `PDB: 1HZH` Fc dimer mapping `Cys232` (9.90 Å), `P329Q`, and `R409` (**C**).*
 
 ### 2. H1 drives somatic neo-hinges, longer CDR3s, and a GC-driven 79% jump
 
@@ -46,7 +46,7 @@ Re-analyzing the gap-free diploid common hippo IGH locus (`GCF_030028045.1`), 5 
 - **Doubled CDR3 length and 11× lone-cysteine enrichment:** Unique H1 CDR3 loops average twice the length of conventional antibodies (median 16 aa vs. 8 aa in both conventional IgG and IgM, *P* = 1.4 × 10⁻¹¹) and carry an unpaired cysteine (`1-Cys`) in 24.4% of clones versus 2.2% in conventional IgG (*P* = 8.5 × 10⁻⁵), mirroring the classic camelid VHH strategy of folding an extended, disulfide-tethered CDR3 over the vacated light-chain interface.
 
 ![Figure 2: SRR2183469 H1 share and HiSeq GC bias, somatic neo-hinge evolution, and CDR3 lengthening](figures/fig2_repertoire_and_neohinge.png)
-*Figure 2. H1 transcript share across four `SRR2183469` markers showing CH1 high-GC dropout and 99.4% `A93` linkage (**a**); in-frame vs. frameshift `J–C` insertions across pairs and CDR3-collapsed clones proving H1-specific somatic neo-hinge selection (**b**); and unique CDR3 length distributions and `1-Cys` frequencies across H1, conventional IgG, and IgM (**c**).*
+*Figure 2. H1 transcript share across four `SRR2183469` markers showing CH1 high-GC dropout (71.1–73.3% vs. 63.3% H1 CH2) and 99.4% `A93` linkage (**A**); in-frame vs. frameshift `J–C` insertions across pairs (190/197 = 96.4%) and CDR3-collapsed clones (44/46 = 95.7%) proving H1-specific somatic neo-hinge selection (**B**); and unique CDR3 length distributions (16 vs. 8 aa) and `1-Cys` frequencies (24.4% vs. 2.2%) across H1, conventional IgG, and IgM (**C**).*
 
 ### 3. Germline `Cys47` expansion and somatic `Glu/Asp44` explain VL ejection
 
@@ -55,7 +55,7 @@ Re-analyzing the gap-free diploid common hippo IGH locus (`GCF_030028045.1`), 5 
 - **Why cattle Fab `PDB: 7EO0` solves the 2 vs. 2 docking puzzle:** Anthropic's own structural control (`PDB: 7EO0`) already contains `H:Cys47` disulfide-bonded (2.04 Å) to CDR-H3 `Cys106` while still pairing normally with VL (63 heavy-atom contacts) via hydrophobic `H:Leu45`/`H:Met44` packing against `VL:Phe102`. Thus `Cys47` stabilizes the long CDR3 without ejecting VL on its own; it is H1's strong selection for charged `Glu/Asp44` (often introduced somatically and therefore missed by germline fill-ins) that disrupts VL packing.
 
 ![Figure 3: Comparative VH Cys47 expansion, uncollapsed WGS copy number, zero-hop FR2/SHM audit, and PDB 7EO0 3D interface](figures/fig3_vh_evolution_fr2_and_3d.png)
-*Figure 3. Germline VH `Cys47` expansion across six Cetartiodactyla species and 5-genome WGS copy depth (**a**); zero-hop single-molecule 3-isotype FR2 remodeling and codon-aligned FR2 vs. CDR2 *R/S* ratios (**b**); and cattle Fab `PDB: 7EO0` showing an intact `Cys47–Cys106` disulfide alongside normal VL pairing (**c**).*
+*Figure 3. Germline VH `Cys47` expansion across six Cetartiodactyla species (**A**); zero-hop single-molecule 3-isotype FR2 remodeling (0/53 germline `Asp44`) (**B**); cattle Fab `PDB: 7EO0` showing an intact `Cys47–Cys106` disulfide alongside normal VL pairing (63 contacts ≤ 4.5 Å; FR2 44/45 polarity disrupts `L:Phe102`) (**C**); uncollapsed 5-genome WGS copy depth (Common #2 `SRR14572852` omitted because `TMEM121` = 0, raw `VH_C47` = 109.7 ka) (**D**); and codon-aligned FR2 vs. CDR2 *R/S* selection (**E**).*
 
 ---
 
@@ -71,7 +71,7 @@ Re-analyzing the gap-free diploid common hippo IGH locus (`GCF_030028045.1`), 5 
 
 - [`explainer.html`](explainer.html) ([live page](https://stephengoldstein.github.io/claude-conjectures/conjecture-111-hippo-igg/explainer.html)): Self-contained interactive HTML walkthrough with an Anthropic debrief, IgG architecture switcher, 17-gene EU-Fc matrix, GC-dropout viewer, neo-hinge browser, zero-hop FR2 explorer, and lightbox figures.
 - [`METHODS.md`](METHODS.md): Full Online Methods: accessions, diploid locus and EU-Fc pipelines, WGS probes, raw paired-end and zero-hop FR2 algorithms, 3D structural audit, QC revisions, replay commands, and session compute telemetry.
-- [`figures/`](figures/): Publication-grade 300-DPI PNG and editable SVG Figures 1–3 (minimum font ≥ 9.0 pt verified) plus PyMOL crystal sessions (`1hzh_h1_fc.pse`, `7eo0_cys47_fr2.pse`).
+- [`figures/`](figures/): Publication-grade 300-DPI PNG and editable SVG Figures 1–3 (minimum font ≥ 11.8 pt verified) plus PyMOL crystal sessions (`1hzh_h1_fc.pse`, `7eo0_cys47_fr2.pse`).
 - [`data/`](data/): Archived conjecture snapshot, 6-species germline VH sequences, 17-gene hippo Fc CDS, 5-genome WGS audit, and zero-hop / neo-hinge clone tables.
 - [`results/`](results/): Machine-readable JSON/TSV outputs driving all figures.
-- [`scripts/`](scripts/): 4 C extractors/scanners (284 LOC), `build_cache.sh`, and 8 portable Python scripts (2,907 LOC).
+- [`scripts/`](scripts/): 4 C extractors/scanners (284 LOC), `build_cache.sh`, and 9 portable Python scripts (3,039 LOC).

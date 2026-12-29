@@ -56,7 +56,7 @@ All proportions report exact `k/n` and Wilson 95% confidence intervals. Group co
 
 ## Figure generation
 
-All four figures (`figures/fig1` through `figures/fig4`, 300 DPI PNG and vector SVG) were produced cleanly from tracked `results/*.json` files via `scripts/make_figures.py` and `../style/figure_style.py` (`uv run --with matplotlib --with numpy`) with zero dependency on `C43_CACHE` and programmatic `>= 9.0 pt` font validation.
+All four figures (`figures/fig1` through `figures/fig4`, 300 DPI PNG and vector SVG) were produced cleanly from tracked `results/*.json` files via `scripts/make_figures.py` and `scripts/_pub_style.py` (`uv run --with matplotlib --with numpy`) with zero dependency on `C43_CACHE`, deterministic SVG hashing (`conjecture-43-pub`, `Date=None`), and programmatic `>= 11.8 pt` font validation.
 
 ---
 
@@ -78,12 +78,13 @@ All scripts resolve external scratch caches through **one** environment variable
 | File | Type (LOC) | Role |
 |---|---:|---|
 | `scripts/_paths.py` | Py (27) | Portable path and single `C43_CACHE` resolver |
+| `scripts/_pub_style.py` | Py (159) | Local publication figure style (`>= 11.8 pt` floor, deterministic SVG, dark ink) |
 | `scripts/build_cache.sh` | Bash (30) | Fetches pinned metadata, `RF00005.cm`, and `4YVI.cif` into `C43_CACHE` |
 | `scripts/audit_p1_trna_cag465_trmd.py` | Py (2,754) | Pillar 1: 145-genome tRNA census, `CAG-465` loss, stem anatomy, `IQ-TREE 3`, `TrmD` |
 | `scripts/audit_p2_trnaseq_rnaseq.py` | Py (1,284) | Pillar 2: disk-bounded LIME-seq, DM-tRNA-seq (± AlkB), and fecal RNA-seq `C`-retention |
 | `scripts/audit_p3_frameshift_mechanism.py` | Py (1,994) | Pillar 3: 80-genome non-circular frameshift scan, `CGGA`, `xxC`/`TCN`/`CTN`/`CCN`, `UGGA` |
 | `scripts/audit_p4_ont_mge_priorart.py` | Py (2,570) | Pillar 4: 9 ONT runs, MTases, Follow-up #2 MGE firewall, rare `Arg`, prior art |
-| `scripts/make_figures.py` | Py (435) | Clean-checkout 300-DPI PNG + SVG generator for Figs. 1–4 |
+| `scripts/make_figures.py` | Py (473) | Clean-checkout 300-DPI PNG + SVG generator for Figs. 1–4 |
 
 ```bash
 # 1. Populate C43_CACHE core pinned inputs and verify repository hygiene

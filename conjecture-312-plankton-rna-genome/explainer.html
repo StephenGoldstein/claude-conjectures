@@ -120,6 +120,26 @@ sub { vertical-align: -0.22em; }
 }
 .sub-note { font-size: 12.2px; color: var(--ink-3); }
 
+/* ==================== BACKGROUND CLAIM BOX ==================== */
+.claim-box {
+  background: var(--paper-tint); border-top: 1.5px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule); padding: 18px 22px; margin: 0 0 22px;
+}
+.claim-box-kicker {
+  font-size: 10.6px; font-weight: 700; letter-spacing: 0.10em; text-transform: uppercase;
+  color: var(--indigo-dark); margin-bottom: 6px;
+}
+.claim-box h2 { margin: 0 0 9px; font-family: var(--serif); font-size: 18.8px; font-weight: 600; color: var(--ink); }
+.claim-box p { margin: 0 0 11px; font-size: 13.6px; color: var(--ink-2); }
+.claim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 28px; margin-top: 10px; }
+@media (max-width: 820px) { .claim-grid { grid-template-columns: 1fr; } }
+.claim-grid h3 {
+  margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--ink-3);
+}
+.claim-grid ul { margin: 0; padding-left: 18px; }
+.claim-grid li { margin-bottom: 5px; font-size: 13.1px; line-height: 1.48; color: var(--ink-2); }
+
 /* ==================== TUFTE KEY NUMBERS STRIP ==================== */
 .metrics-strip {
   display: grid; grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -227,11 +247,14 @@ table.booktabs tbody tr.row-tint td { background: var(--paper-tint); }
 
 #lightbox {
   display: none; position: fixed; inset: 0; z-index: 200;
-  background: rgba(17, 19, 21, 0.90); padding: 24px;
-  align-items: center; justify-content: center; cursor: zoom-out;
+  background: rgba(17, 19, 21, 0.92); padding: 24px;
+  flex-direction: column; align-items: center; justify-content: center;
+  gap: 12px; cursor: zoom-out;
 }
 #lightbox.open { display: flex; }
-#lightbox img { max-width: 96vw; max-height: 92vh; background: #fff; padding: 8px; }
+#lightbox img { max-width: 95vw; max-height: 82vh; background: #fff; padding: 8px; }
+#lightboxCap { max-width: 960px; color: #e2e6eb; font-size: 12.6px; line-height: 1.48; text-align: center; }
+#lightboxHint { color: #9aa2ac; font-size: 11.2px; }
 
 /* ==================== EDITORIAL COLLAPSIBLES & FOOTER ==================== */
 details.ed-qa { border-top: 1px solid var(--rule); padding: 12px 0; }
@@ -296,6 +319,30 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
 
   <!-- ==================== TAB 1: DEBRIEF & SCORECARD ==================== -->
   <section class="tab-panel active" id="tab-overview">
+    <div class="claim-box">
+      <div class="claim-box-kicker">Plain-English Background: What Anthropic Claimed</div>
+      <h2>Could hundreds of single-gene RNAs in marine dinoflagellates form a 640-kb RNA genome?</h2>
+      <p>The largest known RNA virus genomes top out around 64 kb because error-prone RNA replication limits genome size. Conjecture #312 reports hundreds of single-gene RNAs sharing identical terminal motifs inside marine dinoflagellates (totaling about 640 kb in the Arctic) that appear depleted in matched metagenomic DNA, carry abundant antisense transcripts, and are proposed to encode a split narnavirus-like RNA-dependent RNA polymerase (RdRp) across two segments.</p>
+      <div class="claim-grid">
+        <div>
+          <h3>Anthropic's Four Core Claims</h3>
+          <ul>
+            <li><strong>Hundreds of single-gene RNAs with shared ends:</strong> About 400 Arctic segments (627 to 647 kb), Stn 81 <code>CUCAAG...CUUGAG+poly(G)</code> ends, a sparse 6-ocean core (9/1,054 families), and 5&prime; dinoflagellate spliced leaders (dinoSL).</li>
+            <li><strong>Metagenomic DNA depletion:</strong> 31&times; DNA depletion at Tara Stn 67, near-zero reads at Stn 81, and 0/341 Arctic matches in Stn 201 DNA.</li>
+            <li><strong>Stranded antisense transcripts:</strong> 7 to 19% antisense reads (caveated that Arctic segments were pre-selected for reads on both strands).</li>
+            <li><strong>Split narnavirus-like RdRp:</strong> Two conserved segments proposed as split <code>F+A</code> and <code>B+C</code> RdRp halves (ESMFold2 chimera Foldseek <em>E</em> = 6&times;10<sup>&minus;6</sup>).</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Follow-Up Hypothesis</h3>
+          <ul>
+            <li><strong>Host spliced-leader cap-snatching (Follow-up #2):</strong> Do these RNAs prime sense synthesis by stealing the 22-nt dinoflagellate spliced leader from host mRNAs while replicating antisense independently?</li>
+            <li><strong>Core question tested here:</strong> Do unbiased stranded reads, single-copy dinoflagellate DNA controls, 53 marine dsRNA-seq runs, and AlphaFold 3 + Foldseek confirm an autonomous 640-kb split-RdRp genome, or a trans-replicated RNA replicon swarm?</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
     <div class="metrics-strip">
       <div>
         <div class="metric-val">325 / 361</div>
@@ -342,7 +389,7 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
         proposed that marine dinoflagellates host a segmented RNA genome up to 627&ndash;647 kb (~10&times; the
         64 kb nidovirus record), replicated by two segments encoding halves of a split narnavirus-like RdRp.
         Select each of Anthropic's four Supporting Evidence pillars below to compare what they did against what our
-        4-worker swarm proved, overturned, or added.
+        4-worker swarm proved, refuted, or added.
       </p>
     </div>
 
@@ -598,47 +645,47 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
       <h2 class="sec-title">Publication Figures (click any figure to zoom)</h2>
       <p class="sec-sub">
         All three figures are generated directly from <code>results/*.json</code> via <code>scripts/make_figures.py</code>
-        and verified &ge;9.0 pt minimum typography across every vector SVG element.
+        and verified &ge;11.8 pt minimum typography across every vector SVG element.
       </p>
     </div>
 
     <figure class="fig-frame">
-      <img src="figures/fig1_segments_panhandle_and_dna_null.png" alt="Figure 1: Segment architecture, paralog clustering, and DNA null control" onclick="openLightbox(this.src)" />
+      <img src="figures/fig1_segments_panhandle_and_dna_null.png" alt="Figure 1: Segment architecture, paralog clustering, and DNA null control" />
       <figcaption class="fig-cap">
         <strong>Figure 1.</strong> Terminal architecture and internal &ge;10 A/12 bp oligo-dT capture mechanism
-        (<strong>a</strong>); MMseqs2 + 4-iteration profile clustering curves refuting paralog inflation on Arctic
-        (325/361) and Stn 81 (92/93) vs Baltic spillover (<strong>b</strong>); and stratified
-        DNA hit rates across 168.2M Stn 67 unitigs (<strong>c</strong>) and 269.6M Stn 81 unitigs
-        vs unpaired Arctic&rarr;Stn 201 collapse (<strong>d</strong>).
+        (<strong>A</strong>); MMseqs2 + 4-iteration profile clustering curves refuting paralog inflation on Arctic
+        (325/361) and Stn 81 (92/93) vs Baltic spillover (<strong>B</strong>); and stratified
+        DNA hit rates across 168.2M Stn 67 unitigs (<strong>C</strong>) and 269.6M Stn 81 unitigs
+        vs unpaired Arctic&rarr;Stn 201 collapse (<strong>D</strong>).
       </figcaption>
     </figure>
 
     <figure class="fig-frame">
-      <img src="figures/fig2_antisense_sl_stoichiometry_and_dsrna.png" alt="Figure 2: Unbiased antisense, decile gradient, SL asymmetry, and FLDS dsRNA" onclick="openLightbox(this.src)" />
+      <img src="figures/fig2_antisense_sl_stoichiometry_and_dsrna.png" alt="Figure 2: Unbiased antisense, decile gradient, SL asymmetry, and FLDS dsRNA" />
       <figcaption class="fig-cap">
         <strong>Figure 2.</strong> Unbiased per-segment Arctic antisense distribution (n=196 segments vs
-        373 host mRNAs, MWU <em>P</em> = 2.2&times;10<sup>&minus;74</sup>) (<strong>a</strong>);
+        373 host mRNAs, MWU <em>P</em> = 2.2&times;10<sup>&minus;74</sup>) (<strong>A</strong>);
         full-body 10-decile antisense profile (16&ndash;28%) with EXPORTS strict homolog confirmation
-        (<strong>b</strong>); single-read 5&prime;/3&prime; SL strand asymmetry (8/57 sense vs 0/14
-        antisense SL, 0/7 poly(U)) and unimodal stoichiometry (<strong>c</strong>); and
-        2.9&times;&ndash;5.1&times; depletion across 53 marine FLDS dsRNA-seq runs (<strong>d</strong>).
+        (<strong>B</strong>); single-read 5&prime;/3&prime; SL strand asymmetry (8/57 sense vs 0/14
+        antisense SL, 0/7 poly(U)) (<strong>C</strong>); and
+        2.9&times;&ndash;5.1&times; depletion across 53 marine FLDS dsRNA-seq runs (<strong>D</strong>).
       </figcaption>
     </figure>
 
     <figure class="fig-frame">
-      <img src="figures/fig3_rdrp_split_core_proteome_and_helpers.png" alt="Figure 3: Split-RdRp falsification, core dN/dS, and helper RdRPs" onclick="openLightbox(this.src)" />
+      <img src="figures/fig3_rdrp_split_core_proteome_and_helpers.png" alt="Figure 3: Split-RdRp falsification, core dN/dS, and helper RdRPs" />
       <figcaption class="fig-cap">
         <strong>Figure 3.</strong> Split-RdRp topology mismatch (<code>B|C</code> in authentic fungal/marine
         <em>Splipalmiviruses</em> vs Anthropic's proposed <code>A|B</code> split; 0/1,946 HMM hits)
-        (<strong>a</strong>); blind motif scan collapsing against 5&times; AA-shuffled controls (<em>P</em> =
-        0.19&ndash;0.81) (<strong>b</strong>); cross-ocean Nei&ndash;Gojobori dN/dS
+        (<strong>A</strong>); blind motif scan collapsing against 5&times; AA-shuffled controls (<em>P</em> =
+        0.19&ndash;0.81) (<strong>B</strong>); cross-ocean Nei&ndash;Gojobori dN/dS
         (0.065&ndash;0.272) across five pan-oceanic core families annotated with AlphaFold 3 + Foldseek
         resolutions (0/6 RdRps; strict <code>polyG</code> 1405350 = <code>AlkB</code> RNA repair;
         <code>comp_shift</code> 223169 = DNA-positive LRR spillover; <code>*comp_shift</code>
         824044 = tentative low-pTM exonuclease hit with <code>DxxxxD</code> broken in Arctic) alongside the
-        conserved RNA-repair toolkit (<strong>c</strong>); and 136 conventional viral RdRps (11/11 libs)
+        conserved RNA-repair toolkit (<strong>C</strong>); and 136 conventional viral RdRps (11/11 libs)
         + 39 host cellular RdRPs (<code>PF05183</code>, 9/11 libs) co-occurring in the same samples
-        (<strong>d</strong>).
+        (<strong>D</strong>).
       </figcaption>
     </figure>
   </section>
@@ -700,7 +747,7 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
         (<code>qc-c312-1</code> pre-AF3; <code>qc-c312-r2-sci</code> + <code>qc-c312-r2-pub</code> post-AF3;
         core swarm + <code>qc-c312-1</code> telemetry: 606 (+1 cp) inference calls, 880 tool calls,
         5.12M uncached / 127.38M cache-read tokens [96.14% hit],
-        3 C programs = 1,912 LOC, 8 Python scripts = 4,611 LOC).
+        3 C programs = 1,912 LOC, 9 Python scripts = 4,856 LOC).
         Round 2 QC caught and fixed critical AF3 tier/DNA-provenance distinctions (separating strict <code>end_motif_polyG</code>
         <code>AlkB</code> 1405350 from Stn 67 <code>comp_shift</code> host spillover 97028/223169
         and tempering low-pTM 824044), regenerated Figure 3c/3d, and fixed build/portability details (0 leaks).
@@ -714,19 +761,29 @@ details.ed-qa .qa-body { margin-top: 10px; font-size: 13.8px; line-height: 1.58;
   </footer>
 </main>
 
-<div id="lightbox" onclick="this.classList.remove('open')">
-  <img id="lightboxImg" alt="Zoomed figure" />
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded figure">
+  <img id="lightboxImg" src="" alt="Expanded figure" />
+  <div id="lightboxCap"></div>
+  <div id="lightboxHint">Click anywhere or press Esc to close</div>
 </div>
 
 <script>
 const DATA = {"clustering": {"arctic": {"n0": 361, "c95": 361, "c70": 359, "c50": 354, "c30": 345, "c4i": 325, "max_fam": 9}, "st81": {"n0": 93, "c95": 93, "c70": 93, "c50": 93, "c30": 93, "c4i": 92, "max_fam": 2}, "st67": {"n0": 172, "c95": 172, "c70": 171, "c50": 167, "c30": 154, "c4i": 148, "max_fam": 16}, "baltic": {"n0": 201, "c95": 200, "c70": 193, "c50": 163, "c30": 98, "c4i": 65, "max_fam": 32}}, "dna": {"st67": [{"label": "Diatom single-copy (small genome)", "n": 300, "pct": 80.33, "cov10": 74.0, "ratio": 12.879382, "kind": "ctrl"}, {"label": "Dinoflagellate organellar minicircles", "n": 79, "pct": 58.23, "cov10": 40.51, "ratio": 402.037613, "kind": "ctrl"}, {"label": "Dino high-copy tandem (GC\u226562%)", "n": 13, "pct": 53.85, "cov10": 15.38, "ratio": 0.059462, "kind": "ctrl"}, {"label": "Dino single-copy nuclear BUSCO (GC\u226562%, host-shift)", "n": 181, "pct": 46.41, "cov10": 12.71, "ratio": 0.048839, "kind": "teal"}, {"label": "Host DinoSL mRNAs (GC\u226562%)", "n": 101, "pct": 41.58, "cov10": 13.86, "ratio": 0.031483, "kind": "teal"}, {"label": "Stn 67 comp_shift tier (host spillover)", "n": 158, "pct": 39.87, "cov10": 9.49, "ratio": 0.302996, "kind": "spill"}, {"label": "Stn 67 STRICT motif+homolog (0/8 st81_hom)", "n": 14, "pct": 7.14, "cov10": 0.0, "ratio": 0.003856, "kind": "verm"}], "st81": [{"label": "Dino organellar minicircles", "n": 233, "pct": 45.06, "cov10": 33.05, "ratio": 7.058294, "kind": "ctrl"}, {"label": "Dino high-copy tandem (GC\u226557%)", "n": 189, "pct": 32.8, "cov10": 16.4, "ratio": 1.125249, "kind": "ctrl"}, {"label": "Dino single-copy nuclear BUSCO (GC\u226557%)", "n": 688, "pct": 28.2, "cov10": 14.68, "ratio": 0.231229, "kind": "teal"}, {"label": "Matched DinoSL controls (GC\u226557%)", "n": 147, "pct": 23.13, "cov10": 10.88, "ratio": 0.479511, "kind": "teal"}, {"label": "Stn 81 end_motif_trunc (host spillover)", "n": 40, "pct": 35.0, "cov10": 27.5, "ratio": 0.148152, "kind": "spill"}, {"label": "Stn 81 STRICT poly(G) [0/54 non-repetitive]", "n": 54, "pct": 5.56, "cov10": 0.0, "ratio": 0.019624, "kind": "verm"}], "arctic": [{"label": "Chlorophyte high-copy (small genome)", "n": 79, "pct": 54.43, "cov10": 44.3, "ratio": null, "kind": "ctrl"}, {"label": "Chlorophyte single-copy (small genome)", "n": 176, "pct": 44.89, "cov10": 36.93, "ratio": null, "kind": "ctrl"}, {"label": "Arctic DinoSL controls (matched, n=109)", "n": 109, "pct": 7.34, "cov10": 7.34, "ratio": null, "kind": "teal"}, {"label": "Arctic DinoSL unannotated (n=31)", "n": 31, "pct": 0.0, "cov10": 0.0, "ratio": null, "kind": "teal"}, {"label": "Arctic segments (all 362; P = 0.48 NS)", "n": 362, "pct": 5.25, "cov10": 4.7, "ratio": null, "kind": "indigo"}, {"label": "Arctic segments both_ends (0/40; P = 1.0 NS)", "n": 40, "pct": 0.0, "cov10": 0.0, "ratio": null, "kind": "indigo"}]}, "antisense": {"bins": ["0%", "(0,2%]", "(2,5%]", "(5,10%]", "(10,20%]", "(20,35%]", "(35,50%]", ">50%"], "seg_counts": [17, 0, 4, 32, 60, 56, 18, 9], "n_segs": 196, "deciles": [15.97, 17.64, 21.28, 19.7, 23.87, 21.74, 21.77, 25.27, 28.05, 23.09], "sl": {"seg_sense_R2_sl": 8, "seg_sense_R2_ctcaag": 49, "seg_sense_sl_pct": 14.04, "seg_anti_R1_sl": 0, "seg_anti_R1_ctcaag": 14, "seg_anti_sl_pct": 0.0, "ctrl_sense_R2_sl": 14, "ctrl_sense_R2_ctcaag": 4, "ctrl_sense_sl_pct": 77.78, "fisher_p_seg_vs_ctrl_sl_ext": 1.0221805211728166e-06, "fisher_p_seg_sense_vs_anti_sl_ext": 0.3417097538853766}, "dsrna": [{"label": "Tara Stn 81 (all 53 FLDS)", "seg": 8.6, "ctrl": 43.9, "note": "5.1\u00d7 depleted (P = 2.7\u00d710\u207b\u00b9\u2070)"}, {"label": "Tara Stn 81 (PRJDB20418)", "seg": 3.2, "ctrl": 26.8, "note": "8.3\u00d7 depleted; 0/88 pure orphans"}, {"label": "Arctic (all 53 FLDS)", "seg": 23.0, "ctrl": 66.3, "note": "2.9\u00d7 depleted (P = 2.0\u00d710\u207b\u00b9\u2075)"}, {"label": "Tara Stn 67 (all 53 FLDS)", "seg": 37.8, "ctrl": 50.5, "note": "1.3\u00d7 depleted; 0/6 end_motif"}]}, "motifs": [{"name": "Motif C (any GDD)", "seg": 7.67, "sl": 5.5, "shuf": 8.05, "p_shuf": 0.8087}, {"name": "Motif B + C pair (broad)", "seg": 0.48, "sl": 0.39, "shuf": 0.26, "p_shuf": 0.4073}, {"name": "Motif F + A pair (4-aa)", "seg": 3.04, "sl": 2.36, "shuf": 2.17, "p_shuf": 0.1908}, {"name": "Motif F + A pair (5-aa Lenarviricota)", "seg": 3.04, "sl": 0.98, "shuf": 2.56, "p_shuf": 0.4943}, {"name": "Motif A (Narnavirus 5-aa)", "seg": 10.86, "sl": 5.89, "shuf": 12.3, "p_shuf": 0.3466}], "cores": [{"id": "ERR1719296_415312", "oceans": 6, "dnds": 0.0653, "role": "Motif-backed 6-ocean dark core (Stn 81 end_motif_trunc, 0 DNA; Arctic 23.3% id; AF3 pTM 0.15, 0 BFVD)"}, {"id": "ERR1719296_824044", "oceans": 5, "dnds": 0.1787, "role": "Stn 67 comp_shift (0 DNA, no motif); tentative low-pTM (0.36) RNase H-like/exonuclease core hit (E=0.019-0.022, 0 BFVD); DxxxxD broken in Arctic"}, {"id": "ERR1719296_436735", "oceans": 8, "dnds": 0.2189, "role": "Strict NPPF-motif RNA methyltransferase (double-ended 12-bp panhandle, 1,764 nt)"}, {"id": "ERR1740121_1405350", "oceans": 6, "dnds": 0.2388, "role": "Strict end_motif_polyG (0 DNA); AF3+Foldseek: AlkB Fe(II)/2OG RNA repair dioxygenase (AFDB50 E=9.96e-19, BFVD v3 276 viral hits E=2.82e-12)"}, {"id": "ERR1719296_223169", "oceans": 6, "dnds": 0.2721, "role": "Stn 67 comp_shift (DIRECT Stn 67 DNA hit!); AF3+Foldseek: Alexandrium LRR solenoid (32.6% id; host dinoflagellate spillover)"}], "af3": [{"id": "ERR1740121_1405350", "tier": "Strict end_motif_polyG (0 DNA)", "span": "6/6 oc (343 aa)", "ptm": "0.65 / 70.5 (160 >=90)", "hit": "AlkB Fe(II)/2OG RNA repair dioxygenase (AFDB50 E=9.96e-19; BFVD v3 276 viral hits E=2.82e-12; PDB 3RZL/3BTZ)", "rdrp": "No"}, {"id": "ERR1719296_415312", "tier": "Stn 81 end_motif_trunc (0 DNA)", "span": "6/6 oc (585 aa)", "ptm": "0.15 / 33.7 (0 >=70)", "hit": "Unresolved low-confidence fold (shallow MSA; 0 BFVD viral hits; weak PPAT/MTase hints)", "rdrp": "No"}, {"id": "ERR1740121_603261", "tier": "Strict 3-ocean motif (0 DNA)", "span": "3/6 oc (430 aa)", "ptm": "0.19 / 30.8 (0 >=70)", "hit": "Unresolved low-confidence fold (shallow MSA; 0 BFVD viral hits)", "rdrp": "No"}, {"id": "ERR1719296_824044 (D4D)", "tier": "Stn 67 comp_shift (0 DNA, no motif)", "span": "5/6 oc incl. Arc (345 aa)", "ptm": "0.36 / 41.0 (17 >=70)", "hit": "Tentative low-pTM local core (q=134-262) hit to RNase H-like/3'->5' exo (AFDB50 E=0.022; CATH 3.30.420.10 E=0.019; 0 BFVD)", "rdrp": "No"}, {"id": "ERR1719296_97028 (GDD)", "tier": "Stn 67 comp_shift (0 DNA, no motif)", "span": "5/6 oc (292 aa)", "ptm": "0.76 / 78.4 (153 >=90)", "hit": "GT-A glycosyltransferase (CATH 3.90.550.10 prob 1.0; 56.5% id to Alexandrium catenella E=1.58e-12; 0 BFVD; likely host spillover)", "rdrp": "No"}, {"id": "ERR1719296_223169", "tier": "Stn 67 comp_shift (DNA+ in ERR599295!)", "span": "6/6 oc (516 aa)", "ptm": "0.41 / 58.3 (127 >=90)", "hit": "LRR horseshoe solenoid (CATH 3.80.10.10 prob 1.0; 32.6% id to Alexandrium andersonii E=2.28e-8; PDB 7VTP; DNA+ host spillover)", "rdrp": "No"}], "helpers": [{"lib": "ERR1740120", "ocean": "st81", "viral": 1, "host": 1}, {"lib": "ERR1740121", "ocean": "st81", "viral": 5, "host": 10}, {"lib": "ERR1719296", "ocean": "st67", "viral": 11, "host": 10}, {"lib": "ERR1719416", "ocean": "st67", "viral": 6, "host": 5}, {"lib": "SRR39733258", "ocean": "arctic", "viral": 55, "host": 0}, {"lib": "ERR15133526", "ocean": "baltic", "viral": 17, "host": 2}, {"lib": "ERR15133527", "ocean": "baltic", "viral": 13, "host": 2}, {"lib": "ERR6349682", "ocean": "err6349682", "viral": 7, "host": 6}, {"lib": "ERR1711972", "ocean": "err1711972", "viral": 11, "host": 0}, {"lib": "ERR550514", "ocean": "err550514", "viral": 9, "host": 1}, {"lib": "SRR29179197", "ocean": "antarctic", "viral": 1, "host": 2}]};
 
-function openLightbox(src) {
-  document.getElementById("lightboxImg").src = src;
-  document.getElementById("lightbox").classList.add("open");
-}
+const lb = document.getElementById("lightbox");
+const lbImg = document.getElementById("lightboxImg");
+const lbCap = document.getElementById("lightboxCap");
+document.querySelectorAll(".fig-frame img").forEach(img => {
+  img.addEventListener("click", () => {
+    lbImg.src = img.src;
+    const capEl = img.closest(".fig-frame").querySelector(".fig-cap");
+    lbCap.innerHTML = capEl ? capEl.innerHTML : "";
+    lb.classList.add("open");
+  });
+});
+lb.addEventListener("click", () => lb.classList.remove("open"));
 document.addEventListener("keydown", e => {
-  if (e.key === "Escape") document.getElementById("lightbox").classList.remove("open");
+  if (e.key === "Escape" && lb.classList.contains("open")) lb.classList.remove("open");
 });
 
 // --- Primary Tab Switching ---
@@ -745,18 +802,18 @@ const DEBRIEF = {
   p1: {
     did: [
       "Searched marine plankton metatranscriptomes (Tara Stn 81, 67, 201, Arctic <code>SRR39733258</code>, Cape Cod Bay, Baltic) for single-gene RNAs sharing terminal sequences.",
-      "Counted segments, total length (<code>kb</code>), and cross-set protein family sharing across 6 ocean sets.",
+      "Counted segments, total length (kb), and cross-set protein family sharing across 6 ocean sets.",
       "Tested co-abundance shifts across Tara Stn 67 size fractions and 4 Cape Cod Bay blooms."
     ],
     found: [
-      "Arctic set of <code>390&ndash;404</code> segments (<code>627&ndash;647 kb</code>; <code>188</code> with shared 3&prime; end, <code>146</code> both ends) vs <code>0/392</code> host mRNAs; Stn 81 ends in <code>CUCAAG&hellip;CUUGAG+poly(G)</code>.",
-      "Only <code>9 / 1,054</code> protein families occurred in &ge;3 of 6 sets; segments tracked one uncultured dinoflagellate.",
-      "<em>Caveat noted:</em> <code>157/160</code> Arctic 5&prime; extensions continue into the 22-nt dinoflagellate spliced leader."
+      "Arctic set of 390&ndash;404 segments (627&ndash;647 kb; 188 with shared 3&prime; end, 146 both ends) vs 0/392 host mRNAs; Stn 81 ends in <code>CUCAAG&hellip;CUUGAG+poly(G)</code>.",
+      "Only 9 / 1,054 protein families occurred in &ge;3 of 6 sets; segments tracked one uncultured dinoflagellate.",
+      "<em>Caveat noted:</em> 157/160 Arctic 5&prime; extensions continue into the 22-nt dinoflagellate spliced leader."
     ],
     added: [
-      "<strong>Paralog inflation refuted:</strong> Arctic <code>361</code> ORFs &rarr; <strong>325 distinct families</strong> (4-iter profiles, 83.4% orphan); Stn 81 &rarr; <strong>92/93</strong> (94.6% orphan); independently reproduced <code>9/1,156</code> 6-ocean core.",
-      "<strong>Solved poly(A) capture:</strong> <code>70.2%</code> (<code>66/94</code>) of Stn 81 segments carry <code>&ge;10 A</code> in <code>12 bp</code> vs <code>1.0%</code> (<code>2/200</code>) host (<em>P</em> = <code>2.1&times;10<sup>&minus;40</sup></code>; <code>74.5%</code> <code>A6+</code> vs <code>7.0%</code> host, <em>P</em> = <code>1.4&times;10<sup>&minus;32</sup></code>), plus post-<code>poly(G)</code> A-tails.",
-      "<strong>Arctic architecture:</strong> Ends in ~90-nt 3&prime; UTR + <code>ACAAGCTTGAGC</code> (no poly(G) in Logan <code>c/</code>); <code>92.4%</code> clean 5&prime; ends enter dinoSL."
+      "<strong>Paralog inflation refuted:</strong> Arctic 361 ORFs &rarr; <strong>325 distinct families</strong> (4-iter profiles, 83.4% orphan); Stn 81 &rarr; <strong>92/93</strong> (94.6% orphan); independently reproduced 9/1,156 6-ocean core.",
+      "<strong>Solved poly(A) capture:</strong> 70.2% (66/94) of Stn 81 segments carry &ge;10 A in 12 bp vs 1.0% (2/200) host (<em>P</em> = 2.1&times;10<sup>&minus;40</sup>; 74.5% <code>A6+</code> vs 7.0% host, <em>P</em> = 1.4&times;10<sup>&minus;32</sup>), plus post-<code>poly(G)</code> A-tails.",
+      "<strong>Arctic architecture:</strong> Ends in ~90-nt 3&prime; UTR + <code>ACAAGCTTGAGC</code> (no poly(G) in Logan <code>c/</code>); 92.4% clean 5&prime; ends enter dinoSL."
     ]
   },
   p2: {
@@ -765,14 +822,14 @@ const DEBRIEF = {
       "Allowed transition mismatches to rule out RNA editing concealing a DNA template."
     ],
     found: [
-      "Stn 67: <code>2/181</code> contigs matched DNA vs <code>83/100</code> depth-matched mRNAs (<code>31&times;</code> depletion; separate count <code>64/226</code>, <code>6.7&times;</code>).",
-      "Stn 81: <code>4</code> DNA reads vs <code>111</code> expected; Arctic vs Stn 201 DNA: <code>0/341</code> at 97% id vs <code>145&ndash;360</code> expected.",
+      "Stn 67: 2/181 contigs matched DNA vs 83/100 depth-matched mRNAs (31&times; depletion; separate count 64/226, 6.7&times;).",
+      "Stn 81: 4 DNA reads vs 111 expected; Arctic vs Stn 201 DNA: 0/341 at 97% id vs 145&ndash;360 expected.",
       "<em>Caveat noted:</em> Excluded DNA-matching contigs as ordinary genes; noted DNA could hide if single-stranded, modified, or from a rare host."
     ],
     added: [
-      "<strong>Exposed the dinoflagellate copy-number trap:</strong> Across <code>437.7M</code> Logan unitigs, high-copy tandem dinoflagellate arrays sit <code>4.9&times;</code> higher in DNA/RNA than GC-matched single-copy nuclear BUSCOs on Stn 81 (~0.25&ndash;0.5&times; WGS depth).",
-      "<strong>Arctic&rarr;Stn 201 DNA claim collapsed:</strong> Arctic DinoSL controls hit <code>0/31 (0%)</code> &amp; <code>8/109 (7.3%)</code> vs <code>0/40</code> <code>both_ends</code> &amp; <code>19/362 (5.2%)</code> segments (<em>P</em> = <code>0.48</code>, NS).",
-      "<strong>Yet strict South Atlantic depletion SURVIVES:</strong> <strong>0/54</strong> non-repetitive DNA hits on Stn 81 poly(G) + <strong>0/8</strong> Stn 67 <code>st81_homolog</code>s (<code>1/68</code> incl. Stn 67 <code>end_motif</code>; <code>8.4&ndash;12.7&times;</code> DNA/RNA depleted vs single-copy BUSCOs, <em>P</em> = <code>8.4&times;10<sup>&minus;5</sup></code> Stn 81 / <code>0.0041</code> Stn 67). Flagged ENA metadata erratum: <code>ERR12258616/17</code> &amp; <code>SRR34496505</code> are RNA-Seq, not DNA."
+      "<strong>Exposed the dinoflagellate copy-number trap:</strong> Across 437.7M Logan unitigs, high-copy tandem dinoflagellate arrays sit 4.9&times; higher in DNA/RNA than GC-matched single-copy nuclear BUSCOs on Stn 81 (~0.25&ndash;0.5&times; WGS depth).",
+      "<strong>Arctic&rarr;Stn 201 DNA claim collapsed:</strong> Arctic DinoSL controls hit 0/31 (0%) &amp; 8/109 (7.3%) vs 0/40 <code>both_ends</code> &amp; 19/362 (5.2%) segments (<em>P</em> = 0.48, NS).",
+      "<strong>Yet strict South Atlantic depletion SURVIVES:</strong> <strong>0/54</strong> non-repetitive DNA hits on Stn 81 poly(G) + <strong>0/8</strong> Stn 67 <code>st81_homolog</code>s (1/68 incl. Stn 67 <code>end_motif</code>; 8.4&ndash;12.7&times; DNA/RNA depleted vs single-copy BUSCOs, <em>P</em> = 8.4&times;10<sup>&minus;5</sup> Stn 81 / 0.0041 Stn 67). Flagged ENA metadata erratum: <code>ERR12258616/17</code> &amp; <code>SRR34496505</code> are RNA-Seq, not DNA."
     ]
   },
   p3: {
@@ -781,14 +838,14 @@ const DEBRIEF = {
       "Checked Arctic antisense 5&prime; start positions at the shared 3&prime; end."
     ],
     found: [
-      "Antisense: <code>7.0%</code> vs <code>0.07%</code> (South Atlantic), <code>17%</code> vs <code>0.5%</code> (EXPORTS), <code>19%</code> vs <code>&le;3.4%</code> (Arctic).",
-      "<code>193</code> Arctic antisense reads started at/inside the 3&prime; end without poly(U).",
+      "Antisense: 7.0% vs 0.07% (South Atlantic), 17% vs 0.5% (EXPORTS), 19% vs &le;3.4% (Arctic).",
+      "193 Arctic antisense reads started at/inside the 3&prime; end without poly(U).",
       "<em>Major caveat:</em> Arctic segments were <strong>pre-selected for having &ge;5% reads on both strands</strong>; uneven excess in poly(A) libraries (~2%)."
     ],
     added: [
-      "<strong>Arctic selection bias refuted:</strong> Unbiased across all <code>196</code> testable segments = <strong>21.89% pooled / 17.9% median</strong> (<code>89.3% &ge;5%</code>, all 10 deciles 16&ndash;28%) vs <strong>0.0% median</strong> host (<em>P</em> = <code>2.2&times;10<sup>&minus;74</sup></code>; filter delta +0.14 pp). Native EXPORTS strict homologs: <code>14.9&times;</code> (<em>P</em> = <code>0.0024</code>).",
-      "<strong>SL cap-snatching directly supported:</strong> Sense 5&prime; extends into dinoSL in <code>8/57 (14.0%)</code> vs antisense 3&prime; <strong><code>0/14 (0.0%)</code></strong> (stops cleanly at <code>CTCAAG</code>); <code>0/7</code> antisense poly(U); unimodal stoichiometry IQR <code>1.38&ndash;1.45&times;</code>.",
-      "<strong>Marine dsRNA-seq paradox (53 FLDS runs, 295k contigs):</strong> Zero segment sets recovered; segments are <strong>2.9&times;&ndash;5.1&times; depleted</strong> vs host controls (<em>P</em> &le; <code>2.7&times;10<sup>&minus;10</sup></code>)."
+      "<strong>Arctic selection bias refuted:</strong> Unbiased across all 196 testable segments = <strong>21.89% pooled / 17.9% median</strong> (89.3% &ge;5%, all 10 deciles 16&ndash;28%) vs <strong>0.0% median</strong> host (<em>P</em> = 2.2&times;10<sup>&minus;74</sup>; filter delta +0.14 pp). Native EXPORTS strict homologs: 14.9&times; (<em>P</em> = 0.0024).",
+      "<strong>SL cap-snatching directly supported:</strong> Sense 5&prime; extends into dinoSL in 8/57 (14.0%) vs antisense 3&prime; <strong>0/14 (0.0%)</strong> (stops cleanly at <code>CTCAAG</code>); 0/7 antisense poly(U); unimodal stoichiometry IQR 1.38&ndash;1.45&times;.",
+      "<strong>Marine dsRNA-seq paradox (53 FLDS runs, 295k contigs):</strong> Zero segment sets recovered; segments are <strong>2.9&times;&ndash;5.1&times; depleted</strong> vs host controls (<em>P</em> &le; 2.7&times;10<sup>&minus;10</sup>)."
     ]
   },
   p4: {
@@ -798,13 +855,13 @@ const DEBRIEF = {
     ],
     found: [
       "Proposed two conserved segments as split RdRp halves (Arctic first half lacked Motif A's 2nd Asp).",
-      "ESMFold2 chimera scored <code>pLDDT 62&ndash;70</code> and Foldseek <code>E = 6&times;10<sup>&minus;6</sup></code> to a narnavirus relative.",
+      "ESMFold2 chimera scored pLDDT 62&ndash;70 and Foldseek <em>E</em> = 6&times;10<sup>&minus;6</sup> to a narnavirus relative.",
       "<em>Candid limitations:</em> Blind motif scan failed (missed one half, tied controls on the other), and a helper virus or host enzyme could replicate the segments."
     ],
     added: [
-      "<strong>0/1,946 segment ORFs hit 20 viral/splipalmivirus RdRp HMMs (E &le; 10)</strong>, and blind motif enrichment <strong>collapses vs 5&times; AA-shuffled controls</strong> (<em>P</em> = <code>0.19&ndash;0.81</code>).",
+      "<strong>0/1,946 segment ORFs hit 20 viral/splipalmivirus RdRp HMMs (E &le; 10)</strong>, and blind motif enrichment <strong>collapses vs 5&times; AA-shuffled controls</strong> (<em>P</em> = 0.19&ndash;0.81).",
       "<strong>Split-point contradiction:</strong> Authentic fungal + 38 newly recovered marine <em>Splipalmiviruses</em> split at <strong>Motif B|C</strong> (<code>F+A+B</code> vs <code>C+D/E</code>), NOT <code>A|B</code>, and carry 0 <code>CTCAAG&hellip;CTTGAG</code> ends.",
-      "<strong>AlphaFold 3 + 5-DB Foldseek (6 pan-oceanic dark-core candidates; Anthropic did not publish contig IDs):</strong> <strong>0/6 RdRp folds</strong>; strict <code>end_motif_polyG</code> <code>1405350</code> (<code>0</code> DNA) resolves as an <code>AlkB</code> RNA repair dioxygenase (<code>276</code> viral <code>BFVD v3</code> hits <code>E = 2.82&times;10<sup>&minus;12</sup></code>); Stn 67 <code>comp_shift</code> <code>97028</code>/<code>223169</code> expose <em>Alexandrium</em> host spillover (<code>223169</code> DNA+); <code>comp_shift</code> <code>824044</code> gives only a tentative low-pTM (<code>0.36</code>) exonuclease local hit, beside <code>KptA</code>, <code>REXO4</code>, <code>NPPF</code> MTase, <code>Viral_helicase1</code>, <code>NUDIX</code> (0 capsids), <strong>136 viral RdRps (11/11 libs)</strong> + <strong>39 host cellular RdRPs (9/11 libs)</strong>."
+      "<strong>AlphaFold 3 + 5-DB Foldseek (6 pan-oceanic dark-core candidates; Anthropic did not publish contig IDs):</strong> <strong>0/6 RdRp folds</strong>; strict <code>end_motif_polyG</code> <code>ERR1740121_1405350</code> (0 DNA) resolves as an <code>AlkB</code> RNA repair dioxygenase (276 viral <code>BFVD v3</code> hits <em>E</em> = 2.82&times;10<sup>&minus;12</sup>); Stn 67 <code>comp_shift</code> <code>ERR1719296_97028</code>/<code>ERR1719296_223169</code> expose <em>Alexandrium</em> host spillover (<code>ERR1719296_223169</code> DNA+); <code>comp_shift</code> <code>ERR1719296_824044</code> gives only a tentative low-pTM (0.36) exonuclease local hit, beside <code>KptA</code>, <code>REXO4</code>, <code>NPPF</code> MTase, <code>Viral_helicase1</code>, <code>NUDIX</code> (0 capsids), <strong>136 viral RdRps (11/11 libs)</strong> + <strong>39 host cellular RdRPs (9/11 libs)</strong>."
     ]
   }
 };
@@ -829,10 +886,10 @@ renderDebrief("p1");
 
 // --- Widget 1: Paralog Clustering ---
 const CLUST_NOTES = {
-  arctic: "<strong>Arctic (SRR39733258):</strong> Paralog inflation is decisively refuted: <code>361</code> ORFs drop by only <code>4.4%</code> at 30% identity (<code>345</code>) and <code>10.0%</code> via 4-iter sensitive profiles (<code>325</code> distinct families; max family = 9 <code>REXO4/ORN</code> exonucleases; <code>83.4%</code> Swiss-Prot orphans).",
-  st81: "<strong>Tara Stn 81 (ERR1740120+121):</strong> Near-zero redundancy: <code>93/93</code> distinct at 30% identity and <code>92/93 (98.9%)</code> after 4-iter profiles (<code>94.6%</code> pure orphans).",
-  st67: "<strong>Tara Stn 67 (ERR1719296+416):</strong> <code>172</code> ORFs &rarr; <code>148</code> 4-iter families (<code>86.0%</code>); the single 16-member cluster is host PI5K spillover inside the non-strict <code>comp_shift</code> tier.",
-  baltic: "<strong>Baltic (ERR15133526+27), negative contrast:</strong> Collapses steeply from <code>201 &rarr; 98</code> (30%) &rarr; <code>65</code> (4-iter, <code>32.3%</code>), confirming these 0.2 &micro;m PolyA libraries lack a clean segment set and mostly pull host gene families."
+  arctic: "<strong>Arctic (<code>SRR39733258</code>):</strong> Paralog inflation is decisively refuted: 361 ORFs drop by only 4.4% at 30% identity (345) and 10.0% via 4-iter sensitive profiles (325 distinct families; max family = 9 <code>REXO4/ORN</code> exonucleases; 83.4% Swiss-Prot orphans).",
+  st81: "<strong>Tara Stn 81 (<code>ERR1740120+121</code>):</strong> Near-zero redundancy: 93/93 distinct at 30% identity and 92/93 (98.9%) after 4-iter profiles (94.6% pure orphans).",
+  st67: "<strong>Tara Stn 67 (<code>ERR1719296+416</code>):</strong> 172 ORFs &rarr; 148 4-iter families (86.0%); the single 16-member cluster is host PI5K spillover inside the non-strict <code>comp_shift</code> tier.",
+  baltic: "<strong>Baltic (<code>ERR15133526+27</code>), negative contrast:</strong> Collapses steeply from 201 &rarr; 98 (30%) &rarr; 65 (4-iter, 32.3%), confirming these 0.2 &micro;m PolyA libraries lack a clean segment set and mostly pull host gene families."
 };
 function renderClust(k) {
   const c = DATA.clustering[k];
@@ -857,9 +914,9 @@ renderClust("arctic");
 
 // --- Widget 2: Stratified DNA Null ---
 const DNA_NOTES = {
-  st67: "<strong>Tara Stn 67 (168.2M same-filter unitigs):</strong> Strict motif+homolog segments (<code>1/14 = 7.1%</code>, <code>0/8</code> <code>st81_homolog</code>) remain <strong>12.7&times; depleted</strong> (<em>P</em> = <code>0.0041</code>) even against strict host-matched single-copy dinoflagellate nuclear BUSCOs (<code>46.4%</code>). Meanwhile, non-strict <code>comp_shift</code> (<code>39.9%</code>) matches host DinoSL mRNAs identically (host spillover).",
-  st81: "<strong>Tara Stn 81 (269.6M same-filter unitigs):</strong> High-copy tandem dinoflagellate arrays sit <code>4.9&times;</code> higher in DNA/RNA than GC-matched single-copy BUSCOs (<code>1.125</code> vs <code>0.231</code>), yet strict <code>end_motif_polyG</code> segments yield <strong>0/54 (0.0%) non-repetitive DNA hits</strong> (all 3 exact31 hits are simple tandem repeats), still <code>8.4&ndash;11.8&times;</code> depleted in DNA/RNA vs single-copy BUSCOs (<em>P</em> = <code>8.4&times;10<sup>&minus;5</sup></code> at GC&ge;57%; <em>P</em> = <code>0.0036</code> vs matched DinoSL).",
-  arctic: "<strong>Unpaired Arctic RNA vs. Stn 201 DNA (57 Gb):</strong> Anthropic's Arctic DNA depletion collapses completely. Actual Arctic DinoSL controls hit <code>0/31 (0%)</code> and <code>8/109 (7.3%)</code>, statistically indistinguishable from <code>both_ends</code> (<code>0/40</code>) and full Arctic segments (<code>19/362 = 5.2%</code>, <em>P</em> = <code>0.48</code>, NS)."
+  st67: "<strong>Tara Stn 67 (168.2M same-filter unitigs):</strong> Strict motif+homolog segments (1/14 = 7.1%, 0/8 <code>st81_homolog</code>) remain <strong>12.7&times; depleted</strong> (<em>P</em> = 0.0041) even against strict host-matched single-copy dinoflagellate nuclear BUSCOs (46.4%). Meanwhile, non-strict <code>comp_shift</code> (39.9%) matches host DinoSL mRNAs identically (host spillover).",
+  st81: "<strong>Tara Stn 81 (269.6M same-filter unitigs):</strong> High-copy tandem dinoflagellate arrays sit 4.9&times; higher in DNA/RNA than GC-matched single-copy BUSCOs (1.125 vs 0.231), yet strict <code>end_motif_polyG</code> segments yield <strong>0/54 (0.0%) non-repetitive DNA hits</strong> (all 3 exact31 hits are simple tandem repeats), still 8.4&ndash;11.8&times; depleted in DNA/RNA vs single-copy BUSCOs (<em>P</em> = 8.4&times;10<sup>&minus;5</sup> at GC&ge;57%; <em>P</em> = 0.0036 vs matched DinoSL).",
+  arctic: "<strong>Unpaired Arctic RNA vs. Stn 201 DNA (57 Gb):</strong> Anthropic's Arctic DNA depletion collapses completely. Actual Arctic DinoSL controls hit 0/31 (0%) and 8/109 (7.3%), statistically indistinguishable from <code>both_ends</code> (0/40) and full Arctic segments (19/362 = 5.2%, <em>P</em> = 0.48, NS)."
 };
 function renderDna(k) {
   const rows = DATA.dna[k];
@@ -885,15 +942,15 @@ renderDna("st67");
 function renderStr(mode) {
   const el = document.getElementById("strPanel");
   if (mode === "hist") {
-    let h = `<p class="sub-note" style="margin:0 0 10px;">Unbiased per-segment antisense across all <code>196</code> Arctic segments (&ge;10 frags; <strong>89.3% &ge;5%</strong>, unimodal) vs <code>87.1%</code> of host mRNAs at exact <code>0%</code> (MWU <em>P</em> = <code>2.2&times;10<sup>&minus;74</sup></code>).</p><div style="border-top:1.5px solid var(--rule-strong);border-bottom:1.5px solid var(--rule-strong);">`;
+    let h = `<p class="sub-note" style="margin:0 0 10px;">Unbiased per-segment antisense across all 196 Arctic segments (&ge;10 frags; <strong>89.3% &ge;5%</strong>, unimodal) vs 87.1% of host mRNAs at exact 0% (MWU <em>P</em> = 2.2&times;10<sup>&minus;74</sup>).</p><div style="border-top:1.5px solid var(--rule-strong);border-bottom:1.5px solid var(--rule-strong);">`;
     DATA.antisense.bins.forEach((b, i) => {
       const cnt = DATA.antisense.seg_counts[i];
       const pct = (100 * cnt / DATA.antisense.n_segs).toFixed(1);
-      h += `<div class="bar-row"><div>Antisense bin <code>${b}</code></div><div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, pct*2.8)}%;background:#c85228;"></div></div><div class="mono" style="text-align:right;">${cnt} (${pct}%)</div></div>`;
+      h += `<div class="bar-row"><div>Antisense bin ${b}</div><div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, pct*2.8)}%;background:#c85228;"></div></div><div class="mono" style="text-align:right;">${cnt} (${pct}%)</div></div>`;
     });
     el.innerHTML = h + `</div>`;
   } else if (mode === "deciles") {
-    let h = `<p class="sub-note" style="margin:0 0 10px;">Antisense spans 100% of the Arctic segment body (5&prime;&rarr;3&prime; deciles), rising gently toward the 3&prime; end (host background = <code>0.98%</code>).</p><div style="border-top:1.5px solid var(--rule-strong);border-bottom:1.5px solid var(--rule-strong);">`;
+    let h = `<p class="sub-note" style="margin:0 0 10px;">Antisense spans 100% of the Arctic segment body (5&prime;&rarr;3&prime; deciles), rising gently toward the 3&prime; end (host background = 0.98%).</p><div style="border-top:1.5px solid var(--rule-strong);border-bottom:1.5px solid var(--rule-strong);">`;
     DATA.antisense.deciles.forEach((v, i) => {
       h += `<div class="bar-row"><div>Transcript decile <strong>D${i+1}</strong> ${i===0?"(5&prime; end)":i===9?"(3&prime; end)":""}</div><div class="bar-track"><div class="bar-fill" style="width:${Math.min(100, v*3.2)}%;background:#c85228;"></div></div><div class="mono" style="text-align:right;">${v.toFixed(1)}%</div></div>`;
     });
@@ -919,7 +976,7 @@ renderStr("hist");
 function renderRd(mode) {
   const el = document.getElementById("rdPanel");
   if (mode === "af3") {
-    let h = `<p class="sub-note" style="margin:0 0 10px;">Anthropic did not publish contig IDs or ESMFold2 coordinates for their proposed <code>28%</code>/<code>23%</code>-Arctic-id RdRp halves. Folding <strong>6 pan-oceanic dark-core candidates</strong> on AlphaFold 3 Server yields <strong>0/6 RdRp folds</strong> across 5 Foldseek databases (<code>bfvd_v3</code>, <code>pdb100</code>, <code>afdb50</code>, <code>cath50</code>, <code>mgnify_esm30</code>) and separates strict motif-verified segments (including <code>AlkB</code> repair <code>1405350</code>) from Stn 67 <code>comp_shift</code> host spillover (<code>97028</code>, DNA-positive <code>223169</code>).</p><div class="tbl-scroll"><table class="booktabs"><thead><tr><th>Dark Core Candidate</th><th>Tier / DNA Provenance</th><th>Span / Len</th><th>AF3 pTM / pLDDT</th><th>Top Live Foldseek Structural Hit (5 DBs)</th><th>RdRp?</th></tr></thead><tbody>`;
+    let h = `<p class="sub-note" style="margin:0 0 10px;">Anthropic did not publish contig IDs or ESMFold2 coordinates for their proposed 28%/23%-Arctic-id RdRp halves. Folding <strong>6 pan-oceanic dark-core candidates</strong> on AlphaFold 3 Server yields <strong>0/6 RdRp folds</strong> across 5 Foldseek databases (<code>bfvd_v3</code>, <code>pdb100</code>, <code>afdb50</code>, <code>cath50</code>, <code>mgnify_esm30</code>) and separates strict motif-verified segments (including <code>AlkB</code> repair <code>ERR1740121_1405350</code>) from Stn 67 <code>comp_shift</code> host spillover (<code>ERR1719296_97028</code>, DNA-positive <code>ERR1719296_223169</code>).</p><div class="tbl-scroll"><table class="booktabs"><thead><tr><th>Dark Core Candidate</th><th>Tier / DNA Provenance</th><th>Span / Len</th><th>AF3 pTM / pLDDT</th><th>Top Live Foldseek Structural Hit (5 DBs)</th><th>RdRp?</th></tr></thead><tbody>`;
     for (const r of DATA.af3) {
       h += `<tr class="${r.tier.startsWith('Strict end_motif_polyG') ? 'row-tint' : ''}"><td class="mono">${r.id}</td><td class="mono">${r.tier}</td><td class="mono">${r.span}</td><td class="mono">${r.ptm}</td><td>${r.hit}</td><td><span class="rating rating-low">${r.rdrp}</span></td></tr>`;
     }

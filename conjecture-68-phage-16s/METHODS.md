@@ -217,7 +217,7 @@ Evaluating $f_{\text{cell}} = 0.0025$ (`0.25%` cellular DNA), $r_{\text{phage}} 
 
 ## Figure generation
 
-All publication figures (`figures/fig1_locus_and_h45_structure.{png,svg}`, `figures/fig2_u1498_tiebreaker.{png,svg}`, and `figures/fig3_3d_conservation_and_rbs.{png,svg}`) were rendered programmatically at `300 DPI` (raster PNG) and editable vector SVG (`svg.fonttype = none`) using `scripts/make_figures.py` and the shared journal style module `../style/figure_style.py` (`uv`, `matplotlib 3.11.2`, `numpy`, `IBM Plex Sans`, pure white `#ffffff` background, `0.85 pt` outward-tick axes, lowercase bold panel letters, frameless legends, and a locked semantic palette: `#c85228` vermilion = phage `TAGGG`, `#0a8a76` teal = cellular `TAGCC`/bacterial controls, `#4c5b8c` slate-indigo = `m³U1498` RT-mismatch signal, `#3e4650`/cool grays = `bS21` and neutral context). Every visible text element on all three figures is programmatically verified to be `>= 9.0 pt` via `verify_min_font(fig, min_pt=9.0)`. The 3D cryo-EM interface inset in Figure 1c was ray-traced headlessly from `PDB: 7K00` using open-source PyMOL (`scripts/render_7k00_h45_bs21.py`, OSMesa, `1800 × 1450`, `ray=1`, session saved in `figures/7k00_h45_bs21.pse`). Binomial error bars in Figures 3a–b represent exact 95% Wilson score confidence intervals ($z = 1.96$).
+All publication figures (`figures/fig1_locus_and_h45_structure.{png,svg}`, `figures/fig2_u1498_tiebreaker.{png,svg}`, and `figures/fig3_3d_conservation_and_rbs.{png,svg}`) were rendered programmatically at `300 DPI` (raster PNG) and editable vector SVG (`svg.fonttype = none`) using `scripts/make_figures.py` and `scripts/_pub_style.py` (`uv`, `matplotlib`, `numpy`, Arial/Helvetica/DejaVu Sans typography, pure white `#FFFFFF` background, dark ink `#111827`/`#000000`, bold uppercase panel letters `A`–`D`, centered bold titles, open top/right spines, zero gridlines, frameless legends, and locked semantic palette: `#C2410C` vermilion = phage `TAGGG`, `#0F766E` teal = cellular `TAGCC`/bacterial controls, `#1D4ED8` indigo = `m³U1498` RT-mismatch signal, `#334155`/slate = `bS21` and neutral context). Every visible text element on all three figures is programmatically verified to be `>= 11.8 pt` via `verify_min_font(fig, min_pt=11.8)` and passes `pub_style_audit.py` (0 violations) with deterministic SHA-256 replay. The 3D cryo-EM interface inset in Figure 1C was ray-traced headlessly from `PDB: 7K00` using open-source PyMOL (`scripts/render_7k00_h45_bs21.py`, OSMesa, `1800 × 1450`, `ray=1`, session saved in `figures/7k00_h45_bs21.pse`). Binomial error bars in Figures 3A–B represent exact 95% Wilson score confidence intervals ($z = 1.96$).
 
 ---
 
@@ -275,7 +275,7 @@ Following initial drafting of `METHODS.md` (Turns 1–20), two fresh-context adv
 
 ## Code, data manifest, and reproducibility
 
-All `5` compiled C programs (`453` LOC), `23` portable Python scripts (`22` in `scripts/` plus root `check_ncbi_jobs.py`; `3,277` LOC total, zero hardcoded personal paths), `10` archived data files (`data/`), and `1` completed BLAST result table (`results/blast_env_nt_JB0R5V6R016.tsv`) are stored under `conjecture-68-phage-16s/` (with shared plotting style in `../style/figure_style.py`). All scripts read archived inputs from `data/` automatically and resolve external reference caches (`7K00.cif.gz`, `7O5H.cif.gz`, `OZ248351.fna`, `LR796341.fna`, `CBBGJA010000009.1.fna`, fetched in ~3 s via `scripts/fetch_cache.py`) via `scripts/_paths.py` (`C68_CACHE` environment variable).
+All `5` compiled C programs (`453` LOC), `24` portable Python scripts (`23` in `scripts/` plus root `check_ncbi_jobs.py`; `3,505` LOC total, zero hardcoded personal paths), `1` self-contained interactive walkthrough (`explainer.html`), `10` archived data files (`data/`), and `1` completed BLAST result table (`results/blast_env_nt_JB0R5V6R016.tsv`) are stored under `conjecture-68-phage-16s/`. All scripts read archived inputs from `data/` automatically and resolve external reference caches (`7K00.cif.gz`, `7O5H.cif.gz`, `OZ248351.fna`, `LR796341.fna`, `CBBGJA010000009.1.fna`, fetched in ~3 s via `scripts/fetch_cache.py`) via `scripts/_paths.py` (`C68_CACHE` environment variable).
 
 | File | Type (LOC) | Role |
 |---|---:|---|
@@ -285,6 +285,7 @@ All `5` compiled C programs (`453` LOC), `23` portable Python scripts (`22` in `
 | `scripts/u1498_scan.c` | C (80) | 19-probe bidirectional Logan `u/` unitig scanner for `U1498`, `h45`, and clade upstream tracts |
 | `scripts/c611_census.c` | C (65) | Exhaustive 3-pass `U1498` × `h45` census on `SRR12063611` Logan `u/` unitigs |
 | `scripts/_paths.py` | Py (111) | Portable path, compiled-binary, and Python 3.10–3.14+ `.zst` stream resolver (`data/` first, then `C68_CACHE` / `cache/`) |
+| `scripts/_pub_style.py` | Py (159) | Publication figure style, dark-ink palette, & `>= 11.8 pt` font validator |
 | `scripts/fetch_cache.py` | Py (61) | Idempotent downloader for public RCSB/NCBI reference files (`7K00`, `7O5H`, `OZ248351`, `LR796341`, `CBBGJA010000009.1`; ~6.8 MB) |
 | `scripts/audit_16s.py` | Py (168) | MAG chimera breakpoint, GC profile, and flanking ORF audit (`CBBGJA`, `CBBVLC`, `OZ248351.1`) |
 | `scripts/align_clade.py` | Py (154) | Banded semi-global NW aligner (`band = 90`, `+2/-1/-2`) into 1-based *E. coli* `rrsA` frame |
@@ -304,9 +305,10 @@ All `5` compiled C programs (`453` LOC), `23` portable Python scripts (`22` in `
 | `scripts/audit_3p_trailer_cliff.py` | Py (195) | Empirical 3′-trailer maturation cliff control (`P. hahnii` vs. phage `+24 nt` & spacer check) |
 | `scripts/quant_stress_test.py` | Py (81) | Exact hypergeometric Fisher tests, leave-k-out sensitivity, and two-source mixture/stoichiometry models |
 | `scripts/render_7k00_h45_bs21.py` | Py (195) | Headless PyMOL OSMesa ray-tracer for `PDB: 7K00` `h45`–`bS21` 3D cryo-EM inset + `.pse` session |
-| `scripts/make_figures.py` | Py (727) | Generates verified `>= 9 pt` *Nature*-style Figures 1–3 (`PNG` 300 DPI + `SVG`) using `../style/figure_style.py` |
+| `scripts/make_figures.py` | Py (796) | Generates verified `>= 11.8 pt` publication-grade Figures 1–3 (`PNG` 300 DPI + `SVG`) using `scripts/_pub_style.py` |
 | `scripts/extract_telemetry.py` | Py (208) | Reproducible extraction of session time, token/cache counts, tool calls, and LOC inventory |
 | `check_ncbi_jobs.py` | Py (145) | Status & error auditor for all 8 NCBI QBlast RIDs (archives `results/blast_env_nt_JB0R5V6R016.tsv`) |
+| `explainer.html` | HTML/JS | Self-contained interactive editorial supplement with figures and lightbox |
 
 ```bash
 # 0. Populate local public reference cache (~6.8 MB from RCSB PDB + NCBI GenBank)
@@ -327,9 +329,9 @@ clang -O3 conjecture-68-phage-16s/scripts/find_bs21.c -o find_bs21
 clang -O3 conjecture-68-phage-16s/scripts/u1498_scan.c -o u1498_scan
 clang -O3 conjecture-68-phage-16s/scripts/c611_census.c -o c611_census
 
-# 4. Render 3D 7K00 cryo-EM inset and Figures 1–3 (>= 9 pt verified; PEP 723 uv scripts)
+# 4. Render 3D 7K00 cryo-EM inset and Figures 1–3 (>= 11.8 pt verified; PEP 723 uv scripts)
 uv run conjecture-68-phage-16s/scripts/render_7k00_h45_bs21.py
-uv run conjecture-68-phage-16s/scripts/make_figures.py
+uv run --with matplotlib --with numpy --with scipy --with pillow python3 conjecture-68-phage-16s/scripts/make_figures.py
 
 # 5. Recompute session telemetry (pass local JSONL transcript path)
 python3 conjecture-68-phage-16s/scripts/extract_telemetry.py /path/to/transcript_full.jsonl

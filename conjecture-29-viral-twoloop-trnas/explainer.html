@@ -20,11 +20,15 @@ a { color: var(--indigo-dark); text-decoration: underline; text-underline-offset
 code { font-family: var(--mono); font-size: 0.89em; color: var(--ink); }
 .container { max-width: 1140px; margin: 0 auto; padding: 0 36px; }
 @media (max-width: 760px) { .container { padding: 0 18px; } }
-.masthead { padding-top: 32px; }
-.masthead-inner { padding-bottom: 20px; border-bottom: 2px solid var(--rule-strong); }
-.masthead-kicker { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 10px; }
-.masthead-title { margin: 0; font-family: var(--serif); font-size: 25.5px; font-weight: 600; line-height: 1.24; color: var(--ink); }
-.masthead-meta { margin-top: 13px; display: flex; flex-wrap: wrap; gap: 5px 14px; font-size: 13px; color: var(--ink-3); }
+.masthead { padding-top: 28px; }
+.masthead-inner { padding-bottom: 16px; border-bottom: 2px solid var(--rule-strong); }
+.masthead-kicker { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 8px; }
+.masthead-title { margin: 0; font-family: var(--serif); font-size: 24px; font-weight: 600; line-height: 1.24; letter-spacing: -0.014em; color: var(--ink); }
+.masthead-meta { margin-top: 11px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 12px; font-size: 13px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+.masthead-meta .meta-sep { color: #c2c8d0; user-select: none; }
+.conf-hi { color: var(--teal-dark); font-weight: 600; }
+.conf-mod { color: var(--ochre); font-weight: 600; }
+.conf-low { color: var(--vermilion-dark); font-weight: 600; }
 .sticky-nav { position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,0.98); border-bottom: 1px solid var(--rule); }
 .nav-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
 .tab-strip { display: flex; gap: 18px; overflow-x: auto; }
@@ -55,9 +59,16 @@ code { font-family: var(--mono); font-size: 0.89em; color: var(--ink); }
 table.booktabs { width: 100%; border-collapse: collapse; border-top: 1.5px solid var(--rule-strong); border-bottom: 1.5px solid var(--rule-strong); font-size: 12.8px; }
 table.booktabs th { text-align: left; padding: 9px 10px; background: var(--paper-tint); color: var(--ink-3); font-size: 10.6px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid var(--rule-strong); }
 table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
-.fig-box { margin: 18px 0 8px; }
-.fig-box img { width: 100%; height: auto; border: 1px solid var(--rule-soft); display: block; }
-.fig-cap { margin-top: 8px; font-size: 12.6px; color: var(--ink-3); }
+.fig-frame { border-top: 1.5px solid var(--rule-strong); border-bottom: 1px solid var(--rule); padding: 16px 0 13px; margin: 20px 0; scroll-margin-top: 64px; }
+.fig-frame img { width: 100%; height: auto; display: block; cursor: zoom-in; }
+.fig-cap { margin-top: 10px; font-size: 12.6px; line-height: 1.52; color: var(--ink-3); }
+.fig-cap strong { color: var(--ink); }
+#lightbox { display: none; position: fixed; inset: 0; z-index: 200; background: rgba(17,19,21,0.92); padding: 24px; flex-direction: column; align-items: center; justify-content: center; gap: 12px; cursor: zoom-out; }
+#lightbox.open { display: flex; }
+#lightbox img { max-width: 95vw; max-height: 82vh; background: #fff; padding: 8px; }
+#lightboxCap { max-width: 960px; color: #e2e6eb; font-size: 12.6px; line-height: 1.48; text-align: center; }
+#lightboxHint { color: #9aa2ac; font-size: 11.2px; }
+.site-footer { border-top: 1.5px solid var(--rule-strong); padding: 18px 0 40px; margin-top: 20px; font-size: 12.2px; color: var(--ink-3); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 18px; }
 </style>
 </head>
 <body>
@@ -67,9 +78,9 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
       <div class="masthead-kicker">Computational Stress Test &middot; Anthropic Claude Conjecture #29</div>
       <h1 class="masthead-title">Viral two-looped tRNAs: real co-varying DNA biology, yet zero RNA proof, steep ribosome clashes, and brittle statistics</h1>
       <div class="masthead-meta">
-        <span>Audited 2026-12-26</span><span>&middot;</span>
-        <span>Target: <a href="https://conjectures.claude.com/genome-gazing/29" target="_blank" rel="noopener">conjectures.claude.com/genome-gazing/29</a> (patent application disclosed)</span><span>&middot;</span>
-        <span>5-pillar primary-data audit</span>
+        <span>Audited 2026-12-26</span><span class="meta-sep">&middot;</span>
+        <span>Target: <a href="https://conjectures.claude.com/genome-gazing/29" target="_blank" rel="noopener">conjectures.claude.com/genome-gazing/29</a> (patent application disclosed)</span><span class="meta-sep">&middot;</span>
+        <span><span class="conf-hi">DNA inserts &amp; 5-arm RNAs real</span>; <span class="conf-low">zero RNA proof, ribosome clashes &amp; 1/6 validation</span></span>
       </div>
     </div>
   </div>
@@ -167,9 +178,9 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
     <section id="tab-trna" class="tab-panel">
       <h2 class="sec-title">Viral RNAs form stable five-arm structures, yet barely resemble cellular tRNAs</h2>
       <p class="sec-sub">Extending four of the five viral RNAs by 15 to 17 nt at their 5' ends (with <code>t175</code> also trimmed 4 nt at 3') restores intact outer acceptor stems and a fourth internal hairpin (D-arm position). Locus key: <code>t390</code> (<code>SRR39021949_91198</code>, 15 nt), <code>t175</code> (<code>ERR17500359_987</code>, 9 nt, WGA), <code>t328</code> (<code>ERR3281027_59508</code>, 9 nt), <code>t299</code> (<code>SRR29948366_660856</code>, 9 nt), <code>t353</code> (<code>SRR35384741_214819</code>, 8 nt).</p>
-      <div class="fig-box">
+      <div class="fig-frame" id="fig-1">
         <img src="figures/fig1_trna_architecture_and_covariation.png" alt="Full-length viral RNA folding stability, RF00005 coverage, and co-varying loop matches" />
-        <div class="fig-cap">Figure 1. Full-length vs. initially trimmed folding <em>z</em>-scores (200 dinucleotide shuffles), Rfam <code>RF00005</code> alignment coverage (3' half variable/T-arm region only for viral RNAs), and exact Watson-Crick matches at both ends of all five recovered inserts.</div>
+        <div class="fig-cap"><strong>Figure 1.</strong> Full-length vs. initially trimmed folding <em>z</em>-scores (200 dinucleotide shuffles) (<strong>A</strong>), Rfam <code>RF00005</code> alignment coverage (3' half variable/T-arm region only for viral RNAs) (<strong>B</strong>), and exact Watson-Crick matches at both ends of all five recovered inserts (<strong>C</strong>).</div>
       </div>
       <div class="prose sub-block cols-2">
         <div>
@@ -194,9 +205,9 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
     <section id="tab-inserts" class="tab-panel">
       <h2 class="sec-title">Real DNA inserts without RNA evidence, and strong clonal clustering</h2>
       <p class="sec-sub">Streaming 159 million contigs and 52 million raw read mates confirms the DNA inserts while exposing zero genuine RNA-seq runs and heavy Lake Matano pseudoreplication.</p>
-      <div class="fig-box">
+      <div class="fig-frame" id="fig-2">
         <img src="figures/fig2_inserts_alternatives_and_pseudoreplication.png" alt="Alternative mechanisms vs null, clonal clustering of 8-nt runs, and MCP vs DEC identity scatter" />
-        <div class="fig-cap">Figure 2. Observed vs. shuffled/random rates for splicing, BHB, and hop-repeat alternatives; geographic clustering across the 20 cited 8-nt runs; and capsid vs. decoration amino-acid identity highlighting non-independence and mosaicism between <code>t390</code> and <code>t175</code>.</div>
+        <div class="fig-cap"><strong>Figure 2.</strong> Observed vs. shuffled/random rates for splicing, BHB, and hop-repeat alternatives (<strong>A</strong>), geographic clustering across the 20 cited 8-nt runs (<strong>B</strong>), and capsid vs. decoration amino-acid identity highlighting non-independence and mosaicism between <code>t390</code> and <code>t175</code> (<strong>C</strong>).</div>
       </div>
       <div class="prose sub-block cols-2">
         <div>
@@ -237,9 +248,9 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
     <section id="tab-stats" class="tab-panel">
       <h2 class="sec-title">Statistical fragility, pre-specified validation, and Follow-up #2</h2>
       <p class="sec-sub">Exact recomputations test filter asymmetries, 3'-end tie structures, multiple-testing sensitivity, manual-curation exclusions, and flanking homing endonucleases.</p>
-      <div class="fig-box">
+      <div class="fig-frame" id="fig-3">
         <img src="figures/fig3_stats_fragility_and_followup2.png" alt="Multiple-testing curve, discovery vs validation forest plot, and HNH synteny map" />
-        <div class="fig-cap">Figure 3. Šidák-adjusted <em>p</em>-values vs. effective test count <em>M</em>, exact 95% confidence intervals comparing discovery against 1/6 pre-specified validation ("If 3 manual fail: 3/6" drops 3 manual lineages and flips 3 of the remaining 6), and scaled synteny showing homologous opposite-strand <code>PF01844</code> <code>HNH</code> nucleases on two insert contigs and an uninterrupted sister.</div>
+        <div class="fig-cap"><strong>Figure 3.</strong> Šidák-adjusted <em>p</em>-values vs. effective test count <em>M</em> (<strong>A</strong>), exact 95% confidence intervals comparing discovery against 1/6 pre-specified validation ("If 3 manual fail: 3/6" drops 3 manual lineages and flips 3 of the remaining 6) (<strong>B</strong>), and scaled synteny showing homologous opposite-strand <code>PF01844</code> <code>HNH</code> nucleases on two insert contigs and an uninterrupted sister (<strong>C</strong>).</div>
       </div>
       <div class="prose sub-block cols-2">
         <div>
@@ -263,9 +274,9 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
     <section id="tab-ribosome" class="tab-panel">
       <h2 class="sec-title">3D ribosome geometry and precedent literature audit</h2>
       <p class="sec-sub">Direct atomic clash testing inside solved bacterial, archaeal, and eukaryotic ribosomes paired with OpenAlex citation verification of all 20 cited references.</p>
-      <div class="fig-box">
+      <div class="fig-frame" id="fig-4">
         <img src="figures/fig4_ribosome_sterics_and_priorart.png" alt="PyMOL 7K00 decoding pocket cutaway, steric clash counts, and Seligmann self-citation bars" />
-        <div class="fig-cap">Figure 4. PyMOL cutaway of the <code>PDB: 7K00</code> decoding pocket with hypothetical +5 nt and +8 nt second loops buried inside the 30S wall, heavy-atom clashes across +4 to +15 nt offsets, and OpenAlex self-citation fractions across cited precedent papers.</div>
+        <div class="fig-cap"><strong>Figure 4.</strong> PyMOL cutaway of the <code>PDB: 7K00</code> decoding pocket with hypothetical +5 nt and +8 nt second loops buried inside the 30S wall (<strong>A</strong>), heavy-atom clashes across +4 to +15 nt offsets (<strong>B</strong>), and OpenAlex self-citation fractions across cited precedent papers (<strong>C</strong>).</div>
       </div>
       <div class="prose sub-block cols-2">
         <div>
@@ -289,6 +300,17 @@ table.booktabs td { padding: 8px 10px; border-bottom: 1px solid var(--rule-soft)
   </div>
 </main>
 
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Zoomed figure">
+  <img id="lightboxImg" src="" alt="" />
+  <div id="lightboxCap"></div>
+  <div id="lightboxHint">Click anywhere or press Escape to close</div>
+</div>
+
+<footer class="container site-footer">
+  <div>Conjecture #29 Primary-Data Stress Test &middot; Viral Two-Looped tRNAs</div>
+  <div>Click any figure to zoom &middot; <a href="README.md">README</a> &middot; <a href="METHODS.md">METHODS</a></div>
+</footer>
+
 <script>
 const btns = document.querySelectorAll('.tab-btn');
 const panels = document.querySelectorAll('.tab-panel');
@@ -301,6 +323,22 @@ btns.forEach(btn => {
     if (target) target.classList.add('active');
     window.scrollTo({ top: 0, behavior: 'instant' });
   });
+});
+
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lightboxImg');
+const lbCap = document.getElementById('lightboxCap');
+document.querySelectorAll('.fig-frame img').forEach(img => {
+  img.addEventListener('click', () => {
+    lbImg.src = img.src;
+    const capEl = img.closest('.fig-frame').querySelector('.fig-cap');
+    lbCap.innerHTML = capEl ? capEl.innerHTML : '';
+    lb.classList.add('open');
+  });
+});
+lb.addEventListener('click', () => lb.classList.remove('open'));
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && lb.classList.contains('open')) lb.classList.remove('open');
 });
 </script>
 </body>

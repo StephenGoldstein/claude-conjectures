@@ -2,7 +2,7 @@
 
 **Target Conjecture:** [Claude Conjectures: Genome Gazing #312](https://conjectures.claude.com/genome-gazing/312) (*"Hundreds of single-gene RNAs in plankton may form an RNA genome tenfold larger than any known"*, archived verbatim in [`data/conjecture_312_snapshot_2026-12-20.txt`](data/conjecture_312_snapshot_2026-12-20.txt)).  
 **Execution Date:** 2026-12-20 to 2026-12-21 (4-worker parallel swarm + coordinator synthesis + AlphaFold 3/Foldseek follow-up + 2 rounds of independent fresh-context QC).  
-**Reproducibility Policy:** Every reported metric, statistic, and figure panel is computed deterministically from public NCBI/ENA/Logan S3 datasets, RCSB PDB structures, and AlphaFold Server / Foldseek outputs via the `3` C programs (`1,912` LOC) and `8` portable Python scripts (`4,611` LOC) archived under `scripts/` (zero hardcoded machine paths; external caches resolved via `C312_CACHE` in `scripts/_paths.py`).
+**Reproducibility Policy:** Every reported metric, statistic, and figure panel is computed deterministically from public NCBI/ENA/Logan S3 datasets, RCSB PDB structures, and AlphaFold Server / Foldseek outputs via the `3` C programs (`1,912` LOC) and `9` portable Python scripts (`4,856` LOC) archived under `scripts/` (zero hardcoded machine paths; external caches resolved via `C312_CACHE` in `scripts/_paths.py`).
 
 ---
 
@@ -79,7 +79,7 @@
 
 ## 6. Visualization, Font Verification & Independent QC
 
-- **Figures (`scripts/make_figures.py`):** Figures 1–3 follow `style/figure_style.py` (`#ffffff` background, hairline `0.85 pt` axes, `#0a8a76` teal / `#c85228` vermilion / `#4c5b8c` indigo palette, IBM Plex Sans typography) and passed programmatic `verify_min_font(fig, min_pt=9.0)` validation plus manual visual inspection of every rendered 300-DPI PNG.
+- **Figures (`scripts/make_figures.py`):** Figures 1–3 follow `scripts/_pub_style.py` (`#FFFFFF` background, dark ink `#111827`/`#000000`, bold uppercase panel letters `A`–`D`, centered bold titles, open top/right spines, zero gridlines, frameless legends, and Arial/Helvetica/DejaVu Sans typography) and passed programmatic `verify_min_font(fig, min_pt=11.8)` validation, `pub_style_audit.py` (0 violations), deterministic SHA-256 replay, and manual visual inspection of every rendered 300-DPI PNG.
 - **Interactive Explainer (`explainer.html`):** Self-contained HTML/CSS/JS walkthrough embedding verified subsets of `results/*.json`, tested programmatically across all interactive states and zero-leak verified.
 - **Independent Fresh-Context QC (Round 1 `qc-c312-1` and Round 2 `qc-c312-r2-sci`, `qc-c312-r2-pub`):**
   - **Round 1 (`qc-c312-1`, pre-AF3):** Independently audited cross-artifact numeric reconciliation across all `4` pillar JSONs, `README.md`, `METHODS.md`, `explainer.html`, and Figures 1–3, plus SVG font sizes (`≥ 9.0 pt`) and zero-leak checks. Fixed 3 critical + 5 moderate issues (separating `≥10 A in 12 bp` from `A6+`; aligning Stn 81 `4.9×` tandem-vs-BUSCO and `P = 8.4 × 10⁻⁵`/`0.0036` stats; removing hardcoded binary/environment hints; correcting the quoted post-poly(G) tail, Cape Cod Bay `2/172` total, explicit `0/62` [`1/68`] denominator, `.gitignore` `.cache/` coverage, and neutral `ERR6349682` labeling).
@@ -89,7 +89,7 @@
 
 ## 7. Code, Data Manifest, and Reproducibility
 
-All `3` C scanners (`1,912` LOC), `1` tiered cache-builder script (`126` LOC), `8` portable Python scripts (`4,611` LOC, zero hardcoded personal paths), `1` self-contained interactive walkthrough (`explainer.html`), `6` archived data files (`data/`), and `5` machine-readable results JSONs (`results/`) live under `conjecture-312-plankton-rna-genome/`.
+All `3` C scanners (`1,912` LOC), `1` tiered cache-builder script (`126` LOC), `9` portable Python scripts (`4,856` LOC, zero hardcoded personal paths), `1` self-contained interactive walkthrough (`explainer.html`), `6` archived data files (`data/`), and `5` machine-readable results JSONs (`results/`) live under `conjecture-312-plankton-rna-genome/`.
 
 | File | Type (LOC) | Role |
 |---|---:|---|
@@ -98,12 +98,13 @@ All `3` C scanners (`1,912` LOC), `1` tiered cache-builder script (`126` LOC), `
 | `scripts/strand_map.c` | C (713) | Fast stranded paired-end RNA mapper with decile profiling & 5′/3′ SL/poly(U) end forensics |
 | `scripts/build_cache.sh` | Bash (126) | Tiered cache-builder (`--core`, `--dna`, `--stranded`, `--dsrna`, `--all`) populating `C312_CACHE` from Logan S3, RCSB PDB, UniProt, and ENA |
 | `scripts/_paths.py` | Py (16) | Portable path & `C312_CACHE` resolver |
+| `scripts/_pub_style.py` | Py (159) | Publication figure style, dark-ink palette, & `>= 11.8 pt` font validator |
 | `scripts/audit_segments.py` | Py (1,396) | Canonical segment orientation, terminal/SL forensics, MMseqs2 + 4-iter clustering & Swiss-Prot annotation |
 | `scripts/audit_dna_depletion.py` | Py (503) | Stratified single-copy/high-copy/organellar dinoflagellate DNA null control & PR2 18S host census |
 | `scripts/audit_strand_coabundance.py` | Py (1,053) | Unbiased antisense distributions, SL asymmetry, stoichiometry, Cape Cod Bay & 53-run FLDS dsRNA audit |
 | `scripts/audit_rdrp_core.py` | Py (742) | 20-HMM viral/splipalmivirus RdRp screen, 5× AA-shuffled motif null, `3MMP`/Foldseek, `dN/dS`, & helper census |
 | `scripts/analyze_af3_foldseek.py` | Py (216) | Summarizes AlphaFold 3 Server `model_0.cif`/confidence metrics and 5-DB Foldseek JSON hits (`results/af3_foldseek_dark_core.json`) |
-| `scripts/make_figures.py` | Py (498) | Generates verified `≥ 9.0 pt` *Nature*-style Figures 1–3 (`PNG` 300 DPI + `SVG`) |
+| `scripts/make_figures.py` | Py (584) | Generates verified `≥ 11.8 pt` publication-grade Figures 1–3 (`PNG` 300 DPI + `SVG`) |
 | `scripts/extract_telemetry.py` | Py (187) | Reproducible extraction of coded swarm/session time, token/cache counts, tool calls, and LOC inventory |
 | `explainer.html` | HTML/JS | Self-contained interactive walkthrough embedding verified `results/*.json` data and Figures 1–3 |
 
@@ -122,8 +123,8 @@ python3 conjecture-312-plankton-rna-genome/scripts/audit_strand_coabundance.py
 python3 conjecture-312-plankton-rna-genome/scripts/audit_rdrp_core.py
 python3 conjecture-312-plankton-rna-genome/scripts/analyze_af3_foldseek.py
 
-# 3. Regenerate verified >= 9.0 pt Figures 1-3
-uv run --with matplotlib --with numpy conjecture-312-plankton-rna-genome/scripts/make_figures.py
+# 3. Regenerate verified >= 11.8 pt Figures 1-3
+uv run --with matplotlib --with numpy --with scipy --with pillow python3 conjecture-312-plankton-rna-genome/scripts/make_figures.py
 ```
 
 ---

@@ -2,7 +2,7 @@
 
 **Target Conjecture:** [Claude Conjectures: Genome Gazing #304](https://conjectures.claude.com/genome-gazing/304) (*"RNA edits made by ADAR may be inherited as DNA changes in some human retrocopies"*, archived verbatim in [`data/conjecture_304_snapshot_2026-12-22.txt`](data/conjecture_304_snapshot_2026-12-22.txt)).  
 **Execution Date:** 2026-12-22 (4-worker parallel swarm + stall monitor + coordinator synthesis + independent fresh-context QC).  
-**Reproducibility Policy:** Every reported metric, statistic, and figure panel is computed deterministically from primary public genomic, epigenomic, transcriptomic, and long-read sequencing datasets via `9` compiled C scanners (`3,054` LOC), `1` tiered cache-builder & compiler script (`83` LOC), and `7` portable Python scripts (`8,441` LOC) under `scripts/` (zero hardcoded personal paths; external caches resolved via `C304_CACHE` in `scripts/_paths.py`).
+**Reproducibility Policy:** Every reported metric, statistic, and figure panel is computed deterministically from primary public genomic, epigenomic, transcriptomic, and long-read sequencing datasets via `9` compiled C scanners (`3,054` LOC), `1` tiered cache-builder & compiler script (`83` LOC), and `8` portable Python scripts (`8,610` LOC) under `scripts/` (zero hardcoded personal paths; external caches resolved via `C304_CACHE` in `scripts/_paths.py`).
 
 ---
 
@@ -58,7 +58,7 @@
 
 ## 6. Visualization, Font Verification & Independent QC
 
-- **Figures (`scripts/make_figures.py`):** Figures 1–4 follow `../style/figure_style.py` (`#ffffff` background, `0.85 pt` hairline axes, vermilion `#c85228` / teal `#0a8a76` / indigo `#4c5b8c` palette, `IBM Plex Sans`), load all values dynamically from `results/*.json` and `data/*.tsv`, pass programmatic `verify_min_font(fig, min_pt=9.0)`, and underwent direct visual inspection and layout refinement across all 16 panels.
+- **Figures (`scripts/make_figures.py`):** Figures 1–4 follow `scripts/_pub_style.py` (`#FFFFFF` background, dark ink `#111827`/`#000000`, `0.95 pt` open axes, `#C2410C` vermilion / `#0F766E` teal / `#1D4ED8` indigo palette, `Arial` / `Helvetica` / `DejaVu Sans`), load all values dynamically from `results/*.json` and `data/*.tsv`, pass programmatic `verify_min_font(fig, min_pt=11.8)`, and underwent direct visual inspection and layout refinement across all 16 panels.
 - **Interactive Explainer (`explainer.html`):** Self-contained zero-dependency Tufte / *Nature* editorial supplement embedding verified subsets of `results/*.json` and `data/*.tsv`, verified syntax-clean via `node --check`.
 - **Independent Fresh-Context QC (`qc-c304-1`):** A fresh-context adversarial auditor (`90b3ee4c-eaf5-451d-960d-7ff5ca354db9`, 19 model calls, 58 tool calls, 7.6 min) audited all code, JSON/TSV outputs, figures, `explainer.html`, and markdown documentation against primary data and reproducibility requirements, identifying **5 CRITICAL**, **8 MODERATE**, and **8 MINOR** defects, all resolved prior to `.cache/` cleanup:
   - *Reproducibility & hygiene (Critical 1–4):* Rescued all `9` C scanner sources (`3,054` LOC) from `.cache/` into `scripts/`, wired `--compile` into `scripts/build_cache.sh`, and verified clean standalone compilation (`9/9` binaries into a fresh `/tmp` cache with zero `.cache/` dependency); scrubbed a hardcoded personal path in `scripts/audit_rna_editing.py` and `results/rna_editing_audit.json` (`data/human_hairpin_sites.tsv`) and added missing `shutil` import; fixed the `explainer.html` flatworm dropdown filter (`platyhelminthes || neodermata`, returning all `14` flatworms); corrected `build_cache.sh` UCSC filenames (`ucscRetroAli9.txt.gz`, `ucscRetroInfo9.txt.gz`, `hg38.2bit`) and cache subdirectories, plus exact `uv run --with` dependencies below.
@@ -68,17 +68,18 @@
 
 ## 7. Code, Data Manifest, and Reproducibility
 
-All `9` compiled C scanners (`3,054` LOC), `1` tiered cache builder & compiler (`83` LOC), and `7` portable Python scripts (`8,441` LOC, zero hardcoded personal paths), `1` self-contained editorial walkthrough (`explainer.html`), archived primary data (`data/`), and `4` machine-readable results files (`results/`) live under `conjecture-304-adar-retrocopies/`.
+All `9` compiled C scanners (`3,054` LOC), `1` tiered cache builder & compiler (`83` LOC), and `8` portable Python scripts (`8,610` LOC, zero hardcoded personal paths), `1` self-contained editorial walkthrough (`explainer.html`), archived primary data (`data/`), and `4` machine-readable results files (`results/`) live under `conjecture-304-adar-retrocopies/`.
 
 | File | Type (LOC) | Role |
 |---|---:|---|
 | `scripts/_paths.py` | Py (11) | Portable path & `C304_CACHE` resolver |
+| `scripts/_pub_style.py` | Py (157) | Journal-grade publication figure style, deterministic SVG hashsalt, and `11.8 pt` font verifier |
 | `scripts/build_cache.sh` | Bash (83) | Tiered cache builder & C compiler (`--core`, `--compile`, `--mammals`, `--rna`, `--adar-loss`, `--all`) |
 | `scripts/audit_human_retro.py` | Py (2,689) | Pillar 1 GRCh38/GENCODE v44 retrocopy hairpins, 21-primate `EPO_EXTENDED`, Follow-up #2 CpG + WGBS |
 | `scripts/audit_rna_editing.py` | Py (2,002) | Pillar 2 15-run primary RNA-seq (`strict4`/`rescue3`), ADAR1-KO/`E912A-KI`, REDIportal v3, `PRJNA1197453` HiFi & HPRC |
 | `scripts/audit_mammal_znf.py` | Py (1,979) | Pillar 3 Rhesus *ZNF669* phylogeny, 8-mammal-pair 35-nt spacing & APOBEC3 dissection, Follow-up #1 subfamilies & `L1HS` |
 | `scripts/audit_adar_loss.py` | Py (922) | Pillar 4 43-genome ADAR HMM + 6-frame census, hairpin-normalized repeat scanner & 80-locus long-read verification |
-| `scripts/make_figures.py` | Py (634) | Generates verified `≥ 9.0 pt` *Nature*-style Figures 1–4 (`PNG` 300 DPI + `SVG`) |
+| `scripts/make_figures.py` | Py (646) | Generates verified `≥ 11.8 pt` Figures 1–4 (`PNG` 300 DPI + `SVG`) |
 | `scripts/extract_telemetry.py` | Py (204) | Reproducible extraction of coded swarm/session time, token/cache counts, tool calls, and LOC inventory |
 | `scripts/rediportal_query.c` | C (185) | Pillar 2 streaming REDIportal v3 site extractor (`bin/rediportal_query`) |
 | `scripts/rna_hairpin_extract.c` | C (288) | Pillar 2 dual-mode `strict4`/`rescue3` RNA-seq pileup & editing counter (`bin/rna_hairpin_extract`) |
@@ -106,8 +107,8 @@ uv run --with biopython --with edlib --with numpy --with py2bit --with requests 
 uv run --with numpy --with pyhmmer --with requests --with scipy \
   python3 conjecture-304-adar-retrocopies/scripts/audit_adar_loss.py
 
-# 3. Regenerate verified >= 9.0 pt Figures 1-4 (requires only archived results/ and data/)
-uv run --with matplotlib --with numpy python3 conjecture-304-adar-retrocopies/scripts/make_figures.py
+# 3. Regenerate verified >= 11.8 pt Figures 1-4 (requires only archived results/ and data/)
+uv run --with matplotlib --with numpy --with scipy --with pillow python3 conjecture-304-adar-retrocopies/scripts/make_figures.py
 ```
 
 ---
